@@ -5,7 +5,6 @@ import {
   Lock,
   Menu,
   Sparkles,
-  Star,
   Sun,
   Target,
   TrendingUp,
@@ -17,28 +16,28 @@ interface LoginRequiredViewProps {
 
 const BENEFITS = [
   {
-    icon: Star,
-    bgClass: 'bg-[#252447]',
-    textClass: 'text-[#818CF8]',
-    label: 'Unlimited access to all premium content',
-  },
-  {
-    icon: TrendingUp,
-    bgClass: 'bg-[#122B24]',
-    textClass: 'text-[#34D399]',
-    label: 'Personalized performance tracking and analytics',
-  },
-  {
     icon: BadgeCheck,
     bgClass: 'bg-[#162844]',
     textClass: 'text-[#60A5FA]',
-    label: 'Comprehensive library of verified PYQs',
+    label: '20-Year verified NEET & JEE PYQs (Chapterwise & Official Papers)',
   },
   {
     icon: Sparkles,
     bgClass: 'bg-[#2E2414]',
     textClass: 'text-[#FBBF24]',
-    label: 'Make your own PYQ mock tests',
+    label: 'Step-by-step solutions, exam shortcuts & Hinglish mentor notes',
+  },
+  {
+    icon: Target,
+    bgClass: 'bg-[#252447]',
+    textClass: 'text-[#818CF8]',
+    label: 'Real NTA CBT mock tests & All-India rank predictor',
+  },
+  {
+    icon: TrendingUp,
+    bgClass: 'bg-[#122B24]',
+    textClass: 'text-[#34D399]',
+    label: 'AI study plan, mistake bank & smart bookmark revision',
   },
 ] as const;
 

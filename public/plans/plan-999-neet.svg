@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg999" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140E03"/>
+      <stop offset="50%" stop-color="#1F1504"/>
+      <stop offset="100%" stop-color="#090601"/>
+    </linearGradient>
+    <linearGradient id="btn999" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="radial999" cx="90%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow999" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#F59E0B" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="720" height="400" rx="28" fill="url(#bg999)"/>
+  <rect width="720" height="400" rx="28" fill="url(#radial999)"/>
+  <rect x="1.5" y="1.5" width="717" height="397" rx="26.5" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.5"/>
+
+  <!-- Top Badge -->
+  <g transform="translate(36, 32)">
+    <rect width="310" height="32" rx="16" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B" stroke-width="1.2" stroke-opacity="0.7"/>
+    <text x="14" y="21" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="12" font-weight="700" fill="#FCD34D" letter-spacing="0.5">👑 NEET ULTRA + REAL TEACHER SUPPORT</text>
+  </g>
+
+  <!-- Validity Chip -->
+  <g transform="translate(516, 32)">
+    <rect width="168" height="32" rx="16" fill="#291E0A" stroke="#5E4009" stroke-width="1"/>
+    <text x="84" y="21" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#FDE68A" text-anchor="middle">1-Year Dedicated Mentor</text>
+  </g>
+
+  <!-- Heading & Subtitle -->
+  <text x="36" y="105" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">
+    1-on-1 Real Doctor &amp; Faculty Support
+  </text>
+  <text x="36" y="132" font-family="'Inter', system-ui, sans-serif" font-size="13" font-weight="500" fill="#CBD5E1">
+    Personalized Mentorship by Top Medicos &amp; Senior Kota Faculty
+  </text>
+
+  <!-- Benefits Checklist -->
+  <g transform="translate(36, 160)">
+    <!-- Item 1 -->
+    <g transform="translate(0, 0)">
+      <circle cx="12" cy="12" r="10" fill="#F59E0B" fill-opacity="0.25"/>
+      <path d="M8 12 L11 15 L16 9" fill="none" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="32" y="16" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Dedicated WhatsApp Priority Faculty Desk for Instant Doubts</text>
+    </g>
+
+    <!-- Item 2 -->
+    <g transform="translate(0, 36)">
+      <circle cx="12" cy="12" r="10" fill="#F59E0B" fill-opacity="0.25"/>
+      <path d="M8 12 L11 15 L16 9" fill="none" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="32" y="16" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Weekly 1-on-1 Strategy &amp; Weak Chapter Recovery Call</text>
+    </g>
+
+    <!-- Item 3 -->
+    <g transform="translate(0, 72)">
+      <circle cx="12" cy="12" r="10" fill="#F59E0B" fill-opacity="0.25"/>
+      <path d="M8 12 L11 15 L16 9" fill="none" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="32" y="16" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Complete 15 Real Live NTA Mocks + 24L Rank Analysis</text>
+    </g>
+
+    <!-- Item 4 -->
+    <g transform="translate(0, 108)">
+      <circle cx="12" cy="12" r="10" fill="#F59E0B" fill-opacity="0.25"/>
+      <path d="M8 12 L11 15 L16 9" fill="none" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="32" y="16" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Lifetime Access to 2007–2026 Chapter PYQs &amp; PDF Vault</text>
+    </g>
+  </g>
+
+  <!-- Bottom Bar: Price & CTA Button -->
+  <g transform="translate(36, 320)">
+    <text x="0" y="32" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="38" font-weight="800" fill="#F59E0B">₹999</text>
+    <text x="105" y="32" font-family="'Inter', system-ui, sans-serif" font-size="13" font-weight="500" fill="#94A3B8">one-time / full 1-year mentor</text>
+
+    <!-- CTA Button -->
+    <g transform="translate(400, -5)" filter="url(#shadow999)">
+      <rect width="248" height="48" rx="14" fill="url(#btn999)"/>
+      <text x="124" y="30" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-size="15" font-weight="700" fill="#181102" text-anchor="middle">
+        Get Teacher Support ₹999 →
+      </text>
+    </g>
+  </g>
+</svg>

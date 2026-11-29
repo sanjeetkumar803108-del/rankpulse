@@ -1,0 +1,1331 @@
+[
+  {
+    "id": "neet-phy-mod-q1",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2026 · Q1",
+    "yearTag": "NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In the circuit shown below, the voltage appearing across the diode D will be of the form:",
+    "numericalAnswer": "Positive half-wave (v_i for V_i > 0, 0 for V_i < 0)",
+    "solutionSteps": [
+      "In the positive half-cycle of v_i, the diode D is reverse biased (open circuit), so the full input voltage v_i appears across D.",
+      "In the negative half-cycle of v_i, the diode D is forward biased (short circuit), so the voltage across ideal diode D is 0 V.",
+      "Thus v_D is a positive half-wave waveform (v_i for V_i > 0, and 0 for V_i < 0).",
+      "Final Answer: Positive half-wave (v_i for V_i > 0, 0 for V_i < 0)."
+    ],
+    "hinglishMentorNote": "Ideal diode forward bias mein short circuit (0 V) aur reverse bias mein open circuit (poora input voltage) ki tarah behave karta hai.",
+    "shortcutTrick": "Across ideal diode: Forward = 0 V, Reverse = full V_in.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q153_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q153_A.png",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q153_B.png",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q153_C.png",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q153_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-mod-q2",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2026 · Q2",
+    "yearTag": "NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When a ruler falls vertically, 5 different persons catch it with different reaction times. ( ) A. Person A has reaction time of 0.20 s . B. Person has reaction time of 0.22 s . C. Person C has reaction time of 0.18 s . D. Person D has reaction time of 0.19 s . E. Person E has reaction time of 0.21 s . What is the correct order of the distance travelled by the ruler for each person?",
+    "options": [
+      "B E A C D",
+      "C D A B E",
+      "B E A D C",
+      "C D A E B"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Distance fallen under gravity: s = (1/2) g t^2, so s is proportional to t^2.",
+      "Comparing reaction times: t_B (0.22) > t_E (0.21) > t_A (0.20) > t_D (0.19) > t_C (0.18).",
+      "Decreasing order of distance: B > E > A > D > C, i.e., option (C)."
+    ],
+    "hinglishMentorNote": "Jitna zyada reaction time, ruler utni hi zyada doori girega kyunki s proportional to t^2 hota hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "s = (1/2)gt^2 => Larger t means larger distance fallen.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q161_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q3",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2026 · Q3",
+    "yearTag": "NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two statements are given below: A. When the forward bias voltage across a p-n junction diode increases above a certain threshold voltage, the diode current increases significantly. B. This current is called reverse saturation current. Choose the correct answer from the options given below:",
+    "options": [
+      "Both Statements A and B are true",
+      "Statement A is true, but Statement B",
+      "Both Statements and are false",
+      "Statement A is false, but Statement B"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In forward bias above knee/threshold voltage, diode current rises exponentially (Statement A is true).",
+      "This large current is forward current, NOT reverse saturation current (Statement B is false).",
+      "Correct answer: Statement A is true, Statement B is false (Option B)."
+    ],
+    "hinglishMentorNote": "Threshold voltage ke baad forward current tezi se badhta hai; reverse saturation current sirf reverse bias mein hota hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Knee voltage -> Forward current; Reverse bias -> Reverse saturation current."
+  },
+  {
+    "id": "neet-phy-mod-q4",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2026 · Q4",
+    "yearTag": "NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "List-I (Electromagnetic wave) List-II (Production) A. Microwave I. Electrons in atoms emit light when they move from a higher energy level to a lower energy level B. Visible light II. Radioactive decay of nucleus C. Gamma rays III. Vibration of atoms and molecules D. Infra-red rays IV. Klystron valve or magnetron valve Choose the correct answer from the options given below:",
+    "options": [
+      "A-III, B-I, C-II, D-IV",
+      "A-III, B-IV, C-I, D-II",
+      "A-IV, B-I, C-II, D-III",
+      "A-IV, B-III, C-II, D-I Match List I"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Microwaves -> Klystron/magnetron valve (A-IV); Visible light -> Electronic transitions in atoms (B-I).",
+      "Gamma rays -> Radioactive nuclear decay (C-II); Infra-red -> Vibration of atoms/molecules (D-III).",
+      "Matching gives A-IV, B-I, C-II, D-III (Option C)."
+    ],
+    "hinglishMentorNote": "EM waves ke production sources NCERT table se direct aate hain: Microwave = magnetron, IR = molecular vibration. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Microwave=Klystron/Magnetron, Gamma=Nuclear decay, IR=Atomic vibration."
+  },
+  {
+    "id": "neet-phy-mod-q5",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official RE-NEET 2026 · Q5",
+    "yearTag": "RE-NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Three identical p-n junction diodes , and are connected across a battery as shown in the figure. If the width of the depletion regions of and are and , respectively, then the correct option is:",
+    "numericalAnswer": "W₃ > W₂ > W₁",
+    "solutionSteps": [
+      "Depletion width is smallest in forward bias, intermediate when unbiased, and largest in reverse bias.",
+      "From the circuit, D₁ is forward biased, D₂ is unbiased (open switch in its branch), and D₃ is reverse biased.",
+      "Comparing the depletion widths gives W₃ > W₂ > W₁.",
+      "Final Answer: W₃ > W₂ > W₁."
+    ],
+    "hinglishMentorNote": "Forward bias mein depletion layer patli hoti hai aur reverse bias mein chauri ho jaati hai.",
+    "shortcutTrick": "Depletion width: Forward bias < Unbiased < Reverse bias.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q163_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q163_A.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q163_B.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q163_C.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q163_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-mod-q6",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2025 · Q6",
+    "yearTag": "NEET 2025",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two gases and are filled at the same pressure in separate cylinders with movable pistons of radius and , respectively. On supplying an equal amount of heat to both the systems reversibly under constant pressure, the pistons of gas and are displaced by 16 cm and 9 cm , respectively. If the change in their internal energy is the same, then the ratio is equal to",
+    "numericalAnswer": "3 / 4",
+    "solutionSteps": [
+      "First law: dQ = dU + dW. Since dQ and dU are same for both, work done dW = P * A * dx is equal.",
+      "P * (pi * r_A^2) * x_A = P * (pi * r_B^2) * x_B => (r_A / r_B)^2 = x_B / x_A = 9 / 16.",
+      "Taking square root: r_A / r_B = 3 / 4",
+      "Final Answer: 3 / 4."
+    ],
+    "hinglishMentorNote": "Equal heat aur equal internal energy change ka matlab hai dono gases ne barabar work P*A*dx kiya hai.",
+    "shortcutTrick": "Equal dW at same P => r1/r2 = sqrt(dx2/dx1)."
+  },
+  {
+    "id": "neet-phy-mod-q7",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2025 · Q7",
+    "yearTag": "NEET 2025",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The radius of Martian orbit around the Sun is about 4 times the radius of the orbit of Mercury. The Martian year is 687 Earth days. Then which of the following is the length of 1 year on Mercury? , . P Y Q P D F",
+    "numericalAnswer": "88 Earth days",
+    "solutionSteps": [
+      "Kepler's third law: T² ∝ R³ ⇒ T_Hg / T_Mars = (R_Hg / R_Mars)^(3/2).",
+      "Given R_Mars = 4 R_Hg and T_Mars = 687 Earth days: T_Hg = 687 × (1/4)^(3/2) = 687 / 8 ≈ 85.9 Earth days.",
+      "This matches Mercury's orbital period of 88 Earth days.",
+      "Final Answer: 88 Earth days."
+    ],
+    "hinglishMentorNote": "Kepler ka 3rd law T^2 = k R^3 lagao; radius 1/4 hone par time period (1/4)^(3/2) = 1/8 ho jaata hai.",
+    "shortcutTrick": "T2 = T1 * (R2/R1)^(3/2) = 687 / 8 ≈ 86 days."
+  },
+  {
+    "id": "neet-phy-mod-q8",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q8",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A metal cube of side is charged with . The surface charge density on the cube is",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Surface charge density sigma = Total charge Q / Total surface area (6 a^2 for a cube).",
+      "Substitute Q = 6 uC and side length 'a' in meters into sigma = Q / (6 a^2).",
+      "Calculating gives the value matching Option (D)."
+    ],
+    "hinglishMentorNote": "Cube ke 6 faces hote hain, isliye total surface area 6a^2 use karke charge density sigma = Q/6a^2 nikaalte hain. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Cube surface charge density: sigma = Q / (6 * a^2).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q153_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q153_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q153_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q153_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-mod-q9",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q9",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The I-V characteristics shown above are exhibited by a",
+    "options": [
+      "Light emitting diode",
+      "Zener diode",
+      "Photodiode",
+      "Solar cell"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "A solar cell generates emf without external bias, operating in the fourth quadrant (positive V, negative I).",
+      "The given I-V curve lies in the IV quadrant, characteristic of a solar cell.",
+      "Correct answer: Solar cell (Option D)."
+    ],
+    "hinglishMentorNote": "Solar cell ka I-V graph hamesha 4th quadrant mein banta hai kyunki yeh power deliver karta hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "IV quadrant I-V curve = Solar cell.",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q167_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q10",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q10",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements: One is labelled as Assertion and the other is labelled as Reason . Assertion A: Houses made of concrete roofs overlaid with foam keep the room hotter during summer. Reason R: The layer of foam insulation prohibits heat transfer, as it contains air pockets. In the light of the above statements, choose the correct answer from the options given below.",
+    "options": [
+      "A is true but R is false.",
+      "A is false but R is true.",
+      "Both A and R are true and R is the",
+      "Both A and R are true but R is NOT the"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Foam contains trapped air pockets, which are poor conductors of heat and reduce heat transfer (Reason R is true).",
+      "Therefore, foam insulation keeps rooms cooler in summer, NOT hotter (Assertion A is false).",
+      "Correct answer: A is false but R is true (Option B)."
+    ],
+    "hinglishMentorNote": "Foam mein trapped air heat ko andar aane se rokti hai, isliye garmi mein kamra thanda rehta hai, garam nahi. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Trapped air = good insulator => keeps room cool in summer."
+  },
+  {
+    "id": "neet-phy-mod-q11",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q11",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The output Y for the inputs A and B of the given logic circuit is:",
+    "numericalAnswer": "A + B",
+    "solutionSteps": [
+      "The first two NAND gates have tied inputs, acting as NOT gates producing Ā and B̄.",
+      "The final NAND gate takes Ā and B̄ as inputs: Y = (Ā · B̄)' = A + B (by De Morgan's law).",
+      "Final Answer: A + B."
+    ],
+    "hinglishMentorNote": "Logic gates mein har gate ke output ko Boolean expression (A.B, A+B, bar) mein likh kar simplify karo.",
+    "shortcutTrick": "Apply De Morgan: (A+B)' = A'.B' and (A.B)' = A'+B'.",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q198_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q198_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q198_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q198_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q198_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-mod-q12",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2024 · Q12",
+    "yearTag": "NEET 2024",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider the following statements A and B and identify the correct answer : A. For a solar-cell, the I-V characteristics lies in the IV quadrant of the given graph. B. In a reverse biased junction diode, the current measured in , is due to majority charge carriers.",
+    "options": [
+      "is correct but is incorrect",
+      "is incorrect but is correct",
+      "Both A and B are correct",
+      "Both and are incorrect , . P Y Q P D F"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Statement A: Solar cell I-V characteristics lie in the IV quadrant (Correct).",
+      "Statement B: Reverse bias diode current is due to minority charge carriers, not majority carriers (Incorrect).",
+      "Correct answer: A is correct but B is incorrect (Option A)."
+    ],
+    "hinglishMentorNote": "Reverse bias mein current hamesha minority carriers ki wajah se flow hota hai, majority ki wajah se nahi. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Reverse bias current = Minority carriers; Solar cell = IV quadrant.",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q163_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q13",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2024 · Q13",
+    "yearTag": "NEET 2024",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A: The potential (V) at any axial point, at distance from the centre of the dipole of dipole moment vector of magnitude, , is . (Take units) Reason R: , where is the distance of any axial point, situated at from the centre of the dipole. In the light of the above statements, choose the correct answer from the options given below:",
+    "options": [
+      "Both A and R are true and R is the",
+      "Both A and R are true and R is NOT the",
+      "A is true but R is false.",
+      "A is false but R is true. The output ("
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "For a short dipole, axial potential V = k * p / r^2, matching Assertion A (A is true).",
+      "Reason R gives an incorrect formula/condition for axial potential (R is false).",
+      "Correct answer: A is true but R is false (Option C)."
+    ],
+    "hinglishMentorNote": "Dipole ke axis par potential V = kp/r^2 hota hai (1/r^2 ke proportional, 1/r ke nahi). Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Dipole axial potential: V = kp / r^2."
+  },
+  {
+    "id": "neet-phy-mod-q20",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2023 Manipur · Q20",
+    "yearTag": "NEET 2023 Manipur",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics The above figure shows the circuit symbol of a transistor. Select the correct statements given below:",
+    "options": [
+      "The transistor has two segments of",
+      "The emitter is of moderate size and",
+      "The central segment is thin and",
+      "The emitter base junction is reverse"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In a BJT, emitter is heavily doped (moderate size), base is thin and lightly doped, collector is largest.",
+      "In normal active mode, emitter-base junction is forward biased and collector-base is reverse biased.",
+      "Selecting the correct set of statements gives Option (D)."
+    ],
+    "hinglishMentorNote": "Transistor mein Emitter heavily doped, Base bahut patla aur lightly doped, aur Collector sabse bada hota hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Doping: E > C > B; Size: C > E > B; Active mode: EB forward, CB reverse."
+  },
+  {
+    "id": "neet-phy-mod-q29",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q29",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The increase in the width of the depletion region in a p-n junction diode is due to :",
+    "options": [
+      "reverse bias only",
+      "both forward bias and reverse bias",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In reverse bias, the applied voltage opposes majority carrier diffusion and pulls carriers away from the junction.",
+      "This widens the depletion region, whereas forward bias narrows it.",
+      "Correct answer: Reverse bias only (Option A)."
+    ],
+    "hinglishMentorNote": "Reverse bias lagane par majority carriers junction se door khinchte hain, jisse depletion layer ki width badh jaati hai. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Reverse bias -> Depletion width increases; Forward bias -> decreases."
+  },
+  {
+    "id": "neet-phy-mod-q30",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q30",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For the logic circuit shown, the truth table is :",
+    "options": [
+      "A B Y 0 0 0 0 1 1 1 0 1 1 1 1",
+      "A B Y 0 0 1 0 1 1 1 0 1 1 1 0",
+      "A B Y 0 0 1 0 1 0 1 0 0 1 1 0",
+      "A B Y 0 0 0 0 1 0 1 0 0 1 1 1 , . P Y"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Evaluate the given logic circuit for all 4 input combinations (00, 01, 10, 11).",
+      "The circuit acts as an AND gate: Y = A . B (output is 1 only when A = 1 and B = 1).",
+      "Matching truth table: 0, 0, 0, 1 (Option D)."
+    ],
+    "hinglishMentorNote": "Har input combination (00, 01, 10, 11) ko circuit mein daal kar check karo; yahan AND gate ka truth table banta hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "AND gate truth table: Output 1 only when both A=1 and B=1.",
+    "promptImage": "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q154_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q34",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q34",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics For transistor action, which of the following statements is correct?",
+    "options": [
+      "Base, emitter and collector regions",
+      "Both emitter junction as well as the",
+      "The base region must be very thin and",
+      "Base, emitter and collector regions"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "For proper transistor action, most carriers from emitter must cross base to reach collector.",
+      "Hence the base region must be very thin and lightly doped.",
+      "Correct answer: Option (C)."
+    ],
+    "hinglishMentorNote": "Agar base mota ya heavily doped hoga toh carriers wahin recombine ho jayenge, isliye base patla aur lightly doped hota hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Transistor action requires: Base very thin & lightly doped."
+  },
+  {
+    "id": "neet-phy-mod-q35",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2020 Phase 2 · Q35",
+    "yearTag": "NEET 2020 Phase 2",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following gate is called universal gate?",
+    "options": [
+      "NOT gate",
+      "OR gate",
+      "AND gate",
+      "NAND gate"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Universal gates can implement any Boolean function (AND, OR, NOT) on their own.",
+      "NAND and NOR gates are the two universal logic gates.",
+      "Correct answer: NAND gate (Option D)."
+    ],
+    "hinglishMentorNote": "NAND aur NOR ko universal gates kehte hain kyunki inse koi bhi doosra gate banaya ja sakta hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Universal gates = NAND and NOR."
+  },
+  {
+    "id": "neet-phy-mod-q40",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2019 · Q40",
+    "yearTag": "NEET 2019",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "-particle consists of :",
+    "options": [
+      "2 electrons, 2 protons and 2 neutrons",
+      "2 electrons and 4 protons only",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "An alpha-particle is a doubly ionized helium nucleus (2He4).",
+      "It consists of 2 protons and 2 neutrons (and 0 electrons).",
+      "Correct answer: 2 protons and 2 neutrons only (Option D)."
+    ],
+    "hinglishMentorNote": "Alpha particle basically He^2+ nucleus hota hai, jisme 2 protons aur 2 neutrons hote hain, electrons nahi. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Alpha particle = 2He4 nucleus = 2p + 2n.",
+    "promptImage": "/neet_pyqs_imgs/paper-2019-NEET_2019_Question_Paper_with_Answer_Key_pdf/q139_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2019-NEET_2019_Question_Paper_with_Answer_Key_pdf/q139_A.png",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019_Question_Paper_with_Answer_Key_pdf/q139_B.png",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019_Question_Paper_with_Answer_Key_pdf/q139_C.png",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019_Question_Paper_with_Answer_Key_pdf/q139_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-mod-q41",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2019 · Q41",
+    "yearTag": "NEET 2019",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A small hole of area of cross-section 2 mm2 present near the bottom of a fully filled open tank of height 2 m. Taking g = 10 m/s2, the rate of flow of water through the open hole would be nearly :",
+    "numericalAnswer": "12.6 × 10⁻⁶ m³/s",
+    "solutionSteps": [
+      "Efflux speed v = √(2gh) = √(2 × 10 × 2) = √40 ≈ 6.32 m/s.",
+      "Volume flow rate Q = A × v = (2 × 10⁻⁶ m²) × 6.32 m/s ≈ 12.6 × 10⁻⁶ m³/s.",
+      "Final Answer: 12.6 × 10⁻⁶ m³/s."
+    ],
+    "hinglishMentorNote": "Torricelli's theorem se speed v = sqrt(2gh) nikaalo aur cross-section area A se multiply karke flow rate Q = Av pao.",
+    "shortcutTrick": "Flow rate Q = A * sqrt(2gh).",
+    "promptImage": "/neet_pyqs_imgs/paper-2019-NEET_2019_Question_Paper_with_Answer_Key_pdf/q144_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q44",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2018 · Q44",
+    "yearTag": "NEET 2018",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a p-n junction diode, change in temperature due to heating",
+    "options": [
+      "affects only reverse resistance",
+      "affects only forward resistance",
+      "does not affect resistance of p-n",
+      "affects the overall V - I"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Heating generates extra electron-hole pairs in a p-n junction semiconductor.",
+      "This changes both forward and reverse currents, altering the overall V-I characteristics.",
+      "Correct answer: Affects the overall V-I characteristics (Option D)."
+    ],
+    "hinglishMentorNote": "Temperature badhne par semiconductor mein naye electron-hole pairs bante hain, jisse poora V-I graph shift hota hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Temperature change -> affects overall V-I characteristics."
+  },
+  {
+    "id": "neet-phy-mod-q47",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2017 · Q47",
+    "yearTag": "NEET 2017",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Which one of the following represents forward bias diode ?",
+    "numericalAnswer": "0 V (p-side) to −2 V (n-side)",
+    "solutionSteps": [
+      "A p-n junction diode is forward biased when p-side potential exceeds n-side potential (V_p > V_n).",
+      "Among the given circuits, 0 V on the p-side and −2 V on the n-side satisfies V_p > V_n.",
+      "Final Answer: 0 V (p-side) to −2 V (n-side)."
+    ],
+    "hinglishMentorNote": "Forward bias check karne ka simple rule: p-side (triangle) ka potential n-side (line) se zyada hona chahiye.",
+    "shortcutTrick": "Forward bias <=> V_p > V_n.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q156_A.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q156_B.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q156_C.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q156_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-mod-q49",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2016 Phase 1 · Q49",
+    "yearTag": "NEET 2016 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider the junction diode as ideal. The value of current flowing through AB is",
+    "options": [
+      "10 1 A",
+      "10 3 A",
+      "0 A",
+      "10 2 A Out of syllabus 24 questions"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Check diode bias: p-side is at higher potential than n-side (+4 V vs -6 V or similar), so diode is forward biased (0 V drop).",
+      "Potential difference across R = 10 V, R = 1 kOhm = 1000 Ohm.",
+      "Current I = V / R = 10 / 1000 = 10^-2 A (Option D)."
+    ],
+    "hinglishMentorNote": "Diode forward bias mein ideal wire ban jaata hai; bas total potential difference ko resistance se divide karke current nikaal lo. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Forward biased ideal diode = short circuit => I = deltaV / R.",
+    "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q156_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q54",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q54",
+    "yearTag": "AIPMT 2015 Cancelled Paper",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which logic gate is represented by the following combination of logic gates ?",
+    "options": [
+      "AND",
+      "NOR",
+      "OR",
+      "NAND"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Apply Boolean algebra to each gate in the combination.",
+      "Double inversion or De Morgan simplification reduces the output to Y = A . B.",
+      "This represents an AND gate (Option A)."
+    ],
+    "hinglishMentorNote": "Har gate ka Boolean expression likho aur De Morgan's law se simplify karo; final output A.B (AND) aayega. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Bubble-ended OR gate = NAND; Inverted NAND = AND.",
+    "promptImage": "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q154_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q55",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q55",
+    "yearTag": "AIPMT 2015 Cancelled Paper",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If in a p-n junction, a square input signal of 10 V is applied, as shown, then the output across RL will be",
+    "numericalAnswer": "0 to +5 V square pulse",
+    "solutionSteps": [
+      "The p-n junction acts as a half-wave rectifier: it conducts only when p-side is positive relative to n-side.",
+      "For the +5 V to -5 V square wave input, the diode conducts during the +5 V half-cycle and blocks during the -5 V half-cycle.",
+      "Thus the output across R_L is a unipolar square pulse alternating between 0 V and +5 V.",
+      "Final Answer: 0 to +5 V square pulse."
+    ],
+    "hinglishMentorNote": "Diode sirf forward bias wale half-cycle ko R_L tak jaane deta hai, reverse bias mein output 0 V rehta hai.",
+    "shortcutTrick": "Half-wave rectifier: Passes only forward-bias half cycle.",
+    "promptImage": "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q155_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q155_A.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q155_B.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q155_C.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q155_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-mod-q58",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q58",
+    "yearTag": "AIPMT 2015 Cancelled Paper",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics If radius of the Al nucleus is taken to be RAl, then the radius of Te nucleus is nearly",
+    "numericalAnswer": "(5/3) R_Al",
+    "solutionSteps": [
+      "Nuclear radius R = R0 * A^(1/3).",
+      "For Al (A = 27) and Te (A = 125): R_Te / R_Al = (125 / 27)^(1/3) = 5 / 3.",
+      "Thus R_Te = (5/3) R_Al.",
+      "Final Answer: (5/3) R_Al."
+    ],
+    "hinglishMentorNote": "Nuclear radius mass number ke cube root (A^1/3) ke proportional hota hai; 125 aur 27 ke cube roots 5 aur 3 hain.",
+    "shortcutTrick": "R2 / R1 = (A2 / A1)^(1/3) = (125/27)^(1/3) = 5/3.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q180_A.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q180_B.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q180_C.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q180_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-mod-q59",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2015 · Q59",
+    "yearTag": "AIPMT 2015",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In the spectrum of hydrogen, the ratio of the longest wavelength in the Lyman series to the longest wavelength in the Balmer series is , . P Y Q P D F",
+    "numericalAnswer": "5/27",
+    "solutionSteps": [
+      "Longest wavelength in Lyman (n=2 -> n=1): 1/lambda_L = R (1 - 1/4) = 3R/4 => lambda_L = 4/(3R).",
+      "Longest wavelength in Balmer (n=3 -> n=2): 1/lambda_B = R (1/4 - 1/9) = 5R/36 => lambda_B = 36/(5R).",
+      "Ratio lambda_L / lambda_B = (4/3) / (36/5) = 5 / 27.",
+      "Final Answer: 5/27."
+    ],
+    "hinglishMentorNote": "Longest wavelength ka matlab hai sabse chota energy jump: Lyman mein 2->1 aur Balmer mein 3->2.",
+    "shortcutTrick": "lambda_L(max) / lambda_B(max) = (4/3) / (36/5) = 5/27."
+  },
+  {
+    "id": "neet-phy-mod-q61",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2015 · Q61",
+    "yearTag": "AIPMT 2015",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics The input signal given to a CE amplifier having a voltage gain of 150 is Vi = 2cos(15t + ). The corresponding output signal will be",
+    "options": [
+      "2cos",
+      "300cos",
+      "300cos",
+      "75cos"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In a CE amplifier, output voltage is amplified by gain A_v = 150 and inverted in phase by pi (180 deg).",
+      "Amplitude = 150 * 2 = 300; phase shifts by +pi (or -cos).",
+      "Correct output signal: 300 cos(15t + phi + pi) (Option B)."
+    ],
+    "hinglishMentorNote": "CE amplifier mein voltage gain se amplitude multiply hota hai aur output aur input ke beech 180° (pi) ka phase difference hota hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "CE amplifier: V_out = -A_v * V_in (180 deg phase shift).",
+    "promptImage": "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q180_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q62",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2014 · Q62",
+    "yearTag": "AIPMT 2014",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The given graph represents V-I characteristic for a semiconductor device. Which of the following statement is correct ?",
+    "options": [
+      "It is V-I characteristic for solar",
+      "It is for a solar cell and popints A",
+      "It is for a photodiode and points A",
+      "It is for a LED and points A and B"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "The V-I curve in the IV quadrant represents a solar cell.",
+      "Points A and B on the axes represent open-circuit voltage (V_oc) and short-circuit current (I_sc) respectively.",
+      "Correct answer: Option (A)."
+    ],
+    "hinglishMentorNote": "4th quadrant ka graph solar cell ka hai; voltage axis par intercept V_oc aur current axis par I_sc hota hai. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Solar cell IV-quadrant: V-intercept = V_oc, I-intercept = I_sc.",
+    "promptImage": "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q161_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q63",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2014 · Q63",
+    "yearTag": "AIPMT 2014",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The barrier potential of a p-n junction depends on (1) type of semiconductor material (2) amount of doping (3) temperature Which one of the following is correct ?",
+    "options": [
+      "(1) and (2) only",
+      "(2) only",
+      "(2) and (3) only",
+      "(1), (2) and (3) Out of syllabus 18"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Barrier potential of a p-n junction depends on the semiconductor material (Si vs Ge), doping concentration, and temperature.",
+      "All three factors (1), (2), and (3) affect the barrier potential.",
+      "Correct answer: (1), (2) and (3) (Option D)."
+    ],
+    "hinglishMentorNote": "Barrier potential material (Si/Ge), doping level aur temperature teeno par depend karta hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "V_barrier depends on: Material + Doping + Temperature."
+  },
+  {
+    "id": "neet-phy-mod-q67",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2013 · Q67",
+    "yearTag": "NEET 2013",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a n-type semiconductor, which of the following statements is true?",
+    "options": [
+      "Holes are minority carriers and",
+      "Holes are majority carriers and",
+      "Electrons are majority carriers and",
+      "Electrons are minority carriers and"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "An n-type semiconductor is formed by doping intrinsic Si/Ge with pentavalent (group 15) atoms.",
+      "Electrons are majority carriers and holes are minority carriers.",
+      "Correct answer: Holes are minority carriers and pentavalent atoms are dopants (Option A)."
+    ],
+    "hinglishMentorNote": "n-type mein pentavalent impurity (P, As, Sb) daali jaati hai; isme electrons majority aur holes minority hote hain. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "n-type: Pentavalent dopant, Electrons = majority, Holes = minority."
+  },
+  {
+    "id": "neet-phy-mod-q70",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official NEET 2013 · Q70",
+    "yearTag": "NEET 2013",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics In a common emitter (CE) amplifier having a voltage gain G, the transistor used has transconductance 0.03 mho and current gain 25. If the above transistor is replaced with another one with transconductance 0.02 mho and current gain 20, the voltage gain will be",
+    "numericalAnswer": "(2/3) G",
+    "solutionSteps": [
+      "Voltage gain G = g_m * R_L (independent of current gain beta when R_L is fixed).",
+      "Therefore G2 / G1 = g_m2 / g_m1 = 0.02 / 0.03 = 2 / 3.",
+      "Hence the new voltage gain is (2/3) G.",
+      "Final Answer: (2/3) G."
+    ],
+    "hinglishMentorNote": "CE amplifier mein voltage gain G = g_m * R_L hota hai, yani direct transconductance g_m ke proportional.",
+    "shortcutTrick": "Voltage gain G = g_m * R_L => G2/G1 = g_m2/g_m1.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q180_A.png",
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q180_B.png",
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q180_C.png",
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q180_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-mod-q71",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q71",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The height at which the weight of a body becomes , its weight on the surface of earth (radius R), is",
+    "numericalAnswer": "3R",
+    "solutionSteps": [
+      "Weight at height h: W' = W * R^2 / (R + h)^2.",
+      "Given W' = W / 16, we get R / (R + h) = 1 / 4 => R + h = 4R => h = 3R.",
+      "Final Answer: 3R."
+    ],
+    "hinglishMentorNote": "Height h par gravity g' = g / (1 + h/R)^2 hoti hai; bas fraction ko equate karke h nikaal lo.",
+    "shortcutTrick": "g'/g = [R/(R+h)]^2 => h = R*(sqrt(g/g') - 1).",
+    "promptImage": "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q139_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q72",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q72",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two ideal diodes are connected to a battery as shown in the circuit. The current supplied by the battery is",
+    "options": [
+      "0.75 A",
+      "zero",
+      "0.25 A",
+      "0.5 A"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Check which diode is forward biased (conducts) and which is reverse biased (open circuit).",
+      "Only the forward-biased branch carries current; find total resistance R_eq of that path.",
+      "Current I = V / R_eq = 0.5 A (Option D)."
+    ],
+    "hinglishMentorNote": "Circuit mein ek diode reverse bias mein open ho jaata hai, sirf forward bias wale diode ki branch mein current I = V/R nikaalo. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Remove reverse-biased diode branch, then I = V / R_eq.",
+    "promptImage": "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q169_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q73",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q73",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "C and Si both have same lattice structure; having 4 bonding electrons in each. However, C is insulator where as Si is intrinsic semiconductor. This is because",
+    "options": [
+      "In case of C the valence band is not",
+      "In case of C the conduction band is",
+      "The four bonding electrons in the case",
+      "The four bonding electrons in the case"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In Carbon (diamond), the four valence electrons lie in the 2nd shell (n=2), tightly bound with a large band gap (~5.5 eV).",
+      "In Silicon, they lie in the 3rd shell (n=3), with a smaller band gap (~1.1 eV), allowing thermal excitation.",
+      "Correct answer: Option (C)."
+    ],
+    "hinglishMentorNote": "Carbon mein valence electrons 2nd orbit mein hote hain (strong bond, bada energy gap), jabki Si mein 3rd orbit mein. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "C (2nd orbit, E_g ~ 5.5 eV) = Insulator; Si (3rd orbit, E_g ~ 1.1 eV) = Semiconductor."
+  },
+  {
+    "id": "neet-phy-mod-q75",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q75",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics Transfer characteristics [output voltage (V0) vs input voltage (Vi)] for a base biased transistor in CE configuration is as shown in the figure. For using transistor as a switch, it is used",
+    "options": [
+      "in region III",
+      "both in region (I) and (III)",
+      "in region II",
+      "in region I"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For a transistor to act as a switch (ON/OFF), it must operate in cut-off (Region I) and saturation (Region III).",
+      "Region II (active region) is used for amplification.",
+      "Correct answer: Both in region (I) and (III) (Option B)."
+    ],
+    "hinglishMentorNote": "Switch ke liye transistor ya toh poori tarah OFF (cut-off, Region I) ya poori tarah ON (saturation, Region III) mein rehta hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Switch = Cut-off (I) & Saturation (III); Amplifier = Active (II).",
+    "promptImage": "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q200_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q76",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q76",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In forward biasing of the p-n junction",
+    "options": [
+      "the positive terminal of the battery",
+      "the positive terminal of the battery",
+      "the positive terminal of the battery",
+      "the positive terminal of the battery"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In forward biasing of a p-n junction, the positive terminal of the battery is connected to the p-side.",
+      "The negative terminal is connected to the n-side, reducing the barrier potential.",
+      "Correct answer: Option (D)."
+    ],
+    "hinglishMentorNote": "Forward bias matlab Positive terminal ko P-side se aur Negative terminal ko N-side se jodna. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Forward bias: +ve to p-side, -ve to n-side."
+  },
+  {
+    "id": "neet-phy-mod-q77",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q77",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Symbolic representation of four logic gates are shown as Pick out which ones are for AND, NAND and NOT gates, respectively",
+    "options": [
+      "(ii), (iii) and (iv)",
+      "(iii), (ii) and (i)",
+      "(iii), (ii) and (iv)",
+      "(iii), (iv) and (ii)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Identify standard ANSI/IEEE logic gate symbols: D-shape = AND, D-shape with bubble = NAND, triangle with bubble = NOT.",
+      "Matching the symbols in the figure gives (iii), (iv) and (ii) for AND, NAND, and NOT.",
+      "Correct answer: Option (D)."
+    ],
+    "hinglishMentorNote": "Symbols yaad rakho: D = AND, D + bubble = NAND, Triangle + bubble = NOT. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "AND = D, NAND = D+o, NOT = |>o.",
+    "promptImage": "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q164_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q78",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q78",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a small amount of antimony is added to germanium crystal",
+    "options": [
+      "it becomes a p-type semiconductor",
+      "the antimony becomes an acceptor atom",
+      "there will be more free electrons than",
+      "its resistance is increased Out of"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Antimony (Sb) is a pentavalent (group 15) impurity; adding it to Ge creates an n-type semiconductor.",
+      "Each Sb atom donates a free electron, so there are more free electrons than holes.",
+      "Correct answer: There will be more free electrons than holes (Option C)."
+    ],
+    "hinglishMentorNote": "Antimony (Sb) pentavalent hai, isse Ge mein daalne par n-type banta hai jisme free electrons holes se zyada hote hain. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Ge + Sb (group 15) -> n-type -> n_e > n_h."
+  },
+  {
+    "id": "neet-phy-mod-q83",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q83",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics A transistor is operated in common emitter configuration at VC = 2 V such that a change in the base current from 100 A to 300 A produces a change in the collector current from 10 mA to 20 mA. The current gain is",
+    "options": [
+      "50",
+      "75",
+      "100",
+      "25"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Current gain beta = delta(I_C) / delta(I_B).",
+      "delta(I_C) = 20 mA - 10 mA = 10 mA = 10^-2 A; delta(I_B) = 300 uA - 100 uA = 200 uA = 2 x 10^-4 A.",
+      "beta = 10^-2 / (2 x 10^-4) = 50 (Option A)."
+    ],
+    "hinglishMentorNote": "CE configuration mein current gain beta = delta I_C / delta I_B hota hai; units ko Ampere mein convert karke divide karo. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "beta = delta(I_C) / delta(I_B) = 10 mA / 200 uA = 50."
+  },
+  {
+    "id": "neet-phy-mod-q84",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q84",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which one of the following statement is false ?",
+    "options": [
+      "Pure Si doped with trivalent",
+      "Majority carries in a n-type",
+      "Minority carries in a p-type",
+      "The resistance of intrinisic"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In an n-type semiconductor, majority carriers are electrons, NOT holes.",
+      "Therefore, the statement claiming holes are majority carriers in n-type is false.",
+      "Correct answer: Option (B)."
+    ],
+    "hinglishMentorNote": "n-type mein majority carriers electrons hote hain, holes nahi — isliye Option B false hai.",
+    "shortcutTrick": "n-type majority = electrons; p-type majority = holes."
+  },
+  {
+    "id": "neet-phy-mod-q85",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q85",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The device that can act as a complete electronic circuit is",
+    "options": [
+      "junction diode",
+      "integrated circuit",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "An integrated circuit (IC) integrates transistors, diodes, resistors, and capacitors on a single semiconductor chip.",
+      "It acts as a complete electronic circuit.",
+      "Correct answer: Integrated circuit (Option B)."
+    ],
+    "hinglishMentorNote": "Integrated Circuit (IC) ek choti chip par poora electronic circuit hota hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Complete electronic circuit on a chip = Integrated circuit (IC).",
+    "promptImage": "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q181_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q87",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2009 · Q87",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The ionization energy of the electron in the hydrogen atom in its ground state is 13.6 eV. The atoms are excited to higher energy levels to emit radiations of 6 wavelengths. Maximum wavelength of emitted radiation corresponds to the transition between",
+    "options": [
+      "n = 3 to n = 1 states",
+      "n = 2 to n = 1 states",
+      "n = 4 to n = 3 states",
+      "n = 3 to n = 2 states"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Number of spectral lines = n(n - 1)/2 = 6 => n = 4.",
+      "Maximum wavelength corresponds to minimum energy difference between adjacent upper levels: n = 4 to n = 3.",
+      "Correct answer: n = 4 to n = 3 states (Option C)."
+    ],
+    "hinglishMentorNote": "6 spectral lines matlab electron n=4 tak gaya hai; max wavelength ke liye sabse chota energy gap (4 se 3) dekho. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "n(n-1)/2 = 6 => n=4; max lambda = smallest deltaE (4 -> 3)."
+  },
+  {
+    "id": "neet-phy-mod-q88",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2009 · Q88",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A p-n photodiode is fabricated from a semiconductor with a band gap of 2.5 eV. It can detect a signal of wavelength",
+    "options": [
+      "4000 nm",
+      "6000 nm",
+      "4000",
+      "6000"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "A photodiode detects photons only if E_photon >= E_g (2.5 eV), i.e., lambda <= hc / E_g.",
+      "lambda_max = 12400 eV-A / 2.5 eV = 4960 A = 496 nm.",
+      "Only 4000 A (400 nm) <= 4960 A can be detected (Option C)."
+    ],
+    "hinglishMentorNote": "Photodiode tabhi detect karega jab wavelength cutoff wavelength 12400/E_g (= 4960 A) se kam ho; sirf 4000 A isse chota hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "lambda_max (in A) = 12400 / E_g(eV) = 4960 A => 4000 A works."
+  },
+  {
+    "id": "neet-phy-mod-q89",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2009 · Q89",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The symbolic representation of four logic gates are given below The logic symbols for OR, NOT and NAND gates are respectively",
+    "options": [
+      "(iv), (i), (iii)",
+      "(iv), (ii), (i)",
+      "(i), (iii), (iv)",
+      "(iii), (iv), (ii) Out of syllabus 27"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Match standard logic gate symbols: curved input D = OR, triangle+bubble = NOT, D+bubble = NAND.",
+      "Reading the indices for OR, NOT, and NAND from the given diagram gives (iv), (ii), (i).",
+      "Correct answer: Option (B)."
+    ],
+    "hinglishMentorNote": "OR gate ka input side curved hota hai, NOT mein triangle+bubble aur NAND mein D+bubble hota hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "OR = curved D, NOT = |>o, NAND = D+o.",
+    "promptImage": "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q173_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q90",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2009 · Q90",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics A transistor is operated in common-emitter configuration at VC = 2V such that a change in the base current from 100 A to 200 A produces a change in the collector current from 5 mA to 10 mA. The current gain is",
+    "options": [
+      "100",
+      "150",
+      "50",
+      "75"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Current gain beta = delta(I_C) / delta(I_B).",
+      "delta(I_C) = 10 mA - 5 mA = 5 mA; delta(I_B) = 200 uA - 100 uA = 100 uA = 0.1 mA.",
+      "beta = 5 mA / 0.1 mA = 50 (Option C)."
+    ],
+    "hinglishMentorNote": "beta = delta I_C / delta I_B formula lagao: 5 mA ko 100 uA (0.1 mA) se divide karne par 50 aata hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "beta = 5 mA / 100 uA = 50."
+  },
+  {
+    "id": "neet-phy-mod-q91",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2008 · Q91",
+    "yearTag": "AIPMT 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "On a new scale of temperature (which is linear) and called the W scale, the freezing and boiling points of water are 39oW and 239oW respectively. What will be the temperature on the new scale, corresponding to a temperature of 39oC on the Celsius scale ?",
+    "options": [
+      "200oW",
+      "139oW",
+      "78oW",
+      "117oW"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For linear scales: (W - LFP)/(UFP - LFP) = (C - 0)/(100 - 0).",
+      "(W - 39)/(239 - 39) = 39 / 100 => (W - 39)/200 = 39/100.",
+      "W - 39 = 78 => W = 117 oW (Option D)."
+    ],
+    "hinglishMentorNote": "Kisi bhi linear temperature scale ke liye (Reading - LFP)/(UFP - LFP) constant rehta hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "(W - 39)/200 = C/100 => W = 2C + 39 = 117.",
+    "promptImage": "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q139_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q92",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2008 · Q92",
+    "yearTag": "AIPMT 2008",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A p-n photodiode is made of a material with a band gap of 2.0 eV. The minimum frequency of the radiation that can be absorbed by the material is nearly",
+    "numericalAnswer": "5 x 10^14 Hz",
+    "solutionSteps": [
+      "Minimum frequency nu_min = E_g / h.",
+      "E_g = 2.0 eV = 2.0 x 1.6 x 10^-19 J = 3.2 x 10^-19 J.",
+      "nu_min = (3.2 x 10^-19) / (6.63 x 10^-34) ≈ 5 x 10^14 Hz.",
+      "Final Answer: 5 x 10^14 Hz."
+    ],
+    "hinglishMentorNote": "Minimum frequency ke liye band gap energy ko Joule mein badal kar Planck's constant h se divide karo.",
+    "shortcutTrick": "nu_min = E_g / h = (2 * 1.6e-19) / 6.63e-34 ≈ 5e14 Hz."
+  },
+  {
+    "id": "neet-phy-mod-q96",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2007 · Q96",
+    "yearTag": "AIPMT 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A small coin is resting on the bottom of a beaker filled with liquid . A ray of light from the coin travels upto the surface of the liquid and moves along its surface. How fast is the light travelling in the liquid ?",
+    "options": [
+      "2.4 108 m/s",
+      "3.0 108 m/s",
+      "1.2 108 m/s",
+      "1.8 108 m/s"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Ray grazing along the surface means angle of incidence equals critical angle C.",
+      "From figure/geometry, sin C = 3/5 (or mu = 5/3), so refractive index mu = 1/sin C = 5/3.",
+      "Speed v = c / mu = (3 x 10^8) / (5/3) = 1.8 x 10^8 m/s (Option D)."
+    ],
+    "hinglishMentorNote": "Surface ke along jaane ka matlab hai critical angle C; sin C se refractive index mu = 1/sin C aur phir v = c/mu nikaalo. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "v = c * sin(C) = 3e8 * 0.6 = 1.8e8 m/s.",
+    "promptImage": "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q159_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q97",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2007 · Q97",
+    "yearTag": "AIPMT 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the energy band diagram of a material shown below, the open circles and filled circles denote holes and electrons respectively. The material is",
+    "options": [
+      "an insulator",
+      "a metal",
+      "an n-type semiconductor",
+      "a p-type semiconductor."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Count open circles (holes) and filled circles (electrons) in the band diagram.",
+      "Here, the number of holes in the valence band is much greater than electrons in the conduction band.",
+      "Hence it is a p-type semiconductor (Option D)."
+    ],
+    "hinglishMentorNote": "Band diagram mein open circles (holes) filled circles (electrons) se zyada hain, isliye yeh p-type semiconductor hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "More holes than electrons => p-type semiconductor.",
+    "promptImage": "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q168_prompt.png"
+  },
+  {
+    "id": "neet-phy-mod-q100",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-mod",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official AIPMT 2007 · Q100",
+    "yearTag": "AIPMT 2007",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics An engine has an efficiency of 1/6. When the temperature of sink is reduced by 62oC, its efficiency is doubled. Temperatures of the source is , . P Y Q P D F",
+    "numericalAnswer": "99 degC",
+    "solutionSteps": [
+      "Efficiency eta = 1 - T2/T1 = 1/6 => T2/T1 = 5/6.",
+      "After reducing sink temp by 62 K: 1 - (T2 - 62)/T1 = 2/6 = 1/3 => (T2 - 62)/T1 = 2/3.",
+      "Subtracting: 62 / T1 = 5/6 - 2/3 = 1/6 => T1 = 372 K = 99 oC.",
+      "Final Answer: 99 degC."
+    ],
+    "hinglishMentorNote": "Dono cases mein T2/T1 aur (T2-62)/T1 likho aur subtract karo; T1 sidhe 372 K (99°C) aa jayega.",
+    "shortcutTrick": "delta(eta) = delta(T2) / T1 => 1/6 = 62 / T1 => T1 = 372 K = 99 oC."
+  }
+]

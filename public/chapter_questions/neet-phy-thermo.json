@@ -1,0 +1,850 @@
+[
+  {
+    "id": "neet-phy-thermo-q1",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official RE-NEET 2026 · Q1",
+    "yearTag": "RE-NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The mean free path of molecules in an ideal gas is half that of another ideal gas . The diameter of the spherical molecules of gas is twice the diameter of the molecules of . If number densities of the gases and are and , respectively, the correct option is:",
+    "numericalAnswer": "n_A = (1/2)n_B",
+    "solutionSteps": [
+      "Mean free path: λ = 1 / (√2 π d² n).",
+      "Given λ_A = λ_B / 2 and d_A = 2 d_B, so λ_A / λ_B = (d_B / d_A)² (n_B / n_A) = 1/2.",
+      "(1/4)(n_B / n_A) = 1/2 ⇒ n_B = 2 n_A, or n_A = (1/2)n_B.",
+      "Final Answer: n_A = (1/2)n_B."
+    ],
+    "hinglishMentorNote": "Mean free path molecular diameter ke square aur number density dono ke inversely proportional hota hai.",
+    "shortcutTrick": "λ ∝ 1 / (d² n) => n₁/n₂ = (λ₂/λ₁)(d₂/d₁)².",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q167_A.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q167_B.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q167_C.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q167_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q2",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official RE-NEET 2026 · Q2",
+    "yearTag": "RE-NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a solar system, the time-period of revolution of a planet tracing a circular orbit of radius is proportional to:",
+    "numericalAnswer": "R^(3/2)",
+    "solutionSteps": [
+      "By Kepler's third law of planetary motion, T² ∝ R³.",
+      "Taking square root on both sides gives T ∝ R^(3/2).",
+      "Final Answer: R^(3/2)."
+    ],
+    "hinglishMentorNote": "Planet ke circular orbit ka time period radius ki power 3/2 ke directly proportional hota hai.",
+    "shortcutTrick": "Kepler's 3rd Law: T² ∝ r³ => T ∝ r^(3/2).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q172_A.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q172_B.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q172_C.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q172_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q3",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2025 · Q3",
+    "yearTag": "NEET 2025",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The output ( ) of the given logic implementation is similar to the output of an/a ________ gate.",
+    "options": [
+      "OR",
+      "NOR",
+      "AND",
+      "NAND"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Write the Boolean expression from the given logic gate combination.",
+      "Apply De Morgan's theorem to simplify the output expression Y.",
+      "The simplified expression reduces to Y = (A + B)', which is a NOR gate."
+    ],
+    "hinglishMentorNote": "Logic gate circuit ko step-by-step Boolean algebra se simplify karo, De Morgan's law lagate hi NOR gate dikh jayega. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Check truth table for (0,0) and (1,1) inputs to identify the gate in seconds.",
+    "promptImage": "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q160_prompt.png"
+  },
+  {
+    "id": "neet-phy-thermo-q4",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q4",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In the circuit shown below, the inductance is connected to an ac source. The current flowing in the circuit is . The voltage drop across is",
+    "numericalAnswer": "ωLI₀ cos ωt",
+    "solutionSteps": [
+      "For an inductor carrying current I = I₀ sin ωt, voltage drop V_L = L (dI/dt).",
+      "Differentiating gives V_L = L (I₀ ω cos ωt) = ωLI₀ cos ωt.",
+      "Final Answer: ωLI₀ cos ωt."
+    ],
+    "hinglishMentorNote": "Pure inductor mein voltage current se 90° (π/2) aage chalta hai, aur inductive reactance X_L = ωL hota hai.",
+    "shortcutTrick": "ELI the ICE man: In inductor (L), EMF (E) leads Current (I) by 90°.",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q160_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q160_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q160_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q160_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q160_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q5",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q5",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Water is used as a coolant in a nuclear reactor because of its",
+    "options": [
+      "high thermal expansion coefficient",
+      "high specific heat capacity",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "A good coolant must absorb a large amount of heat with minimal temperature rise.",
+      "Heat absorbed Q = m c ΔT, so larger specific heat capacity c means better cooling.",
+      "Water has a very high specific heat capacity, making option B correct."
+    ],
+    "hinglishMentorNote": "Paani ki specific heat capacity bahut zyada hoti hai, isliye woh bina zyada garam hue badi matra mein heat absorb kar leta hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "High specific heat capacity => best coolant (absorbs max heat per °C rise)."
+  },
+  {
+    "id": "neet-phy-thermo-q6",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q6",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "According to the law of equipartition of energy, the number of vibrational modes of a polyatomic gas of constant is ( and are the specific heat capacities of the gas at constant pressure and constant volume, respectively):",
+    "numericalAnswer": "(4 - 3γ) / (γ - 1)",
+    "solutionSteps": [
+      "For a polyatomic gas with v vibrational modes, degrees of freedom f = 6 + 2v (3 translational + 3 rotational + 2v vibrational).",
+      "Using γ = 1 + 2/f ⇒ f = 2 / (γ - 1), so 6 + 2v = 2 / (γ - 1).",
+      "Solving for v: v = 1/(γ - 1) - 3 = (4 - 3γ) / (γ - 1).",
+      "Final Answer: (4 - 3γ) / (γ - 1)."
+    ],
+    "hinglishMentorNote": "Equipartition theorem se har vibrational mode 2 degrees of freedom (KE + PE) deta hai, bas f = 6 + 2v aur γ = 1 + 2/f use karo.",
+    "shortcutTrick": "γ = 1 + 2/f, where f = 3(trans) + 3(rot) + 2v(vib).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q197_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q197_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q197_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q197_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q11",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2023 · Q11",
+    "yearTag": "NEET 2023",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics A Carnot engine has an efficiency of when its source is at a temperature . The temperature of the sink is :-",
+    "numericalAnswer": "27°C",
+    "solutionSteps": [
+      "Carnot efficiency η = 1 - (T_sink / T_source), with temperatures in Kelvin.",
+      "Given η = 50% = 0.5 and T_source = 327 + 273 = 600 K.",
+      "T_sink = T_source (1 - η) = 600 × 0.5 = 300 K = 300 - 273 = 27°C.",
+      "Final Answer: 27°C."
+    ],
+    "hinglishMentorNote": "Carnot efficiency ke formula mein temperature hamesha Kelvin mein rakhna hota hai, °C mein rakhne ki galti mat karna!",
+    "shortcutTrick": "T_sink = T_source × (1 - η) [Always use Kelvin].",
+    "promptImage": "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q198_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q198_A.png",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q198_B.png",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q198_C.png",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q198_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q15",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q15",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two cylinders A and B of equal capacity are connected to each other via a stop cock. A contains an ideal gas at standard temperature and pressure. B is completely evacuated. The entire systems is thermally insulated. The stop cock is suddenly opened. The Process is :",
+    "options": [
+      "adiabatic",
+      "isochoric",
+      "isobaric",
+      "isothermal"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "The entire system is thermally insulated, so no heat enters or leaves (ΔQ = 0).",
+      "A process with zero heat exchange (ΔQ = 0) is defined as an adiabatic process.",
+      "Thus, option A (adiabatic) is correct."
+    ],
+    "hinglishMentorNote": "Jab system thermally insulated ho aur heat exchange zero ho (ΔQ = 0), toh process hamesha adiabatic hota hai. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Thermally insulated => ΔQ = 0 => Adiabatic process."
+  },
+  {
+    "id": "neet-phy-thermo-q18",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2020 Phase 2 · Q18",
+    "yearTag": "NEET 2020 Phase 2",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics The efficiency of a Carnot engine depends upon",
+    "options": [
+      "the temperature of the source only",
+      "the temperature of the sink only",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Carnot engine efficiency is η = 1 - (T_sink / T_source).",
+      "It depends on both the source temperature and the sink temperature.",
+      "Hence, option C is correct."
+    ],
+    "hinglishMentorNote": "Carnot engine ki efficiency η = 1 - T₂/T₁ hoti hai, toh yeh source aur sink dono ke temperature par depend karti hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "η = 1 - T_sink / T_source => depends on both T_source and T_sink."
+  },
+  {
+    "id": "neet-phy-thermo-q23",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2018 · Q23",
+    "yearTag": "NEET 2018",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics The efficiency of an ideal heat engine working between the freezing point and boiling point of water, is",
+    "numericalAnswer": "26.8%",
+    "solutionSteps": [
+      "Freezing point of water T₂ = 0°C = 273 K; boiling point T₁ = 100°C = 373 K.",
+      "Efficiency η = (1 - T₂ / T₁) × 100% = (1 - 273/373) × 100% = (100 / 373) × 100% ≈ 26.8%.",
+      "Final Answer: 26.8%."
+    ],
+    "hinglishMentorNote": "Ice point 273 K aur steam point 373 K ke beech Carnot engine ki efficiency 100/373 = 26.8% hoti hai.",
+    "shortcutTrick": "η = (T_1 - T_2)/T_1 = 100/373 ≈ 26.8%.",
+    "promptImage": "/neet_pyqs_imgs/paper-2018-NEET_2018_Question_Paper_with_Answer_Key_pdf/q177_prompt.png"
+  },
+  {
+    "id": "neet-phy-thermo-q25",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2017 · Q25",
+    "yearTag": "NEET 2017",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics A carnot engine having an efficiency of as heat engine, is used as a refrigerator. If the work done on the system is 10 J, the amount of energy absorbed from the reservoir at lower temperature is",
+    "numericalAnswer": "90 J",
+    "solutionSteps": [
+      "Coefficient of performance of refrigerator: β = Q₂ / W = (1 - η) / η.",
+      "Given η = 1/10 = 0.1 and W = 10 J, β = (1 - 0.1) / 0.1 = 9.",
+      "Energy absorbed from cold reservoir Q₂ = β × W = 9 × 10 = 90 J.",
+      "Final Answer: 90 J."
+    ],
+    "hinglishMentorNote": "Refrigerator ka COP β = (1 - η)/η hota hai, isko work done W se multiply karte hi Q_2 mil jayega.",
+    "shortcutTrick": "Q_2 = W × (1 - η) / η."
+  },
+  {
+    "id": "neet-phy-thermo-q26",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official NEET 2016 Phase 1 · Q26",
+    "yearTag": "NEET 2016 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "To get output 1 for the following circuit, the correct choice for the input is",
+    "options": [
+      "A = 1, B = 1, C = 0",
+      "A = 1, B = 0, C = 1",
+      "A = 0, B = 1, C = 0",
+      "A = 1, B = 0, C = 0"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Analyze the logic gates in the given circuit (AND/OR/NOT).",
+      "Test the input combination A = 1, B = 0, C = 1 through each gate.",
+      "This combination produces output Y = 1 (option B)."
+    ],
+    "hinglishMentorNote": "Aise circuit questions mein options ki values direct gates mein daal kar check karna sabse fast hota hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Substitute option values directly into the final gate to check Y = 1.",
+    "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q155_prompt.png"
+  },
+  {
+    "id": "neet-phy-thermo-q32",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q32",
+    "yearTag": "AIPMT 2015 Cancelled Paper",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics A Carnot engine, having an efficiency of as heat engine, is used as a refrigerator. If the work done on the system is 10 J, the amount of energy absorbed from the reservoir at lower temperature is",
+    "options": [
+      "90 J",
+      "1 J",
+      "100 J",
+      "99 J"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "For a Carnot refrigerator, COP β = Q_2 / W = (1 - η) / η.",
+      "With η = 1/10, β = (1 - 0.1) / 0.1 = 9.",
+      "Q_2 = β × W = 9 × 10 J = 90 J (option A)."
+    ],
+    "hinglishMentorNote": "Agar Carnot engine ki efficiency 10% (1/10) ho aur W = 10 J ho, toh β = 9 aata hai aur Q_2 = 90 J. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Q_2 = W × (1 - η) / η."
+  },
+  {
+    "id": "neet-phy-thermo-q33",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2015 · Q33",
+    "yearTag": "AIPMT 2015",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The energy of the em waves is of the order of 15 keV. To which part of the spectrum does it belong ?",
+    "options": [
+      "Ultraviolet rays",
+      "-rays",
+      "X-rays",
+      "Infra-red rays"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Wavelength λ = hc / E ≈ (12400 eV·Å) / (15000 eV) ≈ 0.83 Å.",
+      "Wavelengths around 0.1 Å to 10 Å belong to the X-ray region.",
+      "Hence, option C (X-rays) is correct."
+    ],
+    "hinglishMentorNote": "15 keV energy matlab wavelength ~0.8 Å hoti hai, jo seedha X-rays region mein aati hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "λ (in Å) = 12400 / E (in eV); ~1 Å => X-rays."
+  },
+  {
+    "id": "neet-phy-thermo-q36",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2014 · Q36",
+    "yearTag": "AIPMT 2014",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A monatomic gas at a pressure P, having a volume V expands isothermally to a volume 2V and then adiabatically to a volume 16V. The final pressure of the gas is (Take = 5/3) , . P Y Q P D F",
+    "numericalAnswer": "P/64",
+    "solutionSteps": [
+      "Isothermal expansion (V → 2V): P₁ = P × (V / 2V) = P/2.",
+      "Adiabatic expansion (2V → 16V) with γ = 5/3: P₂ = P₁ (2V / 16V)^(5/3) = (P/2)(1/8)^(5/3) = (P/2)(1/32) = P/64.",
+      "Final Answer: P/64."
+    ],
+    "hinglishMentorNote": "Pehle isothermal mein pressure aadha (P/2) hua, phir adiabatic mein volume 8 guna badha toh pressure (1/8)^(5/3) = 1/32 guna ho gaya.",
+    "shortcutTrick": "P_final = (P/2) × (1/8)^(5/3) = P/64."
+  },
+  {
+    "id": "neet-phy-thermo-q37",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2014 · Q37",
+    "yearTag": "AIPMT 2014",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The mean free path of molecules of a gas, (radius r) is inversely proportional to",
+    "options": [
+      "r3",
+      "r2",
+      "r",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Mean free path λ = 1 / (√2 π d² n), where d = 2r is molecular diameter.",
+      "Substituting d = 2r gives λ = 1 / (4√2 π r² n).",
+      "Thus, λ is inversely proportional to r² (option B)."
+    ],
+    "hinglishMentorNote": "Mean free path collision cross-section area (πd²) ke inversely proportional hota hai, isliye λ ∝ 1/r². Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "λ ∝ 1 / r².",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q138_A.png",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q138_B.png",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q138_C.png",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q138_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q38",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2014 · Q38",
+    "yearTag": "AIPMT 2014",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Hydrogen atom in ground state is excited by a monochromatic radiation of = 975 . Number of spectral lines in the resulting spectrum emitted will be , . P Y Q P D F",
+    "numericalAnswer": "6",
+    "solutionSteps": [
+      "Photon energy E = 12400 / 975 ≈ 12.75 eV, exciting the H atom from n = 1 (-13.6 eV) to E_n = -0.85 eV (n = 4).",
+      "Number of spectral lines emitted = n(n - 1) / 2 = 4(4 - 1) / 2 = 6.",
+      "Final Answer: 6."
+    ],
+    "hinglishMentorNote": "975 Å wavelength electron ko n=1 se n=4 par le jaati hai, aur n=4 se neeche aane par n(n-1)/2 = 6 lines milti hain.",
+    "shortcutTrick": "Spectral lines = n(n - 1)/2; for n = 4 => 6."
+  },
+  {
+    "id": "neet-phy-thermo-q42",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q42",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the radius of a star is R and it acts as a black body, what would be the temperature of the star, in which the rate of energy production is Q?",
+    "numericalAnswer": "[Q / (4πR²σ)]^(1/4)",
+    "solutionSteps": [
+      "By Stefan-Boltzmann law, rate of energy radiated Q = σ A T⁴.",
+      "For a spherical star of radius R, surface area A = 4πR², so Q = σ (4πR²) T⁴.",
+      "Solving for T gives T = [Q / (4πR²σ)]^(1/4).",
+      "Final Answer: [Q / (4πR²σ)]^(1/4)."
+    ],
+    "hinglishMentorNote": "Thermal equilibrium mein energy production rate Q = radiated power σ(4πR²)T⁴ ke barabar hoga.",
+    "shortcutTrick": "Q = σ (4πR²) T⁴ => T = [Q / (4πR²σ)]^(1/4).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q142_A.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q142_B.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q142_C.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q142_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q43",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q43",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "One mole of an ideal gas goes from an initial state A to final state B via two processes : It first undergoes isothermal expansion from volume V to 3V and then its volume is reduced from 3V to V at constant pressure. The correct P-V diagram representing the two process is",
+    "numericalAnswer": "Hyperbola V→3V, flat 3V→V",
+    "solutionSteps": [
+      "First process (isothermal expansion V → 3V): downward-sloping hyperbola on P-V diagram with P decreasing from P to P/3.",
+      "Second process (isobaric compression 3V → V): horizontal line moving left at constant pressure P/3.",
+      "Final Answer: Hyperbola V→3V, flat 3V→V."
+    ],
+    "hinglishMentorNote": "Isothermal expansion mein curve neeche ki taraf hyperbola banega (V se 3V), aur constant pressure compression mein seedhi horizontal line wapas V tak aayegi.",
+    "shortcutTrick": "Isothermal = hyperbola; Isobaric = horizontal line.",
+    "promptImage": "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q144_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q144_A.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q144_B.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q144_C.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q144_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q46",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q46",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "During an isothermal expansion, a confined ideal gas does 150 J of work against its surroundings. This implies that",
+    "options": [
+      "150 J of heat has been removed from",
+      "300 J of heat has been added to the",
+      "no heat is transferred because the",
+      "150 J of heat has been added to the"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For an isothermal process of an ideal gas, ΔT = 0, so ΔU = 0.",
+      "By First Law of Thermodynamics: ΔQ = ΔU + ΔW = 0 + 150 J = +150 J.",
+      "Positive ΔQ means 150 J of heat has been added to the gas (option D)."
+    ],
+    "hinglishMentorNote": "Isothermal process mein internal energy change ΔU = 0 hota hai, toh jitna work gas karegi utni hi heat system ko deni padegi. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Isothermal: ΔU = 0 => ΔQ = ΔW = +150 J (heat added)."
+  },
+  {
+    "id": "neet-phy-thermo-q47",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q47",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "When 1 kg of ice at 0oC melts to water at 0oC, the resulting change in its entropy, taking latent heat of ice to be 80 cal/g, is",
+    "numericalAnswer": "293 cal/K",
+    "solutionSteps": [
+      "Heat absorbed during melting: Q = mL = 1000 g × 80 cal/g = 80,000 cal.",
+      "Temperature T = 0°C = 273 K (constant during phase change).",
+      "Entropy change ΔS = Q / T = 80,000 / 273 ≈ 293 cal/K.",
+      "Final Answer: 293 cal/K."
+    ],
+    "hinglishMentorNote": "Phase change constant temperature (273 K) par hota hai, isliye seedha ΔS = mL / T lagao.",
+    "shortcutTrick": "ΔS = mL / T = 80000 / 273 ≈ 293 cal/K."
+  },
+  {
+    "id": "neet-phy-thermo-q50",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q50",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The existance of two different coloured complexes with the composition of [Co(NH3)4Cl2]+ is due to",
+    "options": [
+      "linkage isomerism",
+      "geometrical isomerism",
+      "coordination isomerism",
+      "ionization isomerism. Physics 46"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "[Co(NH3)4Cl2]⁺ is an octahedral complex of type [MA4B2].",
+      "It exists in two geometrical isomers: cis (violet) and trans (green).",
+      "Hence, option B (geometrical isomerism) is correct."
+    ],
+    "hinglishMentorNote": "[MA4B2] type ke octahedral complex cis aur trans do geometrical isomers dikhate hain jinke colours alag hote hain. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "[MA4B2] => cis-trans geometrical isomerism."
+  },
+  {
+    "id": "neet-phy-thermo-q51",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q51",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A cylindrical metallic rod in thermal contact with two reservoirs of heat at its two ends conducts an amount of heat Q in time t. The metallic rod is melted and the material is formed into a rod of half the radius of the original rod. What is the amount of heat conducted by the new rod, when placed in thermal contact with the two reservoirs in time t?",
+    "numericalAnswer": "Q/16",
+    "solutionSteps": [
+      "Volume V = πr²L remains constant. Halving radius (r' = r/2) gives A' = A/4 and L' = 4L.",
+      "Heat conducted Q = kAΔTt / L ∝ A / L.",
+      "Ratio Q'/Q = (A'/A) × (L/L') = (1/4) × (1/4) = 1/16 ⇒ Q' = Q/16.",
+      "Final Answer: Q/16."
+    ],
+    "hinglishMentorNote": "Volume constant rakh kar radius aadha karne se area 1/4 aur length 4 guna ho jaati hai, toh heat flow 1/16 guna ho jayega.",
+    "shortcutTrick": "Constant volume: Q ∝ A/L ∝ r⁴ => halving r gives Q/16.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q151_A.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q151_B.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q151_C.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q151_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q52",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q52",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The total radiant energy per unit area, normal to the direction of incidence, received at a distance R from the centre of a star of radius r, whose outer surface radiates as a black body at a temperature TK is given by",
+    "numericalAnswer": "σr²T⁴ / R²",
+    "solutionSteps": [
+      "Total power radiated by star of radius r: P = σ (4πr²) T⁴.",
+      "At distance R, this power spreads over a sphere of area 4πR².",
+      "Intensity I = P / (4πR²) = σr²T⁴ / R².",
+      "Final Answer: σr²T⁴ / R²."
+    ],
+    "hinglishMentorNote": "Star ki total power 4πr²σT⁴ ko R distance par 4πR² area se divide karne par intensity milti hai.",
+    "shortcutTrick": "Intensity at distance R: I = σ T⁴ (r / R)².",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q152_A.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q152_B.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q152_C.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q152_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q53",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q53",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If U and W represent the increase in internal energy and work done by the system respectively in a thermodynamical process, which of the following is true ?",
+    "options": [
+      "U = W, in an adiabtic process",
+      "U = W, in an isothermal process",
+      "U = W, in an adiabatic process",
+      "U = W, in an isothermal process , . P"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "By First Law of Thermodynamics: ΔQ = ΔU + ΔW.",
+      "In an adiabatic process, heat exchange ΔQ = 0.",
+      "Therefore, 0 = ΔU + ΔW => ΔU = -ΔW (option A)."
+    ],
+    "hinglishMentorNote": "Adiabatic process mein ΔQ = 0 hota hai, toh ΔU = -W (work done internal energy ke kharch par hota hai). Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Adiabatic: ΔQ = 0 => ΔU = -W."
+  },
+  {
+    "id": "neet-phy-thermo-q55",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2009 · Q55",
+    "yearTag": "AIPMT 2009",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A black body at 227oC radiates heat at the rate of 7 cals/cm2s. At a temperature of 727oC, the rate of heat radiated in the same units will be",
+    "numericalAnswer": "112",
+    "solutionSteps": [
+      "Convert temperatures to Kelvin: T₁ = 227 + 273 = 500 K, T₂ = 727 + 273 = 1000 K.",
+      "By Stefan's law, E ∝ T⁴ ⇒ E₂ / E₁ = (1000 / 500)⁴ = 2⁴ = 16.",
+      "E₂ = 7 × 16 = 112 cal/(cm²·s).",
+      "Final Answer: 112."
+    ],
+    "hinglishMentorNote": "500 K se 1000 K hone par temperature double hua, toh radiation rate 2⁴ = 16 guna ho jayega (7 × 16 = 112).",
+    "shortcutTrick": "T doubles (500 K → 1000 K) => E becomes 16× => 7 × 16 = 112."
+  },
+  {
+    "id": "neet-phy-thermo-q56",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2009 · Q56",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In thermodynamic processes which of the following statements is not true ?",
+    "options": [
+      "In an isochoric process pressure",
+      "In an isothermal process the",
+      "In an adiabatic process PV = constant.",
+      "In an adiabatic process the system is"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In an isochoric process, volume remains constant (ΔV = 0), NOT pressure.",
+      "Since V is constant, pressure changes directly with temperature (P ∝ T).",
+      "Thus, statement A is NOT true."
+    ],
+    "hinglishMentorNote": "Isochoric ka matlab constant volume hota hai, constant pressure (isobaric) nahi — isliye pehla statement hi galat hai. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Isochoric = constant V (P varies); Isobaric = constant P."
+  },
+  {
+    "id": "neet-phy-thermo-q57",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2009 · Q57",
+    "yearTag": "AIPMT 2009",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The mean free path of electrons in a metal is 4 10 8 m. The electric field which can give on an average 2 eV energy to an electron in the metal will be in units V/m",
+    "numericalAnswer": "5 × 10⁷",
+    "solutionSteps": [
+      "Energy gained by electron over mean free path λ: eEλ = 2 eV ⇒ Eλ = 2 V.",
+      "Given λ = 4 × 10⁻⁸ m: E = 2 / (4 × 10⁻⁸) = 5 × 10⁷ V/m.",
+      "Final Answer: 5 × 10⁷."
+    ],
+    "hinglishMentorNote": "Potential difference ΔV = E × λ = 2 V rakh do, e se e cancel aur seedha E = 2 / (4×10⁻⁸) aa jayega.",
+    "shortcutTrick": "E = ΔV / λ = 2 / (4 × 10⁻⁸) = 5 × 10⁷ V/m.",
+    "promptImage": "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q157_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q157_A.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q157_B.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q157_C.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q157_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q59",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2008 · Q59",
+    "yearTag": "AIPMT 2008",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two periodic waves of intensities 1 and 2 pass through a region at the same time in the same direction. The sum of the maximum and minimum intensities is",
+    "numericalAnswer": "2(I₁ + I₂)",
+    "solutionSteps": [
+      "Maximum intensity: I_max = (√I₁ + √I₂)² = I₁ + I₂ + 2√(I₁I₂).",
+      "Minimum intensity: I_min = (√I₁ - √I₂)² = I₁ + I₂ - 2√(I₁I₂).",
+      "Adding both: I_max + I_min = 2(I₁ + I₂).",
+      "Final Answer: 2(I₁ + I₂)."
+    ],
+    "hinglishMentorNote": "I_max aur I_min ko add karne par +2√(I₁I₂) aur -2√(I₁I₂) cancel ho jaate hain aur 2(I₁ + I₂) bachta hai.",
+    "shortcutTrick": "I_max + I_min = 2(I₁ + I₂).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q144_A.png",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q144_B.png",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q144_C.png",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q144_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q62",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2007 · Q62",
+    "yearTag": "AIPMT 2007",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Assuming the sun to have a spherical outer surface of radius r, radiating like a black body at temperature toC, the power received by a unit surface, (normal to the incident rays) at a distance R from the centre of the sun is where is the Stefan's constant.",
+    "numericalAnswer": "r²σ(t + 273)⁴ / R²",
+    "solutionSteps": [
+      "Absolute temperature of sun's surface: T = (t + 273) K.",
+      "Total power radiated P = σ (4πr²) (t + 273)⁴.",
+      "Power per unit area at distance R: I = P / (4πR²) = r²σ(t + 273)⁴ / R².",
+      "Final Answer: r²σ(t + 273)⁴ / R²."
+    ],
+    "hinglishMentorNote": "Temperature °C mein diya hai toh (t + 273) K lena mat bhoolna, aur power ko 4πR² se divide karo.",
+    "shortcutTrick": "I = σ r² (t + 273)⁴ / R².",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q139_A.png",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q139_B.png",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q139_C.png",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q139_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q63",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2007 · Q63",
+    "yearTag": "AIPMT 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A black body is at 727oC. It emits energy at a rate which is proportional to",
+    "options": [
+      "(1000)4",
+      "(1000)2",
+      "(727)4",
+      "(727)2"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Convert temperature to Kelvin: T = 727 + 273 = 1000 K.",
+      "By Stefan-Boltzmann law, rate of emission E ∝ T⁴.",
+      "Thus, E ∝ (1000)⁴ (option A)."
+    ],
+    "hinglishMentorNote": "Stefan's law mein T⁴ Kelvin mein hota hai: 727°C + 273 = 1000 K, toh answer (1000)⁴ hoga. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "T_K = 727 + 273 = 1000 K => E ∝ (1000)⁴."
+  },
+  {
+    "id": "neet-phy-thermo-q64",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2007 · Q64",
+    "yearTag": "AIPMT 2007",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A steady current of 1.5 amp flows through a copper voltameter for 10 minutes. If the electrochemical equivalent of copper is , the mass of copper deposited on the electrode will be",
+    "numericalAnswer": "0.27 g",
+    "solutionSteps": [
+      "By Faraday's first law of electrolysis: m = Z × I × t.",
+      "Here Z = 30 × 10⁻⁵ g/C, I = 1.5 A, and t = 10 min = 600 s.",
+      "m = (30 × 10⁻⁵) × 1.5 × 600 = 0.27 g.",
+      "Final Answer: 0.27 g."
+    ],
+    "hinglishMentorNote": "Time ko seconds mein badalna zaroori hai (10 min = 600 s), phir seedha m = Z I t lagao.",
+    "shortcutTrick": "m = Z I t (with t in seconds: 10 × 60 = 600 s).",
+    "promptImage": "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q169_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q169_A.png",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q169_B.png",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q169_C.png",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q169_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-thermo-q66",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-thermo",
+    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
+    "ncertRef": "Official AIPMT 2007 · Q66",
+    "yearTag": "AIPMT 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics For a cubic crystal structure which one of the following relations indicating the cell characteristics is correct ?",
+    "options": [
+      "a b c and = = = 90o",
+      "a = b = c and = 90o",
+      "a = b = c and = = = 90o",
+      "a b c and ; and = 90o"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "A cubic crystal system has all three edge lengths equal: a = b = c.",
+      "All three interfacial angles are 90°: α = β = γ = 90°.",
+      "Hence, option C is correct."
+    ],
+    "hinglishMentorNote": "Cubic crystal sabse symmetric hota hai: teeno sides barabar (a = b = c) aur teeno angles 90°. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Cubic: a = b = c, α = β = γ = 90°."
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "id": "neet-phy-rot-q1",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2026 · Q1",
+    "yearTag": "NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An electric heater supplies heat to a system at a rate of 100 W . If the system performs work at a rate of , then the rate at which internal energy increases will be:",
+    "numericalAnswer": "25 W",
+    "solutionSteps": [
+      "By first law of thermodynamics: dQ/dt = dU/dt + dW/dt.",
+      "Given dQ/dt = 100 W and dW/dt = 75 J/s = 75 W.",
+      "dU/dt = 100 - 75 = 25 W.",
+      "Final Answer: 25 W."
+    ],
+    "hinglishMentorNote": "First law ko rate form mein likho: jitni heat supply ki usmein se work minus karo, bacha hua internal energy badhayega.",
+    "shortcutTrick": "dU/dt = dQ/dt - dW/dt.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q169_prompt.png"
+  },
+  {
+    "id": "neet-phy-rot-q2",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2026 · Q2",
+    "yearTag": "NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A thin wire of length ' ' and linear mass density ' ' is bent into a circular ring (in plane) with centre ' ' as shown in figure. The moment of inertia of the ring about an axis will be:",
+    "numericalAnswer": "3 m L^3 / (8 pi^2)",
+    "solutionSteps": [
+      "Ring mass M = mL and radius R = L / (2π).",
+      "Axis yy' is a tangent in the plane of the ring: I = (1/2)MR² + MR² = (3/2)MR².",
+      "I = (3/2)(mL)(L / 2π)² = 3mL³ / (8π²).",
+      "Final Answer: 3 m L^3 / (8 pi^2)."
+    ],
+    "hinglishMentorNote": "Plane ke andar tangent axis ke about ring ka MI (3/2)MR² hota hai; bas M=mL aur R=L/2π put kar do.",
+    "shortcutTrick": "Ring tangent in plane: I = (3/2)MR², with R = L/(2π).",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q170_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q170_A.png",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q170_B.png",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q170_C.png",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q170_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q3",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official RE-NEET 2026 · Q3",
+    "yearTag": "RE-NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A solid sphere of radius and mass is attached at a point to a smaller solid sphere of radius and mass . Assume that the line joining their centres lies along the horizontal. The moment of inertia of the system calculated about a vertical axis passing through the centre of is and that about a vertical axis passing through the centre of is . The difference is:",
+    "options": [
+      "0",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "About axis through centre of A: I_A = (2/5)MR² + (2/5)mr² + m(R + r)².",
+      "About axis through centre of B: I_B = (2/5)mr² + (2/5)MR² + M(R + r)².",
+      "Subtracting: I_A - I_B = (m - M)(R + r)² (Option C)."
+    ],
+    "hinglishMentorNote": "Dono spheres ke khud ke (2/5)MR² aur (2/5)mr² terms cancel ho jaate hain, sirf parallel-axis term bachta hai! Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "I_A - I_B = (m - M)d² where d = R + r.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q165_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q165_A.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q165_B.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q165_C.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q165_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q4",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2025 · Q4",
+    "yearTag": "NEET 2025",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A sphere of radius is cut from a larger solid sphere of radius as shown in the figure. The ratio of the moment of inertia of the smaller sphere to that of the rest part of the sphere about the -axis is:",
+    "numericalAnswer": "7/57",
+    "solutionSteps": [
+      "Whole sphere (radius 2R, mass M): I_whole = (2/5)M(2R)² = (8/5)MR² = (64/40)MR².",
+      "Removed sphere (radius R, mass M/8, centre at R): I_small = (2/5)(M/8)R² + (M/8)R² = (7/40)MR².",
+      "I_rest = (64 - 7)/40 MR² = (57/40)MR² => I_small / I_rest = 7 / 57.",
+      "Final Answer: 7/57."
+    ],
+    "hinglishMentorNote": "Volume R³ ke proportional hota hai toh chhote sphere ka mass M/8 hoga; parallel axis theorem se Y-axis ke about MI nikalo.",
+    "shortcutTrick": "Mass ∝ R³ -> m = M/8; I_rest = I_whole - I_small.",
+    "promptImage": "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q171_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q171_A.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q171_B.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q171_C.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q171_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q5",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q5",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An electron and an alpha particle are accelerated by the same potential difference. Let and denote the de-Broglie wavelengths of the electron and the alpha particle, respectively, then:",
+    "numericalAnswer": "lambda_e > lambda_alpha",
+    "solutionSteps": [
+      "de-Broglie wavelength λ = h / √(2mqV) => λ ∝ 1 / √(mq) for same V.",
+      "For α-particle: m_α ≈ 4 m_p ≈ 4 × 1836 m_e and q_α = 2e.",
+      "Thus λ_e / λ_α = √(m_α q_α / m_e q_e) >> 1, so λ_e > λ_α.",
+      "Final Answer: lambda_e > lambda_alpha."
+    ],
+    "hinglishMentorNote": "Same potential V par accelerate karne se halka particle (electron) zyada wavelength rakhta hai kyunki λ ∝ 1/√(mq).",
+    "shortcutTrick": "Same accelerating V: λ = h / √(2mqV) ∝ 1/√(mq).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q157_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q157_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q157_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q157_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q6",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q6",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The radius of gyration of a solid sphere of mass about is as shown in figure. The radius of the sphere is , then the value of is:",
+    "options": [
+      "5",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "About tangent XY, I = (2/5)MR² + MR² = (7/5)MR² = Mk².",
+      "Radius of gyration k = R√(7/5) = 5 m => R = 5√5 / √7 m.",
+      "Comparing with R = 5x / √7 gives x = √5 (Option D)."
+    ],
+    "hinglishMentorNote": "Solid sphere ke tangent ke about I = (7/5)MR² hota hai, use Mk² ke barabar rakh kar R nikal lo. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Tangent to solid sphere: k = R√(7/5).",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q166_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q166_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q166_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q166_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q166_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q7",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q7",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The spectral series which corresponds to the electronic transition from the levels to the level is",
+    "numericalAnswer": "Brackett series",
+    "solutionSteps": [
+      "Electronic transitions from higher levels (n = 5, 6, 7...) ending at n = 4 belong to the Brackett series.",
+      "Brackett series lies in the infrared region of the hydrogen spectrum.",
+      "Final Answer: Brackett series."
+    ],
+    "hinglishMentorNote": "n=1 Lyman, n=2 Balmer, n=3 Paschen, n=4 Brackett — jahan electron jump karke aata hai wahi series decide karta hai.",
+    "shortcutTrick": "n_final = 1: Lyman, 2: Balmer, 3: Paschen, 4: Brackett, 5: Pfund."
+  },
+  {
+    "id": "neet-phy-rot-q8",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q8",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The value of electric potential at a distance of from the point charge is [Given ] :",
+    "numericalAnswer": "4 × 10⁴ V",
+    "solutionSteps": [
+      "Electric potential due to a point charge is V = (1 / 4πε₀)(q / r).",
+      "Given q = 4 × 10⁻⁷ C, r = 9 cm = 9 × 10⁻² m, and 1/(4πε₀) = 9 × 10⁹ N·m²/C².",
+      "V = (9 × 10⁹ × 4 × 10⁻⁷) / (9 × 10⁻²) = 4 × 10⁴ V.",
+      "Final Answer: 4 × 10⁴ V."
+    ],
+    "hinglishMentorNote": "Point charge ka potential scalar hota hai aur formula V = kq/r lagta hai (distance ki power 1, square nahi!).",
+    "shortcutTrick": "Point charge potential: V = kq / r."
+  },
+  {
+    "id": "neet-phy-rot-q9",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2024 · Q9",
+    "yearTag": "NEET 2024",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The moment of inertia of a thin rod about an axis passing through its mid point and perpendicular to the rod is . The length of the rod is nearly: , . P Y Q P D F",
+    "numericalAnswer": "8.5 cm",
+    "solutionSteps": [
+      "Moment of inertia of a thin rod about its midpoint is I = ML² / 12.",
+      "Given I = 2400 g·cm² and M = 400 g, so L² = 12I / M = (12 × 2400) / 400 = 72 cm².",
+      "L = √72 ≈ 8.49 cm ≈ 8.5 cm.",
+      "Final Answer: 8.5 cm."
+    ],
+    "hinglishMentorNote": "Thin rod ka midpoint ke about MI = ML²/12 hota hai; end ke about ML²/3 hota hai.",
+    "shortcutTrick": "Rod about centre: I = ML² / 12."
+  },
+  {
+    "id": "neet-phy-rot-q10",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2023 Manipur · Q10",
+    "yearTag": "NEET 2023 Manipur",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A constant torque of turns a wheel of moment of inertia about an axis passing through its centre. Starting from rest, its angular velocity after is :-",
+    "numericalAnswer": "1 rad/s",
+    "solutionSteps": [
+      "Angular acceleration α = τ / I = 100 / 300 = 1/3 rad/s².",
+      "Starting from rest (ω₀ = 0), ω = ω₀ + αt = (1/3) × 3 = 1 rad/s.",
+      "Final Answer: 1 rad/s."
+    ],
+    "hinglishMentorNote": "Linear ke F = ma aur v = at ki tarah rotational mein τ = Iα aur ω = αt lagao.",
+    "shortcutTrick": "ω = (τ / I) t (from rest).",
+    "promptImage": "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q164_prompt.png"
+  },
+  {
+    "id": "neet-phy-rot-q14",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2022 Phase 1 · Q14",
+    "yearTag": "NEET 2022 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A nucleus of mass number 189 splits into two nuclei having mass number 125 and 64. The ratio of radius of two daughter nuclei respectively is Out of syllabus 32 questions These questions are on topics no longer in the current syllabus. They are kept for practice, after everything else. , . P Y Q P D F",
+    "numericalAnswer": "5 : 4",
+    "solutionSteps": [
+      "Nuclear radius R = R₀ A^(1/3), so R₁ / R₂ = (A₁ / A₂)^(1/3).",
+      "R₁ / R₂ = (125 / 64)^(1/3) = 5 / 4 = 5 : 4.",
+      "Final Answer: 5 : 4."
+    ],
+    "hinglishMentorNote": "Radius R ∝ A^(1/3) hota hai; 125 ka cube root 5 aur 64 ka 4 hai.",
+    "shortcutTrick": "R₁ / R₂ = (A₁ / A₂)^(1/3)."
+  },
+  {
+    "id": "neet-phy-rot-q16",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2021 · Q16",
+    "yearTag": "NEET 2021",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "From a circular ring of mass 'M' and radius 'R' an arc corresponding to a 90 sector is removed. The moment of inertia of the remaining part of the ring about an axis passing through the center of the ring and perpendicular to the plane of the ring is 'K' times 'MR2'. Then the value of 'K' is :",
+    "numericalAnswer": "3/4",
+    "solutionSteps": [
+      "A 90° sector is 1/4 of the ring, so remaining mass M' = (3/4)M.",
+      "Every element of the remaining ring is still at distance R from the centre, so I = M'R² = (3/4)MR².",
+      "Comparing with K MR² gives K = 3/4.",
+      "Final Answer: 3/4."
+    ],
+    "hinglishMentorNote": "Ring ka har hissa centre se R doori par hai, isliye MI bas bache hue mass (3/4 M) × R² hoga!",
+    "shortcutTrick": "Circular arc of mass M' and radius R about centre: I = M'R²."
+  },
+  {
+    "id": "neet-phy-rot-q19",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q19",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following graph represents the variation of resistivity ( ) with temperature (T) for copper?",
+    "numericalAnswer": "Concave-up rising ρ-T curve",
+    "solutionSteps": [
+      "For a metal like copper, resistivity ρ increases with temperature T.",
+      "At very low temperatures, ρ varies non-linearly (curved upward) from a small residual value at 0 K, then rises nearly linearly at higher temperatures.",
+      "Final Answer: Concave-up rising ρ-T curve."
+    ],
+    "hinglishMentorNote": "Copper jaise metal mein 0 K par bhi thodi residual resistivity hoti hai aur T badhne par curve upar ki taraf badhta hai.",
+    "shortcutTrick": "Metal ρ vs T: concave-up at very low T, linear increase at room T.",
+    "promptImage": "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q143_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q143_A.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q143_B.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q143_C.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q143_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q31",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2016 Phase 1 · Q31",
+    "yearTag": "NEET 2016 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "When a metallic surface is illuminated with radiation of wavelength , the stopping potential is V. If the same surface is illuminated with radiation of wavelength 2 , the stopping potential is . The threshold wavelength for the metallic surface is",
+    "numericalAnswer": "3λ",
+    "solutionSteps": [
+      "Einstein's photoelectric equation: eV = hc/λ - hc/λ₀ and eV/4 = hc/(2λ) - hc/λ₀.",
+      "Substituting eV: (1/4)(1/λ - 1/λ₀) = 1/(2λ) - 1/λ₀.",
+      "Solving gives 3/(4λ₀) = 1/(4λ) ⇒ λ₀ = 3λ.",
+      "Final Answer: 3λ."
+    ],
+    "hinglishMentorNote": "Dono cases ke liye Einstein photoelectric equation likho aur eV ki value eliminate kar do.",
+    "shortcutTrick": "eV₁/eV₂ = (1/λ₁ - 1/λ₀) / (1/λ₂ - 1/λ₀).",
+    "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q152_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q152_A.png",
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q152_B.png",
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q152_C.png",
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q152_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q33",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2016 Phase 2 · Q33",
+    "yearTag": "NEET 2016 Phase 2",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A bar magnet is hung by a thin cotton thread in a uniform horizontal magnetic field and is in equilibrium state. The energy required to rotate it by 60o is W. Now the torque required to keep the magnet in this new position is",
+    "numericalAnswer": "√3 W",
+    "solutionSteps": [
+      "Work done to rotate magnet from 0° to 60°: W = MB(1 - cos 60°) = MB/2 ⇒ MB = 2W.",
+      "Torque at θ = 60°: τ = MB sin 60° = (2W)(√3 / 2) = √3 W.",
+      "Final Answer: √3 W."
+    ],
+    "hinglishMentorNote": "Stable equilibrium (0°) se θ ghumane ka work MB(1 - cos θ) hota hai aur us position par torque MB sin θ.",
+    "shortcutTrick": "At 60°: W = MB/2, τ = MB(√3/2) = √3 W.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q142_A.png",
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q142_B.png",
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q142_C.png",
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q142_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q36",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2015 · Q36",
+    "yearTag": "AIPMT 2015",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A rectangular coil of length 0.12 m and width 0.1 m having 50 turns of wire is suspended vertically in a uniform magnetic field of strength 0.2 weber/m2. The coil carries a current of 2 A. If the plane of the coil is inclined at an angle of 30o with the direction of the field, the torque required to keep the coil in stable equilibrium will be",
+    "options": [
+      "0.24 Nm",
+      "0.12 Nm",
+      "0.15 Nm",
+      "0.20 Nm"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Angle between normal to coil and B is θ = 90° - 30° = 60°.",
+      "Torque τ = N I A B sin θ = 50 × 2 × (0.12 × 0.1) × 0.2 × sin 60°.",
+      "τ = 100 × 0.012 × 0.2 × 0.866 ≈ 0.20 N·m (Option D)."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: angle θ plane of coil se 30° diya hai, toh normal se 60° hoga (ya seedha NIAB cos α lagao). Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "τ = NIAB cos α (when α is angle with plane of coil)."
+  },
+  {
+    "id": "neet-phy-rot-q40",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official NEET 2013 · Q40",
+    "yearTag": "NEET 2013",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A current loop in a magnetic field",
+    "options": [
+      "can be in equilibrium in two",
+      "can be in equilibrium in two",
+      "experiences a torque whether the field",
+      "can be in equilibrium in one"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Torque on a current loop is τ = M × B = MB sin θ.",
+      "τ = 0 at θ = 0° (stable equilibrium, U = -MB) and θ = 180° (unstable equilibrium, U = +MB).",
+      "Thus it can be in equilibrium in two orientations: one stable and one unstable (Option B)."
+    ],
+    "hinglishMentorNote": "θ = 0° par stable aur θ = 180° par unstable equilibrium hota hai — total 2 equilibrium orientations! Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Magnetic dipole in uniform B: 2 equilibria (0° stable, 180° unstable)."
+  },
+  {
+    "id": "neet-phy-rot-q41",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q41",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "ABC is an equilateral triangle with O as its centre. and represent three forces acting along the sides AB, BC and AC respectively. If the total torque about O is zero then magnitude of is",
+    "options": [
+      "F1 + F2",
+      "F1 F2",
+      "Option C",
+      "2(F1 + F2)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Equilateral triangle centre O is equidistant (distance r) from all three sides AB, BC, AC.",
+      "F₁ (along AB) and F₂ (along BC) produce anticlockwise torques about O, while F₃ (along AC) produces clockwise torque.",
+      "For zero net torque: F₁r + F₂r - F₃r = 0 => F₃ = F₁ + F₂."
+    ],
+    "hinglishMentorNote": "Centre O se teeno sides ki perpendicular distance r same hai, aur F₃ ki direction baaki dono ke opposite sense mein hai. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Equal lever arms r: τ_net = 0 => F₃ = F₁ + F₂.",
+    "promptImage": "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q138_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q138_A.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q138_B.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q138_C.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q138_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q42",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q42",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Liquid oxygen at 50 K is heated to 300 K at constant pressure of 1 atm. The rate of heating is constant. Which one of the following graphs represents the variation of temperature with time ?",
+    "numericalAnswer": "Rise, flat plateau, rise",
+    "solutionSteps": [
+      "Liquid O₂ at 50 K first heats up linearly (T rises) until its boiling point (~90 K).",
+      "During boiling (phase change), temperature remains constant (horizontal plateau), after which O₂ gas heats up linearly to 300 K.",
+      "Final Answer: Rise, flat plateau, rise."
+    ],
+    "hinglishMentorNote": "Heating ke dauran jab liquid boil hokar gas banta hai tab temperature constant rehta hai (flat line).",
+    "shortcutTrick": "Phase change (boiling) = horizontal line (constant T) on T-t graph.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q143_A.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q143_B.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q143_C.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q143_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q43",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q43",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The current in the inductance is varying with time according to the plot shown in figure. Which one of the following is the correct variation of voltage with time in the coil ?",
+    "numericalAnswer": "Square wave (+V₀, then -V₀)",
+    "solutionSteps": [
+      "Induced voltage across an inductor is V = L (dI/dt), proportional to the slope of the I-t graph.",
+      "From 0 to T/2, slope dI/dt is a positive constant (+V₀); from T/2 to T, slope is a negative constant (-V₀).",
+      "Final Answer: Square wave (+V₀, then -V₀)."
+    ],
+    "hinglishMentorNote": "Inductor ka voltage V = L(dI/dt) hota hai; straight line ka slope constant hota hai isliye V step/square wave banega.",
+    "shortcutTrick": "V = L(dI/dt) = L × (slope of I-t graph).",
+    "promptImage": "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q158_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q158_A.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q158_B.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q158_C.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q158_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q46",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q46",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The decreasing order of wavelength of infrared, microwave, ultraviolet and gamma rays is",
+    "options": [
+      "microwave, infrared, ultraviolet,",
+      "gamma rays, ultraviolet, infraref,",
+      "microwaves, gamma rays, infrared,",
+      "infrared, microwave, ultraviolet,"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In the EM spectrum, wavelength decreases as frequency/energy increases.",
+      "Order of decreasing wavelength: Microwave > Infrared > Ultraviolet > Gamma rays.",
+      "Hence Option A is correct."
+    ],
+    "hinglishMentorNote": "EM spectrum ka order yaad rakho: Radio > Micro > IR > Visible > UV > X-ray > Gamma. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "λ decreases: R M I V U X G."
+  },
+  {
+    "id": "neet-phy-rot-q49",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q49",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "To get an output Y = 1 in given circuit which of the following input will be correct ?",
+    "options": [
+      "A 1, B 0, C 0",
+      "A 1, B 0, C 1",
+      "A 1, B 1, C 0",
+      "A 0, B 1, C 0"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "First gate is OR (output A + B), second gate is AND with C: Y = (A + B) · C.",
+      "For Y = 1, we MUST have C = 1 and at least one of A or B equal to 1.",
+      "Among options, A = 1, B = 0, C = 1 gives Y = (1 + 0) · 1 = 1."
+    ],
+    "hinglishMentorNote": "Last mein AND gate hai aur ek input C hai, toh Y=1 ke liye C=1 hona hi padega — sirf Option B mein C=1 hai!",
+    "shortcutTrick": "AND gate output = 1 requires all inputs = 1 (check C = 1 first).",
+    "promptImage": "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q178_prompt.png"
+  },
+  {
+    "id": "neet-phy-rot-q51",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2009 · Q51",
+    "yearTag": "AIPMT 2009",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Four identical thin rods each of mass M and length , form a square frame. Moment of inertia of this frame about an axis through the centre of the square and perpendicular to its plane is , . P Y Q P D F",
+    "numericalAnswer": "(4/3)Ml²",
+    "solutionSteps": [
+      "For one rod of mass M, length l about the centre of the square (distance d = l/2): I₁ = Ml²/12 + M(l/2)² = Ml²/3.",
+      "For 4 identical rods: I_total = 4 × (Ml² / 3) = (4/3)Ml².",
+      "Final Answer: (4/3)Ml²."
+    ],
+    "hinglishMentorNote": "Har rod square ke centre se L/2 doori par hai; parallel axis theorem se ek rod ka MI = ML²/12 + M(L/2)² = ML²/3, phir × 4 kar do.",
+    "shortcutTrick": "Square frame of 4 rods about centre: I = (4/3)ML²."
+  },
+  {
+    "id": "neet-phy-rot-q52",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2009 · Q52",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The internal energy change in a system that has absorbed 2 kcal of heat and done 500 J of work is",
+    "options": [
+      "6400 J",
+      "5400 J",
+      "7900 J",
+      "8900 J"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Heat absorbed ΔQ = 2 kcal = 2 × 4200 J = 8400 J; work done ΔW = 500 J.",
+      "By first law: ΔU = ΔQ - ΔW = 8400 - 500.",
+      "ΔU = 7900 J."
+    ],
+    "hinglishMentorNote": "1 kcal ≈ 4200 J hota hai, toh 2 kcal = 8400 J; usmein se 500 J work minus kar do. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "ΔU = ΔQ - ΔW (1 kcal ≈ 4200 J)."
+  },
+  {
+    "id": "neet-phy-rot-q55",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2008 · Q55",
+    "yearTag": "AIPMT 2008",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A thin rod of length L and mass M is bent at its midpoint into two halves so that the angle between them is 90o. The moment of inertia of the bent rod about an axis passing through the bending point and perpendicular to the plane defined by the two halves of the rod is",
+    "numericalAnswer": "ML²/12",
+    "solutionSteps": [
+      "Each half of the bent rod has mass m = M/2 and length l = L/2, pivoted at one end.",
+      "MI of each half about the bending point: I₁ = (1/3)ml² = (1/3)(M/2)(L/2)² = ML² / 24.",
+      "Total MI for two halves: I = 2 × (ML² / 24) = ML² / 12.",
+      "Final Answer: ML²/12."
+    ],
+    "hinglishMentorNote": "Rod ko modne par bhi har aadhe hisse ka distance distribution axis se wahi rehta hai, isliye MI seedhe rod (ML²/12) ke barabar hi aata hai!",
+    "shortcutTrick": "Bending a rod at midpoint doesn't change I about midpoint: I = ML² / 12.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q137_A.png",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q137_B.png",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q137_C.png",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q137_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-rot-q57",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-rot",
+    "chapterName": "System of Particles & Rotational Motion",
+    "ncertRef": "Official AIPMT 2007 · Q57",
+    "yearTag": "AIPMT 2007",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics Two radioactive substances A and B have decay constants 5 and respectively. At t = 0 they have the same number of nuclei. The ratio of number of nuclei of A to those of B will be (1/e)2 after a time interval",
+    "numericalAnswer": "1 / (2λ)",
+    "solutionSteps": [
+      "N_A / N_B = (N₀ e^(-5λt)) / (N₀ e^(-λt)) = e^(-4λt).",
+      "Given e^(-4λt) = e^(-2) ⇒ 4λt = 2 ⇒ t = 2 / (4λ) = 1 / (2λ).",
+      "Final Answer: 1 / (2λ)."
+    ],
+    "hinglishMentorNote": "Ratio N_A/N_B = e^(-(λ_A - λ_B)t) = e^(-4λt) hoga; ise e^(-2) se compare kar do.",
+    "shortcutTrick": "N_A / N_B = e^(-(λ₁ - λ₂)t)."
+  }
+]

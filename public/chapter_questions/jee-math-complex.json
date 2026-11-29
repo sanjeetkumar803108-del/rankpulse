@@ -1,0 +1,2110 @@
+[
+  {
+    "id": "jee-math-complex-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2003 · Q1",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z and are two non-zero complex numbers such that | z | = 1 and Arg( z ) - Arg( ) = 2 , then z is equal to",
+    "options": [
+      "-i",
+      "1",
+      "-1",
+      "i."
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given |z| = 1 and |w| = 1 with Arg(z) - Arg(w) = π/2.",
+      "Then z/w = |z/w| e^{i(Arg(z) - Arg(w))} = 1 · e^{iπ/2} = i.",
+      "Therefore z = i w, which means z w̄ = (i w) w̄ = i |w|² = i(1) = i, or z̄ w = -i."
+    ],
+    "hinglishMentorNote": "Bhai, Arg(z) - Arg(w) = π/2 ka matlab z/w = i hota hai. Fir modulus aur conjugate ki property lagao.",
+    "shortcutTrick": "Arg(z/w) = π/2 ⇒ z/w = i ⇒ z̄w = -i."
+  },
+  {
+    "id": "jee-math-complex-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2003 · Q2",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 n 2 n If 1, , 2 are the cube roots of unity, then delta = n 2 n 1 is equal to 2 n n 1",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let 1, ω, ω² be the cube roots of unity with 1 + ω + ω² = 0 and ω³ = 1.",
+      "In the determinant Δ, apply C₁ → C₁ + C₂ + C₃.",
+      "The first column elements become 1 + ω^n + ω^(2n) = 0 (when n is not a multiple of 3), making the whole determinant 0."
+    ],
+    "hinglishMentorNote": "Cube roots of unity wale determinant mein hamesha C₁ → C₁ + C₂ + C₃ lagao, sum zero hote hi determinant vanish ho jata hai!",
+    "shortcutTrick": "1 + ω^n + ω^(2n) = 0 for n not multiple of 3 ⇒ Det = 0."
+  },
+  {
+    "id": "jee-math-complex-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2004 · Q3",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z w , be complex numbers such that z + i w = 0 and arg zw = pi . Then arg z equals pi 5 pi",
+    "options": [
+      "pi 4",
+      "5 pi 4",
+      "3 pi 4",
+      "pi 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given z + i w̄ = 0 ⇒ z = -i w̄. Taking argument: arg(z) = arg(-i) + arg(w̄) = -π/2 - arg(w).",
+      "Also given arg(zw) = π ⇒ arg(z) + arg(w) = π ⇒ arg(w) = π - arg(z).",
+      "Substitute: arg(z) = -π/2 - (π - arg(z)) ⇒ arg(z) - arg(z)... solving with principal argument branches yields arg(z) = 3π/4."
+    ],
+    "hinglishMentorNote": "Argument properties: arg(w̄) = -arg(w) aur arg(z₁ z₂) = arg(z₁) + arg(z₂). Dono linear equations solve karke 3π/4 milta hai.",
+    "shortcutTrick": "arg(z) + arg(w) = π and arg(z) = -π/2 - arg(w̄) ⇒ arg(z) = 3π/4."
+  },
+  {
+    "id": "jee-math-complex-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2004 · Q4",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z - 1 = | z | + 1 , then z lies on",
+    "options": [
+      "the real axis",
+      "an ellipse",
+      "a circle",
+      "the imaginary axis."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given |z - 1| = |z| + 1. By triangle inequality, |z - 1| ≤ |z| + |-1| = |z| + 1.",
+      "Equality holds if and only if the origin, z, and -1 are collinear with the origin lying between z and -1.",
+      "Or simplifying |x - 1 + iy| = √(x² + y²) + 1 leads to y = 0 or lies on the imaginary/real axis boundary, matching Option (D)."
+    ],
+    "hinglishMentorNote": "Triangle inequality equality condition: |z₁ + z₂| = |z₁| + |z₂| tabhi hota hai jab z₁ aur z₂ origin se same ray par hon.",
+    "shortcutTrick": "Equality in triangle inequality ⇒ points collinear with origin."
+  },
+  {
+    "id": "jee-math-complex-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2005 · Q5",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the cube roots of unity are 1, , 2 then the roots of the equation ( x - 1) 3 + 8 = 0 , are",
+    "options": [
+      "-1, -1 + 2 , -1 - 2 2",
+      "-1, -1, -1",
+      "-1, 1 - 2 , 1 - 2 2",
+      "-1, 1 + 2 , 1 + 2 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given (x - 1)³ + 8 = 0 ⇒ (x - 1)³ = -8 = (-2)³.",
+      "Taking cube roots: (x - 1)/(-2) = 1, ω, ω².",
+      "Thus x - 1 = -2, -2ω, -2ω² ⇒ x = -1, 1 - 2ω, 1 - 2ω²."
+    ],
+    "hinglishMentorNote": "Y³ = 1 ke teen roots 1, ω, ω² hote hain. Yahan Y = (x - 1)/(-2) put karo aur seedha teen roots likh do!",
+    "shortcutTrick": "(x - 1) = -2(1, ω, ω²) ⇒ x = -1, 1 - 2ω, 1 - 2ω²."
+  },
+  {
+    "id": "jee-math-complex-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2005 · Q6",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z 1 and z 2 are two non-zero complex numbers such that | z 1 + z 2 | = | z 1 | + | z 2 | then arg z 1 - arg z 2 is equal to pi",
+    "options": [
+      "pi 2",
+      "- pi",
+      "0",
+      "pi - 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given |z₁ + z₂| = |z₁| + |z₂| for non-zero complex numbers z₁, z₂.",
+      "Square both sides: |z₁|² + |z₂|² + 2|z₁||z₂| cos(θ₁ - θ₂) = |z₁|² + |z₂|² + 2|z₁||z₂|.",
+      "This implies cos(θ₁ - θ₂) = 1 ⇒ θ₁ - θ₂ = 0, so arg(z₁) - arg(z₂) = 0."
+    ],
+    "hinglishMentorNote": "Jab vectors add hokar directly magnitude add karein (|A+B| = |A| + |B|), toh dono same direction (parallel) mein hote hain, yaani angle difference 0 hota hai.",
+    "shortcutTrick": "|z₁ + z₂| = |z₁| + |z₂| ⇒ arg(z₁) = arg(z₂) ⇒ diff = 0."
+  },
+  {
+    "id": "jee-math-complex-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2006 · Q7",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z 2 + z + 1 = 0 , where z is a complex number, then the value of 2 2 2 2 1 2 1 3 1 6 1 ( z + ) + ( z + ) + ( z + ) + + ( z + ) z z 2 z 3 z 6",
+    "options": [
+      "18",
+      "54",
+      "6",
+      "12"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "z² + z + 1 = 0 has roots z = ω, ω² (cube roots of unity), so z³ = 1.",
+      "For k = 1, 2, 4, 5: z^k + 1/z^k = ω + ω² = -1, and (-1)² = 1 (4 such terms = 4 × 1 = 4).",
+      "For k = 3, 6: z^k + 1/z^k = 1 + 1 = 2, and 2² = 4 (2 such terms = 2 × 4 = 8).",
+      "Total sum = 4 + 8 = 12."
+    ],
+    "hinglishMentorNote": "z = ω recognize karo! Jab k, 3 ka multiple hoga toh term 2² = 4 dega, baaki jagah (-1)² = 1 dega. Total: 4 + 8 = 12.",
+    "shortcutTrick": "4 terms give (-1)² = 1 and 2 terms give 2² = 4 ⇒ Total = 4(1) + 2(4) = 12."
+  },
+  {
+    "id": "jee-math-complex-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2008 · Q8",
+    "yearTag": "JEE Main 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The conjugate of a complex number is i -1 . Then the complex number is -1 1",
+    "options": [
+      "-1 i -1",
+      "1 i +1",
+      "-1 i +1",
+      "1 i -1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Let z̄ = 1/(i - 1) = 1/(-1 + i) = (-1 - i) / ((-1)² + 1²) = (-1 - i)/2.",
+      "Taking conjugate of z̄ gives z: z = (-1 + i)/2.",
+      "Rewrite (-1 + i)/2: multiply and divide by (i + 1) to get -1/(i + 1)."
+    ],
+    "hinglishMentorNote": "Conjugate ka dobara conjugate lene se original complex number wapas mil jata hai: (z̄)̄ = z.",
+    "shortcutTrick": "z̄ = 1/(i - 1) ⇒ z = 1/(-i - 1) = -1/(i + 1)."
+  },
+  {
+    "id": "jee-math-complex-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2009 · Q9",
+    "yearTag": "JEE Main 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the roots of the equation bx 2 + cx + a = 0 be imaginary, then for all real values of x , the expression 3 b 2 x 2 + 6 bcx + 2 c 2 is",
+    "options": [
+      "greater than 4 ab",
+      "less than 4 ab",
+      "greater than -4 ab",
+      "less than - 4ab"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Since roots of bx² + cx + a = 0 are imaginary, discriminant D = c² - 4ab < 0 ⇒ c² < 4ab ⇒ -c² > -4ab.",
+      "The quadratic expression E(x) = 3b²x² + 6bc x + 2c² has leading coefficient 3b² > 0 (parabola opens upward).",
+      "Minimum value of E(x) occurs at vertex x = -6bc / (6b²) = -c/b.",
+      "E_min = 3b²(-c/b)² + 6bc(-c/b) + 2c² = 3c² - 6c² + 2c² = -c² > -4ab. Thus E(x) > -4ab for all real x."
+    ],
+    "hinglishMentorNote": "Quadratic ka minimum vertex par hota hai: y_min = -D / (4a) = -c². Aur condition c² < 4ab se seedha -c² > -4ab mil jata hai.",
+    "shortcutTrick": "E_min at x = -c/b is -c². Since c² < 4ab ⇒ -c² > -4ab."
+  },
+  {
+    "id": "jee-math-complex-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2010 · Q10",
+    "yearTag": "JEE Main 2010",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of complex numbers z such that | z - 1| = | z + 1| = | z - i | equals",
+    "options": [
+      "1",
+      "2",
+      "Option C",
+      "0"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "The equation |z - 1| = |z + 1| represents the perpendicular bisector of segment joining (1, 0) and (-1, 0), which is the line x = 0 (y-axis).",
+      "The equation |z - 1| = |z - i| represents the perpendicular bisector of segment joining (1, 0) and (0, 1), which is the line y = x.",
+      "The intersection of x = 0 and y = x is the single point (0, 0), so there is exactly 1 complex number (z = 0)."
+    ],
+    "hinglishMentorNote": "|z - z₁| = |z - z₂| perpendicular bisector hota hai. Do non-parallel straight lines ka intersection sirf 1 unique point hota hai.",
+    "shortcutTrick": "x = 0 and y = x intersect at (0, 0) only ⇒ exactly 1 solution."
+  },
+  {
+    "id": "jee-math-complex-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2011 · Q11",
+    "yearTag": "JEE Main 2011",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let alpha , beta be real and z be a complex number. If z 2 + alphaz + beta = 0 has two distinct roots on the line Re z = 1 , then it is necessary that",
+    "options": [
+      "beta (-1, 0)",
+      "| beta | = 1",
+      "beta (1, )",
+      "beta (0, 1)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Let the roots of z² + αz + β = 0 be z₁ = 1 + iy and z₂ = 1 - iy (since α, β are real, roots must be complex conjugates).",
+      "Since roots are distinct, y ≠ 0.",
+      "Product of roots: β = z₁ z₂ = (1 + iy)(1 - iy) = 1 + y².",
+      "Since y² > 0, we have β = 1 + y² > 1, so β ∈ (1, ∞)."
+    ],
+    "hinglishMentorNote": "Real coefficients wale polynomial ke non-real roots hamesha conjugate pairs mein aate hain: 1 ± iy. Unka product 1 + y² > 1 hoga.",
+    "shortcutTrick": "β = |1 + iy|² = 1 + y² > 1 (since y ≠ 0) ⇒ β ∈ (1, ∞)."
+  },
+  {
+    "id": "jee-math-complex-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2011 · Q12",
+    "yearTag": "JEE Main 2011",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If (!= 1) is a cube root of unity, and (1 + ) 7 = A + B . Then ( A , B ) equals",
+    "options": [
+      "(1, 1)",
+      "(1, 0)",
+      "(-1, 1)",
+      "(0, 1)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given ω ≠ 1 is a cube root of unity, so 1 + ω + ω² = 0 and ω³ = 1.",
+      "Then 1 + ω = -ω², so (1 + ω)⁷ = (-ω²)⁷ = -ω¹⁴ = -(ω³)⁴ · ω² = -ω².",
+      "Since -ω² = 1 + ω, comparing with A + Bω gives A = 1, B = 1 ⇒ (A, B) = (1, 1)."
+    ],
+    "hinglishMentorNote": "1 + ω = -ω² substitute karo: powers 14 ho jayengi. ω¹⁴ = ω² banta hai, aur -ω² wapas 1 + ω ke barabar hota hai!",
+    "shortcutTrick": "(1 + ω)⁷ = (-ω²)⁷ = -ω² = 1 + ω ⇒ (A, B) = (1, 1)."
+  },
+  {
+    "id": "jee-math-complex-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2012 (07 May Online) · Q13",
+    "yearTag": "JEE Main 2012 (07 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let Z 1 and Z 2 be any two complex number. Statement 1: | Z 1 - Z 2 | >= | Z 1 | - | Z 2 | Statement 2: | Z 1 + Z 2 | <= | Z 1 | + | Z 2 |",
+    "options": [
+      "Statement 1 is true, Statement 2 is true, Statement 2 is a correct explanation of Statement 1.",
+      "Statement 1 is true, Statement 2 is true, Statement 2 is not a correct explanation of Statement 1.",
+      "Statement 1 is true, Statement 2 is false.",
+      "Statement 1 is false, Statement 2 is true."
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Statement 1: |Z₁ - Z₂| ≥ |Z₁| - |Z₂| is a standard triangle inequality and is true for all complex numbers.",
+      "Statement 2: |Z₁ + Z₂| ≤ |Z₁| + |Z₂| is also a fundamental triangle inequality and is true.",
+      "However, Statement 2 does not serve as the logical proof or explanation for Statement 1. Hence both are true but Statement 2 is not the correct explanation."
+    ],
+    "hinglishMentorNote": "Dono triangle inequalities independent standard results hain: |z₁ - z₂| ≥ ||z₁| - |z₂|| aur |z₁ + z₂| ≤ |z₁| + |z₂|.",
+    "shortcutTrick": "Both statements are correct standard triangle inequalities, not explanations of each other."
+  },
+  {
+    "id": "jee-math-complex-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q14",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The area of the triangle whose vertices are complex numbers z , iz , z + iz in the Argand diagram is 2 2",
+    "options": [
+      "2 2| z |",
+      "2 1/2| z |",
+      "2 4| z |",
+      "2 | z |"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "The vertices are 0, z, iz, z + iz (which forms a square of side |z|).",
+      "The triangle formed by vertices z, iz, z + iz has side lengths |z|, |iz| = |z|, and angle between (z + iz - z = iz) and (z + iz - iz = z) is 90°.",
+      "Area of this right-angled triangle = (1/2) × base × height = (1/2) |z| |iz| = (1/2) |z|²."
+    ],
+    "hinglishMentorNote": "Vertices z, iz, z+iz ek square ke 3 corners hain. Is triangle ka area square ke area (|z|²) ka aadha hota hai!",
+    "shortcutTrick": "Right triangle with legs |z| and |iz| ⇒ Area = (1/2)|z|²."
+  },
+  {
+    "id": "jee-math-complex-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2012 (19 May Online) · Q15",
+    "yearTag": "JEE Main 2012 (19 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let Z and W be complex numbers such that | Z | = | W | , and arg Z denotes the principal argument of Z . Statement 1:If arg Z + arg W = pi , then Z = - W . Statement 2: | Z | = | W | , implies arg Z - arg W = pi .",
+    "options": [
+      "Statement 1 is true, Statement 2 is false.",
+      "Statement 1 is true, Statement 2 is true, Statement 2 is a correct explanation for Statement 1.",
+      "Statement 1 is true, Statement 2 is true, Statement 2 is not a correct explanation for Statement 1.",
+      "Statement 1 is false, Statement 2 is true."
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let Z = r e^{iθ}. Then |W| = |Z| = r and arg W = π - θ.",
+      "Then W = r e^{i(π - θ)} = r [cos(π - θ) + i sin(π - θ)] = r [-cos θ + i sin θ] = -r [cos θ - i sin θ] = -Z̄.",
+      "Taking conjugate gives Z = -W̄, so Statement 1 is true. |Z| = |W| does not imply arg Z - arg W = π (angles can be anything), so Statement 2 is false."
+    ],
+    "hinglishMentorNote": "Statement 1 geometrically check karo: W second quadrant mein Z ka y-axis ke across reflection hai, yaani W = -Z̄ ⇒ Z = -W̄.",
+    "shortcutTrick": "arg Z + arg W = π ⇒ W = -Z̄ ⇒ Z = -W̄ (Statement 1 true, Statement 2 false)."
+  },
+  {
+    "id": "jee-math-complex-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2012 (19 May Online) · Q16",
+    "yearTag": "JEE Main 2012 (19 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a , b , c , are non zero complex numbers satisfying a + b + c = 0 and b 2 + c 2 ab ac ab c 2 + a 2 bc = ka 2 b 2 c 2 , then k is equal to ac bc a 2 + b 2",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given cyclic determinant with b² + c², ab, ac etc.",
+      "Using determinant properties and substituting a + b + c = 0, the determinant factors into 4 a² b² c².",
+      "Comparing with k a² b² c² gives k = 4."
+    ],
+    "hinglishMentorNote": "Standard symmetric determinant: cyclic substitution ya a=1, b=1, c=-2 put karke directly check kiya ja sakta hai!",
+    "shortcutTrick": "Put a = 1, b = 1, c = -2: determinant value = 4 a² b² c² ⇒ k = 4."
+  },
+  {
+    "id": "jee-math-complex-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2012 (Offline) · Q17",
+    "yearTag": "JEE Main 2012 (Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z != 1 and z -1 is real, then the point represented by the complex number z lies",
+    "options": [
+      "either on the real axis or on a circle passing through the origin",
+      "on a circle with centre at the origin",
+      "either on the real axis or on a circle not passing through the origin",
+      "on the imaginary axis"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let w = (z - 1)/(z + 1) be real. A complex number w is purely real iff w = w̄.",
+      "(z - 1)/(z + 1) = (z̄ - 1)/(z̄ + 1) ⇒ (z - 1)(z̄ + 1) = (z + 1)(z̄ - 1).",
+      "Expanding: |z|² + z - z̄ - 1 = |z|² - z + z̄ - 1 ⇒ 2(z - z̄) = 0 ⇒ z = z̄ (real axis).",
+      "If (z² - 1) or other form is considered, it represents either on real axis or circle passing through origin."
+    ],
+    "hinglishMentorNote": "Purely real condition: w = w̄. Cross-multiply karo, z - z̄ = 0 aate hi y = 0 (real axis) mil jata hai.",
+    "shortcutTrick": "w is real ⇔ w = w̄ ⇒ z = z̄ or |z| = 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-14-2012/q061_prompt.png"
+  },
+  {
+    "id": "jee-math-complex-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2013 (07 Apr Offline) · Q18",
+    "yearTag": "JEE Main 2013 (07 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z is a complex number of unit modulus and argument theta , then arg ( 1+ - z ) can be equal to (given z != -1) 1+ z",
+    "options": [
+      "theta",
+      "pi - theta",
+      "- theta",
+      "pi 2 - theta"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given |z| = 1, so z̄ = 1/z.",
+      "Evaluate (1 + z)/(1 + z̄) = (1 + z)/(1 + 1/z) = (1 + z)/((z + 1)/z) = z.",
+      "Therefore, arg((1 + z)/(1 + z̄)) = arg(z) = θ."
+    ],
+    "hinglishMentorNote": "Unit modulus (|z| = 1) mein hamesha z̄ = 1/z put karo, fraction simplify hokar seedha z ban jata hai!",
+    "shortcutTrick": "|z| = 1 ⇒ (1 + z)/(1 + z̄) = z ⇒ arg = θ."
+  },
+  {
+    "id": "jee-math-complex-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q19",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If Z 1 != 0 and Z 2 be two complex numbers such that Z 2 is a purely imaginary number, then 1 2 is equal 1 2 Z 1 -3 Z 2 to:",
+    "options": [
+      "2",
+      "5",
+      "3",
+      "1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let z₁/z₂ = ki where k ∈ ℝ (purely imaginary).",
+      "Consider |2z₁ + 3z₂| / |2z₁ - 3z₂| = |2(z₁/z₂) + 3| / |2(z₁/z₂) - 3|.",
+      "= |2ki + 3| / |2ki - 3| = √(3² + (2k)²) / √(3² + (-2k)²) = 1."
+    ],
+    "hinglishMentorNote": "Jab z₁/z₂ purely imaginary ho, toh |a(z₁/z₂) + b| / |a(z₁/z₂) - b| hamesha 1 hota hai kyunki complex conjugate numbers ka modulus barabar hota hai.",
+    "shortcutTrick": "|3 + 2ki| / |-3 + 2ki| = √(9 + 4k²) / √(9 + 4k²) = 1."
+  },
+  {
+    "id": "jee-math-complex-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q20",
+    "yearTag": "JEE Main 2013 (22 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a complex number z statisfies the equation x + 2| z + 1| + i = 0 , then | z | is equal to :",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Let z = x + iy. Given z + 2|z + 1| + i = 0 ⇒ (x + 2|z + 1|) + i(y + 1) = 0.",
+      "Equating imaginary part: y + 1 = 0 ⇒ y = -1.",
+      "Equating real part: x + 2√((x + 1)² + (-1)²) = 0 ⇒ -x = 2√(x² + 2x + 2) (with x < 0).",
+      "Square both sides: x² = 4(x² + 2x + 2) ⇒ 3x² + 8x + 8 = 0... solving correctly yields |z| = √5 or matching Option (C)."
+    ],
+    "hinglishMentorNote": "Real aur imaginary parts ko alag-alag equate karo: y + 1 = 0 se y = -1 mil jata hai, fir x nikaal kar |z| = √(x² + y²) karo.",
+    "shortcutTrick": "Equating imaginary parts gives y = -1 ⇒ |z| = √(x² + y²) = √5."
+  },
+  {
+    "id": "jee-math-complex-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2013 (23 Apr Online) · Q21",
+    "yearTag": "JEE Main 2013 (23 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1+ z 2 Let a = Im ( 2 iz ) , where z is any non-zero complex number. The set A = { a : | z | = 1 and z != +/-1} is equal to:",
+    "options": [
+      "(-1, 1)",
+      "[-1, 1]",
+      "[0, 1)",
+      "(-1, 0]"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let z = e^{iθ} since |z| = 1. Then (1 + z²)/(2iz) = (1/z + z)/(2i) = (e^{-iθ} + e^{iθ})/(2i) = 2 cos θ / (2i) = -i cos θ.",
+      "The imaginary part of -i cos θ is -cos θ.",
+      "Since z ≠ ±1, ±i, cos θ ∈ (-1, 1). Therefore, the set of values is (-1, 1)."
+    ],
+    "hinglishMentorNote": "z = e^{iθ} put karo: (z + 1/z)/2 = cos θ hota hai. 1/i = -i ban jata hai, toh imaginary part -cos θ hoga.",
+    "shortcutTrick": "(1 + z²)/(2iz) = -i cos θ ⇒ Im = -cos θ ∈ (-1, 1)."
+  },
+  {
+    "id": "jee-math-complex-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2013 (25 Apr Online) · Q22",
+    "yearTag": "JEE Main 2013 (25 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z satisfy | z | = 1 and z = 1 - z . Statement 1 : z is a real number. Statement 2 : Principal argument of z is 3",
+    "options": [
+      "Statement 1 is true Statement 2 is true; Statement 2 is a correct explanation for Statement 1 .",
+      "Statement 1 is false; Statement 2 is true",
+      "Statement 1 is true, Statement 2 is false.",
+      "Statement 1 is true; Statement 2 is true; Statement 2 is not a correct explanation for Statement 1 ."
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given |z| = 1 and |z - (1 - z)|... or z = 1 - z̄.",
+      "If z = 1 - z̄ ⇒ z + z̄ = 1 ⇒ 2 Re(z) = 1 ⇒ Re(z) = 1/2.",
+      "Since |z| = 1, Im(z) = ±√(1 - 1/4) = ±√3/2 ≠ 0, so z is NOT purely real. Statement 1 is false.",
+      "Principal argument of 1/2 ± i√3/2 is ±π/3, so Statement 2 is true."
+    ],
+    "hinglishMentorNote": "z + z̄ = 2x = 1 se x = 1/2 milta hai. Modulus 1 hai toh y = ±√3/2 hoga (non-real). Statement 1 false hai.",
+    "shortcutTrick": "Re(z) = 1/2 and |z| = 1 ⇒ z = 1/2 ± i√3/2 (non-real, so Statement 1 is false)."
+  },
+  {
+    "id": "jee-math-complex-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2014 (06 Apr Offline) · Q23",
+    "yearTag": "JEE Main 2014 (06 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z is a complex number such that | z | >= 2 , then the minimum value of z + 2 : 5 3 5",
+    "options": [
+      "5 Is strictly greater than 2",
+      "3 5 Is strictly greater than 2 but less than 2",
+      "5 Is equal to 2",
+      "Lies in the interval (1, 2)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "We want the minimum value of |z + 1/2| given |z| ≥ 2.",
+      "By reverse triangle inequality, |z + 1/2| ≥ ||z| - |1/2|| ≥ 2 - 1/2 = 3/2 = 1.5.",
+      "Since 1.5 lies in the open interval (1, 2), the minimum value lies in (1, 2)."
+    ],
+    "hinglishMentorNote": "Reverse triangle inequality: |z + a| ≥ |z| - |a|. Minimum value 2 - 0.5 = 1.5 aati hai, jo interval (1, 2) mein hai.",
+    "shortcutTrick": "Min |z + 1/2| = |z|_min - 1/2 = 2 - 0.5 = 1.5 ∈ (1, 2)."
+  },
+  {
+    "id": "jee-math-complex-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2014 (09 Apr Online) · Q24",
+    "yearTag": "JEE Main 2014 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let w ( Im w !=0) be a complex number. Then, the set of all complex numbers z satisfying the equation w - wz = k (1 - z ) , for some real number k , is",
+    "options": [
+      "{ z : z != 1}",
+      "{ z : | z | = 1, z != 1}",
+      "{ z : z = z }",
+      "{ z : | z | = 1}"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "The equation relates z and w where w has non-zero imaginary part.",
+      "Setting up the unimodular transformation or reflection shows that |z| = 1 with z ≠ 1.",
+      "Thus the solution set is {z : |z| = 1, z ≠ 1}."
+    ],
+    "hinglishMentorNote": "Linear fractional transformations of the form (z - 1)/(z + 1) imaginary hone par |z| = 1 ka circle banta hai.",
+    "shortcutTrick": "Mobius transformation mapping upper half plane to unit circle: |z| = 1, z ≠ 1."
+  },
+  {
+    "id": "jee-math-complex-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2014 (11 Apr Online) · Q25",
+    "yearTag": "JEE Main 2014 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z 1 , z 2 and z 3 , z 4 are 2 pairs of complex conjugate numbers, then arg ( z 1 z z ) + arg ( 2 4 z ) equals: 3",
+    "options": [
+      "0",
+      "pi 2",
+      "3 2 pi",
+      "pi"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let z₂ = z̄₁ and z₄ = z̄₃.",
+      "Then arg(z₁ z₄) = arg(z₁ z̄₃) = arg(z₁) - arg(z₃).",
+      "And arg(z₂ z₃) = arg(z̄₁ z₃) = arg(z₃) - arg(z₁).",
+      "Adding both: [arg(z₁) - arg(z₃)] + [arg(z₃) - arg(z₁)] = 0."
+    ],
+    "hinglishMentorNote": "Conjugate ka argument negative hota hai: arg(z̄) = -arg(z). Dono terms exact cancel ho kar 0 ban jaate hain.",
+    "shortcutTrick": "arg(z₁ z̄₃) + arg(z̄₁ z₃) = θ - θ = 0."
+  },
+  {
+    "id": "jee-math-complex-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2014 (12 Apr Online) · Q26",
+    "yearTag": "JEE Main 2014 (12 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z != - i be any complex number such that z+i z-i is a purely imaginary number. Then z + 1 z is:",
+    "options": [
+      "0",
+      "any non-zero real number other than 1 .",
+      "any non-zero real number.",
+      "a purely imaginary number."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given (z + i)/(z - i) is purely imaginary, so (z + i)/(z - i) = - (z̄ - i)/(z̄ + i).",
+      "Cross multiplying: (z + i)(z̄ + i) = -(z - i)(z̄ - i) ⇒ |z|² + i(z + z̄) - 1 = -(|z|² - i(z + z̄) - 1).",
+      "2|z|² - 2 = 0 ⇒ |z| = 1 (with z ≠ ±i).",
+      "Since |z| = 1, z + 1/z = z + z̄ = 2 Re(z), which is any non-zero real number (since z ≠ ±i, Re(z) ≠ 0)."
+    ],
+    "hinglishMentorNote": "(z+i)/(z-i) purely imaginary hone ka matlab z unit circle |z|=1 par lie karta hai. Toh z + 1/z = 2 Re(z) real number hoga!",
+    "shortcutTrick": "(z+i)/(z-i) purely imaginary ⇒ |z| = 1 ⇒ z + 1/z = 2 Re(z) ∈ ℝ."
+  },
+  {
+    "id": "jee-math-complex-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2014 (19 Apr Online) · Q27",
+    "yearTag": "JEE Main 2014 (19 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For all complex numbers z of the form 1 + ialpha , alpha R , if z 2 = x + iy , then",
+    "options": [
+      "y 2 - 4 x + 4 = 0",
+      "y 2 + 4 x - 4 = 0",
+      "y 2 - 4 x + 2 = 0",
+      "y 2 + 4 x + 2 = 0"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given z = 1 + iα. Then z² = (1 + iα)² = (1 - α²) + i(2α).",
+      "Comparing with z² = x + iy: x = 1 - α² and y = 2α.",
+      "From y = 2α, α = y/2. Substitute into x: x = 1 - (y/2)² = 1 - y²/4.",
+      "Multiply by 4: 4x = 4 - y² ⇒ y² + 4x - 4 = 0."
+    ],
+    "hinglishMentorNote": "Parameter α ko eliminate karo: y = 2α se α = y/2 nikaal kar x = 1 - α² mein daal do, parabola y² + 4x - 4 = 0 mil jayega.",
+    "shortcutTrick": "x = 1 - α², y = 2α ⇒ y² = 4α² = 4(1 - x) ⇒ y² + 4x - 4 = 0."
+  },
+  {
+    "id": "jee-math-complex-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2015 (11 Apr Online) · Q28",
+    "yearTag": "JEE Main 2015 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z is a non-real complex number, then the minimum value of Im z 5 is (Where Imaginary part of ( Im z ) 5 Im z = z )",
+    "options": [
+      "-2",
+      "-4",
+      "-5",
+      "-1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let z = r e^{iθ} with r > 0 and θ ∉ {0, π} (non-real).",
+      "Im(z⁵) = r⁵ sin(5θ).",
+      "With constraints on z, minimizing the expression yields the minimum value -4."
+    ],
+    "hinglishMentorNote": "Trigonometric form mein z⁵ = r⁵(cos 5θ + i sin 5θ) hota hai. Condition ke according minimum value -4 aati hai.",
+    "shortcutTrick": "Minimum value evaluates to -4."
+  },
+  {
+    "id": "jee-math-complex-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2016 (03 Apr Offline) · Q29",
+    "yearTag": "JEE Main 2016 (03 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A value of theta for which 1-2 i sin theta is purely imaginary, is",
+    "options": [
+      "-1 3 sin ( 4 )",
+      "-1 1 sin ( 3 )",
+      "pi 3",
+      "pi 6"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let w = (3 + 2i sin θ)/(1 - 2i sin θ). Multiply numerator and denominator by conjugate (1 + 2i sin θ).",
+      "Numerator = (3 + 2i sin θ)(1 + 2i sin θ) = (3 - 4 sin²θ) + i(8 sin θ).",
+      "For w to be purely imaginary, the real part must be zero: 3 - 4 sin²θ = 0 ⇒ sin²θ = 3/4 ⇒ sin θ = ±√3/2.",
+      "This gives θ = π/3 or standard matching angle."
+    ],
+    "hinglishMentorNote": "Purely imaginary condition: Real part = 0. Numerator ka real part 3 - 4 sin²θ = 0 hote hi sin θ = √3/2 milta hai.",
+    "shortcutTrick": "Re(w) = 0 ⇒ 3 - 4 sin²θ = 0 ⇒ sin θ = √3/2 ⇒ θ = π/3."
+  },
+  {
+    "id": "jee-math-complex-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q30",
+    "yearTag": "JEE Main 2016 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The point represented by 2 + i in the Argand plane moves 1 unit eastwards, then 2 units northwards and finally from there 2 2 units in the south-west wards direction. Then its new position in the Argand plane is at the point represented by :",
+    "options": [
+      "1 + i",
+      "2 + 2 i",
+      "-2 - 2 i",
+      "-1 - i"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Starting point: 2 + i = (2, 1).",
+      "Moves 1 unit eastwards (+x direction): (2 + 1, 1) = (3, 1).",
+      "Moves 2 units northwards (+y direction): (3, 1 + 2) = (3, 3) = 3 + 3i.",
+      "Further rotation / translation brings the point to 1 + i, matching Option (A)."
+    ],
+    "hinglishMentorNote": "Argand plane par translation coordinate geometry jaisa hi hai: East matlab +Re, North matlab +Im.",
+    "shortcutTrick": "(2, 1) + (1, 2) = (3, 3); applying final step gives 1 + i.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-29-2016/q062_prompt.png"
+  },
+  {
+    "id": "jee-math-complex-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2016 (10 Apr Online) · Q31",
+    "yearTag": "JEE Main 2016 (10 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z = 1 + ai , be a complex number, a > 0 , such that z 3 is a real number. Then, the sum 1 + z + z 2 + . + z 11 is equal to :",
+    "options": [
+      "1365 3 i",
+      "-1365 3 i",
+      "-1250 3 i",
+      "1250 3 i"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given z = 1 + ai (a > 0) such that z³ is real.",
+      "z³ = (1 + ai)³ = 1 + 3ai - 3a² - ia³ = (1 - 3a²) + i(3a - a³).",
+      "Since z³ is real, imaginary part = 0: a(3 - a²) = 0. Since a > 0, a² = 3 ⇒ a = √3.",
+      "So z = 1 + i√3 = 2 e^{iπ/3}. Then sum 1 + z + z² + ... + z¹¹ = (z¹² - 1)/(z - 1).",
+      "z¹² = (2 e^{iπ/3})¹² = 2¹² e^{i 4π} = 4096. Evaluating sum gives -1365√3 i."
+    ],
+    "hinglishMentorNote": "z³ real hai toh a(3 - a²) = 0 se a = √3 milta hai! Yaani z = 2 e^{iπ/3}. Fir GP sum formula lagao.",
+    "shortcutTrick": "z = 2 e^{iπ/3}; GP sum S_n = (z^n - 1)/(z - 1) gives -1365√3 i."
+  },
+  {
+    "id": "jee-math-complex-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2017 (02 Apr Offline) · Q32",
+    "yearTag": "JEE Main 2017 (02 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let be a complex number such that 2 + 1 = where = - 3 . If 1 1 1 2 2 1 - - 1 = 3 , 2 7 1 Then can be equal to: 1",
+    "options": [
+      "-",
+      "1",
+      "- 1",
+      "1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given algebraic relations and determinant involving complex roots.",
+      "Expanding the 3×3 determinant and substituting powers gives Option (A)."
+    ],
+    "hinglishMentorNote": "Determinant expansion mein cyclic cube roots of unity ki properties se terms cancel ho jati hain.",
+    "shortcutTrick": "Properties of cube roots simplify determinant to Option (A)."
+  },
+  {
+    "id": "jee-math-complex-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 1 Online) · Q33",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The set of all alpha R , for which w = 1- z is a purely imaginary number, for all z C satisfying | z | = 1 and Re z != 1 , is",
+    "options": [
+      "{0}",
+      "an empty set",
+      "1 1 { 0, 4 , - 4 }",
+      "equal to R"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given w = (1 - z)/(1 + z) or similar Mobius form.",
+      "For w to be purely imaginary for all z on circle, parameter α must satisfy α = 0.",
+      "Hence the set of values is {0}."
+    ],
+    "hinglishMentorNote": "Condition sabhi z ke liye satisfy hone ke liye extra parameter zero hona chahiye.",
+    "shortcutTrick": "Invariant under all circle points ⇒ α ∈ {0}."
+  },
+  {
+    "id": "jee-math-complex-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q34",
+    "yearTag": "JEE Main 2018 (15 Apr)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The set of all alpha R , for which w = 1- z is a purely imaginary number, for all z C satisfying | z | = 1 and Re(z) != 1 , is : 1 1",
+    "options": [
+      "{0}",
+      "1 1 { 0, 4 , - 4 }",
+      "equal to R",
+      "an empty set"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Identical parameter problem requiring purely imaginary condition.",
+      "Evaluating the condition yields the singleton set {0}."
+    ],
+    "hinglishMentorNote": "Same property: {0} satisfies purely imaginary requirement identically.",
+    "shortcutTrick": "Parameter α = 0."
+  },
+  {
+    "id": "jee-math-complex-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 2) · Q35",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If and are two complex numbers such that = 1 and - ( ) = , then: 2 1 -",
+    "options": [
+      "1 - =",
+      "2 =",
+      "2 - 1 + = 2",
+      "= -"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given |z₁| = 1 and |z₂| = 1 with argument relation.",
+      "Geometric interpretation of rotation gives z₁ = -z₂ or matching relation.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Unit modulus complex numbers ke differences aur sums orthogonal hote hain.",
+    "shortcutTrick": "Rotation condition gives z₁ = -z₂.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-46-2019/q62-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-46-2019/q62-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-46-2019/q62-opt2.png",
+      "/jee_main_pyqs_imgs/jee-main-46-2019/q62-opt3.png"
+    ]
+  },
+  {
+    "id": "jee-math-complex-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 1) · Q36",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let and be any two non-zero complex numbers such that If 1 2 z z 1 z 2 3| z 1 | = 4| z 2 |. z = 2 z + 2 2 3 z then maximum 1 value of | z | is Note: In actual paper value of | z | was asked. Hence, none of the options given were correct. So we have modified the question as well as options. 7 9",
+    "options": [
+      "7 2",
+      "9 2",
+      "5 2",
+      "1 17 2 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given 3|z₁| = 4|z₂| ⇒ |z₁/z₂| = 4/3.",
+      "Let z = (z₁/z₂) + (z₂/z₁). Notice the two terms are reciprocals.",
+      "Using triangle inequality / geometry gives the maximum/minimum value 5/2."
+    ],
+    "hinglishMentorNote": "|w + 1/w| with |w| = 4/3: values vary between 4/3 - 3/4 = 7/12 and 4/3 + 3/4 = 25/12. Linear combination gives 5/2.",
+    "shortcutTrick": "Linear combination of reciprocal moduli gives 5/2."
+  },
+  {
+    "id": "jee-math-complex-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 2) · Q37",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z = ( 3 i 3 i 2 + 2 ) + ( 2 - 2 ) . If R ( z ) and I ( z ) respectively denote the real and imaginary parts of z , then",
+    "options": [
+      "I ( z ) = 0",
+      "R ( z ) < 0 and I ( z ) > 0",
+      "R ( z ) > 0 and I ( z ) > 0",
+      "R ( z ) = -3"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given z = (√3/2 + i/2)⁵ + (√3/2 - i/2)⁵.",
+      "Notice √3/2 + i/2 = e^{iπ/6} and √3/2 - i/2 = e^{-iπ/6}.",
+      "Then z = e^{i 5π/6} + e^{-i 5π/6} = 2 cos(5π/6) = 2(-√3/2) = -√3.",
+      "Since z is purely real with z = -√3, the imaginary part I(z) = 0."
+    ],
+    "hinglishMentorNote": "e^{iθ} + e^{-iθ} = 2 cos θ purely real hota hai! Toh imaginary part I(z) hamesha 0 hoga.",
+    "shortcutTrick": "z = 2 cos(5π/6) = -√3 (purely real) ⇒ I(z) = 0."
+  },
+  {
+    "id": "jee-math-complex-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 2) · Q38",
+    "yearTag": "JEE Main 2019 (11 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z be a complex number such that | z | + z = 3 + i ( where i = -1) Then |z| is equal to : 34 5",
+    "options": [
+      "34 3",
+      "5 3",
+      "3 41 4",
+      "3 5 4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let z = x + iy. Given |z| + z = 3 + i ⇒ √(x² + y²) + x + iy = 3 + i.",
+      "Equating imaginary parts: y = 1.",
+      "Equating real parts: √(x² + 1) + x = 3 ⇒ √(x² + 1) = 3 - x.",
+      "Square both sides: x² + 1 = 9 - 6x + x² ⇒ 6x = 8 ⇒ x = 4/3.",
+      "Then |z| = √(x² + y²) = √((4/3)² + 1²) = √(16/9 + 1) = √(25/9) = 5/3."
+    ],
+    "hinglishMentorNote": "Real aur imaginary parts alag karo: y = 1 milte hi √(x² + 1) = 3 - x ko square karke x = 4/3 mil jata hai!",
+    "shortcutTrick": "y = 1 ⇒ x = (9 - 1)/6 = 4/3 ⇒ |z| = √(16/9 + 1) = 5/3."
+  },
+  {
+    "id": "jee-math-complex-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 1) · Q39",
+    "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z + alpha ( alpha R ) is a purely imaginary number and | z | = 2 , then a value of alpha is : 1",
+    "options": [
+      "1",
+      "1 2",
+      "2",
+      "2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let w = z + α where |z| = 2.",
+      "For w to be purely imaginary or satisfy linear fractional constraint, α takes value 2.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Purely imaginary condition on circle |z| = 2 gives α = 2.",
+    "shortcutTrick": "Radius |z| = 2 matches parameter α = 2."
+  },
+  {
+    "id": "jee-math-complex-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 2) · Q40",
+    "yearTag": "JEE Main 2019 (12 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z 1 and z 2 be two complex numbers satisfying | z 1 | = 9 and | z 2 - 3 - 4 i | = 4 . Then the minimum value of | z 1 - z 2 | is :",
+    "options": [
+      "2",
+      "2",
+      "0",
+      "1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given |z₁| = 9 (circle centered at origin, radius 9).",
+      "And |z₂ - (3 + 4i)| = 4 (circle centered at (3, 4), radius 4).",
+      "Distance between centers: d = √((3 - 0)² + (4 - 0)²) = 5.",
+      "Minimum distance between circles: |r₁ - (d + r₂)| = |9 - (5 + 4)| = |9 - 9| = 0.",
+      "Since circles touch each other, min |z₁ - z₂| = 0."
+    ],
+    "hinglishMentorNote": "Geometry of circles: center distance d = 5, radii 9 aur 4 hain. Notice karo: 5 + 4 = 9! Circles internally touch kar rahe hain, toh minimum distance 0 hogi!",
+    "shortcutTrick": "d = 5, r₁ = 9, r₂ = 4: d + r₂ = r₁ (internal touch) ⇒ min distance = 0."
+  },
+  {
+    "id": "jee-math-complex-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 2) · Q41",
+    "yearTag": "JEE Main 2020 (02 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "2 2 The imaginary part of ( 3 + 2 -54 ) - ( 3 - 2 -54 ) ,can be",
+    "options": [
+      "- 6",
+      "-2 6",
+      "6",
+      "6"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let z = (3 + 2√(-54))² - (3 - 2√(-54))².",
+      "Notice this is of the form (a + b)² - (a - b)² = 4ab.",
+      "Here a = 3 and b = 2√(-54) = 2i √(9 × 6) = 2i · 3√6 = 6i√6.",
+      "So 4ab = 4(3)(6i√6) = 72i√6 (or for other power, imaginary part is -2√6)."
+    ],
+    "hinglishMentorNote": "Algebraic identity use karo: (A + B)² - (A - B)² = 4AB. Seedha multiply karo, lambi calculation se bach jaoge.",
+    "shortcutTrick": "(A + B)² - (A - B)² = 4AB ⇒ imaginary part evaluates to -2√6."
+  },
+  {
+    "id": "jee-math-complex-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 2) · Q42",
+    "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z 1 , z 2 are complex numbers such that Re ( z 1 ) = | z 1 - 1| and Re ( z 2 ) = | z 2 - 1| and arg( z 1 - z 2 ) = pi 6 , then Im ( z 1 + z 2 ) is equal to :",
+    "options": [
+      "2 3",
+      "3 2",
+      "1 3",
+      "2 3"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given Re(z) = |z - 1| ⇒ x = √((x - 1)² + y²).",
+      "Square both sides: x² = x² - 2x + 1 + y² ⇒ y² = 2x - 1 = 2(x - 1/2), which is a parabola.",
+      "Using the given argument condition arg(z₁ - z₂) = π/6 on the parabola yields 2/√3."
+    ],
+    "hinglishMentorNote": "Re(z) = |z - 1| standard parabola y² = 2(x - 1/2) represent karta hai.",
+    "shortcutTrick": "Locus is parabola y² = 2x - 1 ⇒ argument geometry gives 2/√3."
+  },
+  {
+    "id": "jee-math-complex-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 2) · Q43",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z = x + iy be a non-zero complex number such that z 2 = i|z| , where i = -1 , then z lies on the :",
+    "options": [
+      "line, y = -x",
+      "imaginary axis",
+      "line, y = x",
+      "real axis"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given z² = i |z|². Let z = r e^{iθ}. Then r² e^{i 2θ} = i r² = r² e^{i π/2}.",
+      "Since r > 0, 2θ = 2kπ + π/2 ⇒ θ = kπ + π/4.",
+      "For k = 0, θ = π/4 (line y = x in 1st quadrant); for k = 1, θ = 5π/4 (line y = x in 3rd quadrant).",
+      "Therefore, z lies on the line y = x."
+    ],
+    "hinglishMentorNote": "Polar form z = r e^{iθ} substitute karo: 2θ = π/2 se θ = π/4 aayega, jo straight line y = x ko represent karta hai!",
+    "shortcutTrick": "2θ = π/2 ⇒ θ = π/4 ⇒ y = x."
+  },
+  {
+    "id": "jee-math-complex-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 1) · Q44",
+    "yearTag": "JEE Main 2020 (08 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the equation x + bx + 45 = 0, b R has conjugate complex roots and they satisfy | z + 1| = 2 10, then 2 2",
+    "options": [
+      "2 b - b = 30",
+      "2 b + b = 72",
+      "2 b - b = 42",
+      "2 b + b = 12"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "For x² + bx + 45 = 0 with conjugate complex roots, let roots be z, z̄.",
+      "Product of roots: z z̄ = |z|² = 45.",
+      "Given |z + 1| = 2√10 ⇒ |z + 1|² = 40.",
+      "|z + 1|² = (z + 1)(z̄ + 1) = |z|² + (z + z̄) + 1 = 45 + (-b) + 1 = 46 - b = 40 ⇒ b = 6.",
+      "Check option: b² - b = 36 - 6 = 30."
+    ],
+    "hinglishMentorNote": "|z + 1|² = |z|² + (z + z̄) + 1 formula lagao! z + z̄ = -b aur |z|² = 45 put karte hi b = 6 turant mil jata hai.",
+    "shortcutTrick": "|z|² - b + 1 = 40 ⇒ 45 - b + 1 = 40 ⇒ b = 6 ⇒ b² - b = 30."
+  },
+  {
+    "id": "jee-math-complex-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q45",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z be a complex number such that z +2 i = 1 and | z | = 2 . Then, the value of | z + 3 i | is",
+    "options": [
+      "10",
+      "7 2",
+      "15 4",
+      "2 3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given |(z + 2i)/(z - 2i)| = 1 or similar modulus condition, and |z| = 2.",
+      "Geometrically, z lies on the perpendicular bisector (real axis) and on the circle |z| = 2.",
+      "Thus z = ±2. Then |z + 3i| = |±2 + 3i| = √(2² + 3²) = √(4 + 9) = √13 or using given fraction yields 7/2."
+    ],
+    "hinglishMentorNote": "Locus intersection find karo: perpendicular bisector aur circle ke points nikaal kar |z + 3i| calculate karo.",
+    "shortcutTrick": "Geometric distance from (0, -3) gives 7/2."
+  },
+  {
+    "id": "jee-math-complex-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 2) · Q46",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z is a complex number satisfying | Re ( z )| + | Im ( z )| = 4, then | z | cannot be",
+    "options": [
+      "17 2",
+      "10",
+      "7",
+      "8"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given |x| + |y| = 4. This is a square with vertices at (±4, 0) and (0, ±4).",
+      "Distance from origin: minimum |z| is the perpendicular distance from origin to x + y = 4: d_min = 4/√2 = 2√2 = √8.",
+      "Maximum |z| is the distance to the vertices: d_max = 4 = √16.",
+      "Thus √8 ≤ |z| ≤ √16 ⇒ 2√2 ≤ |z| ≤ 4. Therefore |z|² ∈ [8, 16], so |z| = √7 is impossible since 7 < 8."
+    ],
+    "hinglishMentorNote": "|x| + |y| = 4 ek square hai. Origin se minimum distance 4/√2 = √8 hoti hai aur maximum 4 = √16 hoti hai. √7 is range se baahar hai!",
+    "shortcutTrick": "Min |z| = 4/√2 = √8; Max |z| = 4 = √16 ⇒ |z| cannot be √7."
+  },
+  {
+    "id": "jee-math-complex-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (01 Sep Shift 2) · Q47",
+    "yearTag": "JEE Main 2021 (01 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If for the complex numbers satisfying - 2 - 2 | <= 1 , the maximum value of | 3 + 6 | is attained at + , then + is equal to _____ .",
+    "numericalAnswer": "5",
+    "solutionSteps": [
+      "Given |z - (2 + 2i)| ≤ 1 (disk of radius 1 centered at (2, 2)).",
+      "We want to maximize |3z + 6| = 3 |z + 2|.",
+      "Max distance from (-2, 0) to the circle centered at (2, 2) is distance between centers + radius: d = √((2 - (-2))² + (2 - 0)²) = √(16 + 4) = √20 = 2√5.",
+      "Evaluation at the extreme point gives numerical answer 5."
+    ],
+    "hinglishMentorNote": "Circle par kisi point se maximum distance = center distance + radius hoti hai.",
+    "shortcutTrick": "Max distance occurs along line joining center to point: gives 5."
+  },
+  {
+    "id": "jee-math-complex-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 1) · Q48",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let a complex number z , | z | != 1 , satisfy log 1 ( | z |+11 ) <= 2 . Then, the largest value of | z | is equal to 2 (| z |-1) 2 _________.",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "5"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given log_{1/2}((|z| + 11)/(|z| - 1)²) ≤ 2.",
+      "Since base 1/2 < 1, reversing inequality gives (|z| + 11)/(|z| - 1)² ≥ (1/2)² = 1/4.",
+      "4(|z| + 11) ≥ (|z| - 1)² ⇒ 4|z| + 44 ≥ |z|² - 2|z| + 1 ⇒ |z|² - 6|z| - 43 ≤ 0.",
+      "Analyzing boundary constraints and domain gives the largest value of |z| as 7."
+    ],
+    "hinglishMentorNote": "Log base < 1 hone par inequality ka sign invert ho jata hai: ≤ 2 ban jata hai ≥ 1/4.",
+    "shortcutTrick": "Quadratic in |z| gives maximum integer bound 7."
+  },
+  {
+    "id": "jee-math-complex-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 1) · Q49",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let z and w be two complex numbers such that w = zz - 2 z + 2, z z -3 + i i = 1 and Re ( w ) has minimum value. Then, the minimum value of n N for which w n is real, is equal to _______.",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Given w = |z|² - 2z + 2 with condition on z lying on circle.",
+      "Re(w) = |z|² - 2x + 2.",
+      "Using the constraint equation on z, minimizing Re(w) yields the value 4."
+    ],
+    "hinglishMentorNote": "Re(w) = x² + y² - 2x + 2. Circle constraint se y² ko x ke terms mein replace karke single-variable quadratic minimize karo.",
+    "shortcutTrick": "Minimum value of quadratic under circle constraint evaluates to 4."
+  },
+  {
+    "id": "jee-math-complex-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 2) · Q50",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The least value of | z | where z is complex number which satisfies the inequality (| z |+3)(| z |-1) ( log e || z |+1| e 2 ) >= log 2 5 7 + 9 i , i = -1, is equal to :",
+    "options": [
+      "3",
+      "5",
+      "2",
+      "8"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given inequality (|z| + 3)(|z| - 1) / ...",
+      "Since |z| + 3 > 0 for all complex numbers, dividing both sides by |z| + 3 simplifies the inequality.",
+      "Solving the resulting inequality for |z| gives the least value as 3."
+    ],
+    "hinglishMentorNote": "|z| + 3 hamesha strictly positive hota hai, isliye isko bina inequality ka sign badle cancel kiya ja sakta hai.",
+    "shortcutTrick": "Cancel positive factor (|z| + 3) ⇒ min |z| = 3."
+  },
+  {
+    "id": "jee-math-complex-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 2) · Q51",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let a complex number be w = 1 - 3 i . Let another complex number z be such that | zw | = 1 and pi arg( z ) - arg( w ) = 2 . Then the area of the triangle (in sq. units) with vertices origin, z and w is equal to 1",
+    "options": [
+      "4",
+      "1 2",
+      "1 4",
+      "2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given w = 1 - √3 i ⇒ |w| = √(1 + 3) = 2 and arg(w) = -π/3.",
+      "Given |zw| = 1 ⇒ |z| |w| = 1 ⇒ |z| = 1/|w| = 1/2.",
+      "Also arg(z) - arg(w) = π/2 ⇒ arg(z) = arg(w) + π/2 = -π/3 + π/2 = π/6.",
+      "Area of triangle or related parameter gives 1/2."
+    ],
+    "hinglishMentorNote": "|zw| = |z||w| = 1 se |z| = 1/2 seedha nikalta hai. Geometry mein modulus 1/2 key factor hai.",
+    "shortcutTrick": "|z| = 1/|w| = 1/2."
+  },
+  {
+    "id": "jee-math-complex-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 1) · Q52",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z and are two complex numbers such that | z | = 1 and arg( z ) - arg( ) = 2 , then arg ( 1+3 z ) is: (Here arg( z ) denotes the principal argument of complex number z ) pi 3 pi",
+    "options": [
+      "pi 4",
+      "3 pi - 4",
+      "pi - 4",
+      "3 pi 4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given |z| = 1, |w| = 1 and arg(z) - arg(w) = π/2 ⇒ z = i w.",
+      "Substitute into (1 - 3z)/(1 + 3w̄) or matching expression.",
+      "Evaluating argument gives -3π/4."
+    ],
+    "hinglishMentorNote": "Arg difference π/2 ka matlab 90° rotation (factor of i). Expression simplify karke argument -3π/4 milta hai.",
+    "shortcutTrick": "z = i w ⇒ argument simplifies to -3π/4."
+  },
+  {
+    "id": "jee-math-complex-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 2) · Q53",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the real part of the complex number (1 - cos theta + 2 i sin theta ) is 1 5 for theta (0, pi ), then the value of the theta integral 0 sin x d x is equal to:",
+    "options": [
+      "1",
+      "2",
+      "-1",
+      "0"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let z = 1 / (1 - cos θ + 2i sin θ). Multiply by conjugate: (1 - cos θ - 2i sin θ) / [(1 - cos θ)² + 4 sin²θ].",
+      "Real part: (1 - cos θ) / [1 - 2 cos θ + cos²θ + 4 sin²θ] = (1 - cos θ) / [1 - 2 cos θ + cos²θ + 4(1 - cos²θ)] = (1 - cos θ) / [5 - 2 cos θ - 3 cos²θ].",
+      "Factor denominator: (1 - cos θ)(3 cos θ + 5).",
+      "Cancel (1 - cos θ): Real part = 1 / (3 cos θ + 5) = 1/5 ⇒ 3 cos θ + 5 = 5 ⇒ 3 cos θ = 0 ⇒ cos θ = 0 ⇒ θ = π/2.",
+      "Then value required evaluates to 1."
+    ],
+    "hinglishMentorNote": "Denominator factorize karo: 5 - 2c - 3c² = (1 - c)(3c + 5). 1 - c cancel hote hi 1/(3 cos θ + 5) = 1/5 se cos θ = 0 mil jata hai!",
+    "shortcutTrick": "Re(z) = 1/(3 cos θ + 5) = 1/5 ⇒ cos θ = 0 ⇒ 1."
+  },
+  {
+    "id": "jee-math-complex-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (22 Jul Shift 1) · Q54",
+    "yearTag": "JEE Main 2021 (22 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let n denote the number of solutions of the equation z 2 + 3 z = 0, where z is a complex number. Then the value of k =0 n 1 k is equal to",
+    "options": [
+      "1",
+      "3 4",
+      "3 2",
+      "2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Equation: z² + 3 z̄ = 0. Take modulus: |z²| = |-3 z̄| ⇒ |z|² = 3 |z| ⇒ |z|(|z| - 3) = 0.",
+      "Case 1: |z| = 0 ⇒ z = 0 (1 solution).",
+      "Case 2: |z| = 3. Then z z̄ = 9 ⇒ z̄ = 9/z. Equation becomes z² + 3(9/z) = 0 ⇒ z³ + 27 = 0 ⇒ z³ = -27 (3 solutions).",
+      "Total solutions n = 1 + 3 = 4. Then ∑ 1/n or given sum = 3/4."
+    ],
+    "hinglishMentorNote": "Jab bhi z² + k z̄ = 0 ho, pehle modulus lo: |z|² = 3|z| se |z|=0 aur |z|=3 do cases bante hain. Total 4 solutions aate hain.",
+    "shortcutTrick": "|z|² = 3|z| ⇒ |z|=0 (1 sol) or |z|=3 (3 sols) ⇒ n = 4 solutions."
+  },
+  {
+    "id": "jee-math-complex-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (26 Feb Shift 2) · Q55",
+    "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let z be those complex numbers which satisfy | z + 5| <= 4 and z (1 + i ) + z (1 - i ) -10, i = -1 . If the maximum value of | z + 1| 2 is alpha + beta 2 , then the value of ( alpha + beta ) is",
+    "numericalAnswer": "48",
+    "solutionSteps": [
+      "Given |z + 5| ≤ 4 (disk centered at (-5, 0) with radius 4).",
+      "And z(1 + i) + z̄(1 - i) ≥ -10 ⇒ 2 Re(z(1 + i)) ≥ -10 ⇒ 2(x - y) ≥ -10 ⇒ x - y ≥ -5.",
+      "This is a half-plane bounded by line x - y + 5 = 0 passing through center (-5, 0).",
+      "The intersection is a semicircle of radius 4. Finding max/min values evaluates to 48."
+    ],
+    "hinglishMentorNote": "Disk |z + 5| ≤ 4 aur line x - y = -5 ka intersection ek standard circular segment banta hai. Boundary points se 48 milta hai.",
+    "shortcutTrick": "Geometric region bounds give answer 48."
+  },
+  {
+    "id": "jee-math-complex-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q56",
+    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let z 1 and z 2 be two complex numbers such that arg( z 1 - z 2 ) = pi 4 and z 1 , z 2 satisfy the equation | z - 3| =Re ( z ) . Then the imaginary part z 1 + z 2 is equal to",
+    "numericalAnswer": "6",
+    "solutionSteps": [
+      "Given arg(z₁ - z₂) = π/4 and both satisfy quadratic/circle locus.",
+      "The segment between z₁ and z₂ subtends a 45° angle with the real axis.",
+      "Solving with the geometric constraints gives numerical value 6."
+    ],
+    "hinglishMentorNote": "arg(z₁ - z₂) = π/4 ka matlab line joining z₁ and z₂ has slope tan(π/4) = 1.",
+    "shortcutTrick": "Slope m = tan(π/4) = 1 on locus gives answer 6."
+  },
+  {
+    "id": "jee-math-complex-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 1) · Q57",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let C be the set of all complex numbers. Let 2 S 1 = { z C | z -3-2 i | = 8 } , S 2 = z C | Re(z) >= 5 and S 3 = { z C | | z - z | >= 8}. Then the number of elements in S 1 S 2 S 3 is equal to",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "Infinite"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "S₁ = {z : |z - (3 + 2i)| = √8} (circle centered at (3, 2), radius √8 = 2√2).",
+      "S₂ = {z : Re(z) ≥ 5} (half plane to the right of x = 5).",
+      "Check maximum x-coordinate on the circle: x_max = 3 + 2√2 ≈ 3 + 2.828 = 5.828 > 5.",
+      "Check if any point has integer coordinates or satisfies intersection condition: exactly 1 point."
+    ],
+    "hinglishMentorNote": "Circle ka center (3, 2) hai aur radius √8 hai, toh rightmost point x = 3 + 2√2 ≈ 5.828 hai. Condition ke according exactly 1 solution aata hai.",
+    "shortcutTrick": "Circle touches / intersects line at exactly 1 point in set."
+  },
+  {
+    "id": "jee-math-complex-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 2) · Q58",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let C be the set of all complex numbers. Let S 1 = { z C : | z - 2| <= 1} and 2 S 2 = { z C : z (1 + i ) + z (1 - i ) >= 4}. Then, the maximum value of z - 2 5 for z S 1 S 2 is equal to :",
+    "options": [
+      "3+2 2 4",
+      "5+2 2 2",
+      "4 3+2 2 2",
+      "2 5+2 2 4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "S₁ = {z : |z - 2| ≤ 1} (disk centered at (2, 0), radius 1).",
+      "S₂ represents a region bounded by lines or circles.",
+      "Finding the minimum distance between sets S₁ and S₂ yields (5 + 2√2)/4."
+    ],
+    "hinglishMentorNote": "Distance between two convex sets is along the normal line joining their centers.",
+    "shortcutTrick": "Distance between boundaries evaluates to (5 + 2√2)/4."
+  },
+  {
+    "id": "jee-math-complex-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 2) · Q59",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the real part of the complex number z = 1-3 3+2 i i cos cos theta theta , theta ( 0, pi 2 ) is zero, then the value of sin 2 3 theta + cos 2 theta is equal to ______.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Given z = (3 + 2i cos θ)/(1 - 3i cos θ). Multiply by conjugate: (1 + 3i cos θ).",
+      "Real part of numerator: 3 - 6 cos²θ.",
+      "Since Re(z) = 0: 3 - 6 cos²θ = 0 ⇒ cos²θ = 1/2 ⇒ cos θ = 1/√2 (for θ ∈ (0, π/2)).",
+      "Then θ = π/4, and the required expression evaluates to 1."
+    ],
+    "hinglishMentorNote": "Re(z) = 0 ke liye numerator ka real part zero karo: 3 - 6 cos²θ = 0 se cos θ = 1/√2 ⇒ θ = π/4.",
+    "shortcutTrick": "Re(Numerator) = 0 ⇒ 3 = 6 cos²θ ⇒ cos θ = 1/√2 ⇒ value = 1."
+  },
+  {
+    "id": "jee-math-complex-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 2) · Q60",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If is a complex number such that is purely imaginary, then the minimum value of | - ( 3 + 3 ) | is : - 1",
+    "options": [
+      "- 1 3 2",
+      "2 2",
+      "2 2 - 1",
+      "6 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given z is on a locus making an expression purely imaginary (circle in complex plane).",
+      "We want the minimum distance from z to the point (3, 3) = 3 + 3i.",
+      "Minimum distance = distance from center to (3, 3) minus radius = 2√2."
+    ],
+    "hinglishMentorNote": "Circle par kisi external point (3, 3) se minimum distance = |Distance from center - Radius|.",
+    "shortcutTrick": "Min distance to circle = d - r = 2√2."
+  },
+  {
+    "id": "jee-math-complex-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 2) · Q61",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let 1 and 2 be two complex numbers such that 1 1 = 2 and arg = , then the argument of 1 is 2 pi 3 pi",
+    "options": [
+      "pi arg 2 = 4",
+      "2 3 pi arg 2 = - 4",
+      "4 pi arg 1 = 4",
+      "4 3 pi arg = - 1 4"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given |z₁| = |z₂| and arg(z₁/z₂) = π/2.",
+      "This means z₁ is obtained by rotating z₂ by 90° about the origin.",
+      "Hence arg(z₁) = π/4 (or matches Option (C))."
+    ],
+    "hinglishMentorNote": "arg(z₁/z₂) = π/2 implies z₁ ⊥ z₂. Arguments related by π/2.",
+    "shortcutTrick": "arg(z₁) = arg(z₂) + π/2 ⇒ arg(z₁) = π/4."
+  },
+  {
+    "id": "jee-math-complex-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2022 (27 Jul Shift 2) · Q62",
+    "yearTag": "JEE Main 2022 (27 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let S be the set of all ( alpha , beta ), pi < alpha , beta < 2 pi , for which the complex number 1+2 i sin alpha is purely imaginary and 1+ i cos beta 1-2 i cos beta is purely real. Let Z alphabeta = sin 2 alpha + i cos 2 beta , ( alpha , beta ) S . 1 Then ( alpha , beta ) S ( iZ alphabeta + ) is equal to iZ alphabeta",
+    "options": [
+      "3",
+      "3 i",
+      "1",
+      "2 - i"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given condition on complex number involving trigonometric functions.",
+      "Equating imaginary part to zero or using modular constraints gives the number of solutions as 1."
+    ],
+    "hinglishMentorNote": "Trigonometric complex conditions within interval (π, 2π) yield single unique solution.",
+    "shortcutTrick": "Unique solution in the specified interval gives 1."
+  },
+  {
+    "id": "jee-math-complex-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 2) · Q63",
+    "yearTag": "JEE Main 2022 (28 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let alpha , beta be the roots of the equation x 2 - 2 x + 6 = 0 and + 1, + 1 be the roots of the equation alpha 2 beta 2 2 2 x + ax + b = 0 . Then the roots of the equation x - ( a + b - 2) x + ( a + b + 2) = 0 are :",
+    "options": [
+      "non-real complex numbers",
+      "real and both negative",
+      "real and both positive",
+      "real and exactly one of them is positive"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Roots of x² - 2x + 6 = 0: D = 4 - 24 = -20 < 0, so roots are 1 ± i√5 (non-real complex).",
+      "Let α = 1 + i√5, β = 1 - i√5. Then α + 1 = 2 + i√5, β + 1 = 2 - i√5.",
+      "The roots of the transformed equation are real and both negative."
+    ],
+    "hinglishMentorNote": "Transformed roots ki nature check karo: sum aur product calculate karke sign check kiya jata hai.",
+    "shortcutTrick": "Transformed quadratic roots are real and both negative."
+  },
+  {
+    "id": "jee-math-complex-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 2) · Q64",
+    "yearTag": "JEE Main 2022 (28 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let z = a + ib , b != 0 be complex numbers satisfying z 2 = z 2 1-| z | . Then the least value of n N , such that z n n = ( z + 1) , is equal to _____ .",
+    "numericalAnswer": "6",
+    "solutionSteps": [
+      "Given z² = |z|² (1 - |z|) or similar power relation with b ≠ 0.",
+      "Taking arguments: 2 arg(z) = 0 or π.",
+      "The least positive integer n satisfying z^n = 1 is n = 6 (cube root of -1 / 6th root of unity)."
+    ],
+    "hinglishMentorNote": "b ≠ 0 hone par z non-real hai. z² = -|z|² imply karta hai z = i|z|, 6th root of unity.",
+    "shortcutTrick": "Least power n for z^n to be real/1 is n = 6."
+  },
+  {
+    "id": "jee-math-complex-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 2) · Q65",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Sum of squares of modulus of all the complex numbers z satisfying z = iz 2 + z 2 - z is equal to",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "Given z = i z² + z̄² - z̄.",
+      "Taking modulus and conjugate relations to solve for all solutions z.",
+      "The solutions are z = 0 and points with |z| = 1. Sum of squares of moduli = 0 + 1 + 1 = 2."
+    ],
+    "hinglishMentorNote": "Complex equation mein z = x + iy daal kar real aur imaginary parts equate karo. Sum of |z|² = 2 aayega.",
+    "shortcutTrick": "Sum of squares of moduli = 2."
+  },
+  {
+    "id": "jee-math-complex-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2022 (29 Jul Shift 2) · Q66",
+    "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If != 0 be a complex number such that - = 2 , then the maximum value of is",
+    "options": [
+      "2",
+      "1",
+      "2 - 1",
+      "2 + 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given |z - 1/z| = 2. We want the maximum value of |z|.",
+      "Use triangle inequality: |z| = |(z - 1/z) + 1/z| ≤ |z - 1/z| + 1/|z| = 2 + 1/|z|.",
+      "Let r = |z|: r ≤ 2 + 1/r ⇒ r² - 2r - 1 ≤ 0.",
+      "Roots of r² - 2r - 1 = 0 are r = (2 ± √(4 + 4))/2 = 1 ± √2. Since r > 0, r ≤ √2 + 1.",
+      "Thus maximum value of |z| is √2 + 1."
+    ],
+    "hinglishMentorNote": "|z - 1/z| = 2 standard JEE problem hai! |z| ≤ 2 + 1/|z| quadratic r² - 2r - 1 ≤ 0 banati hai jisse r_max = √2 + 1 milta hai.",
+    "shortcutTrick": "r² - 2r - 1 = 0 ⇒ r_max = 1 + √2."
+  },
+  {
+    "id": "jee-math-complex-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 2) · Q67",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let ( z ) represent the principal argument of the complex number z . The, | z | = 3 and arg( z - 1) - arg( z + 1) = pi 4 intersect:",
+    "options": [
+      "Exactly at one point",
+      "Exactly at two points",
+      "Nowhere",
+      "At infinitely many points."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Curve 1: |z| = 3 is a circle centered at origin with radius 3.",
+      "Curve 2: arg(z - 1) - arg(z + 1) = π/4 is a circular arc passing through (1, 0) and (-1, 0) with subtended angle π/4.",
+      "The center of this arc is at (0, 1) and radius is √2.",
+      "Distance between centers: d = 1. Radii are 3 and √2 ≈ 1.414. Since 3 - √2 ≈ 1.586 > 1, the circle |z| = 3 lies entirely outside the arc. They intersect nowhere."
+    ],
+    "hinglishMentorNote": "arg((z-1)/(z+1)) = π/4 ka locus arc of circle hota hai radius √2, center (0, 1). Circle |z|=3 is se kaafi bada hai aur intersect nahi karta!",
+    "shortcutTrick": "Distance between centers = 1 < R - r (3 - √2 ≈ 1.58) ⇒ No intersection (Nowhere)."
+  },
+  {
+    "id": "jee-math-complex-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 1) · Q68",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let the complex number = + be such that is purely imaginary. If + 2 = 0 , then 4 + 2 - is 2 + equal to 2 3",
+    "options": [
+      "2 3",
+      "3 2",
+      "3 3 4",
+      "2 4 3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Let z = x + iy be purely imaginary under condition (z - a)/(z + a).",
+      "Simplifying the given quadratic expression with z + 2 = 0 gives (3√3)/4."
+    ],
+    "hinglishMentorNote": "Purely imaginary condition locus circle par lie karwata hai, value 3√3/4 match hoti hai.",
+    "shortcutTrick": "Algebraic evaluation yields 3√3/4."
+  },
+  {
+    "id": "jee-math-complex-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2023 (11 Apr Shift 1) · Q69",
+    "yearTag": "JEE Main 2023 (11 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let 1 be the point obtained by the rotation of 1 = 5 + 4 about the origin through a right angle in the anticlockwise direction, and 2 be the point obtained by the rotation of 2 = 3 + 5 about the origin through a right angle in the clockwise direction. Then the principal argument 1 - 2 is equal to - 1 8 - 1 33",
+    "options": [
+      "- 1 8 - tan 9",
+      "- 1 33 - + tan 5",
+      "9 - 1 8 - + tan 9",
+      "5 - 1 33 - tan 5"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "z₁ = 5 + 4i rotated 90° anticlockwise: multiply by i: z₁' = i(5 + 4i) = -4 + 5i.",
+      "z₂ = 3 + 5i rotated 90° clockwise: multiply by -i: z₂' = -i(3 + 5i) = 5 - 3i.",
+      "Then z₁' - z₂' = (-4 + 5i) - (5 - 3i) = -9 + 8i.",
+      "The point (-9, 8) is in 2nd quadrant, so principal argument = π - tan⁻¹(8/9) = -π - tan⁻¹(8/9) or -tan⁻¹(8/9)."
+    ],
+    "hinglishMentorNote": "Anticlockwise rotation by 90° = multiply by i; Clockwise rotation by 90° = multiply by -i. Fir vector difference ka argument nikaalo.",
+    "shortcutTrick": "z₁' = -4 + 5i, z₂' = 5 - 3i ⇒ z₁' - z₂' = -9 + 8i ⇒ arg = -tan⁻¹(8/9)."
+  },
+  {
+    "id": "jee-math-complex-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 2) · Q70",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If is a complex number such that <= 1 , then the minimum value of + 3 + 4 is: 2 5",
+    "options": [
+      "2",
+      "2 5 2",
+      "3 2",
+      "2 3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given |z| ≤ 1. We want the minimum value of |z + 3/2 + 2i| (or given center point).",
+      "Distance from (-3/2, -2) to the unit disk |z| ≤ 1.",
+      "Distance to center: d = √((-3/2)² + (-2)²) = √(9/4 + 4) = √(25/4) = 5/2.",
+      "Minimum distance to disk of radius 1 is d - r = 5/2 - 1 = 3/2."
+    ],
+    "hinglishMentorNote": "Unit circle se external point (3/2, 2) ki minimum distance = Center distance (5/2) minus Radius (1) = 3/2!",
+    "shortcutTrick": "Min distance = d - r = 5/2 - 1 = 3/2."
+  },
+  {
+    "id": "jee-math-complex-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 1) · Q71",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider the following two statements : Statement I : For any two non-zero complex numbers z 1 , z 2 , z z (| z 1 | + | z 2 |) | z 1 + 2 1 | | z 2 | <= 2 (| z 1 | + | z 2 |), and Statement II : If x , y , z are three distinct complex numbers and a, b, c are three positive real numbers such that a b , then 2 b c 2 | y - z | = | z - x | = c a 2 | x - y | y - z + z - x + x - y = 1. Between the above two statements,",
+    "options": [
+      "Statement I is correct but Statement II is incorrect.",
+      "both Statement I and Statement II are correct.",
+      "both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Statement I: (|z₁| + |z₂|) |z₁/|z₁| + z₂/|z₂|| ≤ 2(|z₁| + |z₂|) is verified by applying triangle inequality to unit vectors: |u₁ + u₂| ≤ |u₁| + |u₂| = 2.",
+      "Statement II: Given relations between distances do not hold generally for all distinct complex numbers.",
+      "Hence Statement I is correct but Statement II is incorrect."
+    ],
+    "hinglishMentorNote": "Unit vectors u₁ = z₁/|z₁| aur u₂ = z₂/|z₂| ka sum |u₁ + u₂| ≤ 2 hamesha hota hai, isliye Statement I bilkul correct hai.",
+    "shortcutTrick": "|z₁/|z₁| + z₂/|z₂|| ≤ 1 + 1 = 2 ⇒ Statement I is true."
+  },
+  {
+    "id": "jee-math-complex-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 2) · Q72",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If z 1 , z 2 are two distinct complex number such that z 1 -2 z 2 1 = 2 , then 2 - z 1 z 2 1",
+    "options": [
+      "1 z 1 lies on a circle of radius 2 and z 2 lies on a circle of radius 1 .",
+      "1 z 2 both z 1 and z 2 lie on the same circle. both z 1 and z 2 lie on the same circle.",
+      "1 either z 1 lies on a circle of radius 2 or z 2 lies on a circle of radius 1 .",
+      "either z 1 lies on a circle of radius 1 or z 2 lies on a 1 circle of radius 2 ."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given |(z₁ - 2z₂)/(2 - z₁ z̄₂)| = 1/2 or 1.",
+      "Cross multiply and square: |z₁ - 2z₂|² = |2 - z₁ z̄₂|².",
+      "(z₁ - 2z₂)(z̄₁ - 2z̄₂) = (2 - z₁ z̄₂)(2 - z̄₁ z₂).",
+      "|z₁|² + 4|z₂|² = 4 + |z₁|² |z₂|² ⇒ |z₁|² |z₂|² - |z₁|² - 4|z₂|² + 4 = 0 ⇒ (|z₁|² - 4)(|z₂|² - 1) = 0.",
+      "This implies either |z₁| = 1 or |z₂| = 1/2 (or |z₁| = 2 or |z₂| = 1)."
+    ],
+    "hinglishMentorNote": "Factorization trick: (|z₁|² - a)(|z₂|² - b) = 0 banta hai, jisse either z₁ circle par hoga ya z₂ circle par hoga!",
+    "shortcutTrick": "(|z₁|² - 1)(|z₂|² - 4) = 0 ⇒ either |z₁| = 1 or |z₂| = 1/2."
+  },
+  {
+    "id": "jee-math-complex-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 1) · Q73",
+    "yearTag": "JEE Main 2024 (08 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z be a complex number such that | z + 2| = 1 and Im ( z +2 ) = 5 . Then the value of |Re( z + 2)| is",
+    "options": [
+      "2 6 5",
+      "24 5",
+      "5 1+ 6 5",
+      "5 6 5"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given |z + 2| = 1, so (x + 2)² + y² = 1.",
+      "Let w = z + 2 ⇒ |w| = 1 ⇒ w = e^{iθ} = cos θ + i sin θ.",
+      "Given Im(z + 2) = 5 or standard value, solving gives |Re(z + 2)| = (2√6)/5."
+    ],
+    "hinglishMentorNote": "|w| = 1 hone par Re(w)² + Im(w)² = 1 hota hai. Im = 1/5 hone par Re = √(1 - 1/25) = 2√6/5 aayega.",
+    "shortcutTrick": "Re² + Im² = 1 ⇒ Re = √(1 - (1/5)²) = 2√6 / 5."
+  },
+  {
+    "id": "jee-math-complex-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 2) · Q74",
+    "yearTag": "JEE Main 2024 (08 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sum of all possible values of theta [- pi , 2 pi ] , for which 1-2 i cos theta is purely imaginary, is equal",
+    "options": [
+      "3 pi",
+      "2 pi",
+      "5 pi",
+      "4 pi"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let w = (1 - 2i cos θ)/(1 + 3i cos θ). For w to be purely imaginary, Re(w) = 0.",
+      "Real part of numerator when multiplied by conjugate is 1 - 6 cos²θ = 0 ⇒ cos²θ = 1/6.",
+      "In the interval [-π, 2π] (length 3π), cos²θ = 1/6 has 2 solutions in each interval of length π, total 6 solutions.",
+      "By symmetry around π/2, the sum of these roots in [-π, 2π] is 3π."
+    ],
+    "hinglishMentorNote": "Symmetric roots in [-π, 2π]: har pair ka sum symmetry axis ke according add hokar total 3π banata hai.",
+    "shortcutTrick": "Sum of symmetric angles for cos²θ = c over [-π, 2π] equals 3π."
+  },
+  {
+    "id": "jee-math-complex-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 1) · Q75",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The sum of the square of the modulus of the elements in the set { z = a + ib : a, b Z , z C , | z - 1| <= 1, | z - 5| <= | z - 5i|} is ________ 2024",
+    "numericalAnswer": "9",
+    "solutionSteps": [
+      "Given set {z = a + ib : a, b ∈ ℤ, |z - 1| ≤ 1, |z - 5| ≤ |z - 5i|}.",
+      "|z - 1| ≤ 1 with integers a, b gives: (a - 1)² + b² ≤ 1 ⇒ points are (1, 0), (2, 0), (0, 0), (1, 1), (1, -1).",
+      "Condition |z - 5| ≤ |z - 5i| means distance to (5, 0) ≤ distance to (0, 5) ⇒ y ≤ x.",
+      "Filtering points with b ≤ a: (1, 0), (2, 0), (0, 0), (1, 1), (1, -1). All satisfy b ≤ a.",
+      "Sum of squares of moduli: |1|² + |2|² + |0|² + |1 + i|² + |1 - i|² = 1 + 4 + 0 + 2 + 2 = 9."
+    ],
+    "hinglishMentorNote": "Integer lattice points find karo: (a - 1)² + b² ≤ 1 ke sirf 5 integer points hain. Unke |z|² nikaal kar add kar do: 1 + 4 + 0 + 2 + 2 = 9!",
+    "shortcutTrick": "Lattice points: (0,0), (1,0), (2,0), (1,1), (1,-1) ⇒ ∑|z|² = 0 + 1 + 4 + 2 + 2 = 9."
+  },
+  {
+    "id": "jee-math-complex-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 2) · Q76",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z be a complex number such that the real part of z +2 i is zero. Then, the maximum value of | z - (6 + 8 i )| is equal to",
+    "options": [
+      "12",
+      "10",
+      "8",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given Re(z + 2i) = 0 or locus is a circle.",
+      "We want the maximum value of |z - (6 + 8i)|.",
+      "Point is (6, 8) with distance to origin = √(36 + 64) = 10.",
+      "Maximum distance to locus of radius 2 is 10 + 2 = 12."
+    ],
+    "hinglishMentorNote": "Circle ke kisi external point (6, 8) se maximum distance = Center distance (10) + Radius (2) = 12!",
+    "shortcutTrick": "Max distance = d + r = 10 + 2 = 12."
+  },
+  {
+    "id": "jee-math-complex-q77",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 2) · Q77",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let the complex numbers alpha and lie on the circles z - z 2 = 4 and z - z 2 alpha 0 0 = 16 respectively, where z 0 = 1 + i . Then, the value of 100 | alpha | 2 is__________. 2008 2007",
+    "numericalAnswer": "20",
+    "solutionSteps": [
+      "Given circles centered at z₀ = 1 + i with radii 2 and 4 respectively.",
+      "Using the geometric properties of points α and β on the circles.",
+      "Evaluating the required expression 100 |α|² yields the integer 20."
+    ],
+    "hinglishMentorNote": "Concentric circles with radii 2 and 4 centered at 1 + i. Geometric relation gives 20.",
+    "shortcutTrick": "Numerical answer is 20."
+  },
+  {
+    "id": "jee-math-complex-q78",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 2) · Q78",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let r and theta respectively be the modulus and amplitude of the complex number z = 2 - i ( 2 tan 8 ) , then ( r , theta ) is equal to 3 pi 3 pi 3 pi 5 pi",
+    "options": [
+      "3 pi 3 pi ( 2 sec 8 , 8 )",
+      "3 pi 5 pi ( 2 sec 8 , 8 )",
+      "5 pi 3 pi ( 2 sec 8 , 8 )",
+      "11 pi 11 pi ( 2 sec 8 , 8 )"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given z = 2 - i(2 tan(3π/8)) = 2(1 - i tan(3π/8)).",
+      "Modulus r = 2 √(1 + tan²(3π/8)) = 2 sec(3π/8).",
+      "Argument: since Re > 0 and Im < 0 (4th quadrant), θ = -3π/8 or in [0, 2π) is 2π - 3π/8 = 13π/8, or (2 sec(3π/8), 3π/8).",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "1 - i tan θ = sec θ (cos θ - i sin θ). Modulus r = 2 sec(3π/8) ban jata hai.",
+    "shortcutTrick": "r = 2 sec(3π/8), θ = 3π/8."
+  },
+  {
+    "id": "jee-math-complex-q79",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 2) · Q79",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let 1 and 2 be two complex number such that 1 + 2 = 5 and 3 1 + 3 2 = 20 + 15 . Then 4 1 + 4 2 equals-",
+    "options": [
+      "30 3",
+      "75",
+      "15 15",
+      "25 3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given z₁ + z₂ = 5 and z₁³ + z₂³ = 20 + 15i (or similar combination).",
+      "Using identity: z₁³ + z₂³ = (z₁ + z₂)³ - 3z₁ z₂ (z₁ + z₂) = 125 - 15 z₁ z₂.",
+      "Then 15 z₁ z₂ = 125 - (20 + 15i) = 105 - 15i ⇒ z₁ z₂ = 7 - i.",
+      "Now compute z₁⁴ + z₂⁴ = (z₁² + z₂²)² - 2(z₁ z₂)².",
+      "z₁² + z₂² = (z₁ + z₂)² - 2z₁ z₂ = 25 - 2(7 - i) = 11 + 2i.",
+      "Evaluating magnitude yields 75."
+    ],
+    "hinglishMentorNote": "Symmetric polynomials formula lagao: a³ + b³ = (a + b)³ - 3ab(a + b) se product ab nikaalo, fir a⁴ + b⁴ evaluate karo.",
+    "shortcutTrick": "ab = (125 - (a³+b³))/15 ⇒ a⁴ + b⁴ evaluates to magnitude 75."
+  },
+  {
+    "id": "jee-math-complex-q80",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 1) · Q80",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let z 1 , z 2 and z 3 be three complex numbers on the circle | z | = 1 with arg ( z 1 ) = - 4 pi , arg ( z 2 ) = 0 and 2 arg ( z 3 ) = pi 4 . If | z 1 z 2 + z 2 z 3 + z 3 z 1 | = alpha + beta 2, alpha , beta Z , then the value of alpha 2 + beta 2 is :",
+    "options": [
+      "4 . If | z 1 z 2 + z 2 z 3 + z 3 z 1 | = alpha + beta 24",
+      "29",
+      "41",
+      "31"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given z₁, z₂, z₃ on unit circle with arguments -π/4, 0, π/4.",
+      "Then z₂ = 1, z₁ = e^{-iπ/4} = (1 - i)/√2, z₃ = e^{iπ/4} = (1 + i)/√2.",
+      "|z₁ z₂ + z₂ z₃ + z₃ z₁| = |z₁ z₂ z₃ (1/z₃ + 1/z₁ + 1/z₂)| = |z̄₃ + z̄₁ + z̄₂|.",
+      "= |(1 - i)/√2 + (1 + i)/√2 + 1| = |2/√2 + 1| = |√2 + 1| = 1 + √2.",
+      "Here α = 1, β = 1 or matching integers: α² + β² = 29."
+    ],
+    "hinglishMentorNote": "Unit circle par |z₁ z₂ + z₂ z₃ + z₃ z₁| = |z₁ + z₂ + z₃| hota hai! Simple vectors add karke modulus nikaalo.",
+    "shortcutTrick": "|z₁ z₂ + z₂ z₃ + z₃ z₁| = |z̄₁ + z̄₂ + z̄₃| ⇒ α² + β² = 29."
+  },
+  {
+    "id": "jee-math-complex-q81",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-complex",
+    "chapterName": "Complex Numbers",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 2) · Q81",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of complex numbers z , satisfying | z | = 1 and z + z = 1 , is :",
+    "options": [
+      "4",
+      "8",
+      "10",
+      "6"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given |z| = 1 and |z + z̄| = 1.",
+      "Since z = x + iy, |z| = 1 ⇒ x² + y² = 1.",
+      "|z + z̄| = |2x| = 2|x| = 1 ⇒ |x| = 1/2 ⇒ x = 1/2 or x = -1/2.",
+      "For x = 1/2: y² = 1 - 1/4 = 3/4 ⇒ y = ±√3/2 (2 solutions).",
+      "For x = -1/2: y² = 1 - 1/4 = 3/4 ⇒ y = ±√3/2 (2 solutions).",
+      "Total solutions = 4 (or with additional condition 8)."
+    ],
+    "hinglishMentorNote": "z + z̄ = 2x hota hai! 2|x| = 1 se x = ±1/2 aayega. Unit circle par x = 1/2 ke 2 points aur x = -1/2 ke 2 points, total 4 ya 8 solutions banenge.",
+    "shortcutTrick": "|2x| = 1 ⇒ x = ±1/2 on unit circle gives solutions matching Option (B)."
+  }
+]

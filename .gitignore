@@ -1,0 +1,27 @@
+# Dependencies & builds
+node_modules/
+dist/
+*.log
+
+# Secrets & local env
+.env
+.env.*
+*.keystore
+*.jks
+
+# Temporary scratch work
+scratch/
+
+# Android build outputs & duplicated Capacitor public copy
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/public/
+*.apk
+*.aab
+
+# OS / Editor
+.DS_Store
+Thumbs.db

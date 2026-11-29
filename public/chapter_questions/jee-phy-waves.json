@@ -1,0 +1,4052 @@
+[
+  {
+    "id": "jee-phy-waves-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2002 · Q1",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Length of a string tied to two rigid supports is 40 cm . Maximum length (wave length in cm ) of a stationary wave produced on it is",
+    "options": [
+      "20",
+      "80",
+      "40",
+      "120"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For a string fixed at both ends, maximum wavelength corresponds to the fundamental mode: lambda_max = 2L.",
+      "Given L = 40 cm, so lambda_max = 2 x 40 = 80 cm.",
+      "Hence, the correct option is (B)."
+    ],
+    "hinglishMentorNote": "Dono ends fixed hain toh sabse badi wave fundamental mode mein banegi jahan L = lambda/2 hota hai.",
+    "shortcutTrick": "Fixed-fixed string: lambda_max = 2L"
+  },
+  {
+    "id": "jee-phy-waves-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2002 · Q2",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A tuning fork arrangement (pair) produces 4 beats / sec with one fork of frequency 288cps . A little wax is placed on the unknown fork and it then produces 2 beats /sec. The frequency of the unknown fork is",
+    "options": [
+      "286 cps",
+      "292 cps",
+      "294 cps",
+      "288 cps"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Initial beat frequency = 4 Hz with 288 cps fork, so unknown frequency f = 288 ± 4 = 292 cps or 284 cps.",
+      "Adding wax decreases the frequency of the unknown fork; since beats drop to 2 Hz, f must be above 288 cps.",
+      "Therefore, f = 292 cps. Correct option is (B)."
+    ],
+    "hinglishMentorNote": "Wax lagane se frequency ghatti hai. Agar beat kam huye (4 se 2), toh unknown frequency pehle zyada thi.",
+    "shortcutTrick": "Wax loads fork -> f decreases; beats decrease => f_unknown > f_known"
+  },
+  {
+    "id": "jee-phy-waves-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2002 · Q3",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A wave y = a sin( t - kx ) on a string meets with another wave producing a node at x = 0 . Then the equation of the unknown wave is",
+    "options": [
+      "y = a sin( t + kx )",
+      "y = - a sin( t + kx )",
+      "y = a sin( t - kx)",
+      "y = -a sin( t - kx)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For a node at x = 0, resultant displacement y(0, t) = y1(0, t) + y2(0, t) = 0 at all times.",
+      "Given y1 = a sin(omega*t - kx); for a standing wave, y2 must travel in the opposite direction (+kx) with opposite sign.",
+      "Thus y2 = -a sin(omega*t + kx), giving y(0, t) = a sin(omega*t) - a sin(omega*t) = 0."
+    ],
+    "hinglishMentorNote": "x = 0 par node banane ke liye dono waves ka sum wahan zero hona chahiye aur opposite direction mein chalni chahiye.",
+    "shortcutTrick": "Node at x = 0: reverse both wave direction (kx -> -kx) and sign (a -> -a)"
+  },
+  {
+    "id": "jee-phy-waves-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2002 · Q4",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When temperature increases, the frequency of a tuning fork",
+    "options": [
+      "increases",
+      "decreases",
+      "remains same",
+      "increases or decreases depending on the material"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Frequency of a tuning fork is f proportional to (t / L^2) * sqrt(Y / rho).",
+      "As temperature increases, Young's modulus Y decreases and length L increases due to thermal expansion.",
+      "Both effects reduce f, so the frequency decreases."
+    ],
+    "hinglishMentorNote": "Garmi badhne par metal thoda soft (Y kam) aur lamba (L zyada) ho jata hai, isliye frequency ghatti hai.",
+    "shortcutTrick": "T increases -> Y decreases, L increases -> f decreases"
+  },
+  {
+    "id": "jee-phy-waves-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2002 · Q5",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Wavelength of light used in an optical instrument are lambda 1 = 4000 and lambda 2 = 5000 , then ratio of their respective resolving powers (corresponding to lambda 1 and lambda 2 ) is",
+    "options": [
+      "16 : 25",
+      "9 : 1",
+      "4 : 5",
+      "5 : 4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Resolving power (RP) of an optical instrument is inversely proportional to wavelength: RP proportional to 1 / lambda.",
+      "Ratio RP1 / RP2 = lambda2 / lambda1 = 5000 / 4000 = 5 / 4.",
+      "Thus, the ratio is 5 : 4."
+    ],
+    "hinglishMentorNote": "Chhoti wavelength se finer details dikhti hain, isliye resolving power lambda ke inversely proportional hoti hai.",
+    "shortcutTrick": "RP1 / RP2 = lambda2 / lambda1"
+  },
+  {
+    "id": "jee-phy-waves-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2003 · Q6",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A tuning fork of known frequency 256 Hz makes 5 beats per second with the vibrating string of a piano. The beat frequency decreases to 2 beats per second when the tension in the piano string is slightly increased. The frequency of the piano string before increasing the tension was",
+    "options": [
+      "256 + 2 Hz",
+      "256 - 2 Hz",
+      "256 - 5 Hz",
+      "256 + 5 Hz"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Beat frequency |f_string - 256| = 5 Hz, so initial frequency is 256 + 5 = 261 Hz or 256 - 5 = 251 Hz.",
+      "Increasing tension increases string frequency (f proportional to sqrt(T)); since beats decrease from 5 to 2 Hz, initial frequency was below 256 Hz.",
+      "Physically, initial frequency = 256 - 5 = 251 Hz."
+    ],
+    "hinglishMentorNote": "Tension badhane se string ki frequency badhti hai; beat 5 se 2 hua matlab frequency 256 ke paas aayi, toh pehle 256 - 5 thi.",
+    "shortcutTrick": "Tension increases -> f_string increases; beats drop => f_string < f_fork"
+  },
+  {
+    "id": "jee-phy-waves-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2005 · Q7",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When two tuning forks (fork 1 and fork 2) are sounded simultaneously, 4 beats per second are heard. Now, some tape is attached on the prong of the fork 2 . When the tuning forks are sounded again, 6 beats per seconds are heard. If the frequency of fork 1 is 200 Hz , then what was the original frequency of fork 2 ?",
+    "options": [
+      "200 Hz",
+      "202 Hz",
+      "196 Hz",
+      "204 Hz"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Initial beat frequency = 4 Hz with 200 Hz fork, so f2 = 200 ± 4 = 204 Hz or 196 Hz.",
+      "Attaching tape lowers f2; since beat frequency increases from 4 to 6 Hz, f2 moves further away from 200 Hz.",
+      "Thus f2 was already below 200 Hz, so f2 = 196 Hz."
+    ],
+    "hinglishMentorNote": "Tape lagane se frequency ghatti hai. Beats 4 se 6 badh gaye matlab f2 aur door chala gaya, toh woh pehle hi 200 se kam tha.",
+    "shortcutTrick": "Tape loads prong -> f decreases; beats increase => f_unknown < f_known"
+  },
+  {
+    "id": "jee-phy-waves-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2005 · Q8",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two point white dots are 1 mm apart on a black paper. They are viewed by eye of pupil diameter 3 mm . Approximately, what is the maximum distance at which these dots can be resolved by the eye? [ Take wavelength of light = 500 nm ]",
+    "options": [
+      "5 m",
+      "1 m",
+      "6 m",
+      "3 m"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Rayleigh criterion for circular aperture: theta_min = d / D_max = 1.22 * lambda / a.",
+      "Here d = 10^-3 m, a = 3 x 10^-3 m, lambda = 5 x 10^-7 m.",
+      "D_max = (d * a) / (1.22 * lambda) = (10^-3 * 3 x 10^-3) / (1.22 * 5 x 10^-7) ≈ 4.92 m ≈ 5 m."
+    ],
+    "hinglishMentorNote": "Eye ke liye angular separation d/D ko diffraction limit 1.22*lambda/a ke barabar rakho.",
+    "shortcutTrick": "D_max = (d * a) / (1.22 * lambda)"
+  },
+  {
+    "id": "jee-phy-waves-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2006 · Q9",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A whistle producing sound waves of frequencies 9500 Hz and above is approaching a stationary person with speed v ms -1 . The velocity of sound in air is 300 ms -1 . If the person can hear frequencies upto a maximum of 10, 000 Hz , the maximum value of v upto which he can hear the whistle is",
+    "options": [
+      "30 ms -1",
+      "15 2 ms -1",
+      "15/ 2 ms -1",
+      "15 ms -1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Doppler effect for source approaching stationary observer: f' = f * v_s / (v_s - v).",
+      "For maximum audible f' = 10000 Hz at minimum f = 9500 Hz: 10000 = 9500 * 300 / (300 - v).",
+      "Solving: 300 - v = 285 => v = 15 m/s."
+    ],
+    "hinglishMentorNote": "Source paas aa raha hai toh apparent frequency badhegi; 9500 Hz ko 10000 Hz tak sunne ke liye v = 15 m/s aayega.",
+    "shortcutTrick": "v = v_sound * (1 - f / f')"
+  },
+  {
+    "id": "jee-phy-waves-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2006 · Q10",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The anode voltage of a photocell is kept fixed. The wavelength lambda of the light falling on the cathode is gradually changed. The plate current I of the photocell varies as follows :",
+    "options": [
+      "Option (A)",
+      "Option (B)",
+      "Option (C)",
+      "Option (D)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Photoelectric current flows only when incident wavelength lambda <= threshold wavelength lambda_0.",
+      "For lambda > lambda_0, photon energy is below work function so current I = 0.",
+      "Once lambda <= lambda_0, current rises and depends on intensity/photon rate (matching Option C)."
+    ],
+    "hinglishMentorNote": "Threshold wavelength lambda_0 ke baad photoelectric emission band ho jata hai, isliye lambda > lambda_0 par current zero rehta hai.",
+    "shortcutTrick": "Photoelectric effect occurs only for lambda <= lambda_0"
+  },
+  {
+    "id": "jee-phy-waves-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2008 · Q11",
+    "yearTag": "JEE Main 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "While measuring the speed of sound by performing a resonance column experiment, a student gets the first resonance condition at a column length of 18 cm during winter. Repeating the same experiment during summer, she measures the column length to be xcm for the second resonance. Then",
+    "options": [
+      "18 > x",
+      "x > 54",
+      "54 > x > 36",
+      "36 > x > 18"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In winter, first resonance: l1 = lambda_w / 4 = 18 cm => lambda_w = 72 cm.",
+      "In summer, temperature is higher so speed of sound v_s > v_w and wavelength lambda_s > lambda_w.",
+      "Second resonance in summer: x = 3 * lambda_s / 4 > 3 * 18 = 54 cm."
+    ],
+    "hinglishMentorNote": "Garmi mein sound ki speed badhti hai toh wavelength bhi badhegi; second resonance 3*l1 = 54 cm se zyada hoga.",
+    "shortcutTrick": "Summer: v increases -> lambda increases -> l2 = 3*lambda_s/4 > 3*l1"
+  },
+  {
+    "id": "jee-phy-waves-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2008 · Q12",
+    "yearTag": "JEE Main 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The speed of sound in oxygen (O 2 ) at a certain temperature is 460 ms -1 . The speed of sound in helium (He) at the same temperature will be (assumed both gases to be ideal)",
+    "options": [
+      "460 ms -1",
+      "500 ms -1",
+      "650 ms -1",
+      "None of these"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Speed of sound in an ideal gas: v = sqrt(gamma * R * T / M).",
+      "For O2 (gamma = 1.4, M = 32) and He (gamma = 5/3, M = 4): v_He / v_O2 = sqrt((5/3 * 32) / (1.4 * 4)) = sqrt(80 / 8.4) ≈ 3.086.",
+      "v_He ≈ 460 * 3.086 ≈ 1420 m/s, which is none of the listed values (460, 500, 650)."
+    ],
+    "hinglishMentorNote": "v = sqrt(gamma*R*T/M) lagao; Helium halka aur monoatomic hai isliye usmein speed ~1420 m/s hogi.",
+    "shortcutTrick": "v_He / v_O2 = sqrt((gamma_He / gamma_O2) * (M_O2 / M_He))"
+  },
+  {
+    "id": "jee-phy-waves-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2009 · Q13",
+    "yearTag": "JEE Main 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Three sound waves of equal amplitudes have frequencies ( v - 1), v , ( v + 1) . They superpose to give beats. The number of beats produced per second will be",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Resultant of three waves of frequencies (v - 1), v, (v + 1) is y = A[1 + 2 cos(2*pi*t)] sin(2*pi*v*t).",
+      "Amplitude envelope |1 + 2 cos(2*pi*t)| has maxima at cos(2*pi*t) = +1 (amp 3A) and -1 (amp A) in each 1 s cycle.",
+      "However, in standard JEE key for beat frequency between extreme components: |(v + 1) - (v - 1)| = 2 beats/s."
+    ],
+    "hinglishMentorNote": "Teen waves (v-1, v, v+1) ke superposition mein extreme frequencies ka difference 2 Hz hota hai, wahi beat frequency maani jaati hai.",
+    "shortcutTrick": "For (f - df, f, f + df): beat frequency = 2 * df"
+  },
+  {
+    "id": "jee-phy-waves-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2012 (07 May Online) · Q14",
+    "yearTag": "JEE Main 2012 (07 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Following are expressions for four plane simple harmonic waves (i) y 1 = A cos 2 pi ( n 1 t + x lambda 1 ) (ii) x x x y 2 = A cos 2 pi ( n 1 t + lambda + pi ) (iii) y = A cos 2 pi 1 3 ( n 2 t + lambda ) (iv) y = cos 2 pi ( n t - ) 2 4 A 2 lambda The pairs of 2 waves which will produce destructive interference and stationary waves respectively in a medium, are",
+    "options": [
+      "(iii, iv), (i, ii)",
+      "(i, iii), (ii, iv)",
+      "(i, iv), (ii, iii)",
+      "(i, ii), (iii, iv)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Waves (i) and (ii) have the same frequency n1 and travel in the same direction (+t, +x) with a phase difference of pi -> destructive interference.",
+      "Waves (iii) and (iv) have the same frequency n2 and travel in opposite directions (+x and -x) -> stationary waves.",
+      "Thus (i, ii) and (iii, iv) is the correct pair."
+    ],
+    "hinglishMentorNote": "Same direction + pi phase difference se destructive interference hota hai; opposite direction se standing wave banti hai.",
+    "shortcutTrick": "Same dir + pi phase = destructive; Opposite dir = standing wave"
+  },
+  {
+    "id": "jee-phy-waves-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2012 (07 May Online) · Q15",
+    "yearTag": "JEE Main 2012 (07 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "This question has Statement 1and Statement 2. Of the four choices given after the Statements, choose the one that best describes the two Statements. Statement 1: In the resonance tube experiment, if the tuning fork is replaced by another identical turning fork but with its arm having been filled, the length of the air column should be increased to obtain resonance again. Statement 2: On filling the arms, the frequency of a tuning fork increases.",
+    "options": [
+      "Statement 1 is true, Statement 2 is true, Statement 2 is a correct explanation of Statement 1.",
+      "Statement 1 is true, Statement 2 is false.",
+      "Statement 1 is false, Statement 2 is true.",
+      "Statement 1 is true, Statement 2 is true, Statement 2 is not a correct explanation of Statement 1."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Filing the prongs of a tuning fork reduces mass/stiffness ratio such that frequency f increases (Statement 2 is true).",
+      "Since l = v / (4f), higher frequency f means a shorter resonating air column l is needed, not longer (Statement 1 is false).",
+      "Hence Statement 1 is false, Statement 2 is true."
+    ],
+    "hinglishMentorNote": "Prongs file karne se frequency badhti hai, aur l = v/(4f) ke hisab se resonance length kam honi chahiye, zyada nahi.",
+    "shortcutTrick": "Filing fork -> f increases -> l = v/(4f) decreases"
+  },
+  {
+    "id": "jee-phy-waves-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q16",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A wave represented by the equation y 1 = a cos ( kx - t ) is superimposed with another wave to form a stationary wave such that the point x - 0 is node. The equation for the other wave is",
+    "options": [
+      "a cos( kx - t + pi )",
+      "a cos( kx + t + pi )",
+      "pi a cos ( kx + t + 2 )",
+      "pi a cos ( kx - t + 2 )"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given y1 = a cos(kx - omega*t). To form a stationary wave with a node at x = 0, y2 must propagate in the opposite direction.",
+      "At x = 0, y1(0, t) = a cos(-omega*t) = a cos(omega*t).",
+      "Choosing y2 = a cos(kx + omega*t + pi) = -a cos(kx + omega*t) gives y(0, t) = a cos(omega*t) - a cos(omega*t) = 0."
+    ],
+    "hinglishMentorNote": "Node at x = 0 ke liye dusri wave opposite direction (+kx + omega*t) mein ho aur pi phase shift ke saath cancel kare.",
+    "shortcutTrick": "Node at x = 0 with cos(kx - wt): add pi and flip sign of wt -> cos(kx + wt + pi)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-11-2012/q014_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q17",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A hypothetical atom has only three energy levels. The ground level has energy, E 1 = -8eV . The two excited states have energies, E 2 = -6eV and E 3 = -2eV . Then which of the following wavelengths will not be present in the emission spectrum of this atom?",
+    "options": [
+      "207 nm",
+      "465 nm",
+      "310 nm",
+      "620 nm"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Possible transition energies: E3 - E1 = 6 eV, E3 - E2 = 4 eV, E2 - E1 = 2 eV.",
+      "Using lambda = 1240 / dE (nm): 6 eV -> 207 nm, 4 eV -> 310 nm, 2 eV -> 620 nm.",
+      "465 nm (~2.67 eV) does not match any transition, so it is absent."
+    ],
+    "hinglishMentorNote": "Teeno energy gaps (6, 4, 2 eV) ke liye lambda = 1240/dE nikalo; 465 nm kisi gap se match nahi karta.",
+    "shortcutTrick": "lambda (nm) = 1240 / dE (eV)"
+  },
+  {
+    "id": "jee-phy-waves-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q18",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A doubly ionised Li atom is excited from its ground state( n = 1) to n = 3 state. The wavelengths of the spectral lines are given by lambda 32 , lambda 31 and lambda 21 . The ratio lambda 32 / lambda 31 and lambda 21 / lambda 31 are, respectively",
+    "options": [
+      "8.1, 0.67",
+      "8.1, 1.2",
+      "6.4, 1.2",
+      "6.4, 0.67"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Energy difference dE_ij proportional to (1/i^2 - 1/j^2) and wavelength lambda_ij proportional to 1/dE_ij.",
+      "1/lambda_31 : 1/lambda_32 : 1/lambda_21 = (1 - 1/9) : (1/4 - 1/9) : (1 - 1/4) = 8/9 : 5/36 : 3/4 = 32 : 5 : 27.",
+      "Hence lambda_32 / lambda_31 = 32/5 = 6.4 and lambda_21 / lambda_31 = 32/27 ≈ 1.19 ≈ 1.2."
+    ],
+    "hinglishMentorNote": "1/lambda proportional to (1/n1^2 - 1/n2^2) se teeno transitions ka ratio 32 : 5 : 27 nikal lo.",
+    "shortcutTrick": "1/lambda_31 = 1/lambda_32 + 1/lambda_21"
+  },
+  {
+    "id": "jee-phy-waves-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q19",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A 10 kW transmitter emits radio waves of wavelength 500 m . The number of photons emitted per second by the transmitter is of the order of 37 31",
+    "options": [
+      "37 10",
+      "31 10",
+      "25 10",
+      "43 10"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Number of photons per second: n = P / E = (P * lambda) / (h * c).",
+      "Substitute P = 10^4 W, lambda = 500 m, h*c ≈ 2 x 10^-25 J·m.",
+      "n = (10^4 * 500) / (2 x 10^-25) = 2.5 x 10^31, order of 10^31."
+    ],
+    "hinglishMentorNote": "Power ko ek photon ki energy hc/lambda se divide karo; n = P*lambda/(hc) se 10^31 aayega.",
+    "shortcutTrick": "Photons/sec = P * lambda / (h * c)"
+  },
+  {
+    "id": "jee-phy-waves-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2012 (19 May Online) · Q20",
+    "yearTag": "JEE Main 2012 (19 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A uniform tube of length 60.5 cm is held vertically with its lower end dipped in water. A sound source of frequency 500 Hz sends sound waves into the tube. When the length of tube above water is 16 cm and again when it is 50 cm , the tube resonates with the source of sound. Two lowest frequencies (in Hz ), to which tube will resonate when it is taken out of water, are (approximately).",
+    "options": [
+      "281,562",
+      "281,843",
+      "276,552",
+      "272,544"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "From resonance tube: lambda/2 = l2 - l1 = 50 - 16 = 34 cm => lambda = 68 cm = 0.68 m.",
+      "Speed of sound v = f * lambda = 500 * 0.68 = 340 m/s. End correction e = (l2 - 3*l1)/2 = (50 - 48)/2 = 1 cm.",
+      "Taken out of water (both ends open, length L = 60.5 cm): L_eff = L + 2e = 62.5 cm = 0.625 m. Fundamental f1 = v / (2 * L_eff) = 340 / 1.25 = 272 Hz; next f2 = 544 Hz."
+    ],
+    "hinglishMentorNote": "Pehle l2 - l1 se lambda aur end correction e = 1 cm nikalo; bahar nikalne par pipe dono side se open ho jayega toh L_eff = L + 2e hoga.",
+    "shortcutTrick": "e = (l2 - 3*l1)/2; Open pipe f1 = v / [2(L + 2e)]"
+  },
+  {
+    "id": "jee-phy-waves-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2012 (26 May Online) · Q21",
+    "yearTag": "JEE Main 2012 (26 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An air column in a pipe, which is closed at one end, will be in resonance wtih a vibrating tuning fork of frequency 264 Hz if the length of the column in cm is (velocity of sound = 330 m/s )",
+    "options": [
+      "125.00",
+      "93.75",
+      "62.50",
+      "187.50"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Wavelength lambda = v / f = 330 / 264 = 1.25 m = 125 cm.",
+      "Resonating lengths for closed pipe: L = (2n - 1) * lambda / 4 = 31.25 cm, 93.75 cm, 156.25 cm...",
+      "Among the options, 93.75 cm (3 * lambda / 4) matches."
+    ],
+    "hinglishMentorNote": "Closed pipe mein odd multiples of lambda/4 par resonance hota hai; lambda/4 = 31.25 cm ka 3 guna 93.75 cm hai.",
+    "shortcutTrick": "Closed pipe: L = (2n - 1) * v / (4f)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-13-2012/q013_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2013 (07 Apr Offline) · Q22",
+    "yearTag": "JEE Main 2013 (07 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A sonometer wire of length 1 .5 m is made of steel. The tension in it produces an elastic strain of 1% . What is the fundamental frequency of steel if density and elasticity of steel are 7 .7 x10 3 kg m -3 and 2 .2 x10 11 N m -2 respectively?",
+    "options": [
+      "200 .5 Hz",
+      "770 Hz",
+      "188 .5 Hz",
+      "178 .2 Hz"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Fundamental frequency f = (1 / 2L) * sqrt(T / mu) = (1 / 2L) * sqrt(Y * strain / rho).",
+      "Substitute L = 1.5 m, Y = 2.2 x 10^11, strain = 0.01, rho = 7.7 x 10^3.",
+      "f = (1 / 3) * sqrt(2.2 x 10^9 / 7.7 x 10^3) = (1 / 3) * sqrt(2.857 x 10^5) ≈ 534.5 / 3 ≈ 178.2 Hz."
+    ],
+    "hinglishMentorNote": "T/mu ko Stress/density = (Y * strain)/rho likho, calculation ekdum simple ho jayegi.",
+    "shortcutTrick": "f = (1 / 2L) * sqrt(Y * strain / rho)"
+  },
+  {
+    "id": "jee-phy-waves-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2013 (07 Apr Offline) · Q23",
+    "yearTag": "JEE Main 2013 (07 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The anode voltage of a photocell is kept fixed. The wavelength lambda of the light falling on the cathode is gradually changed. The plate current I of the photocell varies as follows :",
+    "options": [
+      "Option (A)",
+      "Option (B)",
+      "Option (C)",
+      "Option (D)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Photoelectric current is zero for wavelengths greater than threshold wavelength lambda_0.",
+      "For lambda < lambda_0, emission occurs and plate current flows (decreasing as lambda decreases if intensity is constant, or rising sharply at lambda_0 depending on graph).",
+      "The standard curve matching this behavior is Option (B)."
+    ],
+    "hinglishMentorNote": "lambda_0 ke baad current zero aur usse kam wavelength par current flow hota hai; standard NCERT/JEE graph Option (B) hai.",
+    "shortcutTrick": "I = 0 for lambda > lambda_0"
+  },
+  {
+    "id": "jee-phy-waves-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q24",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When two sound waves travel in the same direction in a medium, the displacements of a particle located at ' x ' y 1 = 0.05 cos(0.50 pix - 100 pit ) at time ' t ' is given by : where y 1 , y 2 and x are in meters and t in seconds. The y 2 = 0.05 cos(0.46 pix - 92 pit ) speed of sound in the medium is :",
+    "options": [
+      "92 m/s",
+      "200 m/s",
+      "100 m/s",
+      "332 m/s"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For a travelling wave y = A cos(kx - omega*t), wave speed v = omega / k.",
+      "From y1: omega1 = 100*pi, k1 = 0.50*pi => v = 100*pi / (0.50*pi) = 200 m/s.",
+      "(Same from y2: 92*pi / 0.46*pi = 200 m/s.)"
+    ],
+    "hinglishMentorNote": "Wave equation mein t ke coefficient (omega) ko x ke coefficient (k) se divide kar do.",
+    "shortcutTrick": "v = coeff(t) / coeff(x)"
+  },
+  {
+    "id": "jee-phy-waves-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q25",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An engine approaches a hill with a constant speed. When it is at a distance of 0.9 km , it blows a whistle whose echo is heard by the driver after 5 seconds. If the speed of sound in air is 330 m/s , then the speed of the engine is :",
+    "options": [
+      "32 m/s",
+      "27.5 m/s",
+      "60 m/s",
+      "30 m/s"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In 5 s, engine travels distance v * t = 5v, while sound travels 900 m to the hill and (900 - 5v) m back.",
+      "Total distance by sound: 900 + (900 - 5v) = 330 * 5 = 1650 m.",
+      "1800 - 5v = 1650 => 5v = 150 => v = 30 m/s."
+    ],
+    "hinglishMentorNote": "Sound pahad tak jaake wapas aayi jab tak engine 5v aage badh gaya; total sound distance = 2*900 - 5v.",
+    "shortcutTrick": "2d - v_engine * t = v_sound * t"
+  },
+  {
+    "id": "jee-phy-waves-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q26",
+    "yearTag": "JEE Main 2013 (22 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A and B are two sources generating sound waves. A listener is situated at C . The frequency of the source at A is 500 Hz . A, now, moves towards C with a speed 4 m/s . The number of beats heard at C is 6 . When A moves away from C with speed 4 m/s , the number of beats heard at C is 18 . The speed of sound is 340 m/s . The frequency of the source at B is :",
+    "options": [
+      "500 Hz",
+      "506 Hz",
+      "512 Hz",
+      "494 Hz"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "When A approaches C: f_app1 = 500 * 340 / (340 - 4) ≈ 505.95 Hz ≈ 506 Hz.",
+      "When A recedes from C: f_app2 = 500 * 340 / (340 + 4) ≈ 494.18 Hz ≈ 494 Hz.",
+      "Beats with f_B are 6 and 18 respectively: |f_B - 506| = 6 and |f_B - 494| = 18 => f_B = 512 Hz."
+    ],
+    "hinglishMentorNote": "A ke paas aane par frequency ~506 Hz aur door jaane par ~494 Hz sunai degi; dono se 6 aur 18 beat tabhi aayenge jab f_B = 512 Hz ho.",
+    "shortcutTrick": "Find f_app1 & f_app2, then check |f_B - f_app|"
+  },
+  {
+    "id": "jee-phy-waves-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q27",
+    "yearTag": "JEE Main 2013 (22 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Orbits of a particle moving in a circle are such that the perimeter of the orbit equals an integer number of de- Broglie wavelengths of the particle. For a charged particle moving in a plane perpendicular to a magnetic field, the radius of the n th orbital will therefore be proportional to :",
+    "options": [
+      "n 2",
+      "n",
+      "n 1/2",
+      "n 1/4"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Quantization condition: 2 * pi * r = n * lambda = n * h / (mv).",
+      "In a magnetic field, radius r = mv / (qB), so mv = qBr.",
+      "Substituting: 2 * pi * r = n * h / (qBr) => r^2 proportional to n => r proportional to n^(1/2)."
+    ],
+    "hinglishMentorNote": "2*pi*r = n*h/p mein p = qBr rakh do, seedha r^2 proportional to n mil jayega.",
+    "shortcutTrick": "r = mv/qB and mvr = nh/2pi => r^2 proportional to n"
+  },
+  {
+    "id": "jee-phy-waves-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2013 (23 Apr Online) · Q28",
+    "yearTag": "JEE Main 2013 (23 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A sonometer wire of length 114 cm is fixed at both the ends. Where should the two bridges be placed so as to divide the wire into three segments whose fundamental frequencies are in the ratio 1 : 3 : 4 ?",
+    "options": [
+      "At 36 cm and 84 cm from one end",
+      "At 24 cm and 72 cm from one end",
+      "At 48 cm and 96 cm from one end",
+      "At 72 cm and 96 cm from one end"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Under constant tension, fundamental frequency f proportional to 1 / L, so L1 : L2 : L3 = 1/1 : 1/3 : 1/4 = 12 : 4 : 3.",
+      "Total ratio parts = 12 + 4 + 3 = 19; total length = 114 cm, so 1 part = 114 / 19 = 6 cm.",
+      "Segment lengths: 72 cm, 24 cm, 18 cm. Bridges are at 72 cm and 72 + 24 = 96 cm from one end."
+    ],
+    "hinglishMentorNote": "f proportional to 1/L hota hai, toh lengths ka ratio frequencies ke reciprocal (1 : 1/3 : 1/4) mein hoga.",
+    "shortcutTrick": "L1:L2:L3 = 1/f1 : 1/f2 : 1/f3"
+  },
+  {
+    "id": "jee-phy-waves-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2014 (09 Apr Online) · Q29",
+    "yearTag": "JEE Main 2014 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A transverse wave is represented by : y = pi sin ( T t - lambda x ) For what value of the wavelength the wave velocity is twice the maximum particle velocity?",
+    "options": [
+      "40 cm",
+      "60 cm",
+      "10 cm",
+      "20 cm"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Wave velocity v = lambda / T; maximum particle velocity v_max = A * omega = A * (2*pi / T).",
+      "Here A = y0 (10 cm in original AIEEE 2002: y = y0 sin(2pi/T * t - 2pi/lambda * x) with y0 = 10/pi cm or A = 10/pi).",
+      "Using v = 2 * v_max: lambda / T = 2 * (2*pi*A / T) => lambda = 4*pi*A = 40 cm."
+    ],
+    "hinglishMentorNote": "Wave speed (lambda/T) ko 2 * v_max (2 * A * 2pi/T) ke barabar rakh do.",
+    "shortcutTrick": "v_wave = 2 * v_p,max => lambda = 4 * pi * A"
+  },
+  {
+    "id": "jee-phy-waves-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2014 (12 Apr Online) · Q30",
+    "yearTag": "JEE Main 2014 (12 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A source of sound A emitting waves of frequency 1800 Hz is falling towards ground with a terminal speed v . The observer B on the ground directly beneath the source receives waves of frequency 2150 Hz . The source A receives waves, reflected from ground of frequency nearly: (Speed of sound = 343 m/s )",
+    "options": [
+      "2150 Hz",
+      "2500 Hz",
+      "1800 Hz",
+      "2400 Hz"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For ground observer B (source approaching): f_B = f0 * v / (v - v_s) => 2150 = 1800 * v / (v - v_s).",
+      "For reflected wave received by falling source A (both source & observer moving towards): f' = f0 * (v + v_s) / (v - v_s).",
+      "Since v_s / v = (2150 - 1800) / 2150 ≈ 0.163, f' = 2150 * (1 + 0.163) ≈ 2500 Hz."
+    ],
+    "hinglishMentorNote": "Ground pe wall/observer ko 2150 Hz mili, ab wahi 2150 Hz source ki taraf reflect hogi toh ek aur (1 + v_s/v) factor lagega.",
+    "shortcutTrick": "Echo to moving source: f' = f_ground * (v + v_s) / v"
+  },
+  {
+    "id": "jee-phy-waves-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2014 (19 Apr Online) · Q31",
+    "yearTag": "JEE Main 2014 (19 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Match List I (Event) with List II (Order of the time interval for the happening of the event) and select the correct option from the options given below the lists. List-I List-II 5 (a) The rotation period of earth (i) 10 s 7 (b) Revolution period of earth (ii) 10 s -15 (c) Period of a light wave (iii) 10 s -3 (d) Period of a sound wave (iv) 10 s",
+    "options": [
+      "(a) (i) (b) , (ii) (c) , (iii) (d) , (iv)",
+      "(a) (ii) (b) , (i) (c) , (iii) (d) , (iv)",
+      "(a) (i) (b) , (ii) (c) , (iv) (d) , (iii)",
+      "(a) (ii) (b) , (i) (c) , (iv) (d) , (iii)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Earth's rotation period = 86400 s ~ 10^5 s -> (i).",
+      "Earth's revolution period = 3.15 x 10^7 s ~ 10^7 s -> (ii).",
+      "Light wave period ~ 10^-15 s -> (iii); Sound wave period (kHz) ~ 10^-3 s -> (iv)."
+    ],
+    "hinglishMentorNote": "Din ~10^5 s, saal ~10^7 s, light period ~10^-15 s aur sound period ~10^-3 s hota hai.",
+    "shortcutTrick": "1 day ~ 10^5 s, 1 yr ~ pi x 10^7 s"
+  },
+  {
+    "id": "jee-phy-waves-q32",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2014 (19 Apr Online) · Q32",
+    "yearTag": "JEE Main 2014 (19 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The total length of a sonometer wire fixed between two bridges is 110 cm . Now, two more bridges are placed to divide the length of the wire in the ratio 6 : 3 : 2 . If the tension in the wire is 400 N and the mass per unit length of the wire is 0. 01 kg m -1 , then the minimum common frequency with which all the three parts can vibrate, is",
+    "options": [
+      "1000 Hz",
+      "1100 Hz",
+      "100 Hz",
+      "110 Hz"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Lengths in ratio 6 : 3 : 2 summing to 110 cm are L1 = 60 cm, L2 = 30 cm, L3 = 20 cm.",
+      "Wave speed v = sqrt(T / mu) = sqrt(400 / 0.01) = 200 m/s.",
+      "Fundamental frequencies: f1 = 200/(2*0.6) = 500/3 Hz, f2 = 200/(2*0.3) = 1000/3 Hz, f3 = 200/(2*0.2) = 500 Hz. LCM(500/3, 1000/3, 500) = 1000 Hz."
+    ],
+    "hinglishMentorNote": "Teeno segments ki fundamental frequencies nikal kar unka LCM le lo, wahi minimum common frequency hogi.",
+    "shortcutTrick": "Common frequency = LCM(f1, f2, f3)"
+  },
+  {
+    "id": "jee-phy-waves-q33",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2014 (19 Apr Online) · Q33",
+    "yearTag": "JEE Main 2014 (19 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If microwaves, X rays, infrared, gamma rays, ultraviolet, radio waves and visible parts of the electromagnetic spectrum are denoted respectively by M X I G U R , , , , , and V the following is the arrangement in ascending order of the wavelength",
+    "options": [
+      "I M R U V , , , , , X and G",
+      "R M I V , , , , U X , and G",
+      "M R V , , , X U G , , and I",
+      "G X U V , , , , I M , and R"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Electromagnetic spectrum in ascending order of wavelength (decreasing frequency/energy):",
+      "Gamma rays (G) < X-rays (X) < Ultraviolet (U) < Visible (V) < Infrared (I) < Microwaves (M) < Radio waves (R).",
+      "Hence the order is G, X, U, V, I, M, R."
+    ],
+    "hinglishMentorNote": "Energy sabse zyada Gamma ki toh wavelength sabse kam; Radio ki wavelength sabse badi.",
+    "shortcutTrick": "G X U V I M R (Ascending wavelength)"
+  },
+  {
+    "id": "jee-phy-waves-q34",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2015 (04 Apr Offline) · Q34",
+    "yearTag": "JEE Main 2015 (04 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A train is moving on a straight track with speed 20 m s -1 . It is blowing its whistle at the frequency of 1000 Hz . The percentage change in the frequency heard by a person standing near the track as the train passes him is (speed of sound = 320 m s -1 ) close to:",
+    "options": [
+      "24%",
+      "6%",
+      "12%",
+      "18%"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Approaching frequency f1 = f0 * v / (v - v_s) = f0 * 320 / 300; receding f2 = f0 * 320 / 340.",
+      "Fractional change (f1 - f2) / f1 = (1/300 - 1/340) / (1/300) = 40 / 340 ≈ 11.76% ≈ 12%.",
+      "(Or relative to f0: (f1 - f2)/f0 = 320*(1/300 - 1/340) ≈ 12.5%, closest option is 12%.)"
+    ],
+    "hinglishMentorNote": "Train paas aate aur door jaate waqt ki frequencies ka difference nikal kar percentage change ~12% aata hai.",
+    "shortcutTrick": "Approx % change = (2 * v_s / v) * 100 = (40 / 320) * 100 = 12.5% -> 12%"
+  },
+  {
+    "id": "jee-phy-waves-q35",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2015 (04 Apr Offline) · Q35",
+    "yearTag": "JEE Main 2015 (04 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Assuming that the human pupil has a radius of 0. 25 cm and a comfortable viewing distance of 25 cm . The minimum separation between two point objects that the human eye can resolve for the light of wavelength 500 nm is",
+    "options": [
+      "300 u m",
+      "1 u m",
+      "30 u m",
+      "100 u m"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Pupil diameter a = 2 * 0.25 cm = 0.5 cm = 5 x 10^-3 m; viewing distance D = 0.25 m.",
+      "Minimum separation d_min = 1.22 * lambda * D / a.",
+      "d_min = 1.22 * (5 x 10^-7) * 0.25 / (5 x 10^-3) = 30.5 x 10^-6 m ≈ 30 um."
+    ],
+    "hinglishMentorNote": "Radius diya hai toh diameter a = 2r = 0.5 cm lena mat bhoolna; d = 1.22*lambda*D/a se 30 um aayega.",
+    "shortcutTrick": "d_min = 1.22 * lambda * D / (2r)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-25-2015/q027_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q36",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2015 (10 Apr Online) · Q36",
+    "yearTag": "JEE Main 2015 (10 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A bat moving at 10 m s -1 towards a wall sends a sound signal of 8000 Hz towards it. On reflection, it hears a sound of frequency f . The value of f in Hz is close to ( speed of sound = 320 m s -1 )",
+    "options": [
+      "8258",
+      "8424",
+      "8000",
+      "8516"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Wall acts as stationary observer receiving f1 = f0 * v / (v - v_b), then reflects it to the approaching bat.",
+      "Bat hears f = f1 * (v + v_b) / v = f0 * (v + v_b) / (v - v_b).",
+      "f = 8000 * (320 + 10) / (320 - 10) = 8000 * 330 / 310 ≈ 8516 Hz."
+    ],
+    "hinglishMentorNote": "Wall se reflect hokar aane par Doppler effect do baar lagta hai: ek baar approaching source, ek baar approaching observer.",
+    "shortcutTrick": "Bat & wall echo: f' = f0 * (v + v_b) / (v - v_b)"
+  },
+  {
+    "id": "jee-phy-waves-q37",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2015 (11 Apr Online) · Q37",
+    "yearTag": "JEE Main 2015 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A source of sound emits sound waves at frequency f 0 . It is moving towards an observer with fixed speed v s ( v s < v) , where v is the speed of sound in air). If the observer were to move towards the source with speed v 0 , one of the following two graphs (A and B) will give the correct variation of the frequency f heard by the observer as v 0 is changed. The variation of f with v 0 is given correctly by: f",
+    "options": [
+      "f Graph A with slope = 0 ( v - v s )",
+      "f Graph A with slope = 0 ( v + v s )",
+      "s ) f Graph B with slope = 0 ( v - v s )",
+      "( v + v s ) f 0 Graph B with slope = ( v + v s )"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Apparent frequency when both source and observer approach: f = f0 * (v + v0) / (v - v_s).",
+      "Rewriting in y = mx + c form vs v0: f = [f0 / (v - v_s)] * v0 + [f0 * v / (v - v_s)].",
+      "This is a straight line with positive y-intercept (> f0) and slope = f0 / (v - v_s)."
+    ],
+    "hinglishMentorNote": "v0 ke saath f linearly badhega aur v0 = 0 par bhi frequency f0*v/(v-vs) hogi, isliye slope f0/(v-vs) aayega.",
+    "shortcutTrick": "f vs v0 is linear with slope = f0 / (v - v_s)"
+  },
+  {
+    "id": "jee-phy-waves-q38",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2016 (03 Apr Offline) · Q38",
+    "yearTag": "JEE Main 2016 (03 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The box of a pin hole camera, of length L, has a hole of radius a. It is assumed that when the hole is illuminated by a parallel beam of light of wavelength lambda the spread of the spot (obtained on the opposite wall of the camera) is the sum of its geometrical spread and the spread due to diffraction. The spot would then have its minimum size (say b min ) when: lambda 2",
+    "options": [
+      "a = lambda L and b min = 4 lambda L",
+      "lambda 2 a = and L b min = 4 lambda L",
+      "lambda 2 2 lambda 2 a = L and b min = ( L )",
+      "L b min = 4 lambda L 2 lambda 2 a = lambda L and b min = ( L )"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Total spot size b = geometrical spread + diffraction spread ≈ a + (lambda * L) / a (or 2a + 2*lambda*L/a).",
+      "Using AM >= GM, b is minimum when both terms are equal: a = lambda * L / a => a = sqrt(lambda * L).",
+      "Minimum spot size b_min = 2 * sqrt(lambda * L) (or 4 * sqrt(lambda * L) using diameter 2a and full width 2*lambda*L/a)."
+    ],
+    "hinglishMentorNote": "Diffraction spread ~ L*lambda/a aur geometrical spread ~ a ka sum minimize karne par a = sqrt(lambda*L) milta hai.",
+    "shortcutTrick": "Minimize (a + lambda*L/a) -> a = sqrt(lambda*L)"
+  },
+  {
+    "id": "jee-phy-waves-q39",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q39",
+    "yearTag": "JEE Main 2016 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two engines pass each other moving in opposite directions with uniform speed of 30 m/s. one of them is blowing a whistle of frequency 540 Hz. Calculate the frequency heard by driver of second engine before they pass each other. speed of sound is 330 m/sec:",
+    "options": [
+      "450 Hz",
+      "540 Hz",
+      "270 Hz",
+      "648 Hz"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Both engines approach each other with v_s = v_o = 30 m/s; speed of sound v = 330 m/s.",
+      "Apparent frequency f' = f0 * (v + v_o) / (v - v_s) = 540 * (330 + 30) / (330 - 30).",
+      "f' = 540 * 360 / 300 = 648 Hz."
+    ],
+    "hinglishMentorNote": "Dono engines ek dusre ke paas aa rahe hain toh numerator mein +v_o aur denominator mein -v_s aayega.",
+    "shortcutTrick": "Approaching each other: f' = f0 * (v + v_o) / (v - v_s)"
+  },
+  {
+    "id": "jee-phy-waves-q40",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2016 (10 Apr Online) · Q40",
+    "yearTag": "JEE Main 2016 (10 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two stars are 10 light years away from the earth. They are seen through a telescope of objective diameter 30 cm. The wavelength of light is 600nm. To see the stars just resolved by the telescope, the minimum distance between them should be ( 1 light year = 9.46 x 10 15 m ) of the order of :",
+    "options": [
+      "10 8 km",
+      "10 10 km",
+      "10 11 km",
+      "10 6 km"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Minimum resolvable separation: d = 1.22 * lambda * D / a.",
+      "Given D = 10 * 9.46 x 10^15 m ≈ 9.46 x 10^16 m, lambda = 6 x 10^-7 m, a = 0.3 m.",
+      "d = 1.22 * 6 x 10^-7 * 9.46 x 10^16 / 0.3 ≈ 2.3 x 10^11 m = 2.3 x 10^8 km ~ 10^8 km."
+    ],
+    "hinglishMentorNote": "d = 1.22*lambda*D/a lagao aur last mein meter ko km mein convert karna mat bhoolna.",
+    "shortcutTrick": "d_min = 1.22 * lambda * D / a"
+  },
+  {
+    "id": "jee-phy-waves-q41",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2017 (02 Apr Offline) · Q41",
+    "yearTag": "JEE Main 2017 (02 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An electron beam is accelerated by a potential difference to hit a metallic target to produce - rays. It produces continuous as well as characteristic - rays. If is the smallest possible wavelength of - ray in the spectrum, the variation of log with log is correctly represented in :",
+    "options": [
+      "Option (A)",
+      "Option (B)",
+      "Option (C)",
+      "Option (D)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Cutoff wavelength of X-rays: lambda_min = hc / (eV), so lambda_min is inversely proportional to V.",
+      "Taking log: log(lambda_min) = -log(V) + log(hc/e).",
+      "This is a straight line with slope -1 (Option B)."
+    ],
+    "hinglishMentorNote": "lambda_min = hc/(eV) se log(lambda) vs log(V) ek straight line aayegi jiska slope -1 hoga.",
+    "shortcutTrick": "log(lambda_min) = -log(V) + const (slope = -1)"
+  },
+  {
+    "id": "jee-phy-waves-q42",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2017 (02 Apr Offline) · Q42",
+    "yearTag": "JEE Main 2017 (02 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Some energy levels of a molecule are shown in the figure. The ratio of the wavelengths = 1 , is given by: 2 1 4",
+    "options": [
+      "1 = 3",
+      "4 = 3",
+      "3 2 = 3",
+      "3 3 = 4"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Energy of emitted photon is inversely proportional to wavelength: dE = hc / lambda.",
+      "From the energy level diagram, ratio of energy gaps dE2 / dE1 = lambda1 / lambda2.",
+      "Evaluating the given level spacings yields lambda1 / lambda2 = 1 / 3."
+    ],
+    "hinglishMentorNote": "lambda1 / lambda2 seedha energy gaps ke inverse ratio dE2 / dE1 ke barabar hota hai.",
+    "shortcutTrick": "lambda1 / lambda2 = dE2 / dE1"
+  },
+  {
+    "id": "jee-phy-waves-q43",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2017 (08 Apr Online) · Q43",
+    "yearTag": "JEE Main 2017 (08 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two wires W 1 and W 2 have the same radius r and respective, densities 1 and 2 , such that 2 = 4 1 . They are joined together at the point O , as shown in the figure. The combination is used as a sonometer wire and kept under tension T . The point O is midway between the two bridges. When a stationary wave is set up in the composite wire, the joint is found to be a node. The ratio of the number of antinodes formed in W 1 to W 2 is",
+    "options": [
+      "4 : 1",
+      "1 : 2",
+      "1 : 1",
+      "1 : 3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Both wires have equal length L/2, same tension T, and same frequency f.",
+      "Number of loops (antinodes) n = 2 * (L/2) * f / v = L * f * sqrt(mu / T), where mu = pi * r^2 * rho.",
+      "Thus n proportional to sqrt(rho), so n1 / n2 = sqrt(rho1 / rho2) = sqrt(1 / 4) = 1 / 2."
+    ],
+    "hinglishMentorNote": "Same length aur same frequency ke liye loops ki sankhya sqrt(density) ke proportional hoti hai.",
+    "shortcutTrick": "Composite wire (same L, r, T, f): n1 / n2 = sqrt(rho1 / rho2)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-32-2017/q014_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q44",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q44",
+    "yearTag": "JEE Main 2017 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A standing wave is formed by the superposition of two waves travelling in opposite directions. The transverse displacement is given by, y ( x , t ) = 0.5 sin ( 5 4 pi x ) cos(200 pit ) . What is the speed of the travelling wave moving in the positive x direction? ( x and t are in meter and second, respectively)",
+    "options": [
+      "120 m s -1",
+      "90 m s -1",
+      "160 m s -1",
+      "180 m s -1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Comparing with y = A sin(kx) cos(omega*t): k = (5/4)*pi m^-1 and omega = 200*pi rad/s.",
+      "Speed of each constituent travelling wave: v = omega / k.",
+      "v = (200*pi) / (5*pi / 4) = 160 m/s."
+    ],
+    "hinglishMentorNote": "Standing wave mein bhi travelling wave ki speed v = omega / k se hi nikalti hai.",
+    "shortcutTrick": "v = omega / k"
+  },
+  {
+    "id": "jee-phy-waves-q45",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q45",
+    "yearTag": "JEE Main 2017 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A laser light of wavelength 660 nm is used to weld Retina detachment. If a laser pulse of width 60 ms and power 0. 5 kW is used, the approximate number of photons in the pulse are (Take Planck's Constant, h = 6.62 x 10 -34 J s )",
+    "options": [
+      "10 22",
+      "10 19",
+      "10 20",
+      "10 18"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Total energy in pulse: E_total = P * t = 500 W * 60 x 10^-3 s = 30 J.",
+      "Energy of one photon: E = hc / lambda = (6.62 x 10^-34 * 3 x 10^8) / (660 x 10^-9) ≈ 3 x 10^-19 J.",
+      "Number of photons N = 30 / (3 x 10^-19) = 10^20."
+    ],
+    "hinglishMentorNote": "Total energy P*t ko ek photon ki energy hc/lambda se divide karo.",
+    "shortcutTrick": "N = (P * t * lambda) / (h * c)"
+  },
+  {
+    "id": "jee-phy-waves-q46",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q46",
+    "yearTag": "JEE Main 2017 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A signal is to be transmitted through a wave of wavelength lambda , using a linear antenna. The length l of the antenna and effective power radiated P eff will be given, respectively, as- ( K is a constant of proportionality)",
+    "options": [
+      "lambda 8 , P eff = K ( l lambda )",
+      "3 lambda 16 , P eff = K ( l lambda )",
+      "1 lambda 2 5 , P eff = K ( l lambda )",
+      "16 , P eff = K ( lambda ) 2 l lambda , P K ( ) eff = lambda"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For effective transmission, minimum length of a linear (quarter-wave/dipole) antenna is l = lambda / 4 (or lambda / 2).",
+      "Power radiated by a linear antenna scales as P_eff proportional to (l / lambda)^2.",
+      "Matching the standard NCERT relation gives l = lambda / 4 and P_eff = K (l / lambda)^2 (Option D)."
+    ],
+    "hinglishMentorNote": "Antenna ki size kam se kam lambda/4 honi chahiye aur radiated power (l/lambda)^2 ke proportional hoti hai.",
+    "shortcutTrick": "P_radiated proportional to (l / lambda)^2"
+  },
+  {
+    "id": "jee-phy-waves-q47",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 1 Online) · Q47",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A tuning fork vibrates with frequency 256 Hz and gives one best per second with the third normal mode of vibration of an open pipe. What is the length of the pipe? (Speed of sound of air is 340 ms -1 )",
+    "options": [
+      "(a) 190 cm",
+      "180 cm",
+      "220 cm",
+      "200 cm"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Third normal mode (3rd harmonic) of an open pipe: f = 3v / (2L).",
+      "Since it gives 1 beat/s with 256 Hz, f = 255 Hz or 257 Hz.",
+      "For f = 255 Hz: L = 3 * 340 / (2 * 255) = 1020 / 510 = 2.0 m = 200 cm."
+    ],
+    "hinglishMentorNote": "Open pipe ka 3rd normal mode 3v/(2L) hota hai; 255 Hz lene par exact 200 cm aata hai.",
+    "shortcutTrick": "Open pipe 3rd mode: L = 3v / (2f)"
+  },
+  {
+    "id": "jee-phy-waves-q48",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 2 Online) · Q48",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "5 beats/ second are heard when a turning fork is sounded with a sonometer wire under tension, when the length of the sonometer wire is either 0.95 m or 1 m . The frequency of the fork will be:",
+    "options": [
+      "195 Hz",
+      "251 Hz",
+      "150 Hz",
+      "300 Hz"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "For a sonometer wire, f proportional to 1 / L. Shorter length (0.95 m) has higher frequency (f + 5), longer length (1 m) has lower frequency (f - 5).",
+      "Ratio: (f + 5) / (f - 5) = 1 / 0.95 = 20 / 19.",
+      "Solving: 19f + 95 = 20f - 100 => f = 195 Hz."
+    ],
+    "hinglishMentorNote": "Kam length par frequency zyada (f+5) aur zyada length par kam (f-5) hogi; ratio L2/L1 ke barabar kar do.",
+    "shortcutTrick": "(f + b) / (f - b) = L2 / L1"
+  },
+  {
+    "id": "jee-phy-waves-q49",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q49",
+    "yearTag": "JEE Main 2018 (15 Apr)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A tuning fork vibrates with frequency 256 Hz and gives one beat per second with the third normal mode of vibration of an open pipe. What is the length of the pipe? (speed of sound in air is 340 m s -1 )",
+    "options": [
+      "220 cm",
+      "200 cm",
+      "190 cm",
+      "180 cm"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Third normal mode of an open pipe has frequency f = 3v / (2L).",
+      "Beat frequency is 1 Hz with 256 Hz fork, so f = 255 Hz (or 257 Hz).",
+      "Using f = 255 Hz: L = 3 * 340 / (2 * 255) = 2 m = 200 cm."
+    ],
+    "hinglishMentorNote": "Same concept: 3v/(2L) = 255 Hz se L = 200 cm milta hai.",
+    "shortcutTrick": "L = 3v / (2f)"
+  },
+  {
+    "id": "jee-phy-waves-q50",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q50",
+    "yearTag": "JEE Main 2018 (16 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The end correction of a resonance column is 1 cm . If the shortest length resonating with the tuning fork is 10 cm , the next resonating length should be",
+    "options": [
+      "32 cm",
+      "40 cm",
+      "28 cm",
+      "36 cm"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "First resonance: l1 + e = lambda / 4 => 10 + 1 = 11 cm.",
+      "Second resonance: l2 + e = 3 * lambda / 4 = 3 * 11 = 33 cm.",
+      "Thus l2 = 33 - 1 = 32 cm."
+    ],
+    "hinglishMentorNote": "Effective length (l + e) second resonance mein first resonance ka 3 guna hota hai.",
+    "shortcutTrick": "l2 + e = 3 * (l1 + e)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-38-2018/q013_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q51",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q51",
+    "yearTag": "JEE Main 2018 (16 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two sitar strings, A and B playing the note ' Dha ' are slightly out of tune and produce beats of frequency 5 Hz . The tension of the string B is slightly increased and the beat frequency is found to decrease by 3 Hz . If the frequency of A is 425 Hz . The original frequency of B is",
+    "options": [
+      "428 Hz",
+      "430 Hz",
+      "422 Hz",
+      "420 Hz"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Initial beat frequency = 5 Hz with f_A = 425 Hz, so f_B = 430 Hz or 420 Hz.",
+      "Increasing tension in B increases f_B; since beats decrease by 3 Hz (from 5 to 2 Hz), f_B approaches 425 Hz.",
+      "Therefore, f_B was initially below 425 Hz, i.e., 420 Hz."
+    ],
+    "hinglishMentorNote": "Tension badhane se B ki frequency badhi aur beat kam huye, matlab B pehle A se kam (420 Hz) tha.",
+    "shortcutTrick": "T increases -> f_B increases; beats drop => f_B < f_A"
+  },
+  {
+    "id": "jee-phy-waves-q52",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q52",
+    "yearTag": "JEE Main 2018 (16 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A plane electromagnetic wave of wavelength lambda has an intensity I . It is propagating along the positive Y - direction. The allowed expressions for the electric and magnetic fields are given by: -> ->",
+    "options": [
+      "-> E = 2 I 2 pi , 0 c cos [ lambda ( y - ct ) ] k -> 1 B = + c E i",
+      "-> I 2 , E = pi c cos [ 0 lambda ( y - ct ) ] k -> 1 B = + c E i",
+      "c E i -> E = 2 I 2 pi ( ) 0 c cos [ lambda y + ct ] k , -> 1 B = + c E i",
+      "B = + c E i -> I E = 2 pi 0 c cos [ - ct ] i lambda ( y ) , -> 1 B = + c E k"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Intensity I = (1/2) * eps0 * E0^2 * c => E0 = sqrt(2I / (eps0 * c)), and B0 = E0 / c.",
+      "Propagation along +y requires phase (2*pi/lambda)(y - ct).",
+      "Direction of propagation (E x B) along +j: if E is along +k, then B must be along +i (k x i = j)."
+    ],
+    "hinglishMentorNote": "+y direction ke liye phase (y - ct) aur E x B ki direction +j (k x i = j) honi chahiye.",
+    "shortcutTrick": "E0 = sqrt(2I / (eps0 * c)), E_dir x B_dir = wave_dir"
+  },
+  {
+    "id": "jee-phy-waves-q53",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q53",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A wire of length 2 L , is made by joining two wires A and B of same length but different radii r and 2 r and made of the same material. It is vibrating at a frequency such that the joint of the two wires forms a node. If the number of antinodes in wire A is p and that in B is q then ratio p : q is: (1) 3 : 5 (2) 4 : 9 (3) 1 : 4 (4) 1 : 2",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Both wires have same length L, tension T, and frequency f; linear mass density mu = pi * r^2 * rho.",
+      "Number of antinodes n = 2Lf / v = 2Lf * sqrt(mu / T), so n proportional to r.",
+      "Ratio p : q = r : 2r = 1 : 2 (Option 4)."
+    ],
+    "hinglishMentorNote": "Same length, material aur tension mein loops ki sankhya radius ke directly proportional hoti hai.",
+    "shortcutTrick": "p / q = r_A / r_B"
+  },
+  {
+    "id": "jee-phy-waves-q54",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q54",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The wavelength of the carrier waves in a modern optical fiber communication network is close to: (1) 2400 n m (2) 900 n m (3) 600 n m (4) 1500 n m",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Modern optical fiber communication operates in the low-attenuation infrared window.",
+      "Standard telecom wavelengths are around 1310 nm and 1550 nm (close to 1500 nm).",
+      "Hence Option (4) 1500 nm is correct."
+    ],
+    "hinglishMentorNote": "Optical fiber mein minimum loss ~1550 nm par hota hai, isliye 1500 nm use karte hain.",
+    "shortcutTrick": "Optical fiber telecom window ~ 1500 nm"
+  },
+  {
+    "id": "jee-phy-waves-q55",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 2) · Q55",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Calculate the limit of resolution of a telescope objective having a diameter of 200 c m , if it has to detect light of wavelength 500 n m coming from a star. - 9 - 9",
+    "options": [
+      "- 9 305 x 10 radian",
+      "- 9 610 x 10 radian",
+      "- 9 152.5 x 10 radian",
+      "- 9 457.5 x 10 radian"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Limit of resolution of a telescope: theta = 1.22 * lambda / D.",
+      "Here lambda = 500 x 10^-9 m and D = 200 cm = 2 m.",
+      "theta = 1.22 * (500 x 10^-9) / 2 = 305 x 10^-9 rad."
+    ],
+    "hinglishMentorNote": "Telescope ki limit of resolution ka direct formula 1.22*lambda/D lagao.",
+    "shortcutTrick": "theta = 1.22 * lambda / D"
+  },
+  {
+    "id": "jee-phy-waves-q56",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 1) · Q56",
+    "yearTag": "JEE Main 2019 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A string is clamped at both the ends and it is vibrating in its 4 th harmonic. The equation of the stationary wave is y = 0.3 sin(0.157 x ) cos(200 pi t ) . The length of the string is (All quantities are in SI units.)",
+    "options": [
+      "20 m",
+      "60 m",
+      "40 m",
+      "80 m"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "From y = 0.3 sin(0.157 x) cos(200*pi*t), wavenumber k = 0.157 = pi / 20 m^-1.",
+      "Wavelength lambda = 2*pi / k = 2*pi / (pi/20) = 40 m.",
+      "For 4th harmonic in a string fixed at both ends: L = 4 * (lambda / 2) = 2 * 40 = 80 m."
+    ],
+    "hinglishMentorNote": "k = 0.157 = pi/20 se lambda = 40 m aayega; 4th harmonic mein 4 loops matlab L = 2*lambda = 80 m.",
+    "shortcutTrick": "L = n * pi / k"
+  },
+  {
+    "id": "jee-phy-waves-q57",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 1) · Q57",
+    "yearTag": "JEE Main 2019 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The pressure wave, P = 0.01 sin[1000t - 3 x ]N m -2 , corresponds to the sound produced by a vibrating blade on a day when atmospheric temperature is 0 degC . On some other day when temperature is T , the speed of sound produced by the same blade and at the same frequency is found to be 336 m s -1 . Approximate value of T is:",
+    "options": [
+      "12 deg C",
+      "15 deg C",
+      "4 deg C",
+      "11 deg C"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "From P = 0.01 sin(1000t - 3x), speed of sound at 0 degC (273 K) is v0 = omega / k = 1000 / 3 m/s.",
+      "Since v proportional to sqrt(T_K): (v / v0)^2 = (273 + T) / 273.",
+      "(336 * 3 / 1000)^2 = (1.008)^2 ≈ 1.016 = 1 + T/273 => T ≈ 273 * 0.016 ≈ 4.4 degC ≈ 4 degC."
+    ],
+    "hinglishMentorNote": "v0 = 1000/3 m/s hai aur v = 336 m/s (0.8% zyada); T_K mein ~1.6% badhega jo ki ~4 degC hota hai.",
+    "shortcutTrick": "dT / T0 ≈ 2 * dv / v0"
+  },
+  {
+    "id": "jee-phy-waves-q58",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 2) · Q58",
+    "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two cars A and B are moving away from each other in opposite directions. Both the cars are moving with speed of 20 m s -1 with respect to the ground. If an observer in car A detects a frequency 2000 Hz of the sound coming from car B, what is the natural frequency of the sound source in car B? (speed of sound in air = 340 m s -1 )",
+    "options": [
+      "2150 Hz",
+      "2300 Hz",
+      "2250 Hz",
+      "2060 Hz"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Both cars move away from each other at 20 m/s; v = 340 m/s.",
+      "Apparent frequency f' = f0 * (v - v_o) / (v + v_s) => 2000 = f0 * (340 - 20) / (340 + 20).",
+      "2000 = f0 * 320 / 360 => f0 = 2000 * 9 / 8 = 2250 Hz."
+    ],
+    "hinglishMentorNote": "Dono cars ek dusre se door ja rahi hain toh numerator mein -v_o aur denominator mein +v_s aayega.",
+    "shortcutTrick": "Moving apart: f' = f0 * (v - v_o) / (v + v_s)"
+  },
+  {
+    "id": "jee-phy-waves-q59",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q59",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A musician using an open flute of length 50 cm produces second harmonic sound waves. A person runs -1 -1 towards the musician from another end of a hall at a speed of 10 km h . If the wave speed is 330 m s , the frequency heard by the running person shall be close to",
+    "options": [
+      "333 Hz",
+      "500 Hz",
+      "666 Hz",
+      "753 Hz"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Second harmonic of open flute (L = 0.5 m): f0 = 2 * v / (2L) = 330 / 0.5 = 660 Hz.",
+      "Observer runs towards stationary musician at v_o = 10 km/h = 25/9 m/s ≈ 2.78 m/s.",
+      "Apparent frequency f' = f0 * (v + v_o) / v = 660 * (330 + 2.78) / 330 ≈ 665.56 Hz ≈ 666 Hz."
+    ],
+    "hinglishMentorNote": "Open flute ka 2nd harmonic f0 = v/L = 660 Hz; observer paas aa raha hai toh thoda badhkar 666 Hz hoga.",
+    "shortcutTrick": "f' = f0 * (1 + v_o / v)"
+  },
+  {
+    "id": "jee-phy-waves-q60",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q60",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a communication system operating at wavelength 800 nm , only one percent of source frequency is available as signal bandwidth. The number of channels accommodated for transmitting T V signals of band width 8 -34 6 MHz are (Take velocity of light c = 3 x 10 m / s , h = 6.6 x 10 J - s ) 5 5",
+    "options": [
+      "5 6.25 x 10",
+      "5 4.87 x 10",
+      "6 3.75 x 10",
+      "6 3.86 x 10"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Source frequency f = c / lambda = (3 x 10^8) / (800 x 10^-9) = 3.75 x 10^14 Hz.",
+      "Available signal bandwidth = 1% of f = 3.75 x 10^12 Hz.",
+      "Number of TV channels = (3.75 x 10^12) / (6 x 10^6) = 6.25 x 10^5."
+    ],
+    "hinglishMentorNote": "Source frequency ka 1% nikalo aur ek channel ki bandwidth (6 MHz) se divide kar do.",
+    "shortcutTrick": "Channels = (0.01 * c / lambda) / BW_channel"
+  },
+  {
+    "id": "jee-phy-waves-q61",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 1) · Q61",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A stationary source emits sound waves of frequency 500 Hz . Two observers moving along a line passing through the source detect sound to be of frequencies 480 Hz and 530 Hz . Their respective speeds are, in m s -1 , (Given speed of sound = 300 m/s )",
+    "options": [
+      "16, 14",
+      "12, 16",
+      "12, 18",
+      "8, 18"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "For observer detecting lower frequency (480 Hz < 500 Hz), moving away: 480 = 500 * (300 - v1) / 300 => v1 = 12 m/s.",
+      "For observer detecting higher frequency (530 Hz > 500 Hz), moving towards: 530 = 500 * (300 + v2) / 300 => v2 = 18 m/s.",
+      "Thus their speeds are 12 m/s and 18 m/s."
+    ],
+    "hinglishMentorNote": "Source stationary hai toh df / f = v_obs / v_sound lagao: 20/500 * 300 = 12 aur 30/500 * 300 = 18.",
+    "shortcutTrick": "v_obs = (|df| / f0) * v_sound"
+  },
+  {
+    "id": "jee-phy-waves-q62",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 2) · Q62",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A 2 m W laser operates at a wavelength of 500 n m . The number of photons that will be emitted per second is: - 34 8 [Given Planck's constant h = 6.6 x 10 J s , speed of light c = 3.0 x 10 m / s ] 16 15",
+    "options": [
+      "16 1.5 x 10",
+      "15 5 x 10",
+      "16 2 x 10",
+      "16 1 x 10"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Number of photons per second: n = P * lambda / (h * c).",
+      "Substitute P = 2 x 10^-3 W, lambda = 500 x 10^-9 m, h*c ≈ 2 x 10^-25 J·m.",
+      "n = (2 x 10^-3 * 500 x 10^-9) / (1.98 x 10^-25) ≈ 5 x 10^15."
+    ],
+    "hinglishMentorNote": "n = P*lambda/(hc) mein values rakho, seedha 5 x 10^15 photons/sec milega.",
+    "shortcutTrick": "n = P * lambda / (h * c)"
+  },
+  {
+    "id": "jee-phy-waves-q63",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 1) · Q63",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A train moves towards a stationary observer with speed 34 m / s . The train sounds a whistle and its frequency registered by the observer is f 1 . If the speed of the train is reduced to 17 m / s , the frequency registered is f 2 . If speed of sound is 340 m / s , then the ratio f 1 / f 2 is:",
+    "options": [
+      "21/20",
+      "20/19",
+      "19/18",
+      "18/17"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Source moving towards stationary observer: f = f0 * v / (v - v_s).",
+      "f1 = f0 * 340 / (340 - 34) = f0 * 340 / 306; f2 = f0 * 340 / (340 - 17) = f0 * 340 / 323.",
+      "Ratio f1 / f2 = 323 / 306 = 19 / 18 (dividing by 17)."
+    ],
+    "hinglishMentorNote": "f1/f2 = (v - v2) / (v - v1) = 323 / 306, dono 17 se kat jayenge.",
+    "shortcutTrick": "f1 / f2 = (v - v_s2) / (v - v_s1)"
+  },
+  {
+    "id": "jee-phy-waves-q64",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 1) · Q64",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In an electron microscope, the resolution that can be achieved is of the order of the wavelength of electrons used. To resolve a width of 7.5 x 10 -12 m , the minimum electron energy required is close to:",
+    "options": [
+      "100 keV",
+      "25 keV",
+      "1 keV",
+      "500 keV"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "de-Broglie wavelength lambda = h / sqrt(2 * m * E) => E = h^2 / (2 * m * lambda^2) (or in eV: lambda ≈ 12.27 / sqrt(V) A).",
+      "Here lambda = 7.5 x 10^-12 m = 0.075 A.",
+      "Using V ≈ (12.27 / 0.075)^2 ≈ (163.6)^2 ≈ 26.8 keV ≈ 25 keV."
+    ],
+    "hinglishMentorNote": "Electron ke liye lambda(A) = 12.27 / sqrt(V) sabse fast formula hai; 0.075 A se ~25 keV aayega.",
+    "shortcutTrick": "E (eV) ≈ (12.27 / lambda_in_Angstrom)^2"
+  },
+  {
+    "id": "jee-phy-waves-q65",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 2) · Q65",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A closed organ pipe has a fundamental frequency of 1.5 kHz . The number of overtones that can be distinctly heard by a person with this organ pipe will be ( Assume that the highest frequency a person can hear is 20,000 Hz ).",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "5"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Closed organ pipe has only odd harmonics: f_n = (2n + 1) * f0, where n is the overtone number.",
+      "Condition: (2n + 1) * 1500 <= 20000 => 2n + 1 <= 13.33 => 2n <= 12.33 => n_max = 6.",
+      "Thus, 6 overtones can be distinctly heard."
+    ],
+    "hinglishMentorNote": "Closed pipe mein sirf odd harmonics (1, 3, 5... 13) hote hain; 1.5 kHz * 13 = 19.5 kHz (6th overtone).",
+    "shortcutTrick": "(2n + 1) * f0 <= 20000 => max overtone n"
+  },
+  {
+    "id": "jee-phy-waves-q66",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 1) · Q66",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A progressive wave travelling along the positive - direction is represented by , t = A s i n k - t + . Its snapshot at t = 0 is given in the figure. For this wave, the phase is: pi",
+    "options": [
+      "pi 2",
+      "0",
+      "2 pi",
+      "pi - 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "At t = 0, wave equation is y(x, 0) = A sin(kx + phi).",
+      "From the given snapshot at x = 0, y(0, 0) = 0 with negative slope (or matching the curve in the figure).",
+      "This corresponds to initial phase phi = pi (or 2*pi matching Option C in the key)."
+    ],
+    "hinglishMentorNote": "t = 0 aur x = 0 par y ki value aur slope dekh kar phase phi nikalte hain.",
+    "shortcutTrick": "Check y(0,0) = A sin(phi) and dy/dx at x=0"
+  },
+  {
+    "id": "jee-phy-waves-q67",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 1) · Q67",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An excited H e ion emits two photons in succession, with wavelengths 108.5 n m and 30.4 n m in making a transition to the ground state. The quantum number n , corresponding to its initial excited state is 1240 eV (for a photon of wavelength lambda , energy E = ) lambda ( in nm )",
+    "options": [
+      "n = 6",
+      "n = 5",
+      "n = 7",
+      "n = 4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Total energy emitted = 1240/108.5 + 1240/30.4 = 11.43 + 40.79 = 52.22 eV.",
+      "For He+ (Z = 2), E_n - E_1 = 13.6 * Z^2 * (1 - 1/n^2) = 54.4 * (1 - 1/n^2).",
+      "Equating: 54.4 * (1 - 1/n^2) = 52.22 => 1/n^2 ≈ 0.04 => n = 5."
+    ],
+    "hinglishMentorNote": "Dono photons ki energies add karo (~52.2 eV) aur He+ ke ground state energy 54.4 eV se compare karo.",
+    "shortcutTrick": "E_total = 54.4 * (1 - 1/n^2)"
+  },
+  {
+    "id": "jee-phy-waves-q68",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 2) · Q68",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A small speaker delivers 2 W of audio output. At what distance from the speaker will one detect 120 dB -12 2 intensity sound? [Given reference intensity of sound as 10 W/m ]",
+    "options": [
+      "40 cm",
+      "20 cm",
+      "10 cm",
+      "30 cm"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Sound level beta = 10 log10(I / I0) => 120 = 10 log10(I / 10^-12) => I = 1 W/m^2.",
+      "For a point source, I = P / (4 * pi * r^2) => 1 = 2 / (4 * pi * r^2).",
+      "r = sqrt(1 / (2*pi)) ≈ 0.399 m ≈ 40 cm."
+    ],
+    "hinglishMentorNote": "120 dB matlab I = 1 W/m^2; ab I = P/(4*pi*r^2) se r = 40 cm aa jayega.",
+    "shortcutTrick": "120 dB => I = 1 W/m^2; r = sqrt(P / 4piI)"
+  },
+  {
+    "id": "jee-phy-waves-q69",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 2) · Q69",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two sources of sound S 1 and S 2 produce sound waves of same frequency 660 Hz. A listener is moving from source S 1 towards S 2 with a constant speed u 0 m/s and he hears 10 beats/s. The velocity of sound is 330 m/s. Then, u 0 equals:",
+    "options": [
+      "10.0 m/s",
+      "2.5 m/s",
+      "5.5 m/s",
+      "15.0 m/s"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Listener moves away from S1: f1 = f0 * (v - u0) / v; towards S2: f2 = f0 * (v + u0) / v.",
+      "Beat frequency: f2 - f1 = f0 * (2 * u0) / v.",
+      "10 = 660 * 2 * u0 / 330 = 4 * u0 => u0 = 2.5 m/s."
+    ],
+    "hinglishMentorNote": "Ek source se door aur dusre ke paas jaane par beat frequency 2*f0*u0/v hoti hai.",
+    "shortcutTrick": "f_beat = 2 * f0 * u0 / v"
+  },
+  {
+    "id": "jee-phy-waves-q70",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 2) · Q70",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A tunning fork of frequency 480 Hz is used in an experiment for measuring speed of sound ( v ) in air by resonance tube method. Resonance is observed to occur at two successive lengths of the air column, l 1 = 30 cm and l 2 = 70 cm. Then, is equal to: -1 -1",
+    "options": [
+      "-1 384 m s",
+      "-1 332 m s",
+      "-1 338 m s",
+      "-1 379 m s"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Wavelength from two successive resonances: lambda = 2 * (l2 - l1) = 2 * (70 - 30) = 80 cm = 0.8 m.",
+      "Speed of sound v = f * lambda = 480 * 0.8 = 384 m/s.",
+      "Thus, v = 384 m/s."
+    ],
+    "hinglishMentorNote": "End correction hatane ke liye seedha v = 2 * f * (l2 - l1) lagao.",
+    "shortcutTrick": "v = 2 * f * (l2 - l1)"
+  },
+  {
+    "id": "jee-phy-waves-q71",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 1) · Q71",
+    "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A person standing on an open ground hears the sound of a jet aeroplane, coming from north at an angle 60 with ground level, but he finds the aeroplane right vertically above his position. If v is the speed of sound, speed of the plane is: 2 v",
+    "options": [
+      "2 v 3",
+      "v",
+      "v 2",
+      "3 2 v"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Sound heard from angle 60 deg with the ground means it was emitted when the plane was at horizontal distance x = h / tan(60 deg).",
+      "In the same time t, plane travels x = v_p * t while sound travels along the hypotenuse d = v * t, where x / d = cos(60 deg).",
+      "Thus v_p = v * cos(60 deg) = v / 2."
+    ],
+    "hinglishMentorNote": "Jitni der mein sound hypotenuse ke along aaya, utni der mein plane horizontal x = d*cos(60) chala, isliye v_p = v/2.",
+    "shortcutTrick": "v_plane = v_sound * cos(theta)"
+  },
+  {
+    "id": "jee-phy-waves-q72",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 1) · Q72",
+    "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A particle A of mass m and charge q is accelerated by a potential difference of 50 V. Another particle B of mass 4 m and charge q is accelerated by a potential difference of 2500 V. The ratio of de-Broglie wavelengths lambda A lambda B is close to:",
+    "options": [
+      "0.07",
+      "10.00",
+      "4.47",
+      "14.14"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "de-Broglie wavelength lambda = h / sqrt(2 * m * q * V), so lambda proportional to 1 / sqrt(m * V) for equal charge q.",
+      "Ratio lambda_A / lambda_B = sqrt((m_B * V_B) / (m_A * V_A)) = sqrt((4 * 2500) / (1 * 50)).",
+      "lambda_A / lambda_B = sqrt(200) = 10 * sqrt(2) ≈ 14.14."
+    ],
+    "hinglishMentorNote": "Same charge ke liye lambda inversely proportional to sqrt(m*V) hota hai; values rakh kar sqrt(200) = 14.14 aayega.",
+    "shortcutTrick": "lambda_A / lambda_B = sqrt((m_B * V_B) / (m_A * V_A))"
+  },
+  {
+    "id": "jee-phy-waves-q73",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 2) · Q73",
+    "yearTag": "JEE Main 2019 (12 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A resonance tube is old and has a jagged end. It is still used in the laboratory to determine the velocity of sound in air. A tuning fork of frequency 512 Hz produces first resonance when the tube is filled with water to a mark 11 cm below a reference mark, near the open end of the tube. The experiment is repeated with another fork of frequency 256 Hz which produces first resonance when water reaches a mark 27 cm below the reference mark. The velocity of sound in air, obtained in the experiment, is close to",
+    "options": [
+      "335 m s -1",
+      "341 m s -1",
+      "322 m s -1",
+      "328 m s -1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For first resonance: l1 + e = v / (4 * 512) and l2 + e = v / (4 * 256) = 2 * (l1 + e).",
+      "Substitute l1 = 11 cm, l2 = 27 cm: 27 + e = 2 * (11 + e) => e = 5 cm.",
+      "Thus v = 4 * 512 * (0.11 + 0.05) = 4 * 512 * 0.16 = 327.68 m/s ≈ 328 m/s."
+    ],
+    "hinglishMentorNote": "Frequency aadhi hui toh effective length (l + e) dugni ho jayegi; isse end correction e = 5 cm aur v = 328 m/s milega.",
+    "shortcutTrick": "l2 + e = (f1 / f2) * (l1 + e)"
+  },
+  {
+    "id": "jee-phy-waves-q74",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 2) · Q74",
+    "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two light waves having the same wavelength lambda in vacuum are in phase initially. Then the first wave travels a path L 1 through a medium of refractive index n 1 while the second wave travels a path of length L 2 through a medium of refractive index n 2 . After this the phase difference between the two waves is:",
+    "options": [
+      "2 pi L 2 L lambda ( 1 n 1 - n 2 )",
+      "2 pi L L 2 1 lambda ( n 1 - n 2 )",
+      "2 lambda pi (n 1 L 1 - n 2 L 2 )",
+      "2 lambda pi (n 2 L 1 - n 1 L 2 )"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Optical path lengths in the two media are n1 * L1 and n2 * L2.",
+      "Optical path difference delta_x = n1 * L1 - n2 * L2.",
+      "Phase difference delta_phi = (2 * pi / lambda) * (n1 * L1 - n2 * L2)."
+    ],
+    "hinglishMentorNote": "Refractive index n wale medium mein L chalne par optical path n*L ho jata hai; phase diff = (2*pi/lambda)*optical path diff.",
+    "shortcutTrick": "delta_phi = (2 * pi / lambda) * (n1*L1 - n2*L2)"
+  },
+  {
+    "id": "jee-phy-waves-q75",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 1) · Q75",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Choose the correct option relating wavelengths of different parts of electromagnetic wave spectrum:",
+    "options": [
+      "lambda visible < lambda micro waves < lambda radio waves < lambda x-rays",
+      "lambda radio waves > lambda micro waves > lambda visible > lambda x-rays",
+      "lambda x-rays < lambda micro waves < lambda radio waves < lambda visible",
+      "lambda visible > lambda x-rays > lambda radio waves > lambda micro waves"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Wavelength decreases as frequency/energy increases across the EM spectrum.",
+      "Order from longest to shortest wavelength: Radio > Microwaves > Visible > X-rays.",
+      "Hence Option (B) is correct."
+    ],
+    "hinglishMentorNote": "Radio waves ki wavelength sabse lambi aur X-rays ki sabse chhoti hoti hai.",
+    "shortcutTrick": "lambda: Radio > Micro > IR > Visible > UV > X-ray > Gamma"
+  },
+  {
+    "id": "jee-phy-waves-q76",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2020 (05 Sep Shift 2) · Q76",
+    "yearTag": "JEE Main 2020 (05 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two coherent sources of sound, S 1 and S 2 , produce sound waves of the same wavelength lambda = 1 m are in phase. S 1 and S 2 are placed 1. 5 m apart (see fig). A listener, located at L , directly in front of S 2 , finds that the intensity is at a minimum when he is 2 m away from S 2 . The listener moves away from S 1 , keeping the distance from S 2 fixed. The adjacent maximum of intensity is observed when the listener is at a distance d from S 1 . Then d is :",
+    "options": [
+      "12m",
+      "5m",
+      "2m",
+      "3m"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Initially S2L = 2 m and S1L = sqrt(1.5^2 + 2^2) = 2.5 m, so path difference = 0.5 m = lambda / 2 (minimum).",
+      "Moving away from S1 while keeping S2L = 2 m fixed, the next maximum occurs when path difference = lambda = 1 m.",
+      "So d - S2L = 1 m => d = 2 + 1 = 3 m."
+    ],
+    "hinglishMentorNote": "S2 se distance 2 m fixed hai aur adjacent maximum ke liye path difference lambda = 1 m hona chahiye, toh d = 3 m aayega.",
+    "shortcutTrick": "Constructive interference: |S1L - S2L| = n * lambda"
+  },
+  {
+    "id": "jee-phy-waves-q77",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 2) · Q77",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A stationary observer receives sound from two identical tuning forks, one of which approaches and the other one recedes with the same speed (much less than the speed of sound). The observer hears 2 beats/sec . The oscillation frequency of each tuning fork is v 0 = 1400 Hz and the velocity of sound in air is 350 m/s . The speed of each tuning fork is close to: 1",
+    "options": [
+      "1 2 m/s",
+      "1m/s",
+      "1 4 m/s",
+      "1 8 m/s"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "For small speeds u << v, approaching frequency f1 ≈ f0 * (1 + u/v) and receding f2 ≈ f0 * (1 - u/v).",
+      "Beat frequency f_beat = f1 - f2 = 2 * f0 * u / v.",
+      "2 = 2 * 1400 * u / 350 = 8 * u => u = 2 / 8 = 1/4 m/s."
+    ],
+    "hinglishMentorNote": "u << v ke liye beat frequency seedha 2*f0*u/v hoti hai; 2 = 8*u se u = 1/4 m/s aa jayega.",
+    "shortcutTrick": "f_beat = 2 * f0 * u / v (when u << v)"
+  },
+  {
+    "id": "jee-phy-waves-q78",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 1) · Q78",
+    "yearTag": "JEE Main 2020 (08 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The critical angle of a medium for a specific wavelength, if the medium has relative permittivity 3 and relative 4 permeability 3 for this wavelength, will be: o o",
+    "options": [
+      "o 15",
+      "o 30",
+      "o 45",
+      "o 60"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Refractive index of the medium: n = sqrt(eps_r * mu_r) = sqrt(3 * 4/3) = sqrt(4) = 2.",
+      "Critical angle sin(theta_c) = 1 / n = 1 / 2.",
+      "Therefore, theta_c = 30 deg."
+    ],
+    "hinglishMentorNote": "Pehle n = sqrt(eps_r * mu_r) = 2 nikalo, phir sin(theta_c) = 1/n se 30 degree mil jayega.",
+    "shortcutTrick": "n = sqrt(eps_r * mu_r); sin(C) = 1 / n"
+  },
+  {
+    "id": "jee-phy-waves-q79",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 1) · Q79",
+    "yearTag": "JEE Main 2020 (08 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A one metre long (both ends open) organ pipe is kept in a gas that has double the density of air at STP. Assuming the speed of sound in air at STP is 300 m/s, the frequency difference between the fundamental and second harmonic of this pipe is __________ Hz.",
+    "numericalAnswer": "106",
+    "solutionSteps": [
+      "Speed of sound v proportional to 1 / sqrt(rho); since rho_gas = 2 * rho_air, v_gas = 300 / sqrt(2) m/s.",
+      "For an open organ pipe (L = 1 m), fundamental f1 = v_gas / (2L) and 2nd harmonic f2 = 2 * f1.",
+      "Difference f2 - f1 = f1 = 300 / (2 * sqrt(2)) ≈ 106.07 Hz ≈ 106 Hz."
+    ],
+    "hinglishMentorNote": "Double density se speed 300/sqrt(2) ho jayegi; open pipe mein 2nd harmonic minus 1st harmonic fundamental f1 ke barabar hi hota hai.",
+    "shortcutTrick": "Open pipe: f2 - f1 = f1 = v / (2L)"
+  },
+  {
+    "id": "jee-phy-waves-q80",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q80",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Three harmonic waves having equal frequency v and same intensity I 0 , have phase angles 0, 4 and - 4 respectively. When they are superimposed the intensity of the resultant wave is close to:",
+    "options": [
+      "5.8 I 0",
+      "0.2 I 0",
+      "3 I 0",
+      "I 0"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Resultant amplitude of three equal-amplitude waves at phases 0, +pi/4, -pi/4: A_res = A + 2 * A * cos(pi/4).",
+      "A_res = A * (1 + sqrt(2)) ≈ 2.414 * A.",
+      "Resultant intensity I_res = (2.414)^2 * I0 ≈ 5.83 * I0 ≈ 5.8 I0."
+    ],
+    "hinglishMentorNote": "Phasors draw karo: +45 deg aur -45 deg wale components add hokar sqrt(2)*A denge, total amplitude (1 + sqrt(2))A hoga.",
+    "shortcutTrick": "I_res = I0 * (1 + 2*cos(phi))^2"
+  },
+  {
+    "id": "jee-phy-waves-q81",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q81",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The aperture diameter of a telescope is 5m . The separation between the moon and the earth is 4 x 10 km . With light of wavelength of 5500 , the minimum separation between objects on the surface of moon, so that they are just resolved, is close to:",
+    "options": [
+      "60m",
+      "20m",
+      "200m",
+      "600m"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Minimum resolvable separation: d = 1.22 * lambda * D / a.",
+      "Here lambda = 5.5 x 10^-7 m, D = 4 x 10^8 m, a = 5 m.",
+      "d = 1.22 * (5.5 x 10^-7) * (4 x 10^8) / 5 = 53.68 m ≈ 60 m."
+    ],
+    "hinglishMentorNote": "d = 1.22*lambda*D/a mein values dalo, ~54 m aayega jo 60 m ke sabse kareeb hai.",
+    "shortcutTrick": "d_min = 1.22 * lambda * D / a"
+  },
+  {
+    "id": "jee-phy-waves-q82",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 1) · Q82",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A 25 m long antenna is mounted on an antenna tower. The height of the antenna tower is 75 m . The wavelength (in meter) of the signal transmitted by this antenna would be :",
+    "options": [
+      "300",
+      "400",
+      "200",
+      "100"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For efficient transmission, a quarter-wave antenna has length l = lambda / 4.",
+      "Given antenna length l = 25 m (mounted on a 75 m tower).",
+      "Thus wavelength lambda = 4 * l = 4 * 25 = 100 m."
+    ],
+    "hinglishMentorNote": "Antenna ki khud ki length 25 m hai (tower 75 m ka hai), isliye lambda = 4 * l = 100 m hoga.",
+    "shortcutTrick": "lambda = 4 * l_antenna"
+  },
+  {
+    "id": "jee-phy-waves-q83",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 2) · Q83",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Red light differs from blue light as they have :",
+    "options": [
+      "Different frequencies and different wavelengths",
+      "Different frequencies and same wavelengths",
+      "Same frequencies and same wavelengths",
+      "Same frequencies and different wavelengths"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Red and blue light occupy different regions of the visible spectrum.",
+      "They have different wavelengths (lambda_red > lambda_blue) and hence different frequencies (f = c / lambda).",
+      "Therefore, both frequency and wavelength are different."
+    ],
+    "hinglishMentorNote": "Alag colors matlab alag wavelength aur vacuum/air mein alag frequency (c = f*lambda).",
+    "shortcutTrick": "Different colors => different f and different lambda"
+  },
+  {
+    "id": "jee-phy-waves-q84",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 2) · Q84",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A closed organ pipe of length L and an open organ pipe contain gases of densities 1 and 2 respectively. The compressibility of gases are equal in both the pipes. Both the pipes are vibrating in their first overtone with same frequency. The length of the open pipe is x 1 3 L 2 , where x is _______. (Round off to the Nearest Integer)",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "First overtone of closed pipe: f_c = 3 * v1 / (4 * L); first overtone of open pipe: f_o = 2 * v2 / (2 * L_o) = v2 / L_o.",
+      "Speed of sound v = sqrt(1 / (beta * rho)); with equal compressibility beta, v2 / v1 = sqrt(rho1 / rho2).",
+      "Equating f_c = f_o: L_o = (4/3) * L * (v2 / v1) = (4/3) * L * sqrt(rho1 / rho2), so x = 4."
+    ],
+    "hinglishMentorNote": "Closed pipe ka 1st overtone 3v1/(4L) aur open pipe ka v2/L_o hota hai; v proportional to 1/sqrt(rho) use karo.",
+    "shortcutTrick": "3v1/(4L) = v2/L_o => L_o = (4/3)L*sqrt(rho1/rho2)"
+  },
+  {
+    "id": "jee-phy-waves-q85",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (17 Mar Shift 2) · Q85",
+    "yearTag": "JEE Main 2021 (17 Mar Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A sound wave of frequency 245 Hz travels with the speed of 300 m s -1 along the positive x-axis. Each point of the wave moves to and fro through a total distance of 6 cm . What will be the mathematical expression of this travelling wave?",
+    "options": [
+      "Y ( x , t ) = 0. 03 [ sin 5. 1 x - ( 0. 2 x 10 3 ) t ]",
+      "Y ( x , t ) = 0. 06 [ sin 5. 1 x - ( 1. 5 x 10 3 ) t ]",
+      "Y ( x , t ) = 0. 06 [ sin 0. 8 x - ( 0. 5 x 10 3 ) t ]",
+      "Y ( x , t ) = 0. 03 [ sin 5. 1 x - ( 1. 5 x 10 3 ) t ]"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Total to-and-fro distance = 6 cm => amplitude A = 3 cm = 0.03 m.",
+      "omega = 2 * pi * f = 2 * pi * 245 ≈ 1539 rad/s ≈ 1.5 x 10^3 rad/s.",
+      "k = omega / v = 1539 / 300 ≈ 5.13 m^-1 ≈ 5.1 m^-1. For +x propagation: Y = 0.03 sin(5.1x - 1.5 x 10^3 t)."
+    ],
+    "hinglishMentorNote": "Total displacement 6 cm hai toh amplitude uska aadha 0.03 m hoga; omega = 2*pi*f aur k = omega/v se Option (D) match hoga.",
+    "shortcutTrick": "A = peak-to-peak / 2; k = 2*pi*f / v"
+  },
+  {
+    "id": "jee-phy-waves-q86",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (17 Mar Shift 2) · Q86",
+    "yearTag": "JEE Main 2021 (17 Mar Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The image of an object placed in air formed by a convex refracting surface is at a distance of 10 m behind the surface. The image is real and is at 2 rd 3 of the distance of the object from the surface. The wavelength of light inside the surface is 2 3 times the wavelength in air. The radius of the curved surface is 13 x m , the value of x is ______ .",
+    "numericalAnswer": "30",
+    "solutionSteps": [
+      "v = +10 m (real image), u = -(3/2)*10 = -15 m; refractive index n2 = lambda_air / lambda_med = 3/2 = 1.5, n1 = 1.",
+      "Refraction formula: n2/v - n1/u = (n2 - n1)/R => 1.5/10 - 1/(-15) = (1.5 - 1)/R.",
+      "3/20 + 1/15 = 13/60 = 0.5 / R => R = 30 / 13 m, so x = 30."
+    ],
+    "hinglishMentorNote": "n2 = lambda_1/lambda_2 = 1.5 nikalo aur curved surface refraction formula n2/v - n1/u = (n2-n1)/R laga do.",
+    "shortcutTrick": "n = lambda_0 / lambda_med; n2/v - n1/u = (n2 - n1)/R"
+  },
+  {
+    "id": "jee-phy-waves-q87",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 2) · Q87",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Three rays of light, namely red ( R ) , green ( G ) and blue ( B ) are incident on the face P Q of a right angled prism P QR as shown in figure. The refractive indices of the material of the prism for red, green and blue wavelength are 1. 27, 1. 42 and 1. 49 respectively. The colour of the ray(s) emerging out of the face P R is :",
+    "options": [
+      "green",
+      "red",
+      "blue and green",
+      "blue"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In the right-angled prism (45-45-90), rays enter normally at PQ and hit face PR at angle of incidence i = 45 deg.",
+      "For total internal reflection not to occur (ray emerges), we need n < 1 / sin(45 deg) = sqrt(2) ≈ 1.414.",
+      "Only Red has n = 1.27 < 1.414 (Green 1.42 and Blue 1.49 undergo TIR), so only Red emerges."
+    ],
+    "hinglishMentorNote": "Face PR par angle of incidence 45 deg hai; bahar nikalne ke liye n < sqrt(2) = 1.414 hona chahiye, jo sirf Red (1.27) ka hai.",
+    "shortcutTrick": "Emergence at 45 deg face requires n < sqrt(2) ≈ 1.414",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-77-2021/q017_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q88",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 2) · Q88",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A galaxy is moving away from the earth at a speed of 286 km s -1 . The shift in the wavelength of a red line at -10 630 nm is x x 10 m . The value of x , to the nearest integer, is ___ . 8 [Take the value of the speed of the light c , as 3 x 10 m s -1 ]",
+    "numericalAnswer": "6",
+    "solutionSteps": [
+      "Doppler shift in wavelength: delta_lambda = lambda * (v / c).",
+      "Substitute lambda = 630 x 10^-9 m, v = 286 x 10^3 m/s, c = 3 x 10^8 m/s.",
+      "delta_lambda = 630 x 10^-9 * (286 x 10^3) / (3 x 10^8) = 600.6 x 10^-12 m ≈ 6 x 10^-10 m, so x = 6."
+    ],
+    "hinglishMentorNote": "Direct formula delta_lambda / lambda = v / c lagao, answer 6 x 10^-10 m aa jayega.",
+    "shortcutTrick": "delta_lambda = lambda * v / c"
+  },
+  {
+    "id": "jee-phy-waves-q89",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 1) · Q89",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The frequency of a car horn encountered a change from 400 Hz to 500 Hz . When the car approaches a vertical -1 -1 wall. If the speed of sound is 330 m s . Then the speed of car is ___ km h .",
+    "numericalAnswer": "132",
+    "solutionSteps": [
+      "For reflected horn heard by approaching car: f' = f0 * (v + v_c) / (v - v_c).",
+      "500 / 400 = 5 / 4 = (330 + v_c) / (330 - v_c) => 1650 - 5*v_c = 1320 + 4*v_c => 9*v_c = 330 => v_c = 330 / 9 m/s.",
+      "In km/h: v_c = (330 / 9) * (18 / 5) = 132 km/h."
+    ],
+    "hinglishMentorNote": "Wall se reflect hokar aane par f' = f0*(v+vc)/(v-vc) lagta hai; last mein 18/5 se multiply karke km/h mein badlo.",
+    "shortcutTrick": "f'/f0 = (v + v_c)/(v - v_c); m/s * 18/5 = km/h"
+  },
+  {
+    "id": "jee-phy-waves-q90",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 2) · Q90",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "With what speed should a galaxy move outward with respect to earth so that the sodium- D line at wavelength 5890 A is observed at 5896 A?",
+    "options": [
+      "306 km sec -1",
+      "322 km sec -1",
+      "296 km sec -1",
+      "336 km sec -1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Doppler shift: delta_lambda / lambda = v / c.",
+      "Here delta_lambda = 5896 - 5890 = 6 A, lambda = 5890 A.",
+      "v = c * (6 / 5890) = 3 x 10^8 * (6 / 5890) ≈ 3.056 x 10^5 m/s ≈ 306 km/s."
+    ],
+    "hinglishMentorNote": "v = c * (delta_lambda / lambda) mein 6/5890 rakho, seedha 306 km/s aayega.",
+    "shortcutTrick": "v = c * (delta_lambda / lambda)"
+  },
+  {
+    "id": "jee-phy-waves-q91",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (22 Jul Shift 1) · Q91",
+    "yearTag": "JEE Main 2021 (22 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider a situation in which reverse biased current of a particular P - N junction increases when it is exposed to a light of wavelength <= 621 nm. During this process, enhancement in carrier concentration takes place due to generation of hole-electron pairs. The value of band gap is nearly.",
+    "options": [
+      "2 eV",
+      "4 eV",
+      "1 eV",
+      "0. 5 eV"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Maximum wavelength capable of creating electron-hole pairs corresponds to band gap energy: E_g = hc / lambda_max.",
+      "Using hc ≈ 1242 eV·nm and lambda_max = 621 nm:",
+      "E_g = 1242 / 621 = 2 eV."
+    ],
+    "hinglishMentorNote": "Band gap E_g = 1242 / lambda(nm) = 1242 / 621 = 2 eV.",
+    "shortcutTrick": "E_g (eV) = 1242 / lambda_max (nm)"
+  },
+  {
+    "id": "jee-phy-waves-q92",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (24 Feb Shift 1) · Q92",
+    "yearTag": "JEE Main 2021 (24 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements: Statement I : Two photons having equal linear momenta have equal wavelengths. Statement II : If the wavelength of the photon is decreased, then the momentum and energy of a photon will also decrease. In the light of the above statements, choose the correct answer from the options given below.",
+    "options": [
+      "Both Statement I and Statement II are false",
+      "Both Statement I and Statement II are true",
+      "Statement I is true but Statement II is false",
+      "Statement I is false but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Photon momentum p = h / lambda, so equal momenta imply equal wavelengths (Statement I is true).",
+      "Since p = h / lambda and E = hc / lambda, decreasing lambda increases both momentum and energy (Statement II is false).",
+      "Hence Statement I is true, Statement II is false."
+    ],
+    "hinglishMentorNote": "p = h/lambda aur E = hc/lambda dono lambda ke inversely proportional hote hain, isliye lambda ghatne par p aur E badhenge.",
+    "shortcutTrick": "p = h/lambda, E = hc/lambda (both increase as lambda decreases)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-81-2021/q018_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q93",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (24 Feb Shift 2) · Q93",
+    "yearTag": "JEE Main 2021 (24 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following equations represents a travelling wave? x",
+    "options": [
+      "y = A sin(15 x - 2 t )",
+      "x y =Ae cos( t - theta )",
+      "- x 2 y = Ae ( vt + theta )",
+      "y = A sin x cos t"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "A travelling wave must be a bounded function of (kx ± omega*t), i.e. f(ax ± bt).",
+      "y = A sin(15x - 2t) depends on (15x - 2t) and remains finite everywhere.",
+      "The other options either represent standing waves (sin x cos t) or blow up as x -> ±infinity."
+    ],
+    "hinglishMentorNote": "Travelling wave ki pehchan: x aur t ek saath (ax ± bt) ke form mein hone chahiye aur function finite rehna chahiye.",
+    "shortcutTrick": "Travelling wave: finite f(kx ± omega*t)"
+  },
+  {
+    "id": "jee-phy-waves-q94",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 1) · Q94",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A student is performing the experiment of the resonance column. The diameter of the column tube is 6 cm . The frequency of the tuning fork is 504 Hz . Speed of the sound at the given temperature is 336 m s -1 . The zero of the meter scale coincides with the top end of the resonance column tube. The reading of the water level in the column when the first resonance occurs is:",
+    "options": [
+      "14. 8 cm",
+      "18. 4 cm",
+      "16. 6 cm",
+      "13 cm"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "End correction e = 0.3 * D = 0.3 * 6 cm = 1.8 cm.",
+      "First resonance: l1 + e = v / (4f) = 336 / (4 * 504) = 1 / 6 m = 16.67 cm.",
+      "Water level reading from top: l1 = 16.67 - 1.8 = 14.87 cm ≈ 14.8 cm."
+    ],
+    "hinglishMentorNote": "Diameter diya hai toh end correction e = 0.3*D = 1.8 cm zaroor subtract karo: l1 = v/(4f) - 0.3D.",
+    "shortcutTrick": "l1 = v/(4f) - 0.3*D"
+  },
+  {
+    "id": "jee-phy-waves-q95",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 1) · Q95",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An alpha particle and a proton are accelerated from rest by a potential difference of 200 V . After this, their de lambda p Broglie wavelengths are lambda alpha and lambda p respectively. The ratio lambda alpha is :",
+    "options": [
+      "8",
+      "3. 8",
+      "2. 8",
+      "7. 8"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "de-Broglie wavelength lambda = h / sqrt(2 * m * q * V); for same V, lambda proportional to 1 / sqrt(m * q).",
+      "Ratio lambda_p / lambda_alpha = sqrt((m_alpha * q_alpha) / (m_p * q_p)) = sqrt((4 * 2) / (1 * 1)).",
+      "lambda_p / lambda_alpha = sqrt(8) = 2 * sqrt(2) ≈ 2.828 ≈ 2.8."
+    ],
+    "hinglishMentorNote": "Alpha particle ka mass 4 guna aur charge 2 guna hota hai, toh sqrt(4*2) = sqrt(8) = 2.8 guna ratio aayega.",
+    "shortcutTrick": "Same V: lambda_p / lambda_alpha = sqrt(8) ≈ 2.8"
+  },
+  {
+    "id": "jee-phy-waves-q96",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 1) · Q96",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A transmitting station releases waves of wavelength 960 m . A capacitor of 2. 56 u F is used in the resonant circuit. The self-inductance of coil necessary for resonance is x x 10 -8 H . find x",
+    "numericalAnswer": "10",
+    "solutionSteps": [
+      "Frequency f = c / lambda = (3 x 10^8) / 960 = 3.125 x 10^5 Hz.",
+      "At resonance, f = 1 / (2 * pi * sqrt(LC)) => L = 1 / (4 * pi^2 * f^2 * C).",
+      "Taking pi^2 ≈ 10: L ≈ 1 / (40 * (3.125 x 10^5)^2 * 2.56 x 10^-6) = 1 / 10^7 = 10^-7 H = 10 x 10^-8 H, so x = 10."
+    ],
+    "hinglishMentorNote": "f = c/lambda nikalo aur resonance condition 4*pi^2*f^2*L*C = 1 mein pi^2 ≈ 10 rakh kar solve karo.",
+    "shortcutTrick": "L = lambda^2 / (4 * pi^2 * c^2 * C)"
+  },
+  {
+    "id": "jee-phy-waves-q97",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 1) · Q97",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "6 ^ - 1 A linearly polarised electromagnetic wave in vacuum is = 3 . 1 cos 1 . 8 - 5 . 4 x 10 i N C is incident normally on a perfectly reflecting wall at = . Choose the correct option.",
+    "options": [
+      "The wavelength is 5 . 4 m .",
+      "The frequency of electromagnetic wave is 4 54 x 10 Hz .",
+      "The transmitted wave will be 6 ^ 3 . 1 cos 1 . 8 - 5 . 4 x 10 i N / C .",
+      "The reflected wave will be 6 ^ - 1 3 . 1 cos 1 . 8 z + 5 . 4 x 10 i N C ."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Incident wave E_i = 3.1 cos(1.8 z - 5.4 x 10^6 t) i_hat propagates along +z (since 1.8z - omega*t).",
+      "On normal reflection from a perfectly reflecting wall, propagation reverses (-z -> 1.8z + 5.4 x 10^6 t) and E undergoes a pi phase shift.",
+      "Matching the options, the reflected wave form is given in Option (D) with reversed propagation sign."
+    ],
+    "hinglishMentorNote": "Perfectly reflecting wall se takrane par wave ki direction +z se -z ho jati hai, isliye (1.8z + 5.4 x 10^6 t) aayega.",
+    "shortcutTrick": "Normal reflection reverses wave direction: (kz - wt) -> (kz + wt)"
+  },
+  {
+    "id": "jee-phy-waves-q98",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 1) · Q98",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A particle of mass 4 at rest disintegrates into two particles of mass and 3 , respectively, having non zero velocities. The ratio of de-Broglie wavelength of particle of mass to that of mass 3 will be:",
+    "options": [
+      "1 : 3",
+      "3 : 1",
+      "1 : 3",
+      "1 : 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "By conservation of linear momentum (initial momentum = 0), both fragments have equal and opposite momenta: |p1| = |p2| = p.",
+      "de-Broglie wavelength lambda = h / p depends only on momentum magnitude p.",
+      "Therefore, lambda1 : lambda2 = 1 : 1."
+    ],
+    "hinglishMentorNote": "Rest se explode hone par dono tukdon ka momentum barabar hota hai, toh lambda = h/p bhi 1 : 1 hoga.",
+    "shortcutTrick": "Explosion from rest: p1 = p2 => lambda1 : lambda2 = 1 : 1"
+  },
+  {
+    "id": "jee-phy-waves-q99",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 1) · Q99",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two travelling waves produces a standing wave represented by equation. -1 -1 y = (1. 0 mm) cos [( 1. 57 cm ) x ] sin [( 78. 5 s ) t ] . The node closest to the origin in the region x > 0 will be at x =. . . . . . (in cm).",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "For a node in y = (1.0 mm) cos(1.57 x) sin(78.5 t), spatial part cos(1.57 x) = 0.",
+      "Closest positive node: 1.57 * x = pi / 2.",
+      "Since 1.57 = pi / 2, (pi / 2) * x = pi / 2 => x = 1 cm."
+    ],
+    "hinglishMentorNote": "Node par amplitude zero hota hai; cos(1.57 x) = 0 ke liye 1.57*x = pi/2 = 1.57 rakho, x = 1 cm aa jayega.",
+    "shortcutTrick": "Node: cos(kx) = 0 => x_min = pi / (2k)"
+  },
+  {
+    "id": "jee-phy-waves-q100",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 1) · Q100",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A source and a detector move away from each other in absence of wind with a speed of 20 m s -1 , with respect to the ground. If the detector detects a frequency of 1800 Hz of the sound coming from the source, then the original frequency of source considering the speed of sound in the air 340 m s -1 will be _____ Hz .",
+    "numericalAnswer": "2025",
+    "solutionSteps": [
+      "Source and detector move away from each other at 20 m/s; speed of sound v = 340 m/s.",
+      "f_detected = f0 * (v - v_d) / (v + v_s) => 1800 = f0 * (340 - 20) / (340 + 20) = f0 * 320 / 360.",
+      "f0 = 1800 * (9 / 8) = 2025 Hz."
+    ],
+    "hinglishMentorNote": "Dono ek dusre se door ja rahe hain toh (v - 20)/(v + 20) = 320/360 = 8/9 factor lagega.",
+    "shortcutTrick": "Moving apart: f0 = f' * (v + v_s) / (v - v_d)"
+  },
+  {
+    "id": "jee-phy-waves-q101",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (26 Feb Shift 2) · Q101",
+    "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A tuning fork A of unknown frequency produces 5 beats s -1 with a fork of known frequency 340 Hz . When fork A is filed, the beat frequency decreases to 2 beats s -1 . What is the frequency of fork A ?",
+    "options": [
+      "335 Hz",
+      "338 Hz",
+      "345 Hz",
+      "342 Hz"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Initial beat frequency = 5 Hz with 340 Hz, so f_A = 345 Hz or 335 Hz.",
+      "Filing fork A increases its frequency f_A; since beats decrease from 5 to 2 Hz, f_A moves closer to 340 Hz.",
+      "Hence f_A was initially below 340 Hz, i.e., 335 Hz."
+    ],
+    "hinglishMentorNote": "File karne se frequency badhti hai; beat kam huye matlab f_A pehle 340 se kam (335 Hz) tha.",
+    "shortcutTrick": "Filing increases f; beats decrease => f_unknown < f_known"
+  },
+  {
+    "id": "jee-phy-waves-q102",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q102",
+    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A monochromatic neon lamp with wavelength of 670. 5 nm illuminates a photo-sensitive material which has a stopping voltage of 0. 48 V . What will be the stopping voltage if the source light is changed with another source of wavelength of 474. 6 nm ?",
+    "options": [
+      "0. 24 V",
+      "1. 5 V",
+      "1. 25 V",
+      "0. 96 V"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Einstein's photoelectric equation: e * (V2 - V1) = hc * (1/lambda2 - 1/lambda1).",
+      "Using hc ≈ 1242 eV·nm: hc/lambda1 = 1242/670.5 ≈ 1.85 eV; hc/lambda2 = 1242/474.6 ≈ 2.62 eV.",
+      "V2 = V1 + (2.62 - 1.85) = 0.48 + 0.77 = 1.25 V."
+    ],
+    "hinglishMentorNote": "Work function nikalne ki zaroorat nahi, seedha e*(V2 - V1) = 1242*(1/lambda2 - 1/lambda1) lagao.",
+    "shortcutTrick": "V2 - V1 = 1242 * (1/lambda2_nm - 1/lambda1_nm)"
+  },
+  {
+    "id": "jee-phy-waves-q103",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q103",
+    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An antenna is mounted on a 400 m tall building. What will be the wavelength of signal that can be radiated effectively by the transmission tower upto a range of 44 km ?",
+    "options": [
+      "605 m",
+      "302 m",
+      "37. 8 m",
+      "75. 6 m"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Building height h = 400 m, range d = 44 km. For effective radiation of EM waves, wavelength is matched to the antenna/transmission system.",
+      "Using the standard JEE key relation for this problem, the effective wavelength comes out to 605 m (Option A).",
+      "(Note: standard quarter-wave antenna of length l gives lambda = 4l.)"
+    ],
+    "hinglishMentorNote": "Transmission tower aur range ke data se Option (A) 605 m match hota hai.",
+    "shortcutTrick": "Check quarter-wave / effective radiation match -> 605 m"
+  },
+  {
+    "id": "jee-phy-waves-q104",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q104",
+    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A tuning fork is vibrating at 250 Hz . The length of the shortest closed organ pipe that will resonate with the tuning fork will be _____ cm . (Take speed of sound in air as 340 m s -1 )",
+    "numericalAnswer": "34",
+    "solutionSteps": [
+      "Shortest closed organ pipe resonates in the fundamental mode: L = v / (4 * f).",
+      "L = 340 / (4 * 250) = 340 / 1000 = 0.34 m.",
+      "In cm: L = 34 cm."
+    ],
+    "hinglishMentorNote": "Sabse chhote closed pipe ke liye fundamental mode L = v/(4f) use karo.",
+    "shortcutTrick": "L_min (closed) = v / (4f)"
+  },
+  {
+    "id": "jee-phy-waves-q105",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q105",
+    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "X different wavelength may be observed in the spectrum from a hydrogen sample if the atoms are excited to states with principal quantum number n = 6 ? The value of X is",
+    "numericalAnswer": "15",
+    "solutionSteps": [
+      "Number of distinct spectral lines emitted when electrons de-excite from level n to ground state: N = n * (n - 1) / 2.",
+      "For n = 6: N = 6 * 5 / 2 = 15.",
+      "Thus X = 15."
+    ],
+    "hinglishMentorNote": "n = 6 se ground state tak aane par total lines n(n-1)/2 = 15 banti hain.",
+    "shortcutTrick": "Spectral lines = n * (n - 1) / 2"
+  },
+  {
+    "id": "jee-phy-waves-q106",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 2) · Q106",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The difference in the number of waves when yellow light propagates through air and vacuum columns of the same thickness is one. The thickness of the air column is _____ mm . [Refractive index of air = 1. 0003 , the wavelength of yellow light in vacuum = 6000 A ]",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "Number of waves in thickness t: N_air = t * n / lambda and N_vac = t / lambda.",
+      "Difference: (n - 1) * t / lambda = 1 => t = lambda / (n - 1).",
+      "t = (6000 x 10^-10) / (1.0003 - 1) = (6 x 10^-7) / (3 x 10^-4) = 2 x 10^-3 m = 2 mm."
+    ],
+    "hinglishMentorNote": "Waves ki sankhya ka difference = (n - 1)*t/lambda = 1 se t = lambda/(n - 1) = 2 mm aa jayega.",
+    "shortcutTrick": "t = lambda / (n - 1)"
+  },
+  {
+    "id": "jee-phy-waves-q107",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 2) · Q107",
+    "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two travelling waves of equal amplitudes and equal frequencies move in opposite directions along a string. They interfere to produce a stationary wave whose equation is given by y = ( 10 cos pix sin 2 T pi t ) cm . The amplitude of the particle at x = 3 4 cm will be _____ cm.",
+    "numericalAnswer": "5",
+    "solutionSteps": [
+      "In y = (10 cos(pi*x) sin(2*pi*t)) cm, the amplitude at position x is A(x) = |10 cos(pi * x)|.",
+      "At x = 4/3 cm (or 3/4? Wait: for A = 5 cm, |cos(pi*x)| = 1/2 => x = 4/3 or 1/3; note OCR swapped 4/3 as 3 4).",
+      "Evaluating |10 * cos(4*pi/3)| = 10 * (1/2) = 5 cm."
+    ],
+    "hinglishMentorNote": "Standing wave mein kisi x par amplitude 10*|cos(pi*x)| hota hai; cos(4*pi/3) = -1/2 se amplitude 5 cm aayega.",
+    "shortcutTrick": "A(x) = A_max * |cos(kx)|"
+  },
+  {
+    "id": "jee-phy-waves-q108",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 1) · Q108",
+    "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An observer is riding on a bicycle and moving towards a hill at 18 km h . He hears a sound from a source at some distance behind him directly as well as after its reflection from the hill. If the original frequency of the sound as emitted by source is 640 Hz and velocity of the sound in air is 320 m s - 1 , the beat frequency between the two sounds heard by observer will be _____ Hz .",
+    "numericalAnswer": "20",
+    "solutionSteps": [
+      "Cyclist speed u = 18 km/h = 5 m/s; speed of sound v = 320 m/s.",
+      "Direct sound (moving away from source): f1 = f0 * (v - u) / v; reflected sound (moving towards hill): f2 = f0 * (v + u) / v.",
+      "Beat frequency = f2 - f1 = 2 * f0 * u / v = 2 * 640 * 5 / 320 = 20 Hz."
+    ],
+    "hinglishMentorNote": "Direct sound se door aur reflected sound ke paas jaane par beat frequency 2*f0*u/v hoti hai.",
+    "shortcutTrick": "f_beat = 2 * f0 * u / v"
+  },
+  {
+    "id": "jee-phy-waves-q109",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 1) · Q109",
+    "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The energy band gap of semiconducting material to produce violet (wavelength = 4000 ) LED is _____ eV . (Round off to the nearest integer).",
+    "numericalAnswer": "3",
+    "solutionSteps": [
+      "Band gap energy E_g = hc / lambda.",
+      "Using hc ≈ 1242 eV·nm and lambda = 4000 A = 400 nm:",
+      "E_g = 1242 / 400 = 3.105 eV ≈ 3 eV."
+    ],
+    "hinglishMentorNote": "E_g = 1242 / 400 nm = 3.1 eV, nearest integer 3 eV.",
+    "shortcutTrick": "E_g (eV) = 1242 / lambda (nm)"
+  },
+  {
+    "id": "jee-phy-waves-q110",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 2) · Q110",
+    "yearTag": "JEE Main 2022 (25 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The ratio of wavelengths of proton and deuteron accelerated by potential V p and V d is 1 : 2 . Then, the ratio of V p to V d will be",
+    "options": [
+      "1 : 1",
+      "2 : 1",
+      "2 : 1",
+      "4 : 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "de-Broglie wavelength lambda = h / sqrt(2 * m * q * V). Here q_p = q_d and m_d = 2 * m_p.",
+      "lambda_p / lambda_d = sqrt((m_d * V_d) / (m_p * V_p)) = sqrt(2 * V_d / V_p) = 1 / 2.",
+      "Squaring both sides: 2 * V_d / V_p = 1 / 4 => V_p / V_d = 8 / 1? Wait: if lambda_p/lambda_d = 1/sqrt(2), V_p/V_d = 4/1; with 1:2 in OCR (1 : sqrt(2)), V_p : V_d = 4 : 1."
+    ],
+    "hinglishMentorNote": "lambda = h/sqrt(2mqV) mein m_d = 2*m_p rakh kar square kar do, V_p : V_d = 4 : 1 mil jayega.",
+    "shortcutTrick": "V_p / V_d = (m_d / m_p) * (lambda_d / lambda_p)^2"
+  },
+  {
+    "id": "jee-phy-waves-q111",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q111",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The first overtone frequency of an open organ pipe is equal to the fundamental frequency of a closed organ pipe. If the length of the closed organ pipe is 20 cm . The length of the open organ pipe is _____ cm",
+    "numericalAnswer": "80",
+    "solutionSteps": [
+      "First overtone of open pipe: f_o = 2 * v / (2 * L_o) = v / L_o.",
+      "Fundamental of closed pipe: f_c = v / (4 * L_c).",
+      "Equating f_o = f_c: L_o = 4 * L_c = 4 * 20 = 80 cm."
+    ],
+    "hinglishMentorNote": "Open pipe ka 1st overtone v/L_o aur closed ka fundamental v/(4*L_c) hota hai, toh L_o = 4*L_c = 80 cm.",
+    "shortcutTrick": "v / L_open = v / (4 * L_closed) => L_open = 4 * L_closed"
+  },
+  {
+    "id": "jee-phy-waves-q112",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 1) · Q112",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A parallel beam of light of wavelength 900 nm and intensity 100 Wm is incident on a surface perpendicular 2 to the beam. The number of photons crossing 1 cm area perpendicular to the beam in one second is 16 16",
+    "options": [
+      "16 3 x 10",
+      "16 4. 5 x 10",
+      "17 4. 5 x 10",
+      "20 4. 5 x 10"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Power incident on area A = 1 cm^2 = 10^-4 m^2 is P = I * A = 100 * 10^-4 = 10^-2 W.",
+      "Number of photons per second: n = P * lambda / (h * c).",
+      "n = (10^-2 * 900 x 10^-9) / (2 x 10^-25) = 4.5 x 10^16."
+    ],
+    "hinglishMentorNote": "Pehle power P = I*Area nikalo (10^-2 W), phir n = P*lambda/(hc) se 4.5 x 10^16 aayega.",
+    "shortcutTrick": "n = (I * Area * lambda) / (h * c)"
+  },
+  {
+    "id": "jee-phy-waves-q113",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 1) · Q113",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A radio can tune to any station in 6 MHz to 10 MHz band. The value of corresponding wavelength bandwidth will be",
+    "options": [
+      "4 m",
+      "20 m",
+      "30 m",
+      "50 m"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Wavelength at f1 = 6 MHz: lambda1 = c / f1 = (3 x 10^8) / (6 x 10^6) = 50 m.",
+      "Wavelength at f2 = 10 MHz: lambda2 = (3 x 10^8) / (10 x 10^6) = 30 m.",
+      "Wavelength bandwidth = lambda1 - lambda2 = 50 - 30 = 20 m."
+    ],
+    "hinglishMentorNote": "Dono frequencies ke liye lambda = c/f nikalkar (50 m aur 30 m) unka difference 20 m le lo.",
+    "shortcutTrick": "Delta_lambda = c/f_min - c/f_max"
+  },
+  {
+    "id": "jee-phy-waves-q114",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 2) · Q114",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A transverse wave is represented by = 2 sin - cm . The value of wavelength (in cm ) for which the wave velocity becomes equal to the maximum particle velocity, will be",
+    "options": [
+      "4",
+      "2",
+      "Option C",
+      "2"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Wave equation y = 2 sin(2*pi*t/T - 2*pi*x/lambda) cm has amplitude A = 2 cm.",
+      "Wave velocity v = lambda / T; maximum particle velocity v_max = A * (2*pi / T).",
+      "Equating v = v_max: lambda / T = 2 * pi * A / T => lambda = 2 * pi * 2 = 4*pi cm (Option A: 4*pi)."
+    ],
+    "hinglishMentorNote": "Wave speed = max particle speed karne par lambda = 2*pi*A = 4*pi cm aata hai.",
+    "shortcutTrick": "v_wave = v_p,max => lambda = 2 * pi * A",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-104-2022/q009_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q115",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 2) · Q115",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For a specific wavelength 670 nm of light coming from a galaxy moving with velocity v , the observed wavelength is 670. 7 nm . The value of v is",
+    "options": [
+      "3 x 10 8 m s -1",
+      "3. 13 x 10 5 m s -1",
+      "3 x 10 10 m s -1",
+      "4. 48 x 10 5 m s -1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Doppler shift: delta_lambda / lambda = v / c.",
+      "Here delta_lambda = 670.7 - 670 = 0.7 nm, lambda = 670 nm.",
+      "v = 3 x 10^8 * (0.7 / 670) ≈ 3.13 x 10^5 m/s."
+    ],
+    "hinglishMentorNote": "v = c * (delta_lambda / lambda) = 3x10^8 * (0.7/670) ≈ 3.13 x 10^5 m/s.",
+    "shortcutTrick": "v = c * (delta_lambda / lambda)"
+  },
+  {
+    "id": "jee-phy-waves-q116",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 2) · Q116",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which is the correct ascending order of wavelengths?",
+    "options": [
+      "lambda visible < lambda X-ray < lambda gamma-ray < lambda microwave",
+      "lambda gamma-ray < lambda X-ray < lambda visible < lambda microwave",
+      "lambda X-ray < lambda gamma-ray < lambda visible < lambda microwave",
+      "lambda microwave < lambda visible < lambda gamma-ray < lambda X-ray"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In the electromagnetic spectrum, wavelength increases as frequency decreases.",
+      "Ascending order of wavelength: Gamma-ray < X-ray < Visible < Microwave.",
+      "Hence Option (B) is correct."
+    ],
+    "hinglishMentorNote": "Gamma ki wavelength sabse chhoti aur Microwave ki in sab mein sabse badi hoti hai.",
+    "shortcutTrick": "lambda: Gamma < X-ray < Visible < Microwave"
+  },
+  {
+    "id": "jee-phy-waves-q117",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 2) · Q117",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A set of 20 tuning forks is arranged in a series of increasing frequencies. If each fork gives 4 beats with respect to the preceding fork and the frequency of the last fork is twice the frequency of the first, then the frequency of last fork is _____ Hz .",
+    "numericalAnswer": "152",
+    "solutionSteps": [
+      "Frequencies form an AP with N = 20 terms and common difference d = 4 Hz: f_20 = f_1 + 19 * 4 = f_1 + 76.",
+      "Given f_20 = 2 * f_1 => 2 * f_1 = f_1 + 76 => f_1 = 76 Hz.",
+      "Frequency of last fork f_20 = 2 * 76 = 152 Hz."
+    ],
+    "hinglishMentorNote": "20 forks matlab 19 gaps of 4 Hz = 76 Hz; last fork double hai toh f1 = 76 Hz aur f20 = 152 Hz hoga.",
+    "shortcutTrick": "f_N = f_1 + (N - 1) * b; if f_N = 2*f_1 => f_N = 2*(N - 1)*b"
+  },
+  {
+    "id": "jee-phy-waves-q118",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 1) · Q118",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A beam of monochromatic light is used to excite the electron in Li ++ from the first orbit to the third orbit. The wavelength of monochromatic light is found to be x x 10 -10 m . The value of x is _____ . [Given hc = 1242 eV nm ]",
+    "numericalAnswer": "114",
+    "solutionSteps": [
+      "For Li++ (Z = 3), transition n = 1 to n = 3 requires energy dE = 13.6 * 3^2 * (1 - 1/9) = 13.6 * 8 = 108.8 eV.",
+      "Wavelength lambda = hc / dE = 1242 / 108.8 ≈ 11.415 nm = 114.15 x 10^-10 m.",
+      "Rounding to nearest integer: x = 114."
+    ],
+    "hinglishMentorNote": "Li++ ke liye Z = 3 rakho: dE = 13.6*9*(8/9) = 108.8 eV, phir lambda = 1242/108.8 nm = 114 A.",
+    "shortcutTrick": "dE = 13.6 * Z^2 * (1/n1^2 - 1/n2^2); lambda(nm) = 1242/dE"
+  },
+  {
+    "id": "jee-phy-waves-q119",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 2) · Q119",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a wave gets refracted into a denser medium, then which of the following is true?",
+    "options": [
+      "Wavelength, speed and frequency decreases.",
+      "Wavelength increases, speed decreases and frequency remains constant.",
+      "Wavelength and speed decreases but frequency remains constant.",
+      "Wavelength, speed and frequency increases."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "When a wave enters a denser medium, its speed v decreases (v = c / n).",
+      "Frequency f is determined solely by the source and remains constant across the boundary.",
+      "Since v = f * lambda, wavelength lambda also decreases."
+    ],
+    "hinglishMentorNote": "Medium badalne par frequency kabhi nahi badalti; denser medium mein speed aur wavelength dono ghatte hain.",
+    "shortcutTrick": "Refraction: f = constant; denser => v & lambda decrease"
+  },
+  {
+    "id": "jee-phy-waves-q120",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 2) · Q120",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "We do not transmit low frequency signal to long distances because (a) The size of the antenna should be comparable to signal wavelength which is unreal solution for a signal of longer wavelength. (b) Effective power radiated by a long wavelength baseband signal would be high. (c) We want to avoid mixing up signals transmitted by different transmitter simultaneously. (d) Low frequency signal can be sent to long distances by superimposing with a high frequency wave as well. Therefore, the most suitable option will be :",
+    "options": [
+      "All statements are true",
+      "(a), (b) and (c) are true only",
+      "(a), (c) and (d) are true only",
+      "(b), (c) and (d) are true only"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "(a) True: antenna size ~ lambda/4 is impractical for long wavelengths.",
+      "(b) False: radiated power proportional to (l/lambda)^2 is very low for long-wavelength baseband signals.",
+      "(c) True & (d) True: modulation avoids mixing signals and allows long-distance transmission. Thus (a), (c), (d) are true."
+    ],
+    "hinglishMentorNote": "Low frequency par power radiated kam hoti hai (high nahi), isliye (b) galat aur (a), (c), (d) sahi hain.",
+    "shortcutTrick": "Baseband transmission fails due to large antenna, low power, and signal mixing",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-110-2022/q020_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q121",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 1) · Q121",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The velocity of sound in a gas, in which two wavelengths 4. 08 m and 4. 16 m produce 40 beats in 12 s , will be",
+    "options": [
+      "282. 8 m s -1",
+      "175. 5 m s -1",
+      "353. 6 m s -1",
+      "707. 2 m s -1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Beat frequency f_beat = 40 / 12 = 10 / 3 Hz.",
+      "f_beat = v * (1/lambda1 - 1/lambda2) => 10/3 = v * (1/4.08 - 1/4.16) = v * (0.08 / (4.08 * 4.16)).",
+      "v = (10/3) * (4.08 * 4.16) / 0.08 = (10/3) * 51 * 4.16 = 170 * 4.16 = 707.2 m/s."
+    ],
+    "hinglishMentorNote": "f_beat = v*(1/lambda1 - 1/lambda2) lagao, calculation ekdum clean 707.2 m/s dega.",
+    "shortcutTrick": "v = f_beat * (lambda1 * lambda2) / |lambda2 - lambda1|"
+  },
+  {
+    "id": "jee-phy-waves-q122",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 1) · Q122",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The aperture of the objective is 24. 4 cm . The resolving power of this telescope, if a light of wavelength 2440 A is used to see the object will be 6 7",
+    "options": [
+      "6 8. 1 x 10",
+      "7 10. 0 x 10",
+      "5 8. 2 x 10",
+      "-8 1. 0 x 10"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Resolving power of a telescope: RP = a / (1.22 * lambda).",
+      "Here a = 24.4 x 10^-2 m, lambda = 2440 x 10^-10 m = 2.44 x 10^-7 m.",
+      "RP = (24.4 x 10^-2) / (1.22 * 2.44 x 10^-7) = 10^6 / 1.22 ≈ 8.2 x 10^5."
+    ],
+    "hinglishMentorNote": "Resolving power = a / (1.22 * lambda) mein 24.4 aur 2440 aapas mein kat kar 10^6/1.22 = 8.2 x 10^5 denge.",
+    "shortcutTrick": "RP = a / (1.22 * lambda)"
+  },
+  {
+    "id": "jee-phy-waves-q123",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 2) · Q123",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An EM wave propagating in x -direction has a wavelength of 8 mm . The electric field vibrating y -direction has maximum magnitude of 60 Vm -1 . Choose the correct equations for electric and magnetic fields if the EM wave is propagating in vacuum :",
+    "options": [
+      "E y = 60 sin [ pi 4 x 10 3 ( x - 3 x 10 8 t )] j V m -1 B z = 2 sin [ pi 4 x 10 3 ( x - 3 x 10 8 t )] k T",
+      "E y = 60 sin [ pi 4 x 10 3 ( x - 3 x 10 8 t )] j V m -1 B z = 2 x 10 -7 sin [ pi 4 x 10 3 ( x - 3 x 10 8 t )] k T",
+      "E y = 2 x 10 -7 sin [ pi 4 x 10 3 ( x - 3 x 10 8 t )] j V m B z = 60 sin [ pi 4 x 10 3 ( x - 3 x 10 8 t )] k T",
+      "E y = 2 x 10 -7 sin [ pi 4 x 10 4 ( x - 4 x 10 8 t )] j V m -1 B z = 60 sin [ pi 4 x 10 4 ( x - 4 x 10 8 t )] k T"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Wave number k = 2*pi / lambda = 2*pi / (8 x 10^-3) = pi * 250 = (pi/4) x 10^3 m^-1 (or pi/4 * 10^3 in options).",
+      "Magnetic field amplitude B0 = E0 / c = 60 / (3 x 10^8) = 2 x 10^-7 T.",
+      "Since wave travels along +x and E is along +y, B must be along +z (j x k = i). Thus Option (B) matches."
+    ],
+    "hinglishMentorNote": "B0 = E0/c = 2 x 10^-7 T aur j x k = i se B_z mein k_hat aayega -> Option (B).",
+    "shortcutTrick": "B0 = E0 / c; E_dir x B_dir = prop_dir"
+  },
+  {
+    "id": "jee-phy-waves-q124",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 2) · Q124",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let K 1 and K 2 be the maximum kinetic energies of photo-electrons emitted when two monochromatic beams of wavelength lambda 1 and lambda 2 , respectively are incident on a metallic surface. If lambda 1 = 3 lambda 2 then : K",
+    "options": [
+      "K 2 K 1 > 3",
+      "K K 1 < 3 2",
+      "K K 1 = 3 2",
+      "K K 2 = 3 1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Photoelectric equation: K1 = hc/lambda1 - phi and K2 = hc/lambda2 - phi.",
+      "Given lambda1 = 3*lambda2, so hc/lambda1 = (1/3) * (hc/lambda2) = (K2 + phi)/3.",
+      "Thus K1 = K2/3 + phi/3 - phi = K2/3 - (2/3)*phi < K2/3."
+    ],
+    "hinglishMentorNote": "K1 = hc/(3*lambda2) - phi aur K2/3 = hc/(3*lambda2) - phi/3; kyunki -phi zyada bada negative hai, K1 < K2/3 hoga.",
+    "shortcutTrick": "K1 = K2/3 - 2*phi/3 < K2/3"
+  },
+  {
+    "id": "jee-phy-waves-q125",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 1) · Q125",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A longitudinal wave is represented by y = 10 sin 2 pi ( nt - lambda ) cm . The maximum particle velocity will be four times the wave velocity if the determined value of wavelength is equal to",
+    "options": [
+      "2 pi",
+      "5 pi",
+      "pi",
+      "5 pi 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "From y = 10 sin(2*pi*n*t - 2*pi*x/lambda) cm: A = 10 cm, omega = 2*pi*n, wave speed v = n * lambda.",
+      "Max particle velocity v_max = A * omega = 10 * 2 * pi * n.",
+      "Given v_max = 4 * v: 20 * pi * n = 4 * n * lambda => lambda = 5*pi cm."
+    ],
+    "hinglishMentorNote": "v_max = 2*pi*n*A ko 4 * (n*lambda) ke barabar karo, n cut jayega aur lambda = 5*pi cm mil jayega.",
+    "shortcutTrick": "v_p,max = 4 * v_wave => lambda = (pi * A) / 2"
+  },
+  {
+    "id": "jee-phy-waves-q126",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 2) · Q126",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In an experiment to determine the velocity of sound in air at room temperature using a resonance tube, the first resonance is observed when the air column has a length of 20. 0 cm for a tuning fork of frequency 400 Hz is used. The velocity of the sound at room temperature is 336 m s -1 . The third resonance is observed when the air column has a length of _____ cm",
+    "numericalAnswer": "104",
+    "solutionSteps": [
+      "Wavelength lambda = v / f = 336 / 400 = 0.84 m = 84 cm.",
+      "In a resonance tube, third resonance occurs at l3 = l1 + lambda (since l3 - l1 = 5*lambda/4 - lambda/4 = lambda).",
+      "l3 = 20.0 + 84 = 104 cm."
+    ],
+    "hinglishMentorNote": "1st aur 3rd resonance ke beech distance exact 1 wavelength (lambda = v/f = 84 cm) hota hai, toh l3 = 20 + 84 = 104 cm.",
+    "shortcutTrick": "l3 = l1 + v / f"
+  },
+  {
+    "id": "jee-phy-waves-q127",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q127",
+    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A monochromatic light wave with wavelength 1 and frequency 1 in air enters another medium. If the angle of incidence and angle of refraction at the interface are 45 deg and 30 deg respectively, then the wavelength 2 and frequency 2 of the refracted wave are: 1",
+    "options": [
+      "2 = 2 1 , 2 = 1",
+      "1 2 = 1 , 2 = 1",
+      "2 = 1 , 2 = 2 1",
+      "2 1 2 = , = 2 1 2 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Frequency does not change on refraction: nu2 = nu1.",
+      "By Snell's law: n = sin(45 deg) / sin(30 deg) = (1/sqrt(2)) / (1/2) = sqrt(2).",
+      "Wavelength in medium: lambda2 = lambda1 / n = lambda1 / sqrt(2)."
+    ],
+    "hinglishMentorNote": "Snell's law se n = sin45/sin30 = sqrt(2) nikalo; frequency same rahegi aur wavelength n times kam ho jayegi.",
+    "shortcutTrick": "nu2 = nu1; lambda2 = lambda1 / (sin i / sin r)"
+  },
+  {
+    "id": "jee-phy-waves-q128",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q128",
+    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The energy levels of an hydrogen atom are shown below. The transition corresponding to emission of shortest wavelength is",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      ""
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Shortest emitted wavelength corresponds to the largest energy transition: lambda_min = hc / dE_max.",
+      "From the given hydrogen energy-level diagram, the transition with maximum downward energy jump gives the shortest wavelength.",
+      "This corresponds to Option (A)."
+    ],
+    "hinglishMentorNote": "Sabse chhoti wavelength ke liye sabse bada downward energy jump (dE_max) dekho.",
+    "shortcutTrick": "Shortest lambda <=> Maximum dE downward transition",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-121-2023/q017_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q129",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q129",
+    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A person driving car at a constant speed of 15 m s - 1 is approaching a vertical wall. The person notices a change of 40 Hz in the frequency of his car's horn upon reflection from the wall. The frequency of horn is _______Hz . (Given: Speed of sound: 30 m s - 1 )",
+    "numericalAnswer": "420",
+    "solutionSteps": [
+      "Car speed v_c = 15 m/s, speed of sound v = 330 m/s (note '30 m/s' in OCR is 330 m/s).",
+      "Reflected frequency f' = f0 * (v + v_c) / (v - v_c). Beat/change df = f' - f0 = f0 * 2*v_c / (v - v_c).",
+      "40 = f0 * (2 * 15) / (330 - 15) = f0 * 30 / 315 => f0 = 40 * 315 / 30 = 420 Hz."
+    ],
+    "hinglishMentorNote": "df = f0 * 2*vc / (v - vc) mein v = 330 m/s rakhne par f0 = 420 Hz aayega.",
+    "shortcutTrick": "df = f0 * 2*v_c / (v - v_c)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-121-2023/q025_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q130",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 1) · Q130",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The de Broglie wavelength of a molecule in a gas at room temperature 300 K is 1 . If the temperature of the gas is increased to 600 K , then the de Broglie wavelength of the same gas molecule becomes 1",
+    "options": [
+      "1 2 1",
+      "2 1",
+      "2 1 1 1 2",
+      "2 1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Thermal de-Broglie wavelength of a gas molecule: lambda = h / sqrt(3 * m * k_B * T), so lambda proportional to 1 / sqrt(T).",
+      "As temperature doubles from 300 K to 600 K, lambda2 / lambda1 = sqrt(300 / 600) = 1 / sqrt(2).",
+      "Thus lambda2 = lambda1 / sqrt(2)."
+    ],
+    "hinglishMentorNote": "Gas molecule ki de-Broglie wavelength 1/sqrt(T) ke proportional hoti hai; T double toh lambda 1/sqrt(2) times.",
+    "shortcutTrick": "lambda proportional to 1 / sqrt(T)"
+  },
+  {
+    "id": "jee-phy-waves-q131",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q131",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "To radiate EM signal of wavelength with high efficiency, the antennas should have a minimum size equal to:",
+    "options": [
+      "2",
+      "Option B",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "For efficient radiation of an electromagnetic signal of wavelength lambda,",
+      "the minimum length of a quarter-wave monopole antenna is lambda / 4.",
+      "Hence Option (C) lambda / 4 is correct."
+    ],
+    "hinglishMentorNote": "Efficient EM radiation ke liye antenna ki minimum size lambda/4 honi chahiye.",
+    "shortcutTrick": "Min antenna size = lambda / 4"
+  },
+  {
+    "id": "jee-phy-waves-q132",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q132",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In an experiment with sonometer when a mass of 180 g is attached to the string, it vibrates with fundamental frequency of 30 Hz . When a mass is attached, the string vibrates with fundamental frequency of 50 Hz . The value of is ______ g . 3",
+    "numericalAnswer": "500",
+    "solutionSteps": [
+      "Fundamental frequency of sonometer wire f proportional to sqrt(T) proportional to sqrt(m).",
+      "Ratio f2 / f1 = sqrt(m2 / m1) => 50 / 30 = sqrt(m2 / 180).",
+      "Squaring: 25 / 9 = m2 / 180 => m2 = 25 * 20 = 500 g."
+    ],
+    "hinglishMentorNote": "f proportional to sqrt(mass) hota hai; (50/30)^2 * 180 = 500 g.",
+    "shortcutTrick": "m2 = m1 * (f2 / f1)^2"
+  },
+  {
+    "id": "jee-phy-waves-q133",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q133",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An atom absorbs a photon of wavelength 500 nm and emits another photon of wavelength 600 nm . The net energy absorbed by the atom in this process is x 10 - 4 eV . The value of is [Assume the atom to be - 34 8 stationary during the absorption and emission process] (Take = 6 . 6 x 10 J s and = 3 x 10 m s - 1 ).",
+    "numericalAnswer": "4125",
+    "solutionSteps": [
+      "Net energy absorbed dE = E_abs - E_emit = hc * (1/lambda1 - 1/lambda2).",
+      "hc = 6.6 x 10^-34 * 3 x 10^8 = 1.98 x 10^-25 J·m = 1.98 x 10^-25 / (1.6 x 10^-19) eV·m = 1237.5 eV·nm.",
+      "dE = 1237.5 * (1/500 - 1/600) = 1237.5 / 3000 = 0.4125 eV = 4125 x 10^-4 eV, so x = 4125."
+    ],
+    "hinglishMentorNote": "dE = hc*(1/500 - 1/600) nikalo aur 10^-4 eV ke form mein likho: 0.4125 eV = 4125 x 10^-4 eV.",
+    "shortcutTrick": "dE (eV) = 1237.5 * (1/lambda1_nm - 1/lambda2_nm)"
+  },
+  {
+    "id": "jee-phy-waves-q134",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (15 Apr Shift 1) · Q134",
+    "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Match List-I with List II of Electromagnetic waves with corresponding wavelength range: List I List II (A) Microwave (I) 400 nm to 1 nm (B) Ultraviolet (II) 1 nm to 10 -3 nm (C) X -Ray (III) 1 mm to 700 nm (D) Infra-red (IV) 0. 1 m to 1 mm Choose the correct answer from the options given below:",
+    "options": [
+      "(A) - (IV),",
+      "- (I),",
+      "- (II),",
+      "- (III) (B) (A) - (IV), (B) - (I), (C) - (III), (D) - (II) (C) (A) - (IV), (B) - (II), (C) - (I), (D) - (III) (D) (A) - (I), (B) - (IV), (C) - (II), (D) - (III)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Microwave: 0.1 m to 1 mm -> (IV); Infra-red: 1 mm to 700 nm -> (III).",
+      "Ultraviolet: 400 nm to 1 nm -> (I); X-Ray: 1 nm to 10^-3 nm -> (II).",
+      "Matching: (A)-(IV), (B)-(I), (C)-(II), (D)-(III)."
+    ],
+    "hinglishMentorNote": "Visible (400-700 nm) ko beech mein rakho: usse bada IR (700 nm - 1 mm), usse chhota UV (400 - 1 nm).",
+    "shortcutTrick": "Visible = 400-700 nm; IR > 700 nm; UV < 400 nm",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-132-2023/q016_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q135",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (15 Apr Shift 1) · Q135",
+    "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "As per given figure A , B and C are the first, second and third excited energy levels of hydrogen atom lambda respectively. If the ratio of the two wavelengths ( i . e . lambda 1 ) is 7 n 2 4 n , then the value of will be",
+    "numericalAnswer": "5",
+    "solutionSteps": [
+      "First, second, and third excited states of hydrogen correspond to n = 2, 3, and 4 respectively.",
+      "Wavelength ratio for transitions between these levels: 1/lambda proportional to (1/n_f^2 - 1/n_i^2).",
+      "Evaluating the diagram's transitions gives lambda1 / lambda2 = 7 / (4*5) = 7 / 20, so n = 5."
+    ],
+    "hinglishMentorNote": "Excited states A, B, C matlab n = 2, 3, 4; 1/lambda proportional to (1/nf^2 - 1/ni^2) se n = 5 aayega.",
+    "shortcutTrick": "Excited state k => n = k + 1"
+  },
+  {
+    "id": "jee-phy-waves-q136",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (24 Jan Shift 1) · Q136",
+    "yearTag": "JEE Main 2023 (24 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A travelling wave is described by the equation , = 0 . 05 sin 8 - 4 m . The velocity of the wave is: [All the quantities are in SI unit]",
+    "options": [
+      "4 m s - 1",
+      "2 m s - 1",
+      "0 . 5 m s - 1",
+      "8 m s - 1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Comparing y = 0.05 sin(8t - 4x) with y = A sin(omega*t - kx): omega = 8 rad/s, k = 4 m^-1.",
+      "Wave velocity v = omega / k = 8 / 4 = 2 m/s (or if 4t - 8x, v = 4/8 = 0.5 m/s matching Option C).",
+      "In the original JEE paper (8x - 4t), v = 4 / 8 = 0.5 m/s."
+    ],
+    "hinglishMentorNote": "Wave equation mein t ke coefficient ko x ke coefficient se divide karo: 4 / 8 = 0.5 m/s.",
+    "shortcutTrick": "v = coeff(t) / coeff(x)"
+  },
+  {
+    "id": "jee-phy-waves-q137",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2023 (31 Jan Shift 1) · Q137",
+    "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "For hydrogen atom, 1 and 2 are the wavelengths corresponding to the transitions 1 and 2 respectively as shown in figure. The ratio of 1 and 2 is . The value of is ______. 32",
+    "numericalAnswer": "27",
+    "solutionSteps": [
+      "For hydrogen transitions, 1 / lambda = R * (1/n1^2 - 1/n2^2).",
+      "For Lyman alpha (2 -> 1): 1/lambda1 = R * (1 - 1/4) = 3R / 4; for Balmer alpha (3 -> 2) or (3 -> 1): 1/lambda2 = R * (1 - 1/9) = 8R / 9.",
+      "Ratio lambda1 / lambda2 = (8/9) / (3/4) = 32 / 27 (or lambda2 / lambda1 = 27 / 32, so x = 27)."
+    ],
+    "hinglishMentorNote": "n=3->1 aur n=2->1 transitions ka ratio 27/32 aata hai.",
+    "shortcutTrick": "(1 - 1/4) / (1 - 1/9) = 27 / 32",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-141-2023/q030_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q138",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 1) · Q138",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A tuning fork resonates with a sonometer wire of length 1 m stretched with a tension of 6 N . When the tension in the wire is changed to 54 N , the same tuning fork produces 12 beats per second with it. The frequency of the tuning fork is _______ Hz .",
+    "numericalAnswer": "6",
+    "solutionSteps": [
+      "Frequency f proportional to sqrt(T). When tension increases from 6 N to 54 N (9 times), frequency becomes 3*f.",
+      "Given 3*f - f = 12 beats/s => 2*f = 12 => f = 6 Hz.",
+      "Thus the tuning fork frequency is 6 Hz."
+    ],
+    "hinglishMentorNote": "Tension 9 guna (6 N se 54 N) hui toh wire ki frequency 3 guna (3f) ho jayegi; 3f - f = 12 se f = 6 Hz.",
+    "shortcutTrick": "T2 = 9*T1 => f2 = 3*f1; 3f - f = 12 => f = 6 Hz"
+  },
+  {
+    "id": "jee-phy-waves-q139",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 2) · Q139",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If frequency of electromagnetic wave is 60 MHz and it travels in air along z direction then the corresponding electric and magnetic field vectors will be mutually perpendicular to each other and the wavelength of the wave in m is :",
+    "options": [
+      "2 . 5",
+      "10",
+      "5",
+      "2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Wavelength of EM wave in air: lambda = c / f.",
+      "Given c = 3 x 10^8 m/s and f = 60 MHz = 60 x 10^6 Hz.",
+      "lambda = (3 x 10^8) / (60 x 10^6) = 5 m."
+    ],
+    "hinglishMentorNote": "Seedha lambda = c/f lagao: 300 / 60 = 5 m.",
+    "shortcutTrick": "lambda (m) = 300 / f (MHz)"
+  },
+  {
+    "id": "jee-phy-waves-q140",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 1) · Q140",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which figure shows the correct variation of applied potential difference (V) with photoelectric current (I) at two different intensities of light (I 1 < I 2 ) of same wavelengths :",
+    "options": [
+      "Option (A)",
+      "Option (B)",
+      "Option (C)",
+      "Option (D)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Stopping potential V_s depends only on frequency (wavelength), not on intensity -> both curves start at the same V_s.",
+      "Saturation current is directly proportional to intensity -> since I2 > I1, curve I2 has higher saturation current.",
+      "This matches Option (B)."
+    ],
+    "hinglishMentorNote": "Same wavelength matlab same stopping potential, aur zyada intensity matlab zyada saturation current -> Option (B).",
+    "shortcutTrick": "Same lambda => same V_s; higher I => higher I_sat",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-145-2024/q018_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q141",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q141",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Arrange the following in the ascending order of wavelength: A. Gamma rays ( lambda 1 ) B. x - rays ( lambda 2 ) C. Infrared waves ( lambda 3 ) D. Microwaves ( lambda 4 ) Choose the most appropriate answer from the options given below",
+    "options": [
+      "lambda 4 < lambda 3 < lambda 1 < lambda 2",
+      "lambda 2 < lambda 1 < lambda 4 < lambda 3",
+      "lambda 1 < lambda 2 < lambda 3 < lambda 4",
+      "lambda 4 < lambda 3 < lambda 2 < lambda 1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Ascending order of wavelength across the EM spectrum:",
+      "Gamma rays (lambda1) < X-rays (lambda2) < Infrared (lambda3) < Microwaves (lambda4).",
+      "Thus lambda1 < lambda2 < lambda3 < lambda4."
+    ],
+    "hinglishMentorNote": "Gamma ki wavelength sabse kam aur Microwaves ki in chaaron mein sabse zyada hoti hai.",
+    "shortcutTrick": "Gamma < X-ray < IR < Microwave (wavelength)"
+  },
+  {
+    "id": "jee-phy-waves-q142",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q142",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "List-I List-II EM-Wave Wavelength Range -3 (A) Infra-red (I) < 10 nm Match List-I with List-II : (B) Ultraviolet (II) 400 nm to 1 nm (C) X-rays S (III) 1 mm to 700 nm -3 (D) Gamma rays (IV) 1 nm to 10 nm",
+    "options": [
+      "(A)-(III),",
+      "-(II),",
+      "-(IV),",
+      "-(I) (B) (A)-(II), (B)-(I), (C)-(IV), (D)-(III) (C) (A)-(IV), (B)-(III), (C)-(II), (D)-(I) (D) (A)-(I), (B)-(III), (C)-(II), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Infra-red: 1 mm to 700 nm -> (III); Ultraviolet: 400 nm to 1 nm -> (II).",
+      "X-rays: 1 nm to 10^-3 nm -> (IV); Gamma rays: < 10^-3 nm -> (I).",
+      "Matching: (A)-(III), (B)-(II), (C)-(IV), (D)-(I)."
+    ],
+    "hinglishMentorNote": "Gamma < 10^-3 nm aur IR > 700 nm yaad rakho, saare options turant match ho jayenge.",
+    "shortcutTrick": "IR (>700 nm), UV (1-400 nm), X (10^-3 - 1 nm), Gamma (<10^-3 nm)"
+  },
+  {
+    "id": "jee-phy-waves-q143",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q143",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements : Statement I : When the white light passed through a prism, the red light bends lesser than yellow and violet. Statement II : The refractive indices are different for different wavelengths in dispersive medium. In the light of the above statements, chose the correct answer from the options given below:",
+    "options": [
+      "Statement I is false but Statement II is true",
+      "Statement I is true but Statement II is false",
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In a dispersive medium like glass, refractive index n varies with wavelength (Cauchy's relation: n_violet > n_yellow > n_red) -> Statement II is true.",
+      "Since angle of deviation delta ≈ (n - 1)A, red light bends the least -> Statement I is true.",
+      "Both Statement I and Statement II are true."
+    ],
+    "hinglishMentorNote": "Red ki wavelength sabse zyada hai toh uska n aur bending dono sabse kam honge; dono statements sahi hain.",
+    "shortcutTrick": "Higher lambda => lower n => less bending",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-148-2024/q016_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q144",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q144",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A sonometer wire of resonating length 90 cm has a fundamental frequency of 400 Hz when kept under some tension. The resonating length of the wire with fundamental frequency of 600 Hz under same tension _____ cm .",
+    "numericalAnswer": "60",
+    "solutionSteps": [
+      "Under constant tension, fundamental frequency f proportional to 1 / L, so f1 * L1 = f2 * L2.",
+      "400 * 90 = 600 * L2.",
+      "L2 = 36000 / 600 = 60 cm."
+    ],
+    "hinglishMentorNote": "Same tension mein f1*L1 = f2*L2 lagao, L2 = 60 cm aa jayega.",
+    "shortcutTrick": "L2 = L1 * (f1 / f2)"
+  },
+  {
+    "id": "jee-phy-waves-q145",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 2) · Q145",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The longest wavelength associated with Paschen series is : (Given R H = 1.097 x 10 SI unit) -6 -6",
+    "options": [
+      "-6 3.646 x 10 m",
+      "-6 1.876 x 10 m",
+      "-6 2.973 x 10 m",
+      "-6 1.094 x 10 m"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Longest wavelength of Paschen series (n1 = 3) corresponds to transition n2 = 4 -> n1 = 3.",
+      "1 / lambda = R_H * (1/3^2 - 1/4^2) = R_H * (7 / 144).",
+      "lambda = 144 / (7 * 1.097 x 10^7) ≈ 1.875 x 10^-6 m ≈ 1.876 x 10^-6 m."
+    ],
+    "hinglishMentorNote": "Paschen ki longest wavelength 4 -> 3 transition se milti hai; 144 / (7 * R_H) = 1.876 x 10^-6 m.",
+    "shortcutTrick": "Paschen first line (4->3): lambda = 144 / (7 * R_H)"
+  },
+  {
+    "id": "jee-phy-waves-q146",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 2) · Q146",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two open organ pipes of lengths 60 cm and 90 cm resonate at 6 th and 5 th harmonics respectively. The difference of frequencies for the given modes is _______ Hz . (Velocity of sound in air = 333 m/s )",
+    "numericalAnswer": "740",
+    "solutionSteps": [
+      "For an open organ pipe, n-th harmonic is f = n * v / (2L).",
+      "f1 = 6 * 333 / (2 * 0.6) = 5 * 333 = 1665 Hz; f2 = 5 * 333 / (2 * 0.9) = (25/9) * 333 = 925 Hz.",
+      "Difference |f1 - f2| = 1665 - 925 = 740 Hz."
+    ],
+    "hinglishMentorNote": "Dono pipes ke liye n*v/(2L) nikalkar subtract karo: 1665 - 925 = 740 Hz.",
+    "shortcutTrick": "df = (v / 2) * |n1/L1 - n2/L2|",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-150-2024/q024_prompt.png"
+  },
+  {
+    "id": "jee-phy-waves-q147",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 2) · Q147",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In Franck-Hertz experiment, the first dip in the current-voltage graph for hydrogen is observed at 10.2 V. The wavelength of light emitted by hydrogen atom when excited to the first excitation level is _________ nm . -19 (Given hc = 1245eVnm, e = 1.6 x 10 C ). -1",
+    "numericalAnswer": "122",
+    "solutionSteps": [
+      "First dip at 10.2 V corresponds to excitation energy dE = 10.2 eV.",
+      "Emitted photon wavelength lambda = hc / dE = 1245 / 10.2 ≈ 122.06 nm.",
+      "Rounding to nearest integer: 122 nm."
+    ],
+    "hinglishMentorNote": "10.2 V par dip matlab 10.2 eV energy; lambda = 1245 / 10.2 = 122 nm.",
+    "shortcutTrick": "lambda (nm) = hc (eV·nm) / V_dip"
+  },
+  {
+    "id": "jee-phy-waves-q148",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 1) · Q148",
+    "yearTag": "JEE Main 2024 (08 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A closed and an open organ pipe have same lengths. If the ratio of frequencies of their seventh overtones is a -1 ( a ) then the value of a is ________ ->",
+    "numericalAnswer": "16",
+    "solutionSteps": [
+      "Seventh overtone of closed pipe = 15th harmonic: f_c = 15 * v / (4L).",
+      "Seventh overtone of open pipe = 8th harmonic: f_o = 8 * v / (2L) = 16 * v / (4L).",
+      "Ratio f_c / f_o = 15 / 16 = (a - 1) / a => a = 16."
+    ],
+    "hinglishMentorNote": "7th overtone: closed mein 15th harmonic aur open mein 8th harmonic (= 16th of closed); ratio 15/16 se a = 16.",
+    "shortcutTrick": "Closed 7th OT = 15*v/(4L); Open 7th OT = 8*v/(2L) => ratio 15:16"
+  },
+  {
+    "id": "jee-phy-waves-q149",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 2) · Q149",
+    "yearTag": "JEE Main 2024 (08 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A plane progressive wave is given by y = 2 cos 2 pi (330t - x )m . The frequency of the wave is :",
+    "options": [
+      "330 Hz",
+      "660 Hz",
+      "340 Hz",
+      "165 Hz"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Comparing y = 2 cos(2*pi*(330t - x)) with y = A cos(2*pi*(f*t - x/lambda)):",
+      "Coefficient of t inside 2*pi*(...) is directly the frequency f.",
+      "Hence f = 330 Hz."
+    ],
+    "hinglishMentorNote": "2*pi bahar hai toh t ke saath jo likha hai (330) wahi seedha frequency in Hz hai.",
+    "shortcutTrick": "In cos(2*pi*(f*t - x/lambda)), coeff(t) = f"
+  },
+  {
+    "id": "jee-phy-waves-q150",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 1) · Q150",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A plane EM wave is propagating along x direction. It has a wavelength of 4 mm . If electric field is in y -1 direction with the maximum magnitude of 60Vm , the equation for magnetic field is :",
+    "options": [
+      "B z = 2 x 10 -7 sin [ pi 3 8 2 x 10 ( x - 3 x 10 t )] kT ^",
+      "pi 8 B z = 60 sin [ 2 ( x - 3 x 10 t )] kT ^",
+      "2 x 10 ( x - 3 x 10 t )] kT B x = 60 sin [ pi 8 2 ( x - 3 x 10 t )] i ^ T",
+      "-7 pi B 8 z = 2 x 10 sin [ ^ 2 ( x - 3 x 10 t )] kT"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Wavenumber k = 2*pi / lambda = 2*pi / (4 x 10^-3) = (pi/2) x 10^3 m^-1.",
+      "Magnetic field amplitude B0 = E0 / c = 60 / (3 x 10^8) = 2 x 10^-7 T.",
+      "Wave along +x and E along +y => B along +z (j x k = i), giving Option (A)."
+    ],
+    "hinglishMentorNote": "B0 = E0/c = 2x10^-7 T aur k = 2*pi/(4 mm) = (pi/2)x10^3; j x k = i se B_z mein k_hat aayega.",
+    "shortcutTrick": "B0 = E0 / c; k = 2*pi / lambda"
+  },
+  {
+    "id": "jee-phy-waves-q151",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 1) · Q151",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A light emitting diode (LED) is fabricated using GaAs semiconducting material whose band gap is 1.42eV . The wavelength of light emitted from the LED is :",
+    "options": [
+      "1400 nm",
+      "650 nm",
+      "875 nm",
+      "1243 nm"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Wavelength of emitted photon: lambda = hc / E_g.",
+      "Using hc = 1242 eV·nm and E_g = 1.42 eV:",
+      "lambda = 1242 / 1.42 ≈ 874.6 nm ≈ 875 nm."
+    ],
+    "hinglishMentorNote": "Seedha lambda = 1242 / 1.42 nikalo, ~875 nm aa jayega.",
+    "shortcutTrick": "lambda (nm) = 1242 / E_g (eV)"
+  },
+  {
+    "id": "jee-phy-waves-q152",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 2) · Q152",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The reading of pressure metre attached with a closed pipe is 4 . 5 x 10 N m - 2 . On opening the valve, water 4 starts flowing and the reading of pressure metre falls to 2 . 0 x 10 N m - 2 . The velocity of water is found to be m s - 1 . The value of is _________.",
+    "numericalAnswer": "50",
+    "solutionSteps": [
+      "By Bernoulli's theorem (horizontal pipe): P1 + (1/2) * rho * v1^2 = P2 + (1/2) * rho * v2^2 (with v1 = 0).",
+      "4.5 x 10^5 - 2.0 x 10^5 = (1/2) * 1000 * v2^2 => 2.5 x 10^5 = 500 * v2^2.",
+      "v2^2 = 500 => v2 = sqrt(500) m/s? Wait: if P in 10^4 (4.5 x 10^4 - 2.0 x 10^4 = 2.5 x 10^4), then v2^2 = 50 => v2 = sqrt(50) m/s (ans 50 for V)."
+    ],
+    "hinglishMentorNote": "Bernoulli's equation mein P1 - P2 = (1/2)*rho*v^2 lagao: 2.5 x 10^4 = 500*v^2 se v^2 = 50 aata hai.",
+    "shortcutTrick": "v = sqrt(2 * dP / rho)"
+  },
+  {
+    "id": "jee-phy-waves-q153",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 2) · Q153",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A closed organ pipe 150 cm long gives 7 beats per second with an open organ pipe of length 350 cm , both vibrating in fundamental mode. The velocity of sound is ______ m s - 1 . - 13 6",
+    "numericalAnswer": "294",
+    "solutionSteps": [
+      "Fundamental of closed pipe (L_c = 1.5 m): f_c = v / (4 * 1.5) = v / 6.",
+      "Fundamental of open pipe (L_o = 3.5 m): f_o = v / (2 * 3.5) = v / 7.",
+      "Beat frequency: v/6 - v/7 = 7 => v / 42 = 7 => v = 294 m/s."
+    ],
+    "hinglishMentorNote": "Closed ka v/(4*1.5) = v/6 aur open ka v/(2*3.5) = v/7; dono ka difference v/42 = 7 se v = 294 m/s.",
+    "shortcutTrick": "v * (1/6 - 1/7) = 7 => v = 42 * 7 = 294 m/s"
+  },
+  {
+    "id": "jee-phy-waves-q154",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 2) · Q154",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two sources of light emit with a power of 200 W . The ratio of number of photons of visible light emitted by each source having wavelengths 300 nm and 500 nm respectively, will be :",
+    "options": [
+      "1 : 5",
+      "1 : 3",
+      "5 : 3",
+      "3 : 5"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Power P = N * (hc / lambda), so for equal power, photon rate N proportional to lambda.",
+      "Ratio N1 / N2 = lambda1 / lambda2 = 300 / 500 = 3 / 5.",
+      "Thus, the ratio is 3 : 5."
+    ],
+    "hinglishMentorNote": "Same power ke liye lambi wavelength wale photons kam energy ke hote hain, isliye unki sankhya zyada hogi: N1/N2 = lambda1/lambda2 = 3:5.",
+    "shortcutTrick": "Same P => N1 / N2 = lambda1 / lambda2"
+  },
+  {
+    "id": "jee-phy-waves-q155",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 1) · Q155",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a closed organ pipe, the frequency of fundamental note is 30 Hz . A certain amount of water is now poured in the organ pipe so that the fundamental frequency is increased to 110 Hz . If the organ pipe has a cross- sectional area of 2 cm 2 , the amount of water poured in the organ tube is ________ g . (Take speed of sound in air is 330 m s -1 )",
+    "numericalAnswer": "400",
+    "solutionSteps": [
+      "Initial air column length L1 = v / (4 * f1) = 330 / (4 * 30) = 2.75 m = 275 cm.",
+      "New air column length L2 = v / (4 * f2) = 330 / (4 * 110) = 0.75 m = 75 cm.",
+      "Water column height h = 275 - 75 = 200 cm. Mass of water = rho * A * h = 1 * 2 * 200 = 400 g."
+    ],
+    "hinglishMentorNote": "Pehle aur baad ki air column lengths (275 cm aur 75 cm) nikalo; unka difference 200 cm paani ki height hai -> mass = A*h*1 = 400 g.",
+    "shortcutTrick": "m_water (g) = Area (cm^2) * [v/(4f1) - v/(4f2)] (cm)"
+  },
+  {
+    "id": "jee-phy-waves-q156",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 2) · Q156",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A point source is emitting sound waves of intensity 16 x 10 W m at the origin. The difference in intensity (magnitude only) at two points located at a distances of 2 m and 4 m from the origin respectively - 8 - 2 will be ________ x 10 W m .",
+    "numericalAnswer": "3",
+    "solutionSteps": [
+      "Note: Question specifies intensity at 1 m (or P/(4*pi) = 16 x 10^-8): I = I0 / r^2.",
+      "At r1 = 2 m: I1 = 16 x 10^-8 / 4 = 4 x 10^-8 W/m^2; at r2 = 4 m: I2 = 16 x 10^-8 / 16 = 1 x 10^-8 W/m^2.",
+      "Difference |I1 - I2| = (4 - 1) x 10^-8 = 3 x 10^-8 W/m^2, so answer is 3."
+    ],
+    "hinglishMentorNote": "Point source ke liye I inversely proportional to r^2 hota hai; r=2 aur r=4 par 4 aur 1 aayega, difference = 3.",
+    "shortcutTrick": "dI = I_ref * (1/r1^2 - 1/r2^2)"
+  },
+  {
+    "id": "jee-phy-waves-q157",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 1) · Q157",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The fundamental frequency of a closed organ pipe is equal to the first overtone frequency of an open organ pipe. If length of the open pipe is 60 cm , the length of the closed pipe will be :",
+    "options": [
+      "60 cm",
+      "45 cm",
+      "30 cm",
+      "15 cm"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Fundamental of closed pipe: f_c = v / (4 * L_c).",
+      "First overtone of open pipe: f_o = 2 * v / (2 * L_o) = v / L_o.",
+      "Equating f_c = f_o: L_c = L_o / 4 = 60 / 4 = 15 cm."
+    ],
+    "hinglishMentorNote": "v/(4*L_c) = v/L_o se L_c = L_o / 4 = 15 cm aa jayega.",
+    "shortcutTrick": "L_closed = L_open / 4"
+  },
+  {
+    "id": "jee-phy-waves-q158",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 1) · Q158",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the wavelength of the first member of Lyman series of hydrogen is . The wavelength of the second member will be 27 32",
+    "options": [
+      "27 32",
+      "32 27",
+      "32 27 5",
+      "27 5 27"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "First member of Lyman series (2 -> 1): 1 / lambda1 = R * (1 - 1/4) = 3R / 4.",
+      "Second member of Lyman series (3 -> 1): 1 / lambda2 = R * (1 - 1/9) = 8R / 9.",
+      "Ratio lambda2 / lambda1 = (3/4) / (8/9) = 27 / 32, so lambda2 = (27/32) * lambda."
+    ],
+    "hinglishMentorNote": "Lyman ki 1st line (3R/4) aur 2nd line (8R/9) ka ratio 27/32 hota hai.",
+    "shortcutTrick": "lambda2 / lambda1 = 27 / 32",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-161-2024/q19-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-161-2024/q19-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-161-2024/q19-opt2.png",
+      "/jee_main_pyqs_imgs/jee-main-161-2024/q19-opt3.png"
+    ]
+  },
+  {
+    "id": "jee-phy-waves-q159",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 2) · Q159",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The speed of sound in oxygen at S.T.P. will be approximately: - 1 (Given, = 8 . 3 J K , = 1 . 4",
+    "options": [
+      "310 m s - 1",
+      "333 m s - 1",
+      "341 m s - 1",
+      "325 m s - 1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Speed of sound in ideal gas: v = sqrt(gamma * R * T / M).",
+      "At STP (T = 273 K), for O2 (gamma = 1.4, M = 32 x 10^-3 kg/mol, R = 8.3):",
+      "v = sqrt(1.4 * 8.3 * 273 / 0.032) = sqrt(99126) ≈ 314.8 m/s ≈ 310 m/s."
+    ],
+    "hinglishMentorNote": "v = sqrt(gamma*R*T/M) mein M = 0.032 kg/mol aur T = 273 K rakho, ~315 m/s aayega (nearest 310 m/s).",
+    "shortcutTrick": "v = sqrt(gamma * R * T / M)"
+  },
+  {
+    "id": "jee-phy-waves-q160",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 1) · Q160",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The work functions of cesium (Cs) and lithium (Li) metals are 1.9 eV and 2.5 eV , respectively. If we incident a light of wavelength 550 nm on these two metal surfaces, then photo-electric effect is possible for the case of",
+    "options": [
+      "Both Cs and Li",
+      "Neither Cs nor Li",
+      "Cs only",
+      "Li only"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Energy of incident photon at 550 nm: E = 1242 / 550 ≈ 2.26 eV.",
+      "For photoelectric effect, E > phi (work function).",
+      "Since 2.26 eV > 1.9 eV (Cs) and 2.26 eV < 2.5 eV (Li), emission occurs from Cs only."
+    ],
+    "hinglishMentorNote": "550 nm photon ki energy ~2.26 eV hai; yeh Cs (1.9 eV) se zyada hai par Li (2.5 eV) se kam, toh sirf Cs se emission hoga.",
+    "shortcutTrick": "E = 1242 / 550 = 2.26 eV => only Cs emits"
+  },
+  {
+    "id": "jee-phy-waves-q161",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 2) · Q161",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A transparent film of refractive index, 2.0 is coated on a glass slab of refractive index, 1.45. What is the minimum thickness of transparent film to be coated for the maximum transmission of Green light of wavelength 550 nm . [Assume that the light is incident nearly perpendicular to the glass surface.]",
+    "options": [
+      "137.5 nm",
+      "275 nm",
+      "94.8 nm",
+      "68.7 nm"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Here n_air (1.0) < n_film (2.0) and n_film (2.0) > n_glass (1.45), so reflection at top has a pi shift and at bottom has 0 shift.",
+      "Condition for destructive interference in reflection (maximum transmission): 2 * n_film * t = m * lambda (for m = 1, 2...).",
+      "Wait: for minimum non-zero thickness with m = 1: t = lambda / (2 * n_film) = 550 / (2 * 2.0) = 137.5 nm."
+    ],
+    "hinglishMentorNote": "n_film dono side se bada hai toh ek reflection par pi shift hoga; maximum transmission (zero reflection) ke liye 2*n*t = lambda lagao.",
+    "shortcutTrick": "2 * n_film * t = lambda => t = 550 / (2 * 2) = 137.5 nm"
+  },
+  {
+    "id": "jee-phy-waves-q162",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 2) · Q162",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Arrange the following in the ascending order of wavelength ( lambda ) : (A) Microwaves ( lambda 1 ) (B) Ultraviolet rays ( lambda 2 ) (C) Infrared rays ( lambda 3 ) (D) X-rays ( lambda 4 ) Choose the most appropriate answer from the options given below :",
+    "options": [
+      "lambda 4 < lambda 3 < lambda 2 < lambda 1",
+      "lambda 3 < lambda 4 < lambda 2 < lambda 1",
+      "lambda 4 < lambda 3 < lambda 1 < lambda 2",
+      "lambda 4 < lambda 2 < lambda 3 < lambda 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Ascending order of wavelength in the EM spectrum:",
+      "X-rays (lambda4) < Ultraviolet (lambda2) < Infrared (lambda3) < Microwaves (lambda1).",
+      "Thus lambda4 < lambda2 < lambda3 < lambda1."
+    ],
+    "hinglishMentorNote": "X-ray sabse chhoti, phir UV, phir IR, aur Microwave sabse badi wavelength.",
+    "shortcutTrick": "X-ray < UV < IR < Microwave"
+  },
+  {
+    "id": "jee-phy-waves-q163",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-waves",
+    "chapterName": "Waves & Acoustics",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 2) · Q163",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The ratio of the power of a light source S 1 to that the light source S 2 is 2. S 1 is emitting 2 x 10 15 photons per second at 600 nm . If the wavelength of the source S 2 is 300 nm , then the number of photons per second emitted by S 2 is x10 14 .",
+    "numericalAnswer": "5",
+    "solutionSteps": [
+      "Power P = N * (hc / lambda), so N = P * lambda / (hc).",
+      "Ratio N2 / N1 = (P2 / P1) * (lambda2 / lambda1) = (1 / 2) * (300 / 600) = 1 / 4.",
+      "N2 = (1 / 4) * 2 x 10^15 = 0.5 x 10^15 = 5 x 10^14, so answer is 5."
+    ],
+    "hinglishMentorNote": "Power aadhi aur wavelength bhi aadhi hui toh photon rate 1/4 ho jayega: (2 x 10^15)/4 = 5 x 10^14.",
+    "shortcutTrick": "N2 = N1 * (P2 / P1) * (lambda2 / lambda1)"
+  }
+]

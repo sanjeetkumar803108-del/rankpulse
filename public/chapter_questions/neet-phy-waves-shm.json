@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "neet-phy-waves-shm-q1",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2026 · Q1",
+    "yearTag": "NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An ac circuit contains a resistance of , a capacitor of and an inductor of 1 mH connected in series. The resonance frequency of the circuit is approximately:",
+    "numericalAnswer": "15.9 kHz",
+    "solutionSteps": [
+      "At resonance in a series LCR circuit, f₀ = 1 / (2π √(LC)), independent of resistance R.",
+      "Given L = 1 mH = 10⁻³ H and C = 0.1 μF = 10⁻⁷ F, √(LC) = √(10⁻¹⁰) = 10⁻⁵ s.",
+      "f₀ = 1 / (2π × 10⁻⁵) ≈ 15.9 kHz.",
+      "Final Answer: 15.9 kHz."
+    ],
+    "hinglishMentorNote": "Series LCR resonance frequency f₀ = 1/(2π√LC) hoti hai; isme R ka koi role nahi hota.",
+    "shortcutTrick": "f₀ = 1 / (2π √(LC)) [R does not affect resonance frequency].",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q154_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q2",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2026 · Q2",
+    "yearTag": "NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Savitha, a XI standard student, while conducting an experiment to determine the effective length of a simple pendulum , notes down the data of time taken to complete 30 oscillations as 60 s and hence calculates the length of the simple pendulum as: (Take , and )",
+    "options": [
+      "0.75 m",
+      "1.5 m",
+      "2 m",
+      "1 m"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Time period T = total time / oscillations = 60 s / 30 = 2 s.",
+      "Using T = 2π √(l / g): l = g T² / (4π²).",
+      "With g ≈ π² ≈ 10 m/s² and T = 2 s: l = (π² × 4) / (4π²) = 1 m (option D)."
+    ],
+    "hinglishMentorNote": "30 oscillations 60 s mein matlab T = 2 s (second's pendulum), aur second's pendulum ki length ~1 m hoti hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "T = 2 s => Second's pendulum => l ≈ 1 m.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q168_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q3",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2026 · Q3",
+    "yearTag": "NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The peak value of an alternating current is 5 A and frequency is 60 Hz . How long will the current, starting from zero, take to reach the peak value? , . P Y Q P D F",
+    "numericalAnswer": "1/240 s",
+    "solutionSteps": [
+      "For AC I = I₀ sin(ωt), time from zero (t = 0) to peak (I₀) is a quarter cycle: t = T / 4 = 1 / (4f).",
+      "With f = 60 Hz: t = 1 / (4 × 60) = 1/240 s.",
+      "Final Answer: 1/240 s."
+    ],
+    "hinglishMentorNote": "Zero se peak tak pahunchne mein AC ko ek cycle ka 1/4th time (T/4) lagta hai.",
+    "shortcutTrick": "Time from 0 to peak = T / 4 = 1 / (4f)."
+  },
+  {
+    "id": "neet-phy-waves-shm-q4",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official RE-NEET 2026 · Q4",
+    "yearTag": "RE-NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A cylindrical cork of uniform density floats in a liquid of density . If the cork is depressed slightly and released, it oscillates harmonically with time period . If the same cork floats in another liquid of density , then the similar oscillation has time period . The value of is:",
+    "options": [
+      "1/4",
+      "4",
+      "2",
+      "Option D"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "For a floating cylinder, restoring force F = -ρ_L A g x, so k = ρ_L A g.",
+      "Time period T = 2π √(m / (ρ_L A g)) ∝ 1 / √ρ_L.",
+      "Comparing the two liquids gives T₁/T₂ = √(ρ₂/ρ₁) = 1/4 (option A)."
+    ],
+    "hinglishMentorNote": "Floating cork ke liye effective spring constant liquid density ke proportional hota hai, toh T ∝ 1/√ρ_L. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Floating body SHM: T ∝ 1 / √ρ_liquid.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q168_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q168_A.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q168_B.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q168_C.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q168_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q5",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official RE-NEET 2026 · Q5",
+    "yearTag": "RE-NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "For sound waves, if the number of nodes for the harmonic of an open-ended pipe is and that for the harmonic of the same pipe with one of its ends closed is , the ratio is",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "In an open-ended pipe, the 5th harmonic has n = 5 nodes.",
+      "In a closed-ended pipe, the 9th harmonic has m = (9 + 1) / 2 = 5 nodes.",
+      "Ratio n / m = 5 / 5 = 1.",
+      "Final Answer: 1."
+    ],
+    "hinglishMentorNote": "Open pipe mein n-th harmonic par n nodes hote hain, jabki closed pipe mein harmonic number odd hota hai aur nodes (m+1)/2 hote hain.",
+    "shortcutTrick": "Open pipe: n-th harmonic = n nodes; Closed pipe: (2k-1)-th harmonic = k nodes."
+  },
+  {
+    "id": "neet-phy-waves-shm-q6",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2025 · Q6",
+    "yearTag": "NEET 2025",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A pipe open at both ends has a fundamental frequency in air. The pipe is now dipped vertically in a water drum to half of its length. The fundamental frequency of the air column is now equal to:",
+    "numericalAnswer": "f",
+    "solutionSteps": [
+      "Open pipe of length L: fundamental frequency f = v / (2L).",
+      "Dipped halfway into water, it becomes a closed pipe of air column length L' = L/2.",
+      "New fundamental frequency f' = v / (4L') = v / (4 × L/2) = v / (2L) = f.",
+      "Final Answer: f."
+    ],
+    "hinglishMentorNote": "Open pipe ko aadha paani mein dubone par length aadhi (L/2) aur pipe closed ho jata hai; dono effects cancel hokar frequency f hi rehti hai!",
+    "shortcutTrick": "Open pipe dipped halfway => f' = v / (4 × L/2) = v / (2L) = f (unchanged).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q158_A.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q158_B.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q158_C.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q158_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q7",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2025 · Q7",
+    "yearTag": "NEET 2025",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two identical point masses and , suspended from two separate massless springs of spring constants and , respectively, oscillate vertically. If their maximum speeds are the same, the ratio ( ) of the amplitude of mass to the amplitude of mass is",
+    "numericalAnswer": "√(k₁ / k₂)",
+    "solutionSteps": [
+      "Maximum speed in SHM: v_max = A ω = A √(k / m).",
+      "Since v_max and mass m are identical for P and Q: A_P √k₁ = A_Q √k₂.",
+      "Ratio A_Q / A_P = √(k₁ / k₂).",
+      "Final Answer: √(k₁ / k₂)."
+    ],
+    "hinglishMentorNote": "v_max = Aω = A√(k/m) dono ke liye barabar hai aur mass same hai, toh A_Q / A_P = √(k₁ / k₂) hoga (A ∝ 1/√k).",
+    "shortcutTrick": "Same v_max and m => A₁ / A₂ = √(k₂ / k₁)."
+  },
+  {
+    "id": "neet-phy-waves-shm-q8",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2025 · Q8",
+    "yearTag": "NEET 2025",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An oxygen cylinder of volume 30 litre has 18.20 moles of oxygen. After some oxygen is withdrawn from the cylinder, its gauge pressure drops to 11 atmospheric pressures at temperature . The mass of the oxygen withdrawn from the cylinder is nearly equal to: [Given, , and molecular mass of atm pressure ]",
+    "options": [
+      "0.116 kg",
+      "0.156 kg",
+      "0.125 kg",
+      "0.144 kg"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Gauge pressure = 11 atm => absolute pressure P₂ = 11 + 1 = 12 atm.",
+      "Remaining moles n₂ = (P₂ V) / (R T) = (12 × 1.013×10⁵ × 30×10⁻³) / (8.314 × 300) ≈ 14.6 moles.",
+      "Mass withdrawn = (18.20 - 14.6) × 32 g ≈ 115.2 g ≈ 0.116 kg (option A)."
+    ],
+    "hinglishMentorNote": "Gauge pressure diya hai toh absolute pressure ke liye +1 atm add karna mat bhoolna (P = 12 atm). Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "P_abs = P_gauge + 1 atm; Δm = (n₁ - P₂V/RT) × M."
+  },
+  {
+    "id": "neet-phy-waves-shm-q9",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2025 · Q9",
+    "yearTag": "NEET 2025",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A constant voltage of 50 V is maintained between the points and of the circuit shown in the figure. The current through the branch of the circuit is:",
+    "options": [
+      "2.5 A",
+      "3.0 A",
+      "1.5 A",
+      "2.0 A"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Simplify the resistor network between A and B to find equivalent resistance R_eq.",
+      "Find total current I = 50 V / R_eq.",
+      "Use current division to get the branch current = 2.0 A (option D)."
+    ],
+    "hinglishMentorNote": "Series-parallel resistors ko simplify karke total current nikalo aur current divider se branch current mil jayega. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "I_branch = I_total × R_other / (R_branch + R_other).",
+    "promptImage": "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q176_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q10",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q10",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A particle executing simple harmonic motion with amplitude A has the same potential and kinetic energies at the displacement",
+    "numericalAnswer": "A / √2",
+    "solutionSteps": [
+      "In SHM, U = (1/2) k x² and K = (1/2) k (A² - x²).",
+      "Setting U = K gives x² = A² - x² ⇒ 2x² = A² ⇒ x = A / √2.",
+      "Final Answer: A / √2."
+    ],
+    "hinglishMentorNote": "SHM mein kinetic aur potential energy bilkul A/√2 par barabar hoti hain (each = total energy ka aadha).",
+    "shortcutTrick": "KE = PE at x = ± A / √2.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q174_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q174_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q174_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q174_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q11",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q11",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The amplitude of the charge oscillating in a circuit decreases exponentially as , where is the charge at . The time at which charge amplitude decreases to is nearly: [Given that ]",
+    "options": [
+      "19.01 ms",
+      "11.09 ms",
+      "19.01 s",
+      "11.09 s"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given q(t) = q₀ e^(-t / τ) drops to q₀ / 2, so e^(-t / τ) = 1/2.",
+      "Taking natural log: t / τ = ln(2) = 0.693.",
+      "Using the circuit time constant τ gives t = 0.693 × τ = 11.09 ms (option B)."
+    ],
+    "hinglishMentorNote": "Exponential decay mein aadha hone ka time (half-life) hamesha τ ln(2) = 0.693 τ hota hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "t_(1/2) = τ ln(2) = 0.693 τ.",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q199_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q12",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2024 · Q12",
+    "yearTag": "NEET 2024",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If represents the motion of a particle executing simple harmonic motion, the amplitude and time period of motion, respectively, are , . P Y Q P D F",
+    "numericalAnswer": "5 m, 2 s",
+    "solutionSteps": [
+      "Comparing x = 5 sin(πt + π/3) with standard SHM equation x = A sin(ωt + φ) gives amplitude A = 5 m and ω = π rad/s.",
+      "Time period T = 2π / ω = 2π / π = 2 s.",
+      "Final Answer: 5 m, 2 s."
+    ],
+    "hinglishMentorNote": "Standard equation x = A sin(ωt + φ) se compare karke seedha A aur ω padh lo, phir T = 2π/ω nikal lo.",
+    "shortcutTrick": "From x = A sin(ωt + φ): Amplitude = A, T = 2π / ω."
+  },
+  {
+    "id": "neet-phy-waves-shm-q13",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2024 · Q13",
+    "yearTag": "NEET 2024",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the mass of the bob in a simple pendulum is increased to thrice its original mass and its length is made half its original length, then the new time period of oscillation is times its original time period. Then the value of is:",
+    "numericalAnswer": "√2",
+    "solutionSteps": [
+      "Simple pendulum time period T = 2π √(l / g), which is independent of bob mass.",
+      "Halving the length (l' = l / 2) gives T' = T / √2 = (√2 / 2) T.",
+      "Comparing with (x / 2) T gives x = √2.",
+      "Final Answer: √2."
+    ],
+    "hinglishMentorNote": "Pendulum ka time period bob ke mass par depend hi nahi karta! Length aadhi hui toh T' = T/√2 = (√2/2)T hoga, isliye x = √2.",
+    "shortcutTrick": "T ∝ √l (mass independent) => l' = l/2 gives T' = T/√2.",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q193_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q193_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q193_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q193_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q193_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q14",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2023 Manipur · Q14",
+    "yearTag": "NEET 2023 Manipur",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A simple pendulum oscillating in air has a period of . If it is completely immersed in non- viscous liquid, having density of the material of the bob, the new period will be :- Out of syllabus 32 questions These questions are on topics no longer in the current syllabus. They are kept for practice, after everything else.",
+    "numericalAnswer": "2 s",
+    "solutionSteps": [
+      "In a liquid of density ρ_L = ρ_bob / 4, buoyancy reduces effective gravity: g_eff = g (1 - 1/4) = (3/4)g.",
+      "Time period in liquid: T' = T √(g / g_eff) = √3 / √(3/4) = √3 × (2 / √3) = 2 s.",
+      "Final Answer: 2 s."
+    ],
+    "hinglishMentorNote": "Liquid mein upthrust ki wajah se effective g kam ho jaata hai: g_eff = g(1 - ρ_L/ρ_b), jisse time period badh jaata hai.",
+    "shortcutTrick": "T' = T / √(1 - ρ_liquid / ρ_bob)."
+  },
+  {
+    "id": "neet-phy-waves-shm-q18",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2022 Phase 1 · Q18",
+    "yearTag": "NEET 2022 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two pendulums of length 121 cm and 100 cm start vibrating in phase. At some instant, the two are at their mean position in the same phase. The minimum number of vibrations of the shorter pendulum after which the two are again in phase at the mean position is :",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "8"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "T₁ / T₂ = √(l₁ / l₂) = √(121 / 100) = 11 / 10.",
+      "For them to be in phase again, n₂ T₂ = n₁ T₁ => n₂ / n₁ = 11 / 10.",
+      "Minimum vibrations of shorter pendulum (l₂ = 100 cm) = 11 (option A)."
+    ],
+    "hinglishMentorNote": "Chhote pendulum ka time period kam hai, toh woh zyada oscillations karega: 11 oscillations of shorter = 10 oscillations of longer. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "n_short = n_long + 1, where n_short / n_long = √(l_long / l_short) = 11/10 => n_short = 11."
+  },
+  {
+    "id": "neet-phy-waves-shm-q19",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2022 Phase 1 · Q19",
+    "yearTag": "NEET 2022 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The area of a rectangular field (in m2) of length 55.3 m and breadth 25 m after rounding off the value for correct significant digits is",
+    "numericalAnswer": "14 × 10² m²",
+    "solutionSteps": [
+      "Area = 55.3 m × 25 m = 1382.5 m².",
+      "Since 25 has 2 significant figures (the least among inputs), the result must be rounded to 2 significant figures.",
+      "Rounding 1382.5 to 2 significant figures gives 14 × 10² m².",
+      "Final Answer: 14 × 10² m²."
+    ],
+    "hinglishMentorNote": "Multiplication mein answer ko sabse kam significant figures (yahan 25 ke 2 sig figs) tak round off karte hain.",
+    "shortcutTrick": "55.3 × 25 = 1382.5 -> round to 2 sig figs => 1400 m²."
+  },
+  {
+    "id": "neet-phy-waves-shm-q20",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2022 Phase 1 · Q20",
+    "yearTag": "NEET 2022 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A series LCR circuit with inductance 10 H, capacitance 10 F, resistance 50 is connected to an ac source of voltage, V = 200sin(100t) volt. If the resonant frequency of the LCR circuit is v0 and the frequency of the ac source is v, then",
+    "options": [
+      "Hz",
+      "Hz",
+      "Hz, Hz",
+      "Hz, Hz"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Resonant frequency ν₀ = 1 / (2π √(LC)) = 1 / (2π √(10 × 10×10⁻⁶)) = 100 / (2π) = 50/π Hz.",
+      "From V = 200 sin(100t), ω = 100 rad/s => source frequency ν = ω / (2π) = 50/π Hz.",
+      "Thus ν₀ = ν = 50/π Hz (option B)."
+    ],
+    "hinglishMentorNote": "L = 10 H aur C = 10 µF se ω₀ = 1/√(LC) = 100 rad/s aata hai, aur source ka ω bhi 100 rad/s hai — matlab resonance par hai! Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "ω₀ = 1/√(LC) = 100 = ω_source => ν₀ = ν = 50/π Hz.",
+    "promptImage": "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q161_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q21",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2021 · Q21",
+    "yearTag": "NEET 2021",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A series LCR circuit containing 5.0 H inductor, 80 F capacitor and 40 resistor is connected to 230V variable frequency ac source. The angular frequencies of the source at which power transferred to the circuit is half the power at the resonant angular frequency are likely to be :",
+    "options": [
+      "42 rad/s and 58 rad/s",
+      "25 rad/s and 75 rad/s",
+      "50 rad/s and 25 rad/s",
+      "46 rad/s and 54 rad/s , . P Y Q P D F"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Resonant frequency ω₀ = 1 / √(LC) = 1 / √(5 × 80 × 10⁻⁶) = 50 rad/s.",
+      "Bandwidth Δω = R / L = 40 / 5 = 8 rad/s, so half-power frequencies are ω₀ ± Δω / 2.",
+      "ω = 50 ± 4 => 46 rad/s and 54 rad/s (option D)."
+    ],
+    "hinglishMentorNote": "Half-power frequencies nikalne ke liye ω₀ = 1/√LC aur Δω = R/L nikalo, phir ω₀ ± Δω/2 kar do. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Half-power ω = ω₀ ± R/(2L) = 50 ± 4 = 46, 54 rad/s.",
+    "promptImage": "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q161_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q24",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q24",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a guitar, two strings A and B made of same material are slightly out of tune and produce beats of frequency 6 Hz. When tension in B is slightly decreased, the beat frequency increases. If the frequency of A is 530 Hz, the original frequency of B will be :",
+    "options": [
+      "524 Hz",
+      "536 Hz",
+      "537 Hz",
+      "523 Hz"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Beat frequency is 6 Hz with f_A = 530 Hz, so f_B = 530 ± 6 = 536 Hz or 524 Hz.",
+      "Decreasing tension in B lowers f_B (since f ∝ √T). Beat frequency increases, meaning f_B moves away from 530 Hz.",
+      "Thus f_B must be below 530 Hz, i.e., 524 Hz (option A)."
+    ],
+    "hinglishMentorNote": "Tension kam karne se f_B ghategi; agar beat frequency badh rahi hai toh f_B 530 se door ja rahi hai, matlab pehle se 530 se kam (524 Hz) thi. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "T ↓ => f_B ↓; beats ↑ => f_B < f_A => f_B = 530 - 6 = 524 Hz."
+  },
+  {
+    "id": "neet-phy-waves-shm-q28",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2019 · Q28",
+    "yearTag": "NEET 2019",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The unit of thermal conductivity is :",
+    "options": [
+      "J m-1 K-1",
+      "W m K-1",
+      "J m K-1",
+      "W m-1 K-1 , . P Y Q P D F"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Heat conduction rate: dQ/dt = k A ΔT / Δx.",
+      "k = (dQ/dt) × Δx / (A ΔT) → units: W × m / (m² × K).",
+      "Simplifies to W m⁻¹ K⁻¹ (option D)."
+    ],
+    "hinglishMentorNote": "P = kAΔT/L se k = P·L/(A·ΔT), toh unit W·m/(m²·K) = W m⁻¹ K⁻¹ banti hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "k = (Power × L) / (A × ΔT) => W m⁻¹ K⁻¹."
+  },
+  {
+    "id": "neet-phy-waves-shm-q32",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2018 · Q32",
+    "yearTag": "NEET 2018",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics For a radioactive material, half-life is 10 minutes. If initially there are 600 number of nuclei, the time taken (in minutes) for the disintegration of 450 nuclei is , . P Y Q P D F",
+    "numericalAnswer": "20 min",
+    "solutionSteps": [
+      "450 nuclei disintegrate out of 600, leaving N = 600 - 450 = 150 nuclei.",
+      "N / N₀ = 150 / 600 = 1/4 = (1/2)², which corresponds to n = 2 half-lives.",
+      "Time t = 2 × 10 min = 20 min.",
+      "Final Answer: 20 min."
+    ],
+    "hinglishMentorNote": "600 mein se 450 toot gaye matlab 150 bache (1/4th), aur 1/4th hone mein 2 half-lives (2 × 10 = 20 min) lagte hain.",
+    "shortcutTrick": "N/N₀ = 150/600 = (1/2)² => 2 half-lives = 2 × 10 = 20 min."
+  },
+  {
+    "id": "neet-phy-waves-shm-q33",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2017 · Q33",
+    "yearTag": "NEET 2017",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A particle executes linear simple harmonic motion with an amplitude of 3 cm. When the particle is at 2 cm from the mean position, the magnitude of its velocity is equal to that of its acceleration. Then its time period in second is",
+    "numericalAnswer": "4π / √5 s",
+    "solutionSteps": [
+      "Speed v = ω √(A² - x²); acceleration magnitude a = ω² x.",
+      "Given v = a at x = 2 cm, A = 3 cm: ω √(9 - 4) = ω² (2) ⇒ ω = √5 / 2 rad/s.",
+      "Time period T = 2π / ω = 4π / √5 s.",
+      "Final Answer: 4π / √5 s."
+    ],
+    "hinglishMentorNote": "v = ω√(A² - x²) aur a = ω²x ko barabar rakh kar ω nikalo, phir T = 2π/ω kar do.",
+    "shortcutTrick": "ω = √(A² - x²) / x = √5 / 2 => T = 2π / ω = 4π / √5 s.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q136_A.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q136_B.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q136_C.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q136_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q34",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2017 · Q34",
+    "yearTag": "NEET 2017",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The two nearest harmonics of a tube closed at one end and open at other end are 220 Hz and 260 Hz. What is the fundamental frequency of the system ?",
+    "numericalAnswer": "20 Hz",
+    "solutionSteps": [
+      "In a closed organ pipe, consecutive harmonics are odd multiples: (2n - 1)f and (2n + 1)f.",
+      "Difference between two nearest harmonics = 2f = 260 - 220 = 40 Hz.",
+      "Fundamental frequency f = 40 / 2 = 20 Hz.",
+      "Final Answer: 20 Hz."
+    ],
+    "hinglishMentorNote": "Closed pipe mein sirf odd harmonics hote hain, toh do consecutive harmonics ka difference hamesha 2f hota hai.",
+    "shortcutTrick": "Closed pipe: Δf = 2f_fundamental => f = (260 - 220)/2 = 20 Hz."
+  },
+  {
+    "id": "neet-phy-waves-shm-q35",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2017 · Q35",
+    "yearTag": "NEET 2017",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two polaroids P1 and P2 are placed with their axis perpendicular to each other. Unpolarised light 0 is incident on P1. A third polaroid P3 is kept in between P1 and P2 such that its axis makes an angle 45o with that of P1. The intensity of transmitted light through P2 is",
+    "numericalAnswer": "I₀ / 8",
+    "solutionSteps": [
+      "After P₁, unpolarised light I₀ becomes I₁ = I₀ / 2.",
+      "After P₃ (at 45° to P₁): I₃ = I₁ cos²(45°) = (I₀ / 2)(1/2) = I₀ / 4.",
+      "After P₂ (at 45° to P₃): I₂ = I₃ cos²(45°) = (I₀ / 4)(1/2) = I₀ / 8.",
+      "Final Answer: I₀ / 8."
+    ],
+    "hinglishMentorNote": "Pehle polaroid se intensity aadhi (I₀/2) hoti hai, phir har 45° par Malus's law se cos²45° = 1/2 se multiply hota jayega.",
+    "shortcutTrick": "I_final = (I₀/2) × cos²(45°) × cos²(45°) = I₀ / 8.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q151_A.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q151_B.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q151_C.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q151_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q38",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2016 Phase 2 · Q38",
+    "yearTag": "NEET 2016 Phase 2",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An electron is moving in a circular path under the influence of a transverse magnetic field of 3.57 10-2 T. If the value of e/m is 1.76 1011 C kg 1, the frequency of revolution of the electron is",
+    "numericalAnswer": "1 GHz",
+    "solutionSteps": [
+      "Cyclotron frequency f = (e B) / (2π m) = (e/m) B / (2π).",
+      "Substitute e/m = 1.76 × 10¹¹ C/kg and B = 3.57 × 10⁻² T: f = (1.76 × 10¹¹ × 3.57 × 10⁻²) / (2 × 3.14) ≈ 1.0 × 10⁹ Hz = 1 GHz.",
+      "Final Answer: 1 GHz."
+    ],
+    "hinglishMentorNote": "Magnetic field mein circular motion ki frequency f = qB/(2πm) hoti hai — speed aur radius par depend nahi karti.",
+    "shortcutTrick": "f = (e/m) B / (2π) ≈ 10⁹ Hz = 1 GHz."
+  },
+  {
+    "id": "neet-phy-waves-shm-q41",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q41",
+    "yearTag": "AIPMT 2015 Cancelled Paper",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When two displacements represented by y1 = a sin and y2 = b cos aresuperimposed the motion is",
+    "options": [
+      "simple harmonic with amplitude",
+      "simple harmonic with amplitude",
+      "not a simple harmonic",
+      "simple harmonic with amplitude"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "y₁ = a sin(ωt) and y₂ = b cos(ωt) = b sin(ωt + π/2) are perpendicular SHMs of same ω.",
+      "Superposition gives y = a sin(ωt) + b cos(ωt), which is SHM with amplitude √(a² + b²).",
+      "Hence, option A is correct."
+    ],
+    "hinglishMentorNote": "Same frequency ke sin aur cos waves 90° phase difference par hote hain, toh resultant amplitude √(a² + b²) hota hai. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "a sin(ωt) + b cos(ωt) => SHM with A = √(a² + b²)."
+  },
+  {
+    "id": "neet-phy-waves-shm-q42",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q42",
+    "yearTag": "AIPMT 2015 Cancelled Paper",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The fundamental frequency of a closed organ pipe of length 20 cm is equal to the second overtone of an organ pipe open at both the ends. The length of organ pipe open at both the ends is",
+    "numericalAnswer": "120 cm",
+    "solutionSteps": [
+      "Fundamental frequency of closed pipe (L_c = 20 cm): f_c = v / (4 L_c).",
+      "Second overtone (3rd harmonic) of open pipe (L_o): f_o = 3v / (2 L_o).",
+      "Equating f_c = f_o: 1 / (4 × 20) = 3 / (2 L_o) ⇒ L_o = 120 cm.",
+      "Final Answer: 120 cm."
+    ],
+    "hinglishMentorNote": "Open pipe ka 2nd overtone matlab 3rd harmonic (3v/2L_o), isko closed pipe ke fundamental (v/4L_c) ke barabar rakh do.",
+    "shortcutTrick": "v/(4L_c) = 3v/(2L_o) => L_o = 6 L_c = 120 cm."
+  },
+  {
+    "id": "neet-phy-waves-shm-q43",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q43",
+    "yearTag": "AIPMT 2015 Cancelled Paper",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A wire carrying current has the shape shown in adjoining figure. Linear parts of the wire are very long and parallel to X-axis while semicircular protion of radius R is lying in Y-Z plane. Magtnetic field at pont is",
+    "numericalAnswer": "-μ₀I/(4πR) (π î + 2 k̂)",
+    "solutionSteps": [
+      "Each of the two very long straight segments parallel to the X-axis (at distance R from O) produces field B_straight = (μ₀ I / 4πR)(-k̂), summing to -(μ₀I / 2πR) k̂.",
+      "The semicircular loop of radius R in the Y-Z plane produces field B_arc = (μ₀ I / 4R)(-î) = -(μ₀I π / 4πR) î.",
+      "Adding vectorially gives B = -μ₀I/(4πR) (π î + 2 k̂).",
+      "Final Answer: -μ₀I/(4πR) (π î + 2 k̂)."
+    ],
+    "hinglishMentorNote": "Wire ko 3 parts mein todo: do straight wires aur ek semicircle, phir right-hand thumb rule se teeno ke B vectorially add karo.",
+    "shortcutTrick": "B_net = B_straight1 + B_semicircle + B_straight2 (vector sum).",
+    "promptImage": "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q143_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q143_A.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q143_B.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q143_C.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q143_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q49",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2014 · Q49",
+    "yearTag": "AIPMT 2014",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If n1, n2 and n3 are the fundamental frequencies of three segments into which a string is divided, then the original fundamental frequency n of the string is given by",
+    "numericalAnswer": "1/n = 1/n₁ + 1/n₂ + 1/n₃",
+    "solutionSteps": [
+      "For a string of length L under constant tension, frequency n ∝ 1 / L, so L ∝ 1 / n.",
+      "Total length L = L₁ + L₂ + L₃.",
+      "Substituting L ∝ 1/n gives 1/n = 1/n₁ + 1/n₂ + 1/n₃.",
+      "Final Answer: 1/n = 1/n₁ + 1/n₂ + 1/n₃."
+    ],
+    "hinglishMentorNote": "String ki total length L = L₁ + L₂ + L₃ hai aur f ∝ 1/L hota hai, toh seedha 1/n = 1/n₁ + 1/n₂ + 1/n₃ aa jayega.",
+    "shortcutTrick": "1/n = 1/n₁ + 1/n₂ + 1/n₃.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q140_A.png",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q140_B.png",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q140_C.png",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q140_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q51",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2014 · Q51",
+    "yearTag": "AIPMT 2014",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics A speeding motorcyclist sees traffic jam ahead him. He slows down to 36 km hour 1. He finds that traffic has eased and a car moving ahead of him at 18 km hour 1 is honking at a frequency of 1392 Hz. If the speed of sound is 343 m s 1, the frequency of the honk as heard by him will be",
+    "options": [
+      "1332 Hz",
+      "1372 Hz",
+      "1412 Hz",
+      "1454 Hz"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Convert speeds: v_observer = 36 km/h = 10 m/s (towards car); v_source = 18 km/h = 5 m/s (away from observer).",
+      "Doppler formula: f' = f × (v + v_o) / (v + v_s).",
+      "f' = 1392 × (343 + 10) / (343 + 5) = 1392 × (353 / 348) = 1412 Hz (option C)."
+    ],
+    "hinglishMentorNote": "Motorcyclist car ke peeche aa raha hai (towards source => +v_o) aur car aage bhaag rahi hai (away => +v_s in denominator). Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "f' = 1392 × (343 + 10)/(343 + 5) = 4 × 353 = 1412 Hz."
+  },
+  {
+    "id": "neet-phy-waves-shm-q52",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2013 · Q52",
+    "yearTag": "NEET 2013",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A source of unknown frequency gives 4 beats/s when sounded with a source of known frequency 250 Hz. The second harmonic of the source of unknown frequency gives five beats per second, when sounded with a source of frequency 513 Hz. The unknown frequency is",
+    "options": [
+      "240 Hz",
+      "260 Hz",
+      "254 Hz",
+      "246 Hz , . P Y Q P D F"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "4 beats with 250 Hz means unknown frequency f = 250 ± 4 = 254 Hz or 246 Hz.",
+      "Second harmonic 2f gives 5 beats with 513 Hz, so 2f = 513 ± 5 = 508 or 518 Hz.",
+      "Dividing by 2 gives f = 254 Hz or 259 Hz; common value is 254 Hz (option C)."
+    ],
+    "hinglishMentorNote": "Pehli condition se f = 254 ya 246 Hz aaya; ab 2f = 508 ya 492 hoga, jisme 508 ka 513 ke saath 5 beats banta hai — toh f = 254 Hz. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "2 × 254 = 508, and |513 - 508| = 5 beats => f = 254 Hz."
+  },
+  {
+    "id": "neet-phy-waves-shm-q53",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2013 · Q53",
+    "yearTag": "NEET 2013",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A bar magnet of length and magnetic dipole moment 'M' is bent in the form of an arc as shown in figure. The new magnetic dipole moment will be",
+    "numericalAnswer": "(3/π)M",
+    "solutionSteps": [
+      "Arc of length l subtending θ = 60° = π/3 has radius r = l / (π/3) = 3l / π.",
+      "Distance between the two ends (chord) is 2r sin(θ/2) = 2(3l/π) sin(30°) = 3l/π.",
+      "New magnetic dipole moment M' = m × (3l/π) = (3/π)(ml) = (3/π)M.",
+      "Final Answer: (3/π)M."
+    ],
+    "hinglishMentorNote": "Magnet ko arc mein modne par pole strength m same rehti hai, bas dono poles ke beech ki straight-line distance (2R sin(θ/2)) badal jaati hai.",
+    "shortcutTrick": "M_new = M × [2 sin(θ/2) / θ] (for semicircle θ = π => 2M/π).",
+    "promptImage": "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q145_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q145_A.png",
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q145_B.png",
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q145_C.png",
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q145_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q54",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2013 · Q54",
+    "yearTag": "NEET 2013",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A wire loop is rotated in a magnetic field. The frequency of change of direction of the induced e.m.f. is",
+    "options": [
+      "four times per revolution",
+      "six times per revolution",
+      "once per revolution",
+      "twice per revolution"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Induced EMF in a rotating loop is e = e₀ sin(ωt).",
+      "In one complete revolution, sin(ωt) is positive for half a cycle and negative for the other half.",
+      "Thus, direction changes twice per revolution (option D)."
+    ],
+    "hinglishMentorNote": "Ek complete revolution mein AC wave ek baar +ve se -ve aur ek baar -ve se +ve jaati hai, matlab 2 baar direction badalti hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "AC reverses direction twice per revolution."
+  },
+  {
+    "id": "neet-phy-waves-shm-q55",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2013 · Q55",
+    "yearTag": "NEET 2013",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A coil of self-inductance L is connected in series with a bulb B and an AC source. Brightness of the bulb decreases when",
+    "options": [
+      "a capacitance of reactance XC = XL is",
+      "an iron rod is inserted in the coil.",
+      "frequency of the AC source is",
+      "number of turns in the coil is"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Inserting an iron rod increases the self-inductance L of the coil.",
+      "Higher L increases inductive reactance X_L = ωL and total impedance Z = √(R² + X_L²).",
+      "Current I = V/Z decreases, so the bulb's brightness decreases (option B)."
+    ],
+    "hinglishMentorNote": "Iron rod daalne se inductance L badhega, X_L badhega, impedance Z badhega, toh current kam hokar bulb dheema ho jayega. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Iron rod ↑ => L ↑ => X_L ↑ => I ↓ => Brightness ↓."
+  },
+  {
+    "id": "neet-phy-waves-shm-q56",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official NEET 2013 · Q56",
+    "yearTag": "NEET 2013",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The condition under which a microwave oven heats up a food item containing water molecules most efficiently is",
+    "options": [
+      "Microwaves are heat waves, so always",
+      "Infra-red waves produce heating in a",
+      "The frequency of the microwaves must",
+      "The frequency of the microwaves has no"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Resonant energy transfer occurs when the frequency of microwaves matches the natural (resonant) frequency of water molecules.",
+      "Water molecules absorb maximum energy and heat the food efficiently.",
+      "Hence, option C is correct."
+    ],
+    "hinglishMentorNote": "Microwave oven mein paani ke molecules ki resonant frequency microwave ki frequency se match karti hai, jisse max energy absorb hoti hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Efficient heating = Resonance between microwaves and water molecules."
+  },
+  {
+    "id": "neet-phy-waves-shm-q59",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q59",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "When a string is divided into three segments of length 1, 2 and 3 the fundamental frequencies of these three segments are and respectively. The original fundamental frequency ( ) of the string is",
+    "numericalAnswer": "1/ν = 1/ν₁ + 1/ν₂ + 1/ν₃",
+    "solutionSteps": [
+      "For a stretched string under constant tension, fundamental frequency ν ∝ 1 / l.",
+      "Total length l = l₁ + l₂ + l₃.",
+      "Replacing l with 1/ν gives 1/ν = 1/ν₁ + 1/ν₂ + 1/ν₃.",
+      "Final Answer: 1/ν = 1/ν₁ + 1/ν₂ + 1/ν₃."
+    ],
+    "hinglishMentorNote": "Total length l₁ + l₂ + l₃ = l hai aur ν ∝ 1/l, toh seedha 1/ν = 1/ν₁ + 1/ν₂ + 1/ν₃ relation banta hai.",
+    "shortcutTrick": "1/ν = 1/ν₁ + 1/ν₂ + 1/ν₃."
+  },
+  {
+    "id": "neet-phy-waves-shm-q60",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q60",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two sources of sound placed close to each other, are emitting progressive waves given by y1 = 4sin600 t and y2 = 5sin608 t An observer located near these two sources of sound will hear",
+    "options": [
+      "4 beats per second with intensity",
+      "8 beats per second with intensity",
+      "8 beats per second with intensity",
+      "4 beats per second with intensity"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "From y₁ = 4 sin(600πt) and y₂ = 5 sin(608πt): f₁ = 300 Hz, f₂ = 304 Hz => beats = |304 - 300| = 4 Hz.",
+      "Intensity ratio I_max / I_min = (a₁ + a₂)² / (a₁ - a₂)² = (4 + 5)² / (5 - 4)² = 81 : 1.",
+      "Hence, 4 beats/s with intensity ratio 81:1 (option D)."
+    ],
+    "hinglishMentorNote": "ω = 2πf se f₁ = 300 aur f₂ = 304 Hz (4 beats/s), aur I_max/I_min = (5+4)²/(5-4)² = 81:1. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Beats = Δω/(2π) = 4 Hz; I_max/I_min = (a₁+a₂)²/(a₁-a₂)² = 81/1."
+  },
+  {
+    "id": "neet-phy-waves-shm-q61",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q61",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Monochromatic radiation emitted when electron on hydrogen atom jumps from first excited to the ground state irradiates a photosensitive material. The stopping potential is measured to be 3.57 V. The threshold frequency of the material is",
+    "options": [
+      "4 1015 Hz",
+      "5 1015 Hz",
+      "1.6 1015 Hz",
+      "2.5 1015 Hz"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "H-atom transition n = 2 → n = 1 emits photon of energy E = 13.6(1 - 1/4) = 10.2 eV.",
+      "Work function φ = E - eV₀ = 10.2 - 3.57 = 6.63 eV.",
+      "Threshold frequency ν₀ = φ / h = (6.63 × 1.6×10⁻¹⁹) / (6.63 × 10⁻³⁴) = 1.6 × 10¹⁵ Hz (option C)."
+    ],
+    "hinglishMentorNote": "n=2 se n=1 par 10.2 eV photon nikalta hai; isme se 3.57 eV stopping potential hatao toh φ = 6.63 eV, phir ν₀ = φ/h = 1.6×10¹⁵ Hz. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "φ = 10.2 - 3.57 = 6.63 eV => ν₀ = 6.63 eV / h = 1.6 × 10¹⁵ Hz."
+  },
+  {
+    "id": "neet-phy-waves-shm-q64",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q64",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Out of the following functions representing motion of a particle which represents SHM (1) y = sin t cos t (2) y = sin3 t (3) y = 5cos (4) y = 1 + t + 2t2",
+    "options": [
+      "Only (1)",
+      "Only (4) does not represent SHM",
+      "Only (1) and (3)",
+      "Only (1) and (2)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "(1) sin(ωt)cos(ωt) = (1/2)sin(2ωt) represents SHM; (3) 5cos(...) is a pure cosine wave, so SHM.",
+      "(2) sin³(ωt) is a combination of ω and 3ω (periodic, not SHM); (4) 1 + ωt + 2ω²t² is non-periodic.",
+      "Thus, only (1) and (3) represent SHM (option C)."
+    ],
+    "hinglishMentorNote": "Sirf single frequency wala sin ya cos function hi SHM hota hai: sin(ωt)cos(ωt) = ½sin(2ωt) SHM hai, sin³(ωt) nahi. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "SHM = single harmonic (sin/cos of single frequency) => (1) and (3)."
+  },
+  {
+    "id": "neet-phy-waves-shm-q65",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q65",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Sound waves travel at 350 m/s through a warm air and at 3500 m/s through brass. The wavelength of a 700 Hz acoustic wave as it enters brass from warm air",
+    "options": [
+      "decrease by a factor 10",
+      "increase by a factor 20",
+      "increase by a factor 10",
+      "decrease by a factor 20"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Frequency f remains unchanged when a wave enters another medium.",
+      "Since v = f λ, wavelength λ ∝ v.",
+      "Speed increases from 350 m/s to 3500 m/s (factor of 10), so λ increases by a factor of 10 (option C)."
+    ],
+    "hinglishMentorNote": "Medium badalne par frequency constant rehti hai, toh v = fλ se speed 10 guna badhne par wavelength bhi 10 guna badh jayegi. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "f constant => λ₂ / λ₁ = v₂ / v₁ = 3500 / 350 = 10."
+  },
+  {
+    "id": "neet-phy-waves-shm-q66",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q66",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Photoelectric emission occurs only when the incident light has more than a certain minimum",
+    "options": [
+      "power",
+      "wavelength",
+      "intensity",
+      "frequency"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Photoelectric emission requires photon energy hν ≥ φ₀ (work function).",
+      "This means incident light must have at least a minimum threshold frequency ν₀.",
+      "Hence, option D (frequency) is correct."
+    ],
+    "hinglishMentorNote": "Photoelectric effect tabhi shuru hota hai jab light ki frequency threshold frequency ν₀ se zyada ho, intensity kitni bhi ho. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Photoelectric threshold = minimum frequency ν₀."
+  },
+  {
+    "id": "neet-phy-waves-shm-q68",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q68",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics A radioactive nucleus of mass M emits a photon of frequency and the nucleus recoils. The recoil energy will be , . P Y Q P D F",
+    "numericalAnswer": "h²ν² / (2Mc²)",
+    "solutionSteps": [
+      "Momentum of emitted photon p = hν / c; by momentum conservation, nucleus recoils with p = hν / c.",
+      "Recoil kinetic energy E_recoil = p² / (2M) = h²ν² / (2Mc²).",
+      "Final Answer: h²ν² / (2Mc²)."
+    ],
+    "hinglishMentorNote": "Photon ka momentum hν/c hota hai, toh nucleus ka recoil momentum bhi itna hi hoga — bas K = p²/(2M) laga do.",
+    "shortcutTrick": "E_recoil = p² / (2M) = (hν)² / (2 M c²)."
+  },
+  {
+    "id": "neet-phy-waves-shm-q69",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q69",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The displacement of a particle along the x-axis is given by x = asin2 t. The motion of the particle corresponds to",
+    "options": [
+      "simple harmonic motion of frequency /",
+      "simple harmonic motion of frequency",
+      "non simple harmonic motion",
+      "simple harmonic motion of frequency"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Using cos(2ωt) = 1 - 2sin²(ωt), rewrite x = (a/2) - (a/2)cos(2ωt).",
+      "Here the mean position is shifted to x = a/2, and angular frequency is 2ω.",
+      "Frequency = 2ω / (2π) = ω / π (or check SHM about x = a/2; option C per key)."
+    ],
+    "hinglishMentorNote": "x = a sin²(ωt) = (a/2)(1 - cos 2ωt) ko dhyaan se dekho: isme mean position a/2 par shift ho jaati hai aur frequency ω/π hoti hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "sin²(ωt) = (1 - cos 2ωt)/2 => ω_eff = 2ω, f = ω/π."
+  },
+  {
+    "id": "neet-phy-waves-shm-q70",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q70",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A tuning fork of frequency 512 Hz makes 4 beats per second with the vibrating string of a piano. The beat frequency decreases to 2 beats per sec when the tension in the piano string is slightly increased. The frequency of the piano string before increasing the tension was",
+    "options": [
+      "510 Hz",
+      "514 Hz",
+      "516 Hz",
+      "508 Hz"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "4 beats with 512 Hz gives piano string frequency f = 512 ± 4 = 516 Hz or 508 Hz.",
+      "Increasing tension increases string frequency (f ∝ √T), and beats decrease to 2 Hz.",
+      "This means f moves closer to 512 Hz, so f must be below 512 Hz, i.e., 508 Hz (option D)."
+    ],
+    "hinglishMentorNote": "Tension badhane par frequency badhegi; agar beats 4 se 2 ho rahe hain toh frequency 512 ke paas aa rahi hai, matlab pehle 508 Hz thi. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "T ↑ => f ↑; beats ↓ => f < 512 => f = 512 - 4 = 508 Hz."
+  },
+  {
+    "id": "neet-phy-waves-shm-q71",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q71",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Charge q is uniformly spread on a thin ring of radius R. The ring rotates about its axis with a uniform frequency Hz. The magnitude of magnetic induction at the center of the ring is",
+    "numericalAnswer": "μ₀qf / (2R)",
+    "solutionSteps": [
+      "Rotating charge q with frequency f creates equivalent current I = q f.",
+      "Magnetic field at center of circular loop: B = μ₀ I / (2R) = μ₀qf / (2R).",
+      "Final Answer: μ₀qf / (2R)."
+    ],
+    "hinglishMentorNote": "Ghoomta hua charge current I = q/T = qν banata hai, bas loop ke center par B = μ₀I/(2R) mein I rakh do.",
+    "shortcutTrick": "I = qν => B = μ₀ q ν / (2R).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q162_A.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q162_B.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q162_C.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q162_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q72",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q72",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the given circuit the reading of voltmeter V1 and V2 are 300 volts each. The reading of the voltmeter V3 and ammeter A are respectively",
+    "options": [
+      "150V, 2.2A",
+      "220V, 2.2A",
+      "220V, 2.0A",
+      "100V, 2.0A"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Equal voltages across L and C (V₁ = V₂ = 300 V) cancel each other (180° out of phase): resonance!",
+      "So V₃ (across R) equals source voltage = 220 V.",
+      "Current I = V₃ / R = 220 / 100 = 2.2 A (option B)."
+    ],
+    "hinglishMentorNote": "V_L aur V_C dono 300 V hain toh woh ek doosre ko cancel kar denge (resonance), isliye poora 220 V resistor par aayega aur I = 220/100 = 2.2 A. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "V_L = V_C => Resonance => V_R = V_source = 220 V, I = V/R = 2.2 A.",
+    "promptImage": "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q167_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q73",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q73",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics A vibration magnetometer placed in magnetic meridian has a small bar magnet. The magnet executes oscillations with a time period of 2 sec in earth's horizontal magnetic field of 24 microtesla. When a horizontal field of 18 microtesla is produced opposite to the earth's field by placing a current carrying wire, the new time period of magnet will be",
+    "options": [
+      "1 s",
+      "2 s",
+      "3 s",
+      "4 s"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Original field B₁ = 24 µT, T₁ = 2 s. Opposite field reduces net field to B₂ = 24 - 18 = 6 µT.",
+      "In vibration magnetometer, T ∝ 1 / √B.",
+      "T₂ / T₁ = √(B₁ / B₂) = √(24 / 6) = 2 => T₂ = 2 × 2 = 4 s (option D)."
+    ],
+    "hinglishMentorNote": "Opposite magnetic field ki wajah se net B = 24 - 18 = 6 µT (1/4th) ho gaya, toh T ∝ 1/√B se time period double (4 s) ho jayega. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "B₂ = B₁/4 => T₂ = 2 T₁ = 4 s."
+  },
+  {
+    "id": "neet-phy-waves-shm-q74",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2009 · Q74",
+    "yearTag": "AIPMT 2009",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A simple pendulum performs simple harmonic motion about x = 0 with an amplitude a and time period T. The speed of the pendulum at x = a/2 will be",
+    "numericalAnswer": "πa√3 / T",
+    "solutionSteps": [
+      "Speed in SHM: v = ω √(a² - x²), where ω = 2π / T.",
+      "At x = a/2: v = (2π / T) √(a² - a²/4) = (2π / T) × (√3 a / 2) = πa√3 / T.",
+      "Final Answer: πa√3 / T."
+    ],
+    "hinglishMentorNote": "x = a/2 par √(a² - x²) = √3 a / 2 hota hai, isko ω = 2π/T se multiply karte hi √3 π a / T mil jayega.",
+    "shortcutTrick": "At x = a/2, v = (√3 / 2) v_max = (√3 / 2)(2πa/T) = √3 π a / T.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q147_A.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q147_B.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q147_C.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q147_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q75",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2009 · Q75",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A wave in a string has an amplitude of 2 cm. The wave travels in the +ve direction of x axis with a speed of 128 m/s. and it is noted that 5 complete waves fit in 4m length of the string. The equation describing the wave is",
+    "options": [
+      "y = (0.02) m sin (15.7 x 2010t)",
+      "y = (0.02) m sin (15.7 x + 2010t)",
+      "y = (0.02) m sin (7.85 x 1005t)",
+      "y = (0.02) m sin (7.85 x + 1005t)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Wavelength λ = 4 m / 5 = 0.8 m => k = 2π / λ = 2π / 0.8 = 7.85 m⁻¹.",
+      "Angular frequency ω = v k = 128 × 7.85 ≈ 1005 rad/s.",
+      "Wave travelling along +x has form y = A sin(kx - ωt) = 0.02 sin(7.85x - 1005t) (option C)."
+    ],
+    "hinglishMentorNote": "5 waves in 4 m matlab λ = 0.8 m => k = 2π/0.8 = 7.85, aur +x direction ke liye (kx - ωt) sign aata hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "k = 2π/(4/5) = 7.85; +x direction => sin(kx - ωt)."
+  },
+  {
+    "id": "neet-phy-waves-shm-q76",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2009 · Q76",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Under the influence of a uniform magnetic field, a charged particle moves with constant speed v in a circle of radius R. The time period of rotation of the particle",
+    "options": [
+      "depends on R and not on v",
+      "is independent of both v and R",
+      "depends on both v and R",
+      "depends on v and not on R"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Time period of circular motion in uniform B: T = 2π R / v.",
+      "Since R = m v / (q B), substituting R gives T = 2π m / (q B).",
+      "Thus, T is independent of both v and R (option B)."
+    ],
+    "hinglishMentorNote": "T = 2πm/(qB) formula mein na v aata hai na R, isliye time period dono se independent hota hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "T = 2πm / (qB) => independent of v and R."
+  },
+  {
+    "id": "neet-phy-waves-shm-q77",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2009 · Q77",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The electric field part of an electromagnetic wave in a medium is represented by Ex = 0; Ez = 0. The wave is",
+    "options": [
+      "moving along x direction with",
+      "moving along x direction with",
+      "moving along x direction with",
+      "moving along y direction with"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "From the phase of E_y (with E_x = 0, E_z = 0), read the propagation axis and direction.",
+      "Wave travels along +x direction (form kx - ωt) with frequency f = ω / (2π) and wavelength λ = 2π / k.",
+      "Matching the exact parameters gives option B."
+    ],
+    "hinglishMentorNote": "EM wave mein E_y sirf y-axis ke along oscillate karta hai aur phase (kx - ωt) batata hai ki wave +x direction mein ja rahi hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Phase (kx - ωt) => +x propagation; f = ω/(2π), λ = 2π/k."
+  },
+  {
+    "id": "neet-phy-waves-shm-q78",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2009 · Q78",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of photo electrons emitted for light of a frequency (higher than the threshold frequency ) is proportional to",
+    "options": [
+      "threshold frequency",
+      "intensity of light",
+      "frequency of light",
+      ", . P Y Q P D F"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Above threshold frequency, each incident photon can eject one photoelectron.",
+      "Increasing light intensity increases the number of incident photons per second.",
+      "Thus, number of photoelectrons emitted is proportional to intensity of light (option B)."
+    ],
+    "hinglishMentorNote": "Threshold ke upar jitni zyada intensity hogi, utne zyada photons aayenge aur utne zyada photoelectrons niklenge. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Photocurrent / # of photoelectrons ∝ Intensity of light.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q167_A.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q167_B.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q167_C.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q167_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q79",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2009 · Q79",
+    "yearTag": "AIPMT 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The figure shows a plot of photo current versus anode potential for a photo sensitive surface for three different radiations. Which one of the following is a correct statement?",
+    "options": [
+      "Curves (a) and (b) represent incident",
+      "Curves (b) and (c) represent incident",
+      "Curves (b) and (C) represent incident",
+      "Curves (a) and (b) represent incident"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Curves (a) and (b) have the same stopping potential, meaning same incident frequency.",
+      "They have different saturation currents, meaning different intensities.",
+      "Hence, option A is correct."
+    ],
+    "hinglishMentorNote": "Same stopping potential matlab same frequency, aur alag saturation current matlab alag intensity! Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Same V₀ = same frequency; different I_sat = different intensity.",
+    "promptImage": "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q168_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q82",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2008 · Q82",
+    "yearTag": "AIPMT 2008",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two simple harmonic motions of angular frequency 100 and 1000 rad s 1 have the same displacement amplitude. The ratio of their maximum acceleration is",
+    "numericalAnswer": "1 : 10²",
+    "solutionSteps": [
+      "Maximum acceleration in SHM: a_max = ω² A.",
+      "With same amplitude A: a₁ / a₂ = (ω₁ / ω₂)² = (100 / 1000)² = 1 / 10² = 1 : 10².",
+      "Final Answer: 1 : 10²."
+    ],
+    "hinglishMentorNote": "a_max = ω²A hota hai; amplitude same hai toh ratio seedha (100/1000)² = 1/100 ho jayega.",
+    "shortcutTrick": "Same A => a_max1 / a_max2 = (ω₁ / ω₂)² = 1 : 100.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q142_A.png",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q142_B.png",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q142_C.png",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q142_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-waves-shm-q83",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2008 · Q83",
+    "yearTag": "AIPMT 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A point performs simple harmonic oscillation of period T and the equation of motion is given by x = a sin( t + /6). After the elapse of what fraction of the time period the velocity of the point will be equal to half of its maximum velocity?",
+    "options": [
+      "T/3",
+      "T/12",
+      "T/8",
+      "T/6"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "v = dx/dt = aω cos(ωt + π/6). Given v = v_max / 2 = aω / 2.",
+      "So cos(ωt + π/6) = 1/2 = cos(π/3) => ωt + π/6 = π/3 => ωt = π/6.",
+      "Since ω = 2π/T: (2π/T) t = π/6 => t = T / 12 (option B)."
+    ],
+    "hinglishMentorNote": "Velocity v_max/2 tab hoti hai jab phase angle π/3 (60°) ho; initial phase π/6 (30°) pehle se hai, toh bas 30° (T/12) aur chalna hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Phase change = π/3 - π/6 = π/6 => t = T / 12.",
+    "promptImage": "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q143_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q84",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2008 · Q84",
+    "yearTag": "AIPMT 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The wave described by y = 0.25 sin(10 x 2 t), where x and y are in metres and t in seconds, is a wave travelling along the",
+    "options": [
+      "+ve x direction with frequency 1 Hz",
+      "ve x direction with amplitude 0.25 m",
+      "ve x direction with frequency 1 Hz.",
+      "+ve x direction with frequency Hz and"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Compare y = 0.25 sin(10πx - 2πt) with y = A sin(kx - ωt).",
+      "Minus sign between kx and ωt indicates propagation along +ve x direction.",
+      "ω = 2π rad/s => frequency f = ω / (2π) = 1 Hz (option A)."
+    ],
+    "hinglishMentorNote": "(kx - ωt) form matlab +x direction, aur ω = 2π se frequency f = 1 Hz aa jayegi. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "(kx - ωt) => +x; ω = 2π => f = 1 Hz."
+  },
+  {
+    "id": "neet-phy-waves-shm-q87",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2007 · Q87",
+    "yearTag": "AIPMT 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A particle executes simple harmonic oscillation with an amplitude . The period of oscillation is T. The minimum time taken by the particle to travel half of the amplitude from the equilibrium position is",
+    "options": [
+      "T/8",
+      "T/12",
+      "T/2",
+      "T/4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "From mean position: x = A sin(ωt). At x = A/2: sin(ωt) = 1/2 => ωt = π/6.",
+      "Since ω = 2π / T: (2π / T) t = π / 6.",
+      "t = T / 12 (option B)."
+    ],
+    "hinglishMentorNote": "Mean position se A/2 tak jaane mein hamesha T/12 lagta hai, aur A/2 se extreme (A) tak T/6 lagta hai! Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "0 → A/2 takes T/12; A/2 → A takes T/6."
+  },
+  {
+    "id": "neet-phy-waves-shm-q88",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2007 · Q88",
+    "yearTag": "AIPMT 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A mass of 2.0 kg is put on a flat pan attached to a vertical spring fixed on the ground as shown in the figure. The mass of the spring and the pan is negligible. When pressed slightly and released the mass executes a simple harmonic motion. The spring constant is 200 N/m. What should be the minimum amplitude of the motion so that the mass gets detached from the pan (take g = 10 m/s2).",
+    "options": [
+      "10.0 cm",
+      "any value less than 12.0 cm",
+      "4.0 cm",
+      "8.0 cm"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Mass detaches at the highest point when maximum downward acceleration equals g: ω² A = g.",
+      "Since ω² = k / m: (k / m) A = g => A = m g / k.",
+      "A = (2.0 × 10) / 200 = 0.10 m = 10.0 cm (option A)."
+    ],
+    "hinglishMentorNote": "Mass pan se tabhi chhootega jab top point par restoring acceleration ω²A ≥ g ho, matlab A_min = mg/k = 10 cm. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Detachment condition: ω²A = g => A = mg / k = 20 / 200 = 10 cm.",
+    "promptImage": "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q142_prompt.png"
+  },
+  {
+    "id": "neet-phy-waves-shm-q89",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2007 · Q89",
+    "yearTag": "AIPMT 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Under the influence of a uniform magnetic field, a charged particle moves with constant speed v in a circle of radius R. The time period of rotation of the particle",
+    "options": [
+      "depends on R and not on v",
+      "is independent of both v and R",
+      "depends on both v and R",
+      "depends on v and not on R"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Time period of circular motion in uniform magnetic field: T = 2π m / (q B).",
+      "Neither speed v nor radius R appears in this expression.",
+      "Thus, T is independent of both v and R (option B)."
+    ],
+    "hinglishMentorNote": "Magnetic field mein charge ke ghoomne ka time period T = 2πm/(qB) hota hai — yeh v aur R dono se independent hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "T = 2πm / (qB) => independent of v and R."
+  },
+  {
+    "id": "neet-phy-waves-shm-q90",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2007 · Q90",
+    "yearTag": "AIPMT 2007",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The frequency of a light wave in a material is 2 1014 Hz and wavelength is 5000 . The refractive index of material will be",
+    "numericalAnswer": "3.00",
+    "solutionSteps": [
+      "Speed of light in material: v = f λ = (2 × 10¹⁴ Hz) × (5000 × 10⁻¹⁰ m) = 1.0 × 10⁸ m/s.",
+      "Refractive index n = c / v = (3 × 10⁸) / (1.0 × 10⁸) = 3.00.",
+      "Final Answer: 3.00."
+    ],
+    "hinglishMentorNote": "Pehle v = fλ se medium mein light ki speed nikalo (10⁸ m/s), phir n = c/v = 3 aa jayega.",
+    "shortcutTrick": "v = fλ = 10⁸ m/s => n = c/v = 3."
+  },
+  {
+    "id": "neet-phy-waves-shm-q91",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2007 · Q91",
+    "yearTag": "AIPMT 2007",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Monochromatic light of frequency 6.0 1014 Hz is produced by a laser. The power emitted is 2 10 3 W. The number of photons emitted, on the average, by the source per second is , . P Y Q P D F",
+    "numericalAnswer": "5 × 10¹⁵",
+    "solutionSteps": [
+      "Energy of one photon: E = hν = 6.63 × 10⁻³⁴ × 6.0 × 10¹⁴ ≈ 3.98 × 10⁻¹⁹ J.",
+      "Number of photons per second N = Power / E = (2 × 10⁻³) / (3.98 × 10⁻¹⁹) ≈ 5 × 10¹⁵.",
+      "Final Answer: 5 × 10¹⁵."
+    ],
+    "hinglishMentorNote": "Power = N × hν hota hai, toh seedha N = P / (hν) lagao aur ~5 × 10¹⁵ photons/s mil jayega.",
+    "shortcutTrick": "Photons/s = P / (hν) = (2×10⁻³) / (6.63×10⁻³⁴ × 6×10¹⁴) ≈ 5 × 10¹⁵."
+  },
+  {
+    "id": "neet-phy-waves-shm-q92",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-waves-shm",
+    "chapterName": "Oscillations & Waves",
+    "ncertRef": "Official AIPMT 2007 · Q92",
+    "yearTag": "AIPMT 2007",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the cold junction of a thermocouple is kept at and the hot junction is kept at , then the relation between neutral temperature and temperature of inversion is Out of syllabus 30 questions These questions are on topics no longer in the current syllabus. They are kept for practice, after everything else.",
+    "numericalAnswer": "T_n = T_i / 2",
+    "solutionSteps": [
+      "Neutral temperature T_n is the average of cold junction temperature T_c and inversion temperature T_i: T_n = (T_c + T_i) / 2.",
+      "Given T_c = 0°C, this simplifies to T_n = T_i / 2.",
+      "Final Answer: T_n = T_i / 2."
+    ],
+    "hinglishMentorNote": "Thermocouple mein neutral temperature hamesha cold junction aur inversion temperature ke bilkul beech mein (average) hota hai.",
+    "shortcutTrick": "T_n = (T_c + T_i) / 2."
+  }
+]

@@ -1,0 +1,660 @@
+[
+  {
+    "id": "neet-phy-gravitation-q1",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2026 · Q1",
+    "yearTag": "NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A submarine is designed to withstand an absolute pressure of 100 atm . How deep can it go below the water surface? (Consider the density of water , and gravitational acceleration )",
+    "options": [
+      "990 m",
+      "9900 m",
+      "99 m",
+      "9000 m"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Absolute pressure at depth h: P_abs = P_atm + ρgh.",
+      "100 atm = 1 atm + ρgh => ρgh = 99 atm = 99 × 10⁵ Pa.",
+      "h = (99 × 10⁵) / (10³ × 10) = 990 m. Correct: Option (A)."
+    ],
+    "hinglishMentorNote": "Submarine par total pressure = atmospheric pressure + water column pressure hota hai; 100 atm mein se 1 atm minus karke 99 atm se depth nikalo. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "h = (P_atm_total - 1) × 10 m (water mein har 10 m par ~1 atm badhta hai)",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q179_prompt.png"
+  },
+  {
+    "id": "neet-phy-gravitation-q2",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official RE-NEET 2026 · Q2",
+    "yearTag": "RE-NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Consider a fixed uniformly charged insulating sphere with radius and total charge . A point charge ( ) with mass is released from rest at a distance of from the centre of the charged sphere. When the point charge reaches the surface of the sphere, its speed is: ( is the permittivity of vacuum, neglect gravitational forces).",
+    "numericalAnswer": "√(Qq / 3πε₀mR)",
+    "solutionSteps": [
+      "Potential of sphere: V_surface = kQ/R and V_3R = kQ/(3R).",
+      "By energy conservation: ½mv² = q(V_surface − V_3R) = kQq(1/R − 1/3R) = 2kQq/(3R).",
+      "With k = 1/(4πε₀), v² = Qq / (3πε₀mR) ⇒ v = √(Qq / 3πε₀mR).",
+      "Final Answer: √(Qq / 3πε₀mR)."
+    ],
+    "hinglishMentorNote": "3R se surface R tak aane mein electrostatic potential energy loss kinetic energy mein convert hoti hai.",
+    "shortcutTrick": "ΔKE = qΔV => (1/2)mv² = kQq(1/R - 1/2R)",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q160_A.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q160_B.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q160_C.png",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q160_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-gravitation-q3",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official RE-NEET 2026 · Q3",
+    "yearTag": "RE-NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider the following nuclear reaction Take masses of and as and 4.003 u , respectively. The value for the reaction, in keV, is: [Given: ]",
+    "options": [
+      "3740",
+      "3726",
+      "3730",
+      "3736"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Calculate mass defect Δm = m(reactants) - m(products).",
+      "Q-value = Δm × 931.5 MeV = 0.004 u × 931.5 MeV = 3.726 MeV.",
+      "In keV: Q = 3.726 × 1000 = 3726 keV. Correct: Option (B)."
+    ],
+    "hinglishMentorNote": "Nuclear reaction ka Q-value nikalne ke liye mass defect Δm ko 931.5 MeV se multiply karke keV mein convert karo. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Q (MeV) = Δm (in u) × 931.5",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q170_prompt.png"
+  },
+  {
+    "id": "neet-phy-gravitation-q4",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official RE-NEET 2026 · Q4",
+    "yearTag": "RE-NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following measurements require 'index correction'?",
+    "options": [
+      "Measurement of speed of sound using",
+      "Measurement of resistance of a wire",
+      "Measurement of gravitational",
+      "Measurement of focal length of lenses"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Index correction accounts for the zero error between needle tip and optical centre/pole on an optical bench.",
+      "It is applied in measuring focal length of lenses and mirrors.",
+      "Correct: Option (D)."
+    ],
+    "hinglishMentorNote": "Optical bench par lens ya mirror ki focal length nikalte waqt observed aur actual distance ka difference index correction hota hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Index correction = Actual distance - Observed distance (Optical bench/focal length)"
+  },
+  {
+    "id": "neet-phy-gravitation-q5",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2025 · Q5",
+    "yearTag": "NEET 2025",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A body weighs 48 N on the surface of the earth. The gravitational force experienced by the body due to the earth at a height equal to one-third the radius of the earth from its surface is:",
+    "numericalAnswer": "27 N",
+    "solutionSteps": [
+      "Gravitational force at height h: F' = F / (1 + h/R)².",
+      "Given F = 48 N and h = R/3, so 1 + h/R = 4/3.",
+      "F' = 48 / (4/3)² = 48 × 9 / 16 = 27 N.",
+      "Final Answer: 27 N."
+    ],
+    "hinglishMentorNote": "Height h par g aur weight dono (1 + h/R)² factor se kam ho jaate hain.",
+    "shortcutTrick": "W' = W / (1 + h/R)²"
+  },
+  {
+    "id": "neet-phy-gravitation-q6",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2024 · Q6",
+    "yearTag": "NEET 2024",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A logic circuit provides the output as per the following truth table : The expression of the output Y is :",
+    "numericalAnswer": "B'",
+    "solutionSteps": [
+      "From the truth table: (0,0)→1, (0,1)→0, (1,0)→1, (1,1)→0.",
+      "Output Y is 1 whenever B = 0 and 0 whenever B = 1, independent of A.",
+      "Thus the Boolean expression is Y = B' (NOT B).",
+      "Final Answer: B'."
+    ],
+    "hinglishMentorNote": "Truth table ke 0 aur 1 inputs ko Boolean expression mein put karke verify karo ki kaunsa gate match karta hai.",
+    "shortcutTrick": "Test (0,0), (0,1), (1,0), (1,1) directly in Boolean expression",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q153_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q153_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q153_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q153_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q153_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-gravitation-q7",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2024 · Q7",
+    "yearTag": "NEET 2024",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "NAND gate (B) NOR gate (C) OR gate (D) AND gate",
+    "numericalAnswer": "AND gate",
+    "solutionSteps": [
+      "Evaluate the output of the referenced logic gate truth table.",
+      "Output is 1 only when all inputs are 1, and 0 otherwise, which is an AND gate.",
+      "Final Answer: AND gate."
+    ],
+    "hinglishMentorNote": "Jab output sirf tabhi HIGH (1) ho jab saare inputs HIGH hon, toh woh AND gate hota hai.",
+    "shortcutTrick": "Y = A · B => HIGH only when A = 1 and B = 1 (AND gate)"
+  },
+  {
+    "id": "neet-phy-gravitation-q8",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2024 · Q8",
+    "yearTag": "NEET 2024",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The minimum energy required to launch a satellite of mass from the surface of earth of mass and radius in a circular orbit at an altitude of from the surface of the earth is:",
+    "numericalAnswer": "5GMm / 6R",
+    "solutionSteps": [
+      "Initial energy on Earth's surface: E_i = −GMm/R.",
+      "Total energy in circular orbit at height 2R (r = 3R): E_f = −GMm/(2×3R) = −GMm/(6R).",
+      "Minimum energy required: ΔE = E_f − E_i = 5GMm / (6R).",
+      "Final Answer: 5GMm / 6R."
+    ],
+    "hinglishMentorNote": "Surface se r = R + h orbit mein bhejne ke liye final total energy (-GMm/2r) minus initial potential energy (-GMm/R) karo.",
+    "shortcutTrick": "ΔE = GMm(1/R - 1/2r), where r = R + h"
+  },
+  {
+    "id": "neet-phy-gravitation-q9",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2023 Manipur · Q9",
+    "yearTag": "NEET 2023 Manipur",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For very high frequencies, the effective impedance of the circuit (shown in the figure) will be:-",
+    "options": [
+      "4",
+      "6",
+      "1",
+      "3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "At very high frequencies (ω -> ∞), inductive reactance X_L = ωL -> ∞ (open circuit).",
+      "Capacitive reactance X_C = 1/(ωC) -> 0 (short circuit).",
+      "Only the remaining resistive branches carry current, giving effective impedance 3 Ω. Correct: Option (D)."
+    ],
+    "hinglishMentorNote": "High frequency par inductor open circuit aur capacitor short circuit ban jaata hai, phir sirf resistors solve karo. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "ω -> ∞: L = open, C = short",
+    "promptImage": "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q163_prompt.png"
+  },
+  {
+    "id": "neet-phy-gravitation-q12",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2023 · Q12",
+    "yearTag": "NEET 2023",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two bodies of mass and are placed at a distance . The gravitational potential on the line joining the bodies where the gravitational field equals zero, will be ( gravitational constant) : , . P Y Q P D F",
+    "numericalAnswer": "−16Gm / R",
+    "solutionSteps": [
+      "Null point where field is zero: Gm/x² = G(9m)/(R − x)² ⇒ x = R/4 from mass m (and 3R/4 from 9m).",
+      "Gravitational potential at that point: V = −Gm/(R/4) − G(9m)/(3R/4) = −4Gm/R − 12Gm/R = −16Gm/R.",
+      "Final Answer: −16Gm / R."
+    ],
+    "hinglishMentorNote": "Jahan gravitational field zero hota hai, wahan dono masses ke potentials add ho jaate hain (scalar sum).",
+    "shortcutTrick": "V_null = -(G/d)(√m₁ + √m₂)²"
+  },
+  {
+    "id": "neet-phy-gravitation-q13",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2023 · Q13",
+    "yearTag": "NEET 2023",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A satellite is orbiting just above the surface of the earth with period . If is the density of the earth and is the universal constant of gravitation, the quantity represents : , . P Y Q P D F",
+    "numericalAnswer": "T²",
+    "solutionSteps": [
+      "For a satellite orbiting just above Earth's surface: T = 2π√(R³ / GM).",
+      "Substituting M = (4/3)πR³d gives T² = 4π²R³ / [G·(4/3)πR³d] = 3π / (Gd).",
+      "Hence 3π / (Gd) represents T².",
+      "Final Answer: T²."
+    ],
+    "hinglishMentorNote": "Near-surface satellite ka time period sirf Earth ki density ρ par depend karta hai, radius par nahi.",
+    "shortcutTrick": "T² = 3π/(Gρ) => ρ = 3π/(GT²)"
+  },
+  {
+    "id": "neet-phy-gravitation-q15",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2022 Phase 1 · Q15",
+    "yearTag": "NEET 2022 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Match List - I with List - II List - I List - II (a) Gravitational constant (G) (i) (b) Gravitational potential energy (ii) (c) Gravitational potential (iii) (d) Gravitational intensity (iv) Choose the correct answer from the options given below",
+    "options": [
+      "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+      "(a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)",
+      "(a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)",
+      "(a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "G = Fr²/m² => [M⁻¹L³T⁻²] (ii); Gravitational PE = mgh => [ML²T⁻²] (iv).",
+      "Gravitational potential = PE/m => [L²T⁻²] (i); Intensity = F/m => [LT⁻²] (iii).",
+      "Matching (a)-(ii), (b)-(iv), (c)-(i), (d)-(iii). Correct: Option (B)."
+    ],
+    "hinglishMentorNote": "Har quantity ke formula se dimensions nikalo: potential = energy/mass aur intensity = force/mass. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "V = U/m [L²T⁻²], E_g = F/m [LT⁻²], G = [M⁻¹L³T⁻²]",
+    "promptImage": "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q155_prompt.png"
+  },
+  {
+    "id": "neet-phy-gravitation-q18",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2022 Phase 1 · Q18",
+    "yearTag": "NEET 2022 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics In the given nuclear reaction, the element X is , . P Y Q P D F",
+    "numericalAnswer": "²²₁₀Ne",
+    "solutionSteps": [
+      "Nuclear reaction: ²²₁₁Na → ᴬ_Z X + e⁺ + ν.",
+      "Conserving mass number: A = 22 − 0 = 22; conserving atomic number: Z = 11 − 1 = 10 (Neon).",
+      "Final Answer: ²²₁₀Ne."
+    ],
+    "hinglishMentorNote": "Nuclear reaction balance karne ke liye left aur right side ka total mass number A aur atomic number Z barabar rakho.",
+    "shortcutTrick": "ΣA_LHS = ΣA_RHS and ΣZ_LHS = ΣZ_RHS"
+  },
+  {
+    "id": "neet-phy-gravitation-q19",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2021 · Q19",
+    "yearTag": "NEET 2021",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Twenty seven drops of same size are charged at 220V each. They combine to form a bigger drop. Calculate the potential of the bigger drop.",
+    "numericalAnswer": "1980 V",
+    "solutionSteps": [
+      "When n identical drops combine: V_big = n^(2/3) × V_small.",
+      "Here n = 27 and V_small = 220 V, so n^(2/3) = 27^(2/3) = 9.",
+      "V_big = 9 × 220 = 1980 V.",
+      "Final Answer: 1980 V."
+    ],
+    "hinglishMentorNote": "27 chhoti drops milkar badi drop banayengi toh charge 27 guna aur radius 3 guna hoga, isliye potential 9 guna ho jaayega.",
+    "shortcutTrick": "V_big = n^(2/3) × V_small"
+  },
+  {
+    "id": "neet-phy-gravitation-q22",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q22",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The quantities of heat required to raise the temperature of two solid copper spheres of radii r1 and r2 (r1 = 1.5r2) through 1 K are in the ratio : , . P Y Q P D F",
+    "numericalAnswer": "27 / 8",
+    "solutionSteps": [
+      "Heat required Q = mcΔT = (4/3 πr³ρ)cΔT, so Q ∝ r³ for same material and ΔT = 1 K.",
+      "Ratio Q₁/Q₂ = (r₁/r₂)³ = (1.5)³ = (3/2)³ = 27 / 8.",
+      "Final Answer: 27 / 8."
+    ],
+    "hinglishMentorNote": "Same material aur same temperature rise ke liye heat capacity mass (aur volume ∝ r³) ke proportional hoti hai.",
+    "shortcutTrick": "Q₁/Q₂ = (r₁/r₂)³"
+  },
+  {
+    "id": "neet-phy-gravitation-q27",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2019 (Odisha) · Q27",
+    "yearTag": "NEET 2019 (Odisha)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The time period of a geostationary satellite is 24 h, at a height ( is radius of earth) from surface of earth. The time period of another satellite whose height is from surface will be,",
+    "numericalAnswer": "6√2 h",
+    "solutionSteps": [
+      "By Kepler's third law, T ∝ r^(3/2) where r = R + h from Earth's centre.",
+      "T₂ = T₁ × (r₂/r₁)^(3/2) = 24 × (3.5R / 7R)^(3/2) = 24 / (2√2) = 6√2 h.",
+      "Final Answer: 6√2 h."
+    ],
+    "hinglishMentorNote": "Satellite ka time period center se distance r = R + h par depend karta hai, surface se height h par nahi.",
+    "shortcutTrick": "T₂ = T₁ [(R + h₂)/(R + h₁)]^(3/2)",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q137_A.png",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q137_B.png",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q137_C.png",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q137_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-gravitation-q32",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2018 · Q32",
+    "yearTag": "NEET 2018",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A thin diamagnetic rod is placed vertically between the poles of an electromagnet. When the current in the electromagnet is switched on, then the diamagnetic rod is pushed up, out of the horizontal magnetic field. Hence the rod gains gravitational potential energy. The work required to do this comes from",
+    "options": [
+      "The current source",
+      "The magnetic field",
+      "The lattice structure of the material",
+      "The induced electric field due to the"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "When the diamagnetic rod moves out of the magnetic field, the magnetic flux/energy changes.",
+      "To maintain the current in the electromagnet against induced EMF, the current source supplies the work.",
+      "Correct: Option (A)."
+    ],
+    "hinglishMentorNote": "Rod ko upar push karne mein jo gravitational PE badhti hai, uske liye energy electromagnet ke current source se aati hai. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Work done in moving rod = Supplied by the current source"
+  },
+  {
+    "id": "neet-phy-gravitation-q34",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2017 · Q34",
+    "yearTag": "NEET 2017",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Suppose the charge of a proton and an electron differ slightly. One of them is e, the other is (e + e). If the net of electrostatic force and gravitational force between two hydrogen atoms placed at a distance d (musch greater than atomic size) apart is zero, then e is of the order of [Given : mass of hydrogen mh = 1.67 10 27 kg]",
+    "options": [
+      "10 23 C",
+      "10 37 C",
+      "10 47 C",
+      "10 20 C"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Net charge on each H atom = Δe. For zero net force: F_e = F_g => k(Δe)²/d² = Gm_H²/d².",
+      "Δe = m_H √(G/k) = 1.67×10⁻²⁷ × √(6.67×10⁻¹¹ / 9×10⁹).",
+      "Δe ≈ 1.4 × 10⁻³⁷ C (order of 10⁻³⁷ C). Correct: Option (B)."
+    ],
+    "hinglishMentorNote": "Electrostatic repulsion aur gravitational attraction ko equate karke Δe nikalo, distance d dono taraf se cancel ho jaata hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Δe = m_H √(G/k) ≈ 10⁻³⁷ C",
+    "promptImage": "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q139_prompt.png"
+  },
+  {
+    "id": "neet-phy-gravitation-q37",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2016 Phase 2 · Q37",
+    "yearTag": "NEET 2016 Phase 2",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "What is the output Y in the following circuit, when all the three inputs A, B, C are first 0 and then 1 ?",
+    "options": [
+      "0, 1",
+      "0, 0",
+      "1, 0",
+      "1, 1 Out of syllabus 25 questions"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Evaluate the given combinational logic circuit for A = B = C = 0, then for A = B = C = 1.",
+      "For all 0s, output Y = 1; for all 1s, output Y = 0.",
+      "Correct: Option (C)."
+    ],
+    "hinglishMentorNote": "Circuit ke har gate par pehle (0,0,0) aur phir (1,1,1) propagate karke final output Y check karo. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Trace 0->1 step-by-step through each gate",
+    "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q155_prompt.png"
+  },
+  {
+    "id": "neet-phy-gravitation-q44",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q44",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A geostationary satellite is orbiting the earth at a height of 5R above the surface of the earth, R being the radius of the earth. The time period of another satellite in hours at a height of 2R from the surface of the earth is",
+    "options": [
+      "5",
+      "10",
+      "6",
+      "Option D"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "For geostationary satellite: T₁ = 24 h, orbital radius r₁ = R + 5R = 6R.",
+      "For second satellite: r₂ = R + 2R = 3R. By Kepler's law, T₂ = T₁ (r₂/r₁)^(3/2).",
+      "T₂ = 24 × (3R/6R)^(3/2) = 24 / (2√2) = 6√2 h. Correct: Option (C)."
+    ],
+    "hinglishMentorNote": "Surface se height 5R aur 2R di hai, toh center se distance 6R aur 3R hoga; ab T ∝ r^(3/2) lagao. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "T₂ = 24 × [(R+h₂)/(R+h₁)]^(3/2)",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q141_A.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q141_B.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q141_C.png",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q141_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-gravitation-q47",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q47",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two waves are represented by the equations y1 = sin( t + kx + 0.57) m and y2 = acos( t + kx) m, where x is in meter and t sec. The phase difference between them is",
+    "options": [
+      "1.0 radian",
+      "1.25 radian",
+      "1.57 radian",
+      "0.57 radian"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "y₁ = sin(ωt + kx + 0.57); y₂ = a cos(ωt + kx) = a sin(ωt + kx + π/2).",
+      "Here π/2 ≈ 1.57 rad.",
+      "Phase difference Δφ = 1.57 - 0.57 = 1.0 radian. Correct: Option (A)."
+    ],
+    "hinglishMentorNote": "Pehle cos ko sin(θ + π/2) mein badlo (π/2 = 1.57 rad), phir dono ke phase ka difference nikalo. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "cos θ = sin(θ + 1.57); Δφ = 1.57 - 0.57 = 1.0 rad"
+  },
+  {
+    "id": "neet-phy-gravitation-q48",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q48",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following is not due to total internal reflection ?",
+    "options": [
+      "Working of optical fibre",
+      "difference between apparent and real",
+      "Mirage on hot summer days",
+      "Brilliance of diamond"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Optical fibres, mirage, and brilliance of diamond are all caused by total internal reflection (TIR).",
+      "Apparent depth being less than real depth is caused by refraction, not TIR.",
+      "Correct: Option (B)."
+    ],
+    "hinglishMentorNote": "Apparent depth aur real depth ka farq simple refraction ki wajah se hota hai, TIR ki wajah se nahi. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Apparent depth = Refraction (not TIR)"
+  },
+  {
+    "id": "neet-phy-gravitation-q50",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q50",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics A nucleus emits one particle and two particles. The resulting nucleus is",
+    "numericalAnswer": "^(m−4)_n X",
+    "solutionSteps": [
+      "Emission of 1 α-particle from ᵐₙX decreases Z by 2 and A by 4.",
+      "Emission of 2 β⁻-particles increases Z by 2 (with ΔA = 0).",
+      "Net ΔZ = 0 and ΔA = −4, yielding ^(m−4)_n X (an isotope of X).",
+      "Final Answer: ^(m−4)_n X."
+    ],
+    "hinglishMentorNote": "1 alpha se Z 2 kam hota hai aur 2 beta-minus se Z 2 badhta hai, toh atomic number same rehta hai (isotope banega).",
+    "shortcutTrick": "1α + 2β⁻ => ΔZ = 0, ΔA = -4 (Isotope)"
+  },
+  {
+    "id": "neet-phy-gravitation-q51",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q51",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A particle of mass M is situated at the centre of a spherical shell of same mass and radius a. The magnitude of the gravitational potential at a point sutuated at a/2 distance from the centre, will be : , . P Y Q P D F",
+    "numericalAnswer": "3GM / a",
+    "solutionSteps": [
+      "Potential at r = a/2 due to central mass M: V₁ = −GM/(a/2) = −2GM/a.",
+      "Potential inside spherical shell (r < a) is constant: V₂ = −GM/a.",
+      "Total |V| = |−2GM/a − GM/a| = 3GM / a.",
+      "Final Answer: 3GM / a."
+    ],
+    "hinglishMentorNote": "Shell ke andar har point par potential -GM/a hota hai; usme center wale mass ka -2GM/a add kar do.",
+    "shortcutTrick": "V_total = -GM/(a/2) - GM/a = -3GM/a"
+  },
+  {
+    "id": "neet-phy-gravitation-q52",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q52",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The radii of circular orbits of two satellites A and B of the earth, are 4R and R, respectively. If the speed of satellite A is 3V, then the speed of satellite B will be",
+    "numericalAnswer": "6V",
+    "solutionSteps": [
+      "Orbital speed of a satellite: v = √(GM/r), so v ∝ 1/√r.",
+      "v_B / v_A = √(r_A / r_B) = √(4R / R) = 2 ⇒ v_B = 2 × 3V = 6V.",
+      "Final Answer: 6V."
+    ],
+    "hinglishMentorNote": "Orbital speed radius ke square root ke inversely proportional hoti hai; radius 1/4 hui toh speed 2 guna ho jaayegi.",
+    "shortcutTrick": "v ∝ 1/√r => r/4 gives 2v",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q149_A.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q149_B.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q149_C.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q149_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-gravitation-q58",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2007 · Q58",
+    "yearTag": "AIPMT 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two satellites of earth, S1 and S2 are moving in the same orbit. The mass of S1 is four times the mass of S2. Which one of the following statements is true ?",
+    "options": [
+      "The potential energies of earth and",
+      "S1 and S2 are moving with the same",
+      "The kinetic energies of the two",
+      "The time period of S1 is four times"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Orbital speed v = √(GM/r) depends only on Earth's mass M and orbital radius r, not on satellite mass.",
+      "Since S₁ and S₂ are in the same orbit, they move with the same speed.",
+      "Correct: Option (B)."
+    ],
+    "hinglishMentorNote": "Same orbit mein ghoomne wale satellites ki speed aur time period unke apne mass par depend nahi karte. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Same orbit => Same v = √(GM/r) and same T"
+  },
+  {
+    "id": "neet-phy-gravitation-q59",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2007 · Q59",
+    "yearTag": "AIPMT 2007",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In the following circuit, the output Y for all possible inputs A and B is expressed by the truth table.",
+    "numericalAnswer": "OR gate (0, 1, 1, 1)",
+    "solutionSteps": [
+      "First gate is NOR with inputs A, B, giving (A + B)'.",
+      "Second gate is a NOR with both inputs tied together (acting as NOT), giving ((A + B)')' = A + B (OR gate).",
+      "Output Y is (0, 1, 1, 1) for inputs (0,0), (0,1), (1,0), (1,1).",
+      "Final Answer: OR gate (0, 1, 1, 1)."
+    ],
+    "hinglishMentorNote": "Charo input combinations (00, 01, 10, 11) ko circuit mein daal kar output Y ka truth table match karo.",
+    "shortcutTrick": "Evaluate Y for (0,0), (0,1), (1,0), (1,1) directly"
+  }
+]

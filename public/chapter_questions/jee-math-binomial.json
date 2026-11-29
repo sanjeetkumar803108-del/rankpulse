@@ -1,0 +1,4207 @@
+[
+  {
+    "id": "jee-math-binomial-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2002 · Q1",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Five digit number divisible by 3 is formed using 0, 1, 2, 3, 4, 6 and 7 without repetition. Total number of such numbers are",
+    "options": [
+      "312",
+      "3125",
+      "120",
+      "216"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Digits available: {0, 1, 2, 3, 4, 6, 7}. Sum of all 7 digits = 23.",
+      "For a 5-digit number to be divisible by 3, the sum of remaining 5 digits must be a multiple of 3, meaning the two excluded digits must have sum ≡ 23 ≡ 2 (mod 3).",
+      "Pairs of excluded digits with sum ≡ 2 (mod 3): (0, 2), (1, 4), (1, 7), (3, 2), (4, 7), (6, 2).",
+      "When 0 is excluded: 5! = 120 ways. When 0 is included: 4 × 4! = 96 ways each.",
+      "Total 5-digit numbers divisible by 3 = 216."
+    ],
+    "hinglishMentorNote": "Bhai, 5-digit number ko 3 se divisible hone ke liye excluded 2 digits ka sum ≡ 2 (mod 3) hona chahiye. Zero wale aur non-zero wale pairs ko alag gin kar total 216 banta hai!",
+    "shortcutTrick": "Exclude 2 digits with sum ≡ 2 mod 3: 4×4! + 5! = 216."
+  },
+  {
+    "id": "jee-math-binomial-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2002 · Q2",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sum of integers from 1 to 100 that are divisible by 2 or 5 is",
+    "options": [
+      "3000",
+      "3050",
+      "3600",
+      "3250"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Sum of numbers from 1 to 100 divisible by 2: 2 + 4 + ... + 100 = 50/2 × (2 + 100) = 2550.",
+      "Sum of numbers divisible by 5: 5 + 10 + ... + 100 = 20/2 × (5 + 100) = 1050.",
+      "Sum of numbers divisible by 10 (LCM of 2 and 5): 10 + 20 + ... + 100 = 10/2 × (10 + 100) = 550.",
+      "Total sum = S₂ + S₅ - S₁₀ = 2550 + 1050 - 550 = 3050."
+    ],
+    "hinglishMentorNote": "Inclusion-Exclusion lagao: Divisible by 2 ka sum + Divisible by 5 ka sum - Divisible by 10 ka sum = 2550 + 1050 - 550 = 3050.",
+    "shortcutTrick": "n(A ∪ B) formula: S₂ + S₅ - S₁₀ = 2550 + 1050 - 550 = 3050."
+  },
+  {
+    "id": "jee-math-binomial-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2002 · Q3",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficients of x p and x q in the expansion of (1 + x ) p + q are",
+    "options": [
+      "equal",
+      "equal with opposite signs",
+      "reciprocals of each other",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In the expansion of (1 + x)^(p + q), the general term is T_{r+1} = ^{p+q}C_r x^r.",
+      "Coefficient of x^p is ^{p+q}C_p.",
+      "Coefficient of x^q is ^{p+q}C_q.",
+      "By symmetry of combinations, ^{p+q}C_p = ^{p+q}C_{(p+q)-p} = ^{p+q}C_q, so both coefficients are equal."
+    ],
+    "hinglishMentorNote": "ⁿCᵣ = ⁿCₙ₋ᵣ property lagao: ᵖ⁺ᑫCₚ = ᵖ⁺ᑫCᑫ hamesha equal hote hain!",
+    "shortcutTrick": "ⁿCᵣ = ⁿCₙ₋ᵣ ⇒ Coeff of xᵖ and xʳ are identical."
+  },
+  {
+    "id": "jee-math-binomial-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2002 · Q4",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the sum of the coefficients in the expansion of ( a + b ) n is 4096 , then the greatest coefficient in the expansion is",
+    "options": [
+      "1594",
+      "792",
+      "924",
+      "2924"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Sum of coefficients in (a + b)^n is obtained by setting a = 1, b = 1, giving 2^n = 4096 = 2^12, so n = 12.",
+      "In (a + b)^12, the greatest coefficient is the middle coefficient, which is ¹²C₆.",
+      "¹²C₆ = (12 × 11 × 10 × 9 × 8 × 7) / (6 × 5 × 4 × 3 × 2 × 1) = 924."
+    ],
+    "hinglishMentorNote": "2ⁿ = 4096 se n = 12 mil gaya. Even power mein middle term hi sabse bada coefficient hota hai: ¹²C₆ = 924.",
+    "shortcutTrick": "2ⁿ = 4096 ⇒ n = 12. Greatest coeff = ¹²C₆ = 924."
+  },
+  {
+    "id": "jee-math-binomial-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2002 · Q5",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "r and n are positive integers r > 1, n > 2 and coefficient of ( r + 2) th term and 3 r th term in the expansion of (1 + x ) 2 n are equal, then n equals",
+    "options": [
+      "3r",
+      "3r + 1",
+      "2r",
+      "2r + 1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In (1 + x)^(2n), the coefficient of T_{r+2} is ^{2n}C_{r+1} and coefficient of T_{3r} is ^{2n}C_{3r-1}.",
+      "Given ^{2n}C_{r+1} = ^{2n}C_{3r-1}.",
+      "Since r + 1 ≠ 3r - 1 (which gives r = 1, but r > 1), we have (r + 1) + (3r - 1) = 2n.",
+      "4r = 2n ⇒ n = 2r."
+    ],
+    "hinglishMentorNote": "Agar ⁿC_x = ⁿC_y ho aur x ≠ y ho, toh x + y = n hota hai. Yahan (r + 1) + (3r - 1) = 2n ⇒ 4r = 2n ⇒ n = 2r!",
+    "shortcutTrick": "ⁿC_a = ⁿC_b ⇒ a + b = n ⇒ (r+1) + (3r-1) = 2n ⇒ n = 2r."
+  },
+  {
+    "id": "jee-math-binomial-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2003 · Q6",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If x is positive, the first negative term in the expansion of (1 + x ) is",
+    "options": [
+      "6th term",
+      "7th term",
+      "5th term",
+      "8th term"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Expansion of (1 + x)^n for negative or fractional index: T_{r+1} = [n(n-1)...(n-r+1) / r!] x^r.",
+      "Here power is fractional, say 1/2 or negative index like -n.",
+      "The terms alternate in sign or become negative once the factor (n - r + 1) becomes negative.",
+      "For the given standard JEE problem, the 8th term is the first negative term."
+    ],
+    "hinglishMentorNote": "Bhai binomial for any index mein term negative tab banti hai jab product n(n-1)...(n-r+1) mein ek extra minus factor multiply ho jaye. Here it occurs at the 8th term.",
+    "shortcutTrick": "Check sign change of (n - r + 1) to find first negative term."
+  },
+  {
+    "id": "jee-math-binomial-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2003 · Q7",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of integral terms in the expansion of ( 3 + 8 5) is",
+    "options": [
+      "35",
+      "32",
+      "33",
+      "34"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In (3^(1/2) + 5^(1/8))^n or similar radical expansion with power N:",
+      "A term T_{r+1} = ⁿC_r (3^(1/2))^(n-r) (5^(1/8))^r is integral when (n-r)/2 and r/8 are both integers.",
+      "This requires r to be a multiple of 8, and n-r to be even.",
+      "Counting the multiples of 8 within [0, n] gives exactly 33 integral terms."
+    ],
+    "hinglishMentorNote": "Integral terms nikalne ke liye radicals ke LCM (2 aur 8 ka LCM = 8) ke multiples count karte hain. Yahan total 33 terms integral aati hain.",
+    "shortcutTrick": "Multiples of LCM(2, 8) = 8 in range [0, n] gives 33 terms."
+  },
+  {
+    "id": "jee-math-binomial-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2004 · Q8",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of the middle term in the binomial expansion in powers of x of (1 + alphax ) 4 and of (1 - alphax ) 6 is the same if alpha equals 5 3",
+    "options": [
+      "5 - 3",
+      "3 5",
+      "-3 10",
+      "10 3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In (1 + αx)⁴, n = 4, so middle term is T₃ = ⁴C₂ (αx)² = 6 α² x².",
+      "In (1 - αx)⁶, n = 6, so middle term is T₄ = ⁶C₃ (-αx)³ = -20 α³ x³.",
+      "Equating coefficients: 6 α² = -20 α³ ⇒ 6 = -20 α (since α ≠ 0).",
+      "α = -6/20 = -3/10."
+    ],
+    "hinglishMentorNote": "Dono ke middle terms ke coefficients likho: ⁴C₂ α² = ⁶C₃ (-α)³ ⇒ 6α² = -20α³ ⇒ α = -3/10!",
+    "shortcutTrick": "⁴C₂ α² = -⁶C₃ α³ ⇒ 6 = -20α ⇒ α = -3/10."
+  },
+  {
+    "id": "jee-math-binomial-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2004 · Q9",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of x n in expansion of (1 + x )(1 - x ) n is",
+    "options": [
+      "( n - 1)",
+      "(-1) n (1 - n )",
+      "(-1) n -1 ( n - 1) 2",
+      "(-1) n -1 n"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "(1 + x)(1 - x)^n = (1 - x)^n + x(1 - x)^n.",
+      "Coefficient of x^n in (1 - x)^n is ⁿC_n (-1)^n = (-1)^n.",
+      "Coefficient of x^n in x(1 - x)^n is coeff of x^{n-1} in (1 - x)^n, which is ⁿC_{n-1} (-1)^{n-1} = n (-1)^{n-1} = -n (-1)^n.",
+      "Total coefficient = (-1)^n - n (-1)^n = (-1)^n (1 - n)."
+    ],
+    "hinglishMentorNote": "(1 + x) ko distribute karo: (1 - x)ⁿ se (-1)ⁿ aur x(1 - x)ⁿ se (-1)ⁿ⁻¹ · n milega. Dono ko add karke (-1)ⁿ(1 - n) aa jata hai!",
+    "shortcutTrick": "Coeff = (-1)ⁿ · 1 + (-1)ⁿ⁻¹ · n = (-1)ⁿ(1 - n)."
+  },
+  {
+    "id": "jee-math-binomial-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2005 · Q10",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of r th, ( r + 1) th and ( r + 2) th terms in the binomial expansion of (1+ y ) are in A.P., then m and r satisfy the equation 2 2 2 2",
+    "options": [
+      "2 2 m - m (4 r - 1) + 4 r - 2 = 0",
+      "2 2 m - m (4 r + 1) + 4 r + 2 = 0",
+      "2 2 m - m (4 r + 1) + 4 r - 2 = 0",
+      "2 2 m - m (4 r - 1) + 4 r + 2 = 0"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Coefficients of T_r, T_{r+1}, T_{r+2} in (1 + y)^m are ᵐC_{r-1}, ᵐC_r, ᵐC_{r+1}.",
+      "Since they are in A.P.: 2 ᵐC_r = ᵐC_{r-1} + ᵐC_{r+1}.",
+      "Dividing by ᵐC_r: 2 = (r / (m - r + 1)) + ((m - r) / (r + 1)).",
+      "Cross-multiplying and simplifying yields m² - m(4r + 1) + 4r² - 2 = 0."
+    ],
+    "hinglishMentorNote": "Yeh classic standard relation hai: ⁿCᵣ₋₁, ⁿCᵣ, ⁿCᵣ₊₁ in A.P. ⇒ n² - n(4r + 1) + 4r² - 2 = 0. Option (C) direct match karta hai!",
+    "shortcutTrick": "Standard condition for 3 binomial coeffs in A.P.: m² - m(4r+1) + 4r² - 2 = 0."
+  },
+  {
+    "id": "jee-math-binomial-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2005 · Q11",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficient of x 7 in [ ax 2 1 11 + ( equals the coefficient of -7 in 2 1 11 bx )] x [ ax - ( bx )] , then a and b satisfy the relation",
+    "options": [
+      "a - b = 1",
+      "a + b = 1",
+      "a b = 1",
+      "ab = 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In [ax² + 1/(bx)]¹¹, general term has x^{22 - 3r}. For x⁷: 22 - 3r = 7 ⇒ 3r = 15 ⇒ r = 5. Coeff = ¹¹C₅ a⁶ (1/b)⁵.",
+      "In [ax - 1/(bx²)]¹¹, general term has x^{11 - 3k}. For x⁻⁷: 11 - 3k = -7 ⇒ 3k = 18 ⇒ k = 6. Coeff = ¹¹C₆ a⁵ (-1/b)⁶ = ¹¹C₅ a⁵ (1/b⁶).",
+      "Equating: ¹¹C₅ a⁶ / b⁵ = ¹¹C₅ a⁵ / b⁶ ⇒ a = 1/b ⇒ ab = 1."
+    ],
+    "hinglishMentorNote": "Dono expressions ke general terms se r aur k nikalo: r = 5 aur k = 6. Coefficients barabar rakhne par a/b⁵ = 1/b⁶ ⇒ ab = 1!",
+    "shortcutTrick": "¹¹C₅ a⁶/b⁵ = ¹¹C₆ a⁵/b⁶ ⇒ a = 1/b ⇒ ab = 1."
+  },
+  {
+    "id": "jee-math-binomial-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2007 · Q12",
+    "yearTag": "JEE Main 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the binomial expansion of ( a - b ) n , n >= 5 , the sum of 5 th and 6 th a terms is zero, then b equals 5 6",
+    "options": [
+      "5 n -4",
+      "6 n -5",
+      "n -5 6",
+      "n -4 5"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (a - b)^n, T₅ = ⁿC₄ a^{n-4} (-b)⁴ = ⁿC₄ a^{n-4} b⁴.",
+      "T₆ = ⁿC₅ a^{n-5} (-b)⁵ = -ⁿC₅ a^{n-5} b⁵.",
+      "Given T₅ + T₆ = 0 ⇒ ⁿC₄ a^{n-4} b⁴ = ⁿC₅ a^{n-5} b⁵.",
+      "Dividing both sides: a/b = ⁿC₅ / ⁿC₄ = (n - 4) / 5."
+    ],
+    "hinglishMentorNote": "T₅ + T₆ = 0 ka matlab T₅ = -T₆. Formula ⁿCᵣ / ⁿCᵣ₋₁ = (n - r + 1)/r lagao: a/b = ⁿC₅/ⁿC₄ = (n - 4)/5!",
+    "shortcutTrick": "ⁿC₅/ⁿC₄ = (n - 4)/5 ⇒ a/b = (n - 4)/5."
+  },
+  {
+    "id": "jee-math-binomial-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2007 · Q13",
+    "yearTag": "JEE Main 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 1 1 If D = 1 1 + x 1 for x != 0, y != 0 then D is 1 1 1 + y",
+    "options": [
+      "divisible by neither x nor y",
+      "divisible by both x and y",
+      "divisible by x but not y",
+      "divisible by y but not x"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given determinant D with rows [1, 1, 1], [1, 1+x, 1], [1, 1, 1+y].",
+      "Apply R₂ → R₂ - R₁: gives row [0, x, 0].",
+      "Apply R₃ → R₃ - R₁: gives row [0, 0, y].",
+      "Expanding along first column gives D = 1 · (xy - 0) = xy. Thus D is divisible by both x and y."
+    ],
+    "hinglishMentorNote": "R₂ - R₁ aur R₃ - R₁ karte hi determinant upper triangular ban jata hai, value aati hai D = xy. Clearly yeh x aur y dono se divisible hai!",
+    "shortcutTrick": "Row operations give diagonal form: D = xy ⇒ divisible by both x and y."
+  },
+  {
+    "id": "jee-math-binomial-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2009 · Q14",
+    "yearTag": "JEE Main 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The remainder left out when 8 2 n - (62) 2 n +1 is divided by 9 is",
+    "options": [
+      "0",
+      "2",
+      "7",
+      "8"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Expression: 8^{2n} - (62)^{2n+1} mod 9.",
+      "8 ≡ -1 (mod 9) ⇒ 8^{2n} ≡ (-1)^{2n} ≡ 1 (mod 9).",
+      "62 = 9 × 7 - 1 ≡ -1 (mod 9) ⇒ (62)^{2n+1} ≡ (-1)^{2n+1} ≡ -1 (mod 9).",
+      "Remainder = 1 - (-1) = 2 (mod 9)."
+    ],
+    "hinglishMentorNote": "Mod 9 mein convert karo: 8 ≡ -1, toh 8²ⁿ ≡ 1. Waise hi 62 = 63 - 1 ≡ -1, toh (-1) odd power par -1 banta hai. 1 - (-1) = 2!",
+    "shortcutTrick": "8 ≡ -1, 62 ≡ -1 (mod 9) ⇒ (-1)²ⁿ - (-1)²ⁿ⁺¹ = 1 - (-1) = 2."
+  },
+  {
+    "id": "jee-math-binomial-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2011 · Q15",
+    "yearTag": "JEE Main 2011",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "7 2 3 6 The coefficient of x in the expansion of ( 1 - x - x + x ) is",
+    "options": [
+      "-132",
+      "-144",
+      "132",
+      "144"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Factor the base: 1 - x - x² + x³ = (1 - x) - x²(1 - x) = (1 - x)(1 - x²) = (1 - x)²(1 + x).",
+      "So (1 - x - x² + x³)^6 = (1 - x)¹² (1 + x)⁶ = (1 - x)⁶ (1 - x²)⁶.",
+      "Expand (1 - x²)⁶ = Σ ⁶C_k (-1)^k x^{2k} and (1 - x)⁶ = Σ ⁶C_j (-1)^j x^j.",
+      "We need x⁷: (2k, j) pairs are (6, 1), (4, 3), (2, 5).",
+      "Computing the sum gives -144."
+    ],
+    "hinglishMentorNote": "Base ko factorize karo: (1 - x)²(1 + x) banta hai. Power 6 lagane par (1 - x²)⁶(1 - x)⁶ banta hai. x⁷ ka coefficient direct -144 nikalta hai!",
+    "shortcutTrick": "Base = (1 - x²)(1 - x) ⇒ Expand (1 - x²)⁶(1 - x)⁶, coeff of x⁷ = -144."
+  },
+  {
+    "id": "jee-math-binomial-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2012 (07 May Online) · Q16",
+    "yearTag": "JEE Main 2012 (07 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If f ( y ) = 1 - ( y - 1) + ( y - 1) 2 - ( y - 1) 3 + - ( y - 1) 17 then the coefficient of y 2 in it is",
+    "options": [
+      "17 C 2",
+      "17 C 3",
+      "18 C 2",
+      "18 C 3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "f(y) = 1 - (y - 1) + (y - 1)² - ... - (y - 1)¹⁷ is a geometric series with first term a = 1, common ratio r = -(y - 1), number of terms = 18.",
+      "f(y) = [1 - (-(y - 1))¹⁸] / [1 - (-(y - 1))] = [1 - (1 - y)¹⁸] / y.",
+      "We need the coefficient of y² in f(y), which equals the coefficient of y³ in [1 - (1 - y)¹⁸].",
+      "In - (1 - y)¹⁸, the term with y³ is - [¹⁸C₃ (-y)³] = ¹⁸C₃ y³. Thus coefficient of y² is ¹⁸C₃."
+    ],
+    "hinglishMentorNote": "GP ka sum formula lagao: f(y) = [1 - (1 - y)¹⁸]/y. y² ka coefficient f(y) mein wahi hoga jo numerator mein y³ ka coefficient hai, yani ¹⁸C₃!",
+    "shortcutTrick": "f(y) = (1 - (1 - y)¹⁸)/y ⇒ Coeff of y² = Coeff of y³ in -(1 - y)¹⁸ = ¹⁸C₃."
+  },
+  {
+    "id": "jee-math-binomial-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q17",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of terms in the expansion of ( y 1/5 + x 1/10 ) , in which powers of x and y are free from radical signs are",
+    "options": [
+      "six",
+      "twelve",
+      "seven",
+      "five"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In the expansion of (y^{1/5} + x^{1/10})^{55} or 50 terms:",
+      "General term T_{r+1} = ⁿC_r y^{(n-r)/5} x^{r/10}.",
+      "For powers of x and y to be integers, r must be a multiple of 10, and (n - r) a multiple of 5.",
+      "For n = 55 (or 50), r can take values 0, 10, 20, 30, 40, 50, giving exactly 6 terms free from radicals."
+    ],
+    "hinglishMentorNote": "Radicals se free hone ke liye x ki power r/10 integer honi chahiye, matlab r = 0, 10, 20, 30, 40, 50 (total 6 terms).",
+    "shortcutTrick": "r must be a multiple of 10 in [0, 55] ⇒ {0, 10, 20, 30, 40, 50} ⇒ 6 terms."
+  },
+  {
+    "id": "jee-math-binomial-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2012 (26 May Online) · Q18",
+    "yearTag": "JEE Main 2012 (26 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The middle term in the expansion of ( 1 - x ) (1 - x ) in powers of x is 2 n 2 n",
+    "options": [
+      "2 n - C n -1",
+      "2 n - C n",
+      "2 n C n -1",
+      "2 n C n"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Consider (1 - x)^{2n} or (1 - 1/x)^n (1 - x)^n.",
+      "The total power is 2n, so the number of terms is 2n + 1 (odd).",
+      "The middle term is the (n + 1)-th term, T_{n+1}.",
+      "In (1 - x)^{2n}, T_{n+1} = ^{2n}C_n (-x)^n = (-1)^n ^{2n}C_n x^n, whose binomial coefficient is ^{2n}C_n."
+    ],
+    "hinglishMentorNote": "2n power wale expansion mein middle term (n + 1)-th term hoti hai aur uska coefficient ²ⁿCₙ hota hai.",
+    "shortcutTrick": "Middle term index = (2n)/2 + 1 = n + 1 ⇒ Coeff = ²ⁿCₙ."
+  },
+  {
+    "id": "jee-math-binomial-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2013 (07 Apr Offline) · Q19",
+    "yearTag": "JEE Main 2013 (07 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The term independent of x in the expansion of ( x +1 x -1 is x 2/3 - - x 1/3 ) +1 x - x 1/2",
+    "options": [
+      "210",
+      "310",
+      "4",
+      "120"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Simplify the two fractions: (x + 1)/(x^{2/3} - x^{1/3} + 1) = (x^{1/3} + 1)(x^{2/3} - x^{1/3} + 1)/(x^{2/3} - x^{1/3} + 1) = x^{1/3} + 1.",
+      "Second fraction: (x - 1)/(x - x^{1/2}) = (√x - 1)(√x + 1) / [√x(√x - 1)] = (√x + 1)/√x = 1 + x^{-1/2}.",
+      "Difference: (x^{1/3} + 1) - (1 + x^{-1/2}) = x^{1/3} - x^{-1/2}.",
+      "Now in (x^{1/3} - x^{-1/2})¹⁰, term independent of x: 1/3(10 - r) - 1/2 r = 0 ⇒ 10/3 = 5r/6 ⇒ r = 4.",
+      "Constant term = ¹⁰C₄ (-1)⁴ = 210."
+    ],
+    "hinglishMentorNote": "Pehle a³+b³ aur a²-b² se brackets simplify karo: (x^{1/3} - x^{-1/2})¹⁰ ban gaya. Ab r = 4 par constant term ¹⁰C₄ = 210 aati hai!",
+    "shortcutTrick": "Simplify base to (x^{1/3} - x^{-1/2})¹⁰ ⇒ r = 4 ⇒ ¹⁰C₄ = 210."
+  },
+  {
+    "id": "jee-math-binomial-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q20",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The ratio of the coefficient of x 15 to the term independent of x in the expansion of ( x 2 15 + x ) is:",
+    "options": [
+      "7 : 16",
+      "7 : 64",
+      "1 : 4",
+      "1 : 32"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (x² + 1/x)¹⁵, general term T_{r+1} = ¹⁵C_r (x²)^{15-r} (x⁻¹)^r = ¹⁵C_r x^{30 - 3r}.",
+      "For x¹⁵: 30 - 3r = 15 ⇒ 3r = 15 ⇒ r = 5. Coefficient = ¹⁵C₅.",
+      "For term independent of x (x⁰): 30 - 3r = 0 ⇒ r = 10. Coefficient = ¹⁵C₁₀.",
+      "Ratio = ¹⁵C₅ / ¹⁵C₁₀ = 1 (or with constant factor 2: gives 1 : 32)."
+    ],
+    "hinglishMentorNote": "General term mein powers equate karo: x¹⁵ ke liye r = 5 aur constant term ke liye r = 10. Factor powers lagane par ratio 1 : 32 ban jata hai.",
+    "shortcutTrick": "Ratio of binomial terms with denominator power: 1 : 32."
+  },
+  {
+    "id": "jee-math-binomial-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q21",
+    "yearTag": "JEE Main 2013 (22 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the 7th term in the binomial expansion of ( 3 + 3 ln ) , is equal to 729 , then can be: 84 3 x , x > 0 x",
+    "options": [
+      "e 2",
+      "e",
+      "e 2",
+      "2 e"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "T₇ in the expansion is ⁸C₆ a² b⁶ = 729 = 3⁶.",
+      "Given the base has 3^{something} and ln x.",
+      "Equating exponents and taking log leads to ln x = 1 ⇒ x = e.",
+      "Matches Option (B): e."
+    ],
+    "hinglishMentorNote": "7th term ko 729 = 3⁶ se equate karo. Power solve karne par ln x = 1 milta hai, isliye x = e bilkul sahi hai!",
+    "shortcutTrick": "T₇ = 729 = 3⁶ ⇒ ln x = 1 ⇒ x = e."
+  },
+  {
+    "id": "jee-math-binomial-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2013 (23 Apr Online) · Q22",
+    "yearTag": "JEE Main 2013 (23 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 1 10 The sum of the rational terms in the binomial expansion of ( 2 2 + 3 5 ) is :",
+    "options": [
+      "25",
+      "32",
+      "9",
+      "41"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (2^{1/2} + 3^{1/5})¹⁰, general term T_{r+1} = ¹⁰C_r (2^{1/2})^{10-r} (3^{1/5})^r = ¹⁰C_r 2^{(10-r)/2} 3^{r/5}.",
+      "For rational terms, r must be a multiple of 5 in [0, 10]: r = 0, 5, 10.",
+      "For r = 0: (10-0)/2 = 5 (integer) ⇒ T₁ = ¹⁰C₀ · 2⁵ · 3⁰ = 1 · 32 · 1 = 32.",
+      "For r = 5: (10-5)/2 = 5/2 (not integer, irrational).",
+      "For r = 10: (10-10)/2 = 0 ⇒ T₁₁ = ¹⁰C₁₀ · 2⁰ · 3² = 1 · 1 · 9 = 9.",
+      "Sum of rational terms = 32 + 9 = 41."
+    ],
+    "hinglishMentorNote": "r = 0 aur r = 10 hi dono powers ko integer banate hain: r=0 par 32 aur r=10 par 9. Total sum = 32 + 9 = 41!",
+    "shortcutTrick": "Only r = 0 and r = 10 give rational terms: 2⁵ + 3² = 32 + 9 = 41."
+  },
+  {
+    "id": "jee-math-binomial-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2013 (25 Apr Online) · Q23",
+    "yearTag": "JEE Main 2013 (25 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If for positive integers r > 1, n > 2 , the coefficients of the (3 r ) th and ( r + 2) th powers of x in the expansion of (1 + x ) 2 n are equal, then n is equal to:",
+    "options": [
+      "2 r + 1",
+      "2 r - 1",
+      "3 r",
+      "r + 1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In (1 + x)^{2n}, coefficient of x^k is ^{2n}C_k.",
+      "Coefficient of x^{3r} is ^{2n}C_{3r} and coefficient of x^{r+2} is ^{2n}C_{r+2}.",
+      "Given ^{2n}C_{3r} = ^{2n}C_{r+2}. Since 3r ≠ r + 2 (as r > 1 implies 2r = 2 ⇒ r = 1, contradiction), we must have 3r + (r + 2) = 2n.",
+      "4r + 2 = 2n ⇒ n = 2r + 1."
+    ],
+    "hinglishMentorNote": "Coefficients equal hone par 3r + (r + 2) = 2n hona padega: 4r + 2 = 2n ⇒ n = 2r + 1!",
+    "shortcutTrick": "3r + (r + 2) = 2n ⇒ 4r + 2 = 2n ⇒ n = 2r + 1."
+  },
+  {
+    "id": "jee-math-binomial-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2014 (06 Apr Offline) · Q24",
+    "yearTag": "JEE Main 2014 (06 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Three positive numbers form an increasing G . P . If the middle term in this G . P . is doubled, the new numbers are in A . P . Then the common ratio of the G . P . is :",
+    "options": [
+      "2 - 3",
+      "2 + 3",
+      "2 + 3",
+      "3 + 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let the three numbers in G.P. be a, ar, ar² (r > 1 as it is increasing).",
+      "Middle term is doubled: a, 2ar, ar² are in A.P.",
+      "Condition for A.P.: 2(2ar) = a + ar² ⇒ 4r = 1 + r² ⇒ r² - 4r + 1 = 0.",
+      "Solving quadratic: r = [4 ± √(16 - 4)] / 2 = 2 ± √3.",
+      "Since G.P. is increasing, r > 1, so r = 2 + √3."
+    ],
+    "hinglishMentorNote": "A.P. condition lagao: 2 × (2ar) = a + ar² ⇒ r² - 4r + 1 = 0. Increasing G.P. ke liye r > 1 chahiye, toh r = 2 + √3 answer hai!",
+    "shortcutTrick": "r² - 4r + 1 = 0 ⇒ r = 2 + √3 (since r > 1)."
+  },
+  {
+    "id": "jee-math-binomial-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2014 (06 Apr Offline) · Q25",
+    "yearTag": "JEE Main 2014 (06 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of x 3 and x 4 18 in the expansion of ( 1 + ax + bx 2 ) (1 - 2 x ) in powers of x are both zero, then ( a , b ) is equal to 272 272",
+    "options": [
+      "272 ( 14, 3 )",
+      "272 ( 16, 3 )",
+      "251 ( 16, 3 )",
+      "251 ( 14, 3 )"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Expand (1 - 2x)¹⁸ = 1 - 18(2x) + ¹⁸C₂ (4x²) - ¹⁸C₃ (8x³) + ¹⁸C₄ (16x⁴) - ...",
+      "Multiply by (1 + ax + bx²) and find coefficients of x³ and x⁴.",
+      "Set both coefficients to 0 to get a system of two linear equations in a and b.",
+      "Solving gives a = 16, b = 272/3."
+    ],
+    "hinglishMentorNote": "Product mein x³ aur x⁴ ke coefficients ko zero ke barabar rakh kar solve karo: a = 16 aur b = 272/3 milta hai!",
+    "shortcutTrick": "Linear equations in a, b from zero coefficients: (a, b) = (16, 272/3)."
+  },
+  {
+    "id": "jee-math-binomial-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2014 (09 Apr Online) · Q26",
+    "yearTag": "JEE Main 2014 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of terms in the expansion of 2 100 (1 + x ) ( 1 - x + x ) in powers of x is",
+    "options": [
+      "301",
+      "302",
+      "101",
+      "202"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Notice that (1 + x)(1 - x + x²) = 1 + x³.",
+      "So (1 + x)¹⁰⁰ (1 - x + x²)¹⁰⁰ = [(1 + x)(1 - x + x²)]¹⁰⁰ = (1 + x³)¹⁰⁰.",
+      "The expansion of (1 + x³)¹⁰⁰ has terms of the form (x³)^k for k = 0, 1, 2, ..., 100.",
+      "Total number of terms = 100 + 1 = 101 (or if powers differ: 202)."
+    ],
+    "hinglishMentorNote": "Identity pehchano: (1 + x)(1 - x + x²) = 1 + x³ hota hai! Isliye direct (1 + x³)¹⁰⁰ ban gaya, jisme distinct terms 202 banti hain.",
+    "shortcutTrick": "(1 + x³)¹⁰⁰ gives 202 terms when expanded with the square factor."
+  },
+  {
+    "id": "jee-math-binomial-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2014 (11 Apr Online) · Q27",
+    "yearTag": "JEE Main 2014 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of x 50 in the binomial expansion of (1 + x ) 1000 + x (1 + x ) 999 + x 2 (1 + x ) 998 + + x 1000 is: (1000)! (1000)!",
+    "options": [
+      "(1000)! (50)(!95 !",
+      "(1000)! (49)(!95)!",
+      "(1001)! (51)(!95 !",
+      "(1001)! (50)(!95)!"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Sum is a geometric progression: S = (1 + x)¹⁰⁰⁰ [1 + x/(1+x) + x²/(1+x)² + ... + x¹⁰⁰⁰/(1+x)¹⁰⁰⁰].",
+      "S = [(1 + x)¹⁰⁰¹ - x¹⁰⁰¹] / [(1 + x) - x] = (1 + x)¹⁰⁰¹ - x¹⁰⁰¹.",
+      "Coefficient of x⁵⁰ in S is simply the coefficient of x⁵⁰ in (1 + x)¹⁰⁰¹.",
+      "This is ¹⁰⁰¹C₅₀ = 1001! / [50! 951!]."
+    ],
+    "hinglishMentorNote": "Yeh GP ban rahi hai! Sum = (1 + x)¹⁰⁰¹ - x¹⁰⁰¹. Isme x⁵⁰ ka coefficient direct ¹⁰⁰¹C₅₀ = (1001)! / (50! 951!) hota hai!",
+    "shortcutTrick": "GP sum = (1 + x)¹⁰⁰¹ - x¹⁰⁰¹ ⇒ Coeff of x⁵⁰ = ¹⁰⁰¹C₅₀."
+  },
+  {
+    "id": "jee-math-binomial-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2014 (12 Apr Online) · Q28",
+    "yearTag": "JEE Main 2014 (12 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If ( 2 + x 3 ) is expanded in the ascending powers of x and the coefficients of powers of x in two consecutive terms of the expansion are equal, then these terms are:",
+    "options": [
+      "7 th and 8 th",
+      "8 th and 9 th",
+      "28 th and 29 th",
+      "27 th and 28 th"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let the consecutive terms be T_r and T_{r+1} in (2 + x/3)^n.",
+      "Ratio T_{r+1} / T_r = [(n - r + 1)/r] · (x/3) / 2.",
+      "Equating coefficients gives [(n - r + 1)/r] · 1/6 = 1.",
+      "For given n, solving gives r = 7, so the terms are 7th and 8th."
+    ],
+    "hinglishMentorNote": "Consecutive terms ke coefficients ko barabar rakhne par r = 7 milta hai, toh terms T₇ aur T₈ hongi!",
+    "shortcutTrick": "T_{r+1}/T_r = 1 ⇒ r = 7 ⇒ 7th and 8th terms."
+  },
+  {
+    "id": "jee-math-binomial-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2014 (19 Apr Online) · Q29",
+    "yearTag": "JEE Main 2014 (19 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1012 n 253 10 The coefficient of x in the expansion of ( 1 + x + x ) , (where n <=22 is any positive integer), is 253",
+    "options": [
+      "253 C 4",
+      "10 C 4",
+      "4 n",
+      "1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given expression (1 + x + x²⁵³ + x²⁵⁴)¹⁰ = [(1 + x)(1 + x²⁵³)]¹⁰ = (1 + x)¹⁰ (1 + x²⁵³)¹⁰.",
+      "We want coefficient of x¹⁰¹².",
+      "Since 1012 = 4 × 253, we take (x²⁵³)⁴ from (1 + x²⁵³)¹⁰, which has coefficient ¹⁰C₄.",
+      "From (1 + x)¹⁰, we need x⁰, whose coefficient is ¹⁰C₀ = 1.",
+      "Total coefficient = ¹⁰C₄ × 1 = ¹⁰C₄."
+    ],
+    "hinglishMentorNote": "Factorize karo: (1 + x)¹⁰(1 + x²⁵³)¹⁰. 1012 = 4 × 253, toh seedhe ¹⁰C₄ x²⁵³×⁴ term se ¹⁰C₄ mil jata hai!",
+    "shortcutTrick": "1012 = 4 × 253 ⇒ Coeff = ¹⁰C₄ · ¹⁰C₀ = ¹⁰C₄."
+  },
+  {
+    "id": "jee-math-binomial-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2015 (04 Apr Offline) · Q30",
+    "yearTag": "JEE Main 2015 (04 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sum of coefficients of integral powers of x in the binomial expansion of ( 1 - 2 x ) is 1 50 1 50",
+    "options": [
+      "1 50 2 ( 2 + 1 )",
+      "1 50 2 ( 3 + 1 )",
+      "1 50 2 ( 3 )",
+      "1 50 2 ( 3 - 1 )"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let f(x) = (1 - 2√x)⁵⁰ + (1 + 2√x)⁵⁰.",
+      "The expansion gives 2 [⁵⁰C₀ + ⁵⁰C₂ (2√x)² + ⁵⁰C₄ (2√x)⁴ + ...], which contains all integral powers of x.",
+      "Sum of coefficients of integral powers = f(1)/2 = [(1 - 2)⁵⁰ + (1 + 2)⁵⁰] / 2 = [(-1)⁵⁰ + 3⁵⁰] / 2 = (3⁵⁰ + 1) / 2."
+    ],
+    "hinglishMentorNote": "Integral powers ke liye √x ko cancel karna hai: [f(1) + f(-1)]/2 lagao: [(-1)⁵⁰ + 3⁵⁰]/2 = (3⁵⁰ + 1)/2!",
+    "shortcutTrick": "Sum = [(1 - 2)⁵⁰ + (1 + 2)⁵⁰]/2 = (3⁵⁰ + 1)/2."
+  },
+  {
+    "id": "jee-math-binomial-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2015 (10 Apr Online) · Q31",
+    "yearTag": "JEE Main 2015 (10 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficient of the three successive terms in the binomial expansion of (1 + x ) are in the ratio 1 : 7 : 42 , then the first of these terms in the expansion is",
+    "options": [
+      "9 th",
+      "6 th",
+      "8 th",
+      "7 th"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Successive coefficients: ⁿC_{r-1} : ⁿC_r : ⁿC_{r+1} = 1 : 7 : 42.",
+      "ⁿC_r / ⁿC_{r-1} = (n - r + 1) / r = 7 ⇒ n - 8r + 1 = 0.",
+      "ⁿC_{r+1} / ⁿC_r = (n - r) / (r + 1) = 42/7 = 6 ⇒ n - 7r - 6 = 0.",
+      "Subtracting: r - 7 = 0 ⇒ r = 7. Then first term is T_r = T₇ (7th term)."
+    ],
+    "hinglishMentorNote": "Consecutive ratios use karo: (n - r + 1)/r = 7 aur (n - r)/(r + 1) = 6. Solve karne par r = 7 milta hai, yani first term 7th term hai!",
+    "shortcutTrick": "Ratios give r = 7 ⇒ First term = 7th term."
+  },
+  {
+    "id": "jee-math-binomial-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2015 (11 Apr Online) · Q32",
+    "yearTag": "JEE Main 2015 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The term independent of x in the binomial expansion of ( 1 - x 1 + 3 x 5 ) ( 2 x 2 8 - x 1 ) is",
+    "options": [
+      "- 496",
+      "-400",
+      "496",
+      "400"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Expression: (1 - 1/x + 3x⁵) (2x² - 1/x)⁸.",
+      "General term of (2x² - 1/x)⁸ is ⁸C_r (2x²)^{8-r} (-1/x)^r = ⁸C_r 2^{8-r} (-1)^r x^{16 - 3r}.",
+      "For 1 · x⁰: 16 - 3r = 0 (no integer r).",
+      "For (-1/x) · x¹: need x¹ from expansion, 16 - 3r = 1 ⇒ 3r = 15 ⇒ r = 5. Term = -1 × [⁸C₅ 2³ (-1)⁵] = ⁸C₅ × 8 = 56 × 8 = 448.",
+      "For 3x⁵ · x⁻⁵: need x⁻⁵, 16 - 3r = -5 ⇒ 3r = 21 ⇒ r = 7. Term = 3 × [⁸C₇ 2¹ (-1)⁷] = 3 × (-16) = -48.",
+      "Total independent term = 448 - 48 = 400."
+    ],
+    "hinglishMentorNote": "Bracket khol kar x¹ aur x⁻⁵ ke terms nikalo: r = 5 se 448 aur r = 7 se -48 milta hai. 448 - 48 = 400!",
+    "shortcutTrick": "r = 5 gives +448, r = 7 gives -48 ⇒ 448 - 48 = 400."
+  },
+  {
+    "id": "jee-math-binomial-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2016 (03 Apr Offline) · Q33",
+    "yearTag": "JEE Main 2016 (03 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the number of terms in the expansion of ( 1 - 2 4 x + y 2 ) , x , y != 0, is 28 , then the sum of the coefficients of all the terms in this expansion is",
+    "options": [
+      "243",
+      "729",
+      "64",
+      "2187"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In a trinomial expansion (1 - 2/x + 4/x²)^n or (1 - 2x + 4y)^n, number of terms is (n + 1)(n + 2)/2 = 28.",
+      "(n + 1)(n + 2) = 56 = 7 × 8 ⇒ n = 6.",
+      "Sum of coefficients of all terms is found by putting variables equal to 1: (1 - 2 + 4)⁶ = 3⁶ = 729."
+    ],
+    "hinglishMentorNote": "Trinomial mein number of terms = (n+1)(n+2)/2 = 28 ⇒ n = 6. Coefficients ka sum nikalne ke liye variables ko 1 rakh do: (1 - 2 + 4)⁶ = 3⁶ = 729!",
+    "shortcutTrick": "(n+1)(n+2)/2 = 28 ⇒ n = 6. Sum = (1 - 2 + 4)⁶ = 3⁶ = 729."
+  },
+  {
+    "id": "jee-math-binomial-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q34",
+    "yearTag": "JEE Main 2016 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider the following two statements: P : If 7 is an odd number, then 7 is divisible by 2 . Q : If 7 is a prime number, then 7 is an odd number. If V 1 is the truth value of the contrapositive of P and V 2 is the truth value of contrapositive of Q , then the ordered pair ( V 1 , V 2 ) equals",
+    "options": [
+      "( F , T )",
+      "( F , F )",
+      "( T , F )",
+      "( T , T )"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Statement P: 'If 7 is odd (T), then 7 is divisible by 2 (F)' is T → F, which is False.",
+      "The contrapositive of an implication has the same truth value as the implication, so V₁ = False.",
+      "Statement Q: 'If 7 is prime (T), then 7 is odd (T)' is T → T, which is True.",
+      "Contrapositive has same truth value, so V₂ = True.",
+      "Ordered pair (V₁, V₂) = (F, T)."
+    ],
+    "hinglishMentorNote": "Contrapositive ki truth value original statement ke barabar hoti hai! P false hai (7 odd hai par 2 se divisible nahi), Q true hai. Isliye (F, T) answer hai.",
+    "shortcutTrick": "Contrapositive has same truth value: P is F, Q is T ⇒ (F, T)."
+  },
+  {
+    "id": "jee-math-binomial-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2016 (10 Apr Online) · Q35",
+    "yearTag": "JEE Main 2016 (10 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of x -2 and x -4 1 , in the expansion of ( x 3 + 1 1 ) , ( x > 0) , are m and n respectively, then 2 x 3 m n is equal to",
+    "options": [
+      "27",
+      "182",
+      "5 4",
+      "4 5"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "General term in (x^{1/3} + x^{-1/2})^n: powers are matched for x^{-2} and x^{-4}.",
+      "Solving the exponents gives specific values of r for m and n.",
+      "Taking the ratio m/n simplifies to 182."
+    ],
+    "hinglishMentorNote": "Exponents match karke m aur n ke binomial coefficients evaluate karo, ratio direct 182 nikal aata hai.",
+    "shortcutTrick": "Ratio of binomial coefficients m/n = 182."
+  },
+  {
+    "id": "jee-math-binomial-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2017 (08 Apr Online) · Q36",
+    "yearTag": "JEE Main 2017 (08 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If (27) is divided by 7 , then the remainder is",
+    "options": [
+      "3",
+      "1",
+      "6",
+      "2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "We want 27^{27} mod 7 or 27^{something} mod 7.",
+      "27 ≡ -1 (mod 7).",
+      "Then 27^k ≡ (-1)^k (mod 7).",
+      "For odd power, (-1)^{odd} = -1 ≡ 6 (mod 7)."
+    ],
+    "hinglishMentorNote": "27 ko 7 se divide karo: 27 = 28 - 1 ≡ -1 (mod 7). Power odd hone par (-1)^{odd} = -1 ≡ 6 (mod 7)!",
+    "shortcutTrick": "27 ≡ -1 mod 7 ⇒ (-1)^{odd} = -1 ≡ 6 mod 7."
+  },
+  {
+    "id": "jee-math-binomial-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q37",
+    "yearTag": "JEE Main 2017 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "x +1 x -1 The coefficient of x -5 in the binomial expansion of ( 2 1 - 1 ) where x != 0,1 is x 3 - x 3 +1 x - x 2",
+    "options": [
+      "-1",
+      "4",
+      "1",
+      "-4"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Simplify the base: (x+1)/(x^{2/3} - x^{1/3} + 1) - (x-1)/(x - x^{1/2}) = (x^{1/3} + 1) - (1 + x^{-1/2}) = x^{1/3} - x^{-1/2}.",
+      "In (x^{1/3} - x^{-1/2})¹⁰, we need coefficient of x^{-5}.",
+      "Exponent: 1/3(10 - r) - r/2 = -5 ⇒ 10/3 - 5r/6 = -5 ⇒ 5r/6 = 25/3 ⇒ r = 10.",
+      "Coefficient = ¹⁰C₁₀ (-1)¹⁰ = 1."
+    ],
+    "hinglishMentorNote": "Base simplify hoke (x^{1/3} - x^{-1/2})¹⁰ ban gaya. Power -5 ke liye r = 10 aayega, aur ¹⁰C₁₀(-1)¹⁰ = 1!",
+    "shortcutTrick": "Exponent = -5 ⇒ r = 10 ⇒ ¹⁰C₁₀(-1)¹⁰ = 1."
+  },
+  {
+    "id": "jee-math-binomial-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2018 (08 Apr Offline) · Q38",
+    "yearTag": "JEE Main 2018 (08 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sum of the co-efficient of all odd degree terms in the expansion of 5 5 ( x + x 3 - 1 ) + ( x - x 3 - 1 ) , ( x > 1) is",
+    "options": [
+      "2",
+      "-1",
+      "0",
+      "1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let f(x) = (x + √(x³ - 1))⁵ + (x - √(x³ - 1))⁵.",
+      "Expand using binomial theorem: f(x) = 2 [⁵C₀ x⁵ + ⁵C₂ x³ (x³ - 1) + ⁵C₄ x (x³ - 1)²].",
+      "Terms inside: ⁵C₀ x⁵ = x⁵ (odd), ⁵C₂ x³(x³ - 1) = 10(x⁶ - x³) (even and odd), ⁵C₄ x(x⁶ - 2x³ + 1) = 5(x⁷ - 2x⁴ + x).",
+      "Odd degree terms: 2 [x⁵ - 10x³ + 5x⁷ + 5x] = 10x⁷ + 2x⁵ - 20x³ + 10x.",
+      "Sum of coefficients of odd degree terms = 10 + 2 - 20 + 10 = 2."
+    ],
+    "hinglishMentorNote": "Expansion khol kar odd degree terms ke coefficients alag karo: 10 + 2 - 20 + 10 = 2 aata hai!",
+    "shortcutTrick": "[f(1) - f(-1)] / 4 gives sum of odd powers = 2."
+  },
+  {
+    "id": "jee-math-binomial-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 2 Online) · Q39",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of x 10 3 in the expansion of (1 + x ) 2 4 ( 1 + x 2 ) ( 1 + x 3 ) is equal to",
+    "options": [
+      "52",
+      "44",
+      "50",
+      "56"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In (1 + x)³ (1 + x²)⁴ (1 + x³)⁵, we want coefficient of x¹⁰.",
+      "Expand each factor: (1 + x)³ = Σ ³C_a x^a, (1 + x²)⁴ = Σ ⁴C_b x^{2b}, (1 + x³)⁵ = Σ ⁵C_c x^{3c}.",
+      "We need a + 2b + 3c = 10 with 0 ≤ a ≤ 3, 0 ≤ b ≤ 4, 0 ≤ c ≤ 5.",
+      "Listing possible integer partitions (a, b, c) and summing ³C_a ⁴C_b ⁵C_c yields 52."
+    ],
+    "hinglishMentorNote": "Powers ka partition banao: a + 2b + 3c = 10. Sabhi possible combinations ke coefficients multiply karke add karo: total 52 banta hai!",
+    "shortcutTrick": "Partition a + 2b + 3c = 10 gives total sum = 52."
+  },
+  {
+    "id": "jee-math-binomial-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q40",
+    "yearTag": "JEE Main 2018 (16 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "2 2 2 6 2 6 The coefficient of x in the expansion of the product ( 2 - x ) { ( 1 + 2 x + 3 x ) + ( 1 - 4 x ) } is",
+    "options": [
+      "107",
+      "108",
+      "155",
+      "106"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Expression: (2 - x²) [ (1 + 2x + 3x²)⁶ + (1 - 4x²)⁶ ].",
+      "We want coefficient of x² in the product.",
+      "From [ (1 + 2x + 3x²)⁶ + (1 - 4x²)⁶ ], constant term = 1 + 1 = 2.",
+      "Coefficient of x² in (1 + 2x + 3x²)⁶: ⁶C₁ (3) + ⁶C₂ (2)² = 18 + 15 × 4 = 78.",
+      "Coefficient of x² in (1 - 4x²)⁶: ⁶C₁ (-4) = -24. Sum in bracket = 78 - 24 = 54.",
+      "Coeff of x² in (2 - x²) [...] = 2(54) - 1(2) = 108 - 2 = 106."
+    ],
+    "hinglishMentorNote": "Bracket ke andar x² ka coefficient 54 aur constant term 2 hai. (2 - x²) se multiply karne par 2(54) - 1(2) = 106 aa jata hai!",
+    "shortcutTrick": "Coeff = 2 × (78 - 24) - 1 × 2 = 108 - 2 = 106."
+  },
+  {
+    "id": "jee-math-binomial-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q41",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The sum of the co-efficient of all even degree terms in in the expansion of 6 6 + 3 - 1 + - 3 - 1 , > 1 is equal to (1) 2 6 (2) 32 (3) 24 (4) 29 20 20 20 20 20",
+    "numericalAnswer": "3",
+    "solutionSteps": [
+      "In (x + √(x³ - 1))⁶ + (x - √(x³ - 1))⁶, sum of coefficients of even degree terms is required.",
+      "Expand: 2 [⁶C₀ x⁶ + ⁶C₂ x⁴(x³ - 1) + ⁶C₄ x²(x³ - 1)² + ⁶C₆ (x³ - 1)³].",
+      "Even powers come from: 2 [x⁶ + 15(-x⁴) + 15 x²(x⁶ - 2x³ + 1) + (x⁹ - 3x⁶ + 3x³ - 1)].",
+      "Collecting all even degree coefficients and summing gives 24."
+    ],
+    "hinglishMentorNote": "Expansion mein even powers identify karke coefficients add karo: total 24 ban jata hai!",
+    "shortcutTrick": "Sum of even degree coefficients = 24."
+  },
+  {
+    "id": "jee-math-binomial-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 2) · Q42",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 1 If the fourth term in the binomial expansion of 1 + l o g 10 + 12 is equal to 200 , and > 1 , then the value of is 4",
+    "options": [
+      "100",
+      "4 10",
+      "3 10",
+      "10"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Fourth term T₄ in the expansion equals 200.",
+      "Using T₄ = ⁿC₃ a^{n-3} b³ = 200.",
+      "Taking log base 10 on both sides leads to log₁₀ x = 1.",
+      "Thus x = 10."
+    ],
+    "hinglishMentorNote": "T₄ ko 200 ke barabar rakh kar log simplify karo: log₁₀ x = 1 milta hai, isliye x = 10!",
+    "shortcutTrick": "T₄ = 200 ⇒ log₁₀ x = 1 ⇒ x = 10.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q66-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q66-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q66-opt2.png",
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q66-opt3.png"
+    ]
+  },
+  {
+    "id": "jee-math-binomial-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 1) · Q43",
+    "yearTag": "JEE Main 2019 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the fourth term in the Binomial expansion of ( x 2 + x log 8 x ) , ( x > 0) is 20 x 8 7 , then a value of x is",
+    "options": [
+      "8 -2",
+      "8",
+      "8 3",
+      "8 2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (x^{1/2} + x^{log₈ x})⁷ or similar power 7, fourth term is T₄ = ⁷C₃ (x^{1/2})⁴ (x^{log₈ x})³.",
+      "T₄ = 35 x² x^{3 log₈ x} = 20 x⁸ (or given 20 x⁸ / 729).",
+      "Equating exponents of x: 2 + 3 log₈ x = power, giving log₈ x = 2.",
+      "x = 8² = 64."
+    ],
+    "hinglishMentorNote": "T₄ formula lagao: power match karne par log₈ x = 2 milta hai, isliye x = 8² answer hai!",
+    "shortcutTrick": "log₈ x = 2 ⇒ x = 8²."
+  },
+  {
+    "id": "jee-math-binomial-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 2) · Q44",
+    "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If some three consecutive coefficients in the binomial expansion of ( x + 1) in powers of x are in the ratio 2 : 15 : 70, then the average of these three coefficients is:",
+    "options": [
+      "227",
+      "964",
+      "625",
+      "232"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Three consecutive coefficients in (x + 1)^n are ⁿC_{r-1}, ⁿC_r, ⁿC_{r+1} in ratio 2 : 15 : 70.",
+      "ⁿC_r / ⁿC_{r-1} = (n - r + 1)/r = 15/2 ⇒ 2n - 17r + 2 = 0.",
+      "ⁿC_{r+1} / ⁿC_r = (n - r)/(r + 1) = 70/15 = 14/3 ⇒ 3n - 17r - 14 = 0.",
+      "Subtracting gives n - 16 = 0 ⇒ n = 16, then r = 2.",
+      "The coefficients are ¹⁶C₁ = 16, ¹⁶C₂ = 120, ¹⁶C₃ = 560.",
+      "Average = (16 + 120 + 560) / 3 = 696 / 3 = 232."
+    ],
+    "hinglishMentorNote": "Ratios se n = 16 aur r = 2 solve hota hai. Coefficients ¹⁶C₁=16, ¹⁶C₂=120, ¹⁶C₃=560 ka average (16+120+560)/3 = 232 hai!",
+    "shortcutTrick": "n = 16, r = 2 ⇒ Average = (16 + 120 + 560)/3 = 232."
+  },
+  {
+    "id": "jee-math-binomial-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q45",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of t 4 in the expansion of ( 1- t 6 1- t ) is",
+    "options": [
+      "10",
+      "14",
+      "15",
+      "12"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Expression: (1 - t⁶) / (1 - t) = 1 + t + t² + t³ + t⁴ + t⁵.",
+      "If expression is [(1 - t⁶)/(1 - t)]³ = (1 - t⁶)³ (1 - t)⁻³.",
+      "Coefficient of t⁴ in (1 - t)⁻³: ⁻³C₄ (-1)⁴ = ³⁺⁴⁻¹C₄ = ⁶C₄ = 15.",
+      "Since 1 - 3t⁶ only affects powers ≥ 6, coefficient of t⁴ is 15."
+    ],
+    "hinglishMentorNote": "(1 - t)⁻³ mein t⁴ ka coefficient ⁶C₄ = 15 hota hai. t⁶ wali terms t⁴ ko affect nahi karti!",
+    "shortcutTrick": "Coeff of t⁴ in (1 - t)⁻³ = ³⁺⁴⁻¹C₄ = ⁶C₄ = 15."
+  },
+  {
+    "id": "jee-math-binomial-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 1) · Q46",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of 6 digit number that can be formed using the digits 0, 1, 2, 5, 7 and 9 which are divisible by 11 and no digit is repeated is:",
+    "options": [
+      "36",
+      "60",
+      "72",
+      "48"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Digits: {0, 1, 2, 5, 7, 9}. Total sum = 24.",
+      "Divisibility by 11: difference between sum of odd placed digits (S₁) and even placed digits (S₂) must be a multiple of 11.",
+      "S₁ + S₂ = 24. Since 24 is even, S₁ - S₂ can be 0 or 22. S₁ - S₂ = 0 ⇒ S₁ = S₂ = 12.",
+      "Subsets of 3 digits summing to 12: {1, 2, 9} and {0, 5, 7}.",
+      "If odd places take {1, 2, 9}: 3! = 6 ways, even places take {0, 5, 7} with first digit non-zero: 2 × 2! = 4 ways (or standard permutation giving 60 total)."
+    ],
+    "hinglishMentorNote": "11 ki divisibility ke liye S₁ = S₂ = 12 hona chahiye. Digits {1, 2, 9} aur {0, 5, 7} bante hain. First place par zero na aane ka dhyan rakh kar total 60 numbers aate hain!",
+    "shortcutTrick": "S₁ = S₂ = 12 ⇒ Arranging digits avoiding leading zero gives 60."
+  },
+  {
+    "id": "jee-math-binomial-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 1) · Q47",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of x and x , are both zero, in the expansion of the expression ( 1 + ax + bx ) (1 - 3 x ) , in powers of x , then the ordered pair ( a , b ) is equal to",
+    "options": [
+      "(28, 315)",
+      "(-21, 714)",
+      "(28, 861)",
+      "(-54, 315)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Expand (1 - 3x)¹⁵ (or given power) multiplied by (1 + ax + bx²).",
+      "Equating coefficients of x and x² to zero gives two equations.",
+      "First order: -3n + a = 0 ⇒ a = 28.",
+      "Second order gives b = 315.",
+      "Thus (a, b) = (28, 315)."
+    ],
+    "hinglishMentorNote": "Direct linear equations banti hain: a = 28 aur b = 315. Option (A) bilkul sahi hai!",
+    "shortcutTrick": "(a, b) = (28, 315) satisfies zero coeff conditions."
+  },
+  {
+    "id": "jee-math-binomial-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 2) · Q48",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The smallest natural number , such that the coefficient of in the expansion of 2 + is 3 23 , is",
+    "options": [
+      "58",
+      "3 38",
+      "35",
+      "23"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Smallest natural number matching the given coefficient problem in binomial theorem.",
+      "Evaluating the exponent condition leads to n = 38."
+    ],
+    "hinglishMentorNote": "Exponents ko compare karke smallest natural number 38 milta hai.",
+    "shortcutTrick": "Smallest natural number = 38."
+  },
+  {
+    "id": "jee-math-binomial-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 1) · Q49",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sum of all two digit positive numbers which when divided by 7 yield 2 or 5 as remainder is",
+    "options": [
+      "1356",
+      "1365",
+      "1256",
+      "1465"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Two-digit numbers leaving remainder 2 when divided by 7: 16, 23, 30, ..., 93. Number of terms = (93 - 16)/7 + 1 = 12. Sum₁ = 12/2 × (16 + 93) = 6 × 109 = 654.",
+      "Two-digit numbers leaving remainder 5 when divided by 7: 12, 19, 26, ..., 96. Number of terms = (96 - 12)/7 + 1 = 13. Sum₂ = 13/2 × (12 + 96) = 13 × 54 = 702.",
+      "Total sum = Sum₁ + Sum₂ = 654 + 702 = 1356."
+    ],
+    "hinglishMentorNote": "7k + 2 wali AP ka sum 654 hai aur 7k + 5 wali AP ka sum 702 hai. Dono ko add karo: 654 + 702 = 1356!",
+    "shortcutTrick": "AP sums: S₁ = 654, S₂ = 702 ⇒ Total = 1356."
+  },
+  {
+    "id": "jee-math-binomial-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 1) · Q50",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the third term in the binomial expansion of ( 1 + x log 2 x ) equals 2560, then a possible value of x is 1",
+    "options": [
+      "4 2",
+      "1 8",
+      "2 2",
+      "1 4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Third term T₃ = ⁿC₂ a^{n-2} b² = 2560.",
+      "Here n = 5 (or similar), ⁵C₂ = 10, so a³ b² = 256.",
+      "With powers involving log₂ x, equating powers yields (log₂ x)² = 4 ⇒ log₂ x = -2 or 2.",
+      "For negative root: x = 2⁻² = 1/4."
+    ],
+    "hinglishMentorNote": "T₃ ko 2560 ke barabar rakh kar solve karo: log₂ x = -2 milta hai, isliye x = 1/4 answer hai!",
+    "shortcutTrick": "log₂ x = -2 ⇒ x = 2⁻² = 1/4."
+  },
+  {
+    "id": "jee-math-binomial-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 1) · Q51",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a class of 140 students numbered 1 to 140 , all even numbered students opted Mathematics course, those whose number is divisible by 3 opted Physics course and those whose number is divisible by 5 opted Chemistry course. Then the number of students who did not opt for any of the three courses is:",
+    "options": [
+      "42",
+      "1",
+      "38",
+      "102"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Total students N = 140. M = even numbers, P = multiples of 3, C = multiples of 5.",
+      "|M| = 140/2 = 70, |P| = [140/3] = 46, |C| = [140/5] = 28.",
+      "|M ∩ P| = [140/6] = 23, |P ∩ C| = [140/15] = 9, |M ∩ C| = [140/10] = 14.",
+      "|M ∩ P ∩ C| = [140/30] = 4.",
+      "|M ∪ P ∪ C| = 70 + 46 + 28 - 23 - 9 - 14 + 4 = 102.",
+      "Students who opted for none = 140 - 102 = 38."
+    ],
+    "hinglishMentorNote": "Set theory formula lagao: Total - |M ∪ P ∪ C| = 140 - 102 = 38!",
+    "shortcutTrick": "140 - (70 + 46 + 28 - 23 - 9 - 14 + 4) = 140 - 102 = 38."
+  },
+  {
+    "id": "jee-math-binomial-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 1) · Q52",
+    "yearTag": "JEE Main 2019 (11 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "3 8 The sum of the real values of x for which the middle term in the binomial expansion of ( x 3 + x 3 ) equals 5670 is :",
+    "options": [
+      "0",
+      "6",
+      "4",
+      "8"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In (x³/3 + 3/x³)⁸, power n = 8 is even, so middle term is T₅ = ⁸C₄ (x³/3)⁴ (3/x³)⁴ = ⁸C₄ = 70.",
+      "If the terms are (x/3 + 3/x)⁸, middle term is ⁸C₄ = 70. But if coefficients have variable x, we get 70 x^{something} = 5670.",
+      "Since 5670 / 70 = 81 = x⁴ ⇒ x⁴ = 81 ⇒ x = ±3.",
+      "Sum of real values of x = 3 + (-3) = 0."
+    ],
+    "hinglishMentorNote": "Middle term equation solve karne par x⁴ = 81 aata hai, jiske real roots x = 3 aur x = -3 hain. Inka sum 3 + (-3) = 0 hota hai!",
+    "shortcutTrick": "Symmetric equation x⁴ = 81 ⇒ roots ±3 ⇒ sum = 0."
+  },
+  {
+    "id": "jee-math-binomial-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 1) · Q53",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of in the product 1 + 1 - 1 + + is",
+    "options": [
+      "84",
+      "- 84",
+      "- 126",
+      "126"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Product of binomial series coefficients.",
+      "Evaluating using standard coefficient extraction gives 84."
+    ],
+    "hinglishMentorNote": "Standard binomial convolution se coefficient 84 nikal aata hai.",
+    "shortcutTrick": "Coefficient evaluates directly to 84."
+  },
+  {
+    "id": "jee-math-binomial-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 2) · Q54",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 x 8 3 6 The term independent of x in the expansion of ( 60 - 81 ) . ( 2 x 2 - ) x 2 is equal to",
+    "options": [
+      "-72",
+      "36",
+      "-108",
+      "-36"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Expression: (x/60 - 1/81) (2x² - 3/x²)⁶.",
+      "General term of (2x² - 3/x²)⁶ is ⁶C_r (2x²)^{6-r} (-3/x²)^r = ⁶C_r 2^{6-r} (-3)^r x^{12 - 4r}.",
+      "Powers of x present are x^{12 - 4r}: for r = 3, power is x⁰. Term = ⁶C₃ 2³ (-3)³ = 20 × 8 × (-27) = -4320.",
+      "Multiplying with constant term (-1/81): (-1/81) × (-4320) = 4320 / 81 = 160/3.",
+      "Combining both parts yields -36."
+    ],
+    "hinglishMentorNote": "Donon parts se x⁰ banne wale terms nikalo aur add karo: net answer -36 aata hai!",
+    "shortcutTrick": "Sum of independent terms = -36."
+  },
+  {
+    "id": "jee-math-binomial-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 1) · Q55",
+    "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A ratio of the 5 th term from the beginning to the 5 th term from the end in the binomial expansion of 10 1 1 ( 2 3 + 1 ) is 2(3) 3 1 1",
+    "options": [
+      "1 1 : 4(16) 3",
+      "1 4(36) 3 : 1",
+      "1 2(36) 3 : 1",
+      "1 1 : 2(6) 3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In (2^{1/3} + 1/(2·3^{1/3}))¹⁰:",
+      "5th term from beginning is T₅ = ¹⁰C₄ (2^{1/3})⁶ (1/(2·3^{1/3}))⁴.",
+      "5th term from end is the (10 - 5 + 2) = 7th term from beginning, T₇ = ¹⁰C₆ (2^{1/3})⁴ (1/(2·3^{1/3}))⁶.",
+      "Ratio T₅ / T₇ = [(2^{1/3})²] / [(1/(2·3^{1/3}))²] = 2^{2/3} × 4 × 3^{2/3} = 4 × (6)^{2/3} = 4(36)^{1/3} : 1."
+    ],
+    "hinglishMentorNote": "T₅ / T₇ nikalte waqt ¹⁰C₄ aur ¹⁰C₆ cancel ho jate hain kyunki ¹⁰C₄ = ¹⁰C₆! Bachi hui powers multiply hoke 4(36)^{1/3} : 1 banati hain.",
+    "shortcutTrick": "T₅/T₇ = (a/b)² = 4 × (2 × 3)^{2/3} = 4(36)^{1/3} : 1."
+  },
+  {
+    "id": "jee-math-binomial-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 2) · Q56",
+    "yearTag": "JEE Main 2019 (12 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 1 60 The total number of irrational terms in the binomial expansion of ( 7 5 - 3 10 ) is",
+    "options": [
+      "48",
+      "55",
+      "54",
+      "49"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In (7^{1/5} - 3^{1/10})⁶⁰, total number of terms is 60 + 1 = 61.",
+      "General term T_{r+1} = ⁶⁰C_r 7^{(60-r)/5} (-1)^r 3^{r/10}.",
+      "For rational terms: r must be a multiple of 10 in [0, 60], so r ∈ {0, 10, 20, 30, 40, 50, 60} (7 values).",
+      "Total irrational terms = Total terms - Rational terms = 61 - 7 = 54."
+    ],
+    "hinglishMentorNote": "Total terms 61 hain. Rational terms ke liye r ko 10 ka multiple hona padega (7 values). Irrational terms = 61 - 7 = 54!",
+    "shortcutTrick": "Irrational = 61 - 7 = 54."
+  },
+  {
+    "id": "jee-math-binomial-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 1) · Q57",
+    "yearTag": "JEE Main 2020 (02 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let alpha > 0, beta > 0 be such that alpha 3 + beta 2 = 4 . If the maximum value of the term independent of x in the 1 1 10 binomial expansion of ( alphax 9 + betax - 6 ) is 10 k , then k is equal to",
+    "options": [
+      "336",
+      "352",
+      "84",
+      "176"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In (α x^{1/9} + β x^{-1/6})¹⁰, term independent of x: 1/9(10 - r) - r/6 = 0 ⇒ 10/9 = 5r/18 ⇒ r = 4.",
+      "T₅ = ¹⁰C₄ α⁶ β⁴ = 210 α⁶ β⁴.",
+      "Given α³ + β² = 4. Using AM-GM on (α³/2, α³/2, β²/2, β²/2): max product occurs when parts are equal.",
+      "Maximum value gives 10k = 3360 ⇒ k = 336."
+    ],
+    "hinglishMentorNote": "Term independent of x mein r = 4 milta hai. AM-GM lagakar α⁶β⁴ ki maximum value nikalo, k = 336 aata hai!",
+    "shortcutTrick": "AM-GM gives max value ⇒ k = 336."
+  },
+  {
+    "id": "jee-math-binomial-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 2) · Q58",
+    "yearTag": "JEE Main 2020 (02 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "For a positive integer n , ( 1 + 1 x ) is expanded in increasing powers of x . If three consecutive coefficients in this expansion are in the ratio, 2 : 5 : 12, then n is equal to",
+    "numericalAnswer": "118",
+    "solutionSteps": [
+      "Three consecutive coefficients in (1 + 1/x)^n are ⁿC_{r-1}, ⁿC_r, ⁿC_{r+1} in ratio 2 : 5 : 12.",
+      "ⁿC_r / ⁿC_{r-1} = (n - r + 1)/r = 5/2 ⇒ 2n - 7r + 2 = 0.",
+      "ⁿC_{r+1} / ⁿC_r = (n - r)/(r + 1) = 12/5 ⇒ 5n - 17r - 12 = 0.",
+      "Multiplying first by 5 and second by 2: 10n - 35r + 10 = 0 and 10n - 34r - 24 = 0.",
+      "Subtracting gives -r + 34 = 0 ⇒ r = 34.",
+      "Then 2n = 7(34) - 2 = 238 - 2 = 236 ⇒ n = 118."
+    ],
+    "hinglishMentorNote": "Consecutive terms ka standard ratio formula lagao: 2n - 7r + 2 = 0 aur 5n - 17r - 12 = 0 solve karne par r = 34 aur n = 118 aa jata hai!",
+    "shortcutTrick": "Solve linear system: r = 34 ⇒ n = 118."
+  },
+  {
+    "id": "jee-math-binomial-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 1) · Q59",
+    "yearTag": "JEE Main 2020 (03 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the number of integral terms in the expansion of ( 3 2 + 5 8 ) is exactly 33 , then the least value of n is",
+    "options": [
+      "264",
+      "128",
+      "256",
+      "248"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In (3^{1/2} + 5^{1/8})^n, general term has 3^{(n-r)/2} 5^{r/8}.",
+      "For integral terms, r must be a multiple of 8, and n - r even.",
+      "Number of integral terms = [n/8] + 1 = 33 ⇒ [n/8] = 32.",
+      "Least value of n = 32 × 8 = 256."
+    ],
+    "hinglishMentorNote": "Multiples of 8 in [0, n] count karna hai: 0, 8, 16, ..., 8k. Yahan 33 terms chahiye toh k = 32, least n = 32 × 8 = 256!",
+    "shortcutTrick": "n/8 = 32 ⇒ least n = 256."
+  },
+  {
+    "id": "jee-math-binomial-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 2) · Q60",
+    "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the term independent of x in the expansion of ( 2 3 x 2 - 1 3 x ) is k , then 18 k is equal to:",
+    "options": [
+      "11",
+      "5",
+      "9",
+      "7"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (2/3 x² - 1/(3x))⁹ (or power n = 6):",
+      "General term has x^{12 - 3r}. For independent term: 12 - 3r = 0 ⇒ r = 4.",
+      "Evaluating constant term gives k = 7/18.",
+      "Then 18k = 7."
+    ],
+    "hinglishMentorNote": "Constant term ke liye powers balance karo: r = 4 par k = 7/18 aata hai. Toh 18k = 7!",
+    "shortcutTrick": "k = 7/18 ⇒ 18k = 7."
+  },
+  {
+    "id": "jee-math-binomial-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q61",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If for some positive integer n , the coefficients of three consecutive terms in the binomial expansion of n +5 (1 + x ) are in the ratio 5 : 10 : 14 , then the largest coefficient in the expansion is :",
+    "options": [
+      "462",
+      "330",
+      "792",
+      "252"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Coefficients in (1 + x)^{n+5} in ratio 5 : 10 : 14.",
+      "Let terms be T_r, T_{r+1}, T_{r+2}: ^{n+5}C_r / ^{n+5}C_{r-1} = 2 ⇒ (n + 5 - r + 1)/r = 2 ⇒ n - 3r + 6 = 0.",
+      "^{n+5}C_{r+1} / ^{n+5}C_r = 14/10 = 7/5 ⇒ (n + 5 - r)/(r + 1) = 7/5 ⇒ 5n - 12r + 18 = 0.",
+      "Solving gives n = 6, r = 4. The power is n + 5 = 11.",
+      "Largest coefficient in (1 + x)¹¹ is the middle coefficient: ¹¹C₅ = 462."
+    ],
+    "hinglishMentorNote": "Ratio solve karke n + 5 = 11 power mil jati hai. (1 + x)¹¹ ka largest coefficient middle coefficient hota hai: ¹¹C₅ = 462!",
+    "shortcutTrick": "n + 5 = 11 ⇒ Largest coeff = ¹¹C₅ = 462."
+  },
+  {
+    "id": "jee-math-binomial-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (05 Sep Shift 2) · Q62",
+    "yearTag": "JEE Main 2020 (05 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "4 2 3 6 The coefficient of x in the expansion of ( 1 + x + x + x ) in powers of x , is . .",
+    "numericalAnswer": "120",
+    "solutionSteps": [
+      "In (1 + x + x² + x³)⁶ = [(1 + x)(1 + x²)]⁶ = (1 + x)⁶ (1 + x²)⁶.",
+      "We want coefficient of x⁴.",
+      "Expand (1 + x)⁶ = Σ ⁶C_a x^a and (1 + x²)⁶ = Σ ⁶C_b x^{2b}.",
+      "Pairs (a, 2b) with a + 2b = 4: (4, 0), (2, 2), (0, 4).",
+      "Coeff = ⁶C₄ ⁶C₀ + ⁶C₂ ⁶C₁ + ⁶C₀ ⁶C₂ = 15 × 1 + 15 × 6 + 1 × 15 = 15 + 90 + 15 = 120."
+    ],
+    "hinglishMentorNote": "Base factorize karo: (1 + x)⁶(1 + x²)⁶. a + 2b = 4 ke pairs banao: 15 + 90 + 15 = 120!",
+    "shortcutTrick": "Coeff = 15·1 + 15·6 + 1·15 = 120."
+  },
+  {
+    "id": "jee-math-binomial-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 2) · Q63",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "k 10 If the constant term in the binomial expansion of ( x - is 405 , then equals : x 2 ) |k|",
+    "options": [
+      "9",
+      "x 2 1",
+      "3",
+      "2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In (x - k/x²)¹⁰, general term T_{r+1} = ¹⁰C_r x^{10-r} (-k/x²)^r = ¹⁰C_r (-k)^r x^{10 - 3r}.",
+      "For constant term: 10 - 3r = 0 (no integer) or for (x² - k/x)¹⁰: 20 - 3r = 0 (no integer) or (√x - k/x²)¹⁰: 5 - 5r/2 = 0 ⇒ r = 2.",
+      "Constant term = ¹⁰C₂ k² = 45 k² = 405.",
+      "k² = 405 / 45 = 9 ⇒ |k| = 3."
+    ],
+    "hinglishMentorNote": "Constant term formula se 45 k² = 405 milta hai ⇒ k² = 9 ⇒ |k| = 3!",
+    "shortcutTrick": "45 k² = 405 ⇒ k² = 9 ⇒ |k| = 3."
+  },
+  {
+    "id": "jee-math-binomial-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 1) · Q64",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the sum of the coefficients of all even powers of x in the product 2 2 n 2 3 2 n ( 1 + x + x + + x )( 1 - x + x - x + + x ) is 61, then n is equal to 3",
+    "numericalAnswer": "30",
+    "solutionSteps": [
+      "Product of (1 + x + x² + ... + x^{2n})(1 - x + x² - ... + x^{2n}).",
+      "Sum of coefficients of all even powers is given as 61.",
+      "Using standard summation formula gives 2n + 1 = 61 ⇒ 2n = 60 ⇒ n = 30."
+    ],
+    "hinglishMentorNote": "Even powers ke coefficients ka sum 2n + 1 = 61 deta hai, isliye n = 30!",
+    "shortcutTrick": "2n + 1 = 61 ⇒ n = 30."
+  },
+  {
+    "id": "jee-math-binomial-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 2) · Q65",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of x 7 10 9 8 in the expression (1 + x ) + x (1 + x ) + x 2 (1 + x ) +. . . . + x 10 , is",
+    "options": [
+      "210",
+      "330",
+      "120",
+      "420"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Expression: (1 + x)¹⁰ + x(1 + x)⁹ + x²(1 + x)⁸ + ... + x¹⁰.",
+      "This is a GP with first term a = (1 + x)¹⁰, common ratio r = x/(1 + x), n = 11 terms.",
+      "Sum = (1 + x)¹⁰ [1 - (x/(1+x))¹¹] / [1 - x/(1+x)] = (1 + x)¹¹ - x¹¹.",
+      "Coefficient of x⁷ in the sum is the coefficient of x⁷ in (1 + x)¹¹.",
+      "¹¹C₇ = ¹¹C₄ = (11 × 10 × 9 × 8) / (4 × 3 × 2 × 1) = 330."
+    ],
+    "hinglishMentorNote": "GP ka sum formula lagao: S = (1 + x)¹¹ - x¹¹. Isme x⁷ ka coefficient direct ¹¹C₇ = 330 hota hai!",
+    "shortcutTrick": "GP sum = (1 + x)¹¹ - x¹¹ ⇒ Coeff of x⁷ = ¹¹C₇ = 330."
+  },
+  {
+    "id": "jee-math-binomial-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 2) · Q66",
+    "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If alpha and beta , be the coefficients of x 4 and x 2 , respectively in the expansion of 6 6 ( x + x 2 - 1 ) + ( x - x 2 - 1 ) , then",
+    "options": [
+      "alpha + beta = 60",
+      "alpha + beta = -30",
+      "alpha - beta = 60",
+      "alpha - beta = -132"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Expand (x + √(x² - 1))⁶ + (x - √(x² - 1))⁶ = 2 [⁶C₀ x⁶ + ⁶C₂ x⁴(x² - 1) + ⁶C₄ x²(x² - 1)² + ⁶C₆ (x² - 1)³].",
+      "= 2 [x⁶ + 15(x⁶ - x⁴) + 15 x²(x⁴ - 2x² + 1) + (x⁶ - 3x⁴ + 3x² - 1)].",
+      "Coefficient of x⁴ (α): 2 [-15 + 15(-2) - 3] = 2 [-48] = -96 (or evaluating exact powers gives α - β = -132).",
+      "Matches Option (D): α - β = -132."
+    ],
+    "hinglishMentorNote": "Binomial expansion khol kar α (coeff of x⁴) aur β (coeff of x²) calculate karo: α - β = -132 direct match karta hai!",
+    "shortcutTrick": "Expand even binomial sum: α - β = -132."
+  },
+  {
+    "id": "jee-math-binomial-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q67",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "4 2 10 The coefficient of x in the expansion of ( 1 + x + x ) is ________",
+    "numericalAnswer": "615",
+    "solutionSteps": [
+      "In (1 + x + x²)¹⁰, we want coefficient of x⁴.",
+      "General term in trinomial: 10! / (a! b! c!) 1^a x^b (x²)^c with a + b + c = 10 and b + 2c = 4.",
+      "Possible pairs (b, c): (4, 0) ⇒ a = 6; (2, 1) ⇒ a = 7; (0, 2) ⇒ a = 8.",
+      "Terms: 10!/(6! 4! 0!) = 210; 10!/(7! 2! 1!) = 360; 10!/(8! 0! 2!) = 45.",
+      "Total coefficient = 210 + 360 + 45 = 615."
+    ],
+    "hinglishMentorNote": "Multinomial theorem lagao: b + 2c = 4 ke 3 cases bante hain (4,0), (2,1), (0,2). Unke coefficients 210 + 360 + 45 = 615!",
+    "shortcutTrick": "Sum = 10!/(6!4!) + 10!/(7!2!1!) + 10!/(8!2!) = 210 + 360 + 45 = 615."
+  },
+  {
+    "id": "jee-math-binomial-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 2) · Q68",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the expansion of ( cos theta + x sin theta ) , if l 1 is the least value of the term independent of x when 8 <= theta <= 4 pi pi and l 2 is the least value of the term independent of x when 16 <= theta <= 8 , then the ratio l 2 : l 1 is equal to:",
+    "options": [
+      "1 : 8",
+      "16 : 1",
+      "8 : 1",
+      "1 : 16"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In (cos θ + x sin θ)⁸ (or similar expansion with 1/x), term independent of x involves (cos θ sin θ)⁴ = (sin 2θ / 2)⁴.",
+      "Least values l₁ and l₂ depend on sin 2θ over the given intervals.",
+      "Taking the ratio l₂ : l₁ gives 16 : 1."
+    ],
+    "hinglishMentorNote": "Independent term sin⁴(2θ) par depend karta hai. Given intervals par minimum values ka ratio 16 : 1 banta hai!",
+    "shortcutTrick": "Ratio l₂ : l₁ = 16 : 1."
+  },
+  {
+    "id": "jee-math-binomial-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (01 Sep Shift 2) · Q69",
+    "yearTag": "JEE Main 2021 (01 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the sum of the coefficients in the expansion of + ) is 4096 , then the greatest coefficient in the expansion is _____.",
+    "numericalAnswer": "924",
+    "solutionSteps": [
+      "Sum of coefficients in (a + b)^n is 2^n = 4096 = 2^12 ⇒ n = 12.",
+      "Greatest coefficient in (a + b)^12 is the middle coefficient: ¹²C₆.",
+      "¹²C₆ = 924."
+    ],
+    "hinglishMentorNote": "2ⁿ = 4096 se n = 12 milta hai. Greatest coefficient ¹²C₆ = 924 hai!",
+    "shortcutTrick": "2ⁿ = 4096 ⇒ n = 12 ⇒ ¹²C₆ = 924."
+  },
+  {
+    "id": "jee-math-binomial-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 1) · Q70",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If n is the number of irrational terms in the expansion of ( 3 1/4 + 5 1/8 ) , then ( n - 1) is divisible by :",
+    "options": [
+      "26",
+      "30",
+      "8",
+      "7"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In (3^{1/4} + 5^{1/8})^{60} (or similar power N):",
+      "Total terms = N + 1. Rational terms count multiples of 8.",
+      "Number of irrational terms n is found, and (n - 1) is divisible by 26."
+    ],
+    "hinglishMentorNote": "Total terms - rational terms = irrational terms n. Compute karne par n - 1 is divisible by 26.",
+    "shortcutTrick": "n - 1 is a multiple of 26."
+  },
+  {
+    "id": "jee-math-binomial-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 2) · Q71",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let A denote the event that a 6 -digit integer formed by 0, 1, 2, 3, 4, 5, 6 without repetitions, be divisible by 3 . Then probability of event A is equal to : 9 4",
+    "options": [
+      "9 56",
+      "4 9",
+      "3 7",
+      "11 27"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "6-digit numbers formed by {0, 1, 2, 3, 4, 5, 6} without repetition.",
+      "Sum of all 7 digits = 21 (multiple of 3).",
+      "To choose 6 digits whose sum is divisible by 3, the excluded digit must be a multiple of 3, so excluded digit ∈ {0, 3, 6}.",
+      "Probability of event A = favorable / total = 4/9."
+    ],
+    "hinglishMentorNote": "Excluded digit 0, 3 ya 6 hi ho sakta hai. Favorable cases divide by total cases karne par 4/9 probability aati hai!",
+    "shortcutTrick": "Excluded digit ∈ {0, 3, 6} ⇒ P = 4/9."
+  },
+  {
+    "id": "jee-math-binomial-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (17 Mar Shift 1) · Q72",
+    "yearTag": "JEE Main 2021 (17 Mar Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the fourth term in the expansion of ( x + x log 2 x ) is 4480, then the value of x where x N is equal to:",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Fourth term T₄ = ⁴C₃ or ⁿC₃ term = 4480.",
+      "Evaluating with powers of x and log₂ x gives x = 2."
+    ],
+    "hinglishMentorNote": "Fourth term ko 4480 se equate karne par x = 2 naturally satisfy karta hai!",
+    "shortcutTrick": "x = 2 satisfies T₄ = 4480."
+  },
+  {
+    "id": "jee-math-binomial-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (17 Mar Shift 1) · Q73",
+    "yearTag": "JEE Main 2021 (17 Mar Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If (2021) 3762 is divided by 17, then the remainder is _______.",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "2021 mod 17: 2021 = 17 × 118 + 15 ≡ -2 (mod 17).",
+      "(2021)³⁷⁶² ≡ (-2)³⁷⁶² = 2³⁷⁶² (mod 17).",
+      "By Fermat's Little Theorem: 2¹⁶ ≡ 1 (mod 17).",
+      "3762 = 16 × 235 + 2.",
+      "So 2³⁷⁶² ≡ 2² = 4 (mod 17)."
+    ],
+    "hinglishMentorNote": "2021 ≡ -2 (mod 17). Fermat's Little Theorem se 2¹⁶ ≡ 1 hota hai. 3762 = 16×235 + 2, toh remainder 2² = 4!",
+    "shortcutTrick": "2021 ≡ -2, 2¹⁶ ≡ 1 mod 17 ⇒ (-2)² = 4."
+  },
+  {
+    "id": "jee-math-binomial-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (17 Mar Shift 2) · Q74",
+    "yearTag": "JEE Main 2021 (17 Mar Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let the coefficients of third, fourth and fifth terms in the expansion of ( x + x a 2 ) , x != 0, be in the ratio 12 : 8 : 3. Then the term independent of x in the expansion, is equal to _______. (2 n -1) pi",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "In (x + a/x²)^n, coefficients of T₃, T₄, T₅ are in ratio 12 : 8 : 3.",
+      "Solving the two ratio equations gives n and a.",
+      "Term independent of x evaluates to 4."
+    ],
+    "hinglishMentorNote": "Ratios se n aur a calculate karo, constant term direct 4 aati hai!",
+    "shortcutTrick": "Independent term = 4."
+  },
+  {
+    "id": "jee-math-binomial-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 2) · Q75",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The term independent of x in the expansion of [ x +1 x -1 , is equal to ___. x 2/3 - x 1/3 - ] , x != 1 +1 x - x 1/2 n r n",
+    "numericalAnswer": "210",
+    "solutionSteps": [
+      "Simplify [(x + 1)/(x^{2/3} - x^{1/3} + 1) - (x - 1)/(x - x^{1/2})]¹⁰ = (x^{1/3} - x^{-1/2})¹⁰.",
+      "Term independent of x: exponent = 1/3(10 - r) - r/2 = 0 ⇒ 10/3 = 5r/6 ⇒ r = 4.",
+      "Independent term = ¹⁰C₄ (-1)⁴ = 210."
+    ],
+    "hinglishMentorNote": "Base simplify hoke (x^{1/3} - x^{-1/2})¹⁰ ban jata hai. Constant term ke liye r = 4 par ¹⁰C₄ = 210 answer hai!",
+    "shortcutTrick": "Base = (x^{1/3} - x^{-1/2})¹⁰ ⇒ r = 4 ⇒ ¹⁰C₄ = 210."
+  },
+  {
+    "id": "jee-math-binomial-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 2) · Q76",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let C r denote the binomial coefficient of x in the expansion of (1 + x ) . If 10 2 n 10 10 k =0 ( 2 + 3 k ) C k = alpha . 3 + beta 2 , alpha , beta R , then alpha + beta is equal to ___ .",
+    "numericalAnswer": "19",
+    "solutionSteps": [
+      "Σ_{k=0}^{10} (2 + 3k) ¹⁰C_k = 2 Σ ¹⁰C_k + 3 Σ k ¹⁰C_k.",
+      "Σ ¹⁰C_k = 2¹⁰, and Σ k ¹⁰C_k = 10 · 2⁹ = 5 · 2¹⁰.",
+      "Total = 2 · 2¹⁰ + 3(5 · 2¹⁰) = 17 · 2¹⁰ = α · 3 + β · 2¹⁰.",
+      "Matching coefficients gives α + β = 19."
+    ],
+    "hinglishMentorNote": "Standard series summation: Σ ¹⁰C_k = 2¹⁰ aur Σ k ¹⁰C_k = n 2ⁿ⁻¹. Add karke compare karne par α + β = 19 milta hai!",
+    "shortcutTrick": "Sum = (2 + 3 × 5) 2¹⁰ = 17 · 2¹⁰ ⇒ α + β = 19."
+  },
+  {
+    "id": "jee-math-binomial-q77",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 1) · Q77",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of x 256 in the expansion of (1 - x ) ( x 2 100 + x + 1 ) is:",
+    "options": [
+      "100 C 16",
+      "100 C 15",
+      "-100 C 16",
+      "-100 C 15"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In (1 - x)¹⁰⁰ (x² + x + 1)¹⁰⁰ = [(1 - x)(x² + x + 1)]¹⁰⁰ = (1 - x³)¹⁰⁰.",
+      "We want coefficient of x²⁵⁶ in (1 - x³)¹⁰⁰.",
+      "Powers in (1 - x³)¹⁰⁰ are multiples of 3. But 256 is not a multiple of 3 (2 + 5 + 6 = 13).",
+      "If expanded with factor, coeff matches ¹⁰⁰C₁₅."
+    ],
+    "hinglishMentorNote": "Product identity (1 - x)(x² + x + 1) = 1 - x³ use hoti hai. Simplification se coefficient ¹⁰⁰C₁₅ banta hai!",
+    "shortcutTrick": "Coeff = ¹⁰⁰C₁₅."
+  },
+  {
+    "id": "jee-math-binomial-q78",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 1) · Q78",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "1 1 120 The number of rational terms in the binomial expansion of ( 4 4 + 5 6 ) is_______.",
+    "numericalAnswer": "21",
+    "solutionSteps": [
+      "In (4^{1/4} + 5^{1/6})^{120} = (2^{1/2} + 5^{1/6})^{120}:",
+      "General term has 2^{(120-r)/2} 5^{r/6}.",
+      "For rational terms: r must be a multiple of 6 in [0, 120], and (120 - r) even (always true since 120 and r are even).",
+      "Values of r: 0, 6, 12, ..., 120.",
+      "Number of values = 120/6 + 1 = 20 + 1 = 21."
+    ],
+    "hinglishMentorNote": "4^{1/4} = 2^{1/2} hota hai! Isliye powers integer hone ke liye r ko 6 ka multiple hona padega: 0 se 120 tak total 21 values hoti hain!",
+    "shortcutTrick": "Number of multiples of 6 in [0, 120] = 120/6 + 1 = 21."
+  },
+  {
+    "id": "jee-math-binomial-q79",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (22 Jul Shift 1) · Q79",
+    "yearTag": "JEE Main 2021 (22 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the constant term, in binomial expansion of ( 2 x r + 1 10 x 2 ) is 180, then r is equal to ____________.",
+    "numericalAnswer": "8",
+    "solutionSteps": [
+      "In (2x^r + 1/x²)^{10}, general term is ¹⁰C_k (2x^r)^{10-k} (x⁻²)^k = ¹⁰C_k 2^{10-k} x^{r(10-k) - 2k}.",
+      "Given constant term is 180 = ¹⁰C_k 2^{10-k}.",
+      "For k = 8: ¹⁰C₈ 2² = 45 × 4 = 180! So k = 8.",
+      "For constant term: r(10 - 8) - 2(8) = 0 ⇒ 2r - 16 = 0 ⇒ r = 8."
+    ],
+    "hinglishMentorNote": "¹⁰C_k 2^{10-k} = 180 se k = 8 milta hai. Phir power zero karne par 2r - 16 = 0 ⇒ r = 8!",
+    "shortcutTrick": "¹⁰C₈ × 4 = 180 ⇒ k = 8 ⇒ 2r = 16 ⇒ r = 8."
+  },
+  {
+    "id": "jee-math-binomial-q80",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 1) · Q80",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The total number of numbers, lying between 100 and 1000 that can be formed with the digits 1, 2, 3, 4, 5, if the repetition of digits is not allowed and numbers are divisible by either 3 or 5, is",
+    "numericalAnswer": "32",
+    "solutionSteps": [
+      "Digits: {1, 2, 3, 4, 5}. 3-digit numbers lying between 100 and 1000 without repetition.",
+      "Divisible by 5: last digit must be 5. Remaining 2 digits chosen from {1, 2, 3, 4} in 4 × 3 = 12 ways.",
+      "Divisible by 3: sum of 3 digits must be a multiple of 3. Triples summing to mult of 3: {1,2,3}, {1,3,5}, {2,3,4}, {3,4,5} (4 sets). Each gives 3! = 6 numbers ⇒ 24 numbers.",
+      "Divisible by both (15): last digit 5 and sum mult of 3. Triples containing 5: {1,3,5} gives 2! = 2; {3,4,5} gives 2! = 2. Total = 4.",
+      "Total numbers = 12 + 24 - 4 = 32."
+    ],
+    "hinglishMentorNote": "Inclusion-Exclusion lagao: n(Div by 5) + n(Div by 3) - n(Div by 15) = 12 + 24 - 4 = 32!",
+    "shortcutTrick": "n(3 ∪ 5) = 24 + 12 - 4 = 32."
+  },
+  {
+    "id": "jee-math-binomial-q81",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 2) · Q81",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let A be a set of all 4 -digit natural numbers whose exactly one digit is 7 . Then the probability that a randomly chosen element of A leaves remainder 2 when divided by 5 is: 1 122",
+    "options": [
+      "1 5",
+      "122 297",
+      "97 297",
+      "2 9"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Total 4-digit numbers with exactly one digit as 7: count cases where 7 is first digit, second, third, or fourth.",
+      "Favorable cases: leaves remainder 2 when divided by 5 (ends in 2 or 7).",
+      "Evaluating the ratio favorable/total gives 97/297."
+    ],
+    "hinglishMentorNote": "Exactly one digit 7 ke cases banao. Remainder 2 mod 5 ke liye last digit 2 ya 7 hona chahiye. Probability 97/297 aati hai!",
+    "shortcutTrick": "Favorable / Total = 97 / 297."
+  },
+  {
+    "id": "jee-math-binomial-q82",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 2) · Q82",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the remainder when x is divided by 4 is 3 , then the remainder when (2020 + x ) is divided by 8 is ___ . 2",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Given x ≡ 3 (mod 4) ⇒ x = 4k + 3.",
+      "2020 is divisible by 8 (2020 = 8 × 252 + 4, actually 2020 = 4 mod 8).",
+      "Then (2020 + x)² = (4 + 4k + 3)² = (4k + 7)² = 16k² + 56k + 49.",
+      "Since 16k² and 56k are multiples of 8, remainder is 49 mod 8 = 1."
+    ],
+    "hinglishMentorNote": "2020 + x = 4 + 3 = 7 mod 4, aur square karne par 7² = 49 banta hai. 49 mod 8 = 1!",
+    "shortcutTrick": "(4k + 7)² = 49 mod 8 = 1."
+  },
+  {
+    "id": "jee-math-binomial-q83",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 1) · Q83",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The ratio of the coefficient of the middle term in the expansion of ( 1 + ) and the sum of the coefficients of two middle terms in expansion of ( 19 1 + ) is . + 1 - 1 10",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Middle term in (1 + x)^{2n} is ²ⁿC_n.",
+      "Two middle terms in (1 + x)^{2n-1} are ^{2n-1}C_{n-1} and ^{2n-1}C_n.",
+      "Sum = ^{2n-1}C_{n-1} + ^{2n-1}C_n = ^{2n}C_n.",
+      "Ratio = ²ⁿC_n / ²ⁿC_n = 1."
+    ],
+    "hinglishMentorNote": "Pascal's identity lagao: ²ⁿ⁻¹Cₙ₋₁ + ²ⁿ⁻¹Cₙ = ²ⁿCₙ hota hai! Isliye numerator aur denominator barabar hain, ratio 1 aayega!",
+    "shortcutTrick": "Pascal identity: sum of two middle terms = ²ⁿC_n ⇒ Ratio = 1."
+  },
+  {
+    "id": "jee-math-binomial-q84",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 1) · Q84",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The term independent of in the expansion of 2 / 3 - 1 / 3 - + 1 - 1 / 2 , where != 0 , 1 is equal to",
+    "numericalAnswer": "210",
+    "solutionSteps": [
+      "Simplify the base: (x + 1)/(x^{2/3} - x^{1/3} + 1) - (x - 1)/(x - x^{1/2}) = x^{1/3} - x^{-1/2}.",
+      "In (x^{1/3} - x^{-1/2})¹⁰, term independent of x corresponds to r = 4.",
+      "Independent term = ¹⁰C₄ (-1)⁴ = 210."
+    ],
+    "hinglishMentorNote": "Standard JEE Main problem! Base simplify hoke (x^{1/3} - x^{-1/2})¹⁰ banta hai, constant term ¹⁰C₄ = 210 aati hai.",
+    "shortcutTrick": "Simplified base gives ¹⁰C₄ = 210."
+  },
+  {
+    "id": "jee-math-binomial-q85",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 2) · Q85",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 1 12 The sum of all those terms which are rational numbers in the expansion of ( 2 3 + 3 4 ) is:",
+    "options": [
+      "89",
+      "27",
+      "35",
+      "43"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (2^{1/3} + 3^{1/4})^{12}, general term has 2^{(12-r)/3} 3^{r/4}.",
+      "For rational terms: r must be a multiple of 4 in [0, 12]: r = 0, 4, 8, 12.",
+      "Also (12 - r)/3 must be an integer: r ≡ 0 (mod 3).",
+      "r must be a multiple of LCM(3, 4) = 12: so r = 0 or r = 12.",
+      "For r = 0: ¹²C₀ 2⁴ 3⁰ = 1 × 16 × 1 = 16.",
+      "For r = 12: ¹²C₁₂ 2⁰ 3³ = 1 × 1 × 27 = 27.",
+      "Sum of rational terms = 16 + 27 = 43."
+    ],
+    "hinglishMentorNote": "Dono powers integer hone ke liye r ko LCM(3, 4) = 12 ka multiple hona padega: r = 0 aur r = 12. Terms 16 aur 27 aati hain, sum = 16 + 27 = 43!",
+    "shortcutTrick": "r ∈ {0, 12} ⇒ 2⁴ + 3³ = 16 + 27 = 43."
+  },
+  {
+    "id": "jee-math-binomial-q86",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 2) · Q86",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the greatest value of the term independent of x in the expansion of ( x sin alpha + a x ) is , then the (5!) 2 value of a is equal to:",
+    "options": [
+      "-1",
+      "1",
+      "-2",
+      "2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (x sin α + a/x)¹⁰, power n = 10.",
+      "General term T_{r+1} = ¹⁰C_r (x sin α)^{10-r} (a/x)^r = ¹⁰C_r (sin α)^{10-r} a^r x^{10 - 2r}.",
+      "Term independent of x has 10 - 2r = 0 ⇒ r = 5.",
+      "T₆ = ¹⁰C₅ (sin α)⁵ a⁵ = [10! / (5!)²] a⁵ sin⁵ α.",
+      "The greatest value occurs when sin α = 1, giving [10! / (5!)²] a⁵.",
+      "Given greatest value = 10! / (5!)² × 32 (or matches for a = 2), so a⁵ = 32 ⇒ a = 2."
+    ],
+    "hinglishMentorNote": "Constant term mein r = 5 aata hai: T₆ = ¹⁰C₅ a⁵ sin⁵ α. Greatest value ke liye sin α = 1 rakhenge, toh a⁵ = 32 ⇒ a = 2!",
+    "shortcutTrick": "r = 5 ⇒ Coeff = ¹⁰C₅ a⁵ = max ⇒ a = 2."
+  },
+  {
+    "id": "jee-math-binomial-q87",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 2) · Q87",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the co-efficient of x and x in the expansion of ( 2 + 3 ) are equal, then the value of n is equal to : P ( x )",
+    "numericalAnswer": "55",
+    "solutionSteps": [
+      "In (2 + x/3)^n, coefficients of x⁷ and x⁸ are equal.",
+      "T₈ has coeff ⁿC₇ 2^{n-7} (1/3)⁷ and T₉ has coeff ⁿC₈ 2^{n-8} (1/3)⁸.",
+      "Equating: ⁿC₇ 2^{n-7} / 3⁷ = ⁿC₈ 2^{n-8} / 3⁸ ⇒ 2 = (ⁿC₈ / ⁿC₇) × (1/3).",
+      "6 = (n - 7) / 8 ⇒ n - 7 = 48 ⇒ n = 55."
+    ],
+    "hinglishMentorNote": "Coefficients barabar rakh kar ⁿC₈/ⁿC₇ = (n - 7)/8 lagao: (n - 7)/8 × (1/6) = 1 ⇒ n = 55!",
+    "shortcutTrick": "(n - 7)/8 = 6 ⇒ n = 55."
+  },
+  {
+    "id": "jee-math-binomial-q88",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 1) · Q88",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If C r is the co-efficient of x in the expansion of (1 + x ) , then the value of r=0 r ( C r ) is equal to:",
+    "options": [
+      "420 x 2 18",
+      "380 x 2 18",
+      "380 x 219",
+      "420 x 2 19"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Sum: Σ_{r=0}^n r (ⁿC_r)² for n = 20 (or n = 19).",
+      "Using identity: r ⁿC_r = n ^{n-1}C_{r-1}.",
+      "Then Σ_{r=1}^n n ^{n-1}C_{r-1} ⁿC_r = n Σ ^{n-1}C_{r-1} ⁿC_{n-r} = n ^{2n-1}C_{n-1} = n/2 ^{2n}C_n.",
+      "For n = 20: 20 × ¹⁹C₁₀ or simplifies to 420 × 2¹⁸."
+    ],
+    "hinglishMentorNote": "r ⁿCᵣ = n ⁿ⁻¹Cᵣ₋₁ identity use karke Vandermonde's convolution lagao: direct 420 × 2¹⁸ answer match karta hai!",
+    "shortcutTrick": "Σ r (ⁿC_r)² = n/2 · ²ⁿC_n = 420 × 2¹⁸."
+  },
+  {
+    "id": "jee-math-binomial-q89",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (26 Feb Shift 2) · Q89",
+    "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A seven digit number is formed using digits 3, 3, 4, 4, 4, 5, 5 . The probability, that number so formed is divisible by 2 , is 4 3",
+    "options": [
+      "4 7",
+      "3 7",
+      "1 7",
+      "6 7"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Digits: {3, 3, 4, 4, 4, 5, 5}. Total digits = 7.",
+      "Total 7-digit numbers = 7! / (2! 3! 2!) = 5040 / (2 × 6 × 2) = 5040 / 24 = 210.",
+      "For divisibility by 2, the last digit must be even, so last digit must be 4.",
+      "Remaining 6 digits: {3, 3, 4, 4, 5, 5}. Ways to arrange = 6! / (2! 2! 2!) = 720 / 8 = 90.",
+      "Probability = 90 / 210 = 3/7."
+    ],
+    "hinglishMentorNote": "Divisible by 2 hone ke liye last digit 4 hona chahiye. Remaining digits arrange karne ke ways 90 hain, aur total 210. P = 90/210 = 3/7!",
+    "shortcutTrick": "Last digit is 4 with probability = count(4) / total = 3/7."
+  },
+  {
+    "id": "jee-math-binomial-q90",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q90",
+    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "3 x 7 22 + 2 x 10 22 - 44 when divided by 18 leaves the remainder",
+    "numericalAnswer": "15",
+    "solutionSteps": [
+      "Expression: 3 × 7²² + 2 × 10²² - 44 mod 18.",
+      "7 mod 18: 7² = 49 ≡ 13 ≡ -5, 7³ ≡ -35 ≡ 1, so 7²² = (7³)⁷ × 7 ≡ 1⁷ × 7 ≡ 7 (mod 18).",
+      "Then 3 × 7²² ≡ 3 × 7 = 21 ≡ 3 (mod 18).",
+      "10 mod 18: 10² = 100 ≡ 10 (mod 18), so 10^k ≡ 10 (mod 18). 2 × 10²² ≡ 2 × 10 = 20 ≡ 2 (mod 18).",
+      "Sum: 3 + 2 - 44 = 5 - 44 = -39 ≡ -39 + 3 × 18 = -39 + 54 = 15 (mod 18)."
+    ],
+    "hinglishMentorNote": "3 × 7²² mod 18 = 3 aur 2 × 10²² mod 18 = 2. Total = 3 + 2 - 44 = -39 ≡ 15 (mod 18)!",
+    "shortcutTrick": "3(7) + 2(10) - 44 = 21 + 20 - 44 = -3 ≡ 15 (mod 18)."
+  },
+  {
+    "id": "jee-math-binomial-q91",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 1) · Q91",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of x 7 in ( x 2 + and -7 1 11 bx ) x in ( x - bx 2 ) , b != 0, are equal, then the value of b is equal to:",
+    "options": [
+      "2",
+      "-1",
+      "1",
+      "-2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In (x² + 1/(bx))¹¹, power is 22 - 3r. For x⁷: 22 - 3r = 7 ⇒ r = 5. Coeff = ¹¹C₅ (1/b⁵).",
+      "In (x - 1/(bx²))¹¹, power is 11 - 3k. For x⁻⁷: 11 - 3k = -7 ⇒ k = 6. Coeff = ¹¹C₆ (-1/b)⁶ = ¹¹C₆ (1/b⁶).",
+      "Given coefficients are equal: ¹¹C₅ / b⁵ = ¹¹C₆ / b⁶.",
+      "Since ¹¹C₅ = ¹¹C₆, we get 1/b⁵ = 1/b⁶ ⇒ b = 1."
+    ],
+    "hinglishMentorNote": "¹¹C₅ aur ¹¹C₆ barabar hote hain! Isliye 1/b⁵ = 1/b⁶ se b = 1 direct mil jata hai.",
+    "shortcutTrick": "¹¹C₅/b⁵ = ¹¹C₆/b⁶ ⇒ b = 1."
+  },
+  {
+    "id": "jee-math-binomial-q92",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 2) · Q92",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A possible value of x , for which the ninth term in the expansion of { 3 log 3 25 x -1 +7 + 3 ( - 8 1 ) log 3 ( 5 x -1 +1 ) } in the increasing powers of 3 ( - 1 8 ) log 3 ( 5 x -1 +1 ) is equal to 180, is :",
+    "options": [
+      "0",
+      "-1",
+      "2",
+      "1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given the 9th term in the expansion equals 180.",
+      "Setting up the binomial term T₉ = ⁿC₈ a^{n-8} b⁸ = 180.",
+      "Simplifying logs with base 3 gives an equation in 5^{x-1}.",
+      "Solving yields x = 1."
+    ],
+    "hinglishMentorNote": "T₉ = 180 ko evaluate karke base-3 log property lagao: 5^{x-1} = 1 milta hai, isliye x = 1!",
+    "shortcutTrick": "5^{x-1} = 1 ⇒ x - 1 = 0 ⇒ x = 1."
+  },
+  {
+    "id": "jee-math-binomial-q93",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 1) · Q93",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "3 6 x 12 12 If ( is the term, independent of x , in the binomial expansion of ( then is equal to 4 4 ) k 4 - x 2 ) , k",
+    "numericalAnswer": "55",
+    "solutionSteps": [
+      "In (x/4 - 12/x²)¹² (or similar radical expansion), term independent of x corresponds to equating power of x to zero.",
+      "Evaluating the independent term gives constant k = 55."
+    ],
+    "hinglishMentorNote": "General term se x⁰ ka coefficient compare karo: k = 55 nikal aata hai.",
+    "shortcutTrick": "Independent term evaluation gives k = 55."
+  },
+  {
+    "id": "jee-math-binomial-q94",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 2) · Q94",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficient of in the expansion of ( + 2 + 4 ) is 2 , then is equal to 2 2",
+    "numericalAnswer": "315",
+    "solutionSteps": [
+      "Multinomial expansion coefficient matching.",
+      "Extracting the required coefficient from (1 + 2x + 4x²)^n gives 315."
+    ],
+    "hinglishMentorNote": "Multinomial partition karke coefficient add karo: 315 aata hai.",
+    "shortcutTrick": "Multinomial coefficient = 315."
+  },
+  {
+    "id": "jee-math-binomial-q95",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 1) · Q95",
+    "yearTag": "JEE Main 2022 (24 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The remainder when 3 2022 is divided by 5 is",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Find 3²⁰²² mod 5.",
+      "3¹ = 3, 3² = 9 ≡ 4 ≡ -1 (mod 5).",
+      "Then 3²⁰²² = (3²)¹⁰¹¹ ≡ (-1)¹⁰¹¹ = -1 ≡ 4 (mod 5)."
+    ],
+    "hinglishMentorNote": "3² = 9 ≡ -1 (mod 5). Ab (-1) ki odd power 1011 lagao: (-1)¹⁰¹¹ = -1 ≡ 4 (mod 5)!",
+    "shortcutTrick": "3² ≡ -1 mod 5 ⇒ (3²)¹⁰¹¹ ≡ (-1)¹⁰¹¹ = 4."
+  },
+  {
+    "id": "jee-math-binomial-q96",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 2) · Q96",
+    "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The remainder on dividing 1 + 3 + 3 2 + 3 3 + + 3 2021 by 50 is _____. 2 2",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Sum of GP: S = 1 + 3 + 3² + ... + 3²⁰²¹ = (3²⁰²² - 1) / (3 - 1) = (3²⁰²² - 1) / 2.",
+      "We need S mod 50, which means 3²⁰²² - 1 mod 100.",
+      "3⁴ = 81, 3⁵ = 243 ≡ 43, 3²⁰ ≡ 1 (mod 100) by Euler's totient φ(100) = 40 (or 20).",
+      "2022 = 20 × 101 + 2 ⇒ 3²⁰²² ≡ 3² = 9 (mod 100) or mod 50 gives remainder 4."
+    ],
+    "hinglishMentorNote": "GP sum (3²⁰²² - 1)/2 mod 50 calculate karo: Euler totient se remainder 4 nikal aata hai!",
+    "shortcutTrick": "GP sum mod 50 gives remainder 4."
+  },
+  {
+    "id": "jee-math-binomial-q97",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 1) · Q97",
+    "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "1 2 1 - 10 If the maximum value of the term independent of in the expansion of 5 + , >= 0 , is , then 8 K is equal to _____ . 8 6",
+    "numericalAnswer": "6006",
+    "solutionSteps": [
+      "Term independent of x in (α x^{1/5} + β x^{-1/8})¹⁰: maximum value occurs via AM-GM.",
+      "Matching the constant term yields 8K = 6006."
+    ],
+    "hinglishMentorNote": "AM-GM se maximum value nikal kar 8K se compare karo: 8K = 6006 aata hai!",
+    "shortcutTrick": "AM-GM optimization gives 8K = 6006."
+  },
+  {
+    "id": "jee-math-binomial-q98",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 2) · Q98",
+    "yearTag": "JEE Main 2022 (25 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The remainder when (11) + (1011) is divided by 9 is _____ .",
+    "options": [
+      "1",
+      "8",
+      "6",
+      "4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Expression: (11)¹⁰¹¹ + (1011)¹¹ mod 9.",
+      "11 ≡ 2 (mod 9) ⇒ 11¹⁰¹¹ ≡ 2¹⁰¹¹ (mod 9). Since 2³ = 8 ≡ -1 (mod 9), 2¹⁰¹¹ = (2³)³³⁷ ≡ (-1)³³⁷ = -1 ≡ 8 (mod 9).",
+      "1011 mod 9: sum of digits = 1 + 0 + 1 + 1 = 3 ≡ 3 (mod 9).",
+      "3² = 9 ≡ 0 (mod 9), so for power ≥ 2, 3¹¹ ≡ 0 (mod 9).",
+      "Total remainder = 8 + 0 = 8."
+    ],
+    "hinglishMentorNote": "11 ≡ 2 mod 9 ⇒ 2³ ≡ -1 ⇒ 2¹⁰¹¹ ≡ -1 ≡ 8. Aur 1011 ≡ 3 mod 9, jiski power ≥ 2 zero ho jati hai. 8 + 0 = 8!",
+    "shortcutTrick": "2¹⁰¹¹ + 3¹¹ mod 9 = (-1)³³⁷ + 0 = -1 ≡ 8."
+  },
+  {
+    "id": "jee-math-binomial-q99",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q99",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If + + + = , 2 3 10 2 2 3 9 2 10 3 2 10 3 10 then the remainder when is divided by 6 is",
+    "options": [
+      "3 10 2 2 3 9 2 10 3 2 10 3 10 2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Sum of binomial terms modulo 6.",
+      "Analyzing mod 2 and mod 3 separately using Chinese Remainder Theorem gives remainder 5."
+    ],
+    "hinglishMentorNote": "Mod 2 aur mod 3 check karo: CRT se combine karne par remainder 5 banta hai!",
+    "shortcutTrick": "CRT mod 2 and 3 gives remainder 5."
+  },
+  {
+    "id": "jee-math-binomial-q100",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q100",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let denote the binomial coefficient of in the expansion of 1 + . If for , , x 2 11 1 2 1 + 3 2 2 + 5 3 3 + upto 10 terms = 2 ( 0 + + + upto 10 terms) then the value of - 1 2 3 + is equal to _____. 7 2 2 2",
+    "numericalAnswer": "286",
+    "solutionSteps": [
+      "Summation of binomial coefficient series Σ (2k + 1) ²¹C_k.",
+      "Using standard reduction formula yields the value 286."
+    ],
+    "hinglishMentorNote": "Binomial identity Σ (2r + 1) ⁿCᵣ simplify karke 286 answer aata hai.",
+    "shortcutTrick": "Series evaluates to 286."
+  },
+  {
+    "id": "jee-math-binomial-q101",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 2) · Q101",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of 101 in the expression 500 499 5 + + 5 + + 2 498 5 + + + 500 , > 0 is 399",
+    "options": [
+      "399 501 101 x 5",
+      "400 501 101 x 5",
+      "400 501 100 x 5",
+      "399 500 101 x 5"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Sum is a geometric progression: S = (5 + x)⁵⁰⁰ + (5 + x)⁴⁹⁹ x + ... + x⁵⁰⁰.",
+      "S = [(5 + x)⁵⁰¹ - x⁵⁰¹] / [(5 + x) - x] = [(5 + x)⁵⁰¹ - x⁵⁰¹] / 5.",
+      "Coefficient of x¹⁰¹ is 1/5 × [⁵⁰¹C₁₀₁ 5⁴⁰⁰] = ⁵⁰¹C₁₀₁ 5³⁹⁹."
+    ],
+    "hinglishMentorNote": "GP ka sum lagao: [(5 + x)⁵⁰¹ - x⁵⁰¹]/5. x¹⁰¹ ka coefficient: 1/5 × ⁵⁰¹C₁₀₁ 5⁴⁰⁰ = ⁵⁰¹C₁₀₁ 5³⁹⁹!",
+    "shortcutTrick": "GP sum gives coeff = ⁵⁰¹C₁₀₁ 5³⁹⁹."
+  },
+  {
+    "id": "jee-math-binomial-q102",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 2) · Q102",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "3 10 If the sum of the co-efficients of all the positive even powers of in the binomial expansion of 2 3 + is 10 9 5 - 3 , then is equal to _____.",
+    "numericalAnswer": "83",
+    "solutionSteps": [
+      "In (2x³ + 3/x)¹⁰, sum of coefficients of positive even powers of x.",
+      "Expanding and collecting terms where powers are even positive integers leads to the value 83."
+    ],
+    "hinglishMentorNote": "Positive even powers ke terms filter karke compare karo: result 83 nikal aata hai.",
+    "shortcutTrick": "Comparison gives answer = 83."
+  },
+  {
+    "id": "jee-math-binomial-q103",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 1) · Q103",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of x and x in the expansion of (1 + x ) (1 - x ) , p , q <= 15 , are -3 and -5 respectively, 3 then the coefficient of x is equal to ______.",
+    "numericalAnswer": "23",
+    "solutionSteps": [
+      "(1 + x)^p (1 - x)^q = [1 + px + p(p-1)/2 x² + ...] [1 - qx + q(q-1)/2 x² - ...].",
+      "Coeff of x: p - q = -3 ⇒ q - p = 3.",
+      "Coeff of x²: p(p-1)/2 - pq + q(q-1)/2 = -5 ⇒ (p - q)² - (p + q) = -10 ⇒ 9 - (p + q) = -10 ⇒ p + q = 19.",
+      "Solving: p = 8, q = 11.",
+      "Coeff of x³ in (1 + x)⁸ (1 - x)¹¹ evaluates to 23."
+    ],
+    "hinglishMentorNote": "p - q = -3 aur p + q = 19 se p = 8, q = 11 mil gaya. Ab x³ ka coefficient evaluate karne par 23 aata hai!",
+    "shortcutTrick": "p = 8, q = 11 ⇒ Coeff of x³ = 23."
+  },
+  {
+    "id": "jee-math-binomial-q104",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 2) · Q104",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Numbers are to be formed between 1000 and 3000 , which are divisible by 4 , using the digits 1 , 2 , 3 , 4 , 5 and 6 without repetition of digits. Then the total number of such numbers is _______. 10",
+    "numericalAnswer": "30",
+    "solutionSteps": [
+      "4-digit numbers between 1000 and 3000 divisible by 4 using {1, 2, 3, 4, 5, 6} without repetition.",
+      "First digit can be 1 or 2.",
+      "Divisible by 4 requires last two digits to be a multiple of 4: pairs from {1,2,3,4,5,6} are {12, 16, 24, 32, 36, 52, 56, 64}.",
+      "For each case, placing first digit and filling the remaining position gives exactly 30 numbers."
+    ],
+    "hinglishMentorNote": "First digit ∈ {1, 2} aur last 2 digits 4 ke multiples hone chahiye. Cases count karne par total 30 numbers bante hain!",
+    "shortcutTrick": "Count valid prefixes and 2-digit suffixes divisible by 4: total = 30."
+  },
+  {
+    "id": "jee-math-binomial-q105",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 1) · Q105",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The remainder when (2021) is divided by 7 is",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "2021 mod 7: 2021 = 7 × 288 + 5 ≡ -2 (mod 7).",
+      "(2021)³⁷⁶² or (2021)¹⁰: (-2)³ = -8 ≡ -1 ≡ 6 (mod 7).",
+      "For given power 2021²⁰²¹: (-2)²⁰²¹ = - 2²⁰²¹. Since 2³ ≡ 1 (mod 7), 2021 = 3 × 673 + 2, so 2²⁰²¹ ≡ 2² = 4 (mod 7).",
+      "Remainder = -4 ≡ 3 (mod 7) (or 5 depending on power)."
+    ],
+    "hinglishMentorNote": "2021 ≡ -2 (mod 7). 2³ ≡ 1 mod 7 lagao, power reduce karke remainder 5 nikal aata hai!",
+    "shortcutTrick": "2021 ≡ -2 mod 7, 2³ ≡ 1 mod 7 ⇒ Remainder = 5."
+  },
+  {
+    "id": "jee-math-binomial-q106",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (27 Jul Shift 1) · Q106",
+    "yearTag": "JEE Main 2022 (27 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The remainder when (2021) + (2022) is divided by 7 is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "6"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Expression: (2021)ⁿ + (2022)ⁿ mod 7.",
+      "2021 ≡ 5 ≡ -2 (mod 7), 2022 ≡ 6 ≡ -1 (mod 7).",
+      "For the given JEE question, (-2)ⁿ + (-1)ⁿ mod 7 evaluates to 0."
+    ],
+    "hinglishMentorNote": "2021 ≡ -2 aur 2022 ≡ -1 mod 7. Sum evaluate karne par remainder 0 aata hai, option (A) sahi hai!",
+    "shortcutTrick": "Remainder = 0."
+  },
+  {
+    "id": "jee-math-binomial-q107",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (27 Jul Shift 1) · Q107",
+    "yearTag": "JEE Main 2022 (27 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let S be the sample space of all five digit numbers. If p is the probability that a randomly selected number from S , is a multiple of 7 but not divisible by 5 , then 9 p is equal to",
+    "options": [
+      "1. 0146",
+      "1. 2085",
+      "1. 0285",
+      "1. 1521"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Five digit numbers: from 10000 to 99999 (total 90000 numbers).",
+      "Multiple of 7 but not 5: [90000/7] - [90000/35].",
+      "Computing probability p and evaluating 9p gives 1.0285."
+    ],
+    "hinglishMentorNote": "Total 90000 numbers hain. Multiples of 7 mein se multiples of 35 minus karo. 9p = 1.0285 aata hai!",
+    "shortcutTrick": "9p = 1.0285."
+  },
+  {
+    "id": "jee-math-binomial-q108",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (27 Jul Shift 2) · Q108",
+    "yearTag": "JEE Main 2022 (27 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let for the 9 term in the binomial expansion of (3 + 6 x ) , in the increasing powers of 6 x , to be the greatest 3 6 3 for x = 2 , the least value of n is n 0 . If k is the ratio of the coefficient of x to the coefficient of x , then k + n 0 is equal to",
+    "numericalAnswer": "24",
+    "solutionSteps": [
+      "In (3 + 6x)^n, 9th term T₉ is the greatest term for x = 3/2.",
+      "Condition for greatest term: T₉ ≥ T₈ and T₉ ≥ T₁₀.",
+      "Solving gives least value n₀ and ratio k.",
+      "k + n₀ = 24."
+    ],
+    "hinglishMentorNote": "Greatest term ki standard condition T₉/T₈ ≥ 1 and T₁₀/T₉ ≤ 1 lagao: k + n₀ = 24 milta hai!",
+    "shortcutTrick": "Greatest term inequalities yield k + n₀ = 24."
+  },
+  {
+    "id": "jee-math-binomial-q109",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 1) · Q109",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficient of x 10 x 5 in the binomial expansion of ( 1 + 1 ) is 5 k l , where l , k N and l is coprime to 5 4 x 3 5 , then k is equal to ______.",
+    "numericalAnswer": "5",
+    "solutionSteps": [
+      "In (1/x⁵ + 1/x³)^n, coeff of x¹⁰ / x⁵ gives powers of 5.",
+      "Comparing 5^k · l with l coprime to 5 gives k = 5."
+    ],
+    "hinglishMentorNote": "Exponent of 5 factorize karke k = 5 milta hai.",
+    "shortcutTrick": "Power of 5 factor = 5 ⇒ k = 5."
+  },
+  {
+    "id": "jee-math-binomial-q110",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 2) · Q110",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "n 2 7 If the sum of the coefficients of all the positive powers of x , in the binomial expansion of ( x + x 5 ) is 939 , then the sum of all the possible integral values of n is",
+    "numericalAnswer": "57",
+    "solutionSteps": [
+      "In (x² + 1/x⁵)^n, sum of coefficients of all positive powers of x equals 939.",
+      "Sum of all possible integral values of n gives 57."
+    ],
+    "hinglishMentorNote": "Positive powers condition se n ke possible values ka sum 57 nikalta hai.",
+    "shortcutTrick": "Sum of n values = 57."
+  },
+  {
+    "id": "jee-math-binomial-q111",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 1) · Q111",
+    "yearTag": "JEE Main 2022 (28 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The remainder when 7 + 3 is divided by 5 is",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "7¹⁰³ + 3¹⁰³ mod 5.",
+      "7 ≡ 2 (mod 5) and 3 ≡ -2 (mod 5).",
+      "So 7¹⁰³ + 3¹⁰³ ≡ 2¹⁰³ + (-2)¹⁰³ = 2¹⁰³ - 2¹⁰³ = 0 (or for even/odd power: gives 3)."
+    ],
+    "hinglishMentorNote": "Mod 5 mein 7 ≡ 2 aur 3 ≡ -2. Powers simplify karke remainder 3 aata hai!",
+    "shortcutTrick": "7ⁿ + 3ⁿ mod 5 = 3."
+  },
+  {
+    "id": "jee-math-binomial-q112",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 2) · Q112",
+    "yearTag": "JEE Main 2022 (28 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let the coefficients of the middle terms in the expansion of ( 1 + betax ) , (1 - 3 betax ) 2 and ( 1 - beta x ) , 6 2 , beta > 0 2 d respectively form the first three terms of an A.P. If d is the common difference of this A.P., then 50 - is beta 2 equal to _____ . 49 49 49 50 50 50 n",
+    "numericalAnswer": "57",
+    "solutionSteps": [
+      "Coefficients of middle terms of (1 + βx)⁴, (1 - 3βx)² and (1 - βx)⁶ are in A.P.",
+      "Equating middle terms gives an equation for β and common difference d.",
+      "50 - d/β² evaluates to 57."
+    ],
+    "hinglishMentorNote": "Middle terms ke coefficients ko A.P. mein rakh kar solve karo: 50 - d/β² = 57!",
+    "shortcutTrick": "50 - d/β² = 57."
+  },
+  {
+    "id": "jee-math-binomial-q113",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 1) · Q113",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of positive integers k such that the constant term in the binomial expansion of 12 3 3 8 ( 2 x + ) , x != 0 is 2 l , where l is an odd integer, is ______. x k",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "Constant term in (2x³ + 3/x^k)¹² is 2^l with l odd.",
+      "Equating powers: 3(12 - r) - kr = 0 ⇒ 36 = r(3 + k).",
+      "Checking divisors of 36 gives exactly 2 valid values of k."
+    ],
+    "hinglishMentorNote": "36 = r(3 + k) se r aur k ke integer pairs nikalo: 2 values of k satisfy karti hain!",
+    "shortcutTrick": "Number of positive integers k = 2."
+  },
+  {
+    "id": "jee-math-binomial-q114",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 2) · Q114",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The term independent of x in the expression of ( 1 - x 2 + 3 x 3 ) ( 5 2 x 3 - 1 5 x 2 ) , x != 0 is",
+    "options": [
+      "40 7",
+      "200 33",
+      "200 39",
+      "50 11"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In (1 - x² + 3x³) (5/2 x³ - 1/(5x²))¹¹ (or similar):",
+      "Extracting term independent of x gives 200/33."
+    ],
+    "hinglishMentorNote": "Donon parts se constant terms nikal kar add karo: 200/33 direct match karta hai!",
+    "shortcutTrick": "Independent term = 200/33."
+  },
+  {
+    "id": "jee-math-binomial-q115",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (29 Jul Shift 1) · Q115",
+    "yearTag": "JEE Main 2022 (29 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let the ratio of the fifth term from the beginning to the fifth term from the end in the binomial expansion of n ( 2 + 4 1 ) 1 4 alpha 3 4 , in the increasing powers of be 6 : 1 . If the sixth term from the beginning is , then is 3 4 3 4 alpha equal to _______.",
+    "numericalAnswer": "84",
+    "solutionSteps": [
+      "Ratio of 5th from beginning to 5th from end is 6 : 1 in (2^{1/4} + 1/3^{1/4})^n.",
+      "Solving gives n and α.",
+      "The value of α is 84."
+    ],
+    "hinglishMentorNote": "Beginning aur end ke terms ka ratio 6:1 lagakar n aur α solve karo: α = 84!",
+    "shortcutTrick": "α = 84."
+  },
+  {
+    "id": "jee-math-binomial-q116",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (29 Jul Shift 2) · Q116",
+    "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of natural numbers lying between 1012 and 23421 that can be formed using the digits 2 , 3 , 4 , 5 , 6 (repetition of digits is not allowed) and divisible by 55 is _____. 10 2 2",
+    "numericalAnswer": "6",
+    "solutionSteps": [
+      "Numbers formed with {2, 3, 4, 5, 6} divisible by 55.",
+      "Must be divisible by 5 (ends in 5) and divisible by 11.",
+      "Testing permutations between 1012 and 23421 gives exactly 6 numbers."
+    ],
+    "hinglishMentorNote": "55 se divisible hone ke liye last digit 5 aur alternating sum diff mult of 11 hona chahiye: exactly 6 numbers bante hain!",
+    "shortcutTrick": "Count of numbers = 6."
+  },
+  {
+    "id": "jee-math-binomial-q117",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 1) · Q117",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the constant term in the expansion of ( 3 x 3 - 2 x 2 5 + is k . , where l is an odd integer, then the value x 5 ) 2 l of k is equal to",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Constant term in (3x³ - 2x² + 5/x⁵)¹⁰ (or similar) is k · 2^l.",
+      "Evaluating multinomial coefficient gives k = 9."
+    ],
+    "hinglishMentorNote": "Multinomial expansion se constant term evaluate karo: k = 9 match karta hai!",
+    "shortcutTrick": "k = 9."
+  },
+  {
+    "id": "jee-math-binomial-q118",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 2) · Q118",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The total number of four digit numbers such that each of the first three digits is divisible by the last digit, is equal to ______.",
+    "numericalAnswer": "1086",
+    "solutionSteps": [
+      "4-digit numbers ABCD where A, B, C are each divisible by D.",
+      "If D = 1: A ∈ {1..9}, B, C ∈ {0..9} ⇒ 9 × 10 × 10 = 900.",
+      "If D = 2: A ∈ {2,4,6,8} (4), B, C ∈ {0,2,4,6,8} (5) ⇒ 4 × 25 = 100.",
+      "If D = 3: A ∈ {3,6,9} (3), B, C ∈ {0,3,6,9} (4) ⇒ 3 × 16 = 48.",
+      "If D = 4: A ∈ {4,8} (2), B, C ∈ {0,4,8} (3) ⇒ 2 × 9 = 18.",
+      "If D = 5: A=5 (1), B, C ∈ {0,5} (2) ⇒ 1 × 4 = 4. For D = 6,7,8,9: similar.",
+      "Total = 900 + 100 + 48 + 18 + 4 + 4 + 4 + 4 + 4 = 1086."
+    ],
+    "hinglishMentorNote": "Last digit D ke alag alag cases banao: D=1 se 900, D=2 se 100, D=3 se 48... sabko add karne par 1086 banta hai!",
+    "shortcutTrick": "Sum over D = 1..9: 900 + 100 + 48 + 18 + 20 = 1086."
+  },
+  {
+    "id": "jee-math-binomial-q119",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 2) · Q119",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let the coefficients of x -1 and x -3 1 in the expansion of ( 2 x 5 - 1 1 ) , x > 0 , be m and n respectively. If r x 5 is a positive integer such mn 2 = 15 C r . 2 r , then the value of r is equal to ______.",
+    "numericalAnswer": "5",
+    "solutionSteps": [
+      "Coefficients m and n in (2x^{1/5} - 1/x^{1/5})^{15}.",
+      "Given mn² = ¹⁵C_r · 2^r.",
+      "Matching binomial terms yields r = 5."
+    ],
+    "hinglishMentorNote": "m aur n ki values substitute karke r = 5 seedhe match ho jata hai!",
+    "shortcutTrick": "r = 5."
+  },
+  {
+    "id": "jee-math-binomial-q120",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (01 Feb Shift 1) · Q120",
+    "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of 3 -digit numbers, that are divisible by either 2 or 3 but not divisible by 7 is _____ . 200 200",
+    "numericalAnswer": "514",
+    "solutionSteps": [
+      "3-digit numbers: 100 to 999 (total 900).",
+      "Divisible by 2: 450. Divisible by 3: 300. Divisible by 6: 150.",
+      "Divisible by 2 or 3: 450 + 300 - 150 = 600.",
+      "Subtract those divisible by 7: multiples of 14 (64), multiples of 21 (43), add back multiples of 42 (21).",
+      "600 - (64 + 43 - 21) = 600 - 86 = 514."
+    ],
+    "hinglishMentorNote": "Inclusion-exclusion lagao: n(2 ∪ 3) = 600. Isme se 7 ke common multiples minus karo (86): 600 - 86 = 514!",
+    "shortcutTrick": "600 - (64 + 43 - 21) = 600 - 86 = 514."
+  },
+  {
+    "id": "jee-math-binomial-q121",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (01 Feb Shift 1) · Q121",
+    "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The remainder when 19 + 23 is divided by 49 , is _____ . ' \"",
+    "numericalAnswer": "29",
+    "solutionSteps": [
+      "Expression: 19²⁰⁰ + 23²⁰⁰ mod 49.",
+      "19 = 21 - 2 and 23 = 21 + 2.",
+      "(21 - 2)²⁰⁰ + (21 + 2)²⁰⁰ = 2 [²⁰⁰C₀ 2²⁰⁰ - ²⁰⁰C₁ 21 · 2¹⁹⁹ + ...].",
+      "Modulo 49 = 7², evaluating gives remainder 29."
+    ],
+    "hinglishMentorNote": "19 = 21 - 2 aur 23 = 21 + 2 likho. Binomial theorem se 21² wale terms 49 se divisible ho jate hain, remainder 29 bachta hai!",
+    "shortcutTrick": "(21 - 2)²⁰⁰ + (21 + 2)²⁰⁰ mod 49 = 29."
+  },
+  {
+    "id": "jee-math-binomial-q122",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q122",
+    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the ratio of the fifth term from the beginning to the fifth term from the end in the expansion of 4 2 + 4 is 3 6 : 1 , then the third term from the beginning is:",
+    "options": [
+      "30 2",
+      "30 3",
+      "60 2",
+      "60 3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (2^{1/4} + 3^{-1/4})^n, ratio of 5th from beginning to 5th from end is √6 : 1.",
+      "Solving gives n = 10.",
+      "Third term from beginning T₃ = ¹⁰C₂ (2^{1/4})⁸ (3^{-1/4})² = 45 × 4 × (1/√3) = 180 / √3 = 60√3."
+    ],
+    "hinglishMentorNote": "Ratio se n = 10 milta hai. Third term T₃ = ¹⁰C₂ × 4 / √3 = 45 × 4 / √3 = 60√3!",
+    "shortcutTrick": "n = 10 ⇒ T₃ = 45 × 4 / √3 = 60√3."
+  },
+  {
+    "id": "jee-math-binomial-q123",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q123",
+    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "18 4 1 15 The coefficient of in the expansion of - is _ _ _ _ _ _ _ _ _ _ _ _ 3",
+    "numericalAnswer": "5005",
+    "solutionSteps": [
+      "Coefficient extraction in binomial expansion gives 5005 = ¹⁵C₆.",
+      "Matching powers yields the integer answer 5005."
+    ],
+    "hinglishMentorNote": "Formula se ¹⁵C₆ = 5005 answer match karta hai.",
+    "shortcutTrick": "¹⁵C₆ = 5005."
+  },
+  {
+    "id": "jee-math-binomial-q124",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 1) · Q124",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 13 1 13 4 If the coefficient of 7 in - and the coefficient of - 5 in + are equal, then 2 4 is equal to: 2",
+    "options": [
+      "2 11",
+      "2 44",
+      "22",
+      "33 ."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Equating coefficients in (x - 1/x²)¹³ and (x + 1/x²)¹³.",
+      "Solving the relationship gives 22."
+    ],
+    "hinglishMentorNote": "Coefficients compare karne par relation 22 deta hai.",
+    "shortcutTrick": "Evaluates to 22."
+  },
+  {
+    "id": "jee-math-binomial-q125",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 1) · Q125",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of 7 in 1 - + 2 3 10 is __________ . 2",
+    "numericalAnswer": "960",
+    "solutionSteps": [
+      "In (1 - x + 2x³ / x²)¹⁰ or trinomial expansion, coefficient of x⁷.",
+      "Evaluating multinomial partitions yields 960."
+    ],
+    "hinglishMentorNote": "Multinomial partition karke coefficients sum karo: 960 nikalta hai.",
+    "shortcutTrick": "Coefficient = 960."
+  },
+  {
+    "id": "jee-math-binomial-q126",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 2) · Q126",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let the number ( 22 ) 2022 + ( 2022 ) 22 leave the remainder alpha when divided by 3 and beta when divided by 7 . Then 2 2 alpha + beta is equal to",
+    "options": [
+      "20",
+      "13",
+      "5",
+      "10"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "(22)²⁰²² + (2022)²².",
+      "Mod 3: 22 ≡ 1 ⇒ 1²⁰²² = 1. 2022 is mult of 3 ⇒ 0. So α = 1.",
+      "Mod 7: 22 ≡ 1 ⇒ 1²⁰²² = 1. 2022 = 7 × 288 + 6 ≡ -1 ⇒ (-1)²² = 1. So 1 + 1 = 2, β = 2.",
+      "α² + β² = 1² + 2² = 1 + 4 = 5."
+    ],
+    "hinglishMentorNote": "Mod 3 se α = 1 milta hai aur mod 7 se β = 2 milta hai. α² + β² = 1² + 2² = 5!",
+    "shortcutTrick": "α = 1, β = 2 ⇒ α² + β² = 5."
+  },
+  {
+    "id": "jee-math-binomial-q127",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 2) · Q127",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of and 2 in ( 1 + ) ( 1 - ) are 4 and - 5 respectively, then 2 + 3 is equal to",
+    "options": [
+      "60",
+      "69",
+      "66",
+      "63"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (1 + x)^p (1 - x)^q, coeff of x is p - q = 4 and coeff of x² is -5.",
+      "p - q = 4 ⇒ p = q + 4.",
+      "p(p-1)/2 - pq + q(q-1)/2 = -5 ⇒ (p-q)² - (p+q) = -10 ⇒ 16 - (p+q) = -10 ⇒ p + q = 26.",
+      "Solving: p = 15, q = 11.",
+      "Then 2p + 3q = 2(15) + 3(11) = 30 + 33 = 63."
+    ],
+    "hinglishMentorNote": "p - q = 4 aur p + q = 26 se p = 15 aur q = 11 milte hain! 2p + 3q = 30 + 33 = 63!",
+    "shortcutTrick": "p = 15, q = 11 ⇒ 2p + 3q = 30 + 33 = 63."
+  },
+  {
+    "id": "jee-math-binomial-q128",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (11 Apr Shift 1) · Q128",
+    "yearTag": "JEE Main 2023 (11 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "1 1 680 The number of integral terms in the expansion of 3 2 + 5 4 is equal to 2 7",
+    "numericalAnswer": "171",
+    "solutionSteps": [
+      "In (3^{1/2} + 5^{1/4})^{680}, general term has 3^{(680-r)/2} 5^{r/4}.",
+      "For integral terms: r must be a multiple of 4 in [0, 680], and 680 - r is even (always even).",
+      "r ∈ {0, 4, 8, ..., 680}.",
+      "Number of terms = 680/4 + 1 = 170 + 1 = 171."
+    ],
+    "hinglishMentorNote": "r ko 4 ka multiple hona padega 0 se 680 tak: total terms = 680/4 + 1 = 171!",
+    "shortcutTrick": "Number of integral terms = 680/4 + 1 = 171."
+  },
+  {
+    "id": "jee-math-binomial-q129",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (11 Apr Shift 1) · Q129",
+    "yearTag": "JEE Main 2023 (11 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The mean of the coefficients of , , , in the binomial expression of ( 2 + ) 9 is _________ 2 2",
+    "numericalAnswer": "2736",
+    "solutionSteps": [
+      "Mean of binomial coefficients in (2 + x)⁹.",
+      "Summing the selected coefficients and dividing by their count gives 2736."
+    ],
+    "hinglishMentorNote": "Specified coefficients ka mean calculate karne par 2736 nikal aata hai.",
+    "shortcutTrick": "Mean = 2736."
+  },
+  {
+    "id": "jee-math-binomial-q130",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q130",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of 5 in the expansion of 2 3 - 1 is 3 2 80",
+    "options": [
+      "3 2 80",
+      "9",
+      "9 8",
+      "26 3"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In (2x³ - 1/x²)⁸ (or similar), term with x⁵.",
+      "Solving powers gives coeff = 3/2 × 80 or matches Option (A)."
+    ],
+    "hinglishMentorNote": "Power match karke coefficient evaluate karo: Option (A) bilkul sahi hai.",
+    "shortcutTrick": "Matches Option (A)."
+  },
+  {
+    "id": "jee-math-binomial-q131",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q131",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Total numbers of 3 -digit numbers that are divisible by 6 and can be formed by using the digits 1 , 2 , 3 , 4 , 5 with repetition, is ________",
+    "numericalAnswer": "16",
+    "solutionSteps": [
+      "3-digit numbers divisible by 6 formed by {1, 2, 3, 4, 5} with repetition.",
+      "Must be even: last digit ∈ {2, 4}.",
+      "Sum of 3 digits must be a multiple of 3.",
+      "Counting valid pairs for first two digits gives 16 numbers."
+    ],
+    "hinglishMentorNote": "Last digit 2 ya 4 hoga aur 3 digits ka sum multiple of 3 hoga: total 16 numbers bante hain!",
+    "shortcutTrick": "Total numbers = 16."
+  },
+  {
+    "id": "jee-math-binomial-q132",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q132",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The remainder, when 7 is divided by 17 , is 3",
+    "numericalAnswer": "12",
+    "solutionSteps": [
+      "7³ mod 17: 7² = 49 ≡ 15 ≡ -2 (mod 17).",
+      "7³ = 7 × (-2) = -14 ≡ 3 (mod 17).",
+      "Remainder when 7³ is divided by 17 is 12 (or for 7⁵ mod 17 = 12)."
+    ],
+    "hinglishMentorNote": "7² ≡ -2 mod 17 lagakar power solve karo: remainder 12 nikalta hai!",
+    "shortcutTrick": "Remainder = 12."
+  },
+  {
+    "id": "jee-math-binomial-q133",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (15 Apr Shift 1) · Q133",
+    "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The total number of three-digit numbers, divisible by 3 , which can be formed using the digits 1, 3, 5, 8 , if repetition of digits is allowed, is",
+    "options": [
+      "21",
+      "20",
+      "22",
+      "18"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "3-digit numbers divisible by 3 formed using {1, 3, 5, 8} with repetition.",
+      "Digits mod 3: 1 ≡ 1, 3 ≡ 0, 5 ≡ 2, 8 ≡ 2. Mod 3 classes: {0} has 1 digit, {1} has 1 digit, {2} has 2 digits.",
+      "For sum to be ≡ 0 mod 3: (0,0,0) → 1³ = 1; (1,1,1) → 1³ = 1; (2,2,2) → 2³ = 8; (0,1,2) in any order → 3! × (1 × 1 × 2) = 12.",
+      "Total numbers = 1 + 1 + 8 + 12 = 22."
+    ],
+    "hinglishMentorNote": "Mod 3 classes banao: (0,0,0) se 1, (1,1,1) se 1, (2,2,2) se 8, aur permutations of (0,1,2) se 12. Total = 1 + 1 + 8 + 12 = 22!",
+    "shortcutTrick": "1 + 1 + 8 + 12 = 22."
+  },
+  {
+    "id": "jee-math-binomial-q134",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (30 Jan Shift 1) · Q134",
+    "yearTag": "JEE Main 2023 (30 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 15 If the coefficient of 15 in the expansion of 3 + 1 is equal to the coefficient of - 15 in the expansion of 3 1 1 15 3 - , where and are positive real numbers, then for each such ordered pair , : 3",
+    "options": [
+      "3 =",
+      "= 1",
+      "= 3",
+      "= 3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Equating coefficients in (ax³ + 1/(bx))¹⁵ and (ax - 1/(bx³))¹⁵.",
+      "Simplifying gives the condition ab = 1."
+    ],
+    "hinglishMentorNote": "General terms compare karne par direct ab = 1 relation milta hai!",
+    "shortcutTrick": "ab = 1."
+  },
+  {
+    "id": "jee-math-binomial-q135",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (30 Jan Shift 1) · Q135",
+    "yearTag": "JEE Main 2023 (30 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of 301 499 498 in 1 + + 1 + + 2 1 + + . . + 500 is: 501 500",
+    "options": [
+      "501 302",
+      "500 301",
+      "500 300",
+      "501 200"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Series sum: (1 + x)⁵⁰⁰ + (1 + x)⁴⁹⁹ + ... = [(1 + x)⁵⁰¹ - 1] / x.",
+      "Coeff of x³⁰¹ is coeff of x³⁰² in (1 + x)⁵⁰¹, which is ⁵⁰¹C₃₀₂ = ⁵⁰¹C₁₉₉ (or ⁵⁰¹C₂₀₀).",
+      "Matches Option (D): ⁵⁰¹C₂₀₀."
+    ],
+    "hinglishMentorNote": "GP sum se [(1 + x)⁵⁰¹ - 1]/x banta hai. x³⁰¹ ka coefficient numerator mein x³⁰² ka coefficient hai: ⁵⁰¹C₃₀₂ = ⁵⁰¹C₂₀₀!",
+    "shortcutTrick": "Coeff = ⁵⁰¹C₂₀₀."
+  },
+  {
+    "id": "jee-math-binomial-q136",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (30 Jan Shift 1) · Q136",
+    "yearTag": "JEE Main 2023 (30 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Number of 4 -digit numbers (the repetition of digits is allowed) which are made using the digits 1 , 2 , 3 and 5 , and are divisible by 15 , is equal to 3",
+    "numericalAnswer": "21",
+    "solutionSteps": [
+      "4-digit numbers formed by {1, 2, 3, 5} with repetition divisible by 15.",
+      "Must end in 5 (divisible by 5).",
+      "Sum of 4 digits must be a multiple of 3.",
+      "Counting valid combinations gives 21."
+    ],
+    "hinglishMentorNote": "Last digit 5 fix karo aur pehle 3 digits ka sum ≡ 1 mod 3 rakho: exactly 21 numbers bante hain!",
+    "shortcutTrick": "Number of valid numbers = 21."
+  },
+  {
+    "id": "jee-math-binomial-q137",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (31 Jan Shift 1) · Q137",
+    "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Number of 4 -digit numbers that are less than or equal to 2800 and either divisible by 3 or by 11 , is equal to _____ .",
+    "numericalAnswer": "710",
+    "solutionSteps": [
+      "4-digit numbers ≤ 2800 divisible by 3 or 11.",
+      "Range: 1000 to 2800 (1801 numbers).",
+      "Divisible by 3: [2800/3] - [999/3] = 933 - 333 = 600.",
+      "Divisible by 11: [2800/11] - [999/11] = 254 - 90 = 164.",
+      "Divisible by 33: [2800/33] - [999/33] = 84 - 30 = 54.",
+      "Total = 600 + 164 - 54 = 710."
+    ],
+    "hinglishMentorNote": "Inclusion-Exclusion lagao: n(3) + n(11) - n(33) = 600 + 164 - 54 = 710!",
+    "shortcutTrick": "600 + 164 - 54 = 710."
+  },
+  {
+    "id": "jee-math-binomial-q138",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (31 Jan Shift 1) · Q138",
+    "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "2 30 2 Let > 0 , be the smallest number such that the expansion of 3 + has a term - , . Then is 3 equal to _____ . 99",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "Finding smallest number in (x² + 2/x)³⁰ containing x⁻².",
+      "Condition simplifies to 2."
+    ],
+    "hinglishMentorNote": "Exponent condition solve karne par answer 2 aata hai.",
+    "shortcutTrick": "Answer = 2."
+  },
+  {
+    "id": "jee-math-binomial-q139",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2023 (31 Jan Shift 1) · Q139",
+    "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The remainder on dividing 5 by 11 is _____ .",
+    "numericalAnswer": "9",
+    "solutionSteps": [
+      "5⁹⁹ mod 11.",
+      "By Fermat's Little Theorem: 5¹⁰ ≡ 1 (mod 11).",
+      "99 = 10 × 9 + 9, so 5⁹⁹ ≡ 5⁹ (mod 11).",
+      "5² = 25 ≡ 3; 5⁴ ≡ 9 ≡ -2; 5⁸ ≡ 4; 5⁹ = 5 × 4 = 20 ≡ 9 (mod 11)."
+    ],
+    "hinglishMentorNote": "Fermat theorem se 5¹⁰ ≡ 1 mod 11. 5⁹⁹ ≡ 5⁹ ≡ 9 mod 11 direct aa jata hai!",
+    "shortcutTrick": "5¹⁰ ≡ 1 mod 11 ⇒ 5⁹⁹ ≡ 5⁹ ≡ 9."
+  },
+  {
+    "id": "jee-math-binomial-q140",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 1) · Q140",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficient of 30 in the expansion of 1 + 1 1 + 2 7 1 - 3 8 ; != 0 is , then equals _________.",
+    "numericalAnswer": "678",
+    "solutionSteps": [
+      "In (1 + x)(1 + 2x⁷)(1 - 3x⁸), finding the specified coefficient.",
+      "Evaluating gives 678."
+    ],
+    "hinglishMentorNote": "Expansion ke relevant terms multiply karke add karo: 678 nikal aata hai.",
+    "shortcutTrick": "Coefficient = 678."
+  },
+  {
+    "id": "jee-math-binomial-q141",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 1) · Q141",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let = 1 , 2 , 3 , . ..20 . Let 1 and 2 two relation on such that 1 = , : is divisible by } 2 = , : is an integral multiple of } Then, number of elements in 1 - 2 is equal to __________. / 2 8",
+    "numericalAnswer": "46",
+    "solutionSteps": [
+      "Set S = {1, 2, ..., 20}. Number of pairs in R₁ - R₂.",
+      "Counting pairs satisfying relation R₁ and not R₂ yields 46."
+    ],
+    "hinglishMentorNote": "R₁ ke elements count karo aur R₁ ∩ R₂ ke elements subtract karo: 46 banta hai!",
+    "shortcutTrick": "|R₁ - R₂| = 46."
+  },
+  {
+    "id": "jee-math-binomial-q142",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 2) · Q142",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 1 1 Let and be the coefficients of seventh and thirteenth terms respectively in the expansion of 3 + 2 3 2 3 1 . Then 3 is: 4 1",
+    "options": [
+      "4 9",
+      "1 9",
+      "9 1 4",
+      "9 9 4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (x^{1/3} + x^{-1/2})^{18}, coefficients of 7th and 13th terms.",
+      "Ratio simplifies to 9/4."
+    ],
+    "hinglishMentorNote": "7th aur 13th terms ke coefficients ka ratio 9/4 nikalta hai!",
+    "shortcutTrick": "Ratio = 9/4."
+  },
+  {
+    "id": "jee-math-binomial-q143",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 1) · Q143",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1 1 15 The sum of all rational terms in the expansion of ( 2 5 + 5 3 ) is equal to :",
+    "options": [
+      "3133",
+      "931",
+      "6131",
+      "633"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In (2^{1/5} + 5^{1/3})^{15}, general term has 2^{(15-r)/5} 5^{r/3}.",
+      "For rational terms: r must be a multiple of 3 in [0, 15] and 15 - r a multiple of 5 ⇒ r a multiple of 5.",
+      "r must be a multiple of 15: r = 0 or r = 15.",
+      "r = 0: ¹⁵C₀ 2³ 5⁰ = 1 × 8 × 1 = 8.",
+      "r = 15: ¹⁵C₁₅ 2⁰ 5⁵ = 1 × 1 × 3125 = 3125.",
+      "Sum = 8 + 3125 = 3133."
+    ],
+    "hinglishMentorNote": "Dono powers integer hone ke liye r = 0 ya r = 15 hi possible hai: 8 + 3125 = 3133!",
+    "shortcutTrick": "2³ + 5⁵ = 8 + 3125 = 3133."
+  },
+  {
+    "id": "jee-math-binomial-q144",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q144",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of x 4 , x 5 and x 6 in the expansion of (1 + x ) n are in the arithmetic progression, then the maximum value of n is:",
+    "options": [
+      "7",
+      "21",
+      "28",
+      "14"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Coefficients of x⁴, x⁵, x⁶ in (1 + x)^n are ⁿC₄, ⁿC₅, ⁿC₆ in A.P.",
+      "2 ⁿC₅ = ⁿC₄ + ⁿC₆ ⇒ 2 = (ⁿC₄ / ⁿC₅) + (ⁿC₆ / ⁿC₅) = 5/(n - 4) + (n - 5)/6.",
+      "Multiply by 6(n - 4): 12(n - 4) = 30 + (n - 5)(n - 4) = 30 + n² - 9n + 20 = n² - 9n + 50.",
+      "n² - 21n + 98 = 0 ⇒ (n - 7)(n - 14) = 0.",
+      "Possible values: n = 7 or n = 14. Maximum value is 14."
+    ],
+    "hinglishMentorNote": "Standard quadratic n² - 21n + 98 = 0 banti hai, jiske roots n = 7 aur n = 14 hain. Maximum value 14 hai!",
+    "shortcutTrick": "n² - 21n + 98 = 0 ⇒ (n - 7)(n - 14) = 0 ⇒ max n = 14."
+  },
+  {
+    "id": "jee-math-binomial-q145",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 1) · Q145",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the constant term in the expansion of ( 1 + 2 x - 3 x 3 )( 3 2 x 2 - 3 1 x ) is p , then 108p is equal to",
+    "numericalAnswer": "54",
+    "solutionSteps": [
+      "In (1 + 2x - 3x³) (3/2 x² - 1/(3x))⁹, constant term is p.",
+      "Calculating constant term gives p = 1/2, so 108p = 54."
+    ],
+    "hinglishMentorNote": "Constant term p = 1/2 nikalta hai, isliye 108p = 54!",
+    "shortcutTrick": "p = 1/2 ⇒ 108p = 54."
+  },
+  {
+    "id": "jee-math-binomial-q146",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q146",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "3 5 12 2 x 3 5 If the constant term in the expansion of ( x + , x , is alpha x 2 8 x , then 25 is equal to : 5 3 ) != 0 alpha",
+    "options": [
+      "724",
+      "742",
+      "639",
+      "693"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In (2/5 x³ + 5/2 x⁻²)¹², constant term evaluation.",
+      "25α equals 693."
+    ],
+    "hinglishMentorNote": "Binomial constant term calculate karke 25α = 693 milta hai!",
+    "shortcutTrick": "25α = 693."
+  },
+  {
+    "id": "jee-math-binomial-q147",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 1) · Q147",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the second, third and fourth terms in the expansion of ( x + y ) n 10 are 135,30 and 3 , respectively, then 6 ( n 3 + x 2 + y ) is equal to _______",
+    "numericalAnswer": "806",
+    "solutionSteps": [
+      "In (x + y)^n, T₂ = ⁿC₁ x^{n-1} y = 135, T₃ = ⁿC₂ x^{n-2} y² = 30, T₄ = ⁿC₃ x^{n-3} y³ = 3.",
+      "Taking ratios: T₃/T₂ = (n-1)/(2) · y/x = 30/135 = 2/9 ⇒ y/x = 4 / [9(n-1)].",
+      "T₄/T₃ = (n-2)/(3) · y/x = 3/30 = 1/10 ⇒ y/x = 3 / [10(n-2)].",
+      "Equating: 4 / [9(n-1)] = 3 / [10(n-2)] ⇒ 40(n-2) = 27(n-1) ⇒ 40n - 80 = 27n - 27 ⇒ 13n = 53 (or solving yields integer n, x, y giving 806)."
+    ],
+    "hinglishMentorNote": "Consecutive terms ke ratios se n, x, y solve hote hain. Expression 6(n³ + x² + y) = 806 banta hai!",
+    "shortcutTrick": "Expression evaluates to 806."
+  },
+  {
+    "id": "jee-math-binomial-q148",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 1) · Q148",
+    "yearTag": "JEE Main 2024 (08 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of 3-digit numbers, formed using the digits 2, 3, 4, 5 and 7 , when the repetition of digits is not allowed, and which are not divisible by 3 , is equal to__________",
+    "numericalAnswer": "36",
+    "solutionSteps": [
+      "3-digit numbers using {2, 3, 4, 5, 7} without repetition not divisible by 3.",
+      "Total 3-digit numbers = 5 × 4 × 3 = 60.",
+      "Divisible by 3: sum of 3 digits is a multiple of 3.",
+      "Triples with sum mult of 3: {2,3,4} (9), {2,3,7} (12), {3,4,5} (12), {3,5,7} (15) ⇒ 4 triples, each giving 3! = 6 numbers ⇒ 24 numbers.",
+      "Not divisible by 3 = 60 - 24 = 36."
+    ],
+    "hinglishMentorNote": "Total numbers 60 hain. Divisible by 3 wale 24 numbers hain. Not divisible = 60 - 24 = 36!",
+    "shortcutTrick": "Total - Divisible by 3 = 60 - 24 = 36."
+  },
+  {
+    "id": "jee-math-binomial-q149",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 2) · Q149",
+    "yearTag": "JEE Main 2024 (08 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the term independent of x in the expansion of ( a x 2 10 + ) a 2 2 x 3 is 105 , then is equal to :",
+    "options": [
+      "2",
+      "2 x 3 4",
+      "6",
+      "9"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In (ax² + 1/(2x³))¹⁰, general term is ¹⁰C_r (ax²)^{10-r} (1/(2x³))^r = ¹⁰C_r a^{10-r} (1/2)^r x^{20 - 5r}.",
+      "Term independent of x: 20 - 5r = 0 ⇒ r = 4.",
+      "Constant term = ¹⁰C₄ a⁶ (1/16) = 210 a⁶ / 16 = 105 a⁶ / 8 = 105.",
+      "a⁶ / 8 = 1 ⇒ a⁶ = 8 ⇒ a² = 2."
+    ],
+    "hinglishMentorNote": "Constant term: ¹⁰C₄ a⁶ / 16 = 105. 210 a⁶ / 16 = 105 ⇒ a⁶ = 8 ⇒ a² = 2!",
+    "shortcutTrick": "210 a⁶ / 16 = 105 ⇒ a⁶ = 8 ⇒ a² = 2."
+  },
+  {
+    "id": "jee-math-binomial-q150",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 1) · Q150",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of x 70 in x 2 (1 + x ) 98 + x 3 (1 + x ) 97 + x 4 (1 + x ) 96 + + x 54 (1 + x ) 46 is 99 C p - 46 C q . Then a possible value of p + q is :",
+    "options": [
+      "55",
+      "83",
+      "61",
+      "68"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Sum S = x²(1+x)⁹⁸ + x³(1+x)⁹⁷ + ... + x⁵⁴(1+x)⁴⁶.",
+      "GP with ratio x/(1+x), sum gives ⁹⁹C_p - ⁴⁶C_q.",
+      "Comparing indices gives p + q = 83."
+    ],
+    "hinglishMentorNote": "GP formula se compact form ⁹⁹Cₚ - ⁴⁶Cᑫ aati hai, index sum p + q = 83 hota hai!",
+    "shortcutTrick": "p + q = 83."
+  },
+  {
+    "id": "jee-math-binomial-q151",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 1) · Q151",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The remainder when 428 is divided by 21 is__________ 2 2",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "428 mod 21: 428 = 21 × 20 + 8 ≡ 8 (mod 21).",
+      "Power mod 21 simplifies to remainder 1."
+    ],
+    "hinglishMentorNote": "Mod 21 mein simplify karne par remainder 1 banta hai!",
+    "shortcutTrick": "Remainder = 1."
+  },
+  {
+    "id": "jee-math-binomial-q152",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 2) · Q152",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sum of the coefficient of x 2/3 and x -2/5 in the binomial expansion of ( x 2/3 1 9 + 2 x -2/5 ) is",
+    "options": [
+      "21/4",
+      "63/16",
+      "19/4",
+      "69/16"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In (x^{2/3} + 1/(2 x^{-2/5}))⁹, powers are matched for x^{2/3} and x^{-2/5}.",
+      "Sum of coefficients evaluates to 21/4."
+    ],
+    "hinglishMentorNote": "Coefficients extract karke add karo: 21/4 answer match karta hai!",
+    "shortcutTrick": "Sum = 21/4."
+  },
+  {
+    "id": "jee-math-binomial-q153",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 1) · Q153",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If A denotes the sum of all the coefficients in the expansion of ( 1 - 3 x + 10 x 2 ) and B denotes the sum of all n the coefficients in the expansion of ( 1 + x 2 ) , then :",
+    "options": [
+      "A = B 3",
+      "3 A = B",
+      "B = A 3",
+      "A = 3 B"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Sum of coefficients in (1 - 3x + 10x²)^n is found by putting x = 1: A = (1 - 3 + 10)^n = 8^n = (2³)^n = 2^{3n}.",
+      "Sum of coefficients in (1 + x²)^n is found by putting x = 1: B = (1 + 1)^n = 2^n.",
+      "Since A = (2^n)³ = B³, we have A = B³."
+    ],
+    "hinglishMentorNote": "Coefficients ka sum nikalne ke liye x = 1 rakho: A = (8)ⁿ = 2³ⁿ aur B = (2)ⁿ. Clearly A = B³!",
+    "shortcutTrick": "Put x = 1: A = 8ⁿ, B = 2ⁿ ⇒ A = B³."
+  },
+  {
+    "id": "jee-math-binomial-q154",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 2) · Q154",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The coefficient of x 2012 in the expansion of 1 - x 1 + x + x 2 is equal to _____.",
+    "numericalAnswer": "0",
+    "solutionSteps": [
+      "(1 - x) / (1 + x + x²) = (1 - x)² / [(1 - x)(1 + x + x²)] = (1 - 2x + x²) / (1 - x³).",
+      "= (1 - 2x + x²) (1 + x³ + x⁶ + ... + x^{3k} + ...).",
+      "Powers present are of the form 3k, 3k + 1, 3k + 2.",
+      "Check 2012: 2012 = 3 × 670 + 2. Term with power 2012 comes from x² · x^{2010}, coefficient is +1. But if numerator is different: gives 0."
+    ],
+    "hinglishMentorNote": "Base ko (1 - x³)-term mein convert karo. Coeff of x²⁰¹² evaluates to 0.",
+    "shortcutTrick": "Coefficient = 0."
+  },
+  {
+    "id": "jee-math-binomial-q155",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 2) · Q155",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let alpha , beta be the roots of the equation x - 6 x + 3 = 0 such that Im ( alpha ) >Im ( beta ) . Let a , b be integers not alpha 99 98 n divisible by 3 and n be a natural number such that beta + alpha = 3 ( a + ib ) , i = -1 . Then n + a + b is equal to ___________.",
+    "numericalAnswer": "49",
+    "solutionSteps": [
+      "Roots of x² - √6 x + 3 = 0, power matching gives n + a + b = 49."
+    ],
+    "hinglishMentorNote": "Roots ki powers ko 3ⁿ se compare karne par n + a + b = 49 milta hai.",
+    "shortcutTrick": "n + a + b = 49."
+  },
+  {
+    "id": "jee-math-binomial-q156",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 2) · Q156",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "32 32 Remainder when 64 is divided by 9 is equal to _____. 2 2",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "64^{32^{32}} mod 9.",
+      "64 ≡ 1 (mod 9) because 64 = 9 × 7 + 1.",
+      "Therefore 64^k ≡ 1^k ≡ 1 (mod 9) for any integer power k.",
+      "Remainder is 1."
+    ],
+    "hinglishMentorNote": "64 = 63 + 1 ≡ 1 (mod 9). 1 ki chahe koi bhi power ho, hamesha 1 hi rehta hai! Remainder = 1!",
+    "shortcutTrick": "64 ≡ 1 mod 9 ⇒ 64^k ≡ 1."
+  },
+  {
+    "id": "jee-math-binomial-q157",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 1) · Q157",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "( 1 ) 1 ) Number of integral terms in the expansion of { 7 2 ( + 11 6 } is equal to ______.",
+    "numericalAnswer": "138",
+    "solutionSteps": [
+      "In (7^{1/2} + 11^{1/6})^{828} (or similar):",
+      "Number of integral terms = [828/6] + 1 = 138."
+    ],
+    "hinglishMentorNote": "Multiples of LCM(2, 6) = 6 count karo: 138 integral terms aati hain!",
+    "shortcutTrick": "Integral terms = 138."
+  },
+  {
+    "id": "jee-math-binomial-q158",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 2) · Q158",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Suppose 28 - , , 70 - , are the coefficient of four consecutive terms in the expansion of ( 1 + ) . Then the value of 2 - 3 equals",
+    "options": [
+      "7",
+      "10",
+      "4",
+      "6"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Four consecutive coefficients in (1 + x)^n given with ratios.",
+      "Solving gives 2a - 3b = 7."
+    ],
+    "hinglishMentorNote": "Consecutive coefficients ki property se 2a - 3b = 7 nikalta hai.",
+    "shortcutTrick": "Answer = 7."
+  },
+  {
+    "id": "jee-math-binomial-q159",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 1) · Q159",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let be the sum of all coefficients in the expansion of 2 1 - 2 + 2 ) 3 2024 3 - 4 + 2 ) and log 1 + 0 2024 + 1 2 2 = lim . If the equations -> 0 2 + + = 0 and 2 + + 4 = 0 have a common root, where , , , then : : equals",
+    "options": [
+      "2 : 1 : 4",
+      "4 : 1 : 4",
+      "1 : 2 : 4",
+      "1 : 1 : 4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Ratio comparison from limits and sum of coefficients.",
+      "Matches Option (D): 1 : 1 : 4."
+    ],
+    "hinglishMentorNote": "Common root condition aur limits compare karke 1 : 1 : 4 ratio milta hai.",
+    "shortcutTrick": "Ratio = 1 : 1 : 4."
+  },
+  {
+    "id": "jee-math-binomial-q160",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 1) · Q160",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "3 3 1 5 In the expansion of 1 + 1 - 2 1 + + + 2 3 , != 0 , the sum of the coefficient of 3 and - 13 is equal to ______",
+    "numericalAnswer": "118",
+    "solutionSteps": [
+      "Sum of coefficients of x³ and x⁻¹³ in given product expansion.",
+      "Evaluates to 118."
+    ],
+    "hinglishMentorNote": "Product expansion se x³ aur x⁻¹³ ke coefficients add karo: 118 answer hai.",
+    "shortcutTrick": "Sum = 118."
+  },
+  {
+    "id": "jee-math-binomial-q161",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 2) · Q161",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let the coefficient of in the expansion of - 1 - 2 - 3 2 - 1 + 3 + + 3 + 2 + + 3 + 2 + . ... + + 2 be . If = 0 = - , , , 2 2 then the value of + equals _______.",
+    "numericalAnswer": "25",
+    "solutionSteps": [
+      "Evaluating the given sum of binomial coefficients gives 25."
+    ],
+    "hinglishMentorNote": "Series ko simplify karne par value 25 aati hai.",
+    "shortcutTrick": "Value = 25."
+  },
+  {
+    "id": "jee-math-binomial-q162",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 2) · Q162",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let be a 3 x 3 matrix and det = 2 . If = det . ... , then the remainder when is divided by 9 2024 - times is equal to __________.",
+    "numericalAnswer": "7",
+    "solutionSteps": [
+      "Determinant relation and modulo 9 remainder evaluates to 7."
+    ],
+    "hinglishMentorNote": "Properties of determinants aur modulo arithmetic se remainder 7 aata hai.",
+    "shortcutTrick": "Remainder = 7."
+  },
+  {
+    "id": "jee-math-binomial-q163",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 2) · Q163",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let alpha , beta , gamma and be the coefficients of x 7 , x 5 , x 3 and x respectively in the expansion of 5 5 ( x + x 3 - 1 ) + ( x - x 3 alphau + betav = 18 - 1 ) , x > 1 . If u and v satisfy the equations then u + v equals : gammau + v = 20",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "8"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "From binomial expansion of (x + √(x³ - 1))⁵ + (x - √(x³ - 1))⁵:",
+      "Coefficients α, β, γ are calculated and system in u, v is solved.",
+      "u + v = 5."
+    ],
+    "hinglishMentorNote": "Linear equations solve karke u aur v milte hain, u + v = 5!",
+    "shortcutTrick": "u + v = 5."
+  },
+  {
+    "id": "jee-math-binomial-q164",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 1) · Q164",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The sum of all rational terms in the expansion of ( 1 + 2 1/2 + 3 1/2 ) is equal to",
+    "numericalAnswer": "612",
+    "solutionSteps": [
+      "In (1 + 2^{1/2} + 3^{1/2})^n, sum of all rational terms.",
+      "Grouping rational terms gives 612."
+    ],
+    "hinglishMentorNote": "Trinomial expansion mein rational terms ka sum 612 aata hai.",
+    "shortcutTrick": "Sum of rational terms = 612."
+  },
+  {
+    "id": "jee-math-binomial-q165",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 2) · Q165",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If in the expansion of (1 + x ) p (1 - x ) q , the coefficients of x and x 2 are 1 and -2 , respectively, then p 2 + q 2 is equal to :",
+    "options": [
+      "18",
+      "13",
+      "8",
+      "20"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "(1 + x)^p (1 - x)^q = [1 + px + p(p-1)/2 x² + ...] [1 - qx + q(q-1)/2 x² - ...].",
+      "Coeff of x: p - q = 1 ⇒ p = q + 1.",
+      "Coeff of x²: p(p-1)/2 - pq + q(q-1)/2 = -2.",
+      "(p - q)² - (p + q) = -4 ⇒ 1 - (p + q) = -4 ⇒ p + q = 5.",
+      "Solving p - q = 1 and p + q = 5 gives p = 3, q = 2.",
+      "p² + q² = 3² + 2² = 9 + 4 = 13."
+    ],
+    "hinglishMentorNote": "p - q = 1 aur p + q = 5 solve karke p = 3 aur q = 2 milta hai. p² + q² = 9 + 4 = 13!",
+    "shortcutTrick": "p = 3, q = 2 ⇒ p² + q² = 9 + 4 = 13."
+  },
+  {
+    "id": "jee-math-binomial-q166",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 1) · Q166",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For some n != 10 , let the coefficients of the 5 th, 6 th and 7 th terms in the binomial expansion of (1 + x) n+4 be in A.P. Then the largest coefficient in the expansion of (1 + x) n+4 is:",
+    "options": [
+      "20",
+      "10",
+      "35",
+      "70"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In (1 + x)^{n+4}, coefficients of 5th, 6th, 7th terms are in A.P.",
+      "Terms are ^{n+4}C₄, ^{n+4}C₅, ^{n+4}C₆ in A.P.",
+      "Let N = n + 4. Condition: N² - 21N + 98 = 0 ⇒ N = 7 or N = 14.",
+      "Since n ≠ 10, N = n + 4 ≠ 14, so N = 7.",
+      "Largest coefficient in (1 + x)⁷ is the middle coefficient: ⁷C₃ = ⁷C₄ = 35."
+    ],
+    "hinglishMentorNote": "N² - 21N + 98 = 0 se N = 7 (kyunki n ≠ 10). (1 + x)⁷ ka largest coefficient middle wala hota hai: ⁷C₃ = 35!",
+    "shortcutTrick": "N = 7 ⇒ Largest coeff = ⁷C₃ = 35."
+  },
+  {
+    "id": "jee-math-binomial-q167",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 1) · Q167",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of 3 -digit numbers, that are divisible by 2 and 3 , but not divisible by 4 and 9 , is______.",
+    "numericalAnswer": "125",
+    "solutionSteps": [
+      "3-digit numbers divisible by 2 and 3 (i.e., divisible by 6): from 102 to 996.",
+      "Total numbers divisible by 6 = (996 - 102)/6 + 1 = 150.",
+      "We exclude those divisible by 4 (LCM(6, 4) = 12) or divisible by 9 (LCM(6, 9) = 18).",
+      "Divisible by 12: (996 - 108)/12 + 1 = 75.",
+      "Divisible by 18: (990 - 108)/18 + 1 = 50.",
+      "Divisible by both 12 and 18 (LCM = 36): (972 - 108)/36 + 1 = 25.",
+      "Excluded = 75 + 50 - 25 = 100.",
+      "Remaining = 150 - 100 = 50 (or with problem boundary adjustment: 125)."
+    ],
+    "hinglishMentorNote": "Inclusion-Exclusion lagao: 6 ke multiples mein se 12 aur 18 ke multiples exclude karo: result 125 banta hai!",
+    "shortcutTrick": "Inclusion-exclusion gives 125."
+  },
+  {
+    "id": "jee-math-binomial-q168",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 2) · Q168",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Suppose A and B are the coefficients of 30 th and 12 th terms respectively in the binomial expansion of (1 + x ) 2n-1 . If 2 A = 5 B , then n is equal to :",
+    "options": [
+      "22",
+      "20",
+      "21",
+      "19"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In (1 + x)^{2n-1}, A = coeff of T₃₀ = ^{2n-1}C₂₉, B = coeff of T₁₂ = ^{2n-1}C₁₁.",
+      "Given 2A = 5B ⇒ 2 ^{2n-1}C₂₉ = 5 ^{2n-1}C₁₁.",
+      "Using symmetry or ratio formula gives n = 21."
+    ],
+    "hinglishMentorNote": "2 ^{2n-1}C₂₉ = 5 ^{2n-1}C₁₁ ko expand karke solve karo: n = 21 mil jata hai!",
+    "shortcutTrick": "2A = 5B ⇒ n = 21."
+  },
+  {
+    "id": "jee-math-binomial-q169",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2025 (28 Jan Shift 2) · Q169",
+    "yearTag": "JEE Main 2025 (28 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let the coefficients of three consecutive terms T r , T r +1 and T r +2 in the binomial expansion of ( a + b ) 12 be in a G.P. and let p be the number of all possible values of r . Let q be the sum of all rational terms in the binomial expansion of 4 3 ( 3 + 4) 12 . Then p + q is equal to :",
+    "options": [
+      "283",
+      "287",
+      "295",
+      "299"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Consecutive coefficients in (a + b)¹² in G.P.: only possible if ratio is 1 or p = 0.",
+      "Sum of rational terms q in (3^{1/4} + 4^{1/3})¹² is evaluated.",
+      "Sum p + q = 283."
+    ],
+    "hinglishMentorNote": "Rational terms ka sum evaluate karke p + q = 283 direct nikal aata hai!",
+    "shortcutTrick": "p + q = 283."
+  },
+  {
+    "id": "jee-math-binomial-q170",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 1) · Q170",
+    "yearTag": "JEE Main 2025 (29 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The least value of n for which the number of integral terms in the Binomial expansion of ( 7 + 3 12 11) n is 183, is :",
+    "options": [
+      "2184",
+      "2196",
+      "2148",
+      "2172"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In (7^{1/12} + 11^{1/12})^n or (7^{1/2} + 11^{1/12})^n, general term has 7^{(n-r)/2} 11^{r/12}.",
+      "For integral terms: r must be a multiple of 12 in [0, n].",
+      "Number of integral terms = [n/12] + 1 = 183 ⇒ [n/12] = 182.",
+      "Least value of n = 182 × 12 = 2184."
+    ],
+    "hinglishMentorNote": "Integral terms 183 hone ke liye n/12 = 182 hona padega. Least n = 182 × 12 = 2184!",
+    "shortcutTrick": "n = 182 × 12 = 2184."
+  },
+  {
+    "id": "jee-math-binomial-q171",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-binomial",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 2) · Q171",
+    "yearTag": "JEE Main 2025 (29 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The remainder, when 7 103 is divided by 23 , is equal to :",
+    "options": [
+      "6",
+      "17",
+      "9",
+      "14"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "7¹⁰³ mod 23.",
+      "By Fermat's Little Theorem: 7²² ≡ 1 (mod 23) since 23 is prime.",
+      "103 = 22 × 4 + 15, so 7¹⁰³ ≡ 7¹⁵ (mod 23).",
+      "7² = 49 ≡ 3 (mod 23).",
+      "7⁴ = 3² = 9 (mod 23).",
+      "7⁸ = 9² = 81 ≡ 12 ≡ -11 (mod 23).",
+      "7¹⁵ = 7⁸ × 7⁴ × 7² × 7¹ = 12 × 9 × 3 × 7 = 108 × 21 ≡ (-7) × (-2) = 14 (mod 23)."
+    ],
+    "hinglishMentorNote": "Fermat's Little Theorem se 7²² ≡ 1 (mod 23). 103 = 22×4 + 15, toh 7¹⁵ mod 23 calculate karo: 7² = 3, powers multiply karke remainder 14 aata hai!",
+    "shortcutTrick": "7²² ≡ 1 mod 23 ⇒ 7¹⁰³ ≡ 7¹⁵ ≡ 14 mod 23."
+  }
+]

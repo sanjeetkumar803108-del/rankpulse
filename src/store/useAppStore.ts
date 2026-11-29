@@ -1,0 +1,671 @@
+import { useCallback, useEffect, useState } from 'react';
+import {
+  AppState,
+  BookmarkTag,
+  DailyProgressStat,
+  ExamAttempt,
+  ExamTrack,
+  LiveExamMeta,
+  MistakeReason,
+  MixedSet,
+  OwnerContentState,
+  PlanTier,
+  Question,
+  SubjectScore,
+} from '../types';
+import { checkNumericalAnswer } from '../utils/numericalAnswer';
+
+const STORAGE_KEY = 'rankpulse_state_v2';
+const OWNER_STORAGE_KEY = 'rankpulse_owner_v2';
+
+function getLocalDateKey(date = new Date()): string {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+function accumulateDailyProgress(
+  prevDaily: Record<string, DailyProgressStat> | undefined,
+  correctDelta: number,
+  wrongDelta: number,
+  timeSpentSec: number
+): Record<string, DailyProgressStat> {
+  const todayKey = getLocalDateKey();
+  const base = prevDaily ?? {};
+  const cur = base[todayKey] ?? { date: todayKey, correct: 0, wrong: 0, timeSpentSec: 0 };
+  const safeSec = Math.max(0, Math.round(timeSpentSec));
+  return {
+    ...base,
+    [todayKey]: {
+      date: todayKey,
+      correct: cur.correct + correctDelta,
+      wrong: cur.wrong + wrongDelta,
+      timeSpentSec: cur.timeSpentSec + safeSec,
+    },
+  };
+}
+
+const DEFAULT_OWNER_CONTENT: OwnerContentState = {
+  customQuestions: [],
+  customLiveExams: [],
+  customMixedSets: [],
+};
+
+const DEFAULT_STATE: AppState = {
+  isAuthenticated: false,
+  onboarded: false,
+  studentName: 'Student',
+  track: 'NEET',
+  targetYear: '2027',
+  targetScore: 655,
+  theme: 'dark',
+  planTier: 'FREE',
+  streakDays: 0,
+  bookmarks: [],
+  bookmarkQuestions: {},
+  bookmarkMeta: {},
+  mistakes: {},
+  solvedQuestionIds: [],
+  attempts: [],
+  completedTaskIds: [],
+  ownerContent: DEFAULT_OWNER_CONTENT,
+  dailyProgress: {},
+};
+
+function loadInitialState(): AppState {
+  try {
+    // Clear legacy v1 state if it contained fake 7 streak or fake attempts
+    const legacyRaw = localStorage.getItem('rankpulse_state_v1');
+    if (legacyRaw) {
+      localStorage.removeItem('rankpulse_state_v1');
+    }
+
+    const raw = localStorage.getItem(STORAGE_KEY);
+    let ownerRaw = localStorage.getItem(OWNER_STORAGE_KEY);
+    let ownerContent: OwnerContentState = DEFAULT_OWNER_CONTENT;
+
+    if (ownerRaw) {
+      try {
+        ownerContent = JSON.parse(ownerRaw);
+      } catch {
+        ownerContent = DEFAULT_OWNER_CONTENT;
+      }
+    }
+
+    if (!raw) {
+      return {
+        ...DEFAULT_STATE,
+        ownerContent,
+      };
+    }
+
+    const parsed = JSON.parse(raw) as Partial<AppState>;
+
+    // Filter out any legacy fake attempts with hardcoded scores 498/524/542
+    const sanitizedAttempts = (parsed.attempts ?? []).filter(
+      (a) => !['neet-mock-1', 'neet-mock-2', 'neet-mock-3'].includes(a.examId) || a.dateLabel.includes('Just Now')
+    );
+
+    // Default theme is 'dark' (blue-black mix) unless student explicitly chose light mode
+    const explicitThemeSet = localStorage.getItem('rankpulse_theme_explicit');
+    const finalTheme = explicitThemeSet ? (parsed.theme ?? 'dark') : 'dark';
+
+    const normalizedTrack =
+      (parsed.track as string) === 'JEE_ADV'
+        ? 'JEE'
+        : parsed.track === 'NEET' || parsed.track === 'JEE'
+          ? parsed.track
+          : DEFAULT_STATE.track;
+
+    return {
+      ...DEFAULT_STATE,
+      ...parsed,
+      isAuthenticated: parsed.isAuthenticated ?? true,
+      track: normalizedTrack,
+      theme: finalTheme,
+      streakDays: parsed.streakDays && parsed.streakDays !== 7 ? parsed.streakDays : 0,
+      mistakes: parsed.mistakes ?? {},
+      attempts: sanitizedAttempts,
+      bookmarks: (parsed.bookmarks ?? []).filter((b) => !['nq5', 'nq9'].includes(b)),
+      bookmarkQuestions: parsed.bookmarkQuestions ?? {},
+      bookmarkMeta: parsed.bookmarkMeta ?? {},
+      solvedQuestionIds: (parsed.solvedQuestionIds ?? []).filter(
+        (id) => !['nq2', 'nq3', 'nq7', 'nq10', 'nq11', 'jq1', 'jq3', 'jq5', 'jq12'].includes(id)
+      ),
+      completedTaskIds: (parsed.completedTaskIds ?? []).filter((t) => t !== 'neet-d1-t1'),
+      ownerContent: parsed.ownerContent ?? ownerContent,
+    };
+  } catch {
+    return DEFAULT_STATE;
+  }
+}
+
+export function useAppStore() {
+  const [state, setState] = useState<AppState>(loadInitialState);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      localStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify(state.ownerContent));
+    } catch {
+      // Ignore quota errors
+    }
+  }, [state]);
+
+  useEffect(() => {
+    const root = document.documentElement;
+    root.classList.toggle('dark', state.theme === 'dark');
+    root.dataset.track = state.track;
+  }, [state.theme, state.track]);
+
+  const loginUser = useCallback(
+    (payload: { email: string; name?: string; provider: 'email' | 'google' }) => {
+      setState((prev) => {
+        const derivedName =
+          payload.name?.trim() ||
+          (prev.studentName && prev.studentName !== 'Student'
+            ? prev.studentName
+            : payload.email.split('@')[0] || 'Student');
+        return {
+          ...prev,
+          isAuthenticated: true,
+          userEmail: payload.email.trim(),
+          authProvider: payload.provider,
+          studentName: derivedName,
+        };
+      });
+    },
+    []
+  );
+
+  const completeOnboarding = useCallback(
+    (track: ExamTrack, studentName: string, targetYear: '2027' | '2028', targetScore: number) => {
+      setState((prev) => ({
+        ...prev,
+        onboarded: true,
+        track,
+        studentName: studentName.trim() || 'Student',
+        targetYear,
+        targetScore,
+      }));
+    },
+    []
+  );
+
+  const setTrack = useCallback((track: ExamTrack) => {
+    setState((prev) => ({
+      ...prev,
+      track,
+      targetScore:
+        track === 'NEET'
+          ? prev.targetScore <= 300
+            ? 655
+            : prev.targetScore
+          : prev.targetScore > 300
+            ? 210
+            : prev.targetScore,
+    }));
+  }, []);
+
+  const setTheme = useCallback((theme: 'light' | 'dark') => {
+    try {
+      localStorage.setItem('rankpulse_theme_explicit', 'true');
+    } catch {
+      // Ignore
+    }
+    setState((prev) => ({
+      ...prev,
+      theme,
+    }));
+  }, []);
+
+  const toggleTheme = useCallback(() => {
+    try {
+      localStorage.setItem('rankpulse_theme_explicit', 'true');
+    } catch {
+      // Ignore
+    }
+    setState((prev) => ({
+      ...prev,
+      theme: prev.theme === 'light' ? 'dark' : 'light',
+    }));
+  }, []);
+
+  const setPlanTier = useCallback((tier: PlanTier) => {
+    setState((prev) => ({
+      ...prev,
+      planTier: tier,
+    }));
+  }, []);
+
+  const toggleBookmark = useCallback((questionId: string, question?: Question) => {
+    setState((prev) => {
+      const exists = prev.bookmarks.includes(questionId);
+      const nextBookmarks = exists
+        ? prev.bookmarks.filter((id) => id !== questionId)
+        : [questionId, ...prev.bookmarks];
+
+      const nextBookmarkQuestions = { ...(prev.bookmarkQuestions ?? {}) };
+      const nextBookmarkMeta = { ...(prev.bookmarkMeta ?? {}) };
+      if (exists) {
+        delete nextBookmarkQuestions[questionId];
+        delete nextBookmarkMeta[questionId];
+      } else if (question) {
+        nextBookmarkQuestions[questionId] = question;
+      }
+
+      return {
+        ...prev,
+        bookmarks: nextBookmarks,
+        bookmarkQuestions: nextBookmarkQuestions,
+        bookmarkMeta: nextBookmarkMeta,
+      };
+    });
+  }, []);
+
+  const clearAllBookmarks = useCallback(() => {
+    setState((prev) => ({
+      ...prev,
+      bookmarks: [],
+      bookmarkQuestions: {},
+      bookmarkMeta: {},
+    }));
+  }, []);
+
+  const setBookmarkTag = useCallback((questionId: string, tag?: BookmarkTag) => {
+    setState((prev) => {
+      const current = prev.bookmarkMeta?.[questionId] ?? {};
+      const nextMeta = { ...(prev.bookmarkMeta ?? {}) };
+      nextMeta[questionId] = { ...current, tag };
+      return {
+        ...prev,
+        bookmarkMeta: nextMeta,
+      };
+    });
+  }, []);
+
+  const toggleBookmarkMastered = useCallback((questionId: string) => {
+    setState((prev) => {
+      const current = prev.bookmarkMeta?.[questionId] ?? {};
+      const nextMeta = { ...(prev.bookmarkMeta ?? {}) };
+      nextMeta[questionId] = { ...current, mastered: !current.mastered };
+      return {
+        ...prev,
+        bookmarkMeta: nextMeta,
+      };
+    });
+  }, []);
+
+  const recordAnswer = useCallback((question: Question, isCorrect: boolean, timeSpentSec = 0) => {
+    setState((prev) => {
+      const nextSolved = prev.solvedQuestionIds.includes(question.id)
+        ? prev.solvedQuestionIds
+        : [...prev.solvedQuestionIds, question.id];
+
+      const nextMistakes = { ...prev.mistakes };
+      if (!isCorrect) {
+        nextMistakes[question.id] = {
+          questionId: question.id,
+          chapterId: question.chapterId,
+          chapterName: question.chapterName,
+          subject: question.subject,
+          reason: prev.mistakes[question.id]?.reason,
+          lastAttemptedAt: Date.now(),
+          question,
+        };
+      }
+
+      // Real streak increments when user solves questions
+      const nextStreak = prev.streakDays === 0 ? 1 : prev.streakDays;
+      const safeSec = Math.max(0, Math.min(600, Math.round(timeSpentSec)));
+
+      return {
+        ...prev,
+        solvedQuestionIds: nextSolved,
+        mistakes: nextMistakes,
+        streakDays: nextStreak,
+        dailyProgress: accumulateDailyProgress(
+          prev.dailyProgress,
+          isCorrect ? 1 : 0,
+          isCorrect ? 0 : 1,
+          safeSec
+        ),
+      };
+    });
+  }, []);
+
+  const tagMistakeReason = useCallback((question: Question, reason: MistakeReason) => {
+    setState((prev) => ({
+      ...prev,
+      mistakes: {
+        ...prev.mistakes,
+        [question.id]: {
+          questionId: question.id,
+          chapterId: question.chapterId,
+          chapterName: question.chapterName,
+          subject: question.subject,
+          reason,
+          lastAttemptedAt: Date.now(),
+          question: prev.mistakes[question.id]?.question ?? question,
+        },
+      },
+    }));
+  }, []);
+
+  const submitLiveExam = useCallback(
+    (
+      examId: string,
+      examTitle: string,
+      track: ExamTrack,
+      questions: Question[],
+      responses: Record<string, string | number>,
+      timeSpentMin: number
+    ): ExamAttempt => {
+      const isNeet = track === 'NEET';
+      const maxScore = isNeet ? 720 : 300;
+      const fullQCount = isNeet ? 180 : 75;
+      const scaleFactor = fullQCount / Math.max(1, questions.length);
+
+      let correct = 0;
+      let wrong = 0;
+      let unattempted = 0;
+      const weakChapterMap = new Map<string, { name: string; misses: number }>();
+
+      const subjectOrder = isNeet
+        ? (['Biology', 'Chemistry', 'Physics'] as const)
+        : (['Physics', 'Chemistry', 'Mathematics'] as const);
+
+      const subjStats: Record<string, { c: number; w: number; u: number; maxQ: number }> = {};
+      for (const s of subjectOrder) {
+        subjStats[s] = { c: 0, w: 0, u: 0, maxQ: isNeet ? (s === 'Biology' ? 90 : 45) : 25 };
+      }
+
+      const newMistakes: Record<string, AppState['mistakes'][string]> = {};
+      const newSolved: string[] = [];
+
+      questions.forEach((q) => {
+        const resp = responses[q.id];
+        const hasResp = resp !== undefined && resp !== '';
+        if (!hasResp) {
+          unattempted++;
+          if (subjStats[q.subject]) subjStats[q.subject].u++;
+          const prevW = weakChapterMap.get(q.chapterId);
+          weakChapterMap.set(q.chapterId, {
+            name: q.chapterName,
+            misses: (prevW?.misses ?? 0) + 1,
+          });
+          return;
+        }
+
+        let isRight = false;
+        if (q.format === 'Numerical') {
+          isRight = checkNumericalAnswer(resp, q.numericalAnswer);
+        } else {
+          isRight = Number(resp) === q.correctIndex;
+        }
+
+        newSolved.push(q.id);
+        if (isRight) {
+          correct++;
+          if (subjStats[q.subject]) subjStats[q.subject].c++;
+        } else {
+          wrong++;
+          if (subjStats[q.subject]) subjStats[q.subject].w++;
+          const prevW = weakChapterMap.get(q.chapterId);
+          weakChapterMap.set(q.chapterId, {
+            name: q.chapterName,
+            misses: (prevW?.misses ?? 0) + 2,
+          });
+          newMistakes[q.id] = {
+            questionId: q.id,
+            chapterId: q.chapterId,
+            chapterName: q.chapterName,
+            subject: q.subject,
+            reason: 'Weak Concept',
+            lastAttemptedAt: Date.now(),
+            question: q,
+          };
+        }
+      });
+
+      // Scaled calculation for realistic 24L / 14L rank projection
+      const scaledCorrect = Math.round(correct * scaleFactor);
+      const scaledWrong = Math.round(wrong * scaleFactor);
+      const scaledUnattempted = Math.max(0, fullQCount - scaledCorrect - scaledWrong);
+      const rawScore = scaledCorrect * 4 - scaledWrong;
+      const finalScore = Math.max(0, Math.min(maxScore, rawScore));
+
+      const subjectBreakdown: SubjectScore[] = subjectOrder.map((subj) => {
+        const st = subjStats[subj];
+        const qCountInSample = st.c + st.w + st.u || 1;
+        const factor = st.maxQ / qCountInSample;
+        const sc = Math.round(st.c * factor);
+        const sw = Math.round(st.w * factor);
+        const su = Math.max(0, st.maxQ - sc - sw);
+        return {
+          subject: subj,
+          score: Math.max(0, sc * 4 - sw),
+          maxScore: st.maxQ * 4,
+          correct: sc,
+          wrong: sw,
+          unattempted: su,
+        };
+      });
+
+      const weakSorted = Array.from(weakChapterMap.entries())
+        .sort((a, b) => b[1].misses - a[1].misses)
+        .slice(0, 3);
+
+      const attempt: ExamAttempt = {
+        examId,
+        track,
+        examTitle,
+        dateLabel: 'Just Now · Nov 20, 2026',
+        score: finalScore,
+        maxScore,
+        correctCount: scaledCorrect,
+        wrongCount: scaledWrong,
+        unattemptedCount: scaledUnattempted,
+        negativeMarksLost: scaledWrong,
+        accuracyPercent:
+          scaledCorrect + scaledWrong > 0
+            ? Math.round((scaledCorrect / (scaledCorrect + scaledWrong)) * 100)
+            : 0,
+        subjectBreakdown,
+        weakChapterIds: weakSorted.map(([id]) => id),
+        weakChapterNames: weakSorted.map(([, val]) => val.name),
+        timeSpentMin: Math.max(1, timeSpentMin),
+      };
+
+      setState((prev) => ({
+        ...prev,
+        streakDays: prev.streakDays === 0 ? 1 : prev.streakDays,
+        mistakes: { ...prev.mistakes, ...newMistakes },
+        solvedQuestionIds: Array.from(new Set([...prev.solvedQuestionIds, ...newSolved])),
+        attempts: [...prev.attempts.filter((a) => a.examId !== examId), attempt],
+        completedTaskIds: prev.completedTaskIds.filter(
+          (id) => !id.startsWith(`${track.toLowerCase()}-d`)
+        ),
+        dailyProgress: accumulateDailyProgress(
+          prev.dailyProgress,
+          correct,
+          wrong,
+          Math.max(0, Math.round(timeSpentMin * 60))
+        ),
+      }));
+
+      return attempt;
+    },
+    []
+  );
+
+  const toggleTaskComplete = useCallback((taskId: string) => {
+    setState((prev) => {
+      const done = prev.completedTaskIds.includes(taskId);
+      return {
+        ...prev,
+        completedTaskIds: done
+          ? prev.completedTaskIds.filter((id) => id !== taskId)
+          : [...prev.completedTaskIds, taskId],
+      };
+    });
+  }, []);
+
+  const updateProfile = useCallback(
+    (updates: Partial<Pick<AppState, 'studentName' | 'targetYear' | 'targetScore' | 'track'>>) => {
+      setState((prev) => ({
+        ...prev,
+        ...updates,
+      }));
+    },
+    []
+  );
+
+  // ================= OWNER / ADMIN ACTIONS =================
+  const addCustomQuestion = useCallback((input: Omit<Question, 'id'>): Question => {
+    const newQuestion: Question = {
+      ...input,
+      id: `owner-q-${Date.now()}-${Math.floor(Math.random() * 1000)}`,
+    };
+    setState((prev) => ({
+      ...prev,
+      ownerContent: {
+        ...prev.ownerContent,
+        customQuestions: [newQuestion, ...prev.ownerContent.customQuestions],
+      },
+    }));
+    return newQuestion;
+  }, []);
+
+  const addBulkQuestions = useCallback((inputs: Omit<Question, 'id'>[]): number => {
+    const newQuestions: Question[] = inputs.map((input, idx) => ({
+      ...input,
+      id: `owner-q-${Date.now()}-${idx}-${Math.floor(Math.random() * 1000)}`,
+    }));
+    setState((prev) => ({
+      ...prev,
+      ownerContent: {
+        ...prev.ownerContent,
+        customQuestions: [...newQuestions, ...prev.ownerContent.customQuestions],
+      },
+    }));
+    return newQuestions.length;
+  }, []);
+
+  const deleteCustomQuestion = useCallback((id: string) => {
+    setState((prev) => ({
+      ...prev,
+      ownerContent: {
+        ...prev.ownerContent,
+        customQuestions: prev.ownerContent.customQuestions.filter((q) => q.id !== id),
+      },
+    }));
+  }, []);
+
+  const addCustomLiveExam = useCallback((input: Omit<LiveExamMeta, 'id'>): LiveExamMeta => {
+    const newExam: LiveExamMeta = {
+      ...input,
+      id: `owner-exam-${Date.now()}`,
+    };
+    setState((prev) => ({
+      ...prev,
+      ownerContent: {
+        ...prev.ownerContent,
+        customLiveExams: [newExam, ...prev.ownerContent.customLiveExams],
+      },
+    }));
+    return newExam;
+  }, []);
+
+  const deleteCustomLiveExam = useCallback((id: string) => {
+    setState((prev) => ({
+      ...prev,
+      ownerContent: {
+        ...prev.ownerContent,
+        customLiveExams: prev.ownerContent.customLiveExams.filter((e) => e.id !== id),
+      },
+    }));
+  }, []);
+
+  const toggleLiveExamStatus = useCallback((id: string, status: 'live' | 'upcoming' | 'completed') => {
+    setState((prev) => ({
+      ...prev,
+      ownerContent: {
+        ...prev.ownerContent,
+        customLiveExams: prev.ownerContent.customLiveExams.map((e) =>
+          e.id === id ? { ...e, status } : e
+        ),
+      },
+    }));
+  }, []);
+
+  const addCustomMixedSet = useCallback((input: Omit<MixedSet, 'id'>): MixedSet => {
+    const newSet: MixedSet = {
+      ...input,
+      id: `owner-set-${Date.now()}`,
+    };
+    setState((prev) => ({
+      ...prev,
+      ownerContent: {
+        ...prev.ownerContent,
+        customMixedSets: [newSet, ...prev.ownerContent.customMixedSets],
+      },
+    }));
+    return newSet;
+  }, []);
+
+  const deleteCustomMixedSet = useCallback((id: string) => {
+    setState((prev) => ({
+      ...prev,
+      ownerContent: {
+        ...prev.ownerContent,
+        customMixedSets: prev.ownerContent.customMixedSets.filter((s) => s.id !== id),
+      },
+    }));
+  }, []);
+
+  const resetOwnerContent = useCallback(() => {
+    localStorage.removeItem(OWNER_STORAGE_KEY);
+    setState((prev) => ({
+      ...prev,
+      ownerContent: DEFAULT_OWNER_CONTENT,
+    }));
+  }, []);
+
+  const resetAllDemoData = useCallback(() => {
+    localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(OWNER_STORAGE_KEY);
+    setState(DEFAULT_STATE);
+  }, []);
+
+  return {
+    state,
+    loginUser,
+    completeOnboarding,
+    setTrack,
+    setTheme,
+    toggleTheme,
+    setPlanTier,
+    toggleBookmark,
+    clearAllBookmarks,
+    setBookmarkTag,
+    toggleBookmarkMastered,
+    recordAnswer,
+    tagMistakeReason,
+    submitLiveExam,
+    toggleTaskComplete,
+    updateProfile,
+    resetAllDemoData,
+    // Owner Actions
+    addCustomQuestion,
+    addBulkQuestions,
+    deleteCustomQuestion,
+    addCustomLiveExam,
+    deleteCustomLiveExam,
+    toggleLiveExamStatus,
+    addCustomMixedSet,
+    deleteCustomMixedSet,
+    resetOwnerContent,
+  };
+}

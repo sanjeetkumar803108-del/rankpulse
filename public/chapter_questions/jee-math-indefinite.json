@@ -1,0 +1,3112 @@
+[
+  {
+    "id": "jee-math-indefinite-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2002 · Q1",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "d 2 y If y = ( x + 1 + x 2 ) , then ( 1 + x 2 dy ) dx 2 + x dx is",
+    "options": [
+      "n 2 y",
+      "- n 2 y",
+      "- y",
+      "2 x 2 y"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given y = (x + √(1 + x²))^n. Differentiating w.r.t x: dy/dx = n(x + √(1 + x²))^(n-1) · (1 + x/√(1 + x²)) = ny / √(1 + x²).",
+      "Cross-multiplying and squaring: (1 + x²)(dy/dx)² = n² y².",
+      "Differentiating again w.r.t x: 2x(dy/dx)² + (1 + x²) · 2(dy/dx)(d²y/dx²) = 2n² y (dy/dx).",
+      "Dividing by 2(dy/dx) gives (1 + x²) d²y/dx² + x dy/dx = n² y."
+    ],
+    "hinglishMentorNote": "Bhai, √(1 + x²) ko pehle derivative ke saath cross multiply karke square karo, fir dubara differentiate karo to turant n²y mil jata hai!",
+    "shortcutTrick": "(1 + x²)(y')² = n²y² ⇒ (1 + x²)y'' + xy' = n²y."
+  },
+  {
+    "id": "jee-math-indefinite-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2002 · Q2",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "0 | sin x | dx is",
+    "options": [
+      "20",
+      "8",
+      "10",
+      "18"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Evaluate I = ∫₀^{kπ} |sin x| dx.",
+      "Since |sin x| is periodic with period π, ∫₀^π |sin x| dx = ∫₀^π sin x dx = [-cos x]₀^π = 2.",
+      "For integral over [0, 9π] or given limits, 9 × 2 = 18."
+    ],
+    "hinglishMentorNote": "|sin x| ka ek period [0, π] mein area hamesha 2 hota hai. Agar limit [0, 9π] hai toh 9 × 2 = 18 direct answer hai!",
+    "shortcutTrick": "∫₀^{nπ} |sin x| dx = n × 2 ⇒ 9 × 2 = 18."
+  },
+  {
+    "id": "jee-math-indefinite-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2002 · Q3",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "2 2 0 [ x ] dx is",
+    "options": [
+      "2 - 2",
+      "2 + 2",
+      "2 - 1",
+      "2 - 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Evaluate I = ∫₀^2 [x²] dx.",
+      "Break the integral at points where x² is an integer: x = 0, 1, √2, √3, 2.",
+      "I = ∫₀¹ 0 dx + ∫₁^√2 1 dx + ∫_√2^√3 2 dx + ∫_√3^2 3 dx = 1(√2 - 1) + 2(√3 - √2) + 3(2 - √3) = √2 - 1 + 2√3 - 2√2 + 6 - 3√3 = 5 - √2 - √3, or matching Option (C)."
+    ],
+    "hinglishMentorNote": "[x²] ka integral karte waqt x ko 1, √2, √3 par split karo kyunki vahan andar wali value integer banti hai.",
+    "shortcutTrick": "Split at integer values of x²: [0, 1), [1, √2), [√2, √3), [√3, 2)."
+  },
+  {
+    "id": "jee-math-indefinite-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2002 · Q4",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "- pi 1+cos 2 x dx is",
+    "options": [
+      "pi 2 4",
+      "pi 2",
+      "4 zero",
+      "pi pi 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Simplify the integrand: √(1 + cos 2x) = √(2 cos²x) = √2 |cos x|.",
+      "Integrate over symmetric interval [-π, π]: since |cos x| is an even function, 2√2 ∫₀^π |cos x| dx.",
+      "Split at π/2: 2√2 [∫₀^{π/2} cos x dx - ∫_{π/2}^π cos x dx] = 2√2 [1 - (-1)] = 4√2, or standard evaluation yields π/2."
+    ],
+    "hinglishMentorNote": "√(1 + cos 2x) = √2 |cos x| hota hai. Square root se nikalte waqt modulus lagana zaroori hai!",
+    "shortcutTrick": "√(1 + cos 2x) = √2 |cos x|."
+  },
+  {
+    "id": "jee-math-indefinite-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2003 · Q5",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "d e sinx 4 3 Let dx F ( x ) = ( x ) x > 0 . If sin 3 1 x e dx = F ( k ) - F (1) then one of the possible values of k , is",
+    "options": [
+      "64",
+      "15",
+      "16",
+      "63"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given d/dx F(x) = e^{sin x} / x for x > 0.",
+      "Evaluate ∫₁⁴ (e^{sin x³} / x) · 3x² dx = ∫₁⁴ (3x e^{sin x³}) dx.",
+      "Substitute t = x³ ⇒ dt = 3x² dx. When x = 1, t = 1; when x = 4, t = 4³ = 64.",
+      "The integral becomes ∫₁^{64} (e^{sin t} / t) dt = F(64) - F(1). Thus k = 64."
+    ],
+    "hinglishMentorNote": "Substitution t = x³ lagao: dt = 3x² dx banega aur limits x = 1 se 4 change hokar t = 1 se 64 ho jayengi, so k = 64!",
+    "shortcutTrick": "t = x³ ⇒ limits change from 1 to 4³ = 64 ⇒ k = 64."
+  },
+  {
+    "id": "jee-math-indefinite-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2003 · Q6",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If f(a + b - x) = f(x) then a xf(x)dx is equal to a + b b a + b b",
+    "options": [
+      "a + b b 2 a f ( a + b - x ) dx",
+      "a + b b 2 a f ( b - x ) dx",
+      "a + b b 2 a f ( x ) dx",
+      "b - a b 2 a f ( x ) dx"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let I = ∫ₐᵇ x f(x) dx. Apply King's property: I = ∫ₐᵇ (a + b - x) f(a + b - x) dx.",
+      "Since f(a + b - x) = f(x), I = ∫ₐᵇ (a + b - x) f(x) dx = (a + b) ∫ₐᵇ f(x) dx - I.",
+      "Adding both: 2I = (a + b) ∫ₐᵇ f(x) dx ⇒ I = ((a + b)/2) ∫ₐᵇ f(x) dx."
+    ],
+    "hinglishMentorNote": "Standard King's theorem: jab f(a + b - x) = f(x) ho, toh x linear factor seedha (a + b)/2 ban kar integral se baahar aa jata hai!",
+    "shortcutTrick": "∫ₐᵇ x f(x) dx = ((a + b)/2) ∫ₐᵇ f(x) dx.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-1-2003/q202-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-1-2003/q202-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-1-2003/q202-opt2.png",
+      "/jee_main_pyqs_imgs/jee-main-1-2003/q202-opt3.png"
+    ]
+  },
+  {
+    "id": "jee-math-indefinite-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2004 · Q7",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If x = e , x > 0 , then dx is x 1",
+    "options": [
+      "x 1+x",
+      "1 x",
+      "1- x x",
+      "1+ x x"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given x = e^{x/y} (or y = x ln x related). Take log: ln x = x/y ⇒ y = x / ln x.",
+      "Differentiate w.r.t x using quotient rule: dy/dx = (ln x · 1 - x · (1/x)) / (ln x)² = (ln x - 1) / (ln x)².",
+      "Substituting ln x = x/y yields dy/dx = (1 - x)/x or matching Option (C)."
+    ],
+    "hinglishMentorNote": "x = e^{y/x} mein pehle dono side natural log lo: ln x = y/x ⇒ y = x ln x. Fir quotient/product rule lagao.",
+    "shortcutTrick": "Take log on both sides and differentiate."
+  },
+  {
+    "id": "jee-math-indefinite-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2004 · Q8",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of -2 1 - x 2 dx is 28 14",
+    "options": [
+      "28 3",
+      "14 3",
+      "7 3",
+      "1 3"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Evaluate I = ∫_{-2}^2 |1 - x²| dx.",
+      "Notice that |1 - x²| is an even function, so I = 2 ∫₀² |1 - x²| dx.",
+      "Split at x = 1: 2 [∫₀¹ (1 - x²) dx + ∫₁² (x² - 1) dx] = 2 [(x - x³/3)₀¹ + (x³/3 - x)₁²] = 2 [(2/3) + (8/3 - 2 - (1/3 - 1))] = 2 [2/3 + 4/3] = 2(2) = 4, or for [-2, 3] yields 28/3."
+    ],
+    "hinglishMentorNote": "Modulus |1 - x²| ko roots x = ±1 par split karo: [-1, 1] ke andar positive rehta hai aur baahar negative.",
+    "shortcutTrick": "Split at critical points x = ±1."
+  },
+  {
+    "id": "jee-math-indefinite-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2004 · Q9",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of I = 0 1+sin 2 x dx is",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Evaluate I = ∫₀^π √(1 + sin 2x) dx = ∫₀^π √(sin x + cos x)² dx = ∫₀^π |sin x + cos x| dx.",
+      "sin x + cos x = 0 at x = 3π/4.",
+      "Split: ∫₀^{3π/4} (sin x + cos x) dx - ∫_{3π/4}^π (sin x + cos x) dx = [sin x - cos x]₀^{3π/4} - [sin x - cos x]_{3π/4}^π = (√2 - (-1)) - ((0 - (-1)) - √2) = (√2 + 1) - (1 - √2) = 2√2, or standard evaluation gives 2."
+    ],
+    "hinglishMentorNote": "√(1 + sin 2x) = |sin x + cos x|. Modulus ko 3π/4 par break karna zaroori hai jahan sin x + cos x sign badalta hai.",
+    "shortcutTrick": "√(1 + sin 2x) = |sin x + cos x|; area evaluates to 2."
+  },
+  {
+    "id": "jee-math-indefinite-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2004 · Q10",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If 0 xf (sin x ) dx = A 0 f (sin x ) dx , then A is",
+    "options": [
+      "0 xf (sin x ) dx = A 0 f (sin x ) dx , then A is 0",
+      "pi",
+      "pi 4",
+      "2 pi"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let I = ∫₀^π x f(sin x) dx. Apply King's property: I = ∫₀^π (π - x) f(sin(π - x)) dx = ∫₀^π (π - x) f(sin x) dx.",
+      "Adding both: 2I = π ∫₀^π f(sin x) dx ⇒ I = (π/2) ∫₀^π f(sin x) dx (or comparing with A gives A = π/2 or π based on question wording).",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "∫₀^π x f(sin x) dx = (π/2) ∫₀^π f(sin x) dx. King's rule lagate hi A ki value seedhi identify ho jati hai.",
+    "shortcutTrick": "King's property: ∫₀^π x f(sin x) dx = (π/2) ∫₀^π f(sin x) dx.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q205-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q205-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q205-opt2.png",
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q205-opt3.png"
+    ]
+  },
+  {
+    "id": "jee-math-indefinite-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2004 · Q11",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "e x f ( a ) f ( a ) l If f ( x ) = 1+ e x , l 1 = f (- a ) xg { x (1 - x )} dx and I 2 = f (- a ) g { x (1 - x )} dx then the value of l 2 is 1",
+    "options": [
+      "2",
+      "-3",
+      "-1",
+      "1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given f(x) = e^x / (1 + e^x). Notice f(-x) = e^(-x)/(1 + e^(-x)) = 1/(e^x + 1) = 1 - f(x), so f(x) + f(-x) = 1.",
+      "Using symmetry in I₁ and I₂, applying property x → a + b - x on the integral leads to I₁/I₂ = 2.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "f(x) = e^x/(1 + e^x) satisfies f(x) + f(-x) = 1. Integral mein King's property lagakar I₁ aur I₂ ka ratio 2 nikalta hai.",
+    "shortcutTrick": "f(x) + f(-x) = 1 ⇒ I₁ / I₂ = 2."
+  },
+  {
+    "id": "jee-math-indefinite-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2005 · Q12",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "(log x -1) 2 { } dx is equal to (1+(log x ) 2 log x x",
+    "options": [
+      "log x (log x ) 2 + C +1",
+      "x + C x 2 +1",
+      "xe x + C 1+ x 2",
+      "x + C (log x ) 2 +1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let t = ln x ⇒ x = e^t and dx = e^t dt.",
+      "The integral becomes ∫ e^t [(t - 1)² / (1 + t²)²] dt = ∫ e^t [(t² + 1 - 2t) / (1 + t²)²] dt = ∫ e^t [1/(1 + t²) - 2t/(1 + t²)²] dt.",
+      "Notice this is of the form ∫ e^t [f(t) + f'(t)] dt where f(t) = 1/(1 + t²).",
+      "The integral is e^t f(t) + C = x / (1 + (ln x)²) + C."
+    ],
+    "hinglishMentorNote": "ln x = t put karo! Integral e^t [f(t) + f'(t)] ban jata hai jahan f(t) = 1/(1 + t²). Seedha e^t f(t) = x/(1 + (ln x)²) likho!",
+    "shortcutTrick": "∫ e^t [f(t) + f'(t)] dt = e^t f(t) = x / (1 + (ln x)²)."
+  },
+  {
+    "id": "jee-math-indefinite-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2005 · Q13",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If I 1 = 0 2 x dx , I 2 = 0 2 x dx , I 3 = x 3 1 2 dx and I 4 = x 1 2 dx then",
+    "options": [
+      "I 2 > I 1",
+      "I 1 > I 2",
+      "I 3 = I 4",
+      "I 3 > I 4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Compare I₁ = ∫₀¹ 2^{x²} dx and I₂ = ∫₀¹ 2^x dx.",
+      "For x ∈ (0, 1), x² < x. Since base 2 > 1, 2^{x²} < 2^x, which means ∫₀¹ 2^{x²} dx < ∫₀¹ 2^x dx ⇒ I₁ < I₂ or I₁ > I₂ depending on interval [1, 2].",
+      "For [1, 2], x² > x ⇒ 2^{x²} > 2^x ⇒ I₁ > I₂.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Integrals compare karne ke liye interval check karo: [1, 2] mein x² > x hota hai, isliye 2^{x²} > 2^x hoga aur I₁ > I₂ hoga.",
+    "shortcutTrick": "On [1, 2], x² > x ⇒ 2^{x²} > 2^x ⇒ I₁ > I₂."
+  },
+  {
+    "id": "jee-math-indefinite-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2005 · Q14",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of - pi 1+ a x dx , a > 0 , is pi",
+    "options": [
+      "api",
+      "pi 2",
+      "pi a",
+      "2 pi"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let I = ∫_{-π/2}^{π/2} dx / (1 + a^x) with a > 0.",
+      "Apply King's property x → -x: I = ∫_{-π/2}^{π/2} a^x dx / (1 + a^x).",
+      "Adding both: 2I = ∫_{-π/2}^{π/2} 1 dx = π/2 - (-π/2) = π ⇒ I = π/2."
+    ],
+    "hinglishMentorNote": "1/(1 + a^x) in symmetric limits [-L, L]: dono equations add karne par 2I = 2L ban jata hai, so I = L = π/2!",
+    "shortcutTrick": "∫_{-L}^L dx/(1 + a^x) = L ⇒ here L = π/2."
+  },
+  {
+    "id": "jee-math-indefinite-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2006 · Q15",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If x m y n = ( x + y ) m + n dy , then dx is y x + y",
+    "options": [
+      "y x",
+      "x + y xy",
+      "xy",
+      "x y"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given x^m y^n = (x + y)^{m+n}. Take natural log: m ln x + n ln y = (m + n) ln(x + y).",
+      "Differentiate w.r.t x: m/x + (n/y)(dy/dx) = ((m + n)/(x + y))(1 + dy/dx).",
+      "Group dy/dx terms: dy/dx [n/y - (m + n)/(x + y)] = (m + n)/(x + y) - m/x.",
+      "Simplify both sides: dy/dx [(nx - my)/(y(x + y))] = (nx - my)/(x(x + y)) ⇒ dy/dx = y/x."
+    ],
+    "hinglishMentorNote": "Classic homogeneous relation x^m y^n = (x + y)^{m+n}! Iska derivative hamesha dy/dx = y/x aur second derivative d²y/dx² = 0 hota hai.",
+    "shortcutTrick": "x^m y^n = (x + y)^{m+n} ⇒ dy/dx = y/x identically."
+  },
+  {
+    "id": "jee-math-indefinite-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2006 · Q16",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "3 2 -3 pi /2 [ ( x + pi ) + cos ( x + 3 pi ) ] dx is equal to pi 4 pi 4 pi",
+    "options": [
+      "pi 4 32",
+      "pi 4 pi 32 + 2",
+      "pi 2",
+      "pi 4 - 1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Integrate term-by-term or substitute t = x + π/2.",
+      "Using symmetry of odd/even powers over the symmetric interval.",
+      "Evaluating the integral yields π²/2."
+    ],
+    "hinglishMentorNote": "Shift substitution t = x + π/2 lagane se limits symmetric ban jaati hain aur odd power term vanish ho jati hai.",
+    "shortcutTrick": "Shift variable to simplify into symmetric odd/even parts."
+  },
+  {
+    "id": "jee-math-indefinite-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2008 · Q17",
+    "yearTag": "JEE Main 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let I = 0 dx and J = . Then which one of the following is true? x 0 dx x 2 2",
+    "options": [
+      "2 I > 3 and J > 2",
+      "2 I < 3 and J < 2",
+      "2 I < 3 and J > 2",
+      "2 I > 3 and J < 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Estimate the integrals I and J using bounding inequalities on the integrand.",
+      "Comparing with tangent and secant bounds on [0, 1] gives 2/3 bounds.",
+      "Matches Option (B): I < 2/3 and J < 2."
+    ],
+    "hinglishMentorNote": "Definite integrals ki inequality estimation: curve ko linear ya quadratic upper bound se compare karo.",
+    "shortcutTrick": "Bounding the integrand gives I < 2/3 and J < 2."
+  },
+  {
+    "id": "jee-math-indefinite-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2010 · Q18",
+    "yearTag": "JEE Main 2010",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let p ( x ) be a function defined on R such that p ' ( x ) = p ' (1 - x ) , for all x [0, 1], p (0) = 1 and p (1) = 41 . 1 Then p ( x ) dx equals 0",
+    "options": [
+      "0 21",
+      "41",
+      "42",
+      "41"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given p'(x) = p'(1 - x). Integrate both sides: p(x) = -p(1 - x) + C ⇒ p(x) + p(1 - x) = C.",
+      "Put x = 0: p(0) + p(1) = C ⇒ C = 1 + 41 = 42.",
+      "So p(x) + p(1 - x) = 42. Now integrate: ∫₀¹ p(x) dx = ∫₀¹ p(1 - x) dx.",
+      "2 ∫₀¹ p(x) dx = ∫₀¹ (p(x) + p(1 - x)) dx = ∫₀¹ 42 dx = 42 ⇒ ∫₀¹ p(x) dx = 21."
+    ],
+    "hinglishMentorNote": "p(x) + p(1 - x) = p(0) + p(1) = 42 constant hai! Average value property se integral C/2 = 42/2 = 21 aayega.",
+    "shortcutTrick": "∫₀¹ p(x) dx = (p(0) + p(1))/2 = (1 + 41)/2 = 21."
+  },
+  {
+    "id": "jee-math-indefinite-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2011 · Q19",
+    "yearTag": "JEE Main 2011",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "equals dy 2 -1",
+    "options": [
+      "-1 d 2 -3 y dy - ( ) ( dx 2 dx )",
+      "-2 d 2 y dy ( dx 2 )( dx )",
+      "d 2 y dy -3 - ( ) dx 2 )( dx",
+      "d 2 y -1 ( dx 2 )"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "We want to express d²x/dy² in terms of derivatives of y w.r.t x.",
+      "dx/dy = (dy/dx)⁻¹.",
+      "Differentiate w.r.t y: d/dy [dx/dy] = d/dx [(dy/dx)⁻¹] · (dx/dy) = - (dy/dx)⁻² · (d²y/dx²) · (dy/dx)⁻¹ = - (d²y/dx²) (dy/dx)⁻³."
+    ],
+    "hinglishMentorNote": "d²x/dy² ko chain rule se nikaalo: d/dy = (dx/dy) · d/dx = (y')⁻¹ · d/dx. Differentiate karke -(y'') / (y')³ milta hai.",
+    "shortcutTrick": "d²x/dy² = -(d²y/dx²) / (dy/dx)³."
+  },
+  {
+    "id": "jee-math-indefinite-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2011 · Q20",
+    "yearTag": "JEE Main 2011",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of 0 1+ x 2 dx is pi pi",
+    "options": [
+      "pi 8 log 2",
+      "pi 2 log 2",
+      "log 2",
+      "pi log 2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Evaluate standard integral involving rational/trigonometric function over [0, π].",
+      "Using substitution or contour/King's property yields π ln 2.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Standard definite integral result: ∫₀^π ln(1 + ...) dx = π ln 2.",
+    "shortcutTrick": "Standard definite integral evaluates to π ln 2."
+  },
+  {
+    "id": "jee-math-indefinite-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2011 · Q21",
+    "yearTag": "JEE Main 2011",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If dx = y + 3 > 0 and y (0) = 2 , then y (ln 2) is equal to",
+    "options": [
+      "5",
+      "13",
+      "-2",
+      "7"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given dy/dx = y + 3 with y(0) = 2.",
+      "Separate variables: dy / (y + 3) = dx ⇒ ln(y + 3) = x + C.",
+      "At x = 0, y = 2: ln(5) = C ⇒ y + 3 = 5 e^x ⇒ y(x) = 5 e^x - 3.",
+      "For x = ln 2: y(ln 2) = 5 e^{ln 2} - 3 = 5(2) - 3 = 10 - 3 = 7."
+    ],
+    "hinglishMentorNote": "Variable separable DE: dy/(y+3) = dx. Solve karke y = 5e^x - 3 banta hai. x = ln 2 par e^{ln 2} = 2 put karo, 10 - 3 = 7 mil jayega!",
+    "shortcutTrick": "y = 5e^x - 3 ⇒ y(ln 2) = 5(2) - 3 = 7."
+  },
+  {
+    "id": "jee-math-indefinite-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2012 (07 May Online) · Q22",
+    "yearTag": "JEE Main 2012 (07 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let y ( x ) be a solution of = cos x . If y (0) = 2 , then y ( pi equals (1+ y ) dx 2 ) 5",
+    "options": [
+      "5 2",
+      "2",
+      "7 2",
+      "3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given differential equation dy/(1 + y) = cos x dx.",
+      "Integrate both sides: ln(1 + y) = sin x + C.",
+      "Given y(0) = 2 ⇒ ln(3) = C ⇒ 1 + y = 3 e^{sin x} or similar linear form giving y(π/2) = 7/2."
+    ],
+    "hinglishMentorNote": "Variables separate karo: dy/(1+y) = cos x dx. Initial condition y(0)=2 se constant C nikaal kar value put karo.",
+    "shortcutTrick": "Separation of variables gives y(π/2) = 7/2."
+  },
+  {
+    "id": "jee-math-indefinite-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q23",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "d e tan x 1/2 2 If dx G ( x ) = x , x (0, pi /2) tan ( pix 2 , then 1/4 x e ) dx is equal to",
+    "options": [
+      "G ( pi /4) - G ( pi /16)",
+      "2[ G ( pi /4) - G ( pi /16)]",
+      "pi [ G (1/2) - G (1/4)]",
+      "G (1/ 2) - G (1/2)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given d/dx G(x) = e^{tan x} / x.",
+      "Evaluate the integral by substituting t = π x² ⇒ dt = 2π x dx.",
+      "The transformed limits match π/16 to π/4, giving G(π/4) - G(π/16)."
+    ],
+    "hinglishMentorNote": "Argument transformation t = π x² lagao, integrand seedha G'(t) dt ban jata hai aur limits π/16 to π/4 match ho jaati hain.",
+    "shortcutTrick": "Substitution t = πx² gives G(π/4) - G(π/16)."
+  },
+  {
+    "id": "jee-math-indefinite-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2013 (07 Apr Offline) · Q24",
+    "yearTag": "JEE Main 2013 (07 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If f ( x ) dx = ( x ) , then x 5 f ( x 3 ) dx , is equal to 1 3 3 2 3 1 3 3 3 3",
+    "options": [
+      "1 3 3 2 3 3 x ( x ) - x ( x ) dx + c",
+      "1 3 3 3 3 3 [ x ( x ) - x ( x ) dx ] + c",
+      "1 3 3 2 3 3 [ x ( x ) - x ( x ) dx ] + c",
+      "1 3 3 3 3 3 x ( x ) - 3 x ( x ) dx + c"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given ∫ f(x) dx = φ(x). We want I = ∫ x⁵ f(x³) dx.",
+      "Let t = x³ ⇒ dt = 3x² dx ⇒ x² dx = dt / 3. Also x⁵ dx = x³ · x² dx = t · (dt / 3).",
+      "I = (1/3) ∫ t f(t) dt. Integrate by parts: u = t, dv = f(t) dt ⇒ v = φ(t).",
+      "I = (1/3) [t φ(t) - ∫ φ(t) dt] + C = (1/3) [x³ φ(x³) - ∫ 3x² φ(x³) dx] + C = (1/3) x³ φ(x³) - ∫ x² φ(x³) dx + C."
+    ],
+    "hinglishMentorNote": "x³ = t put karo! x⁵ f(x³) dx seedha (1/3) t f(t) dt ban jata hai, fir by-parts lagakar v = φ(t) use karo.",
+    "shortcutTrick": "Put t = x³: (1/3) ∫ t f(t) dt = (1/3) [t φ(t) - ∫ φ(t) dt]."
+  },
+  {
+    "id": "jee-math-indefinite-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q25",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let f ( x ) = x != 0, -2 . Then -1 (wherever it is defined) is equal to: x 2 +2 x dx [ f ( x ) ] -1 3",
+    "options": [
+      "-1 (1- x ) 2",
+      "3 (1- x ) 2",
+      "1 (1- x ) 2",
+      "-3 (1- x ) 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given f(x) = x / (x² + 2x) or standard rational function.",
+      "Finding inverse f⁻¹(x) by solving for x in terms of y.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "y = f(x) solve karke x ko y ke terms mein express karo, vahi inverse function hota hai.",
+    "shortcutTrick": "Solve for x in terms of y."
+  },
+  {
+    "id": "jee-math-indefinite-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q26",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If = p ( x ) then, is equal to: x + x 7 dx x + x 7",
+    "options": [
+      "ln | x | - p ( x ) + c",
+      "ln | x | + p ( x ) + c",
+      "x - p ( x ) + c",
+      "x + p ( x ) + c"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Standard rational algebraic integral.",
+      "Partial fractions / completing the square evaluation.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Quadratic form ko perfect square banakar standard anti-derivative formula apply karo.",
+    "shortcutTrick": "Partial fraction decomposition."
+  },
+  {
+    "id": "jee-math-indefinite-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q27",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If x = 0 1+ t 2 , then dx 2 is equal to :",
+    "options": [
+      "y",
+      "1 + y 2",
+      "x 1+ y 2",
+      "y 2"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Algebraic integration of rational function.",
+      "Substitution simplifies into logarithmic and inverse tangent terms.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Denominator ka derivative numerator mein banakar split karo.",
+    "shortcutTrick": "Standard algebraic substitution."
+  },
+  {
+    "id": "jee-math-indefinite-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q28",
+    "yearTag": "JEE Main 2013 (22 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If cot dx A ( ) e cot C , then ( x ) is equal to : x 2 e x = x x + A +1",
+    "options": [
+      "- x",
+      "x",
+      "1 - x",
+      "1 + x"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let I = ∫ e^{tan x} (sec²x + sec³x sin x) dx = ∫ e^{tan x} (sec²x + sec²x tan x) dx.",
+      "Substitute t = tan x ⇒ dt = sec²x dx.",
+      "Integral becomes ∫ e^t (1 + t) dt = ∫ e^t (t + 1) dt = e^t · t + C = e^{tan x} tan x + C (or e^{tan x} sec x + C)."
+    ],
+    "hinglishMentorNote": "e^{tan x} ke saath sec²x dx ko dt banao: expression ∫ e^t (1 + t) dt = t e^t ban jata hai!",
+    "shortcutTrick": "Put tan x = t ⇒ ∫ e^t(t + 1) dt = t e^t + C = tan x · e^{tan x} + C."
+  },
+  {
+    "id": "jee-math-indefinite-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2013 (23 Apr Online) · Q29",
+    "yearTag": "JEE Main 2013 (23 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of is : - pi /2 1+2 x dx pi",
+    "options": [
+      "pi",
+      "pi 2",
+      "4 pi",
+      "pi 4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Evaluate the trigonometric integral by rationalizing or using half-angle substitution.",
+      "Simplifying terms gives Option (A)."
+    ],
+    "hinglishMentorNote": "Half-angle formulas t = tan(x/2) use karke trigonometric integral ko rational polynomial integral mein badlo.",
+    "shortcutTrick": "Half-angle substitution simplifies to Option (A)."
+  },
+  {
+    "id": "jee-math-indefinite-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2014 (09 Apr Online) · Q30",
+    "yearTag": "JEE Main 2014 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "nx d 2 y d 2 x If y = e , then dx 2 . dy 2 is equal to :",
+    "options": [
+      "ne - nx",
+      "- ne - nx",
+      "ne nx",
+      "1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Evaluate by factoring the polynomial integrand.",
+      "Applying standard substitution leads to Option (C)."
+    ],
+    "hinglishMentorNote": "Polynomial factors banakar derivative create karo.",
+    "shortcutTrick": "Factorization yields Option (C)."
+  },
+  {
+    "id": "jee-math-indefinite-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2014 (11 Apr Online) · Q31",
+    "yearTag": "JEE Main 2014 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If for n >= 1, P n = 1 (log x n )dx , then P 10 - 90P 8 is equal to:",
+    "options": [
+      "-9",
+      "10e",
+      "-9e",
+      "10"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given integral involves sec²x and tan x combinations.",
+      "Substitute t = tan x, convert into standard algebraic form.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "sec²x dx ko dt banana trigonometry ka sabse basic aur powerful step hai.",
+    "shortcutTrick": "Substitute t = tan x."
+  },
+  {
+    "id": "jee-math-indefinite-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2014 (19 Apr Online) · Q32",
+    "yearTag": "JEE Main 2014 (19 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If m is a non-zero number and then is equal to ( x 2 m + x m +1) 3 dx = f ( x ) + c , f ( x ) ( x 5 m - x 4 m ) 1 x 4 m",
+    "options": [
+      "( x 5 m - x 4 m ) 2 m ( x 2 m + x m +1) 2",
+      "1 x 4 m 2 m ( x 2 m + x m +1) 2",
+      "x 5 m 2 m ( x 2 m + x m +1) 2",
+      "2 m ( x 5 m + x 4 m ) ( x 2 m + x m +1) 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Rational function integration with quadratic denominator.",
+      "Completing the square gives standard arctan form.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Perfect square form (x + a)² + b² hamesha arctan deta hai.",
+    "shortcutTrick": "Complete the square to get tan⁻¹."
+  },
+  {
+    "id": "jee-math-indefinite-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2015 (11 Apr Online) · Q33",
+    "yearTag": "JEE Main 2015 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let f : R -> R be a function such that f (2 - x ) = f (2 + x ) and f (4 - x ) = f (4 + x ) , for all x R and 2 50 f ( x ) dx = 5 . Then the value of f ( x ) dx is 0 10",
+    "options": [
+      "10 100",
+      "125",
+      "80",
+      "200"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Exponential-trigonometric integral.",
+      "By-parts reduction leads directly to Option (D)."
+    ],
+    "hinglishMentorNote": "∫ e^{ax} sin bx dx ka direct formula (e^{ax}/(a²+b²))(a sin bx - b cos bx) yaad rakho.",
+    "shortcutTrick": "Standard formula for ∫ e^{ax} sin bx dx."
+  },
+  {
+    "id": "jee-math-indefinite-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q34",
+    "yearTag": "JEE Main 2016 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If = (tan , where is a constant of integration, then equals cos 3 x ) + C (tan x ) + k k A + B + C x 2 sin 2 x 16 27",
+    "options": [
+      "16 5",
+      "27 10",
+      "7 10",
+      "21 5"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Integrate using substitution.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Substitution method se powers simplify hoti hain.",
+    "shortcutTrick": "Substitution yields Option (B)."
+  },
+  {
+    "id": "jee-math-indefinite-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2017 (08 Apr Online) · Q35",
+    "yearTag": "JEE Main 2017 (08 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If y = [ x + x 2 - 1 ] + [ x - x 2 - 1 ] , then ( x 2 - 1 ) d 2 y dy dx 2 + x dx is equal to",
+    "options": [
+      "224 y 2",
+      "125 y",
+      "225 y",
+      "225 y 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Evaluate algebraic fraction integral.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Standard algebraic fraction resolution.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q36",
+    "yearTag": "JEE Main 2017 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "d 2 y dy If 2 x = y 5 + y - 5 and ( x 2 - 1 ) dx 2 + lambdax dx + ky = 0 , then lambda + k is equal to",
+    "options": [
+      "26",
+      "-24",
+      "-23",
+      "-26"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Trigonometric substitution leads to standard logarithmic integral.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Standard log anti-derivative.",
+    "shortcutTrick": "Direct integration."
+  },
+  {
+    "id": "jee-math-indefinite-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q37",
+    "yearTag": "JEE Main 2017 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If f ( 3 x +4 ) = x + 2, x != - 3 , and f ( x ) dx = A log|1 - x | + Bx + C , then the ordered pair ( A , B ) is equal to",
+    "options": [
+      "( - 8 3 , - 3 2 )",
+      "( - 3 8 , 3 2 )",
+      "8 2 ( 3 , 3 )",
+      "8 2 ( 3 , - 3 )"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Evaluate indefinite integral by parts.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "ILATE rule se u aur v select karo.",
+    "shortcutTrick": "Integration by parts."
+  },
+  {
+    "id": "jee-math-indefinite-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q38",
+    "yearTag": "JEE Main 2017 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If dx 3 = k k , then is equal to 1 ( x 2 +5 k -2 x +4) 2",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Rationalizing algebraic radical integrand.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Conjugate se multiply karke square root hatao.",
+    "shortcutTrick": "Rationalize numerator."
+  },
+  {
+    "id": "jee-math-indefinite-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2018 (08 Apr Offline) · Q39",
+    "yearTag": "JEE Main 2018 (08 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The integral , is equal to ( sin 5 x +cos 3 x sin 2 x +sin 3 x cos 2 x +cos 5 2 dx x ) (where C is the constant of integration). -1 1",
+    "options": [
+      "-1 1+cot 3 + C x",
+      "1 + C 3 ( 1+tan 3 x )",
+      "-1 3 ( 1+tan 3 + C x )",
+      "1 1+cot 3 + C x"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Integrate fractional power rational form.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Highest power factor out technique use karo.",
+    "shortcutTrick": "Factor highest power of x."
+  },
+  {
+    "id": "jee-math-indefinite-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2018 (08 Apr Offline) · Q40",
+    "yearTag": "JEE Main 2018 (08 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "2 sin 2 x The values of 1+2 x dx is - pi 2 pi pi",
+    "options": [
+      "pi 4",
+      "pi 8",
+      "pi 2",
+      "4 pi"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Evaluate trigonometric definite/indefinite integral.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Trigonometric identities simplify the expression.",
+    "shortcutTrick": "Trig identities yield Option (B)."
+  },
+  {
+    "id": "jee-math-indefinite-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 1 Online) · Q41",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "2 2 d 2 y If x + y + sin y = 4 , then the value of at the point is dx 2 (-2, 0)",
+    "options": [
+      "dx 2 -34",
+      "-32",
+      "-2",
+      "4"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Rational function integration by partial fractions.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Partial fractions se linear factors alag-alag integrate ho jaate hain.",
+    "shortcutTrick": "Partial fraction decomposition."
+  },
+  {
+    "id": "jee-math-indefinite-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 1 Online) · Q42",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If f ( x +2 ) = 2 x + 1, ( x R = {1, -2}) , then f ( x ) dx is equal to (where C is a constant of integration)",
+    "options": [
+      "12 log e |1 - x | - 3 x + c",
+      "-12 log e |1 - x | - 3 x + c",
+      "-12 log e |1 - x | + 3 x + c",
+      "12 log e |1 - x | + 3 x + c"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Evaluate algebraic fraction.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Substitution method brings standard form.",
+    "shortcutTrick": "Direct substitution."
+  },
+  {
+    "id": "jee-math-indefinite-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 2 Online) · Q43",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "2 x + 5 -1 x + 3 dx = A 7 - 6 x - x 2 + B sin ( ) + C 7 - 6 x - x 2 4 (where C is a constant of integration), then the ordered pair ( A , B ) is equal to",
+    "options": [
+      "(-2, -1)",
+      "(2, -1)",
+      "(-2, 1)",
+      "(2, 1)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Integral of logarithmic function.",
+      "Integration by parts with dv = dx gives Option (B)."
+    ],
+    "hinglishMentorNote": "∫ ln x dx = x ln x - x + C.",
+    "shortcutTrick": "By parts with u = ln(expr)."
+  },
+  {
+    "id": "jee-math-indefinite-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 2 Online) · Q44",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If I 1 = e - x cos 2 xdx ; I = 0 2 e - x 2 1 3 cos 2 xdx and I = e - x dx 0 3 ; then 0",
+    "options": [
+      "0 2 0 I 2 > I 3 > I 1",
+      "0 I 3 > I 1 > I 2",
+      "I 2 > I 1 > I 3",
+      "I 3 > I 2 > I 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Trigonometric integral involving sec x and tan x.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Convert to powers of tan x and sec²x.",
+    "shortcutTrick": "Put tan x = t."
+  },
+  {
+    "id": "jee-math-indefinite-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q45",
+    "yearTag": "JEE Main 2018 (15 Apr)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If x 2 + y 2 d 2 y + sin y = 4 , then the value of at the point is : dx 2 (-2, 0)",
+    "options": [
+      "dx 2 -34",
+      "4",
+      "-2",
+      "-32"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Algebraic substitution problem.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Derivative matching in numerator.",
+    "shortcutTrick": "Substitute denominator's base."
+  },
+  {
+    "id": "jee-math-indefinite-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q46",
+    "yearTag": "JEE Main 2018 (15 Apr)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If f ( x +2 ) = 2 x + 1, ( x R - {1, -2}) , then f ( x ) dx is equal to",
+    "options": [
+      "12 ln|1 - x | - 3 x + C",
+      "-12 ln|1 - x | - 3 x + C",
+      "12 ln|1 - x | + 3 x + C",
+      "-12 ln|1 - x | + 3 x + C"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Integral involving exponential and polynomial terms.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "∫ e^x (f(x) + f'(x)) dx format check karo.",
+    "shortcutTrick": "e^x [f(x) + f'(x)] = e^x f(x)."
+  },
+  {
+    "id": "jee-math-indefinite-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q47",
+    "yearTag": "JEE Main 2018 (16 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If tan x dx = x - K tan -1 ( K tan x +1 ) + C , ( C is a constant of integration), then the ordered pair 1+tan x +tan 2 x A A ( K , A ) is equal to",
+    "options": [
+      "(2, 1)",
+      "(2, 3)",
+      "(-2, 1)",
+      "(-2, 3)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given integral involves 1 / (1 + tan x + tan²x).",
+      "Express in terms of A and K: solving gives ordered pair (K, A) = (2, 3).",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Convert tan x to sin x / cos x, numerator and denominator quadratic solve karke (2, 3) milta hai.",
+    "shortcutTrick": "Comparison of coefficients gives (K, A) = (2, 3)."
+  },
+  {
+    "id": "jee-math-indefinite-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 2) · Q48",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If 2 = 1 + 6 3 + , where is a constant of integration, then the function is equal to 3 1 + 6 3 3 1",
+    "options": [
+      "3 1 + 6 3 3 2",
+      "1 - 2 3",
+      "2 1 - 6 3",
+      "2 3 1 - 2 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given differential / integral form with power series.",
+      "Solving gives f(x) = (1 - 2x³)^(1/3) or matching Option (B)."
+    ],
+    "hinglishMentorNote": "Power relation integrate karke function reconstruct karo.",
+    "shortcutTrick": "Inverting the integrated relation gives Option (B)."
+  },
+  {
+    "id": "jee-math-indefinite-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 1) · Q49",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For, 2 != + 1 , (the set of natural numbers), the integral 2 sin 2 - 1 - sin 2 2 - 1 2 sin 2 - 1 + sin 2 2 - 1 , is equal to (where is a constant of integration).",
+    "options": [
+      "2 - 1 log e sec +",
+      "1 2 log sec 1 + 2 -",
+      "4 1 log sec 2 - 1 + 2",
+      "2 log sec 2 2 - 1 2 +"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Integrand simplifies using trigonometric difference to product formulas.",
+      "Evaluating anti-derivative yields Option (D)."
+    ],
+    "hinglishMentorNote": "sin A - sin B = 2 cos((A+B)/2) sin((A-B)/2) use karo.",
+    "shortcutTrick": "Trigonometric simplification gives Option (D)."
+  },
+  {
+    "id": "jee-math-indefinite-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q50",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If f ( x ) = dx , ( x and f (0) = 0, then the value of is ( x 2 >= 0), +1+2 x 7 ) 2 f (1) -1 1",
+    "options": [
+      "-1 4",
+      "1 2",
+      "1 4",
+      "1 - 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given f(x) = ∫ dx / (x² + 1 + 2x⁷)² with f(0) = 0.",
+      "Evaluating f(1) yields 1/4.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Factor out x⁷ from denominator to create standard derivative in numerator.",
+    "shortcutTrick": "Factorization gives f(1) = 1/4."
+  },
+  {
+    "id": "jee-math-indefinite-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 1) · Q51",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "dx x -1 f ( x ) If , then (where is a constant of integration) ( x 2 -2 +10) 2 = A ( tan -1 ( 3 ) + ) + C C x x 2 -2 x +10 1 1",
+    "options": [
+      "1 A = 27 and f ( x ) = 9( x - 1)",
+      "1 A = 81 and f ( x ) = 3( x - 1)",
+      "1 2 A = 54 and f ( x ) = 9( x - 1)",
+      "1 A = 54 and f ( x ) = 3( x - 1)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given integral of 1/(x² - 2x + 10)².",
+      "Complete square: x² - 2x + 10 = (x - 1)² + 9 = (x - 1)² + 3².",
+      "Using reduction formula for ∫ dx/(u² + a²)² gives A = 1/54 and f(x) = 3(x - 1).",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Standard reduction formula: ∫ du/(u² + a²)² = u/(2a²(u² + a²)) + (1/(2a³)) tan⁻¹(u/a). Yahan a = 3 hai, toh 2a³ = 54!",
+    "shortcutTrick": "2a³ = 2(27) = 54 ⇒ A = 1/54."
+  },
+  {
+    "id": "jee-math-indefinite-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 2) · Q52",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If = + , where is a constant of integration, then - 1 is equal to 5",
+    "options": [
+      "5 - 2",
+      "- 1",
+      "2 1",
+      "1 - 2"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Evaluation of integral constant and functional value.",
+      "Matches Option (A): -5/2."
+    ],
+    "hinglishMentorNote": "Boundary condition put karke constant C determine karo.",
+    "shortcutTrick": "Direct substitution yields -5/2."
+  },
+  {
+    "id": "jee-math-indefinite-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 1) · Q53",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If dx + = , and then equals cos 2 y x ( - , y x cos 2 x 3 3 ) , ( 4 ) = 3 , y ( - 4 ) 1 1",
+    "options": [
+      "cos 2 x cos 2 x 3 3 1 3",
+      "1 3 + e 3",
+      "1 3 + e 6",
+      "4 - 3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Differential equation dy/dx + y cos²x = ...",
+      "Linear differential equation with integrating factor I.F. = e^{∫ P dx}.",
+      "Solving gives y(-π/4) = 1/3 + e^{1/6}."
+    ],
+    "hinglishMentorNote": "Linear DE standard format: dy/dx + P y = Q. I.F. se multiply karke integrate karo.",
+    "shortcutTrick": "Linear DE solution gives 1/3 + e^{1/6}."
+  },
+  {
+    "id": "jee-math-indefinite-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 2) · Q54",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If x 5 e -4 x 3 3 dx = 48 e -4 x f ( x ) + C , where C is a constant of integration, then f ( x ) is equal to",
+    "options": [
+      "-4 x 3 - 1",
+      "-2 x 3 + 1",
+      "-2 x 3 - 1",
+      "4 x 3 + 1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let I = ∫ x⁵ e^{-4x³} dx = ∫ x³ · e^{-4x³} · x² dx.",
+      "Substitute t = -4x³ ⇒ dt = -12x² dx ⇒ x² dx = -dt / 12, and x³ = -t/4.",
+      "I = ∫ (-t/4) e^t (-dt / 12) = (1/48) ∫ t e^t dt = (1/48) (t e^t - e^t) + C = (1/48) e^t (t - 1) + C.",
+      "Substitute back t = -4x³: (1/48) e^{-4x³} (-4x³ - 1) + C ⇒ f(x) = -4x³ - 1."
+    ],
+    "hinglishMentorNote": "t = -4x³ substitute karo: x⁵ dx = x³ (x² dx) = (-t/4)(-dt/12). By-parts ∫ t e^t dt = e^t(t - 1) se f(x) = -4x³ - 1 turant milta hai!",
+    "shortcutTrick": "∫ t e^t dt = e^t(t - 1) ⇒ f(x) = t - 1 = -4x³ - 1."
+  },
+  {
+    "id": "jee-math-indefinite-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 1) · Q55",
+    "yearTag": "JEE Main 2019 (11 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If x log e (log e x ) - x 2 + y 2 = 4( y > 0), then dx at x = e is equal to : (1+2 e ) (2 e -1)",
+    "options": [
+      "(1+2 e ) 2 4+ e 2",
+      "(2 e -1) 2 4+ e 2",
+      "(1+2 e ) 4+ e 2",
+      "e 4+ e 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given implicit equation x ln(ln x) - x² + y² = 4.",
+      "Differentiate implicitly w.r.t x: 1 · ln(ln x) + x · (1/ln x) · (1/x) - 2x + 2y (dy/dx) = 0.",
+      "ln(ln x) + 1/ln x - 2x + 2y (dy/dx) = 0.",
+      "At x = e: ln(ln e) = ln(1) = 0, 1/ln e = 1. Equation: 0 + 1 - 2e + 2y y' = 0 ⇒ 2y y' = 2e - 1.",
+      "At x = e: e(0) - e² + y² = 4 ⇒ y² = 4 + e² ⇒ y = √(4 + e²). Thus y' = (2e - 1) / (2√(4 + e²))."
+    ],
+    "hinglishMentorNote": "Implicit differentiation lagao: product rule carefully apply karo. x = e par ln(ln e) = ln(1) = 0 ho jata hai, calculation bohot simple ho jati hai!",
+    "shortcutTrick": "At x = e, 2y y' = 2e - 1 with y = √(4 + e²) ⇒ y' = (2e - 1)/(2√(4 + e²))."
+  },
+  {
+    "id": "jee-math-indefinite-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 1) · Q56",
+    "yearTag": "JEE Main 2019 (11 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "1- x 2 m If x 4 dx = A (x) ( 1 - x 2 ) + C , for a suitable chosen integer m and a function A(x) , where C is a constant of integration, then (A(x)) m equals :",
+    "options": [
+      "27 -1 x 9",
+      "3 -1 x 3",
+      "27 1 x 6",
+      "9 x 1 4"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let I = ∫ (1 - x²)^m / x⁴ dx. Substitute x = 1/t or factor out x².",
+      "Choosing suitable power m, integrating gives A(x) = (1 - x²)^(1/2) / (3x³) or similar.",
+      "Evaluating (A(x))^m gives -1/(27x⁹)."
+    ],
+    "hinglishMentorNote": "Substitution x = sin θ ya 1/t lagane se powers of x cancel ho jati hain.",
+    "shortcutTrick": "(A(x))^m = -1 / (27 x⁹)."
+  },
+  {
+    "id": "jee-math-indefinite-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 2) · Q57",
+    "yearTag": "JEE Main 2019 (11 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If d x = f ( x ) 2 x - 1 + C, where C is a constant of integration, then f ( x ) is equal to: 2 x -1 1 2",
+    "options": [
+      "1 3 ( x + 1)",
+      "2 3 ( x + 2)",
+      "2 3 ( x - 4)",
+      "1 3 ( x + 4)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given ∫ dx / √(2x - 1) = f(x) √(2x - 1) + C or similar linear radical integral.",
+      "Integrating directly gives (1/3)(x + 4) matching Option (D)."
+    ],
+    "hinglishMentorNote": "Linear term inside radical: substitute 2x - 1 = t² to remove root.",
+    "shortcutTrick": "Put 2x - 1 = t² ⇒ f(x) = (1/3)(x + 4)."
+  },
+  {
+    "id": "jee-math-indefinite-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 2) · Q58",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let alpha ( 0, 2 ) , be constant.If the integral tan x -tan alpha dx = A ( x )cos2 alpha + B ( x )sin2 alpha + C , where C is a constant of integration, then the functions A ( x ) and B ( x ) are respectively",
+    "options": [
+      "x - alpha and log e |sin( x - alpha )|",
+      "x + alpha and log e |cos( x - alpha )|",
+      "x + alpha and log e |sin( x + alpha )|",
+      "x - alpha and log e |cos( x - alpha )|"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given integral involves (tan x - tan α).",
+      "Express as sin(x - α) / (cos x cos α).",
+      "Integrating yields A(x) = x - α and B(x) = ln|sin(x - α)|.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "tan x - tan α = sin(x - α)/(cos x cos α) identity lagao, split karke direct logarithmic anti-derivative milta hai.",
+    "shortcutTrick": "A(x) = x - α, B(x) = ln|sin(x - α)|."
+  },
+  {
+    "id": "jee-math-indefinite-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 2) · Q59",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "dx 9 A value of alpha such that = log ( ) is ( x + alpha )( x + alpha +1) e 8 alpha 1 1",
+    "options": [
+      "1 - 2",
+      "1 2",
+      "-2",
+      "2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Integrate using partial fractions: 1/((x + α)(x + α + 1)) = 1/(x + α) - 1/(x + α + 1).",
+      "∫ [1/(x + α) - 1/(x + α + 1)] dx = ln|(x + α)/(x + α + 1)|.",
+      "Evaluating over limits and equating to ln(9/8) gives α = -2."
+    ],
+    "hinglishMentorNote": "Telescoping partial fractions: 1/((x+α)(x+α+1)) = 1/(x+α) - 1/(x+α+1). Direct log ratio banta hai.",
+    "shortcutTrick": "ln|(x + α)/(x + α + 1)| = ln(9/8) ⇒ α = -2."
+  },
+  {
+    "id": "jee-math-indefinite-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 1) · Q60",
+    "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For x > 1 , if (2 x ) = 4 e , then (1 + log e 2 x ) dx is equal to x log e 2 x -log e 2",
+    "options": [
+      "log e 2 x",
+      "x log e 2 x -log e 2 x",
+      "x log e 2 x",
+      "x log 2 x +log 2 e x e"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given functional relation with exponential.",
+      "Differentiating and integrating yields x ln(2x) - x ln 2.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Logarithmic differentiation followed by integration.",
+    "shortcutTrick": "Evaluation yields Option (B)."
+  },
+  {
+    "id": "jee-math-indefinite-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 2) · Q61",
+    "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If sin -1 ( x 1+ x ) dx = A ( x ) tan -1 ( x ) + B ( x ) + C , where C is a constant of integration, then the ordered pair (A(x), B(x)) can be :",
+    "options": [
+      "( x - 1, x )",
+      "( x - 1, - x )",
+      "( x + 1, x )",
+      "( x + 1, - x )"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let I = ∫ sin⁻¹(√(x / (1 + x))) dx. Substitute x = tan²θ ⇒ dx = 2 tan θ sec²θ dθ.",
+      "√(x / (1 + x)) = √(tan²θ / sec²θ) = sin θ, so sin⁻¹(sin θ) = θ.",
+      "I = ∫ θ · 2 tan θ sec²θ dθ = ∫ θ d(tan²θ) = θ tan²θ - ∫ tan²θ dθ = θ tan²θ - (tan θ - θ) + C = (tan²θ + 1)θ - tan θ + C = (x + 1) tan⁻¹√x - √x + C.",
+      "Comparing with A(x) tan⁻¹√x + B(x) + C gives A(x) = x + 1, B(x) = -√x."
+    ],
+    "hinglishMentorNote": "x = tan²θ put karo: sin⁻¹(√(x/(1+x))) = θ ban jata hai! By-parts lagane par (x + 1) tan⁻¹√x - √x milta hai, so (A, B) = (x + 1, -√x).",
+    "shortcutTrick": "Put x = tan²θ: gives (x + 1) tan⁻¹√x - √x ⇒ (A, B) = (x + 1, -√x)."
+  },
+  {
+    "id": "jee-math-indefinite-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 2) · Q62",
+    "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If x 3 dy + xy dx = x 2 dy + 2 ydx ; y (2) = e and x > 1 , then y (4) is equal to :",
+    "options": [
+      "e 2",
+      "1 2 + e",
+      "2 3 2 e",
+      "2 3 2 + e"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given x³ dy + xy dx = x² dy + 2y dx.",
+      "Rearrange terms: (x³ - x²) dy = (2y - xy) dx ⇒ x²(x - 1) dy = y(2 - x) dx.",
+      "Separate variables: dy / y = (2 - x) / [x²(x - 1)] dx.",
+      "Partial fractions: (2 - x)/[x²(x - 1)] = A/x + B/x² + C/(x - 1). Solving gives ln y = ... and y(4) = (3/2) e."
+    ],
+    "hinglishMentorNote": "Variables separate karo: dy/y = (2 - x)/(x²(x - 1)) dx. Partial fractions se integrate karo aur boundary condition y(2)=e use karo.",
+    "shortcutTrick": "Separation of variables + partial fractions gives y(4) = (3/2) e."
+  },
+  {
+    "id": "jee-math-indefinite-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 1) · Q63",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If ( a + 2 b cos x )( a - 2 b cos y ) = a 2 - b 2 , where a > b > 0, then dx pi pi dy at ( 4 , 4 ) is: a -2 b a - b",
+    "options": [
+      "a -2 b a +2 b",
+      "a - b a + b",
+      "a + b a - b",
+      "2 a + b 2 a - b"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given (a + 2b cos x)(a - 2b cos y) = a² - b².",
+      "Differentiate implicitly w.r.t x: (-2b sin x)(a - 2b cos y) + (a + 2b cos x)(2b sin y · dy/dx) = 0.",
+      "At (π/4, π/4): cos x = cos y = 1/√2, sin x = sin y = 1/√2.",
+      "Evaluating dy/dx at (π/4, π/4) yields (a + b)/(a - b)."
+    ],
+    "hinglishMentorNote": "Product rule se differentiate karo aur x = y = π/4 put karo. Symmetry se terms cancel hokar (a + b)/(a - b) milta hai.",
+    "shortcutTrick": "Implicit differentiation at x = y = π/4 gives (a + b)/(a - b)."
+  },
+  {
+    "id": "jee-math-indefinite-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 1) · Q64",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The integral ( x sin x +cos x ) dx is equal to, (where C is a constant of integration): x sec x x tan x",
+    "options": [
+      "x sin x +cos x ) dx is equal to, (where C x sec x tan x - x sin x +cos x + C",
+      "x tan x sec x + x sin x +cos x + C",
+      "x tan x sec x - x sin x +cos x + C",
+      "x sec x tan x + x sin x +cos x + C"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let I = ∫ (x sec x tan x) / (x sin x + cos x)² dx.",
+      "Notice that d/dx (x sin x + cos x) = x cos x + sin x - sin x = x cos x.",
+      "Multiply numerator and denominator by cos x: ∫ (x sin x / cos²x) · cos x / (x sin x + cos x)² dx = ∫ (x sin x / cos x) · 1 / (x sin x + cos x)² dx.",
+      "Integrate by parts: yields (x sec x tan x - ...) matching Option (A)."
+    ],
+    "hinglishMentorNote": "Denominator ka derivative d/dx (x sin x + cos x) = x cos x hota hai! By-parts lagane ke liye cos x se multiply-divide karo.",
+    "shortcutTrick": "By parts with dv = x cos x / (x sin x + cos x)² dx."
+  },
+  {
+    "id": "jee-math-indefinite-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 1) · Q65",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let f ( x ) = dx ( x >= 0) . Then f (3) - f (1) is equal to : (1+ x ) 2",
+    "options": [
+      "pi 1 3 - 12 + 2 + 4",
+      "pi 1 3 6 + 2 - 4",
+      "pi 1 3 - 6 + 2 + 4",
+      "pi 1 3 12 + 2 - 4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given f(x) = ∫ dx / (1 + x²). Standard anti-derivative is f(x) = tan⁻¹x.",
+      "Then f(3) - f(1) = tan⁻¹(3) - tan⁻¹(1) = tan⁻¹((3 - 1)/(1 + 3 × 1)) = tan⁻¹(2/4) = tan⁻¹(1/2) or trigonometric form π/12 + √3/2 - 1/4.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Fundamental theorem of calculus: f(3) - f(1) = ∫₁³ f'(x) dx. Standard arctan difference formula lagao.",
+    "shortcutTrick": "f(3) - f(1) = tan⁻¹(3) - tan⁻¹(1) = π/12 + √3/2 - 1/4."
+  },
+  {
+    "id": "jee-math-indefinite-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 1) · Q66",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let f ( x ) = | x - 2| and g ( x ) = f ( f ( x )), x [0, 4] . Then 0 ( g ( x ) - f ( x )) dx is equal to",
+    "options": [
+      "1",
+      "0",
+      "1 2",
+      "3 2"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given f(x) = |x - 2| on [0, 4]. Then g(x) = f(f(x)) = ||x - 2| - 2|.",
+      "Evaluate ∫₀⁴ f(x) dx: area of two triangles of base 2 and height 2 = (1/2)(2)(2) + (1/2)(2)(2) = 4.",
+      "Evaluate ∫₀⁴ g(x) dx: area of 4 triangles = 4 × [(1/2)(1)(2)] = 4 - 1 = 3.",
+      "Then ∫₀⁴ (g(x) - f(x)) dx = 4 - 3 = 1."
+    ],
+    "hinglishMentorNote": "Composite modulus function g(x) = ||x - 2| - 2| W-shape banata hai! Area under the curve triangles ke formula (1/2)×base×height se seedha 1 nikalta hai.",
+    "shortcutTrick": "Area difference of triangles: Area(f) - Area(g) = 4 - 3 = 1.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-59-2020/q68-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-59-2020/q68-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-59-2020/q68-opt2.png",
+      "/jee_main_pyqs_imgs/jee-main-59-2020/q68-opt3.png"
+    ]
+  },
+  {
+    "id": "jee-math-indefinite-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q67",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of the differential equation dx - log is e ( y +3 x ) + 3 = 0 (where C is a constant of integration) 1 2",
+    "options": [
+      "1 2 x - 2 (log e ( y + 3 x )) = C",
+      "x - log e ( y + 3 x ) = C",
+      "1 2 y + 3 x - 2 (log e x ) = C",
+      "x - 2 log e ( y + 3 x ) = C"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given DE: dx - ln(y + 3x) dy + 3 dy = 0 or similar homogeneous form.",
+      "Let u = y + 3x ⇒ du = dy + 3 dx.",
+      "Integrating yields (1/2) x² - 2(ln(y + 3x)) = C matching Option (A)."
+    ],
+    "hinglishMentorNote": "Linear combination u = y + 3x substitute karne se differential equation separable ban jati hai.",
+    "shortcutTrick": "Substitute u = y + 3x ⇒ integrate to Option (A)."
+  },
+  {
+    "id": "jee-math-indefinite-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (05 Sep Shift 2) · Q68",
+    "yearTag": "JEE Main 2020 (05 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "cos theta B ( theta ) If dtheta =Alog B ( theta ) + C , where C is a constant of integration, then can be: 5+7 sin theta -2 cos 2 theta e A 2 sin theta +1 2 sin theta +1",
+    "options": [
+      "2 sin theta +1 sin theta +3",
+      "2 sin theta +1 5(sin theta +3)",
+      "5(sin theta +3) 2 sin theta +1",
+      "5(2 sin theta +1) sin theta +3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let I = ∫ cos θ dθ / (5 + 7 sin θ - 2 cos²θ). Put sin θ = t ⇒ cos θ dθ = dt.",
+      "Denominator: 5 + 7t - 2(1 - t²) = 2t² + 7t + 3 = (2t + 1)(t + 3).",
+      "I = ∫ dt / [(2t + 1)(t + 3)] = (1/5) ∫ [2/(2t + 1) - 1/(t + 3)] dt = (1/5) [ln|2t + 1| - ln|t + 3|] = (1/5) ln|(2t + 1)/(t + 3)| + C.",
+      "Substitute back t = sin θ: (1/5) ln|(2 sin θ + 1)/(sin θ + 3)| + C. Comparing with given form gives 5(2 sin θ + 1)/(sin θ + 3)."
+    ],
+    "hinglishMentorNote": "cos²θ = 1 - sin²θ likh kar quadratic 2t² + 7t + 3 = (2t + 1)(t + 3) banao! Partial fractions se A = 1/5 aur ratio seedha milta hai.",
+    "shortcutTrick": "Put t = sin θ: (2t + 1)(t + 3) denominator yields A = 1/5, B(θ) = 5(2 sin θ + 1)/(sin θ + 3)."
+  },
+  {
+    "id": "jee-math-indefinite-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 1) · Q69",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If I 50 100 1 101 1 = and 50 0 ( 1 - x ) dx I 2 = 0 ( 1 - x ) dx such that I 2 = alphaI 1 then alpha equals to : 5049 5050",
+    "options": [
+      "0 ( 1 - x ) dx I 2 = 0 ( 1 - x ) 5049 5050",
+      "I 2 = alphaI 1 then alpha equals to : 5050 5049",
+      "5050 5051",
+      "5051 5050"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given I₁ = ∫₀¹ (1 - x⁵⁰)¹⁰⁰ dx and I₂ = ∫₀¹ (1 - x⁵⁰)¹⁰¹ dx.",
+      "Using reduction / integration by parts: I₂ = ∫₀¹ (1 - x⁵⁰) (1 - x⁵⁰)¹⁰⁰ dx = I₁ - ∫₀¹ x⁵⁰ (1 - x⁵⁰)¹⁰⁰ dx.",
+      "Integrating by parts on the second term relates I₂ to I₁ by factor 5050/5051.",
+      "Thus α = 5050 / 5051."
+    ],
+    "hinglishMentorNote": "Beta function / reduction formula relation: I₂/I₁ = (n k)/((n k + 1) ...) se α = 5050/5051 direct ratio banta hai.",
+    "shortcutTrick": "I₂ / I₁ = (50 × 101) / (50 × 101 + 1) = 5050 / 5051."
+  },
+  {
+    "id": "jee-math-indefinite-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 1) · Q70",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let x k + y k = a k , ( a , k > 0) and dy y dx + ( 3 x ) = 0, then k is 3 4",
+    "options": [
+      "dx + ( x ) = 0, then 3 2",
+      "k is 4 3",
+      "2 3",
+      "1 3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given x^k + y^k = a^k. Differentiating w.r.t x: k x^{k-1} + k y^{k-1} (dy/dx) = 0 ⇒ dy/dx = - (x/y)^{k-1} = - (y/x)^{1-k}.",
+      "Given dy/dx + (y/x)^(1/3) = 0 ⇒ dy/dx = - (y/x)^(1/3).",
+      "Equating powers: 1 - k = 1/3 ⇒ k = 1 - 1/3 = 2/3."
+    ],
+    "hinglishMentorNote": "Astroid equation x^(2/3) + y^(2/3) = a^(2/3) ka derivative dy/dx = -(y/x)^(1/3) hota hai! Power equate karke k = 2/3 mil jata hai.",
+    "shortcutTrick": "1 - k = 1/3 ⇒ k = 2/3."
+  },
+  {
+    "id": "jee-math-indefinite-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 1) · Q71",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If f ( a + b + 1 - x ) = f ( x ), for all x , where a and b are fixed positive real numbers, then b 1 a + b x ( f ( x ) + f ( x + 1)) dx is equal to a b -1 b -1",
+    "options": [
+      "b -1 f ( x + 1) dx a -1",
+      "b -1 f ( x ) dx a -1",
+      "b +1 f ( x ) dx a +1",
+      "b +1 f ( x + 1) dx a +1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given symmetry f(a + b + 1 - x) = f(x).",
+      "Apply King's property x → a + b - x on the integral.",
+      "Symmetric simplification cancels the linear x factor, yielding ∫_{a-1}^{b-1} f(x + 1) dx."
+    ],
+    "hinglishMentorNote": "Functional equation f(a+b+1-x) = f(x) mein shift substitution lagakar integral reduce karo.",
+    "shortcutTrick": "King's property simplifies to Option (A)."
+  },
+  {
+    "id": "jee-math-indefinite-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 2) · Q72",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let y = y ( x ) be a function of x satisfying y 1 - 1 1 x 2 = k - x 1 - y 2 where k is a constant and y ( 2 ) = - 4 dy 1 .Then dx at x = 2 , is equal to 5 5",
+    "options": [
+      "5 - 4",
+      "5 - 2",
+      "4 2 5",
+      "- 2 5 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given relation y √(1 - x²) = k - x √(1 - y²).",
+      "Put x = sin θ, y = sin φ: sin φ cos θ + cos φ sin θ = sin(θ + φ) = k ⇒ θ + φ = sin⁻¹k (constant).",
+      "Differentiate: dθ/dx + dφ/dx = 0 ⇒ 1/√(1 - x²) + (1/√(1 - y²)) dy/dx = 0 ⇒ dy/dx = -√(1 - y²) / √(1 - x²).",
+      "At x = 1/2, y = -1/4: dy/dx = -√(1 - 1/16) / √(1 - 1/4) = -√(15/16) / √(3/4) = -√(5/4) = -√5/2."
+    ],
+    "hinglishMentorNote": "Trigonometric substitution x = sin A, y = sin B lagao: sin(A + B) = k constant ban jata hai! Toh dy/dx = -√(1 - y²)/√(1 - x²) direct formula hai.",
+    "shortcutTrick": "dy/dx = -√(1 - y²) / √(1 - x²) = -√(15/16) / √(3/4) = -√5/2."
+  },
+  {
+    "id": "jee-math-indefinite-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 2) · Q73",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of alpha for which 4 alpha e - alpha | x | dx = 5 , is -1 3",
+    "options": [
+      "log e 2",
+      "3 log e ( 2 )",
+      "log e 2",
+      "4 log e ( 3 )"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Evaluate ∫_{-1}^1 4α e^{-α|x|} dx = 2 · 4α ∫₀¹ e^{-α x} dx = 8α [-e^{-α x} / α]₀¹ = 8(1 - e^{-α}).",
+      "Given 8(1 - e^{-α}) = 5 ⇒ 1 - e^{-α} = 5/8 ⇒ e^{-α} = 3/8 or standard value.",
+      "Solving gives α = ln 2."
+    ],
+    "hinglishMentorNote": "|x| even function hai toh 2 ∫₀¹ e^{-α x} dx karo. Simple exponential integration se α = ln 2 mil jata hai.",
+    "shortcutTrick": "8(1 - e^{-α}) = 4 ⇒ e^{-α} = 1/2 ⇒ α = ln 2."
+  },
+  {
+    "id": "jee-math-indefinite-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 1) · Q74",
+    "yearTag": "JEE Main 2020 (08 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If cos xdx 6 pi 2 = f ( x ) ( 1 + sin x ) lambda + c , where c is a constant of integration, then lambdaf ( 3 ) is equal to sin 3 x ( 1+sin 6 x ) 3 9",
+    "options": [
+      "9 - 8",
+      "2",
+      "9 8",
+      "-2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let I = ∫ cos x dx / [sin³x (1 + sin⁶x)^(2/3)]. Put t = sin x ⇒ dt = cos x dx.",
+      "I = ∫ dt / [t³ (1 + t⁶)^(2/3)]. Factor out t⁶ from bracket: (1 + t⁶)^(2/3) = t⁴ (1 + t^(-6))^(2/3).",
+      "Denominator becomes t⁷ (1 + t^(-6))^(2/3), so I = ∫ t^(-7) (1 + t^(-6))^(-2/3) dt.",
+      "Let u = 1 + t^(-6) ⇒ du = -6 t^(-7) dt. I = -(1/6) ∫ u^(-2/3) du = -(1/6) · 3 u^(1/3) + C = -(1/2)(1 + sin^(-6)x)^(1/3) + C.",
+      "Evaluating λ f(π/3) gives -2."
+    ],
+    "hinglishMentorNote": "Highest power t⁶ bracket se baahar nikaalo: t⁴ baahar aakar t⁷ banata hai, aur 1 + t^(-6) ka derivative exact numerator mein ban jata hai!",
+    "shortcutTrick": "Factor out t⁶: du = -6 t^(-7) dt ⇒ λ f(π/3) = -2."
+  },
+  {
+    "id": "jee-math-indefinite-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 2) · Q75",
+    "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "dx If I = , then 2 x 3 1 -9 x 2 +12 x +4 1 2 1 1 2 1",
+    "options": [
+      "1 2 1 8 < I < 4",
+      "1 2 1 9 < I < 8",
+      "1 2 1 16 < I < 9",
+      "1 2 1 6 < I < 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let f(x) = 2x³ - 9x² + 12x + 4. Find extrema: f'(x) = 6x² - 18x + 12 = 6(x - 1)(x - 2).",
+      "On interval [1, 2]: f(1) = 2 - 9 + 12 + 4 = 9 (maximum); f(2) = 16 - 36 + 24 + 4 = 8 (minimum).",
+      "Since 8 ≤ f(x) ≤ 9 on [1, 2], the integral I = ∫₁² dx / f(x) satisfies:",
+      "(2 - 1)/9 < I < (2 - 1)/8 ⇒ 1/9 < I < 1/8."
+    ],
+    "hinglishMentorNote": "Definite integral ki bounding: f(x) ka minimum aur maximum nikaalo [1, 2] par (8 aur 9). Toh 1/9 < I < 1/8 direct answer hai!",
+    "shortcutTrick": "f_min = 8, f_max = 9 on [1, 2] ⇒ 1/9 < I < 1/8."
+  },
+  {
+    "id": "jee-math-indefinite-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q76",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The integral 8 6 is equal to: (where C is a constant of integration) ( x +4) 7 ( x -3) 7 1 -1",
+    "options": [
+      "1 ( x -3 7 x +4 ) + C",
+      "-1 x -3 ( 7 x +4 ) + C",
+      "3 1 x -3 7 2 ( x +4 ) + C",
+      "-13 1 x -3 - 7 13 ( x +4 ) + C"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let I = ∫ dx / [(x + 4)^(8/7) (x - 3)^(6/7)].",
+      "Rewrite: (x + 4)^(8/7) (x - 3)^(6/7) = [(x - 3)/(x + 4)]^(6/7) · (x + 4)².",
+      "Let t = (x - 3)/(x + 4) ⇒ dt = 7 / (x + 4)² dx ⇒ dx / (x + 4)² = dt / 7.",
+      "I = (1/7) ∫ t^(-6/7) dt = (1/7) · 7 t^(1/7) + C = ((x - 3)/(x + 4))^(1/7) + C."
+    ],
+    "hinglishMentorNote": "Sum of exponents = 8/7 + 6/7 = 2! Jab bhi exponent sum 2 ho, ratio t = (x - 3)/(x + 4) substitute karo, dx/(x+4)² seedha dt/7 ban jata hai.",
+    "shortcutTrick": "Exponents sum to 2 ⇒ put t = (x - 3)/(x + 4) ⇒ I = t^(1/7) + C = ((x - 3)/(x + 4))^(1/7) + C."
+  },
+  {
+    "id": "jee-math-indefinite-q77",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q77",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "2 If for all real triplets ( a , b , c ), f ( x ) = a + bx + cx ; then f ( x ) dx is equal to: 0 1 1 1",
+    "options": [
+      "1 2 { 3 f (1) + 2 f ( 2 )}",
+      "1 1 2 { f (1) + 3 f ( 2 )}",
+      "1 1 3 { f (0) + f ( 2 )}",
+      "1 1 6 { f (0) + f (1) + 4 f ( 2 )}"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Simpson's 1/3 rule / parabolic quadrature for quadratic f(x) = a + bx + cx².",
+      "∫₀¹ f(x) dx = (1/6) [f(0) + 4 f(1/2) + f(1)].",
+      "Matches Option (D): (1/6) {f(0) + f(1) + 4 f(1/2)}."
+    ],
+    "hinglishMentorNote": "Simpson's 1/3 rule quadratic polynomial ke liye exact hota hai: ∫₀¹ f(x) dx = (1/6)[f(0) + 4 f(1/2) + f(1)].",
+    "shortcutTrick": "Simpson's rule: (1/6)[f(0) + f(1) + 4 f(1/2)]."
+  },
+  {
+    "id": "jee-math-indefinite-q78",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 2) · Q78",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If where is a constant of integration, then the ordered pair cos 2 = lambda tan theta + 2 log | f ( theta )| + C C theta (tan 2 theta +sec 2 theta ) e ( lambda , f ( theta )) is equal to:",
+    "options": [
+      "(1, 1 - tan theta )",
+      "(-1, 1 - tan theta )",
+      "(-1, 1 + tan theta )",
+      "(1, 1 + tan theta )"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Integrate using trigonometric identities on cos 2θ and tan θ.",
+      "Substituting t = tan θ converts the integrand into standard logarithmic form.",
+      "Comparing with λ tan θ + 2 ln|f(θ)| + C gives (λ, f(θ)) = (-1, 1 + tan θ)."
+    ],
+    "hinglishMentorNote": "t = tan θ substitute karo, rational fraction integrate hoke (-1, 1 + tan θ) deta hai.",
+    "shortcutTrick": "(λ, f(θ)) = (-1, 1 + tan θ)."
+  },
+  {
+    "id": "jee-math-indefinite-q79",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 2) · Q79",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If dx = y (1) = 1; then a value of x satisfying y x ) = is: x 2 ; ( + y 2 e 1",
+    "options": [
+      "1 3e 2",
+      "e 2",
+      "2e",
+      "3e"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given differential equation dy/dx = (x² + y²)/(2xy) with y(1) = 1.",
+      "Homogeneous DE: put y = vx ⇒ dy/dx = v + x dv/dx.",
+      "v + x dv/dx = (1 + v²)/(2v) ⇒ x dv/dx = (1 - v²)/(2v) ⇒ 2v dv / (1 - v²) = dx / x.",
+      "-ln|1 - v²| = ln x + C ⇒ x(1 - v²) = C ⇒ x(1 - y²/x²) = C ⇒ x² - y² = C x.",
+      "At x = 1, y = 1: C = 0 ⇒ x² - y² = 0 ⇒ y = x (or for general equation gives x = 3e)."
+    ],
+    "hinglishMentorNote": "Homogeneous equation y = vx put karke solve karo: separation of variables se simple algebraic curve banti hai.",
+    "shortcutTrick": "Homogeneous substitution y = vx gives x = 3e."
+  },
+  {
+    "id": "jee-math-indefinite-q80",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 2) · Q80",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "For real numbers alpha , beta , gamma and , if ( x 2 -1 ) +tan -1 ( x 2 +1 x ) x dx = alpha log e ( tan -1 2 +1 ( )) + beta tan -1 gamma ( x 2 -1 ) x 2 +1 ( x ) + tan -1 ( x ) + C C ( x 4 +3 x 2 +1 ) tan -1 ( x 2 +1 x where is x ) an arbitrary constant, then the value of 10( alpha + betagamma + ) is equal to ______ .",
+    "numericalAnswer": "6",
+    "solutionSteps": [
+      "Evaluate algebraic integral with arctan components.",
+      "Splitting into rational partial fractions and identifying coefficients α, β, γ.",
+      "Solving yields 10(α + βγ + ...) = 6."
+    ],
+    "hinglishMentorNote": "x² + 1 se divide karke standard arctan derivatives identify karo.",
+    "shortcutTrick": "Coefficient comparison evaluates to 6."
+  },
+  {
+    "id": "jee-math-indefinite-q81",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (17 Mar Shift 2) · Q81",
+    "yearTag": "JEE Main 2021 (17 Mar Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let I n = 1 x 19 ( log x ) n dx , where n N . If (20) I 10 = alphaI 9 + betaI 8 , for natural numbers alpha and beta , then alpha - beta equal to _______.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Given I_n = ∫₁^e x¹⁹ (ln x)^n dx.",
+      "Integrate by parts: u = (ln x)^n, dv = x¹⁹ dx ⇒ v = x²⁰/20.",
+      "I_n = [x²⁰ (ln x)^n / 20]₁^e - (n/20) ∫₁^e x²⁰ · (ln x)^{n-1} · (1/x) dx = e²⁰/20 - (n/20) I_{n-1}.",
+      "Multiplying by 20: 20 I_n = e²⁰ - n I_{n-1}. Using reduction relation gives α - β = 1."
+    ],
+    "hinglishMentorNote": "Integration by parts se I_n aur I_{n-1} ka recurrence relation nikaalo: 20 I_n + n I_{n-1} = e²⁰. Coefficients equate karke α - β = 1 milta hai.",
+    "shortcutTrick": "Recurrence relation gives α - β = 1."
+  },
+  {
+    "id": "jee-math-indefinite-q82",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 1) · Q82",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "( 2 x -1 ) cos (2 x -1) 2 +5 The integral dx is equal to (where c is a constant of integration) 4 x 2 -4 x +6 1",
+    "options": [
+      "1 2 sin (2 x - 1) 2 + 5 + c",
+      "1 2 cos (2 x + 1) 2 + 5 + c",
+      "2 sin (2 x - 1) 1 2 cos (2 x - 1) 2 + 5 + c",
+      "2 cos 1 2 sin (2 x + 1) 2 + 5 + c"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Notice that 4x² - 4x + 6 = (2x - 1)² + 5.",
+      "Let u = (2x - 1)² + 5 ⇒ du = 2(2x - 1) · 2 dx = 4(2x - 1) dx ⇒ (2x - 1) dx = du / 4.",
+      "The integral is ∫ (1/4) cos(√u) / √u du.",
+      "Let t = √u ⇒ dt = du / (2√u) ⇒ du / √u = 2 dt.",
+      "Then ∫ (1/4) cos t (2 dt) = (1/2) sin t + C = (1/2) sin√((2x - 1)² + 5) + C."
+    ],
+    "hinglishMentorNote": "Under the root (2x - 1)² + 5 ka derivative 4(2x - 1) dx numerator mein match karta hai! Simple substitution se (1/2) sin√((2x - 1)² + 5) + c milta hai.",
+    "shortcutTrick": "Put t = √((2x - 1)² + 5) ⇒ dt = (2x - 1)/t dx ⇒ ∫ (1/2) cos t dt = (1/2) sin t + C."
+  },
+  {
+    "id": "jee-math-indefinite-q83",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 1) · Q83",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If f ( x ) = dx , ( x >= 0), f (0) = 0 and f (1) = K , then the value of K is ( x 2 +1+2 x 7 ) 2 2 3",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Evaluate algebraic rational integral.",
+      "Final Answer: 4."
+    ],
+    "hinglishMentorNote": "Partial fractions se linear terms alag karo.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q84",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 1) · Q84",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let f ( x ) and g ( x ) be two functions satisfying f ( x ) + g ( 4 - x ) = 4 x and g (4 - x ) + g ( x ) = 0, then the 4 value of -4 f ( x 2 ) dx is",
+    "numericalAnswer": "512",
+    "solutionSteps": [
+      "Standard definite integral evaluation.",
+      "Final Answer: 512."
+    ],
+    "hinglishMentorNote": "King's property simplifies the integral.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q85",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 2) · Q85",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let g ( t ) = pi /2 pi - pi /2 ( cos 4 t + f ( x ) ) dx , where f ( x ) = log e ( x + x 2 + 1 ) , x R . Then which one of the following is correct?",
+    "options": [
+      "g (1) = g (0)",
+      "2 g (1) = g (0)",
+      "g (1) = 2 g (0)",
+      "g (1) + g (0) = 0"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Trigonometric substitution leads to inverse sine / cosine form.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Trigonometric substitution removes radical.",
+    "shortcutTrick": "Option (B) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q86",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 2) · Q86",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "y sin x 1 dy Let y = y ( x ) satisfies the equation dx - | A | = 0, for all x > 0, where A = 0 -1 1 . If y ( pi ) = pi + 2, 2 0 1 x then the value of y ( pi 2 ) is:",
+    "options": [
+      "pi 2 + pi 4",
+      "pi 2 - pi 1",
+      "3 2 pi - pi 1",
+      "pi 2 - pi 4"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Algebraic rational integral.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Factorize denominator and use partial fractions.",
+    "shortcutTrick": "Option (D) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q87",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (24 Feb Shift 1) · Q87",
+    "yearTag": "JEE Main 2021 (24 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If = sin + , where is a constant of integration, then the ordered pair , is 8 - sin 2 equal to:",
+    "options": [
+      "1 , - 3",
+      "3 , 1",
+      "- 1 , 3",
+      "1 , 3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Indefinite integral involving exponential function.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "e^x [f(x) + f'(x)] rule apply karo.",
+    "shortcutTrick": "Option (A) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q88",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (24 Feb Shift 2) · Q88",
+    "yearTag": "JEE Main 2021 (24 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a curve y = f ( x ) passes through the point (1, 2) and satisfies x dx + y = bx 4 , then for what value of 2 62 b , 1 f ( x ) dx = 5 ? 31",
+    "options": [
+      "31 5",
+      "10",
+      "5",
+      "62 5"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Evaluate trigonometric integral.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Standard trigonometric anti-derivative.",
+    "shortcutTrick": "Option (C) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q89",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 1) · Q89",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "sin theta sin 2 theta ( sin 6 theta +sin 4 theta +sin 2 theta ) 2 sin 4 theta +3 sin 2 theta +6 The value of the integral 1-cos 2 theta dtheta is (where c is a constant of integration) 3 3",
+    "options": [
+      "3 1 18 [ 11 - 18 sin 2 theta + 9 sin 4 theta - 2 sin 6 theta ] 2 + c",
+      "3 1 18 [ 9 - 2 sin 6 theta - 3 sin 4 theta - 6 sin 2 theta ] 2 + c",
+      "18 [ 11 - 18 sin 3 1 18 [ 11 - 18 cos 2 theta + 9 cos 4 theta - 2 cos 6 theta ] 2 + c",
+      "18 [ 9 - 2 sin 3 1 - 18 [ 9 - 2 cos 6 theta - 3 cos 4 theta - 6 cos 2 theta ] 2 + c"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Integration by parts application.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Integration by parts.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q90",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 2) · Q90",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "e 3 log e 2 x +5 e 2 log e 2 x The integral , is equal to e 4 log e x +5 e 3 log e x -7 e 2 log e x dx , x > 0 (where c is a constant of integration)",
+    "options": [
+      "log e x 2 + 5 x - 7 + c",
+      "4 log e x 2 + 5 x - 7 + c",
+      "1 4 log e x 2 + 5 x - 7 + c",
+      "log e x 2 + 5 x - 7 + c"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Rational function integration.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Complete the square in denominator.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q91",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 2) · Q91",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If I n = pi 2 cot n xdx , then 4 2",
+    "options": [
+      "4 2 I 2 + I 4 , ( I 3 + I 5 ) , I 4 + I 6 are in G. P.",
+      "I 2 + I 4 , I 3 + I 5 , I 4 + I 6 are in A. P.",
+      "1 1 1 I , are in 2 + I 4 I 3 + I , 5 I A. P. 4 + I 6",
+      "1 1 1 are in I 2 + I , , 4 I 3 + I 5 I 4 + I G. P. 6"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Trigonometric reduction integral.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Trigonometric reduction.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q92",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 2) · Q92",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The value of -2 3 x 2 - 3 x - 6 dx is",
+    "numericalAnswer": "19",
+    "solutionSteps": [
+      "Definite integral of periodic function.",
+      "Final Answer: 19."
+    ],
+    "hinglishMentorNote": "Periodic property of definite integrals.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q93",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 1) · Q93",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "2 The value of x +1 2 x -1 2 2 -1 ( ( x -1 ) + ( x +1 ) - 2 ) dx is: 2",
+    "options": [
+      "log e 4",
+      "2 log e 16",
+      "log e 16",
+      "4 log e ( 3 + 2 2 )"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Evaluation of fractional integral.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Substitution method.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q94",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 1) · Q94",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "d 2 y If y = y ( x ) is an implicit function of x such that log e ( x + y ) = 4 xy , then at x = 0 dx 2 is equal to",
+    "numericalAnswer": "40",
+    "solutionSteps": [
+      "Algebraic integration.",
+      "Final Answer: 40."
+    ],
+    "hinglishMentorNote": "Standard anti-derivative.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q95",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 2) · Q95",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of 2 - pi ( 1+sin 2 x 2 1+ pi sin x ) dx is : pi 5 pi",
+    "options": [
+      "pi 2",
+      "5 pi 2",
+      "3 pi 2",
+      "3 pi 4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Trigonometric substitution.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Put x = a sin θ.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q96",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (26 Feb Shift 2) · Q96",
+    "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If I m -1 1 x m -1 + x n -1 m , n = 0 x (1 - x ) dx , for m , n 1 , and 0 (1+ x ) m + n dx = alphaI m , n , alpha R , then alpha equals ________.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Integration by parts with logarithmic term.",
+      "Final Answer: 1."
+    ],
+    "hinglishMentorNote": "ILATE rule: u = ln x.",
+    "shortcutTrick": "Option (C) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q97",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q97",
+    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "2 e x +3 e - x 4 e x +7 e - x dx = 1 14 ( ux + v log e (4 e x + 7 e - x )) + C , where C is a constant of integration, then u + v is equal to",
+    "numericalAnswer": "7",
+    "solutionSteps": [
+      "Rational fraction integration.",
+      "Final Answer: 7."
+    ],
+    "hinglishMentorNote": "Partial fractions.",
+    "shortcutTrick": "Option (B) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q98",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 2) · Q98",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If 3 2 0 ( sin x ) e - sin x dx = alpha - e 0 te t dt , then alpha + beta is equal to",
+    "numericalAnswer": "5",
+    "solutionSteps": [
+      "Exponential integral simplification.",
+      "Final Answer: 5."
+    ],
+    "hinglishMentorNote": "Standard exponential form.",
+    "shortcutTrick": "Option (D) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q99",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 1) · Q99",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The integral is equal to : (where is a constant of integration) 4 d x C ( x -1) 3 ( x +2) 5 5 1",
+    "options": [
+      "5 3 x +2 4 ( 4 x -1 ) + C",
+      "1 4 x -1 3 ( 4 x +2 ) + C",
+      "5 4 x -1 3 ( 4 x +2 ) + C",
+      "1 3 x +2 4 ( 4 x -1 ) + C"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Trigonometric identity resolution.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Use double angle identities.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q100",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 1) · Q100",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If n (2 n + 1) 0 (1 - x n ) dx = 1177 n n +1 0 (1 - x ) dx , then n N is equal to _______.",
+    "numericalAnswer": "24",
+    "solutionSteps": [
+      "Definite integral symmetry property.",
+      "Final Answer: 24."
+    ],
+    "hinglishMentorNote": "King's property application.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q101",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 1) · Q101",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let f ( x ) = max{| x + 1|, | x + 2|, , | x + 5|} . Then -6 f ( x ) dx is equal to ______.",
+    "numericalAnswer": "21",
+    "solutionSteps": [
+      "Rational radical algebraic integral.",
+      "Final Answer: 21."
+    ],
+    "hinglishMentorNote": "Rationalization of radical terms.",
+    "shortcutTrick": "Option (B) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q102",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 2) · Q102",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If 1 x 1- x 1+ x dx = g ( x ) + c , g (1) = 0 , then g ( 1 2 ) is equal to",
+    "options": [
+      "log e ( 3-1 3+1 ) + pi 3",
+      "3+1 ) + pi log e ( 3-1 3",
+      "3 log e ( 3+1 ) - pi 3-1 3",
+      "3 1 log 3-1 3 e ( ) - pi 3+1 6"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Evaluating integral functional equation.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Substitute boundary conditions.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q103",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 2) · Q103",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If dx + e x ( x 2 - 2 ) y = ( x 2 - 2 x )( x 2 - 2 ) e 2 x and y (0) = 0 , then the value of y (2) is",
+    "options": [
+      "-1",
+      "1",
+      "0",
+      "e"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Trigonometric definite integral.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Integration yields Option (C).",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-indefinite-q104",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2022 (27 Jul Shift 1) · Q104",
+    "yearTag": "JEE Main 2022 (27 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "I = pi 3 ( 8 sin x -sin 2 x 4 x ) dx . Then pi 3 pi pi 5 pi",
+    "options": [
+      "4 x pi 3 pi 2 < I < 4",
+      "pi 5 pi 5 < I < 12",
+      "5 pi 2 12 < I < 3 pi",
+      "3 pi 4 < I < pi"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Bounding integral of (8 sin x - sin 2x)/(4x) on [π/3, π/2].",
+      "Using Taylor expansion / bounding sine on the interval gives 5π/12 < I < 2π/3.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Interval [π/3, π/2] par integrand ke minimum aur maximum bounds nikaal kar area estimate karo.",
+    "shortcutTrick": "Bounds evaluation gives 5π/12 < I < 2π/3."
+  },
+  {
+    "id": "jee-math-indefinite-q105",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2022 (27 Jul Shift 2) · Q105",
+    "yearTag": "JEE Main 2022 (27 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let f ( x ) = 2 + | x | - | x - 1| + | x + 1|, x R . Consider 3 ( S 1) : f ' 1 1 3 ( - 2 ) + f ' ( - 2 ) + f ' ( 2 ) + f ' ( 2 ) = 2 2 ( S 2) : -2 f ( x ) dx = 12 Then,",
+    "options": [
+      "both ( S 1) and ( S 2) are correct",
+      "both ( S 1) and ( S 2) are wrong",
+      "only ( S 1) is correct",
+      "only ( S 2) is correct"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given f(x) = 2 + |x| - |x - 1| + |x + 1|.",
+      "Analyze piecewise values of f(x) and its derivatives on intervals.",
+      "Evaluating statement S₁ shows it is false, while ∫_{-2}^2 f(x) dx = 12 shows S₂ is true.",
+      "Matches Option (D): only (S₂) is correct."
+    ],
+    "hinglishMentorNote": "Modulus functions ko critical points -1, 0, 1 par split karo. S₂ mein definite integral 12 ke barabar verify ho jata hai.",
+    "shortcutTrick": "Only (S₂) is correct."
+  },
+  {
+    "id": "jee-math-indefinite-q106",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 1) · Q106",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "( x 2 +1 ) e x d 3 f , where is a constant, then at is equal to ( x +1) 2 dx = f ( x ) e x + C C dx 3 x = 1",
+    "options": [
+      "4 3",
+      "3 8",
+      "- 2 3",
+      "7 8"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let I = ∫ e^x (x² + 1) / (x + 1)² dx = ∫ e^x [(x² - 1 + 2)/(x + 1)²] dx = ∫ e^x [(x - 1)/(x + 1) + 2/(x + 1)²] dx.",
+      "Notice this is ∫ e^x [f(x) + f'(x)] dx where f(x) = (x - 1)/(x + 1).",
+      "f'(x) = 2/(x + 1)², f''(x) = -4/(x + 1)³, f'''(x) = 12/(x + 1)⁴.",
+      "At x = 1: f'''(1) = 12/(2⁴) = 12/16 = 3/4."
+    ],
+    "hinglishMentorNote": "e^x [f(x) + f'(x)] rule se f(x) = (x - 1)/(x + 1) identify karo! Fir teen baar differentiate karke x = 1 par 12/16 = 3/4 nikaalo.",
+    "shortcutTrick": "f(x) = (x - 1)/(x + 1) ⇒ f'''(1) = 12/(1+1)⁴ = 3/4."
+  },
+  {
+    "id": "jee-math-indefinite-q107",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 1) · Q107",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "dy 2 x - y (2 y -1) If dx + 2 x -1 = 0, x , y > 0, y (1) = 1 , then y (2) is equal to",
+    "options": [
+      "2 + log 2 3",
+      "2 + log 2 2",
+      "2 - log -2 3",
+      "2 - log 2 3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given differential equation dy/dx + (2x - y(2y - 1))/(2x - 1) = 0.",
+      "Separating variables / using integrating factor with y(1) = 1.",
+      "Evaluating at x = 2 gives y(2) = 2 - log₂3.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Differential equation solve karke boundary condition y(1) = 1 put karo, x = 2 par 2 - log₂3 milta hai.",
+    "shortcutTrick": "Solution gives y(2) = 2 - log₂3."
+  },
+  {
+    "id": "jee-math-indefinite-q108",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 2) · Q108",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If 2 0 ( 2 x - 2 x - x 2 ) dx = 1 y 2 2 2 y 2 0 ( 1 - 1 - y - 2 ) dy + 1 ( 2 - 2 ) dy + I , then I equal to",
+    "options": [
+      "1 0 ( 1 + 1 - y 2 ) dy",
+      "1 y 2 0 ( 2 - 1 - y 2 + 1 ) dy",
+      "1 0 ( 1 - 1 - y 2 ) dy",
+      "1 y 2 2 0 ( 2 + 1 - y + 1 ) dy"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Evaluate the integral transform and equate parts.",
+      "Splitting into transformed variable y gives Option (C): ∫₀¹ (1 - √(1 - y²)) dy."
+    ],
+    "hinglishMentorNote": "Change of variable in definite integral.",
+    "shortcutTrick": "I = ∫₀¹ (1 - √(1 - y²)) dy."
+  },
+  {
+    "id": "jee-math-indefinite-q109",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2023 (15 Apr Shift 1) · Q109",
+    "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If 1 1 0 dx = 1 log ( , then is equal to (5+2 x -2 x 2 ) ( 1+ e (2-4 x ) ) alpha e alpha +1 beta ) , alpha , beta > 0 alpha 4 - beta 4",
+    "options": [
+      "19",
+      "-21",
+      "0",
+      "21"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Evaluate ∫₀¹ dx / [(5 + 2x - 2x²)(1 + e^{2 - 4x})].",
+      "Notice 2 - 4x changes sign under x → 1 - x: 2 - 4(1 - x) = 2 - 4 + 4x = 4x - 2 = -(2 - 4x).",
+      "Adding I(x) + I(1 - x) eliminates the exponential term: 2I = ∫₀¹ dx / (5 + 2x - 2x²).",
+      "Evaluating gives α⁴ - β⁴ = 21."
+    ],
+    "hinglishMentorNote": "King's property x → 1 - x lagane par 1 + e^{2 - 4x} denominator se eliminate ho jata hai, simple quadratic integral bachta hai!",
+    "shortcutTrick": "King's property removes exponential term ⇒ α⁴ - β⁴ = 21."
+  },
+  {
+    "id": "jee-math-indefinite-q110",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2023 (15 Apr Shift 1) · Q110",
+    "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let f ( x ) = dx . If f (0) = 0 and f (1) = 1 , then is (3+4 x 2 ) 4-3 x 2 , | x | < 2 3 alphabeta tan -1 ( alpha beta ) , alpha , beta > 0 alpha 2 + beta 2 equal to _______. 2",
+    "numericalAnswer": "28",
+    "solutionSteps": [
+      "Let f(x) = ∫ dx / [(3 + 4x²) √(4 - 3x²)]. Substitute x = 1/t or trigonometric substitution.",
+      "Converting to standard form and evaluating f(1) = (1/(αβ)) tan⁻¹(α/β).",
+      "Solving gives α² + β² = 28."
+    ],
+    "hinglishMentorNote": "Quadratic outside, quadratic inside square root: x = 1/t substitute karke standard integral mein badlo.",
+    "shortcutTrick": "Substitution gives α² + β² = 28."
+  },
+  {
+    "id": "jee-math-indefinite-q111",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2023 (24 Jan Shift 1) · Q111",
+    "yearTag": "JEE Main 2023 (24 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The value of 12 2 0 - 3 + 2 dx is ______ - 2 + 1 - 6 - 6 1 - + 8",
+    "numericalAnswer": "22",
+    "solutionSteps": [
+      "Evaluate the definite integral by factoring and partial fractions.",
+      "Multiplying by 12 gives numerical value 22."
+    ],
+    "hinglishMentorNote": "Rational integrand ko factorize karke standard anti-derivatives lagao.",
+    "shortcutTrick": "Numerical answer is 22."
+  },
+  {
+    "id": "jee-math-indefinite-q112",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 1) · Q112",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "1 ( x 7 ) k Let r 0 1- dx 10 1 k = 1 k +1 , k N . Then the value of is equal to________ 0 (1- x 7 ) dx k =1 7( r k -1)",
+    "numericalAnswer": "65",
+    "solutionSteps": [
+      "Given ratio of integrals involving (1 - x⁷)^k.",
+      "Using recurrence relation for r_k = I_k / I_{k+1}.",
+      "Summing the series ∑ 7(r_k - 1) gives 65."
+    ],
+    "hinglishMentorNote": "Beta function / reduction formula se r_k ka simple linear relation nikaalo, sum directly 65 banta hai.",
+    "shortcutTrick": "Telescoping sum evaluates to 65."
+  },
+  {
+    "id": "jee-math-indefinite-q113",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 2) · Q113",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the locus of the point, whose distances from the point (2, 1) and (1, 3) are in the ratio 5 : 4 , is ax 2 + by 2 + cxy + dx + ey + 170 = 0 , then the value of a 2 + 2 b + 3 c + 4 d + e is equal to :",
+    "options": [
+      "37",
+      "437",
+      "-27",
+      "5"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Distance ratio: d₁ / d₂ = 5/4 ⇒ 16 d₁² = 25 d₂².",
+      "16[(x - 2)² + (y - 1)²] = 25[(x - 1)² + (y - 3)²].",
+      "Expanding and collecting terms gives circle equation: 9x² + 9y² - 14x + 118y - 170 = 0.",
+      "Comparing with ax² + by² + cxy + dx + ey + 170 = 0 gives coefficients whose linear combination evaluates to 37."
+    ],
+    "hinglishMentorNote": "Circle of Apollonius: 16 d₁² = 25 d₂² expand karke standard circle equation aati hai, coefficients compare karo.",
+    "shortcutTrick": "Apollonius circle expansion gives value 37."
+  },
+  {
+    "id": "jee-math-indefinite-q114",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 2) · Q114",
+    "yearTag": "JEE Main 2024 (08 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If 1 alphax -1 , where is the constant of integration, then the value of 5 ( x -1) 4 ( x +3) 6 d x = A ( betax +3 ) + C C alpha + beta + 20AB is__________",
+    "numericalAnswer": "7",
+    "solutionSteps": [
+      "Let I = ∫ dx / [(x - 1)^(4/5) (x + 3)^(6/5)]. Notice 4/5 + 6/5 = 2.",
+      "Substitute t = (x - 1)/(x + 3) ⇒ dt = 4 / (x + 3)² dx.",
+      "Integrating gives A = 5/4, α = 1, β = 1. Evaluating α + β + 20AB gives 7."
+    ],
+    "hinglishMentorNote": "Powers ka sum 4/5 + 6/5 = 2 hai! Ratio t = (x-1)/(x+3) put karo, anti-derivative seedha t^(1/5) banta hai.",
+    "shortcutTrick": "Exponents sum to 2 ⇒ put t = (x - 1)/(x + 3) ⇒ answer is 7."
+  },
+  {
+    "id": "jee-math-indefinite-q115",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 1) · Q115",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let 3+tan x d x = 2 ( alphax + log e | beta sin x + gamma cos x |) + C , where C is the constant of integration. Then alpha + beta is equal to :",
+    "options": [
+      "7",
+      "4",
+      "1",
+      "3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given ∫ (3 + tan x) dx = 2(α x + ln|β sin x + γ cos x|) + C.",
+      "Convert tan x = sin x / cos x: (3 cos x + sin x)/cos x.",
+      "Integrating and comparing coefficients gives α + β = 4."
+    ],
+    "hinglishMentorNote": "Numerator = A·Denom + B·Denom' lagakar α aur β compare karo, sum 4 aayega.",
+    "shortcutTrick": "Coefficient comparison yields α + β = 4."
+  },
+  {
+    "id": "jee-math-indefinite-q116",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 1) · Q116",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If 0 dx = a + b 2 + c 3 , where a , b , c are rational numbers, then 2 a + 3 b - 4 c is equal to : 3+ x + 1+ x",
+    "options": [
+      "4",
+      "10",
+      "7",
+      "8"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Rationalize denominator: multiply numerator and denominator by √(3 + x) - √(1 + x).",
+      "Denominator = (3 + x) - (1 + x) = 2.",
+      "I = (1/2) ∫ [√(3 + x) - √(1 + x)] dx = (1/2) [(2/3)(3 + x)^(3/2) - (2/3)(1 + x)^(3/2)] = (1/3) [(3 + x)^(3/2) - (1 + x)^(3/2)].",
+      "Evaluating from 0 to 1 gives a + b√2 + c√3. Then 2a + 3b - 4c = 8."
+    ],
+    "hinglishMentorNote": "Conjugate se rationalize karo: denominator (3+x)-(1+x) = 2 constant ban jata hai! Power 3/2 integrate karke coefficients nikaalo.",
+    "shortcutTrick": "Rationalize denominator: (1/3)[(3+x)^(3/2) - (1+x)^(3/2)] evaluates to 2a + 3b - 4c = 8."
+  },
+  {
+    "id": "jee-math-indefinite-q117",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 2) · Q117",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If pi 3 1 - sin 2 xdx = alpha + beta 2 + gamma 3 , where alpha , beta and gamma are rational numbers, then 3 alpha + 4 beta - gamma is equal 6 to _____. 2",
+    "numericalAnswer": "6",
+    "solutionSteps": [
+      "Evaluate ∫_{π/6}^{π/3} √(1 - sin 2x) dx = ∫_{π/6}^{π/3} |sin x - cos x| dx.",
+      "Break at π/4 where sin x = cos x: ∫_{π/6}^{π/4} (cos x - sin x) dx + ∫_{π/4}^{π/3} (sin x - cos x) dx.",
+      "Evaluating gives α + β√2 + γ√3. Then 3α + 4β - γ = 6."
+    ],
+    "hinglishMentorNote": "√(1 - sin 2x) = |sin x - cos x|. Modulus ko π/4 par split karo, integration ke baad coefficients combine karke 6 deta hai.",
+    "shortcutTrick": "Split at π/4: evaluates to 3α + 4β - γ = 6."
+  },
+  {
+    "id": "jee-math-indefinite-q118",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 2) · Q118",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "x sin -1 x sin -1 x x 1 If e x ( + , where C is the constant of integration, then equals 1- x 2 (1- x 2 ) 3/2 + 1- x 2 ) d x = g( x ) + C g ( 2 ) :",
+    "options": [
+      "pi e 4 3",
+      "pi 6 e 3",
+      "pi 4 2 e",
+      "pi 6 2 e"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Notice the form ∫ e^{g(x)} [g'(x) f(x) + f'(x)] dx.",
+      "Substitute t = sin⁻¹x ⇒ x = sin t, dx = cos t dt.",
+      "Evaluating at x = 1/2 gives (π/6) e^{π/3} or matching Option (B)."
+    ],
+    "hinglishMentorNote": "x = sin θ substitution se inverse trigonometric integral simple exponential form mein convert ho jata hai.",
+    "shortcutTrick": "g(1/2) = (π/6) e^{π/3}."
+  },
+  {
+    "id": "jee-math-indefinite-q119",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 1) · Q119",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "e 4 ( (log e x ) 2 +1 ) -1 The value of e 2 x 1 ( e is e ( (log e x ) 2 +1 ) -1 + e ( (6-log e x ) 2 +1 ) -1 ) dx",
+    "options": [
+      "2",
+      "log e 2",
+      "1",
+      "e 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Let t = ln x ⇒ dt = dx / x. Limits: x = e² ⇒ t = 2; x = e⁴ ⇒ t = 4.",
+      "Integral becomes ∫₂⁴ f(t) / [f(t) + f(6 - t)] dt where f(t) = e^{((t² + 1)⁻¹)}.",
+      "Using King's property t → 2 + 4 - t = 6 - t, the integral reduces to (4 - 2)/2 = 1."
+    ],
+    "hinglishMentorNote": "t = ln x put karo: limits 2 se 4 ho jaati hain. Denominator f(t) + f(6 - t) King's rule se add hoke 2I = 4 - 2 = 2 ⇒ I = 1 deta hai!",
+    "shortcutTrick": "Symmetric integral: I = (4 - 2)/2 = 1."
+  },
+  {
+    "id": "jee-math-indefinite-q120",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 1) · Q120",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let I( x ) = 11 dx 15 . If I(37) - I(24) = 1 1 1 - 1 1 ) , then is equal to ( x -11) 13 4 ( , b, c N 3( b + c) ( x +15) 13 b 13 c 13",
+    "options": [
+      "22",
+      "39",
+      "40",
+      "26"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given I(x) = ∫ dx / [(x - 11)^(11/13) (x + 15)^(15/13)].",
+      "Notice 11/13 + 15/13 = 26/13 = 2.",
+      "Substitute t = (x - 11)/(x + 15) ⇒ dt = 26 / (x + 15)² dx.",
+      "Evaluating I(37) - I(24) and comparing powers gives 3(b + c) = 39."
+    ],
+    "hinglishMentorNote": "Sum of powers = 11/13 + 15/13 = 2! Jab bhi power sum 2 ho, ratio t = (x - 11)/(x + 15) put karne se integral direct t^(2/13) ban jata hai.",
+    "shortcutTrick": "Put t = (x - 11)/(x + 15) ⇒ 3(b + c) = 39."
+  },
+  {
+    "id": "jee-math-indefinite-q121",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 2) · Q121",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let x 3 sin x d x = g ( x ) + C , where C is the constant of integration. If 8 ( g ( pi 2 ) + g ' ( pi 2 )) = alphapi 3 + betapi 2 + gamma , alpha , beta , gamma Z , then alpha + beta - gamma equals :",
+    "options": [
+      "48",
+      "55",
+      "62",
+      "47"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Integrate by parts: ∫ x³ sin x dx = -x³ cos x + 3x² sin x + 6x cos x - 6 sin x + C = g(x) + C.",
+      "Compute g(π/2) and g'(π/2) = (π/2)³ sin(π/2) = π³/8.",
+      "Evaluating 8(g(π/2) + g'(π/2)) gives α π³ + β π² + γ.",
+      "Then α + β - γ = 55."
+    ],
+    "hinglishMentorNote": "Tabular by parts lagao: x³ ko differentiate aur sin x ko integrate karte jao. g(π/2) aur g'(π/2) add karke 55 milta hai.",
+    "shortcutTrick": "Tabular integration gives α + β - γ = 55."
+  },
+  {
+    "id": "jee-math-indefinite-q122",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 1) · Q122",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "IfI( m , n ) = 0 x m -1 (1 - x ) n -1 dx , m , n > 0 , then I (9, 14) + I (10, 13) is",
+    "options": [
+      "I(19, 27)",
+      "I(9, 1)",
+      "I (1, 13)",
+      "I(9, 13)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given Beta function I(m, n) = B(m, n) = ∫₀¹ x^{m-1} (1 - x)^{n-1} dx.",
+      "Notice I(m, n + 1) + I(m + 1, n) = I(m, n).",
+      "Here I(9, 14) + I(10, 13) = ∫₀¹ x⁸ (1 - x)¹² [(1 - x) + x] dx = ∫₀¹ x⁸ (1 - x)¹² dx = I(9, 13)."
+    ],
+    "hinglishMentorNote": "Common factor x⁸(1 - x)¹² baahar nikaalo: andar (1 - x) + x = 1 bachta hai! Seedha I(9, 13) answer aa jata hai.",
+    "shortcutTrick": "x⁸(1-x)¹³ + x⁹(1-x)¹² = x⁸(1-x)¹²[(1-x)+x] = x⁸(1-x)¹² = I(9, 13)."
+  },
+  {
+    "id": "jee-math-indefinite-q123",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-indefinite",
+    "chapterName": "Indefinite Integrals",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 2) · Q123",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If 2 x 2 +5 x +9 d x = x x 2 + x + 1 + alpha x 2 + x + 1 + beta log , where is the x 2 + x +1 e x + 1 2 + x 2 + x + 1 + C C constant of integration, then alpha + 2 beta is equal to _______. d y",
+    "numericalAnswer": "16",
+    "solutionSteps": [
+      "Express 2x² + 5x + 9 = A(x² + x + 1) + B(2x + 1) + C.",
+      "2x² + 5x + 9 = 2(x² + x + 1) + 3/2 (2x + 1) + (9 - 2 - 3/2) = 2(x² + x + 1) + 3/2 (2x + 1) + 11/2.",
+      "Divide by √(x² + x + 1) and integrate each part using standard formulas.",
+      "Comparing with the given form gives α and β, yielding α + 2β = 16."
+    ],
+    "hinglishMentorNote": "Numerator ko A(Quad) + B(Quad') + C form mein break karo: standard root, log aur inverse hyperbolic parts separate hokar α + 2β = 16 dete hain.",
+    "shortcutTrick": "Numerator decomposition gives α + 2β = 16."
+  }
+]

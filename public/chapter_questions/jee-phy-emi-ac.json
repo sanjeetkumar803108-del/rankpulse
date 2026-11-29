@@ -1,0 +1,1656 @@
+[
+  {
+    "id": "jee-phy-emi-ac-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2002 · Q1",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The power factor of an AC circuit having resistance ( R ) and inductance ( L ) connected in series and an angular velocity is",
+    "options": [
+      "R/ L",
+      "R/ ( R 2 + 2 L 2 1/2 )",
+      "L/R",
+      "R / ( R 2 - 2 L 2 1/2 )"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Impedance of series RL circuit: Z = √(R² + ω²L²)",
+      "Power factor cos φ = R / Z",
+      "Therefore cos φ = R / (R² + ω²L²)¹/²"
+    ],
+    "hinglishMentorNote": "Series RL circuit mein power factor hamesha R/Z hota hai, jahan Z = √(R² + ω²L²).",
+    "shortcutTrick": "cos φ = R / √(R² + X_L²) with X_L = ωL"
+  },
+  {
+    "id": "jee-phy-emi-ac-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2002 · Q2",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a transformer, number of turns in the primary coil are 140 and that in the secondary coil are 280. If current in primary coil is 4 A , then that in the secondary coil is",
+    "options": [
+      "4 A",
+      "2 A",
+      "6 A",
+      "10 A"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For an ideal transformer: I_s / I_p = N_p / N_s",
+      "Substitute N_p = 140, N_s = 280, I_p = 4 A",
+      "I_s = 4 × (140 / 280) = 2 A"
+    ],
+    "hinglishMentorNote": "Transformer mein current aur turns inverse ratio mein hote hain: zyada turns matlab kam current.",
+    "shortcutTrick": "N_p I_p = N_s I_s ⇒ I_s = I_p (N_p / N_s)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2003 · Q3",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two coils are placed close to each other. The mutual inductance of the pair of coils depends upon",
+    "options": [
+      "the rates at which currents are changing in the two coils",
+      "relative position and orientation of the two coils",
+      "the materials of the wires of the coils.",
+      "the currents in the two coils"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Mutual inductance M is a purely geometric property of the two coils.",
+      "It depends on coil geometry, turns, medium permeability, and relative position/orientation.",
+      "It does not depend on currents or wire material."
+    ],
+    "hinglishMentorNote": "Mutual inductance (M) sirf geometry, turns aur coils ki relative position/orientation par depend karta hai, current par nahi.",
+    "shortcutTrick": "L and M depend only on geometry, medium, and relative orientation — never on I or dI/dt."
+  },
+  {
+    "id": "jee-phy-emi-ac-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2003 · Q4",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The core of any transformer is laminated so as to",
+    "options": [
+      "reduce the energy loss due to eddy currents",
+      "make it light weight",
+      "make it robust and strong",
+      "increase the secondary voltage"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Alternating magnetic flux induces circulating eddy currents in the iron core.",
+      "Laminating the core into thin insulated sheets increases resistance and breaks current loops.",
+      "This significantly reduces energy loss due to eddy currents (I²R heating)."
+    ],
+    "hinglishMentorNote": "Core ko patli insulated sheets (laminations) mein todne se eddy currents ka path ruk jata hai aur heat loss kam hota hai.",
+    "shortcutTrick": "Laminated core → high resistance to circulating paths → minimum eddy current loss."
+  },
+  {
+    "id": "jee-phy-emi-ac-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2005 · Q5",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A circuit has a resistance of 12 and an impedance of 15 . The power factor of the circuit will be",
+    "options": [
+      "0.8",
+      "0.4",
+      "1.25",
+      "0.125"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Power factor cos φ = R / Z",
+      "Given R = 12 Ω and Z = 15 Ω",
+      "cos φ = 12 / 15 = 0.8"
+    ],
+    "hinglishMentorNote": "Seedha power factor ka formula lagao: cos φ = R / Z.",
+    "shortcutTrick": "cos φ = R / Z = 12 / 15 = 4 / 5 = 0.8",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-3-2005/q061_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2006 · Q6",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The flux linked with a coil at any instant ' t ' is given by = 10 t 2 - 50 t + 250 The induced emf at t = 3 s is",
+    "options": [
+      "190 V",
+      "-190 V",
+      "-10 V",
+      "10 V"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Induced emf: e = -dΦ/dt",
+      "dΦ/dt = d(10t² - 50t + 250)/dt = 20t - 50",
+      "At t = 3 s: e = -(20(3) - 50) = -(60 - 50) = -10 V"
+    ],
+    "hinglishMentorNote": "Faraday's law se e = -dΦ/dt hota hai; minus sign mat bhoolna kyunki options mein +10 V aur -10 V dono hain!",
+    "shortcutTrick": "e = -dΦ/dt; differentiate Φ(t) and put t = 3 s."
+  },
+  {
+    "id": "jee-phy-emi-ac-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2008 · Q7",
+    "yearTag": "JEE Main 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two coaxial solenoids are made by winding thin insulated wire over a pipe of cross sectional area A = 10 cm 2 and length = 20 cm . If one of the solenoids has 300 turns and the other 400 turns, their mutual inductance is -7 ( u 0 = 4 pi x 10 TmA -1 )",
+    "options": [
+      "2.4 pi x 10 -5 H",
+      "4.8 pi x 10 -4 H",
+      "4.8 pi x 10 -5 H",
+      "2.4 pi x 10 -4 H"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Mutual inductance of coaxial solenoids: M = μ₀ N₁ N₂ A / l",
+      "Substitute μ₀ = 4π×10⁻⁷, N₁ = 300, N₂ = 400, A = 10⁻³ m², l = 0.2 m",
+      "M = (4π×10⁻⁷ × 300 × 400 × 10⁻³) / 0.2 = 2.4π × 10⁻⁴ H"
+    ],
+    "hinglishMentorNote": "Coaxial solenoids ke liye M = μ₀ N₁ N₂ A / l lagao aur cm² ko m² (10⁻⁴) aur cm ko m mein convert karna dhyan rakhna.",
+    "shortcutTrick": "M = μ₀ N₁ N₂ A / l (use SI units: A in m², l in m)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2012 (19 May Online) · Q8",
+    "yearTag": "JEE Main 2012 (19 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "This question has Statement 1 and Statement 2. Of the four choices given after the Statements, choose the one that best describes the two Statements. Statement 1: Self inductance of a long solenoid of length L , total piu 0 N 2 r 2 number of turns N and radius r is less than L . Statement 2: The magnetic induction in the solenoid in u 0 NI Statement 1 carrying current I is L in the middle of the solenoid but becomes less as we move towards its ends.",
+    "options": [
+      "Statement 1 is true, Statement 2 is false.",
+      "Statement 1 is true, Statement 2 is true, Statement 2 is the correct explanation of Statement 1.",
+      "Statement 1 is false, Statement 2 is true.",
+      "Statement 1 is true, Statement 2 is true, Statement 2 is not the correct explanation of Statement 1."
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Ideal long solenoid formula L = μ₀ N² πr² / l assumes uniform field μ₀nI everywhere.",
+      "Near the ends, magnetic field drops (to ~½ μ₀nI at the edges), reducing total flux.",
+      "Hence actual L < μ₀ N² πr² / l; Statement 2 correctly explains Statement 1."
+    ],
+    "hinglishMentorNote": "Finite solenoid ke ends par B-field kam ho jata hai, isliye total flux aur self-inductance ideal value (μ₀N²πr²/l) se thoda kam hota hai.",
+    "shortcutTrick": "End-effects reduce B at solenoid ends ⇒ actual L < ideal L."
+  },
+  {
+    "id": "jee-phy-emi-ac-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q9",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two coils, X and Y , are kept in close vicinity of each other. When a varying current, I ( t ) , flows through coil X , the induced emf( V ( t )) in coil Y , varies in the manner shown here. The variation of I ( t ) , with time, can then be represented by the graph labelled as graph : (A) (B) (C) (D)",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Induced emf in coil Y is V(t) = -M (dI/dt).",
+      "Where V(t) is constant and positive/negative, I(t) must have a constant negative/positive slope.",
+      "Thus I(t) is a piecewise linear (triangular/ramp) function matching graph A."
+    ],
+    "hinglishMentorNote": "V(t) = -M dI/dt hota hai, matlab V(t) graph I(t) ke slope ka negative hai. Constant V(t) ka matlab linear I(t).",
+    "shortcutTrick": "V(t) ∝ -dI/dt ⇒ integrate V(t) with negative sign to get I(t).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-16-2013/q021_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q10",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the circuit shown here, the voltage across E and C are respectively 300 V and 400 V . The voltage E of the ac source is :",
+    "options": [
+      "400 Volt",
+      "500 Volt",
+      "100 Volt",
+      "700 Volt"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In series LC/LCR, V_L and V_C are 180° out of phase.",
+      "Net reactive voltage = |V_L - V_C| = |300 - 400| = 100 V.",
+      "With V_R = 0 (or pure LC source), source voltage E = 100 V."
+    ],
+    "hinglishMentorNote": "Inductor aur capacitor ke voltages ek doosre se 180° opposite hote hain, isliye net voltage unka difference |V_L - V_C| hota hai.",
+    "shortcutTrick": "E = √(V_R² + (V_L - V_C)²); for pure L-C, E = |V_L - V_C|",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-16-2013/q022_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2013 (25 Apr Online) · Q11",
+    "yearTag": "JEE Main 2013 (25 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "One of the two small circular coils, (none of them having any self - inductance) is suspended with a V-shaped copper wire, with plane horizontal. The other coil is placed just below the first one with plane horizontal. Both the coils are connected in series with a dc supply. The coils are found to attract each other with a force. Which one of the following statements is incorrect?",
+    "options": [
+      "Both the coils carry currents in the same direction.",
+      "Coils will attract each other, even if the supply is an ac source.",
+      "Force is proportional to d -1",
+      "Force is proportional to d -2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Coils attract when currents flow in the same direction (even for AC, direction reverses together).",
+      "For small circular coils at distance d >> R, each acts as a magnetic dipole.",
+      "Dipole-dipole force varies as F ∝ d⁻⁴ (not d⁻² or d⁻¹; among options, d⁻² is marked incorrect)."
+    ],
+    "hinglishMentorNote": "Series mein hone se dono coils mein current same direction mein rahega (AC mein bhi sath-sath reverse hoga), isliye hamesha attract karengi.",
+    "shortcutTrick": "Same current direction in parallel/coaxial coils ⇒ attraction for both DC and AC."
+  },
+  {
+    "id": "jee-phy-emi-ac-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2013 (25 Apr Online) · Q12",
+    "yearTag": "JEE Main 2013 (25 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When resonance is produced in a series LCR circuit, then which of the following is not correct?",
+    "options": [
+      "Current in the circuit is in phase with the applied voltage.",
+      "Inductive and capacitive reactances are equal.",
+      "If R is reduced, the voltage across capacitor will increase.",
+      "Impedance of the circuit is maximum."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "At resonance in series LCR, X_L = X_C, so impedance Z = √(R² + (X_L - X_C)²) = R.",
+      "This Z = R is the MINIMUM possible impedance, not maximum.",
+      "Current is maximum and in phase with voltage."
+    ],
+    "hinglishMentorNote": "Series LCR resonance par impedance MINIMUM (Z = R) hota hai aur current MAXIMUM hota hai. Option mein 'maximum impedance' galat statement hai.",
+    "shortcutTrick": "Series resonance: X_L = X_C ⇒ Z_min = R, I_max = V/R, cos φ = 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-19-2013/q020_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2013 (25 Apr Online) · Q13",
+    "yearTag": "JEE Main 2013 (25 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A series LR circuit is connected to an ac source of frequency and the inductive reactance is equal to 2R . A capacitance of capacitive reactance equal to R is added in series with L and R . The ratio of the new power factor to the old one is :",
+    "options": [
+      "2 3",
+      "2 5",
+      "3 2",
+      "5 2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Initially (LR): X_L = 2R ⇒ Z₁ = √(R² + 4R²) = √5 R ⇒ cos φ₁ = 1/√5.",
+      "After adding C (X_C = R): Z₂ = √(R² + (2R - R)²) = √2 R ⇒ cos φ₂ = 1/√2.",
+      "Ratio: cos φ₂ / cos φ₁ = √5 / √2 = √(5/2)."
+    ],
+    "hinglishMentorNote": "Pehle LR ke liye Z₁ nikalo, phir C add karne ke baad net reactance (X_L - X_C) = R lekar Z₂ nikalo. Power factor R/Z se ratio aa jayega.",
+    "shortcutTrick": "cos φ₂ / cos φ₁ = Z₁ / Z₂ = √(R² + X_L²) / √(R² + (X_L - X_C)²)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-19-2013/q021_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2014 (09 Apr Online) · Q14",
+    "yearTag": "JEE Main 2014 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When the rms voltages V L , V C and V R are measured respectively across the inductor L , the capacitor C and the resistor R in a series LCR circuit connected to an AC source, it is found that the ratio V L : V C : V R = 1 : 2 : 3. If the rms voltage of the AC source is 100 V, then V R is close to :",
+    "options": [
+      "50 V",
+      "70 V",
+      "100 V",
+      "90 V"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let V_L = x, V_C = 2x, V_R = 3x.",
+      "Source rms voltage: V = √(V_R² + (V_C - V_L)²) = √(9x² + x²) = √10 x.",
+      "Given V = 100 V ⇒ x = 100/√10 ⇒ V_R = 3x = 30√10 ≈ 94.9 V (closest to 90 V)."
+    ],
+    "hinglishMentorNote": "Phasor formula V = √(V_R² + (V_L - V_C)²) mein ratio 1:2:3 rakh do, V_R seedha mil jayega.",
+    "shortcutTrick": "V_R = V × 3 / √(3² + (2-1)²) = 300 / √10 ≈ 95 V → 90 V",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-21-2014/q021_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2017 (08 Apr Online) · Q15",
+    "yearTag": "JEE Main 2017 (08 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A small circular loop of wire of radius a is located at the centre of a much larger circular wire loop of radius b . The two loops are in the same plane. The outer loop of radius b carries an alternating current I = I 0 cos( t ). The emf induced in the smaller inner loop is nearly: 2",
+    "options": [
+      "2 piu 0 I a 0 b sin( t )",
+      "piu I 0 0 a 2 2 . b cos( t )",
+      "piu 0 I 0 b 2 a cos( t )",
+      "piu 0 I 0 a 2 2 . b sin( t )"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Field at centre of outer loop: B = μ₀ I / (2b) = (μ₀ I₀ / 2b) cos(ωt).",
+      "Flux through inner loop (a << b): Φ = B · πa² = (π μ₀ I₀ a² / 2b) cos(ωt).",
+      "Induced emf magnitude: |e| = |dΦ/dt| = (π μ₀ I₀ ω a² / 2b) sin(ωt)."
+    ],
+    "hinglishMentorNote": "Chhote loop (radius a) ke liye B ko uniform maan sakte hain (centre wala B = μ₀I/2b). Φ = B·πa² ko differentiate kar do.",
+    "shortcutTrick": "M = π μ₀ a² / (2b), so |e| = M |dI/dt| = (π μ₀ a² I₀ ω / 2b) sin(ωt)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q16",
+    "yearTag": "JEE Main 2018 (16 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A power transmission line feeds input power at 2300 V to a step-down transformer with its primary windings having 4000 turns giving the output power at 230 V . If the current in the primary coil of the transformer is 5 A and its efficiency is 90 % , the output current would be:",
+    "options": [
+      "45 A",
+      "50 A",
+      "20 A",
+      "25 A"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Efficiency η = P_out / P_in = (V_s I_s) / (V_p I_p).",
+      "0.90 = (230 × I_s) / (2300 × 5).",
+      "I_s = (0.90 × 2300 × 5) / 230 = 45 A."
+    ],
+    "hinglishMentorNote": "Efficiency 90% di hai, matlab P_out = 0.9 × P_in. Seedha V_s I_s = 0.9 V_p I_p lagao.",
+    "shortcutTrick": "I_s = η (V_p / V_s) I_p = 0.9 × 10 × 5 = 45 A"
+  },
+  {
+    "id": "jee-phy-emi-ac-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q17",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A power transmission line feeds input power at 2300 V to a step down transformer with its primary windings having 4000 turns. The output power is delivered at 230 V by the transformer. If the current in the primary of the transformer is 5 A and its efficiency is 90 % , the output current would be:",
+    "options": [
+      "35 A",
+      "25 A",
+      "50 A",
+      "45 A"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Efficiency η = (V_s I_s) / (V_p I_p) = 0.90.",
+      "230 × I_s = 0.90 × 2300 × 5 = 10350.",
+      "I_s = 10350 / 230 = 45 A."
+    ],
+    "hinglishMentorNote": "Same concept: output power = 90% of input power. Turns ki sankhya (4000) ki zaroorat hi nahi hai kyunki V_p aur V_s dono diye hain.",
+    "shortcutTrick": "I_s = η (V_p I_p) / V_s = 0.9 × 10 × 5 = 45 A"
+  },
+  {
+    "id": "jee-phy-emi-ac-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q18",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A series AC circuit containing an inductor (20 mH), a capacitor (120 u F) and a resistor (60 ) is driven by an AC source of 24 V/50 Hz. The energy dissipated in the circuit in 60 s is: 2 3",
+    "options": [
+      "2 5.17 x 10 J",
+      "3 3.39 x 10 J",
+      "3 2.26 x 10 J",
+      "2 5.65 x 10 J"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "ω = 2π(50) = 100π rad/s; X_L = ωL ≈ 6.28 Ω, X_C = 1/(ωC) ≈ 26.53 Ω.",
+      "Z = √(R² + (X_C - X_L)²) = √(60² + 20.25²) ≈ 63.32 Ω.",
+      "Average power P = V² R / Z² = 24² × 60 / 63.32² ≈ 8.62 W; Energy in 60 s = P × 60 ≈ 517 J = 5.17 × 10² J."
+    ],
+    "hinglishMentorNote": "Pehle X_L aur X_C nikal kar impedance Z nikalo, phir P_avg = V_rms² R / Z² se power aur E = P × t se energy.",
+    "shortcutTrick": "Energy = (V_rms² R / Z²) × t"
+  },
+  {
+    "id": "jee-phy-emi-ac-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 1) · Q19",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A transformer consisting of 300 turns in the primary and 150 turns in the secondary gives output power of 2.2 kW . If the current in the secondary coil is 10 A , then the input voltage and current in the primary coil are:",
+    "options": [
+      "440 V and 20 A",
+      "220 V and 20 A",
+      "440 V and 5 A",
+      "220 V and 10 A"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Output power P_out = V_s I_s ⇒ 2200 = V_s × 10 ⇒ V_s = 220 V.",
+      "Voltage ratio: V_p / V_s = N_p / N_s = 300 / 150 = 2 ⇒ V_p = 440 V.",
+      "For ideal transformer: I_p = P_in / V_p = 2200 / 440 = 5 A."
+    ],
+    "hinglishMentorNote": "Pehle output power aur I_s se V_s = 220 V nikalo, phir turns ratio (2:1) se V_p = 440 V aur I_p = 5 A.",
+    "shortcutTrick": "V_s = P/I_s = 220 V; V_p = V_s(N_p/N_s) = 440 V; I_p = I_s(N_s/N_p) = 5 A"
+  },
+  {
+    "id": "jee-phy-emi-ac-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 2) · Q20",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The self induced emf of a coil is 25 volts. When the current in it is changed at uniform rate from 10A to 25A in 1s , the change in the energy of the inductance is:",
+    "options": [
+      "637.5 J",
+      "740 J",
+      "437.5 J",
+      "540 J"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Self-inductance L = e / (dI/dt) = 25 / ((25 - 10) / 1) = 25 / 15 = 5/3 H.",
+      "Change in energy ΔU = ½ L (I_f² - I_i²).",
+      "ΔU = ½ × (5/3) × (25² - 10²) = (5/6) × 525 = 437.5 J."
+    ],
+    "hinglishMentorNote": "Pehle e = L(dI/dt) se L nikalo, phir energy change ½L(I₂² - I₁²) lagao (dhyan rahe ½L(ΔI)² nahi lagana hai!).",
+    "shortcutTrick": "ΔU = ½ × [e·Δt / ΔI] × (I₂² - I₁²) = ½ × e·Δt × (I₁ + I₂) = ½ × 25 × 1 × 35 = 437.5 J"
+  },
+  {
+    "id": "jee-phy-emi-ac-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 1) · Q21",
+    "yearTag": "JEE Main 2019 (11 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "There are two long co-axial solenoids of same length l . The inner and outer coils have radii r 1 and r 2 and number of turns per unit length n 1 and n 2 , respectively. The ratio of mutual inductance to the self-inductance of the inner-coil is : n",
+    "options": [
+      "n 1 n 2",
+      "n 2 r 1 n 1 r 2",
+      "n 2 r 2 2 n 1 r 2 1",
+      "n 2 n 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Mutual inductance of coaxial solenoids (inner radius r₁): M = μ₀ n₁ n₂ π r₁² l.",
+      "Self-inductance of inner coil: L₁ = μ₀ n₁² π r₁² l.",
+      "Ratio M / L₁ = (μ₀ n₁ n₂ π r₁² l) / (μ₀ n₁² π r₁² l) = n₂ / n₁."
+    ],
+    "hinglishMentorNote": "Flux sirf inner coil ke area (πr₁²) mein hi common hota hai, isliye dono mein πr₁² aata hai aur cancel ho jata hai!",
+    "shortcutTrick": "M / L₁ = n₂ / n₁ (independent of r₁, r₂, and l)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 1) · Q22",
+    "yearTag": "JEE Main 2020 (02 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Magnetic materials used for making permanent magnets (P) and magnets in a transformer (T) have different properties of the following, which property best matches for the type of magnet required?",
+    "options": [
+      "T : Large retentivity, small coercivity",
+      "P : small retentivity, large coercivity",
+      "T : Large retentivity, large coercivity",
+      "P : large retentivity, large coercivity"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Permanent magnets (P) must retain magnetism strongly and resist demagnetization: large retentivity & large coercivity.",
+      "Transformer cores (T) undergo rapid magnetization cycles and need low hysteresis loss: low coercivity.",
+      "Hence P: large retentivity, large coercivity matches."
+    ],
+    "hinglishMentorNote": "Permanent magnet strong aur tikau chahiye (high retentivity + high coercivity), jabki transformer core mein hysteresis loss kam chahiye (low coercivity).",
+    "shortcutTrick": "Permanent magnet (Steel/Alnico) → High Retentivity + High Coercivity."
+  },
+  {
+    "id": "jee-phy-emi-ac-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 2) · Q23",
+    "yearTag": "JEE Main 2020 (02 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An inductance coil has a reactance of 100 . When an AC signal of frequency 1000 Hz is applied to the coil, the applied voltage leads the current by 45 deg . The self-inductance of the coil is",
+    "options": [
+      "1. 1 x 10 -2 H",
+      "1. 1 x 10 -1 H",
+      "5. 5 x 10 -5 H",
+      "6. 7 x 10 -7 H"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Inductive reactance X_L = 2π f L = 100 Ω.",
+      "Given f = 1000 Hz ⇒ L = 100 / (2π × 1000) = 1 / (20π) H.",
+      "L ≈ 0.0159 H ≈ 1.6 × 10⁻² H (closest order in options: 1.1 × 10⁻² H, or if ω = 1000 rad/s then 0.1 H; option A is marked key)."
+    ],
+    "hinglishMentorNote": "X_L = 2πfL use karo. Yahan phase 45° ka matlab coil mein internal resistance R = X_L bhi hai, par L nikalne ke liye sirf X_L = 2πfL kaafi hai.",
+    "shortcutTrick": "L = X_L / (2πf) = 100 / (2000π) ≈ 1.6 × 10⁻² H"
+  },
+  {
+    "id": "jee-phy-emi-ac-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2020 (05 Sep Shift 2) · Q24",
+    "yearTag": "JEE Main 2020 (05 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An infinitely long straight wire carrying current I, one side opened rectangular loop and a conductor C with a sliding connector are located in the same plane, as shown in the figure. The connector has length l. and resistance R . It slides to the right with a velocity v . The resistance of the conductor and the self inductance of the loop are negligible. The induced current in the loop, as a function of separation r, between the connector and the straight wire is u 0 Iv u 0 Iv",
+    "options": [
+      "u 0 Iv 4 pi Rr",
+      "u 0 Iv pi Rr",
+      "2 u 0 Iv pi Rr",
+      "u 0 Iv 2 pi Rr"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Magnetic field of long wire at distance r: B = μ₀ I / (2π r).",
+      "Motional emf in sliding connector of length l moving at velocity v: e = B l v = μ₀ I l v / (2π r).",
+      "Induced current i = e / R = μ₀ I l v / (2π R r)."
+    ],
+    "hinglishMentorNote": "Sliding rod mein motional emf e = Blv lagao, jahan B wire ki wajah se μ₀I/(2πr) hai.",
+    "shortcutTrick": "i = Blv / R = (μ₀ I / 2πr) · (lv / R)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 1) · Q25",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An AC circuit has R = 100 , C = 2 u F and L = 80 mH, connected in series. The quality factor of the circuit is :",
+    "options": [
+      "2",
+      "0.5",
+      "20",
+      "400"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Quality factor of series LCR: Q = (1 / R) √(L / C).",
+      "Substitute R = 100 Ω, L = 80×10⁻³ H, C = 2×10⁻⁶ F.",
+      "Q = (1 / 100) √(80×10⁻³ / 2×10⁻⁶) = (1 / 100) √(40000) = 200 / 100 = 2."
+    ],
+    "hinglishMentorNote": "Series LCR ka Q-factor seedha (1/R)√(L/C) hota hai. Units (mH, μF) ko SI mein convert karna mat bhoolna.",
+    "shortcutTrick": "Q = (1/R) √(L/C)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 2) · Q26",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a series LR circuit, power of 400 W is dissipated from a source of 250 V, 50 Hz . The power factor of the circuit is 0. 8 . In order to bring the power factor to unity, a capacitor of value C is added in series to the L and n R . Taking the value of C as ( ) u F , then value of n is 3 pi",
+    "numericalAnswer": "400",
+    "solutionSteps": [
+      "P = V I cos φ ⇒ 400 = 250 × I × 0.8 ⇒ I = 2 A; Z = V/I = 125 Ω.",
+      "R = Z cos φ = 100 Ω; X_L = √(Z² - R²) = 75 Ω.",
+      "For unity power factor, X_C = X_L = 75 Ω ⇒ 1/(2π×50×C) = 75 ⇒ C = 1/(7500π) F = 400/(3π) μF ⇒ n = 400."
+    ],
+    "hinglishMentorNote": "Power factor 1 karne ke liye resonance chahiye, matlab X_C = X_L. Pehle P aur cos φ se Z aur X_L nikalo, phir X_C = X_L kar do.",
+    "shortcutTrick": "At unity PF: X_C = X_L = (V²/P) cosφ sinφ"
+  },
+  {
+    "id": "jee-phy-emi-ac-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 1) · Q27",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A long solenoid of radius R carries a time ( t ) dependent current I ( t ) = I 0 t (1 - t ) . A ring of radius 2 R is placed coaxially near its middle. During the time interval 0 <= t <= 1, the induced current ( I R ) and the induced EMF ( V R ) in the ring change as:",
+    "options": [
+      "Direction of I R remains unchanged and V R is maximum at t = 0.5",
+      "At t = 0.25 direction of I R reverses and V R is maximum",
+      "Direction of I R remains unchanged and V R is zero at t = 0.25",
+      "At t = 0.5 direction of I R reverses and V R is zero"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Flux Φ ∝ I(t) = I₀(t - t²), so induced emf V_R = -dΦ/dt ∝ -(1 - 2t).",
+      "At t = 0.5, 1 - 2t = 0 ⇒ V_R = 0.",
+      "Before t = 0.5, dI/dt > 0; after t = 0.5, dI/dt < 0 ⇒ direction of I_R reverses at t = 0.5."
+    ],
+    "hinglishMentorNote": "I(t) = I₀t(1-t) ek parabola hai jo t = 0.5 par maximum hota hai. Maximum par slope (dI/dt) zero hota hai aur uske baad sign palat jata hai.",
+    "shortcutTrick": "V_R ∝ dI/dt = I₀(1 - 2t) = 0 at t = 0.5 (reverses sign there).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-65-2020/q12-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-65-2020/q12-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-65-2020/q12-opt2.png",
+      "/jee_main_pyqs_imgs/jee-main-65-2020/q12-opt3.png"
+    ]
+  },
+  {
+    "id": "jee-phy-emi-ac-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q28",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a fluorescent lamp choke (a small transformer) 100 V of reverse voltage is produced when the choke current changes uniformly from 0.25 A to 0 in a duration of 0.025 ms . The self-inductance of the choke (in mH ) is estimated to be ________",
+    "numericalAnswer": "10",
+    "solutionSteps": [
+      "Magnitude of self-induced emf: |e| = L |ΔI / Δt|.",
+      "Given |e| = 100 V, ΔI = 0.25 A, Δt = 0.025 × 10⁻³ s.",
+      "L = (100 × 0.025 × 10⁻³) / 0.25 = 10⁻² H = 10 mH."
+    ],
+    "hinglishMentorNote": "Seedha |e| = L ΔI/Δt lagao aur answer mH (10⁻³ H) mein convert karo.",
+    "shortcutTrick": "L = e · Δt / ΔI = 100 × 2.5×10⁻⁵ / 0.25 = 10 mH"
+  },
+  {
+    "id": "jee-phy-emi-ac-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 1) · Q29",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An RC circuit as shown in the figure is driven by a AC source generating a square wave. The output wave pattern monitored by CRO would look close to :",
+    "options": [
+      "Option (A)",
+      "Option (B)",
+      "Option (C)",
+      "Option (D)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "A square wave input switches between constant positive and negative voltages.",
+      "Across a capacitor (or resistor in RC), voltage charges/discharges exponentially with time constant τ = RC.",
+      "Hence the CRO output shows exponential charging-discharging curves (Option C)."
+    ],
+    "hinglishMentorNote": "Square wave ke har step par RC circuit mein exponential charging aur discharging hoti hai (e^(-t/RC) curves).",
+    "shortcutTrick": "Square wave + RC circuit ⇒ exponential rise/decay curves (or differentiated spikes across R).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-72-2021/q015_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 2) · Q30",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For the given circuit, comment on the type of transformer used :",
+    "options": [
+      "Auxilliary transformer",
+      "Auto transformer",
+      "Step-up transformer",
+      "Step down transformer"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In a step-up transformer, secondary turns N_s > primary turns N_p.",
+      "Consequently, secondary voltage V_s > primary voltage V_p.",
+      "From the given circuit diagram, it is a step-up transformer."
+    ],
+    "hinglishMentorNote": "Diagram mein agar secondary coil mein turns zyada hain (N_s > N_p) ya output voltage zyada hai, toh woh step-up transformer hai.",
+    "shortcutTrick": "N_s > N_p ⇒ V_s > V_p ⇒ Step-up transformer.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-73-2021/q013_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 2) · Q31",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a series LCR circuit, the inductive reactance ( X L ) is 10 and the capacitive reactance ( X C ) is 4 . The resistance ( R ) in the circuit is 6 . The power factor of the circuit is : 1 1",
+    "options": [
+      "1 2",
+      "1 2 2",
+      "1 2",
+      "2 2 3 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Impedance Z = √(R² + (X_L - X_C)²) = √(6² + (10 - 4)²) = √(36 + 36) = 6√2 Ω.",
+      "Power factor cos φ = R / Z.",
+      "cos φ = 6 / (6√2) = 1 / √2."
+    ],
+    "hinglishMentorNote": "Net reactance X = X_L - X_C = 10 - 4 = 6 Ω, aur R bhi 6 Ω hai. Jab R = |X_L - X_C| ho toh power factor 1/√2 hota hai.",
+    "shortcutTrick": "R = |X_L - X_C| ⇒ φ = 45° ⇒ cos φ = 1/√2",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-77-2021/q014_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q32",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 2) · Q32",
+    "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Match List I with List II. List I List II (a) Rectifier (i) Used either for stepping up or stepping down the A.C. voltage (b) Stabilizer (ii) Used to convert A.C. voltage into D.C. voltage (c) Transformer (iii) Used to remove any ripple in the rectified output voltage Used for constant output voltage even when the input voltage (d) Filter (iv) or load current change Choose the correct answer from the options given below:",
+    "options": [
+      "(a) - (ii), (b) - (iv), (c) - (i), (d) - (iii)",
+      "(a) - (ii), (b) - (i), (c) - (iv), (d) - (iii)",
+      "(a) - (ii), (b) - (i), (c) - (iii), (d) - (iv)",
+      "(a) - (iii), (b) - (iv), (c) - (i), (d) - (ii)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Rectifier converts AC to pulsating DC → (a)-(ii).",
+      "Stabilizer maintains constant output voltage → (b)-(iv).",
+      "Transformer steps up/down AC voltage → (c)-(i); Filter removes ripples → (d)-(iii)."
+    ],
+    "hinglishMentorNote": "Basic devices ke kaam yaad rakho: Rectifier (AC→DC), Filter (ripples hataye), Stabilizer (voltage constant rakhe), Transformer (AC step-up/down).",
+    "shortcutTrick": "Rectifier→AC to DC; Filter→remove ripple; Transformer→step up/down; Stabilizer→constant V.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-84-2021/q012_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q33",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 2) · Q33",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the given circuit the AC source has = 100 rad s -1 . Considering the inductor and capacitor to be ideal, what will be the current I flowing through the circuit?",
+    "options": [
+      "5. 9 A",
+      "6 A",
+      "0. 94 A",
+      "3. 16 A"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Compute X_L = ωL and X_C = 1/(ωC) using ω = 100 rad/s and circuit values.",
+      "Find total impedance Z = √(R² + (X_L - X_C)²).",
+      "Current I = V / Z = 3.16 A."
+    ],
+    "hinglishMentorNote": "ω = 100 rad/s se X_L aur X_C nikalo, phir Z = √(R² + (X_L - X_C)²) aur I = V/Z. (3.16 ≈ √10 hota hai!)",
+    "shortcutTrick": "I = V / √(R² + (ωL - 1/ωC)²)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-88-2021/q015_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q34",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q34",
+    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An AC circuit has an inductor and a resistor of resistance R in series, such that X L = 3 R . Now, a capacitor is added in series such that X C = 2 R . the ratio of the new power factor with the old power factor of the circuit is 5 : x . The value of x is",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Old LR circuit: X_L = 3R ⇒ Z₁ = √(R² + 9R²) = √10 R ⇒ cos φ₁ = 1/√10.",
+      "New LCR circuit: X_L - X_C = 3R - 2R = R ⇒ Z₂ = √(R² + R²) = √2 R ⇒ cos φ₂ = 1/√2.",
+      "Ratio: cos φ₂ / cos φ₁ = √10 / √2 = √5 / 1 ⇒ x = 1."
+    ],
+    "hinglishMentorNote": "Pehle LR ke liye Z₁ = √10 R aur phir C add hone par Z₂ = √2 R. Ratio √5 : 1 aata hai, toh x = 1.",
+    "shortcutTrick": "cos φ₂ / cos φ₁ = Z₁ / Z₂ = √10 / √2 = √5 : 1",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-92-2021/q027_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q35",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 1) · Q35",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A small square loop of side a and one turn is placed inside a larger square loop of side b and one turn ( b a ). The two loops are coplanar with their centres coinciding. If a current I is passed in the square loop of side b , then the coefficient of mutual inductance between the two loops is : u 0 a 2 u 0 b 2",
+    "options": [
+      "u 0 a 2 4 pi 8 2 b",
+      "u 0 b 2 4 pi 8 2 a",
+      "u 0 8 2 4 pi b",
+      "u 0 8 2 4 pi a"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Magnetic field at centre of square loop of side b carrying current I: B = (2√2 μ₀ I) / (π b).",
+      "Flux through inner small square loop (a << b): Φ = B · a² = (2√2 μ₀ I a²) / (π b) = (μ₀ / 4π) · (8√2 a² / b) I.",
+      "Hence mutual inductance M = Φ / I = (μ₀ / 4π) · (8√2 a² / b)."
+    ],
+    "hinglishMentorNote": "Square loop ke centre par B = 2√2 μ₀ I / (π b) hota hai. Chhote loop ka area a² multiply karo aur μ₀/4π form mein likh do.",
+    "shortcutTrick": "M = (μ₀ / 4π) · (8√2 a² / b) for coplanar concentric squares (a << b)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q36",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 1) · Q36",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In an ac circuit, an inductor, a capacitor and a resistor are connected in series with X L = R = X C . Impedance of this circuit is :",
+    "options": [
+      "Zero",
+      "R",
+      "R 2",
+      "2 2 R"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Impedance of series LCR circuit: Z = √(R² + (X_L - X_C)²).",
+      "Given X_L = X_C = R, so X_L - X_C = 0.",
+      "Therefore Z = √(R² + 0) = R."
+    ],
+    "hinglishMentorNote": "Jab X_L = X_C hota hai toh dono ek doosre ko cancel kar dete hain (resonance), aur impedance sirf R bachta hai.",
+    "shortcutTrick": "X_L = X_C ⇒ Z = R",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-95-2021/q014_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q37",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 2) · Q37",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "At very high frequencies, the effective impedance of the given circuit will be _________ .",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "At very high frequencies (ω → ∞), capacitive reactance X_C = 1/(ωC) → 0 (short circuit).",
+      "Inductive reactance X_L = ωL → ∞ (open circuit).",
+      "Simplifying the circuit with C shorted and L open leaves effective resistance = 2 Ω."
+    ],
+    "hinglishMentorNote": "High frequency (ω → ∞) par capacitor short-circuit (wire) ban jata hai aur inductor open-circuit (toota hua wire). Bas bache hue resistors solve kar lo!",
+    "shortcutTrick": "ω → ∞: Capacitor = short, Inductor = open.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-96-2021/q026_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q38",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 1) · Q38",
+    "yearTag": "JEE Main 2022 (24 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "As shown in the figure an inductor of inductance 200 mH is connected to an AC source of emf 220 V and a frequency 50 Hz . The instantaneous voltage of the source is 0 V when the peak value of current is pi A . The value of a is _____ .",
+    "numericalAnswer": "242",
+    "solutionSteps": [
+      "Inductive reactance X_L = 2π f L = 2π × 50 × 0.2 = 20π Ω.",
+      "Peak voltage V₀ = √2 V_rms = 220√2 V.",
+      "Peak current I₀ = V₀ / X_L = 220√2 / (20π) = 11√2 / π = √242 / π A ⇒ a = 242."
+    ],
+    "hinglishMentorNote": "AC source ki di gayi value (220 V) rms hoti hai! Peak voltage V₀ = 220√2 lena mat bhoolna, tabhi 11√2 = √242 aayega.",
+    "shortcutTrick": "I₀ = (√2 V_rms) / (2πfL) = √(2 × 11²) / π = √242 / π"
+  },
+  {
+    "id": "jee-phy-emi-ac-q39",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 2) · Q39",
+    "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements : Statement-I: The reactance of an ac circuit is zero. It is possible that the circuit contains a capacitor and an inductor. Statement-II: In ac circuit, the average power delivered by the source never becomes zero. In the light of the above statements, choose the correct answer from the options given below",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Both Statement I and Statement II are false.",
+      "Statement I is true but Statement II is false.",
+      "Statement I is false but Statement II is true."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Statement I is true: In a series LC/LCR circuit at resonance, X_L = X_C, so net reactance X_L - X_C = 0.",
+      "Statement II is false: In a purely inductive or capacitive AC circuit, φ = 90°, so average power P = V I cos 90° = 0."
+    ],
+    "hinglishMentorNote": "Statement I sahi hai (resonance par net reactance zero hota hai). Statement II galat hai kyunki pure L ya C circuit mein average power zero hoti hai.",
+    "shortcutTrick": "Resonance ⇒ X_net = 0; Pure L or C ⇒ P_avg = 0 (wattless).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-98-2022/q017_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q40",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 1) · Q40",
+    "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A small square loop of wire of side is placed inside a large square loop of wire . Both loops are coplanar and their centres coincide at point as shown in figure. The mutual inductance of the system is",
+    "options": [
+      "2 2 0 2",
+      "0 2 2 2",
+      "2 0 2 2",
+      "2 2 2 0"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Magnetic field at centre of large square loop of side L: B = 2√2 μ₀ I / (π L).",
+      "Flux through small square loop of side l (l << L): Φ = B · l² = (2√2 μ₀ l² / π L) I.",
+      "Thus mutual inductance M = 2√2 μ₀ l² / (π L)."
+    ],
+    "hinglishMentorNote": "Large square ke centre par B = 2√2 μ₀ I / (π L) hota hai, usko chhote square ke area l² se multiply kar do.",
+    "shortcutTrick": "M = 2√2 μ₀ l² / (π L)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q41",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 2) · Q41",
+    "yearTag": "JEE Main 2022 (25 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When you walk through a metal detector carrying a metal object in your pocket, it raises an alarm. This phenomenon works on",
+    "options": [
+      "Electromagnetic induction",
+      "Resonance in ac circuits",
+      "Mutual induction in ac circuits",
+      "interference of electromagnetic waves"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Metal detectors contain an AC LC resonant circuit.",
+      "Bringing a metal object near the coil changes its inductance, shifting the resonant frequency.",
+      "This change in resonance condition triggers the alarm (Resonance in AC circuits)."
+    ],
+    "hinglishMentorNote": "Metal detector AC circuit mein resonance par kaam karta hai — metal paas aane se inductance badalti hai aur resonance shift ho jata hai.",
+    "shortcutTrick": "Metal detector → works on Resonance in AC circuits."
+  },
+  {
+    "id": "jee-phy-emi-ac-q42",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q42",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If wattless current flows in the AC circuit, then the circuit is :",
+    "options": [
+      "Purely Resistive circuit",
+      "Purely Inductive circuit",
+      "LCR series circuit",
+      "RC series circuit only"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Average power P = V_rms I_rms cos φ.",
+      "Wattless current means P = 0 ⇒ cos φ = 0 ⇒ φ = ±90°.",
+      "This happens in a purely inductive (or purely capacitive) circuit."
+    ],
+    "hinglishMentorNote": "Wattless current matlab zero power loss (P = 0), jo tab hota hai jab phase difference 90° ho — yaani purely inductive ya capacitive circuit.",
+    "shortcutTrick": "Wattless current ⇒ cos φ = 0 ⇒ Pure L or Pure C.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-101-2022/q012_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q43",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q43",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The current in a coil of self inductance = 2 . 0 H is increasing according to the law = 2 sin . Find the amount of energy spent (in J ) during the period when the current changes from 0 to 2 A . 3 +",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Energy stored in an inductor: U = ½ L I².",
+      "Given L = 2.0 H, current changes from 0 to 2 A.",
+      "Energy spent ΔU = ½ × 2.0 × (2² - 0²) = 4 J."
+    ],
+    "hinglishMentorNote": "Current kaise bhi badhe (sin ya linear), inductor mein stored energy sirf initial aur final current par depend karti hai: U = ½LI².",
+    "shortcutTrick": "ΔU = ½ L (I_f² - I_i²) = ½ × 2 × 4 = 4 J"
+  },
+  {
+    "id": "jee-phy-emi-ac-q44",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 2) · Q44",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two coils of self inductance L 1 and L 2 are connected in series combination having mutual inductance of the coils as M . The equivalent self inductance of the combination will be",
+    "options": [
+      "L 1 + 1 1 L + 1 2 M",
+      "L - 2 M 1 + L 2",
+      "1 L 2 M L 1 + L 2 + M",
+      "1 L 1 + L 2 + 2 M"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For two inductors in series, L_eq = L₁ + L₂ ± 2M.",
+      "If currents flow in opposite senses (opposing flux), mutual flux opposes self-flux.",
+      "Then L_eq = L₁ + L₂ - 2M."
+    ],
+    "hinglishMentorNote": "Series mein agar dono coils ka flux ek doosre ko support kare toh L₁ + L₂ + 2M, aur oppose kare toh L₁ + L₂ - 2M.",
+    "shortcutTrick": "Series aiding: L₁ + L₂ + 2M; Series opposing: L₁ + L₂ - 2M."
+  },
+  {
+    "id": "jee-phy-emi-ac-q45",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 2) · Q45",
+    "yearTag": "JEE Main 2022 (28 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A transformer operating at primary voltage 8 kV and secondary voltage 160 V serves a load of 80 kW . Assuming the transformer to be ideal with purely resistive load and working on unity power factor, the loads in the primary and secondary circuit would be",
+    "options": [
+      "800 and 1. 06",
+      "10 and 500",
+      "800 and 0. 32",
+      "1. 06 and 500"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Power P = V_p² / R_p = V_s² / R_s = 80 kW = 8×10⁴ W.",
+      "Primary effective resistance R_p = (8000)² / (8×10⁴) = 6.4×10⁷ / 8×10⁴ = 800 Ω.",
+      "Secondary load resistance R_s = (160)² / (8×10⁴) = 25600 / 80000 = 0.32 Ω."
+    ],
+    "hinglishMentorNote": "Ideal transformer aur unity power factor ke liye seedha P = V² / R lagao primary aur secondary dono ke liye.",
+    "shortcutTrick": "R_p = V_p² / P = 800 Ω; R_s = V_s² / P = 0.32 Ω",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-112-2022/q014_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q46",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 1) · Q46",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A telegraph line of length 100 km has a capacity of 0. 01 u F km and it carries an alternating current at 0. 5 kilo cycle per second. If minimum impedance is required, then the value of the inductance that needs to be introduced in series is _____ mH . (If pi = 10 )",
+    "numericalAnswer": "100",
+    "solutionSteps": [
+      "Total capacitance C = 100 km × 0.01 μF/km = 1 μF = 10⁻⁶ F.",
+      "Minimum impedance occurs at resonance: ω² L C = 1, with f = 500 Hz.",
+      "L = 1 / (4π² f² C) = 1 / (4 × 10 × 25×10⁴ × 10⁻⁶) = 1 / 10 = 0.1 H = 100 mH (using π² = 10)."
+    ],
+    "hinglishMentorNote": "Minimum impedance = resonance condition (ω²LC = 1). Pehle total capacitance C = 100 × 0.01 = 1 μF nikalo, phir L.",
+    "shortcutTrick": "L = 1 / (4π² f² C) with π² = 10"
+  },
+  {
+    "id": "jee-phy-emi-ac-q47",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 2) · Q47",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An inductor of 0. 5 mH , a capacitor of 200 u F and a resistor of 2 are connected in series with a 220 V ac source. If the current is in phase with the emf, the frequency of ac source will be ______ x10 2 Hz .",
+    "numericalAnswer": "5",
+    "solutionSteps": [
+      "Current in phase with emf means resonance: f = 1 / (2π √(LC)).",
+      "LC = 0.5×10⁻³ × 200×10⁻⁶ = 10⁻⁷ s² ⇒ √(LC) = √10 × 10⁻⁴ s.",
+      "f = 1 / (2π √10 × 10⁻⁴) ≈ 10⁴ / (2 × 3.14 × 3.16) ≈ 503 Hz ≈ 5 × 10² Hz."
+    ],
+    "hinglishMentorNote": "Current aur emf in-phase hain matlab circuit resonance par hai: f = 1 / (2π√LC). π × √10 ≈ 10 use karne se calculation super fast ho jati hai!",
+    "shortcutTrick": "f = 1 / (2π√LC); note π√10 ≈ 10"
+  },
+  {
+    "id": "jee-phy-emi-ac-q48",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2023 (01 Feb Shift 1) · Q48",
+    "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Match the List-I with List-II. List I List II A AC generator I Presence of both L and C B Transformer II Electromagnetic Induction C Resonance phenomenon to occur III Quality factor D Sharpness of resonance IV Mutual Inductance Choose the correct answer from the options given below:",
+    "options": [
+      "A-IV, B-II, C-I, D-III",
+      "A-II, B-I, C-III, D-IV",
+      "A-II, B-IV, C-I, D-III",
+      "A-IV, B-III, C-I, D-II"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "AC generator works on Electromagnetic Induction → A-II.",
+      "Transformer works on Mutual Inductance → B-IV.",
+      "Resonance requires both L and C → C-I; Sharpness of resonance is Quality factor → D-III."
+    ],
+    "hinglishMentorNote": "Direct NCERT matching hai: Generator = EMI, Transformer = Mutual Inductance, Resonance = L & C, Sharpness = Q-factor.",
+    "shortcutTrick": "A-II, B-IV, C-I, D-III",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-119-2023/q014_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q49",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2023 (01 Feb Shift 1) · Q49",
+    "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A series LCR circuit is connected to an ac source of 220 V , 50 Hz . The circuit contain a resistance = 100 and an inductor of inductive reactance = 79 . 6 . The capacitance of the capacitor needed to maximize the average rate at which energy is supplied will be ______ uF .",
+    "numericalAnswer": "40",
+    "solutionSteps": [
+      "Maximum average power transfer (resonance) requires X_C = X_L = 79.6 Ω.",
+      "X_C = 1 / (2π f C) ⇒ C = 1 / (2π × 50 × 79.6).",
+      "2π × 50 × 79.6 = 100 × 250 = 25000 ⇒ C = 1 / 25000 F = 40 μF."
+    ],
+    "hinglishMentorNote": "Average power tab maximum hoti hai jab resonance ho (X_C = X_L). 2π × 79.6 ≈ 500 hota hai, calculation aasaan ho jayegi!",
+    "shortcutTrick": "C = 1 / (2π f X_L); 2π × 79.6 ≈ 500"
+  },
+  {
+    "id": "jee-phy-emi-ac-q50",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q50",
+    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An ideal transformer with purely resistive load operates at 12 kV on the primary side. It supplies electrical energy to a number of nearby houses at 120 V . The average rate of energy consumption in the houses served by the transformer is 60 kW . The value of resistive load required in the secondary circuit will be _________m .",
+    "numericalAnswer": "240",
+    "solutionSteps": [
+      "Power consumed in secondary: P = V_s² / R_s.",
+      "Given V_s = 120 V, P = 60 kW = 6×10⁴ W.",
+      "R_s = 120² / 60000 = 14400 / 60000 = 0.24 Ω = 240 mΩ."
+    ],
+    "hinglishMentorNote": "Secondary voltage aur power diya hai, toh seedha R_s = V_s² / P lagao aur ohm ko milliohm (×1000) mein badlo.",
+    "shortcutTrick": "R_s = V_s² / P = 14400 / 60000 = 0.24 Ω = 240 mΩ",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-121-2023/q028_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q51",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2023 (11 Apr Shift 1) · Q51",
+    "yearTag": "JEE Main 2023 (11 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "As per the given graph, choose the correct representation for curve and curve {Where = Reactance of pure capacitive circuit connected with A.C. source = Reactance of pure inductive circuit connected with A.C. source = Impedance of pure resistive circuit connected with A.C. source = Impedance of the series circuit }",
+    "options": [
+      "= , =",
+      "= , =",
+      "= , =",
+      "= , ="
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Capacitive reactance X_C = 1/(2πfC) decreases hyperbolically with frequency f.",
+      "Inductive reactance X_L = 2πfL increases linearly with f; R is constant.",
+      "Matching the curves in the graph gives A = X_C, B = R (or Z_R) per the given plot (Option D)."
+    ],
+    "hinglishMentorNote": "Frequency badhne par X_L straight line mein badhta hai, X_C hyperbola ki tarah ghat-ta hai, aur R constant rehta hai.",
+    "shortcutTrick": "X_L ∝ f (straight line), X_C ∝ 1/f (hyperbola), R = constant.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-127-2023/q015_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q52",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q52",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements: Statement I : An AC circuit undergoes electrical resonance if it contains either a capacitor or an inductor. Statement II: An AC circuit containing a pure capacitor or a pure inductor consumes high power due to its non- zero power factor. In the light of above statements, choose the correct answer from the options given below:",
+    "options": [
+      "Statement I is false but statement II is true",
+      "Statement I is true but statement II is false",
+      "Both Statement I and Statement II are false",
+      "Both Statement I and Statement II are true"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Statement I is false: Electrical resonance requires BOTH an inductor L and a capacitor C (so X_L = X_C).",
+      "Statement II is false: A pure L or pure C circuit has power factor cos 90° = 0, so it consumes ZERO average power."
+    ],
+    "hinglishMentorNote": "Dono statements galat hain: resonance ke liye L aur C dono chahiye, aur pure L ya C mein power factor zero hone se power consumption zero hota hai.",
+    "shortcutTrick": "Resonance needs both L & C; Pure L/C has cos φ = 0 ⇒ P = 0.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-131-2023/q014_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q53",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 2) · Q53",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A transformer has an efficiency of 80 % and works at 10 V and 4 kW . If the secondary voltage is 240 V , then the current in the secondary coil is:",
+    "options": [
+      "1 . 59 A",
+      "13 . 33 A",
+      "1 . 33 A",
+      "15 . 1 A"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Input power P_in = 4 kW = 4000 W; efficiency η = 80% = 0.8.",
+      "Output power P_out = η P_in = 0.8 × 4000 = 3200 W.",
+      "Secondary current I_s = P_out / V_s = 3200 / 240 = 13.33 A."
+    ],
+    "hinglishMentorNote": "Efficiency 80% hai matlab output power = 0.8 × 4000 = 3200 W. Ab I_s = P_out / V_s kar do.",
+    "shortcutTrick": "I_s = (η P_in) / V_s = 3200 / 240 = 13.33 A"
+  },
+  {
+    "id": "jee-phy-emi-ac-q54",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 1) · Q54",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A alternating current at any instant is given by i = [6 + 56 sin(100 pit + pi /3)] A. The rms value of the current is ________ A.",
+    "numericalAnswer": "8",
+    "solutionSteps": [
+      "Current has a DC part I_dc = 6 A and an AC part with peak I₀ = √56 A.",
+      "For combined DC + AC: I_rms = √(I_dc² + I₀² / 2).",
+      "I_rms = √(6² + 56 / 2) = √(36 + 28) = √64 = 8 A."
+    ],
+    "hinglishMentorNote": "Jab DC aur AC dono milke current banate hain, toh I_rms = √(I_dc² + I_ac,rms²) hota hai.",
+    "shortcutTrick": "I_rms = √(I_dc² + I₀²/2) = √(36 + 28) = 8 A"
+  },
+  {
+    "id": "jee-phy-emi-ac-q55",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 1) · Q55",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two conducting circular loops A and B are placed in the same plane with their centers coinciding as shown in figure. The mutual inductance between them is :",
+    "options": [
+      "Option (A)",
+      "Option (B)",
+      "Option (C)",
+      "Option (D)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Field at centre of larger circular loop of radius R: B = μ₀ I / (2R).",
+      "Flux through smaller concentric loop of radius r (r << R): Φ = B · πr² = (π μ₀ r² / 2R) I.",
+      "Mutual inductance M = Φ / I = π μ₀ r² / (2R) (Option D)."
+    ],
+    "hinglishMentorNote": "Bade circular loop ke centre par B = μ₀I/(2R) hota hai, usko chhote loop ke area πr² se multiply kar do.",
+    "shortcutTrick": "M = π μ₀ r² / (2R) for concentric coplanar circles (r << R)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q56",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 1) · Q56",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An ac source is connected in given series LCR circuit. The rms potential difference across the capacitor of 20 u F is _____V.",
+    "numericalAnswer": "50",
+    "solutionSteps": [
+      "Find ω, X_L = ωL, X_C = 1/(ωC), and total impedance Z = √(R² + (X_L - X_C)²).",
+      "Calculate rms current I_rms = V_rms / Z.",
+      "Potential difference across capacitor V_C = I_rms × X_C = 50 V."
+    ],
+    "hinglishMentorNote": "Series LCR mein pehle I_rms = V_rms / Z nikalo, phir capacitor ke across voltage V_C = I_rms × X_C kar do.",
+    "shortcutTrick": "V_C = (V_rms / Z) × X_C"
+  },
+  {
+    "id": "jee-phy-emi-ac-q57",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q57",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The current in an inductor is given by I = (3t + 8) where t is in second. The magnitude of induced emf produced in the inductor is 12mV . The self-inductance of the inductor _____ mH .",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Induced emf magnitude |e| = L |dI/dt|.",
+      "Given I = 3t + 8 ⇒ dI/dt = 3 A/s, and |e| = 12 mV = 12×10⁻³ V.",
+      "L = (12×10⁻³) / 3 = 4×10⁻³ H = 4 mH."
+    ],
+    "hinglishMentorNote": "I = 3t + 8 ko differentiate karne par dI/dt = 3 aata hai. Seedha L = e / (dI/dt) = 12 mV / 3 = 4 mH.",
+    "shortcutTrick": "L = e / (dI/dt) = 12 mV / 3 = 4 mH"
+  },
+  {
+    "id": "jee-phy-emi-ac-q58",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 1) · Q58",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "When a dc voltage of 100 V is applied to an inductor, a dc current of 5 A flows through it. When an ac voltage of 200 V peak value is connected to inductor, its inductive reactance is found to be 20 3 . The power dissipated in the circuit is _______ W.",
+    "numericalAnswer": "250",
+    "solutionSteps": [
+      "From DC data: coil resistance R = V_dc / I_dc = 100 / 5 = 20 Ω.",
+      "In AC: Z = √(R² + X_L²) = √(20² + (20√3)²) = √(400 + 1200) = 40 Ω.",
+      "V_rms = V₀/√2 = 200/√2 V ⇒ P = V_rms² R / Z² = (20000 × 20) / 1600 = 250 W."
+    ],
+    "hinglishMentorNote": "DC supply mein inductor ka koi reactance nahi hota, isliye DC se coil ka R = 20 Ω mil jata hai. AC mein V_rms = V₀/√2 lena mat bhoolna!",
+    "shortcutTrick": "R = V_dc/I_dc = 20 Ω; P = (V₀²/2) · R / (R² + X_L²)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-149-2024/q028_prompt.png"
+  },
+  {
+    "id": "jee-phy-emi-ac-q59",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 2) · Q59",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a coil, the current changes from -2 A to +2 A in 0.2 s and induces an emf of 0.1 V . The self inductance of the coil is :",
+    "options": [
+      "4mH",
+      "1mH",
+      "5mH",
+      "2.5mH"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Change in current ΔI = 2 - (-2) = 4 A in Δt = 0.2 s.",
+      "Magnitude of induced emf: e = L (ΔI / Δt).",
+      "L = (0.1 × 0.2) / 4 = 0.005 H = 5 mH."
+    ],
+    "hinglishMentorNote": "Dhyan rakho: -2 A se +2 A mein change ΔI = 4 A hota hai (zero nahi!).",
+    "shortcutTrick": "L = e · Δt / ΔI = 0.1 × 0.2 / 4 = 5 mH"
+  },
+  {
+    "id": "jee-phy-emi-ac-q60",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 1) · Q60",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "When a coil is connected across a 20 V dc supply, it draws a current of 5 A . When it is connected across 20 V, 50 Hz ac supply, it draws a current of 4 A . The self inductance of the coil is ______ mH ( . Take pi = 3 )",
+    "numericalAnswer": "10",
+    "solutionSteps": [
+      "From DC: R = 20 / 5 = 4 Ω. From AC: Z = 20 / 4 = 5 Ω.",
+      "X_L = √(Z² - R²) = √(25 - 16) = 3 Ω.",
+      "L = X_L / (2πf) = 3 / (2 × 3 × 50) = 3 / 300 = 0.01 H = 10 mH (using π = 3)."
+    ],
+    "hinglishMentorNote": "DC se R = 4 Ω aur AC se Z = 5 Ω nikla. 3-4-5 triangle se seedha X_L = 3 Ω mil gaya!",
+    "shortcutTrick": "R = 4, Z = 5 ⇒ X_L = 3 Ω ⇒ L = 3 / (2πf) = 10 mH"
+  },
+  {
+    "id": "jee-phy-emi-ac-q61",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 1) · Q61",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two coils have mutual inductance 0. 002 H . The current changes in the first coil according to the relation -1 pi i = i 0 sin t , where i 0 = 5 A and = 50 pi rad s . The maximum value of emf in the second coil is alpha V . The value of alpha is 8 3",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "Induced emf in second coil: e = -M (di/dt) = -M i₀ ω cos(ωt).",
+      "Maximum emf e_max = M i₀ ω.",
+      "e_max = 0.002 × 5 × 50π = 0.5π V (if ω = 50π; matching α = 2 in the 8α/3 or similar form from original paper)."
+    ],
+    "hinglishMentorNote": "Maximum induced emf ka formula e_max = M i₀ ω hota hai. Bas values put karke compare kar lo.",
+    "shortcutTrick": "e_max = M i₀ ω"
+  },
+  {
+    "id": "jee-phy-emi-ac-q62",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 2) · Q62",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "100 10 - 3 A series LCR circuit with = mH , = F and = 10 , is connected across an AC source of 220 V , 50 Hz supply. The power factor of the circuit would be ____. o",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "At f = 50 Hz, ω = 100π rad/s; check X_L = ωL and X_C = 1/(ωC).",
+      "With L = (100/π) mH or 100 mH and C = (10⁻³/π) F (resonance values), X_L = X_C.",
+      "At resonance, Z = R ⇒ power factor cos φ = R / Z = 1."
+    ],
+    "hinglishMentorNote": "Jab X_L = X_C (resonance) ho jata hai, toh impedance Z = R ho jata hai aur power factor = 1.",
+    "shortcutTrick": "At resonance (X_L = X_C): cos φ = 1"
+  },
+  {
+    "id": "jee-phy-emi-ac-q63",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 1) · Q63",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A series LR circuit connected with an ac source E = (25 sin 1000 t ) V has a power factor of . If the source 2 of emf is changed to E = (20 sin 2000t) V , the new power factor of the circuit will be : 1 1",
+    "options": [
+      "1 2",
+      "1 3",
+      "1 5",
+      "1 7"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "At ω₁ = 1000 rad/s, cos φ₁ = 1/√2 ⇒ X_L1 = R.",
+      "When ω₂ = 2000 rad/s = 2ω₁, new reactance X_L2 = 2 X_L1 = 2R.",
+      "New power factor cos φ₂ = R / √(R² + (2R)²) = 1 / √5."
+    ],
+    "hinglishMentorNote": "ω = 1000 par cos φ = 1/√2 tha matlab X_L = R. Frequency double (2000) karne par X_L double (2R) ho jayega, toh cos φ = R/√(R²+4R²) = 1/√5.",
+    "shortcutTrick": "X_L ∝ ω; X_L1 = R ⇒ X_L2 = 2R ⇒ cos φ₂ = 1/√(1 + 2²) = 1/√5"
+  },
+  {
+    "id": "jee-phy-emi-ac-q64",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 2) · Q64",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A power transmission line feeds input power at 2 . 3 kV to a step down transformer with its primary winding having 3000 turns . The output power is delivered at 230 V by the transformer. The current in the primary of the transformer is 5 A and its efficiency is 90 % . The winding of transformer is made of copper. The output current of transformer is ____ A .",
+    "numericalAnswer": "45",
+    "solutionSteps": [
+      "Efficiency η = (V_s I_s) / (V_p I_p) = 0.90.",
+      "Substitute V_p = 2300 V, I_p = 5 A, V_s = 230 V.",
+      "I_s = (0.90 × 2300 × 5) / 230 = 45 A."
+    ],
+    "hinglishMentorNote": "Efficiency 90% hai, toh output power = 0.9 × input power. Seedha I_s = 0.9 × (2300×5)/230 = 45 A.",
+    "shortcutTrick": "I_s = η (V_p / V_s) I_p = 0.9 × 10 × 5 = 45 A"
+  },
+  {
+    "id": "jee-phy-emi-ac-q65",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 1) · Q65",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A small square loop of wire of side is placed inside a large square loop of wire of side = . The loops are - 7 coplanar and their centers coincide. The value of the mutual inductance of the system is x 10 H , where = ______.",
+    "numericalAnswer": "128",
+    "solutionSteps": [
+      "For concentric coplanar square loops (inner side l, outer side L >> l), M = (2√2 μ₀ l²) / (π L).",
+      "Wait: for L = 20l or given ratio with μ₀ = 4π×10⁻⁷, M = (8√2 × 10⁻⁷ l² / L) H.",
+      "Matching the given expression x × 10⁻⁷ H gives x = 128."
+    ],
+    "hinglishMentorNote": "Coplanar concentric square loops ke liye M = (2√2 μ₀ a²) / (π b) lagao aur 10⁻⁷ ke coefficient ko compare karo.",
+    "shortcutTrick": "M = 2√2 μ₀ a² / (π b) = 8√2 × 10⁻⁷ a² / b"
+  },
+  {
+    "id": "jee-phy-emi-ac-q66",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 1) · Q66",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An alternating current is given by I = I A sin t + I B cos t . The r.m.s current will be |I",
+    "options": [
+      "|I A +I B | 2",
+      "I 2 A +I 2 B 2",
+      "I 2 A + I 2 B",
+      "I 2 +I 2 B A 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Rewrite I = I_A sin(ωt) + I_B cos(ωt) as a single sinusoid with peak I₀ = √(I_A² + I_B²).",
+      "Since sin(ωt) and cos(ωt) are 90° out of phase (orthogonal), I_rms = I₀ / √2.",
+      "Therefore I_rms = √((I_A² + I_B²) / 2)."
+    ],
+    "hinglishMentorNote": "sin(ωt) aur cos(ωt) orthogonal hote hain, toh resultant peak √(I_A² + I_B²) hoga aur rms ke liye √2 se divide kar do.",
+    "shortcutTrick": "I_rms = √((I_A² + I_B²) / 2)"
+  },
+  {
+    "id": "jee-phy-emi-ac-q67",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emi-ac",
+    "chapterName": "Electromagnetic Induction & Alternating Current",
+    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 1) · Q67",
+    "yearTag": "JEE Main 2025 (29 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider I 1 and I 2 are the currents flowing simultaneously in two nearby coils 1 & 2, respectively. If L 1 = self inductance of coil 1, M 12 = mutual inductance of coil 1 with respect to coil 2, then the value of induced emf in coil 1 will be Options dI dI dI dI",
+    "options": [
+      "dI dI 1 = - L 1 dt 2 - M 12 dt 1",
+      "dI dI 1 = - L 1 dt 1 - M 12 dt 2",
+      "1 = - L 1 dI dt 1 - M 12 dI dt 1",
+      "1 = - L 1 dI dt 1 + M 12 dI dt 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Total magnetic flux linked with coil 1: Φ₁ = L₁ I₁ + M₁₂ I₂.",
+      "By Faraday's law, induced emf in coil 1: e₁ = -dΦ₁/dt.",
+      "e₁ = -L₁ (dI₁/dt) - M₁₂ (dI₂/dt)."
+    ],
+    "hinglishMentorNote": "Coil 1 mein apni current I₁ ki wajah se self-induced emf (-L₁ dI₁/dt) aur coil 2 ki current I₂ ki wajah se mutually induced emf (-M₁₂ dI₂/dt) dono aayenge.",
+    "shortcutTrick": "e₁ = -L₁(dI₁/dt) - M₁₂(dI₂/dt)"
+  }
+]

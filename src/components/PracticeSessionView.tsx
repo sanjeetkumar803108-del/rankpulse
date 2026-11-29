@@ -1,0 +1,916 @@
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { MathText } from './MathText';
+import {
+  ArrowLeft,
+  ArrowRight,
+  Bookmark,
+  CheckCircle2,
+  ChevronDown,
+  ChevronUp,
+  Clock,
+  Delete,
+  Eraser,
+  FileSpreadsheet,
+  Flag,
+  LayoutGrid,
+  Maximize2,
+  Sparkles,
+  X,
+  XCircle,
+  Zap,
+} from 'lucide-react';
+import { MistakeEntry, MistakeReason, Question } from '../types';
+import { checkNumericalAnswer, extractExpectedUnit } from '../utils/numericalAnswer';
+
+interface PracticeSessionViewProps {
+  title: string;
+  questions: Question[];
+  initialIndex?: number;
+  bookmarks: string[];
+  mistakes: Record<string, MistakeEntry>;
+  onToggleBookmark: (qId: string, question?: Question) => void;
+  onRecordAnswer: (q: Question, isCorrect: boolean, timeSpentSec?: number) => void;
+  onTagMistakeReason: (q: Question, reason: MistakeReason) => void;
+  onExit: () => void;
+}
+
+const REASONS: MistakeReason[] = [
+  'Silly Mistake',
+  'Forgot Formula',
+  'Weak Concept',
+  'Time Pressure',
+];
+
+export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
+  title,
+  questions,
+  initialIndex = 0,
+  bookmarks,
+  mistakes,
+  onToggleBookmark,
+  onRecordAnswer,
+  onTagMistakeReason,
+  onExit,
+}) => {
+  const [index, setIndex] = useState(() =>
+    Math.min(Math.max(0, initialIndex), Math.max(0, questions.length - 1))
+  );
+  const [selectedOption, setSelectedOption] = useState<number | null>(null);
+  const [numericInput, setNumericInput] = useState('');
+  const [responses, setResponses] = useState<Record<string, string | number>>({});
+  const [submittedMap, setSubmittedMap] = useState<Record<string, boolean>>({});
+  const [resultMap, setResultMap] = useState<Record<string, boolean>>({});
+  const [markedReview, setMarkedReview] = useState<Record<string, boolean>>({});
+  const [visited, setVisited] = useState<Record<string, boolean>>(() =>
+    questions[0] ? { [questions[0].id]: true } : {}
+  );
+  const [showMentor, setShowMentor] = useState(false);
+  const [finished, setFinished] = useState(false);
+  const [paletteOpen, setPaletteOpen] = useState(false);
+  const [omrOpen, setOmrOpen] = useState(false);
+  const [exitConfirmOpen, setExitConfirmOpen] = useState(false);
+  const [confirmSubmitOpen, setConfirmSubmitOpen] = useState(false);
+  const [zoomedImage, setZoomedImage] = useState<string | null>(null);
+  const [failedImgs, setFailedImgs] = useState<Record<string, boolean>>({});
+  const isExitingRef = useRef(false);
+
+  // Practice session timer (elapsed or countdown - standard 3 hours practice timer like Screenshot 1: 03:19:59)
+  const [secondsLeft, setSecondsLeft] = useState(() =>
+    Math.max(3600, questions.length * 120) // 2 mins per question
+  );
+
+  useEffect(() => {
+    const timerId = window.setInterval(() => {
+      setSecondsLeft((s) => (s > 0 ? s - 1 : 0));
+    }, 1000);
+    return () => window.clearInterval(timerId);
+  }, []);
+
+  const hrs = String(Math.floor(secondsLeft / 3600)).padStart(2, '0');
+  const mins = String(Math.floor((secondsLeft % 3600) / 60)).padStart(2, '0');
+  const secs = String(secondsLeft % 60).padStart(2, '0');
+
+  useEffect(() => {
+    window.history.pushState({ practiceGuard: true }, '');
+    const handlePopState = () => {
+      if (isExitingRef.current) return;
+      window.history.pushState({ practiceGuard: true }, '');
+      setExitConfirmOpen(true);
+    };
+    const handleHardwareBack = (e: Event) => {
+      e.preventDefault();
+      if (!isExitingRef.current) setExitConfirmOpen(true);
+    };
+    window.addEventListener('popstate', handlePopState);
+    document.addEventListener('backbutton', handleHardwareBack);
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+      document.removeEventListener('backbutton', handleHardwareBack);
+    };
+  }, []);
+
+  const handleConfirmedExit = () => {
+    isExitingRef.current = true;
+    setExitConfirmOpen(false);
+    onExit();
+  };
+
+  const currentQ = questions[index];
+  const questionStartRef = useRef<number>(Date.now());
+
+  useEffect(() => {
+    questionStartRef.current = Date.now();
+  }, [currentQ?.id]);
+
+  useEffect(() => {
+    if (currentQ) {
+      setVisited((v) => (v[currentQ.id] ? v : { ...v, [currentQ.id]: true }));
+      // Restore previous response if exists
+      const existing = responses[currentQ.id];
+      if (typeof existing === 'number') {
+        setSelectedOption(existing);
+      } else if (typeof existing === 'string') {
+        setNumericInput(existing);
+      } else {
+        setSelectedOption(null);
+        setNumericInput('');
+      }
+    }
+  }, [index, currentQ, responses]);
+
+  if (!currentQ) {
+    return (
+      <div className="p-8 rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] text-center">
+        <p className="text-sm font-semibold">Is selection mein koi question nahi mila.</p>
+        <button
+          type="button"
+          onClick={onExit}
+          className="mt-4 px-4 py-2 rounded-xl bg-accent text-white text-xs font-semibold"
+        >
+          Go Back
+        </button>
+      </div>
+    );
+  }
+
+  const isSubmitted = Boolean(submittedMap[currentQ.id]);
+  const isCorrect = Boolean(resultMap[currentQ.id]);
+  const isMarked = Boolean(markedReview[currentQ.id]);
+  const taggedReason = mistakes[currentQ.id]?.reason;
+
+  const isTypingMode =
+    currentQ.format === 'Numerical' ||
+    !currentQ.options ||
+    currentQ.options.length === 0;
+  const expectedUnit = isTypingMode ? extractExpectedUnit(currentQ.numericalAnswer) : null;
+
+  const canCheck = isTypingMode
+    ? numericInput.trim().length > 0
+    : selectedOption !== null;
+
+  const handleSelectOption = (idx: number) => {
+    setSelectedOption(idx);
+    setResponses((prev) => ({ ...prev, [currentQ.id]: idx }));
+  };
+
+  const handleCheckOrSaveNext = () => {
+    // Check answer if not submitted yet
+    if (canCheck && !isSubmitted) {
+      let right = false;
+      if (isTypingMode) {
+        right = checkNumericalAnswer(numericInput, currentQ.numericalAnswer);
+      } else {
+        right = selectedOption === currentQ.correctIndex;
+      }
+      const elapsedSec = Math.max(
+        1,
+        Math.min(600, Math.round((Date.now() - questionStartRef.current) / 1000))
+      );
+      setSubmittedMap((m) => ({ ...m, [currentQ.id]: true }));
+      setResultMap((m) => ({ ...m, [currentQ.id]: right }));
+      onRecordAnswer(currentQ, right, elapsedSec);
+      setShowMentor(true);
+    } else {
+      // If already submitted or just moving to next question
+      goNext();
+    }
+  };
+
+  const goNext = () => {
+    if (index < questions.length - 1) {
+      setIndex((i) => i + 1);
+      setShowMentor(false);
+    } else {
+      setFinished(true);
+    }
+  };
+
+  const goPrev = () => {
+    if (index > 0) {
+      setIndex((i) => i - 1);
+      setShowMentor(false);
+    }
+  };
+
+  const handleClear = () => {
+    setSelectedOption(null);
+    setNumericInput('');
+    setResponses((prev) => {
+      const copy = { ...prev };
+      delete copy[currentQ.id];
+      return copy;
+    });
+  };
+
+  const isBookmarked = bookmarks.includes(currentQ?.id ?? '');
+
+  const handleToggleMark = () => {
+    setMarkedReview((prev) => ({ ...prev, [currentQ.id]: !prev[currentQ.id] }));
+  };
+
+  const handleToggleBookmark = () => {
+    onToggleBookmark(currentQ.id, currentQ);
+  };
+
+  const answeredCount = Object.keys(responses).length;
+  const reviewCount = Object.values(markedReview).filter(Boolean).length;
+
+  if (finished) {
+    const totalAttempted = Object.keys(submittedMap).length;
+    const correctNum = Object.values(resultMap).filter(Boolean).length;
+    const wrongNum = totalAttempted - correctNum;
+    const netScore = correctNum * 4 - wrongNum;
+
+    return (
+      <div className="h-full w-full bg-[#FAFAFB] dark:bg-[#0B0D10] text-[#0F172A] dark:text-[#F8FAFC] flex flex-col p-5 overflow-y-auto">
+        <div className="max-w-md mx-auto my-auto w-full p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] space-y-6 shadow-xl">
+          <div className="text-center">
+            <div className="w-14 h-14 rounded-2xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center mx-auto mb-3">
+              <CheckCircle2 className="w-8 h-8" />
+            </div>
+            <h2 className="font-display text-xl font-bold">Practice Complete!</h2>
+            <p className="text-xs text-[#64748B] mt-1 truncate">{title}</p>
+          </div>
+
+          <div className="grid grid-cols-3 gap-3 text-center">
+            <div className="p-3.5 rounded-2xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834]">
+              <div className="text-[11px] text-[#64748B]">Correct (+4)</div>
+              <div className="font-mono text-lg font-bold text-emerald-500 tabular-nums">
+                {correctNum}
+              </div>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834]">
+              <div className="text-[11px] text-[#64748B]">Wrong (-1)</div>
+              <div className="font-mono text-lg font-bold text-rose-500 tabular-nums">{wrongNum}</div>
+            </div>
+            <div className="p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30">
+              <div className="text-[11px] text-emerald-600 dark:text-emerald-400 font-semibold">Net Score</div>
+              <div className="font-mono text-lg font-bold text-emerald-600 dark:text-emerald-400 tabular-nums">
+                {netScore}/{questions.length * 4}
+              </div>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={onExit}
+            className="w-full py-3.5 rounded-xl bg-accent hover:bg-accent-hover text-white text-sm font-bold transition-all shadow-md active:scale-[0.98]"
+          >
+            Back to Dashboard
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="h-full w-full bg-[#FAFAFB] dark:bg-[#0B0D10] text-[#0F172A] dark:text-[#F8FAFC] flex flex-col relative overflow-hidden">
+      {/* 1. Header (Screenshot 1 Authentic Top Bar) */}
+      <header className="shrink-0 h-14 px-3 sm:px-4 bg-white dark:bg-[#14181F] border-b border-[#E5E7EB] dark:border-[#222834] flex items-center justify-between gap-2 z-20">
+        {/* Timer Box */}
+        <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834] font-mono text-xs font-bold tabular-nums shrink-0">
+          <Clock className="w-3.5 h-3.5 text-accent" />
+          <span>
+            {hrs}:{mins}:{secs}
+          </span>
+        </div>
+
+        {/* Right Action Buttons: OMR, Palette (1/138), Submit */}
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => setOmrOpen(true)}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-accent/40 bg-accent/10 text-accent text-xs font-bold whitespace-nowrap active:scale-95 transition-all"
+          >
+            <FileSpreadsheet className="w-3.5 h-3.5 shrink-0" />
+            <span>OMR</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setPaletteOpen(true)}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-[#E5E7EB] dark:border-[#222834] bg-white dark:bg-[#14181F] text-xs font-bold whitespace-nowrap active:scale-95 transition-all"
+          >
+            <LayoutGrid className="w-3.5 h-3.5 shrink-0 text-[#64748B]" />
+            <span className="font-mono tabular-nums">
+              {index + 1}/{questions.length}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setConfirmSubmitOpen(true)}
+            className="px-3.5 py-1.5 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs font-bold whitespace-nowrap shadow-sm active:scale-95 transition-all"
+          >
+            Submit
+          </button>
+        </div>
+      </header>
+
+      {/* 2. Scrollable Question Content Area */}
+      <main className="flex-1 w-full overflow-y-auto overscroll-contain px-3 sm:px-4 py-4 pb-28">
+        <div className="p-4 sm:p-6 rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] space-y-5 shadow-sm">
+          {/* Metadata Row */}
+          <div className="flex items-center justify-between text-xs text-[#64748B]">
+            <div className="flex items-center gap-2 flex-wrap">
+              <span className="font-mono font-bold text-[#0F172A] dark:text-white text-sm">
+                Question {index + 1}
+              </span>
+              <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-[#1E293B] text-[#0F172A] dark:text-slate-200 font-semibold text-[11px]">
+                {currentQ.subject === 'Chemistry'
+                  ? 'Chem'
+                  : currentQ.subject === 'Physics'
+                    ? 'Phy'
+                    : currentQ.subject === 'Biology'
+                      ? 'Bio'
+                      : 'Math'}
+              </span>
+              <span>· {currentQ.format}</span>
+              {currentQ.yearTag && (
+                <span className="px-2 py-0.5 rounded-md bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 font-mono text-[10px] font-bold">
+                  {currentQ.yearTag}
+                </span>
+              )}
+            </div>
+
+            {/* Action Buttons: Bookmark & Review Flag */}
+            <div className="flex items-center gap-1.5 shrink-0">
+              <button
+                type="button"
+                onClick={handleToggleBookmark}
+                aria-label={isBookmarked ? 'Remove Bookmark' : 'Bookmark Question'}
+                title={isBookmarked ? 'Bookmarked (Saved in Favourites)' : 'Bookmark Question'}
+                className={`w-9 h-9 rounded-xl border flex items-center justify-center transition-all shrink-0 active:scale-95 ${
+                  isBookmarked
+                    ? 'bg-amber-500/15 border-amber-500/40 text-amber-500 shadow-sm shadow-amber-500/20'
+                    : 'border-[#E5E7EB] dark:border-[#222834] text-[#64748B] hover:text-amber-500 hover:border-amber-500/30'
+                }`}
+              >
+                <Bookmark className={`w-4 h-4 ${isBookmarked ? 'fill-current' : ''}`} />
+              </button>
+
+              <button
+                type="button"
+                onClick={handleToggleMark}
+                aria-label={isMarked ? 'Unmark for review' : 'Mark for review'}
+                title={isMarked ? 'Marked for Review' : 'Mark for Review'}
+                className={`w-9 h-9 rounded-xl border flex items-center justify-center transition-all shrink-0 active:scale-95 ${
+                  isMarked
+                    ? 'bg-violet-500/15 border-violet-500/40 text-violet-600 dark:text-violet-400'
+                    : 'border-[#E5E7EB] dark:border-[#222834] text-[#64748B] hover:text-violet-500 hover:border-violet-500/30'
+                }`}
+              >
+                <Flag className={`w-4 h-4 ${isMarked ? 'fill-current' : ''}`} />
+              </button>
+            </div>
+          </div>
+
+          {/* Question Text / Prompt */}
+          {currentQ.promptImage && !failedImgs[currentQ.promptImage] ? (
+            <div className="relative rounded-xl overflow-hidden bg-white p-3 border border-[#E5E7EB] dark:border-[#222834] shadow-sm group">
+              <img
+                src={encodeURI(currentQ.promptImage)}
+                alt={`Question ${index + 1}`}
+                onClick={() => setZoomedImage(encodeURI(currentQ.promptImage!))}
+                onError={() => setFailedImgs((prev) => ({ ...prev, [currentQ.promptImage!]: true }))}
+                className="w-full h-auto max-h-[360px] object-contain mx-auto select-none cursor-zoom-in"
+                draggable={false}
+              />
+              <button
+                type="button"
+                onClick={() => setZoomedImage(encodeURI(currentQ.promptImage!))}
+                aria-label="Open image in full screen"
+                title="Full Screen Zoom"
+                className="absolute bottom-2 right-2 w-8 h-8 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white backdrop-blur-sm flex items-center justify-center shadow-md active:scale-95 transition-all"
+              >
+                <Maximize2 className="w-4 h-4" />
+              </button>
+            </div>
+          ) : (
+            <div className="text-[16px] sm:text-[17px] leading-[1.65] font-medium whitespace-pre-line text-[#0F172A] dark:text-white">
+              <MathText text={currentQ.prompt} />
+            </div>
+          )}
+
+          {/* Options / Numerical Input Area */}
+          {isTypingMode ? (
+            <div className="space-y-2.5 pt-2">
+              <label
+                htmlFor="practice-answer-typing-box"
+                className="block text-xs font-semibold text-[#64748B]"
+              >
+                Apna Answer Type Karein:
+              </label>
+              <div className="relative">
+                <input
+                  id="practice-answer-typing-box"
+                  type="text"
+                  value={numericInput}
+                  disabled={isSubmitted}
+                  onChange={(e) => {
+                    const val = e.target.value;
+                    setNumericInput(val);
+                    setResponses((prev) => ({ ...prev, [currentQ.id]: val }));
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') {
+                      handleCheckOrSaveNext();
+                    }
+                  }}
+                  placeholder="Type your answer here..."
+                  className={`w-full px-4 py-3.5 ${
+                    expectedUnit ? 'pr-28' : 'pr-16'
+                  } rounded-xl bg-[#FAFAFB] dark:bg-[#0B0D10] border-2 border-[#E5E7EB] dark:border-[#222834] focus:border-accent focus:outline-none font-mono text-base font-bold tracking-wide text-[#0F172A] dark:text-white placeholder:font-sans placeholder:font-normal placeholder:text-sm placeholder:text-[#64748B] disabled:opacity-75 transition-colors`}
+                  autoComplete="off"
+                />
+                <div className="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center gap-1.5">
+                  {!isSubmitted && numericInput && (
+                    <button
+                      type="button"
+                      onClick={handleClear}
+                      className="px-2 py-1 rounded-md border border-[#E5E7EB] dark:border-[#222834] text-[11px] font-semibold text-[#64748B] hover:text-rose-500"
+                    >
+                      Clear
+                    </button>
+                  )}
+                  {expectedUnit && (
+                    <span className="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/10 border border-slate-200 dark:border-white/15 font-mono text-xs font-bold text-slate-600 dark:text-slate-300 select-none">
+                      {expectedUnit}
+                    </span>
+                  )}
+                </div>
+              </div>
+            </div>
+          ) : (
+            <div className="space-y-3">
+              {(['A', 'B', 'C', 'D'] as const).map((letter, idx) => {
+                const optText = currentQ.options?.[idx] || '';
+                const optImg = currentQ.optionImages?.[idx];
+                const isSelected = selectedOption === idx;
+                const isCorrectOption = currentQ.correctIndex === idx;
+
+                let cardCls =
+                  'border-[#E5E7EB] dark:border-[#222834] bg-white dark:bg-[#14181F] hover:border-accent/60';
+                if (isSubmitted) {
+                  if (isCorrectOption) {
+                    cardCls = 'border-emerald-500 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300';
+                  } else if (isSelected && !isCorrectOption) {
+                    cardCls = 'border-rose-500 bg-rose-500/10 text-rose-700 dark:text-rose-300';
+                  } else {
+                    cardCls = 'border-[#E5E7EB] dark:border-[#222834] opacity-60';
+                  }
+                } else if (isSelected) {
+                  cardCls = 'border-accent bg-accent/5 ring-1 ring-accent';
+                }
+
+                return (
+                  <button
+                    key={letter}
+                    type="button"
+                    disabled={isSubmitted}
+                    onClick={() => handleSelectOption(idx)}
+                    className={`w-full text-left p-3.5 sm:p-4 rounded-2xl border flex items-center gap-3.5 transition-all shadow-sm active:scale-[0.99] ${cardCls}`}
+                  >
+                    {/* Rounded Square Letter Box (Screenshot 1 Style) */}
+                    <span
+                      className={`w-8 h-8 rounded-xl font-mono text-xs font-bold flex items-center justify-center shrink-0 border transition-colors ${
+                        isSelected
+                          ? 'bg-accent text-white border-transparent'
+                          : 'bg-[#FAFAFB] dark:bg-[#0B0D10] border-[#E5E7EB] dark:border-[#222834] text-[#0F172A] dark:text-slate-200'
+                      }`}
+                    >
+                      {letter}
+                    </span>
+
+                    {optImg && !failedImgs[optImg] ? (
+                      <div className="flex-1 bg-white rounded-lg px-2.5 py-1.5 border border-slate-200/80 flex items-center">
+                        <img
+                          src={encodeURI(optImg)}
+                          alt={`Option ${letter}`}
+                          onError={() => setFailedImgs((prev) => ({ ...prev, [optImg]: true }))}
+                          className="max-h-20 w-auto object-contain select-none"
+                          draggable={false}
+                        />
+                      </div>
+                    ) : (
+                      <span className="text-[15px] sm:text-[16px] leading-relaxed font-medium">
+                        <MathText text={optText} />
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          )}
+
+          {/* Post-Submit Review & Explanations Strip */}
+          {isSubmitted && (
+            <div className="w-full space-y-4 pt-2">
+              {/* Verdict Strip */}
+              <div
+                className={`p-3.5 rounded-xl border flex items-center justify-between ${
+                  isCorrect
+                    ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
+                    : 'bg-rose-500/10 border-rose-500/30 text-rose-700 dark:text-rose-300'
+                }`}
+              >
+                <div className="flex items-center gap-2 text-sm font-semibold">
+                  {isCorrect ? (
+                    <>
+                      <CheckCircle2 className="w-4 h-4 text-emerald-500" />
+                      <span>Sahi Jawaab! (+4 Marks)</span>
+                    </>
+                  ) : (
+                    <>
+                      <XCircle className="w-4 h-4 text-rose-500" />
+                      <span>
+                        Galat (-1 Mark) · Correct:{' '}
+                        {isTypingMode
+                          ? currentQ.numericalAnswer
+                          : ['A', 'B', 'C', 'D'][currentQ.correctIndex ?? 0]}
+                      </span>
+                    </>
+                  )}
+                </div>
+              </div>
+
+              {/* Mistake Tagger if Wrong */}
+              {!isCorrect && (
+                <div className="p-4 rounded-xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834]">
+                  <div className="text-xs font-semibold mb-2">
+                    Galti kyun hui? (AI Plan isko track karega):
+                  </div>
+                  <div className="flex flex-wrap gap-2">
+                    {REASONS.map((r) => (
+                      <button
+                        key={r}
+                        type="button"
+                        onClick={() => onTagMistakeReason(currentQ, r)}
+                        className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+                          taggedReason === r
+                            ? 'bg-rose-500 text-white border-transparent'
+                            : 'bg-white dark:bg-[#14181F] border-[#E5E7EB] dark:border-[#222834] text-[#64748B]'
+                        }`}
+                      >
+                        {r}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Step-by-step Solution */}
+              <div className="p-4 rounded-xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834] space-y-2">
+                <div className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">
+                  Step-by-Step Solution
+                </div>
+                <ol className="list-decimal list-inside space-y-1.5 text-sm leading-relaxed">
+                  {currentQ.solutionSteps.map((step, i) => (
+                    <li key={i}>
+                      <MathText text={step} />
+                    </li>
+                  ))}
+                </ol>
+              </div>
+
+              {/* Expandable AI Hinglish Mentor */}
+              <div className="rounded-xl border border-accent overflow-hidden">
+                <button
+                  type="button"
+                  onClick={() => setShowMentor((s) => !s)}
+                  className="w-full px-4 py-3 bg-accent-soft text-accent flex items-center justify-between text-xs font-semibold"
+                >
+                  <span className="inline-flex items-center gap-2">
+                    <Sparkles className="w-4 h-4" /> AI Mentor — Desi Hinglish Explanation &amp; Trick
+                  </span>
+                  {showMentor ? (
+                    <ChevronUp className="w-4 h-4" />
+                  ) : (
+                    <ChevronDown className="w-4 h-4" />
+                  )}
+                </button>
+                {showMentor && (
+                  <div className="p-4 bg-white dark:bg-[#14181F] space-y-3 text-sm leading-relaxed">
+                    <p>
+                      <MathText text={currentQ.hinglishMentorNote} />
+                    </p>
+                    <div className="p-3 rounded-lg bg-amber-500/10 border border-amber-500/25 flex items-start gap-2 text-xs">
+                      <Zap className="w-4 h-4 text-amber-500 shrink-0 mt-0.5" />
+                      <span>
+                        <strong className="font-semibold">Exam Shortcut:</strong>{' '}
+                        <MathText text={currentQ.shortcutTrick} />
+                      </span>
+                    </div>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+        </div>
+      </main>
+
+      {/* 3. Bottom Sticky Bar (Screenshot 1 Authentic Bottom Navigation) */}
+      <footer className="absolute bottom-0 inset-x-0 z-20 h-16 px-3 sm:px-4 bg-white dark:bg-[#14181F] border-t border-[#E5E7EB] dark:border-[#222834] flex items-center justify-between gap-2.5 shadow-lg">
+        {/* Eraser / Clear Button */}
+        <button
+          type="button"
+          onClick={handleClear}
+          aria-label="Clear Response"
+          title="Clear Response"
+          className="w-10 h-10 rounded-xl border border-[#E5E7EB] dark:border-[#222834] text-[#64748B] hover:text-[#0F172A] dark:hover:text-white flex items-center justify-center shrink-0 active:scale-95 transition-all"
+        >
+          <Eraser className="w-4 h-4" />
+        </button>
+
+        {/* Prev & Save & Next Buttons */}
+        <div className="flex items-center gap-2 flex-1 justify-end">
+          <button
+            type="button"
+            disabled={index === 0}
+            onClick={goPrev}
+            className="h-10 px-4 rounded-xl border border-[#E5E7EB] dark:border-[#222834] text-xs font-semibold whitespace-nowrap shrink-0 disabled:opacity-40 hover:bg-slate-50 dark:hover:bg-[#1A2029] active:scale-95 transition-all"
+          >
+            Prev
+          </button>
+
+          <button
+            type="button"
+            onClick={handleCheckOrSaveNext}
+            className="h-10 px-5 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs sm:text-sm font-bold whitespace-nowrap inline-flex items-center justify-center flex-1 sm:flex-initial transition-all shadow-md active:scale-95"
+          >
+            {index < questions.length - 1 ? 'Save & Next →' : 'Review & Submit →'}
+          </button>
+        </div>
+      </footer>
+
+      {/* Question Palette Drawer */}
+      {paletteOpen && (
+        <div
+          className="fixed inset-0 z-40 bg-black/50 flex justify-end"
+          onClick={() => setPaletteOpen(false)}
+        >
+          <div
+            className="w-80 max-w-full bg-white dark:bg-[#14181F] h-full p-5 flex flex-col border-l border-[#E5E7EB] dark:border-[#222834] overflow-hidden"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="shrink-0">
+              <div className="flex items-center justify-between mb-4">
+                <h3 className="font-display font-bold text-base">Question Palette</h3>
+                <button type="button" onClick={() => setPaletteOpen(false)}>
+                  <X className="w-5 h-5 text-[#64748B]" />
+                </button>
+              </div>
+
+              {/* Legend */}
+              <div className="grid grid-cols-2 gap-2 text-[11px] mb-4">
+                <div className="flex items-center gap-1.5">
+                  <span className="w-3 h-3 rounded bg-emerald-500" /> Answered ({answeredCount})
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <span className="w-3 h-3 rounded bg-violet-500" /> Review ({reviewCount})
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <span className="w-3 h-3 rounded bg-rose-500" /> Not Answered
+                </div>
+                <div className="flex items-center gap-1.5">
+                  <span className="w-3 h-3 rounded bg-[#E5E7EB] dark:bg-[#222834]" /> Not Visited
+                </div>
+              </div>
+            </div>
+
+            <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain pr-1 py-1">
+              <div className="grid grid-cols-4 gap-2.5">
+                {questions.map((q, idx) => {
+                  const hasAns = responses[q.id] !== undefined && responses[q.id] !== '';
+                  const isRev = markedReview[q.id];
+                  const isVis = visited[q.id];
+
+                  let cls = 'bg-[#FAFAFB] dark:bg-[#0B0D10] text-[#64748B] border-[#E5E7EB] dark:border-[#222834]';
+                  if (isRev) cls = 'bg-violet-500 text-white border-transparent';
+                  else if (hasAns) cls = 'bg-emerald-500 text-white border-transparent';
+                  else if (isVis) cls = 'bg-rose-500 text-white border-transparent';
+
+                  return (
+                    <button
+                      key={q.id}
+                      type="button"
+                      onClick={() => {
+                        setIndex(idx);
+                        setPaletteOpen(false);
+                      }}
+                      className={`h-10 rounded-xl border font-mono text-xs font-bold ${cls} ${
+                        index === idx ? 'ring-2 ring-offset-2 ring-accent' : ''
+                      }`}
+                    >
+                      {idx + 1}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <button
+              type="button"
+              onClick={() => {
+                setPaletteOpen(false);
+                setConfirmSubmitOpen(true);
+              }}
+              className="shrink-0 mt-4 w-full py-3 rounded-xl bg-accent hover:bg-accent-hover text-white text-sm font-semibold transition-colors"
+            >
+              Submit Practice
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Interactive Digital OMR Sheet Drawer */}
+      {omrOpen && (
+        <div className="fixed inset-0 z-40 bg-black/50 flex justify-end">
+          <div className="w-80 max-w-full bg-white dark:bg-[#14181F] h-full p-5 flex flex-col border-l border-[#E5E7EB] dark:border-[#222834]">
+            <div className="flex items-center justify-between mb-2">
+              <div>
+                <h3 className="font-display font-bold text-base">Digital OMR Sheet</h3>
+                <p className="text-[11px] text-[#64748B]">Real bubble filling simulator</p>
+              </div>
+              <button type="button" onClick={() => setOmrOpen(false)}>
+                <X className="w-5 h-5 text-[#64748B]" />
+              </button>
+            </div>
+
+            <div className="flex-1 overflow-y-auto divide-y divide-[#E5E7EB] dark:divide-[#222834] mt-3">
+              {questions.map((q, idx) => {
+                const chosen = responses[q.id];
+                return (
+                  <div key={q.id} className="py-2.5 flex items-center justify-between">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setIndex(idx);
+                        setOmrOpen(false);
+                      }}
+                      className="font-mono text-xs font-bold w-8 text-left hover:text-accent"
+                    >
+                      Q.{idx + 1}
+                    </button>
+                    <div className="flex items-center gap-2.5">
+                      {['A', 'B', 'C', 'D'].map((lbl, optIdx) => {
+                        const filled = chosen === optIdx;
+                        return (
+                          <button
+                            key={lbl}
+                            type="button"
+                            onClick={() => {
+                              handleSelectOption(optIdx);
+                              setResponses((prev) => ({ ...prev, [q.id]: optIdx }));
+                            }}
+                            className={`w-8 h-8 rounded-full font-mono text-xs font-bold border-2 transition-all ${
+                              filled
+                                ? 'bg-[#0F172A] dark:bg-emerald-500 text-white border-[#0F172A] dark:border-emerald-500'
+                                : 'border-[#CBD5E1] dark:border-[#334155] text-[#64748B] hover:border-accent-solid'
+                            }`}
+                          >
+                            {lbl}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Final Submit Confirmation Modal */}
+      {confirmSubmitOpen && (
+        <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+          <div className="w-full max-w-sm p-6 rounded-3xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] space-y-5 shadow-2xl">
+            <div>
+              <h3 className="font-display font-bold text-lg">Final Submit Karein?</h3>
+              <p className="text-xs text-[#64748B] mt-1 leading-relaxed">
+                Aapka practice session complete ho jayega aur accurate result display hoga.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-3 gap-2 text-center text-xs">
+              <div className="p-2.5 rounded-xl bg-[#FAFAFB] dark:bg-[#0B0D10]">
+                <div className="text-[#64748B]">Total Qs</div>
+                <div className="font-mono font-bold text-sm">{questions.length}</div>
+              </div>
+              <div className="p-2.5 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
+                <div>Answered</div>
+                <div className="font-mono font-bold text-sm">{answeredCount}</div>
+              </div>
+              <div className="p-2.5 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400">
+                <div>Remaining</div>
+                <div className="font-mono font-bold text-sm">
+                  {questions.length - answeredCount}
+                </div>
+              </div>
+            </div>
+
+            <div className="flex gap-3">
+              <button
+                type="button"
+                onClick={() => setConfirmSubmitOpen(false)}
+                className="flex-1 py-2.5 rounded-xl border border-[#E5E7EB] dark:border-[#222834] text-xs font-semibold hover:bg-slate-50 dark:hover:bg-[#1A2029]"
+              >
+                Wapas Jao
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setConfirmSubmitOpen(false);
+                  setFinished(true);
+                }}
+                className="flex-1 py-2.5 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs font-bold transition-all shadow-md"
+              >
+                Confirm Submit
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Exit Confirmation Modal */}
+      {exitConfirmOpen && (
+        <div className="fixed inset-0 z-[90] bg-black/65 backdrop-blur-sm flex items-center justify-center p-4">
+          <div className="w-full max-w-sm rounded-3xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] p-6 space-y-4 shadow-2xl">
+            <div className="space-y-1.5">
+              <h3 className="font-display font-bold text-base text-[#0F172A] dark:text-white">
+                Are you really want to exit?
+              </h3>
+              <p className="text-xs text-[#64748B] dark:text-[#94A3B8] leading-relaxed">
+                Your current practice session will end.
+              </p>
+            </div>
+            <div className="flex gap-3 pt-1">
+              <button
+                type="button"
+                onClick={() => setExitConfirmOpen(false)}
+                className="flex-1 py-2.5 rounded-xl border border-[#E5E7EB] dark:border-[#222834] text-xs font-semibold text-[#0F172A] dark:text-white hover:bg-slate-50 dark:hover:bg-[#1A2029] transition-colors"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                onClick={handleConfirmedExit}
+                className="flex-1 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold transition-colors shadow-sm"
+              >
+                Exit
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Fullscreen Image Zoom Lightbox */}
+      {zoomedImage && (
+        <div
+          onClick={() => setZoomedImage(null)}
+          className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6"
+        >
+          <button
+            type="button"
+            onClick={() => setZoomedImage(null)}
+            aria-label="Close zoom"
+            className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition-colors"
+          >
+            <X className="w-5 h-5" />
+          </button>
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-4xl max-h-[90vh] overflow-auto rounded-2xl bg-white p-3 sm:p-5 shadow-2xl"
+          >
+            <img
+              src={zoomedImage}
+              alt="Question Full View"
+              className="w-full h-auto object-contain mx-auto"
+            />
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};

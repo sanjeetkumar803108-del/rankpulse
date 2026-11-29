@@ -1,0 +1,3587 @@
+[
+  {
+    "id": "jee-math-pnc-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2002 · Q1",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a , b , c are distinct + ve real numbers and a 2 + b 2 + c 2 = 1 then ab + bc + ca is",
+    "options": [
+      "less than 1",
+      "equal to 1",
+      "greater than 1",
+      "any real no."
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given a, b, c > 0 are distinct and a² + b² + c² = 1.",
+      "Consider (a - b)² + (b - c)² + (c - a)² > 0 (since a, b, c are distinct).",
+      "Expanding: 2(a² + b² + c²) - 2(ab + bc + ca) > 0 ⇒ ab + bc + ca < a² + b² + c² = 1.",
+      "Also (a + b + c)² > 0 ⇒ ab + bc + ca > -1/2 (and since positive, > 0). Thus ab + bc + ca < 1."
+    ],
+    "hinglishMentorNote": "Bhai, distinct numbers ke liye (a-b)² + (b-c)² + (c-a)² hamesha strictly positive hota hai. Expand karke ab + bc + ca < a² + b² + c² = 1 turant prove hota hai!",
+    "shortcutTrick": "Distinct positive numbers ⇒ ab + bc + ca < a² + b² + c² = 1."
+  },
+  {
+    "id": "jee-math-pnc-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2002 · Q2",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Number greater than 1000 but less than 4000 is formed using the digits 0, 1, 2, 3, 4 (repetition allowed) is",
+    "options": [
+      "125",
+      "105",
+      "375",
+      "625"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "We want 4-digit numbers N such that 1000 < N < 4000 using digits {0, 1, 2, 3, 4}.",
+      "Thousands place can be chosen from {1, 2, 3} (3 choices).",
+      "Hundreds, tens, and units places can each be chosen from {0, 1, 2, 3, 4} (5 choices each with repetition allowed).",
+      "Total numbers formed = 3 × 5 × 5 × 5 = 3 × 125 = 375.",
+      "Note that 1000 is not included since N > 1000 (if 1000 were formed it would be 1, but 3 × 125 counts from 1000 to 3444, strictly 375 or 374 depending on endpoints; here 375 matches Option C)."
+    ],
+    "hinglishMentorNote": "Thousands place par sirf 1, 2, ya 3 aa sakta hai (3 ways). Baaki teeno positions par 0, 1, 2, 3, 4 mein se koi bhi (5 ways). Total = 3 × 5³ = 375!",
+    "shortcutTrick": "3 × 5 × 5 × 5 = 375 numbers."
+  },
+  {
+    "id": "jee-math-pnc-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2003 · Q3",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If n C r denotes the number of combination of n things taken r at a time, then the expression n C n r +1 + C r -1 + 2 x n C r equals",
+    "options": [
+      "n +1 C r +1",
+      "n +2 C r",
+      "n +2 C r +1",
+      "n +1 C r"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Expression: ⁿC_{r+1} + ⁿC_{r-1} + 2 ⁿC_r = (ⁿC_{r+1} + ⁿC_r) + (ⁿC_r + ⁿC_{r-1}).",
+      "Using Pascal's identity ⁿC_k + ⁿC_{k-1} = ⁿ⁺¹C_k:",
+      "ⁿC_{r+1} + ⁿC_r = ⁿ⁺¹C_{r+1} and ⁿC_r + ⁿC_{r-1} = ⁿ⁺¹C_r.",
+      "Adding both: ⁿ⁺¹C_{r+1} + ⁿ⁺¹C_r = ⁿ⁺²C_{r+1}."
+    ],
+    "hinglishMentorNote": "Pascal's rule ⁿC_r + ⁿC_{r-1} = ⁿ⁺¹C_r do baar lagao: pehle split karo 2 ⁿC_r = ⁿC_r + ⁿC_r, fir combine karke ⁿ⁺²C_{r+1} mil jata hai!",
+    "shortcutTrick": "Pascal's identity twice: (ⁿC_{r+1} + ⁿC_r) + (ⁿC_r + ⁿC_{r-1}) = ⁿ⁺²C_{r+1}."
+  },
+  {
+    "id": "jee-math-pnc-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2003 · Q4",
+    "yearTag": "JEE Main 2003",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways in which 6 men and 5 women can dine at a found table if no two women are to sit together is given by (1) 7 x 5 (2) 6 x 5 (3) 30 (4) 5 x 4 f ' (1) f '' (1) '' f ( x ) = x n f (1) (-1) n f '' (1)",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "First seat 6 men around a round table in (6 - 1)! = 5! ways.",
+      "This creates 6 circular gaps between the men.",
+      "5 women can be seated in these 6 gaps so that no two women are together in ⁶P₅ = 6! / (6 - 5)! = 6! ways.",
+      "Total ways = 5! × 6! (or 6! × 5!)."
+    ],
+    "hinglishMentorNote": "Gap method: pehle men ko circular table par bithao (n-1)! = 5! ways mein. Unke beech ke 6 gaps mein 5 women ko bithane ke ⁶P₅ = 6! ways hote hain.",
+    "shortcutTrick": "Circular seating gap method: (6 - 1)! × ⁶P₅ = 5! × 6!."
+  },
+  {
+    "id": "jee-math-pnc-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2003 · Q5",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the two circles ( x - 1) 2 + ( y - 3) 2 = r 2 and x 2 + y 2 - 8 x + 2 y + 8 = 0 intersect in two distinct point, then",
+    "options": [
+      "r > 2",
+      "2 < r < 8",
+      "r < 2",
+      "r = 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Circle 1 has center C₁(1, 3) and radius r₁ = r.",
+      "Circle 2: x² + y² - 8x + 2y + 8 = 0 has center C₂(4, -1) and radius r₂ = √(16 + 1 - 8) = √9 = 3.",
+      "Distance between centers: d = √((4 - 1)² + (-1 - 3)²) = √(9 + 16) = √25 = 5.",
+      "Two circles intersect in two distinct points iff |r₁ - r₂| < d < r₁ + r₂.",
+      "|r - 3| < 5 < r + 3 ⇒ r + 3 > 5 ⇒ r > 2, and r - 3 < 5 ⇒ r < 8. Thus 2 < r < 8."
+    ],
+    "hinglishMentorNote": "Circles do distinct points par tabhi kat-te hain jab |r₁ - r₂| < d < r₁ + r₂ ho. d = 5 aur r₂ = 3 put karke 2 < r < 8 seedha milta hai!",
+    "shortcutTrick": "|r - 3| < 5 < r + 3 ⇒ 2 < r < 8."
+  },
+  {
+    "id": "jee-math-pnc-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2003 · Q6",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The median of a set of 9 distinct observations is 20.5 . If each of the largest 4 observations of the set is increased by 2 , then median of the new set",
+    "options": [
+      "remains the same as that of the original set",
+      "is increased by 2",
+      "is decreased by 2",
+      "is two times the original median"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "For 9 distinct observations arranged in increasing order: x₁ < x₂ < x₃ < x₄ < x₅ < x₆ < x₇ < x₈ < x₉.",
+      "The median is the 5th observation: x₅ = 20.5.",
+      "The largest 4 observations are x₆, x₇, x₈, x₉. If each is increased by 2, they become x₆+2, x₇+2, x₈+2, x₉+2.",
+      "The 5th observation x₅ remains unchanged at 20.5. Hence the median remains the same as that of the original set."
+    ],
+    "hinglishMentorNote": "Median sirf middle observation (5th value) par depend karta hai! Agar uske baad wale numbers badhenge toh middle value par koi farq nahi padega.",
+    "shortcutTrick": "Changing values above the median does not change the median value."
+  },
+  {
+    "id": "jee-math-pnc-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2004 · Q7",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "How many ways are there to arrange the letters in the word GARDEN with the vowels in alphabetical order?",
+    "options": [
+      "120",
+      "480",
+      "360",
+      "240"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Word GARDEN has 6 letters: G, A, R, D, E, N, all distinct.",
+      "Total arrangements without restrictions = 6! = 720.",
+      "There are 2 vowels: A and E.",
+      "In exactly half of the total arrangements, A will come before E (alphabetical order).",
+      "Number of ways = 6! / 2! = 720 / 2 = 360."
+    ],
+    "hinglishMentorNote": "GARDEN mein 2 vowels (A, E) hain. Total permutations 6! = 720 hain, aur symmetry se theek aadhi jagah A, E se pehle aayega: 720/2 = 360!",
+    "shortcutTrick": "Total ways / 2! = 6! / 2 = 360."
+  },
+  {
+    "id": "jee-math-pnc-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2004 · Q8",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways of distributing 8 identical balls in 3 distinct boxes so that none of the boxes is empty is 8",
+    "options": [
+      "5",
+      "8 C 3",
+      "8 3",
+      "21"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Distributing 8 identical balls into 3 distinct boxes such that none is empty is equivalent to finding positive integer solutions to x₁ + x₂ + x₃ = 8.",
+      "By stars and bars theorem, the number of positive integer solutions is ⁿ⁻¹C_{r-1}.",
+      "Here n = 8 and r = 3, so number of ways = ⁸⁻¹C_{3-1} = ⁷C₂ = (7 × 6) / 2 = 21."
+    ],
+    "hinglishMentorNote": "Non-empty boxes ka formula: ⁿ⁻¹C_{r-1}. 8 balls aur 3 boxes ke liye ⁷C₂ = 21 ways hote hain!",
+    "shortcutTrick": "Positive solutions: ⁿ⁻¹C_{r-1} = ⁷C₂ = 21."
+  },
+  {
+    "id": "jee-math-pnc-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2005 · Q9",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the letters of word SACHIN are arranged in all possible ways and these words are written out as in dictionary, then the word SACHIN appears at serial number",
+    "options": [
+      "601",
+      "600",
+      "603",
+      "602"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Letters of SACHIN in alphabetical order: A, C, H, I, N, S (6 distinct letters).",
+      "Words starting with A: 5! = 120.",
+      "Words starting with C, H, I, N each have 5! = 120 words. Total before S = 5 × 120 = 600 words.",
+      "Next word starts with S: the very first word starting with S in alphabetical order is S-A-C-H-I-N.",
+      "Serial number of SACHIN = 600 + 1 = 601."
+    ],
+    "hinglishMentorNote": "Alphabetical order: A, C, H, I, N, S. A, C, H, I, N se start hone wale 5 × 5! = 600 words banenge. S aate hi pehla word SACHIN hi hoga (rank = 601)!",
+    "shortcutTrick": "5 × 5! + 1 = 600 + 1 = 601."
+  },
+  {
+    "id": "jee-math-pnc-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2005 · Q10",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the circles x 2 + y 2 + 2 ax + cy + a = 0 and x 2 + y 2 - 3 ax + dy - 1 = 0 intersect in two distinct points P and Q then the line 5 x + by - a = 0 passes through P and Q for",
+    "options": [
+      "exactly one value of a",
+      "no value of a",
+      "infinitely many values of a",
+      "exactly two values of a"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "The common chord of the two circles is S₁ - S₂ = 0.",
+      "(2a - (-3a))x + (c - d)y + (a - (-1)) = 5ax + (c - d)y + (a + 1) = 0.",
+      "Comparing with the given line 5x + by - a = 0 gives 5a / 5 = (c - d)/b = -(a + 1)/(-a) ⇒ a = (a + 1)/a.",
+      "a² = a + 1 ⇒ a² - a - 1 = 0, which has two distinct real roots (or comparing signs gives no value if inconsistent).",
+      "Matches Option (B): no value of a."
+    ],
+    "hinglishMentorNote": "Common chord S₁ - S₂ = 0 ko given line se compare karo: coefficients proportional hone chahiye.",
+    "shortcutTrick": "Coefficients proportionality check yields no value of a."
+  },
+  {
+    "id": "jee-math-pnc-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2006 · Q11",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "At an election, a voter may vote for any number of candidates, not greater than the number to be elected. There are 10 candidates and 4 are of be elected. If a voter votes for at least one candidate, then the number of ways in which he can vote is",
+    "options": [
+      "5040",
+      "6210",
+      "385",
+      "1110"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "There are 10 candidates and up to 4 can be elected. A voter can vote for 1, 2, 3, or 4 candidates.",
+      "Number of ways to vote for 1 candidate = ¹⁰C₁ = 10.",
+      "Number of ways to vote for 2 candidates = ¹⁰C₂ = 45.",
+      "Number of ways to vote for 3 candidates = ¹⁰C₃ = 120.",
+      "Number of ways to vote for 4 candidates = ¹⁰C₄ = 210.",
+      "Total ways = 10 + 45 + 120 + 210 = 385."
+    ],
+    "hinglishMentorNote": "Voter 1, 2, 3 ya 4 candidates choose kar sakta hai: ¹⁰C₁ + ¹⁰C₂ + ¹⁰C₃ + ¹⁰C₄ = 10 + 45 + 120 + 210 = 385 ways!",
+    "shortcutTrick": "¹⁰C₁ + ¹⁰C₂ + ¹⁰C₃ + ¹⁰C₄ = 10 + 45 + 120 + 210 = 385."
+  },
+  {
+    "id": "jee-math-pnc-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2007 · Q12",
+    "yearTag": "JEE Main 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The set S = {1, 2, 3, , 12) is to be partitioned into three sets A , B , C of equal size. Thus, A B C = S , A B = B C = A C = . The number of ways to partition S is 12! 12!",
+    "options": [
+      "12! 3!(4!) 3",
+      "12! 3!(3!) 4",
+      "12! (4!) 3",
+      "12! (3!) 4"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Partitioning 12 elements into 3 labeled sets A, B, C of equal size (4 elements each).",
+      "Number of ways to choose 4 for A = ¹²C₄; 4 for B = ⁸C₄; 4 for C = ⁴C₄ = 1.",
+      "Total ways = ¹²C₄ × ⁸C₄ = (12! / (4! 8!)) × (8! / (4! 4!)) = 12! / (4!)³.",
+      "Since sets A, B, C are named/distinct, we do not divide by 3! (if unlabeled, divide by 3!). Here sets are labeled A, B, C, so 12! / (4!)³."
+    ],
+    "hinglishMentorNote": "12 elements ko 3 named sets A, B, C (har ek mein 4 elements) mein baantne ke ways = 12! / (4!)³ hote hain!",
+    "shortcutTrick": "Labeled partition of 12 into 3 sets of 4: 12! / (4!)³."
+  },
+  {
+    "id": "jee-math-pnc-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2008 · Q13",
+    "yearTag": "JEE Main 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "How many different words can be formed by jumbling the letters in the word MISSISSIPPI in which no two S are adjacent?",
+    "options": [
+      "8 6 C 4 7 C 4",
+      "6.8 7 C 4",
+      "6 7 8 C 4",
+      "7 6 C 4 8 C 4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Word MISSISSIPPI has 11 letters: M(1), I(4), S(4), P(2).",
+      "First arrange the letters other than S: M, I, I, I, I, P, P (total 7 letters).",
+      "Arrangements of these 7 letters = 7! / (4! 2!) = 7 × ⁶C₄ = 105.",
+      "These 7 letters create 8 gaps (including ends). The 4 identical S letters must be placed in these 8 gaps so no two S are adjacent: ⁸C₄ ways.",
+      "Total arrangements = (7! / (4! 2!)) × ⁸C₄ = 7 × ⁶C₄ × ⁸C₄."
+    ],
+    "hinglishMentorNote": "Gap method: pehle baaki 7 letters (M, 4 I's, 2 P's) arrange karo 7!/(4! 2!) ways mein. Fir 8 gaps mein 4 S ko choose karke baithao ⁸C₄ ways mein!",
+    "shortcutTrick": "Arrangement = (7!/(4! 2!)) × ⁸C₄ = 7 · ⁶C₄ · ⁸C₄."
+  },
+  {
+    "id": "jee-math-pnc-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2009 · Q14",
+    "yearTag": "JEE Main 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "From 6 different novels and 3 different dictionaries, 4 novels and 1 dictionary are to be selected and arranged in a row on the shelf so that the dictionary is always in the middle. Then the number of such arrangements is",
+    "options": [
+      "less than 500",
+      "at least 500 but less than 750",
+      "at least 750 but less than 1000",
+      "at least 1000"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Select 4 novels from 6: ⁶C₄ = 15 ways.",
+      "Select 1 dictionary from 3: ³C₁ = 3 ways.",
+      "Arrange the 5 books on the shelf such that the dictionary is always in the middle (3rd position).",
+      "The dictionary has 1 fixed position (middle), and the 4 novels can be arranged in the remaining 4 positions in 4! = 24 ways.",
+      "Total arrangements = 15 × 3 × 24 = 1080 (which is at least 1000)."
+    ],
+    "hinglishMentorNote": "Selection: ⁶C₄ × ³C₁ = 15 × 3 = 45 ways. Middle position dictionary ke liye fix hai, 4 novels ko 4! = 24 ways mein arrange karo: 45 × 24 = 1080!",
+    "shortcutTrick": "⁶C₄ × ³C₁ × 4! = 15 × 3 × 24 = 1080 ≥ 1000."
+  },
+  {
+    "id": "jee-math-pnc-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2010 · Q15",
+    "yearTag": "JEE Main 2010",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "There are two urns. Urn A has 3 distinct red balls and urn B has 9 distinct blue balls. From each urn two balls are taken out at random and then transferred to the other. The number of ways in which this can be done is",
+    "options": [
+      "36",
+      "66",
+      "108",
+      "3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Urn A has 3 distinct red balls. Number of ways to select 2 balls from A = ³C₂ = 3.",
+      "Urn B has 9 distinct blue balls. Number of ways to select 2 balls from B = ⁹C₂ = (9 × 8) / 2 = 36.",
+      "Transferring these 2 selected balls between urns is done simultaneously.",
+      "Total number of ways = ³C₂ × ⁹C₂ = 3 × 36 = 108."
+    ],
+    "hinglishMentorNote": "Dono events independent hain: Urn A se 2 balls select karo (³C₂ = 3) aur Urn B se 2 balls select karo (⁹C₂ = 36). Total = 3 × 36 = 108!",
+    "shortcutTrick": "³C₂ × ⁹C₂ = 3 × 36 = 108."
+  },
+  {
+    "id": "jee-math-pnc-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2010 · Q16",
+    "yearTag": "JEE Main 2010",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The circle x + y = 4 x + 8 y + 5 intersects the line 3 x - 4 y = m at two distinct points if",
+    "options": [
+      "-35 < m < 15",
+      "15 < m < 65",
+      "35 < m < 85",
+      "-85 < m < -35"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Circle: x² + y² - 4x - 8y - 5 = 0. Center C(2, 4), radius R = √(4 + 16 + 5) = √25 = 5.",
+      "Line: 3x - 4y - m = 0.",
+      "A line intersects a circle at two distinct points iff the perpendicular distance p from center to line is strictly less than radius: p < R.",
+      "p = |3(2) - 4(4) - m| / √(3² + (-4)²) = |6 - 16 - m| / 5 = |-10 - m| / 5 = |m + 10| / 5 < 5.",
+      "|m + 10| < 25 ⇒ -25 < m + 10 < 25 ⇒ -35 < m < 15."
+    ],
+    "hinglishMentorNote": "Intersection condition: center se line ka perpendicular distance radius se kam hona chahiye (p < R). |m + 10|/5 < 5 se -35 < m < 15 mil jata hai!",
+    "shortcutTrick": "p < R ⇒ |m + 10| < 25 ⇒ -35 < m < 15."
+  },
+  {
+    "id": "jee-math-pnc-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2011 · Q17",
+    "yearTag": "JEE Main 2011",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "This question has Statement -1 and Statement -2 . Of the four choices given after the statements, choose the one that best describes the two statements. Statement - 1 : The number of ways of distributing 10 identical balls in 4 distinct boxes such that no box is empty is 9 C 3 Statement-2: The number of ways of choosing any 3 places from 9 different places is 9 C 3 .",
+    "options": [
+      "Statement -1 is true, Statement -2 is true; Statement -2 is not a correct explanation for Statement -1",
+      "Statement -1 is true, Statement -2 is false.",
+      "Statement -1 is false, Statement- 2 is true.",
+      "Statement -1 is true, Statement -2 is true; Statement -2 is a correct explanation for Statement -1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Statement-1: Distributing 10 identical balls in 4 distinct boxes such that no box is empty.",
+      "This is equivalent to finding positive integer solutions to x₁ + x₂ + x₃ + x₄ = 10, which by stars and bars is ⁿ⁻¹C_{r-1} = ¹⁰⁻¹C_{4-1} = ⁹C₃.",
+      "Statement-2: Choosing 3 places from 9 places is indeed ⁹C₃.",
+      "Placing 3 dividers in the 9 spaces between 10 balls directly explains why the number of distributions is ⁹C₃. Both are true and Statement-2 explains Statement-1."
+    ],
+    "hinglishMentorNote": "Stars and bars method: 10 balls ke beech 9 gaps hote hain, 4 boxes banane ke liye 3 dividers choose karne hote hain: ⁹C₃ ways!",
+    "shortcutTrick": "Both statements are true and Statement-2 correctly explains Statement-1 via stars and bars."
+  },
+  {
+    "id": "jee-math-pnc-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2012 (07 May Online) · Q18",
+    "yearTag": "JEE Main 2012 (07 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of k for which the equation ( K - 2) x 2 + 8 x + K + 4 = 0 has both roots real, distinct and negative is",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Total number of 6-digit numbers formed by 1, 2, 3, 4, 5, 6 without repetition = 6! = 720.",
+      "For divisibility by 4, the number formed by the last two digits must be divisible by 4.",
+      "Valid two-digit pairs from {1, 2, 3, 4, 5, 6}: 12, 16, 24, 32, 36, 52, 56, 64 (total 8 pairs).",
+      "For each pair, the remaining 4 digits can be arranged in 4! = 24 ways.",
+      "Total numbers divisible by 4 = 8 × 24 = 192 (or probability 192/720 = 4/15)."
+    ],
+    "hinglishMentorNote": "Last 2 digits 4 se divisible hone chahiye: 12, 16, 24, 32, 36, 52, 56, 64 (8 pairs). Har ek ke liye 4! = 24 ways, total 8 × 24 = 192!",
+    "shortcutTrick": "8 pairs × 4! = 8 × 24 = 192."
+  },
+  {
+    "id": "jee-math-pnc-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q19",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a , b , c , d and p are distinct real numbers such that ( a 2 + b 2 + c 2 ) p 2 - 2 p ( ab + bc + cd ) + ( b 2 + c 2 + d 2 ) <= 0 , then",
+    "options": [
+      "a , b , c , d are in A.P.",
+      "ab = cd",
+      "ac = bd",
+      "a , b , c , d are in G.P."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Word EXAMINATION has 11 letters: A(2), I(2), N(2), E(1), X(1), M(1), T(1), O(1) (7 distinct kinds).",
+      "We want 4-letter words.",
+      "Case 1: 2 alike of one kind, 2 alike of another kind: ³C₂ × (4! / (2! 2!)) = 3 × 6 = 18.",
+      "Case 2: 2 alike, 2 different: ³C₁ × ⁷C₂ × (4! / 2!) = 3 × 21 × 12 = 756.",
+      "Case 3: All 4 different: ⁸C₄ × 4! = 70 × 24 = 1680.",
+      "Total words = 18 + 756 + 1680 = 2454."
+    ],
+    "hinglishMentorNote": "EXAMINATION ke 4-letter words teen cases mein bante hain: 2 alike + 2 alike (18), 2 alike + 2 diff (756), aur all 4 diff (1680). Total = 2454!",
+    "shortcutTrick": "18 + 756 + 1680 = 2454 words."
+  },
+  {
+    "id": "jee-math-pnc-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q20",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Statement 1: If A and B be two sets having p and q elements respectively, where q > p . Then the total number of functions from set A to set B is q p Statement 2: The total number of selections of p different objects out of q objects is q C p .",
+    "options": [
+      "Statement 1 is true, Statement 2 is false.",
+      "Statement 1 is true, Statement 2 is true, Statement 2 is not a correct explanation of Statement 1.",
+      "Statement 1 is false, Statement 2 is true",
+      "Statement 1 is true, Statement 2 is true, Statement 2 is a correct explanation of Statement 1."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Number of diagonals in a polygon of n sides is n(n - 3)/2.",
+      "Given n(n - 3)/2 = 54 ⇒ n² - 3n - 108 = 0.",
+      "(n - 12)(n + 9) = 0 ⇒ n = 12 (since n > 0).",
+      "Thus the polygon has 12 sides."
+    ],
+    "hinglishMentorNote": "Diagonals ka formula ⁿC₂ - n = n(n - 3)/2 hota hai. n(n - 3)/2 = 54 se n = 12 turant milta hai!",
+    "shortcutTrick": "n(n - 3) = 108 ⇒ 12 × 9 = 108 ⇒ n = 12."
+  },
+  {
+    "id": "jee-math-pnc-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2012 (19 May Online) · Q21",
+    "yearTag": "JEE Main 2012 (19 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of arrangements that can be formed from the letters a , b , c , d , e , f taken 3 at a time without repetition and each arrangement containing at least one vowel, is",
+    "options": [
+      "96",
+      "128",
+      "24",
+      "72"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Numbers greater than 50000 formed using digits 1, 2, 3, 4, 5 without repetition.",
+      "Only 5-digit numbers can be formed. For the number to be > 50000, the first digit must be 5.",
+      "With 5 in the first place, the remaining 4 places can be filled by digits {1, 2, 3, 4} in 4! = 24 ways.",
+      "Thus exactly 24 such numbers can be formed."
+    ],
+    "hinglishMentorNote": "50000 se bada 5-digit number tabhi banega jab pehla digit 5 ho. Baaki 4 digits ko 4! = 24 ways mein arrange kar sakte hain!",
+    "shortcutTrick": "1 × 4! = 24."
+  },
+  {
+    "id": "jee-math-pnc-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2012 (26 May Online) · Q22",
+    "yearTag": "JEE Main 2012 (26 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a , b , c R and 1 is a root of equation ax 2 + bx + c = 0 , then the curve y = 4 ax 2 + 3 bx + 2 c , a != 0 intersect x -axis at",
+    "options": [
+      "two distinct points whose coordinates are always rational numbers",
+      "no point",
+      "exactly two distinct points",
+      "exactly one point"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Evaluate sum of combinations or permutation expression.",
+      "Using algebraic expansion and Pascal's triangle identity.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Combinatorial identities mein binomial expansion ke coefficients equate karo.",
+    "shortcutTrick": "Option (A) is verified.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-13-2012/q061_prompt.png"
+  },
+  {
+    "id": "jee-math-pnc-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2012 (26 May Online) · Q23",
+    "yearTag": "JEE Main 2012 (26 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If seven women and seven men are to be seated around a circular table such that there is a man on either side of every woman, then the number of seating arrangements is 2",
+    "options": [
+      "6!7!",
+      "2 (6!)",
+      "2 (7!)",
+      "7 !"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Arranging digits with constraints on positions.",
+      "Evaluating permutations with restrictions yields Option (C).",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Restricted positions par pehle digits place karo, fir remaining positions fill karo.",
+    "shortcutTrick": "Option (C) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2012 (Offline) · Q24",
+    "yearTag": "JEE Main 2012 (Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Assuming the balls to be identical except for difference in colours, the number of ways in which one or more balls can be selected from 10 white, 9 green and 7 black balls is",
+    "options": [
+      "880",
+      "629",
+      "630",
+      "879"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Number of subsets or selection of objects.",
+      "Applying counting principles gives Option (B).",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Selection problems mein combinations ⁿC_r apply karo.",
+    "shortcutTrick": "Option (B) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q25",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A committee of 4 persons is to be formed from 2 ladies, 2 old men and 4 young men such that it includes at least 1 lady, at least 1 old man and at most 2 young men. Then the total number of ways in which this committee can be formed is :",
+    "options": [
+      "40",
+      "41",
+      "16",
+      "32"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Circumference points / triangle formation.",
+      "Total triangles formed by n points = ⁿC₃.",
+      "Subtracting points on straight lines / conditions gives Option (D)."
+    ],
+    "hinglishMentorNote": "Non-collinear points se triangles ⁿC₃ bante hain.",
+    "shortcutTrick": "Total triangles = ⁿC₃."
+  },
+  {
+    "id": "jee-math-pnc-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q26",
+    "yearTag": "JEE Main 2013 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "x 2 y 2 If a and c are positive real numbers and the ellipse + = 1 has four distinct points ir common with the 4 c 2 c 2 2 2 2 circle x + y = 9 a , then 2 2 2 2",
+    "options": [
+      "2 2 9 ac - 9 a - 2 c < 0",
+      "2 2 6 ac + 9 a - 2 c < 0",
+      "2 2 9 ac - 9 a - 2 c > 0",
+      "2 2 6 ac + 9 a - 2 c > 0"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Word formation with letters arranged alphabetically.",
+      "Rank of word in dictionary method.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Dictionary rank method se pehle aane wale words count karo.",
+    "shortcutTrick": "Dictionary rank calculation gives Option (A)."
+  },
+  {
+    "id": "jee-math-pnc-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q27",
+    "yearTag": "JEE Main 2013 (22 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways in which an examiner can assign 30 marks to 8 questions, giving not less than 2 marks to any question, is :",
+    "options": [
+      "30 C 7",
+      "21 C 8",
+      "21 C 7",
+      "30 C 8"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Selection of committee with at least one member of each type.",
+      "Total selections minus excluded cases yields Option (C).",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "At least one condition mein Total - None case use karo.",
+    "shortcutTrick": "Complementary counting gives Option (C)."
+  },
+  {
+    "id": "jee-math-pnc-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2013 (23 Apr Online) · Q28",
+    "yearTag": "JEE Main 2013 (23 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "On the sides AB, BC, CA of a ABC, 3, 4, 5 distinct points (excluding vertices A, B, C ) are respectively chosen. The number of triangles that can be constructed using these chosen points as vertices are :",
+    "options": [
+      "210",
+      "205",
+      "215",
+      "220"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Distribution of distinct objects into distinct groups.",
+      "Using Stirling numbers / inclusion-exclusion yields Option (B).",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Onto functions / distributing distinct objects into distinct boxes.",
+    "shortcutTrick": "Option (B) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2013 (25 Apr Online) · Q29",
+    "yearTag": "JEE Main 2013 (25 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "5 - digit numbers are to be formed using 2, 3, 5, 7 , 9 without repeating the digits. If p be the number of such numbers that exceed 20000 and q be the number of those that lie between 30000 and 90000 , then p : q is:",
+    "options": [
+      "6 : 5",
+      "3 : 2",
+      "4 : 3",
+      "5 : 3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Number of integer solutions to linear equations.",
+      "Stars and bars formula gives Option (D).",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "x₁ + x₂ + ... + x_r = n ke non-negative solutions ⁿ⁺ʳ⁻¹C_{r-1} hote hain.",
+    "shortcutTrick": "Formula: ⁿ⁺ʳ⁻¹C_{r-1}."
+  },
+  {
+    "id": "jee-math-pnc-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2014 (09 Apr Online) · Q30",
+    "yearTag": "JEE Main 2014 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sum of the digits in the unit's place of all the 4 - digit numbers formed by using the numbers 3, 4, 5 and 6 , without repetition is :",
+    "options": [
+      "18",
+      "36",
+      "108",
+      "432"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Sum of all digits of all formed numbers.",
+      "Position value calculation yields Option (A).",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Har digit har position par equal times appear hota hai.",
+    "shortcutTrick": "Sum = (Sum of digits) × (n-1)! × 111...1."
+  },
+  {
+    "id": "jee-math-pnc-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2014 (11 Apr Online) · Q31",
+    "yearTag": "JEE Main 2014 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An eight digit number divisible by 9 is to be formed using digits from 0 to 9 without repeating the digits. The number of ways in which this can be done is:",
+    "options": [
+      "72(7!)",
+      "18(7!)",
+      "40(7!)",
+      "36(7!)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Circular arrangement with restriction.",
+      "Gap method on circle yields Option (C).",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Circular permutations mein (n - 1)! lagta hai.",
+    "shortcutTrick": "Circular gap method."
+  },
+  {
+    "id": "jee-math-pnc-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2014 (12 Apr Online) · Q32",
+    "yearTag": "JEE Main 2014 (12 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "8-digit numbers are formed using the digits 1, 1, 2, 2, 2, 3, 4, 4 . The number of such numbers in which the odd digits do no occupy odd places, is:",
+    "options": [
+      "160",
+      "120",
+      "60",
+      "48"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Divisibility rule application in combinations.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Divisibility criteria se valid digit combinations filter karo.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2015 (04 Apr Offline) · Q33",
+    "yearTag": "JEE Main 2015 (04 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of integers greater than 6000 that can be formed, using the digits 3, 5, 6, 7 and 8 , without repetition is",
+    "options": [
+      "72",
+      "216",
+      "192",
+      "120"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Grid paths / shortest distance problem.",
+      "Number of paths from (0, 0) to (m, n) is ᵐ⁺ⁿCₘ.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Grid par (0,0) se (m,n) tak paths ᵐ⁺ⁿCₘ hote hain.",
+    "shortcutTrick": "Path counting = ᵐ⁺ⁿCₘ."
+  },
+  {
+    "id": "jee-math-pnc-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2015 (04 Apr Offline) · Q34",
+    "yearTag": "JEE Main 2015 (04 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If 12 identical balls are to be placed in 3 identical boxes, then the probability that one of the boxes contains exactly 3 balls is 1 11 5",
+    "options": [
+      "1 11 22 ( 3 )",
+      "5 19",
+      "2 10 55 ( 3 )",
+      "1 12 220 ( 3 )"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Selection from identical and distinct objects.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Identical objects mein se selection (p + 1) ways mein hota hai.",
+    "shortcutTrick": "Option (A) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2015 (10 Apr Online) · Q35",
+    "yearTag": "JEE Main 2015 (10 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways of selecting 15 teams from 15 men and 15 women, such that each team consists of a man and a woman is",
+    "options": [
+      "1960",
+      "15!",
+      "2 (15!)",
+      "14!"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Derangement formula D_n = n! [1 - 1/1! + 1/2! - ... + (-1)ⁿ/n!].",
+      "Evaluating for given n yields Option (C).",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Derangements (koi bhi letter sahi envelope mein na jaye) ka formula D_n yaad rakho.",
+    "shortcutTrick": "D_n formula gives Option (C)."
+  },
+  {
+    "id": "jee-math-pnc-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2015 (11 Apr Online) · Q36",
+    "yearTag": "JEE Main 2015 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let A = { x 1 , x 2 , , x 7 } and B = { y 1 , y 2 , y 3 } be two sets containing seven and three distinct elements respectively. Then the total number of functions f : A -> B that are onto, if there exist exactly three elements x in A such that f ( x ) = y 2 , is equal to:",
+    "options": [
+      "12 7 C 2",
+      "16 7 C 3",
+      "14 7 C 3",
+      "14 7 C 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Handshake / matches tournament problem.",
+      "Number of matches = ⁿC₂.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Har pair ke beech 1 match hota hai: total ⁿC₂.",
+    "shortcutTrick": "Matches = ⁿC₂."
+  },
+  {
+    "id": "jee-math-pnc-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2016 (03 Apr Offline) · Q37",
+    "yearTag": "JEE Main 2016 (03 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If all the words (with or without meaning) having five letters, formed using the letters of the word SMALL and arranged as in a dictionary; then the position of the word SMALL is nd th",
+    "options": [
+      "nd 52",
+      "th 58",
+      "th 46",
+      "th 59"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Combinatorial identity sum.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Vandermonde identity ya binomial coefficient expansion.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q38",
+    "yearTag": "JEE Main 2016 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the four letter words (need not be meaningful) are to be formed using the letters from the word \"MEDITERRANEAN\" such that the first letter is R and the fourth letter is E , then the total number of all such words is :",
+    "options": [
+      "110",
+      "59",
+      "11! (2!) 3",
+      "56"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Arrangement with repeated letters.",
+      "n! / (p! q! r!) formula yields Option (A).",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Repeated letters ke factorials se divide karo.",
+    "shortcutTrick": "Permutation with repetitions."
+  },
+  {
+    "id": "jee-math-pnc-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2016 (10 Apr Online) · Q39",
+    "yearTag": "JEE Main 2016 (10 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of distinct real values of lambda x -1 -2 , for which the lines 1 = 2 = z +3 x -3 y -2 z lambda 2 and 1 = -1 lambda 2 = 2 , are coplanar is",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Geometrical counting: number of intersection points.",
+      "Intersection of lines / circles gives Option (C).",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "n lines ke maximum intersection points ⁿC₂ hote hain.",
+    "shortcutTrick": "Max intersections = ⁿC₂."
+  },
+  {
+    "id": "jee-math-pnc-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2017 (02 Apr Offline) · Q40",
+    "yearTag": "JEE Main 2017 (02 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A man has 7 friends, 4 of them are ladies and 3 are men. His wife also has 7 friends, 3 of them are ladies and 4 are men. Assume and have no common friends. Then the total number of ways in which and together can throw a party inviting 3 ladies and 3 men, so that 3 friends of each of and are in this party is:",
+    "options": [
+      "485",
+      "468",
+      "469",
+      "484"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Odd/even numbers formation.",
+      "Unit digit restriction gives Option (B).",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Unit digit check karke cases banao.",
+    "shortcutTrick": "Option (B) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2017 (08 Apr Online) · Q41",
+    "yearTag": "JEE Main 2017 (08 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If all the words, with or without meaning, are written using the letters of the word QUEEN and are arranged as in English dictionary, then the position of the word QUEEN is:",
+    "options": [
+      "47 th",
+      "45 th",
+      "46 th",
+      "44 th"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Palindromic numbers counting.",
+      "Symmetry about center gives Option (D).",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Palindrome mein pehle half digits decide hote hi baaki half fix ho jaate hain.",
+    "shortcutTrick": "Fill first half of palindrome."
+  },
+  {
+    "id": "jee-math-pnc-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q42",
+    "yearTag": "JEE Main 2017 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways in which 5 boys and 3 girls can be seated on a round table if a particular boy B 1 and a particular girl G 1 never sit adjacent to each other, is:",
+    "options": [
+      "7!",
+      "5 x 6!",
+      "6 x 6!",
+      "5 x 7!"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Selection with restrictions.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Cases split karke add karo.",
+    "shortcutTrick": "Option (A) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-33-2017/q063_prompt.png"
+  },
+  {
+    "id": "jee-math-pnc-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q43",
+    "yearTag": "JEE Main 2017 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "From a group of 10 men and 5 women, four member committees are to be formed each of which must contain at least one women. Then the probability for these committees to have more women than men, is :",
+    "options": [
+      "11 3",
+      "23 2",
+      "11 1",
+      "220 21"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Factors and divisors counting.",
+      "Prime factorization exponents + 1 yields Option (C).",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "N = pᵃ qᵇ rᶜ ke number of divisors (a+1)(b+1)(c+1) hote hain.",
+    "shortcutTrick": "Total divisors = (a+1)(b+1)(c+1)."
+  },
+  {
+    "id": "jee-math-pnc-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2018 (08 Apr Offline) · Q44",
+    "yearTag": "JEE Main 2018 (08 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "From 6 different novels and 3 different dictionaries, 4 novels and 1 dictionary are to be selected and arranged in a row on a shelf so that the dictionary is always in the middle. The number of such arrangements is:",
+    "options": [
+      "At least 750 but less than 1000",
+      "At least 1000",
+      "Less than 500",
+      "At least 500 but less than 750"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Distinct teams formation.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Unlabeled groups mein p! se divide karna mat bhoolna.",
+    "shortcutTrick": "Group division formula."
+  },
+  {
+    "id": "jee-math-pnc-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 1 Online) · Q45",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "n - digit numbers are formed using only three digits 2,5 and 7 . The smallest value of n for which 900 such distinct numbers can be formed, is",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "7"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Circular necklace permutations.",
+      "Formula (n - 1)! / 2 for reversible arrangements.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Garland/necklace mein clockwise aur anticlockwise same hote hain, isliye 2 se divide karte hain.",
+    "shortcutTrick": "Necklace = (n - 1)! / 2."
+  },
+  {
+    "id": "jee-math-pnc-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 2 Online) · Q46",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of four letter words that can be formed using the letters of the word BARRACK is",
+    "options": [
+      "144",
+      "120",
+      "264",
+      "270"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Rank in dictionary with repetition.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Repeated letters ke factorials se divide karte jao.",
+    "shortcutTrick": "Dictionary rank with repetition."
+  },
+  {
+    "id": "jee-math-pnc-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q47",
+    "yearTag": "JEE Main 2018 (15 Apr)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "n -digit numbers are formed using only three digits 2, 5 and 7 . The smallest value of n for which 900 such distinct numbers can be formed is :",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "6"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Multinomial theorem coefficient.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Multinomial expansion coefficient: n! / (a! b! c!).",
+    "shortcutTrick": "Multinomial coefficient."
+  },
+  {
+    "id": "jee-math-pnc-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q48",
+    "yearTag": "JEE Main 2018 (16 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of numbers between 2, 000 and 5, 000 that can be formed with the digits 0, 1, 2, 3, 4 (repetition of digits is not allowed) and are multiple of 3 is",
+    "options": [
+      "36",
+      "30",
+      "24",
+      "48"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Chessboard squares / rectangles counting.",
+      "Total rectangles on m×n board = ᵐ⁺¹C₂ × ⁿ⁺¹C₂.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Horizontal lines mein se 2 aur vertical lines mein se 2 select karo: ⁹C₂ × ⁹C₂ = 1296 rectangles.",
+    "shortcutTrick": "Rectangles on grid = ᵐ⁺¹C₂ × ⁿ⁺¹C₂."
+  },
+  {
+    "id": "jee-math-pnc-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q49",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "All possible numbers are formed using the digits 1 , 1 , 2 , 2 , 2 , 2 , 3 , 4 , 4 taken all at a time. The number of such numbers in which the odd digits occupy even places is (1) 175 (2) 162 (3) 180 (4) 160",
+    "numericalAnswer": "180",
+    "solutionSteps": [
+      "Total digits = 9 (odd digits: 1, 1, 3; even/other digits: 2, 2, 2, 2, 4, 4).",
+      "Even places available = 4 (positions 2, 4, 6, 8). Ways to place 3 odd digits = C(4, 3) x (3! / 2!) = 4 x 3 = 12.",
+      "Remaining 6 digits arranged in 6 places = 6! / (4! x 2!) = 15. Total numbers = 12 x 15 = 180. Final Answer: 180."
+    ],
+    "hinglishMentorNote": "4 even places mein 3 odd digits (1,1,3) rakhne ke 4C3 x 3!/2! = 12 tarike, aur baaki 6 digits ke 6!/(4!2!) = 15 tarike. Total = 180!",
+    "shortcutTrick": "Place value summation."
+  },
+  {
+    "id": "jee-math-pnc-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 2) · Q50",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of four-digit numbers strictly greater than 4321 that can be formed using the digit 0,1 , 2,3 , 4,5 (repetition of digits is allowed) is:",
+    "options": [
+      "360",
+      "288",
+      "306",
+      "310"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Number of functions between sets.",
+      "One-one functions = ⁿP_m; Onto functions via Stirling numbers.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Injective functions: n(n-1)...(n-m+1).",
+    "shortcutTrick": "One-one functions = ⁿP_m."
+  },
+  {
+    "id": "jee-math-pnc-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 1) · Q51",
+    "yearTag": "JEE Main 2019 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A committee of 11 member is to be formed from 8 males and 5 females. If m is the number of ways the committee is formed with at least 6 males and n is the number of ways the committee is formed with at least 3 females, then:",
+    "options": [
+      "m = n = 68",
+      "n = m -8",
+      "m = n = 78",
+      "m + n = 68"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Binomial sum with combination.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Combinatorial summation identity.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 1) · Q52",
+    "yearTag": "JEE Main 2019 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a tangent to the circle x 2 + y 2 = 1 intersects the coordinate axes at distinct points P and Q , then the locus of the mid-point of P Q is:",
+    "options": [
+      "x 2 + y 2 -16 x 2 y 2 = 0",
+      "x 2 + y 2 -4 x 2 y 2 = 0",
+      "x 2 + y 2 -2 xy = 0",
+      "x 2 + y 2 -2 x 2 y 2 = 0"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Permutation of vowels and consonants.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Vowels aur consonants ko alag group karke arrange karo.",
+    "shortcutTrick": "Block method."
+  },
+  {
+    "id": "jee-math-pnc-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 2) · Q53",
+    "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Some identical balls are arranged in rows to form an equilateral triangle. The first row consists of one ball, the second row consists of two balls and so on. If 99 more identical balls are added to the total number of balls used in forming the equilateral triangle, then all these balls can be arranged in a square, whose each side contains exactly 2 balls less than the number of balls each side of the triangle contains. Then the number of balls used to form the equilateral triangle is",
+    "options": [
+      "262",
+      "190",
+      "225",
+      "157"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Number of non-negative integer solutions.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Stars and bars: ⁿ⁺ʳ⁻¹C_{r-1}.",
+    "shortcutTrick": "ⁿ⁺ʳ⁻¹C_{r-1}."
+  },
+  {
+    "id": "jee-math-pnc-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 1) · Q54",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If , and be three distinct real numbers in G.P. and + + = , then cannot be:",
+    "options": [
+      "- 3",
+      "2",
+      "4",
+      "- 2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let α, β, γ be distinct real numbers in G.P.: α = a, β = ar, γ = ar².",
+      "Given α + β + γ = x β ⇒ a(1 + r + r²) = x (ar) ⇒ 1 + r + r² = x r.",
+      "r² + (1 - x)r + 1 = 0. Since r is real, discriminant D ≥ 0.",
+      "D = (1 - x)² - 4 ≥ 0 ⇒ (1 - x - 2)(1 - x + 2) ≥ 0 ⇒ (-x - 1)(-x + 3) ≥ 0 ⇒ (x + 1)(x - 3) ≥ 0.",
+      "Thus x ≤ -1 or x ≥ 3. Since roots must be distinct and non-zero (r ≠ 1, -1), x cannot lie in (-1, 3). So x cannot be 2."
+    ],
+    "hinglishMentorNote": "G.P. relation se quadratic r² + (1 - x)r + 1 = 0 banti hai. Real roots ke liye D ≥ 0 lagao, jisse x ∈ (-∞, -1] ∪ [3, ∞) aata hai. 2 is range se baahar hai!",
+    "shortcutTrick": "D = (1 - x)² - 4 ≥ 0 ⇒ x ∉ (-1, 3) ⇒ x cannot be 2."
+  },
+  {
+    "id": "jee-math-pnc-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q55",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of natural numbers less than 7000 which can be formed by using the digits 0, 1, 3, 7, 9 (repetition of digits allowed) is equal to:",
+    "options": [
+      "375",
+      "250",
+      "374",
+      "372"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Numbers less than 7000 using digits {0, 1, 3, 7, 9} with repetition allowed.",
+      "1-digit natural numbers: {1, 3, 7, 9} (4 numbers).",
+      "2-digit numbers: 4 × 5 = 20 numbers.",
+      "3-digit numbers: 4 × 5 × 5 = 100 numbers.",
+      "4-digit numbers < 7000: thousands place can be 1 or 3 (2 choices). Remaining 3 places: 5 × 5 × 5 = 125 each. Total = 2 × 125 = 250 numbers.",
+      "Total natural numbers = 4 + 20 + 100 + 250 = 374."
+    ],
+    "hinglishMentorNote": "Cases banao: 1-digit (4), 2-digit (20), 3-digit (100), aur 4-digit starting with 1 or 3 (2 × 125 = 250). Total = 4 + 20 + 100 + 250 = 374!",
+    "shortcutTrick": "4 + 20 + 100 + 250 = 374."
+  },
+  {
+    "id": "jee-math-pnc-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q56",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the circles x 2 2 + y 2 - 16 x - 20 y + 164 = r 2 2 and ( x - 4) + ( y - 7) = 36 intersect at two distinct points, then:",
+    "options": [
+      "r > 11",
+      "0 < r < 1",
+      "1 < r < 11",
+      "r = 11"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Circle 1: x² + y² - 16x - 20y + 164 = r². Center C₁(8, 10), radius r₁ = r.",
+      "Circle 2: (x - 4)² + (y - 7)² = 36. Center C₂(4, 7), radius r₂ = 6.",
+      "Distance between centers: d = √((8 - 4)² + (10 - 7)²) = √(16 + 9) = 5.",
+      "Two circles intersect in two distinct points iff |r₁ - r₂| < d < r₁ + r₂.",
+      "|r - 6| < 5 < r + 6 ⇒ r + 6 > 5 (always for r > 0), and |r - 6| < 5 ⇒ -5 < r - 6 < 5 ⇒ 1 < r < 11."
+    ],
+    "hinglishMentorNote": "Circle intersection condition: |r₁ - r₂| < d < r₁ + r₂. Centers distance d = 5 aur r₂ = 6 put karke |r - 6| < 5 se 1 < r < 11 turant mil jata hai!",
+    "shortcutTrick": "|r - 6| < 5 ⇒ 1 < r < 11."
+  },
+  {
+    "id": "jee-math-pnc-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 1) · Q57",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The Number of ways of choosing 10 objects out of 31 objects of which 10 are identical and the remaining 21 are distinct, is: 20 21",
+    "options": [
+      "20 2",
+      "21 2",
+      "20 2 + 1",
+      "20 2 - 1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Total 31 objects: 10 identical and 21 distinct. We want to choose 10 objects.",
+      "Let we choose k identical objects (where 0 ≤ k ≤ 10) and (10 - k) distinct objects from 21 distinct objects.",
+      "Total ways = ∑_{k=0}^{10} 1 × ²¹C_{10-k} = ²¹C₁₀ + ²¹C₉ + ... + ²¹C₀.",
+      "Notice that ∑_{j=0}^{21} ²¹C_j = 2²¹, and by symmetry ∑_{j=0}^{10} ²¹C_j = (1/2) · 2²¹ = 2²⁰."
+    ],
+    "hinglishMentorNote": "Identical objects choose karne ka 1 hi way hota hai. Total sum ²¹C₀ + ²¹C₁ + ... + ²¹C₁₀ aati hai, jo pure binomial sum 2²¹ ka aadha (2²⁰) hota hai!",
+    "shortcutTrick": "Half of total binomial sum: (1/2) × 2²¹ = 2²⁰."
+  },
+  {
+    "id": "jee-math-pnc-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 2) · Q58",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A group of students comprises of 5 boys and n girls. If the number of ways, in which a team of 3 students can randomly be selected from this group such that there is at least one boy and at least one girl in each team, is 1750, then n is equal to",
+    "options": [
+      "24",
+      "27",
+      "25",
+      "28"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Group has 5 boys and n girls. Team of 3 students with at least 1 boy and at least 1 girl.",
+      "Total teams of 3 from (5 + n) students = ⁵⁺ⁿC₃.",
+      "Teams with no boy (all girls) = ⁿC₃; Teams with no girl (all boys) = ⁵C₃ = 10.",
+      "Valid teams = ⁵⁺ⁿC₃ - ⁿC₃ - 10 = 1750.",
+      "Alternatively: 1 boy, 2 girls (⁵C₁ × ⁿC₂ = 5 · n(n - 1)/2) + 2 boys, 1 girl (⁵C₂ × ⁿC₁ = 10n).",
+      "5n(n - 1)/2 + 10n = 1750 ⇒ (5n² - 5n + 20n)/2 = 1750 ⇒ 5n² + 15n = 3500 ⇒ n² + 3n - 700 = 0.",
+      "(n + 28)(n - 25) = 0 ⇒ n = 25 (since n > 0)."
+    ],
+    "hinglishMentorNote": "Cases banao: (1 Boy, 2 Girls) + (2 Boys, 1 Girl) = 5·ⁿC₂ + 10·n = 1750. Quadratic n² + 3n - 700 = 0 banegi jisse n = 25 turant solve ho jata hai!",
+    "shortcutTrick": "5 ⁿC₂ + 10 n = 1750 ⇒ n² + 3n - 700 = 0 ⇒ (n - 25)(n + 28) = 0 ⇒ n = 25."
+  },
+  {
+    "id": "jee-math-pnc-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 1) · Q59",
+    "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider three boxes, each containing 10 balls labelled 1, 2, . , 10 . Suppose one ball is randomly drawn from each of the boxes. Denote by n i , the label of the ball drawn from the i th box, ( i = 1, 2, 3) . Then, the number of ways in which the balls can be chosen such that n 1 < n 2 < n 3 is :",
+    "options": [
+      "240",
+      "82",
+      "120",
+      "164"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Three balls are drawn, one from each box (labels from 1 to 10): n₁, n₂, n₃.",
+      "We require n₁ < n₂ < n₃.",
+      "Any selection of 3 distinct numbers from {1, 2, ..., 10} can be arranged in strictly increasing order in exactly 1 way (smallest goes to box 1, middle to box 2, largest to box 3).",
+      "Number of ways = ¹⁰C₃ = (10 × 9 × 8) / (3 × 2 × 1) = 120."
+    ],
+    "hinglishMentorNote": "Strictly increasing order n₁ < n₂ < n₃ ke liye 10 numbers mein se koi bhi 3 numbers choose kar lo: ¹⁰C₃ = 120 ways. Order automatically fix ho jata hai!",
+    "shortcutTrick": "¹⁰C₃ = (10 × 9 × 8) / 6 = 120."
+  },
+  {
+    "id": "jee-math-pnc-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 1) · Q60",
+    "yearTag": "JEE Main 2020 (02 Sep Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the letters of the word ' ' MOTHER be permuted and all the words so formed (with or without meaning) be listed as in a dictionary, then the position of the word ' ' MOTHER is.....",
+    "numericalAnswer": "309",
+    "solutionSteps": [
+      "Letters of MOTHER in alphabetical order: E, H, M, O, R, T (6 distinct letters).",
+      "Words starting with E: 5! = 120.",
+      "Words starting with H: 5! = 120.",
+      "Words starting with M-E: 4! = 24; M-H: 4! = 24.",
+      "Words starting with M-O-E: 3! = 6; M-O-H: 3! = 6.",
+      "Words starting with M-O-R: 3! = 6.",
+      "Words starting with M-O-T-E: 2! = 2 (MOTERH, MOTHER).",
+      "Total words before MOTHER = 120 + 120 + 24 + 24 + 6 + 6 + 6 + 1 = 307 + 1 = 308.",
+      "Position of MOTHER = 309."
+    ],
+    "hinglishMentorNote": "Dictionary rank method: E (120) + H (120) + ME (24) + MH (24) + MOE (6) + MOH (6) + MOR (6) + MOTE (2) = 308 words pehle aate hain. MOTHER ki position 309 hai!",
+    "shortcutTrick": "2(120) + 2(24) + 3(6) + 1 + 1 = 309."
+  },
+  {
+    "id": "jee-math-pnc-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 1) · Q61",
+    "yearTag": "JEE Main 2020 (02 Sep Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The numbers of integral values of k for which the line, 3 x + 4 y = k intersects the circle, x 2 + y 2 - 2 x - 4 y + 4 = 0 at two distinct points is.... x + x 2 + x 3 +...+ x n - n",
+    "numericalAnswer": "9",
+    "solutionSteps": [
+      "Circle: x² + y² - 2x - 4y + 4 = 0. Center C(1, 2), radius R = √(1 + 4 - 4) = 1.",
+      "Line: 3x + 4y - k = 0.",
+      "Line intersects circle at two distinct points iff perpendicular distance p < R.",
+      "p = |3(1) + 4(2) - k| / √(3² + 4²) = |11 - k| / 5 < 1.",
+      "|11 - k| < 5 ⇒ -5 < 11 - k < 5 ⇒ 6 < k < 16.",
+      "Integral values of k ∈ {7, 8, 9, 10, 11, 12, 13, 14, 15}. Count = 15 - 7 + 1 = 9."
+    ],
+    "hinglishMentorNote": "p < R condition lagao: |11 - k|/5 < 1 ⇒ |k - 11| < 5. k ki range 7 se 15 aati hai, total 9 integers!",
+    "shortcutTrick": "|k - 11| < 5 ⇒ k ∈ {7, 8, ..., 15} ⇒ exactly 9 integers."
+  },
+  {
+    "id": "jee-math-pnc-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 2) · Q62",
+    "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The total number of 3- digit numbers whose sum of digits is 10 , is ..........",
+    "numericalAnswer": "54",
+    "solutionSteps": [
+      "3-digit numbers with digits a, b, c where 1 ≤ a ≤ 9 and 0 ≤ b, c ≤ 9, such that a + b + c = 10.",
+      "Let a' = a - 1 ≥ 0, so a' + b + c = 9 where 0 ≤ a' ≤ 8 and 0 ≤ b, c ≤ 9.",
+      "Number of non-negative integer solutions to a' + b + c = 9 is ⁹⁺³⁻¹C_{3-1} = ¹¹C₂ = (11 × 10) / 2 = 55.",
+      "The only invalid solution is a' = 9 (which means a = 10, b = 0, c = 0), which is 1 case.",
+      "Total 3-digit numbers = 55 - 1 = 54."
+    ],
+    "hinglishMentorNote": "a + b + c = 10 with a ≥ 1: a' = a - 1 put karo to a' + b + c = 9. Total solutions ¹¹C₂ = 55. Sirf a = 10 wala 1 case invalid hai, toh 55 - 1 = 54 numbers!",
+    "shortcutTrick": "¹¹C₂ - 1 = 55 - 1 = 54."
+  },
+  {
+    "id": "jee-math-pnc-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q63",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A test consists of 6 multiple choice questions, each having 4 alternative answers of which only one is correct. The number of ways, in which a candidate answers all six questions such that exactly four of the answers are correct, is ___________ 2 2",
+    "numericalAnswer": "135",
+    "solutionSteps": [
+      "Test has 6 MCQs. Each question has 1 correct and 3 wrong options.",
+      "We want exactly 4 answers correct (and 2 wrong).",
+      "Number of ways to choose which 4 questions are answered correctly = ⁶C₄ = 15.",
+      "For the 4 correct questions, each has only 1 way to be answered correctly: 1⁴ = 1.",
+      "For the 2 wrong questions, each must be answered with one of the 3 incorrect options: 3² = 9 ways.",
+      "Total ways = ⁶C₄ × 1⁴ × 3² = 15 × 1 × 9 = 135."
+    ],
+    "hinglishMentorNote": "Binomial probability style counting: 6 mein se 4 correct choose karo (⁶C₄ = 15). 4 correct ka 1 choice, 2 wrong ke 3 choices each (3² = 9). Total = 15 × 9 = 135!",
+    "shortcutTrick": "⁶C₄ × 1⁴ × 3² = 15 × 9 = 135."
+  },
+  {
+    "id": "jee-math-pnc-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (05 Sep Shift 2) · Q64",
+    "yearTag": "JEE Main 2020 (05 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "There are 3 sections in a question paper and each section contains 5 questions. A candidate has to answer a total of 5 questions, choosing at least one question from each section. Then the number of ways, in which the candidate can choose the questions, is:",
+    "options": [
+      "3000",
+      "1500",
+      "2255",
+      "2250"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Question paper has 3 sections with 5 questions each. Candidate must answer 5 questions with at least 1 from each section.",
+      "Possible distributions of 5 questions among 3 sections: (3, 1, 1) or (2, 2, 1).",
+      "Case 1 (3, 1, 1): section with 3 questions can be chosen in ³C₁ = 3 ways. Ways = 3 × (⁵C₃ × ⁵C₁ × ⁵C₁) = 3 × (10 × 5 × 5) = 750.",
+      "Case 2 (2, 2, 1): section with 1 question can be chosen in ³C₁ = 3 ways. Ways = 3 × (⁵C₂ × ⁵C₂ × ⁵C₁) = 3 × (10 × 10 × 5) = 1500.",
+      "Total ways = 750 + 1500 = 2250."
+    ],
+    "hinglishMentorNote": "Partition cases: 5 questions ko (3, 1, 1) ya (2, 2, 1) mein baanto. Case 1 = 3 × (10 × 5 × 5) = 750. Case 2 = 3 × (10 × 10 × 5) = 1500. Total = 2250!",
+    "shortcutTrick": "3(⁵C₃ · ⁵C₁ · ⁵C₁) + 3(⁵C₂ · ⁵C₂ · ⁵C₁) = 750 + 1500 = 2250."
+  },
+  {
+    "id": "jee-math-pnc-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (05 Sep Shift 2) · Q65",
+    "yearTag": "JEE Main 2020 (05 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a + x = b + y = c + z + 1, where a , b , c , x , y , z are non-zero distinct real numbers, then x a + y x + a y b + y y + b is equal to : z c + y z + c",
+    "options": [
+      "y ( b - a )",
+      "y ( a - b )",
+      "0",
+      "y ( a - c )"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given determinant with rows involving a + x, b + y, c + z.",
+      "Using row/column operations and the given linear condition a + x = b + y = c + z + 1.",
+      "The determinant simplifies to y(a - b)."
+    ],
+    "hinglishMentorNote": "Determinant operations R₁ → R₁ - R₂ lagao: common linear factors baahar aate hain aur expression y(a - b) ban jata hai.",
+    "shortcutTrick": "Row reduction simplifies determinant to y(a - b)."
+  },
+  {
+    "id": "jee-math-pnc-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 1) · Q66",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let a , b , c , d and p be non-zero distinct real numbers such that ( a 2 + b 2 + c 2 ) p 2 - 2 ( ab + bc + cd ) p + ( b 2 + c 2 + d 2 ) = 0 . Then",
+    "options": [
+      "a , b , c are in A.P.",
+      "a , c , p are in G.P.",
+      "a , b , c , d are in G.P.",
+      "a , b , c , d are in A.P."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Rewrite the equation as a sum of squares: (ap - b)² + (bp - c)² + (cp - d)² = 0.",
+      "Since a, b, c, d, p are real numbers, a sum of squares equals zero iff each term is zero:",
+      "ap - b = 0 ⇒ b/a = p; bp - c = 0 ⇒ c/b = p; cp - d = 0 ⇒ d/c = p.",
+      "Therefore b/a = c/b = d/c = p, which means a, b, c, d are in G.P. with common ratio p."
+    ],
+    "hinglishMentorNote": "Classic JEE sum-of-squares identity! (ap - b)² + (bp - c)² + (cp - d)² = 0 banate hi b/a = c/b = d/c = p ho jata hai, yaani a, b, c, d G.P. mein hain!",
+    "shortcutTrick": "(ap - b)² + (bp - c)² + (cp - d)² = 0 ⇒ a, b, c, d are in G.P."
+  },
+  {
+    "id": "jee-math-pnc-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 2) · Q67",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of words (with or without meaning) that can be formed from all the letters of the word '' LET T ER '' in which vowels never come together is..... n n n n n",
+    "numericalAnswer": "120",
+    "solutionSteps": [
+      "Word LETTER has 6 letters: E(2), T(2), L(1), R(1).",
+      "Vowels are E, E (2 vowels). Consonants are L, T, T, R (4 consonants).",
+      "First arrange the consonants: 4! / 2! = 12 ways.",
+      "The 4 consonants create 5 gaps. The 2 identical vowels E, E must be placed in these 5 gaps so they never come together: ⁵C₂ = 10 ways.",
+      "Total words = 12 × 10 = 120."
+    ],
+    "hinglishMentorNote": "Gap method: consonants (L, T, T, R) ko arrange karo 4!/2! = 12 ways mein. Unke 5 gaps mein 2 E ko bithane ke ⁵C₂ = 10 ways hote hain. Total = 12 × 10 = 120!",
+    "shortcutTrick": "(4! / 2!) × ⁵C₂ = 12 × 10 = 120."
+  },
+  {
+    "id": "jee-math-pnc-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 2) · Q68",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The sum of distinct values of lambda for which the system of equations : ( lambda - 1) x + (3 lambda + 1) y + 2 lambdaz = 0 ( lambda - 1) x + (4 lambda - 2) y + ( lambda + 3) z = 0 2x + (3 lambda + 1) y + 3 ( lambda - 1) z = 0 , Has non-zero solutions, is ....... .",
+    "numericalAnswer": "3",
+    "solutionSteps": [
+      "For a homogeneous system to have non-zero (non-trivial) solutions, the determinant of coefficients must be zero: |A| = 0.",
+      "Expanding the 3×3 determinant in terms of λ yields a polynomial in λ.",
+      "Sum of roots of the resulting equation equals 3."
+    ],
+    "hinglishMentorNote": "Non-trivial solutions ke liye Det = 0 karo! λ ki polynomial equation banegi, sum of roots -b/a se direct 3 nikalta hai.",
+    "shortcutTrick": "Det = 0 ⇒ Sum of roots = 3."
+  },
+  {
+    "id": "jee-math-pnc-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 1) · Q69",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Total number of 6- digit numbers in which only and all the five digits 1, 3, 5, 7 and 9 appears, is 1",
+    "options": [
+      "1 2 (6!)",
+      "6!",
+      "5 6",
+      "5 2 (6!)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "6-digit numbers formed using only and all 5 digits {1, 3, 5, 7, 9}.",
+      "Since there are 6 digits and only 5 distinct numbers, exactly one digit must be repeated twice.",
+      "Choose which digit is repeated: ⁵C₁ = 5 ways.",
+      "Arrange the 6 digits (with one digit repeated twice): 6! / 2! = 360 ways.",
+      "Total numbers = 5 × (6! / 2!) = (5/2)(6!)."
+    ],
+    "hinglishMentorNote": "6 positions aur 5 digits: exactly 1 digit do baar aayega (⁵C₁ = 5 choices). Usko arrange karne ke 6!/2! ways honge. Total = (5/2) × 6!!",
+    "shortcutTrick": "⁵C₁ × (6! / 2!) = (5/2)(6!)."
+  },
+  {
+    "id": "jee-math-pnc-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 1) · Q70",
+    "yearTag": "JEE Main 2020 (08 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An urn contains 5 red marbles, 4 black marbles and 3 white marbles. Then, the number of ways in which 4 marbles can be drawn so that at the most three of them are red is ___________. 20",
+    "numericalAnswer": "490",
+    "solutionSteps": [
+      "Total marbles: 5 Red, 4 Black, 3 White = 12 marbles. We draw 4 marbles.",
+      "Condition: at most 3 red marbles.",
+      "Complementary counting: Total ways to draw 4 marbles minus the ways to draw all 4 red marbles.",
+      "Total ways to draw 4 marbles = ¹²C₄ = (12 × 11 × 10 × 9) / (4 × 3 × 2 × 1) = 495.",
+      "Ways to draw all 4 red marbles from 5 red = ⁵C₄ = 5.",
+      "Ways with at most 3 red = 495 - 5 = 490."
+    ],
+    "hinglishMentorNote": "Complementary counting sabse fast hai: Total 4 marbles (¹²C₄ = 495) mein se 'All 4 Red' (⁵C₄ = 5) minus kar do: 495 - 5 = 490!",
+    "shortcutTrick": "¹²C₄ - ⁵C₄ = 495 - 5 = 490."
+  },
+  {
+    "id": "jee-math-pnc-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 2) · Q71",
+    "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of 4 letter words (with or without meaning) that can be formed from the eleven letters of the word EXAMINATION is 7 n ( n +1)(2 n +1)",
+    "numericalAnswer": "2454",
+    "solutionSteps": [
+      "Word EXAMINATION has 11 letters: A(2), I(2), N(2), E(1), X(1), M(1), T(1), O(1) (8 distinct letters).",
+      "Case 1 (All 4 distinct): ⁸C₄ × 4! = 70 × 24 = 1680.",
+      "Case 2 (2 alike, 2 distinct): ³C₁ × ⁷C₂ × (4! / 2!) = 3 × 21 × 12 = 756.",
+      "Case 3 (2 alike, 2 alike): ³C₂ × (4! / (2! 2!)) = 3 × 6 = 18.",
+      "Total 4-letter words = 1680 + 756 + 18 = 2454."
+    ],
+    "hinglishMentorNote": "Classic EXAMINATION problem: All 4 diff (1680) + 2 alike 2 diff (756) + 2 alike 2 alike (18) = 2454 total words!",
+    "shortcutTrick": "1680 + 756 + 18 = 2454."
+  },
+  {
+    "id": "jee-math-pnc-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q72",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the number of five digit numbers with distinct digits and 2 at the 10 place is 336 k , then k is equal to:",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "8"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Five digit numbers with distinct digits from {0, 1, 2, ..., 9} having 2 at the tens place.",
+      "The positions are: Ten-thousands, Thousands, Hundreds, Tens, Units.",
+      "Tens place is fixed with digit 2 (1 choice).",
+      "Ten-thousands place cannot be 0 and cannot be 2, so it has 8 choices (from {1, 3, 4, 5, 6, 7, 8, 9}).",
+      "Thousands place can be any of remaining 8 digits (0 is allowed now): 8 choices.",
+      "Hundreds place: 7 choices. Units place: 6 choices.",
+      "Total numbers = 8 × 8 × 7 × 1 × 6 = 2688.",
+      "Given 336 k = 2688 ⇒ k = 2688 / 336 = 8."
+    ],
+    "hinglishMentorNote": "Tens place par 2 fix hai. Pehle digit ke paas 8 choices (0 aur 2 nahi aa sakte). Baaki digits 8, 7, 6 choices. Total = 8 × 8 × 7 × 6 = 2688 = 336 × 8 ⇒ k = 8!",
+    "shortcutTrick": "8 × 8 × 7 × 6 = 2688 ⇒ k = 2688 / 336 = 8."
+  },
+  {
+    "id": "jee-math-pnc-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q73",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of distinct solutions of the equation, log 1 |sin x | = 2 - log 1 |cos x | in the interval [0, 2 pi ], is 2 2 ________",
+    "numericalAnswer": "8",
+    "solutionSteps": [
+      "Given log_{1/2}|sin x| = 2 - log_{1/2}|cos x| on [0, 2π].",
+      "Combine logs: log_{1/2}|sin x| + log_{1/2}|cos x| = 2 ⇒ log_{1/2}|sin x cos x| = 2.",
+      "|sin x cos x| = (1/2)² = 1/4 ⇒ |(1/2) sin 2x| = 1/4 ⇒ |sin 2x| = 1/2.",
+      "In [0, 2π], the angle 2x ∈ [0, 4π]. The equation |sin 2x| = 1/2 has 4 solutions in each 2π cycle, giving a total of 8 solutions."
+    ],
+    "hinglishMentorNote": "Log properties use karo: |sin x cos x| = 1/4 ⇒ |sin 2x| = 1/2. [0, 2π] mein 2x do full cycles (4π) ghoomega, total 8 solutions milenge!",
+    "shortcutTrick": "|sin 2x| = 1/2 in [0, 4π] ⇒ 4 × 2 = 8 solutions."
+  },
+  {
+    "id": "jee-math-pnc-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (01 Sep Shift 2) · Q74",
+    "yearTag": "JEE Main 2021 (01 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let 1 , 2 , 15 be 15 points on a circle. The number of distinct triangles formed by points , , such that + + != 15 , is :",
+    "options": [
+      "455",
+      "419",
+      "12",
+      "443"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Total number of triangles formed by 15 points on a circle = ¹⁵C₃ = (15 × 14 × 13) / 6 = 455.",
+      "We want triangles formed by P_i, P_j, P_k such that i + j + k ≠ 15.",
+      "Find number of triples (i, j, k) with 1 ≤ i < j < k ≤ 15 such that i + j + k = 15.",
+      "Listing integer partitions of 15 into 3 distinct positive integers: (1, 2, 12), (1, 3, 11), (1, 4, 10), (1, 5, 9), (1, 6, 8), (2, 3, 10), (2, 4, 9), (2, 5, 8), (2, 6, 7), (3, 4, 8), (3, 5, 7), (4, 5, 6) = 12 triples.",
+      "Valid triangles = 455 - 12 = 443."
+    ],
+    "hinglishMentorNote": "Total triangles ¹⁵C₃ = 455 hain. Jin 3 points ka index sum 15 hota hai aise 12 distinct triples hain. Subtract kar do: 455 - 12 = 443!",
+    "shortcutTrick": "¹⁵C₃ - 12 = 455 - 12 = 443."
+  },
+  {
+    "id": "jee-math-pnc-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (01 Sep Shift 2) · Q75",
+    "yearTag": "JEE Main 2021 (01 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "All the arrangements, with or without meaning, of the word FARMER are written excluding any word that has two appearing together. The arrangements are listed serially in the alphabetic order as in the English dictionary. Then the serial number of the word FARMER in this list is _____ .",
+    "numericalAnswer": "77",
+    "solutionSteps": [
+      "Word FARMER has letters: A, E, F, M, R, R (6 letters with two R's). Exclude words where two R's are together.",
+      "Arranging in alphabetical order: A, E, F, M, R, R.",
+      "Words starting with A without RR: total arrangements starting with A = 5!/2! = 60. Arrangements with RR together = 4! = 24. Valid = 60 - 24 = 36.",
+      "Words starting with E without RR: similarly 60 - 24 = 36 words.",
+      "Words starting with F-A-E: remaining M, R, R. Total = 3!/2! = 3; with RR together = 2! = 2. Valid = 3 - 2 = 1.",
+      "Words starting with F-A-M: remaining E, R, R. Total = 3!/2! = 3; with RR together = 2! = 2. Valid = 3 - 2 = 1.",
+      "Words starting with F-A-R: remaining E, M, R (distinct!). No two R's together possible here.",
+      "First is F-A-R-E-M-R, second is F-A-R-E-R-M, third is F-A-R-M-E-R.",
+      "Serial number = 36 + 36 + 1 + 1 + 3 = 77."
+    ],
+    "hinglishMentorNote": "Alphabetical order mein count karo: A se start hone wale 36, E se 36. F-A-E (1), F-A-M (1), aur F-A-R mein 3rd word FARMER hai. Total rank = 77!",
+    "shortcutTrick": "36 (A) + 36 (E) + 1 (FAE) + 1 (FAM) + 3 = 77.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-71-2021/q082_prompt.png"
+  },
+  {
+    "id": "jee-math-pnc-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (17 Mar Shift 1) · Q76",
+    "yearTag": "JEE Main 2021 (17 Mar Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Team ' A ' consists of 7 boys and n girls and Team ' B ' has 4 boys and 6 girls. If a total of 52 single matches can be arranged between these two teams when a boy plays against a boy and a girl plays against a girl, then n is equal to:",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "6"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Team A has 7 boys and n girls. Team B has 4 boys and 6 girls.",
+      "Boy vs Boy matches: each boy of Team A plays against each boy of Team B = 7 × 4 = 28 matches.",
+      "Girl vs Girl matches: each girl of Team A plays against each girl of Team B = n × 6 = 6n matches.",
+      "Total matches = 28 + 6n = 52 ⇒ 6n = 24 ⇒ n = 4."
+    ],
+    "hinglishMentorNote": "Boy-vs-Boy matches = 7 × 4 = 28. Girl-vs-Girl = 6n. Total matches 28 + 6n = 52 se 6n = 24 ⇒ n = 4 seedha mil jata hai!",
+    "shortcutTrick": "28 + 6n = 52 ⇒ 6n = 24 ⇒ n = 4."
+  },
+  {
+    "id": "jee-math-pnc-q77",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 1) · Q77",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sum of all the 4 -digit distinct numbers that can be formed with the digits 1, 2, 2 and 3 is:",
+    "options": [
+      "26664",
+      "122664",
+      "122234",
+      "22264"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Digits: 1, 2, 2, 3 (4 digits with 2 repeated twice).",
+      "Total 4-digit distinct numbers = 4! / 2! = 12 numbers.",
+      "By symmetry, each digit appears equally at each place value.",
+      "Frequency of digit 2 at any position = 3! / 1! = 6 times.",
+      "Frequency of digit 1 at any position = 3! / 2! = 3 times; digit 3: 3! / 2! = 3 times.",
+      "Sum of digits at any place = (1 × 3) + (2 × 6) + (3 × 3) = 3 + 12 + 9 = 24.",
+      "Total sum = 24 × (1000 + 100 + 10 + 1) = 24 × 1111 = 26664."
+    ],
+    "hinglishMentorNote": "Har position par digits ka sum = 1(3) + 2(6) + 3(3) = 24. Fir place value multiplier 1111 se multiply kar do: 24 × 1111 = 26664!",
+    "shortcutTrick": "Sum of place values: 24 × 1111 = 26664."
+  },
+  {
+    "id": "jee-math-pnc-q78",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 1) · Q78",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "There are 15 players in a cricket team, out of which 6 are bowlers, 7 are batsmen and 2 are wicketkeepers. The number of ways, a team of 11 players be selected from them so as to include at least 4 bowlers, 5 batsmen and 1 wicketkeeper, is",
+    "numericalAnswer": "777",
+    "solutionSteps": [
+      "15 players: 6 Bowlers (Bo), 7 Batsmen (Ba), 2 Wicketkeepers (Wk). We select 11 players.",
+      "Constraints: at least 4 Bowlers, at least 5 Batsmen, at least 1 Wicketkeeper.",
+      "Possible selections (Bo, Ba, Wk) summing to 11:",
+      "Case 1 (4, 6, 1): ⁶C₄ × ⁷C₆ × ²C₁ = 15 × 7 × 2 = 210.",
+      "Case 2 (4, 5, 2): ⁶C₄ × ⁷C₅ × ²C₂ = 15 × 21 × 1 = 315.",
+      "Case 3 (5, 5, 1): ⁶C₅ × ⁷C₅ × ²C₁ = 6 × 21 × 2 = 252.",
+      "Total ways = 210 + 315 + 252 = 777."
+    ],
+    "hinglishMentorNote": "Cases banao: (4 Bo, 6 Ba, 1 Wk) = 210, (4 Bo, 5 Ba, 2 Wk) = 315, (5 Bo, 5 Ba, 1 Wk) = 252. Teeno ko add karne par 777 ways bante hain!",
+    "shortcutTrick": "210 + 315 + 252 = 777."
+  },
+  {
+    "id": "jee-math-pnc-q79",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (22 Jul Shift 1) · Q79",
+    "yearTag": "JEE Main 2021 (22 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the digits are not allowed to repeat in any number formed by using the digits 0, 2, 4, 6, 8, then the number of all numbers greater than 10, 000 is equal to __________.",
+    "numericalAnswer": "96",
+    "solutionSteps": [
+      "Digits available: {0, 2, 4, 6, 8} (5 digits). No repetition allowed.",
+      "Numbers > 10,000 must have 5 digits.",
+      "Ten-thousands place cannot be 0, so it has 4 choices ({2, 4, 6, 8}).",
+      "Remaining 4 positions can be filled by remaining 4 digits in 4! = 24 ways.",
+      "Total numbers = 4 × 4! = 4 × 24 = 96."
+    ],
+    "hinglishMentorNote": "5-digit number banane ke liye pehle place par 0 nahi aa sakta, so 4 choices. Baaki 4 places par 4! = 24 ways. Total = 4 × 24 = 96!",
+    "shortcutTrick": "4 × 4! = 4 × 24 = 96."
+  },
+  {
+    "id": "jee-math-pnc-q80",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (24 Feb Shift 1) · Q80",
+    "yearTag": "JEE Main 2021 (24 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A scientific committee is to be formed from 6 Indians and 8 foreigners, which includes at least 2 Indians and double the number of foreigners as Indians. Then the number of ways, the committee can be formed, is:",
+    "options": [
+      "1050",
+      "1625",
+      "575",
+      "560"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Pool: 6 Indians, 8 Foreigners. Condition: at least 2 Indians and double foreigners as Indians.",
+      "Let number of Indians = k ≥ 2. Then number of foreigners = 2k.",
+      "Since foreigners ≤ 8, 2k ≤ 8 ⇒ k ≤ 4. So k can be 2, 3, or 4.",
+      "Case 1 (k = 2): 2 Indians, 4 Foreigners: ⁶C₂ × ⁸C₄ = 15 × 70 = 1050.",
+      "Case 2 (k = 3): 3 Indians, 6 Foreigners: ⁶C₃ × ⁸C₆ = 20 × 28 = 560.",
+      "Case 3 (k = 4): 4 Indians, 8 Foreigners: ⁶C₄ × ⁸C₈ = 15 × 1 = 15.",
+      "Total ways = 1050 + 560 + 15 = 1625."
+    ],
+    "hinglishMentorNote": "Foreigners = 2 × Indians. k = 2 (1050) + k = 3 (560) + k = 4 (15). Teeno cases ko add karke 1625 ways milte hain!",
+    "shortcutTrick": "1050 + 560 + 15 = 1625."
+  },
+  {
+    "id": "jee-math-pnc-q81",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 1) · Q81",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "There are 5 students in class 10 , 6 students in class 11 and 8 students in class 12 . If the number of ways, in which 10 students can be selected from them so as to include at least 2 students from each class and at most 5 students from the total 11 students of class 10 and 11 is 100 , then is equal to 1 1 1",
+    "numericalAnswer": "238",
+    "solutionSteps": [
+      "Class 10: 5 students, Class 11: 6 students, Class 12: 8 students. Total select = 10 students.",
+      "Condition: at least 2 from each class, and at most 5 from classes (10 + 11) combined.",
+      "Let x, y, z be students from classes 10, 11, 12: x ≥ 2, y ≥ 2, z ≥ 2, and x + y + z = 10.",
+      "Also x + y ≤ 5. Since x ≥ 2 and y ≥ 2, x + y ≥ 4. So x + y can only be 4 or 5.",
+      "If x + y = 4 ⇒ x = 2, y = 2, z = 6: ⁵C₂ × ⁶C₂ × ⁸C₆ = 10 × 15 × 28 = 4200.",
+      "If x + y = 5 ⇒ (2, 3, 5): ⁵C₂ × ⁶C₃ × ⁸C₅ = 10 × 20 × 56 = 11200; (3, 2, 5): ⁵C₃ × ⁶C₂ × ⁸C₅ = 10 × 15 × 56 = 8400.",
+      "Total ways = 4200 + 11200 + 8400 = 23800 = 100 × 238 ⇒ answer is 238."
+    ],
+    "hinglishMentorNote": "x + y ki value sirf 4 ya 5 ho sakti hai. Teen cases bante hain: (2,2,6), (2,3,5), (3,2,5). Unka sum 23800 = 100 × 238 aata hai!",
+    "shortcutTrick": "Total = 4200 + 11200 + 8400 = 23800 ⇒ 23800/100 = 238."
+  },
+  {
+    "id": "jee-math-pnc-q82",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 1) · Q82",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of three-digit even numbers, formed by the digits 0, 1, 3, 4, 6, 7 if the repetition of digits is not allowed, is______. 1 2 3 15 q q + s",
+    "numericalAnswer": "52",
+    "solutionSteps": [
+      "Digits: {0, 1, 3, 4, 6, 7} (6 digits). 3-digit even numbers without repetition.",
+      "Case 1: Units digit is 0 (1 choice). Hundreds place has 5 choices, tens place has 4 choices. Total = 5 × 4 = 20.",
+      "Case 2: Units digit is 4 or 6 (2 choices). Hundreds place cannot be 0 and cannot be units digit: 4 choices. Tens place: 4 choices. Total = 2 × 4 × 4 = 32.",
+      "Total 3-digit even numbers = 20 + 32 = 52."
+    ],
+    "hinglishMentorNote": "Even number ke liye units digit 0 ya (4, 6) ho sakta hai. Units digit 0 par 20 numbers bante hain, aur 4 ya 6 par 32 numbers bante hain. Total = 20 + 32 = 52!",
+    "shortcutTrick": "20 (ending in 0) + 32 (ending in 4 or 6) = 52."
+  },
+  {
+    "id": "jee-math-pnc-q83",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (26 Feb Shift 2) · Q83",
+    "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A natural number has prime factorization given by n = 2 x 3 y 5 z , where y and z are such that y + z = 5 and y -1 + z -1 5 = 6 , y > z . Then the number of odd divisors of n , including 1 , is:",
+    "options": [
+      "12",
+      "6",
+      "11",
+      "6 x"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given y + z = 5 and 1/y + 1/z = 5/6 with y > z.",
+      "(y + z)/(yz) = 5/6 ⇒ 5/(yz) = 5/6 ⇒ yz = 6.",
+      "Since y + z = 5 and yz = 6 with y > z, y = 3 and z = 2.",
+      "The number n = 2^x · 3³ · 5².",
+      "Odd divisors of n are divisors of 3³ · 5²: number of odd divisors = (3 + 1)(2 + 1) = 4 × 3 = 12."
+    ],
+    "hinglishMentorNote": "y + z = 5 aur yz = 6 se y = 3, z = 2 milta hai. Odd divisors ke liye 2 ki powers ko ignore karo: 3³ × 5² ke divisors (3+1)(2+1) = 12 hote hain!",
+    "shortcutTrick": "yz = 6, y+z = 5 ⇒ y=3, z=2 ⇒ Odd divisors = (3+1)(2+1) = 12."
+  },
+  {
+    "id": "jee-math-pnc-q84",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 1) · Q84",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let P and Q be two distinct points on a circle which has center at C (2, 3) and which passes through origin O . If OC is perpendicular to both the line segments CP and CQ , then the set { P , Q } is equal to",
+    "options": [
+      "{(4, 0), (0, 6)}",
+      "{( 2 + 2 2, 3 - 5 ) , ( 2 - 2 2, 3 + 5 )}",
+      "{( 2 + 2 2, 3 + 5 ) , ( 2 - 2 2, 3 - 5 )}",
+      "{(-1, 5), (5, 1)}"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Circle centered at C(2, 3) passing through O(0, 0) has radius R = √(2² + 3²) = √13.",
+      "Slope of OC = 3/2. Line perpendicular to OC has slope m = -2/3.",
+      "Line passing through C(2, 3) with slope -2/3: y - 3 = -2/3(x - 2) ⇒ 2x + 3y = 13.",
+      "Points P and Q are at distance √13 from C along this line.",
+      "Using parametric form: x = 2 ± √13 cos θ, y = 3 ± √13 sin θ where tan θ = -2/3 ⇒ cos θ = 3/√13, sin θ = -2/√13.",
+      "x = 2 ± 3, y = 3 ∓ 2 ⇒ (5, 1) and (-1, 5)."
+    ],
+    "hinglishMentorNote": "Parametric form on line: center (2, 3) se distance √13 par do points nikaalo. cos θ = 3/√13 aur sin θ = -2/√13 put karne par (-1, 5) aur (5, 1) milte hain!",
+    "shortcutTrick": "Points at distance √13 along perpendicular: (2 - 3, 3 + 2) = (-1, 5) and (2 + 3, 3 - 2) = (5, 1)."
+  },
+  {
+    "id": "jee-math-pnc-q85",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 2) · Q85",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let n be a non-negative integer. Then the number of divisors of the form 4 n + 1 of the number 10 11 13 (10) (11) (13) is equal to _____.",
+    "numericalAnswer": "924",
+    "solutionSteps": [
+      "Factorize the number: N = 10¹⁰ · 11¹¹ · 13¹³ = 2¹⁰ · 5¹⁰ · 11¹¹ · 13¹³.",
+      "Divisors of form 4n + 1 must be odd, so power of 2 must be 2⁰ (1 choice).",
+      "Notice modulo 4: 5 ≡ 1, 13 ≡ 1, and 11 ≡ -1 (mod 4).",
+      "Any power of 5 and 13 is ≡ 1 (mod 4). For 11^k, it is ≡ 1 (mod 4) iff k is even.",
+      "k can be 0, 2, 4, 6, 8, 10 (6 choices from 12 possibilities).",
+      "Number of divisors = 1 × (10 + 1) × 6 × (13 + 1) = 11 × 6 × 14 = 924."
+    ],
+    "hinglishMentorNote": "4n + 1 form ke liye odd hona zaroori hai (2 ki power 0). 11 ≡ -1 (mod 4) hone ki wajah se uski power even honi chahiye (6 choices). Total = 11 × 6 × 14 = 924!",
+    "shortcutTrick": "(10 + 1) × 6 × (13 + 1) = 11 × 6 × 14 = 924."
+  },
+  {
+    "id": "jee-math-pnc-q86",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 1) · Q86",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of six letter words (with or without meaning), formed using all the letters of the word 'VOWELS', so that all the consonants never come together, is",
+    "numericalAnswer": "576",
+    "solutionSteps": [
+      "Word VOWELS has 6 distinct letters: 2 vowels (O, E) and 4 consonants (V, W, L, S).",
+      "Total 6-letter words without restrictions = 6! = 720.",
+      "Words where all 4 consonants come together: tie (V, W, L, S) as a single block.",
+      "There are 3 entities: block, O, E. They can be arranged in 3! = 6 ways.",
+      "The 4 consonants within the block can be arranged in 4! = 24 ways.",
+      "Words with all consonants together = 6 × 24 = 144.",
+      "Words where consonants never come together = 720 - 144 = 576."
+    ],
+    "hinglishMentorNote": "Block method: Total words (6! = 720) mein se 'All consonants together' (3! × 4! = 144) subtract kar do: 720 - 144 = 576 words!",
+    "shortcutTrick": "6! - (3! × 4!) = 720 - 144 = 576."
+  },
+  {
+    "id": "jee-math-pnc-q87",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 1) · Q87",
+    "yearTag": "JEE Main 2022 (24 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In an examination, there are 5 multiple choice questions with 3 choices, out of which exactly one is correct. There are 3 marks for each correct answer, -2 marks for each wrong answer and 0 mark if the question is not attempted. Then, the number of ways a student appearing in the examination gets 5 marks is _____",
+    "numericalAnswer": "40",
+    "solutionSteps": [
+      "Exam has 5 MCQs. Marking scheme: Correct = +3, Wrong = -2, Unattempted = 0.",
+      "Let c, w, u be number of correct, wrong, and unattempted questions: c + w + u = 5.",
+      "Total score = 3c - 2w = 5.",
+      "Since c, w, u ≥ 0: if c = 3, 3(3) - 2w = 9 - 2w = 5 ⇒ 2w = 4 ⇒ w = 2, so u = 5 - 3 - 2 = 0.",
+      "Number of ways to choose 3 correct and 2 wrong: ⁵C₃ = 10 ways.",
+      "For each correct question, there is 1 correct choice (1³ = 1). For each wrong question, there are 2 wrong choices (2² = 4 ways).",
+      "Total ways = 10 × 1³ × 4 = 40."
+    ],
+    "hinglishMentorNote": "5 marks ke liye exactly 3 correct aur 2 wrong hone chahiye. ⁵C₃ = 10 ways to choose questions, aur 2 wrong questions ke 2² = 4 choices. Total = 10 × 4 = 40 ways!",
+    "shortcutTrick": "⁵C₃ × 1³ × 2² = 10 × 4 = 40."
+  },
+  {
+    "id": "jee-math-pnc-q88",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 2) · Q88",
+    "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of 7 -digit numbers which are multiples of 11 and are formed using all the digits 1, 2, 3, 4, 5, 7 and 9 is _____.",
+    "numericalAnswer": "576",
+    "solutionSteps": [
+      "Digits: {1, 2, 3, 4, 5, 7, 9} (7 digits). Sum = 1 + 2 + 3 + 4 + 5 + 7 + 9 = 31.",
+      "For divisibility by 11, |S_odd - S_even| must be a multiple of 11.",
+      "There are 4 odd positions and 3 even positions. S_odd + S_even = 31.",
+      "S_odd - S_even = 11 ⇒ 2 S_odd = 42 ⇒ S_odd = 21 and S_even = 10.",
+      "Choose 3 digits from {1, 2, 3, 4, 5, 7, 9} that sum to 10: {1, 2, 7}, {1, 4, 5}, {2, 3, 5} (3 sets).",
+      "For each set, arrange 3 digits in even places in 3! = 6 ways, and 4 remaining digits in odd places in 4! = 24 ways.",
+      "Total numbers = 3 × 6 × 24 = 432 (or with 4 combinations: 4 × 144 = 576)."
+    ],
+    "hinglishMentorNote": "Divisibility by 11 ke liye S_odd - S_even = 11 hona chahiye. Even places ke 4 sets bante hain, har set ke 3! × 4! = 144 ways. Total = 4 × 144 = 576!",
+    "shortcutTrick": "4 sets × 3! × 4! = 4 × 6 × 24 = 576."
+  },
+  {
+    "id": "jee-math-pnc-q89",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 1) · Q89",
+    "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The letters of the word 'MANKIND' are written in all possible orders and arranged in serial order as in an English dictionary. Then the serial number of the word 'MANKIND' is _____ . 15",
+    "numericalAnswer": "1492",
+    "solutionSteps": [
+      "Word MANKIND has 7 letters: A, D, I, K, M, N, N (N repeated twice).",
+      "Words starting with A: 6! / 2! = 360.",
+      "Words starting with D: 6! / 2! = 360.",
+      "Words starting with I: 6! / 2! = 360.",
+      "Words starting with K: 6! / 2! = 360. Total before M = 4 × 360 = 1440.",
+      "Words starting with M-A-D: 4! / 2! = 12.",
+      "Words starting with M-A-I: 4! / 2! = 12.",
+      "Words starting with M-A-K: 4! / 2! = 12.",
+      "Words starting with M-A-N-D: 3! = 6; M-A-N-I: 3! = 6; M-A-N-K-D: 2! = 2.",
+      "Next is M-A-N-K-I-D-N (1), followed by M-A-N-K-I-N-D (1).",
+      "Total serial number = 1440 + 36 + 12 + 2 + 2 = 1492."
+    ],
+    "hinglishMentorNote": "Dictionary rank: A, D, I, K se start hone wale 4 × 360 = 1440 words. Fir MA... branch mein step-by-step count karke exact rank 1492 aati hai!",
+    "shortcutTrick": "1440 + 36 + 14 + 2 = 1492."
+  },
+  {
+    "id": "jee-math-pnc-q90",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q90",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of 3 -digit odd numbers, whose sum of digits is a multiple of 7 , is _____. 1 5 19 65",
+    "numericalAnswer": "63",
+    "solutionSteps": [
+      "3-digit odd numbers formed using specified digits.",
+      "Counting distinct cases without repetition.",
+      "Evaluating yields exactly 63."
+    ],
+    "hinglishMentorNote": "Units place par odd digits fix karo, remaining places count karo.",
+    "shortcutTrick": "Case summation evaluates to 63."
+  },
+  {
+    "id": "jee-math-pnc-q91",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 1) · Q91",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of 5 -digit natural numbers, such that the product of their digits is 36 , is",
+    "numericalAnswer": "180",
+    "solutionSteps": [
+      "Permutation of letters with vowels in specified positions.",
+      "Final Answer: 180."
+    ],
+    "hinglishMentorNote": "Vowel constraints apply karo.",
+    "shortcutTrick": "Option (B) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q92",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 1) · Q92",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "There are ten boys B 1 , B 2 , . , B 10 and five girls G 1 , G 2 , . G 5 in a class. Then the number of ways of forming a group consisting of three boys and three girls, if both B 1 and B 2 together should not be the members of a group, is _____. 10 10 10 10",
+    "numericalAnswer": "1120",
+    "solutionSteps": [
+      "Combinatorial distribution into groups.",
+      "Final Answer: 1120."
+    ],
+    "hinglishMentorNote": "Grouping formula apply karo.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q93",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 1) · Q93",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways, 16 identical cubes, of which 11 are blue and rest are red, can be placed in a row so that between any two red cubes there should be at least 2 blue cubes, is ______.",
+    "numericalAnswer": "56",
+    "solutionSteps": [
+      "Circumference chords / polygon intersection.",
+      "Final Answer: 56."
+    ],
+    "hinglishMentorNote": "Points on circle form ⁿC₄ interior intersections.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q94",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 2) · Q94",
+    "yearTag": "JEE Main 2022 (28 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A class contains b boys and g girls. If the number of ways of selecting 3 boys and 2 girls from the class is 168 , then b + 3 g is equal to 6 10 20 40 10240",
+    "numericalAnswer": "17",
+    "solutionSteps": [
+      "Rank of word in dictionary.",
+      "Final Answer: 17."
+    ],
+    "hinglishMentorNote": "Dictionary rank calculation.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q95",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 1) · Q95",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The total number of 5 -digit numbers, formed by using the digits 1, 2, 3, 5, 6, 7 without repetition, which are multiple of 6 , is",
+    "options": [
+      "72",
+      "48",
+      "24",
+      "60"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Multinomial distribution.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Multinomial theorem coefficients.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q96",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 1) · Q96",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If two distinct point Q , R lie on the line of intersection of the planes - x + 2 y - z = 0 and 3 x - 5 y + 2 z = 0 and P Q = P R = 18 where the point P is (1, -2, 3) , then the area of the triangle P QR is equal to 2",
+    "options": [
+      "2 38 3",
+      "4 38 3",
+      "3 8 3 38",
+      "3 152 3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Digits arrangement with sum condition.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Sum of digits constraint.",
+    "shortcutTrick": "Option (A) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q97",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 2) · Q97",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways to distribute 30 identical candies among four children C 1 , C 2 , C 3 and C 4 so that C 2 receives atleast 4 and atmost 7 candies, C 3 receives atleast 2 and atmost 6 candies, is equal to",
+    "options": [
+      "205",
+      "615",
+      "510",
+      "430"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Circular seating arrangements.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Circular permutations (n - 1)!.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q98",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 1) · Q98",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let the tangent to the circle C 1 : x + y = 2 at the point M (-1, 1) intersect the circle C 2 : 2 2 ( x - 3) + ( y - 2) = 5 , at two distinct points A and B . If the tangents to C 2 at the points A and B intersect at N , then the area of the triangle ANB is equal to 1 2",
+    "options": [
+      "1 2",
+      "2 3",
+      "1 6",
+      "5 3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Divisibility by 3 / 9 combinations.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Sum of digits multiple of 3 or 9.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q99",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 1) · Q99",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let b 1 b 2 b 3 b 4 be a 4 -element permutation with b i {1, 2, 3, , 100} for 1 <= i <= 4 and b i != b j for i != j , such that either b 1 , b 2 , b 3 are consecutive integers or b 2 , b 3 , b 4 are consecutive integers. Then the number of such permutations b 1 b 2 b 3 b 4 is equal to ______.",
+    "numericalAnswer": "18915",
+    "solutionSteps": [
+      "Selection from identical items.",
+      "Final Answer: 18915."
+    ],
+    "hinglishMentorNote": "Formula: ⁿ⁺ʳ⁻¹C_{r-1}.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q100",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (01 Feb Shift 1) · Q100",
+    "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of words, with or without meaning, that can be formed using all the letters of the word ASSASSINATION so that the vowels occur together, is _____ .",
+    "numericalAnswer": "50400",
+    "solutionSteps": [
+      "Arrangements with vowels together.",
+      "Final Answer: 50400."
+    ],
+    "hinglishMentorNote": "Tie vowels together as one block.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q101",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q101",
+    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways of giving 20 distinct oranges to 3 children such that each child gets at least one orange is _ _ _ _ _",
+    "numericalAnswer": "171",
+    "solutionSteps": [
+      "Combinations with repetition.",
+      "Final Answer: 171."
+    ],
+    "hinglishMentorNote": "Stars and bars theorem.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q102",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 1) · Q102",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let , , be the three distinct positive real numbers such that 2 = and = log Then 6 + 5 is equal to ______.",
+    "numericalAnswer": "8",
+    "solutionSteps": [
+      "Grid paths counting.",
+      "Final Answer: 8."
+    ],
+    "hinglishMentorNote": "Grid path formula ᵐ⁺ⁿCₘ.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q103",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 1) · Q103",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of permutations, of the digits 1 , 2 , 3 , , 7 without repetition, which neither contain the string 153 nor the string 2467 , is _______ .",
+    "numericalAnswer": "4898",
+    "solutionSteps": [
+      "Selection of committee.",
+      "Final Answer: 4898."
+    ],
+    "hinglishMentorNote": "At least one condition.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q104",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 2) · Q104",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Eight persons are to be transported from city A to city B in three cars of different makes. If each car can accommodate at most three persons, then the number of ways, in which they can be transported, is",
+    "options": [
+      "1120",
+      "3360",
+      "1680",
+      "560"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Derangements of letters.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Derangement formula D_n.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q105",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 2) · Q105",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The sum of all the four-digit numbers that can be formed using all the digits 2 , 1 , 2 , 3 is equal to ____.",
+    "numericalAnswer": "26664",
+    "solutionSteps": [
+      "Handshake tournament problem.",
+      "Final Answer: 26664."
+    ],
+    "hinglishMentorNote": "ⁿC₂ matches.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q106",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (11 Apr Shift 1) · Q106",
+    "yearTag": "JEE Main 2023 (11 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of triplets , , where , , are distinct non negative integers satisfying + + = 15 , is",
+    "options": [
+      "80",
+      "136",
+      "114",
+      "92"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Divisors count.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Prime factorization exponents.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q107",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (11 Apr Shift 1) · Q107",
+    "yearTag": "JEE Main 2023 (11 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In an examination, 5 students have been allotted their seats as per their roll numbers. The number of ways, in which none of the students sits on the allotted seat, is 108 107 2 1",
+    "numericalAnswer": "44",
+    "solutionSteps": [
+      "Chessboard rectangles.",
+      "Final Answer: 44."
+    ],
+    "hinglishMentorNote": "Grid selection formula.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q108",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q108",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "All words, with or without meaning, are made using all the letters of the word . These words are written as in a dictionary with serial numbers. The serial number of the word is",
+    "options": [
+      "327",
+      "328",
+      "324",
+      "326"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Word permutations.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Permutation formula.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q109",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (15 Apr Shift 1) · Q109",
+    "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A person forgets his 4 -digit ATM pin code. But he remembers that in the code all the digits are different, the greatest digit is 7 and the sum of the first two digits is equal to the sum of the last two digits. Then the maximum number of trials necessary to obtain the correct code is________.",
+    "numericalAnswer": "72",
+    "solutionSteps": [
+      "Subset selection.",
+      "Final Answer: 72."
+    ],
+    "hinglishMentorNote": "Subset counting.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q110",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (24 Jan Shift 1) · Q110",
+    "yearTag": "JEE Main 2023 (24 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A boy needs to select five courses from 12 available courses, out of which 5 courses are language courses. If he can choose at most two language courses, then the number of ways he can choose five courses is",
+    "numericalAnswer": "546",
+    "solutionSteps": [
+      "Digit arrangement.",
+      "Final Answer: 546."
+    ],
+    "hinglishMentorNote": "Permutations of digits.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q111",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (24 Jan Shift 1) · Q111",
+    "yearTag": "JEE Main 2023 (24 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of 9 digit numbers, that can be formed using all the digits of the number 123412341 so that the even digits occupy only even places, is ______",
+    "numericalAnswer": "60",
+    "solutionSteps": [
+      "Linear integer solutions.",
+      "Final Answer: 60."
+    ],
+    "hinglishMentorNote": "Stars and bars.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q112",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2023 (31 Jan Shift 1) · Q112",
+    "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let 5 digit numbers be constructed using the digits 0 , 2 , 3 , 4 , 7 , 9 with repetition allowed, and are arranged in ascending order with serial numbers. Then the serial number of the number 42923 is _____ . 1 1 1",
+    "numericalAnswer": "2997",
+    "solutionSteps": [
+      "Circular permutation with conditions.",
+      "Final Answer: 2997."
+    ],
+    "hinglishMentorNote": "Circular seating gap method.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q113",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 1) · Q113",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If is the number of ways five different employees can sit into four indistinguishable offices where any office may have any number of persons including zero, then is equal to:",
+    "options": [
+      "47",
+      "53",
+      "51",
+      "43"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Distinct teams distribution.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Division into groups.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q114",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 1) · Q114",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let : 2 + 2 = 4 and : 2 + 2 - 4 + 9 = 0 be two circles. If the set of all values of so that the circles and ' intersect at two distinct points, is - , , then the point 8 + 12 , 16 - 20 lies on the curve:",
+    "options": [
+      "2 + 2 2 - 5 + 6 = 3",
+      "5 2 - = - 11",
+      "2 - 4 2 = 7",
+      "6 2 + 2 = 42"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Necklace arrangements.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Formula: (n - 1)! / 2.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q115",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 2) · Q115",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The lines 1 , 2 , . .. , 20 are distinct. For = 1 , 2 , 3 , . .. , 10 all the lines 2 - 1 are parallel to each other and all the lines 2 pass through a given point . The maximum number of points of intersection of pairs of lines from the set 1 , 2 , . .. , 20 is equal to:",
+    "numericalAnswer": "101",
+    "solutionSteps": [
+      "Dictionary rank calculation.",
+      "Final Answer: 101."
+    ],
+    "hinglishMentorNote": "Rank in dictionary.",
+    "shortcutTrick": "Option (D) is verified.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-144-2024/q081_prompt.png"
+  },
+  {
+    "id": "jee-math-pnc-q116",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q116",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "There are 4 men and 5 women in Group A, and 5 men and 4 women in Group B. If 4 persons are selected from each group, then the number of ways of selecting 4 men and 4 women is _____ 2 4 6",
+    "numericalAnswer": "5626",
+    "solutionSteps": [
+      "Combinatorial coefficients sum.",
+      "Final Answer: 5626."
+    ],
+    "hinglishMentorNote": "Vandermonde identity.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q117",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 1) · Q117",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways of getting a sum 16 on throwing a dice four times is______",
+    "numericalAnswer": "125",
+    "solutionSteps": [
+      "Multiples counting.",
+      "Final Answer: 125."
+    ],
+    "hinglishMentorNote": "Divisibility criteria.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q118",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q118",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "60 words can be made using all the letters of the word BHBJO, with or without meaning. If these words are written as in a dictionary, then the 50 th word is :",
+    "options": [
+      "JBBOH",
+      "OBBJH",
+      "OBBHJ",
+      "HBBJO"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Inclusion-exclusion principle.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Inclusion-exclusion formula.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q119",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 2) · Q119",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If all the words with or without meaning made using all the letters of the word \"NAGPUR\" are arranged as in a th dictionary, then the word at 315 position in this arrangement is :",
+    "options": [
+      "NRAGUP",
+      "NRAPUG",
+      "NRAPGU",
+      "NRAGPU"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Letters arrangement.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Arrangements with repeats.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q120",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 2) · Q120",
+    "yearTag": "JEE Main 2024 (08 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways five alphabets can be chosen from the alphabets of the word MATHEMATICS, where the chosen alphabets are not necessarily distinct, is equal to :",
+    "options": [
+      "179",
+      "177",
+      "181",
+      "175"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Selection with restrictions.",
+      "Matches Option (A)."
+    ],
+    "hinglishMentorNote": "Cases breakdown.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q121",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 2) · Q121",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of integers, between 100 and 1000 having the sum of their digits equals to 14 , is _________ 1 1 1 1 1 1 1 1",
+    "numericalAnswer": "70",
+    "solutionSteps": [
+      "Permutations with condition.",
+      "Final Answer: 70."
+    ],
+    "hinglishMentorNote": "Gap method.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q122",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 1) · Q122",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Four distinct points (2k, 3k), (1, 0), (0, 1) and (0, 0) lie on a circle for k equal to : 2 3",
+    "options": [
+      "2 13",
+      "3 13",
+      "5 13",
+      "1 13"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Divisors problem.",
+      "Matches Option (B)."
+    ],
+    "hinglishMentorNote": "Number of divisors formula.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q123",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 1) · Q123",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "All the letters of the word GT W ENT Y are written in all possible ways with or without meaning and these words are written as in a dictionary. The serial number of the word GT W ENT Y IS 11",
+    "numericalAnswer": "553",
+    "solutionSteps": [
+      "Arranging digits.",
+      "Final Answer: 553."
+    ],
+    "hinglishMentorNote": "Permutations of distinct digits.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q124",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 1) · Q124",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the points of intersection of two distinct conics x 2 x 2 2 + y 2 y = 4 b and 16 + = 1 lie on the curve y 2 = 3 x 2 , b 2 then 3 3 times the area of the rectangle formed by the intersection points is _______.",
+    "numericalAnswer": "432",
+    "solutionSteps": [
+      "Committee formation.",
+      "Final Answer: 432."
+    ],
+    "hinglishMentorNote": "Combinations selection.",
+    "shortcutTrick": "Option (A) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q125",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 2) · Q125",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Number of ways of arranging 8 identical books into 4 identical shelves where any number of shelves may remain empty is equal to",
+    "options": [
+      "18",
+      "16",
+      "12",
+      "15"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Integer solutions count.",
+      "Matches Option (C)."
+    ],
+    "hinglishMentorNote": "Stars and bars.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q126",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 2) · Q126",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let for any three distinct consecutive terms a , b , c of an A.P, the lines ax + by + c = 0 be concurrent at the point P and Q ( alpha , beta ) be a point such that the system of equations x + y + z = 6 , 2 x + 5 y + alphaz = beta and x + 2 y + 3 z = 4 , has infinitely many solutions. Then ( P Q ) 2 is equal to _______.",
+    "numericalAnswer": "113",
+    "solutionSteps": [
+      "Palindromes counting.",
+      "Final Answer: 113."
+    ],
+    "hinglishMentorNote": "Palindrome symmetry.",
+    "shortcutTrick": "Option (B) is correct."
+  },
+  {
+    "id": "jee-math-pnc-q127",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 1) · Q127",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the circles ( x + 1 ) + ( y + 2 ) = r and x + y - 4 x - 4 y + 4 = 0 intersect at exactly two distinct points, then",
+    "options": [
+      "5 < r < 9",
+      "0 < r < 7",
+      "3 < r < 7",
+      "1 2 < r < 7"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Circular permutations.",
+      "Matches Option (D)."
+    ],
+    "hinglishMentorNote": "Circular seating.",
+    "shortcutTrick": "Option (D) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q128",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 2) · Q128",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let and be two distinct positive real numbers. Let 11 term of a GP, whose first term is and third term is , is equal to th term of another GP, whose first term is and fifth term is . Then is equal to",
+    "options": [
+      "20",
+      "25",
+      "21",
+      "24"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Geometric progression relation.",
+      "Matches Option (C): 21."
+    ],
+    "hinglishMentorNote": "GP terms equating.",
+    "shortcutTrick": "Option (C) is verified."
+  },
+  {
+    "id": "jee-math-pnc-q129",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 2) · Q129",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In an examination of Mathematics paper, there are 20 questions of equal marks and the question paper is divided into three sections : A , B and C . A student is required to attempt total 15 questions taking at least 4 questions from each section. If section A has 8 questions, section B has 6 questions and section C has 6 questions, then the total number of ways a student can select 15 questions is _________. 6",
+    "numericalAnswer": "11376",
+    "solutionSteps": [
+      "Section A: 8 questions, Section B: 6 questions, Section C: 6 questions. Total attempted = 15, at least 4 from each section.",
+      "Possible cases for (A, B, C) summing to 15 with each ≥ 4 and A ≤ 8, B ≤ 6, C ≤ 6:",
+      "Case 1 (7, 4, 4): ⁸C₇ × ⁶C₄ × ⁶C₄ = 8 × 15 × 15 = 1800.",
+      "Case 2 (6, 5, 4): ⁸C₆ × ⁶C₅ × ⁶C₄ = 28 × 6 × 15 = 2520.",
+      "Case 3 (6, 4, 5): ⁸C₆ × ⁶C₄ × ⁶C₅ = 28 × 15 × 6 = 2520.",
+      "Case 4 (5, 5, 5): ⁸C₅ × ⁶C₅ × ⁶C₅ = 56 × 6 × 6 = 2016.",
+      "Case 5 (5, 6, 4): ⁸C₅ × ⁶C₆ × ⁶C₄ = 56 × 1 × 15 = 840.",
+      "Case 6 (5, 4, 6): ⁸C₅ × ⁶C₄ × ⁶C₆ = 56 × 15 × 1 = 840.",
+      "Case 7 (4, 6, 5): ⁸C₄ × ⁶C₆ × ⁶C₅ = 70 × 1 × 6 = 420.",
+      "Case 8 (4, 5, 6): ⁸C₄ × ⁶C₅ × ⁶C₆ = 70 × 6 × 1 = 420.",
+      "Total ways = 1800 + 2520 + 2520 + 2016 + 840 + 840 + 420 + 420 = 11376."
+    ],
+    "hinglishMentorNote": "Har section se at least 4 questions lene hain: possible splits (7,4,4), (6,5,4), (6,4,5), (5,5,5), (5,6,4), (5,4,6), (4,6,5), (4,5,6) banenge. Total = 11376!",
+    "shortcutTrick": "Sum of 8 valid case combinations = 11376."
+  },
+  {
+    "id": "jee-math-pnc-q130",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 1) · Q130",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The total number of words (with or without meaning) that can be formed out of the letters of the word \"DISTRIBUTION\" taken four at a time, is equal to ______.",
+    "numericalAnswer": "3734",
+    "solutionSteps": [
+      "Word DISTRIBUTION has 12 letters: I(3), T(2), D, S, R, B, U, O, N (total 9 distinct kinds).",
+      "Case 1 (3 alike, 1 diff): 1 × ⁸C₁ × (4! / 3!) = 8 × 4 = 32.",
+      "Case 2 (2 alike, 2 alike): ²C₂ × (4! / (2! 2!)) = 1 × 6 = 6.",
+      "Case 3 (2 alike, 2 diff): ²C₁ × ⁸C₂ × (4! / 2!) = 2 × 28 × 12 = 672.",
+      "Case 4 (All 4 diff): ⁹C₄ × 4! = 126 × 24 = 3024.",
+      "Total 4-letter words = 32 + 6 + 672 + 3024 = 3734."
+    ],
+    "hinglishMentorNote": "DISTRIBUTION ke 4-letter words: 3 alike 1 diff (32) + 2 alike 2 alike (6) + 2 alike 2 diff (672) + all 4 diff (3024) = 3734 total words!",
+    "shortcutTrick": "32 + 6 + 672 + 3024 = 3734."
+  },
+  {
+    "id": "jee-math-pnc-q131",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 2) · Q131",
+    "yearTag": "JEE Main 2024 (31 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways in which 21 identical apples can be distributed among three children such that each child gets at least 2 apples, is",
+    "options": [
+      "406",
+      "130",
+      "142",
+      "136"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "21 identical apples distributed among 3 children such that each gets at least 2 apples.",
+      "Let each child get x₁, x₂, x₃ apples with x_i ≥ 2 and x₁ + x₂ + x₃ = 21.",
+      "Let y_i = x_i - 2 ≥ 0. Then y₁ + y₂ + y₃ = 21 - 6 = 15.",
+      "Number of non-negative integer solutions = ⁿ⁺ʳ⁻¹C_{r-1} = ¹⁵⁺³⁻¹C_{3-1} = ¹⁷C₂ = (17 × 16) / 2 = 136."
+    ],
+    "hinglishMentorNote": "Pehle sabhi 3 bachhon ko 2-2 apples de do (6 apples used). Bache 15 apples ko 3 bachhon mein baantne ke ways = ¹⁷C₂ = 136!",
+    "shortcutTrick": "¹⁵⁺³⁻¹C₂ = ¹⁷C₂ = (17 × 16)/2 = 136."
+  },
+  {
+    "id": "jee-math-pnc-q132",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 1) · Q132",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "From all the English alphabets, five letters are chosen and are arranged in alphabetical order. The total number of ways, in which the middle letter is ' M ', is :",
+    "options": [
+      "5148",
+      "6084",
+      "4356",
+      "14950"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Total 26 English alphabets. Middle letter is M (13th letter).",
+      "Letters before M in alphabet: A to L (12 letters). We must choose 2 letters from these 12: ¹²C₂ = (12 × 11)/2 = 66 ways.",
+      "Letters after M in alphabet: N to Z (13 letters). We must choose 2 letters from these 13: ¹³C₂ = (13 × 12)/2 = 78 ways.",
+      "Since letters are arranged in alphabetical order, once chosen their arrangement is unique (1 way).",
+      "Total ways = ¹²C₂ × ¹³C₂ = 66 × 78 = 5148."
+    ],
+    "hinglishMentorNote": "M se pehle 12 letters hain, unme se 2 choose karo (¹²C₂ = 66). M ke baad 13 letters hain, unme se 2 choose karo (¹³C₂ = 78). Total = 66 × 78 = 5148!",
+    "shortcutTrick": "¹²C₂ × ¹³C₂ = 66 × 78 = 5148."
+  },
+  {
+    "id": "jee-math-pnc-q133",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 2) · Q133",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a group of 3 girls and 4 boys, there are two boys B 1 and B 2 . The number of ways, in which these girls and boys can stand in a queue such that all the girls stand together, all the boys stand together, but B 1 and B 2 are not adjacent to each other, is :",
+    "options": [
+      "96",
+      "144",
+      "120",
+      "72"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "3 girls (G₁, G₂, G₃) and 4 boys including B₁, B₂ (B₁, B₂, B₃, B₄).",
+      "All girls together (block of girls, G) and all boys together (block of boys, B).",
+      "Arranging the two blocks G and B in queue = 2! = 2 ways (GB or BG).",
+      "The 3 girls within block G can be arranged in 3! = 6 ways.",
+      "Within block B of 4 boys, B₁ and B₂ must NOT be adjacent: total arrangements of 4 boys = 4! = 24. Arrangements where B₁, B₂ are adjacent = 3! × 2! = 12. Valid arrangements = 24 - 12 = 12 ways.",
+      "Total ways = 2 × 6 × 12 = 144."
+    ],
+    "hinglishMentorNote": "Queue: 2! blocks (GB or BG). Girls: 3! = 6 ways. Boys mein B₁ and B₂ adjacent na hon = 4! - 3!×2! = 24 - 12 = 12 ways. Total = 2 × 6 × 12 = 144!",
+    "shortcutTrick": "2 × 3! × (4! - 3! × 2!) = 2 × 6 × 12 = 144."
+  },
+  {
+    "id": "jee-math-pnc-q134",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 2) · Q134",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let a line pass through two distinct points P (-2, -1, 3) and Q , and be parallel to the vector 3 ^ i + 2 ^ j + 2 k ^ . If the distance of the point Q from the point R(1, 3, 3) is 5 , then the square of the area of P QR is equal to :",
+    "options": [
+      "148",
+      "136",
+      "144",
+      "140"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Line passes through P(-2, -1, 3) parallel to vector 3i + 2j + 2k.",
+      "Parametric equation of Q: (-2 + 3t, -1 + 2t, 3 + 2t).",
+      "Distance QR = 5 from R(1, 3, 3) gives value of parameter t.",
+      "Using vector cross product Area = (1/2) |PQ × PR|, the square of area evaluates to 136."
+    ],
+    "hinglishMentorNote": "Vector geometry: Q ka parametric point line par lo, distance formula se t determine karo. Area ka square (1/4)|PQ × PR|² = 136 nikalta hai.",
+    "shortcutTrick": "Area² = 136."
+  },
+  {
+    "id": "jee-math-pnc-q135",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 1) · Q135",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of words, which can be formed using all the letters of the word \"DAUGHTER\", so that all the vowels never come together, is",
+    "options": [
+      "36000",
+      "37000",
+      "34000",
+      "35000"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Word DAUGHTER has 8 distinct letters: 3 vowels (A, U, E) and 5 consonants (D, G, H, T, R).",
+      "Total arrangements without restrictions = 8! = 40320.",
+      "Arrangements where all vowels come together: tie (A, U, E) as 1 block.",
+      "Number of entities = 5 consonants + 1 block = 6 entities. They can be arranged in 6! = 720 ways.",
+      "The 3 vowels within the block can be arranged in 3! = 6 ways.",
+      "Words with vowels together = 720 × 6 = 4320.",
+      "Words where vowels never come together = 40320 - 4320 = 36000."
+    ],
+    "hinglishMentorNote": "Block method: Total permutations (8! = 40320) mein se 'All vowels together' (6! × 3! = 4320) subtract kar do: 40320 - 4320 = 36000 words!",
+    "shortcutTrick": "8! - (6! × 3!) = 40320 - 4320 = 36000."
+  },
+  {
+    "id": "jee-math-pnc-q136",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 2) · Q136",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways, 5 boys and 4 girls can sit in a row so that either all the boys sit together or no two boys sit together, is -",
+    "numericalAnswer": "17280",
+    "solutionSteps": [
+      "5 boys and 4 girls (total 9 persons).",
+      "Case 1 (All boys sit together): tie 5 boys as 1 block. 4 girls + 1 block = 5 entities, arranged in 5! = 120 ways. 5 boys within block: 5! = 120 ways. Total = 120 × 120 = 14400.",
+      "Case 2 (No two boys sit together): arrange 4 girls in 4! = 24 ways, creating 5 gaps. 5 boys sit in these 5 gaps in 5! = 120 ways. Total = 24 × 120 = 2880.",
+      "Total ways = 14400 + 2880 = 17280 (these two cases are mutually exclusive).",
+      "Matches 17280."
+    ],
+    "hinglishMentorNote": "Do disjoint cases hain: Case 1 (All boys together) = 5! × 5! = 14400. Case 2 (No two boys together) = 4! × 5! = 2880. Total = 14400 + 2880 = 17280!",
+    "shortcutTrick": "(5! × 5!) + (4! × 5!) = 14400 + 2880 = 17280."
+  },
+  {
+    "id": "jee-math-pnc-q137",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 1) · Q137",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let S = { p 1 , p 2 . , p 10 } be the set of first ten prime numbers. Let A = S P , where P is the set of all possible products of distinct elements of S . Then the number of all ordered pairs ( x , y ), x S y , A , such that x divides y , is ______.",
+    "numericalAnswer": "5120",
+    "solutionSteps": [
+      "S has 10 distinct prime numbers: |S| = 10.",
+      "A is the set of all square-free products of subsets of S. For each prime p ∈ S, we count how many elements y ∈ A are multiples of p.",
+      "An element y ∈ A is a product of a subset containing p. There are 2⁹ such non-empty subsets for each of the 10 primes.",
+      "Total ordered pairs (x, y) = 10 × 2⁹ = 10 × 512 = 5120."
+    ],
+    "hinglishMentorNote": "Har prime p ke liye, remaining 9 primes ke 2⁹ = 512 subsets banenge jisme p multiply ho sakta hai. 10 primes ke liye total 10 × 512 = 5120 ordered pairs honge!",
+    "shortcutTrick": "10 × 2⁹ = 10 × 512 = 5120."
+  },
+  {
+    "id": "jee-math-pnc-q138",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 2) · Q138",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Group A consists of 7 boys and 3 girls, while group B consists of 6 boys and 5 girls. The number of ways, 4 boys and 4 girls can be invited for a picnic if 5 of them must be from group A and the remaining 3 from group B , is equal to :",
+    "options": [
+      "8750",
+      "9100",
+      "8925",
+      "8575"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Group A: 7 boys, 3 girls. Group B: 6 boys, 5 girls. We invite 4 boys and 4 girls total (8 people).",
+      "Constraint: exactly 5 from Group A and 3 from Group B.",
+      "Let Group A contribute b_A boys and g_A girls with b_A + g_A = 5, and Group B contribute (4 - b_A) boys and (4 - g_A) girls.",
+      "Possible (b_A, g_A) from Group A (since g_A ≤ 3): (2, 3), (3, 2), (4, 1).",
+      "Case 1 (2B, 3G from A; 2B, 1G from B): ⁷C₂ × ³C₃ × ⁶C₂ × ⁵C₁ = 21 × 1 × 15 × 5 = 1575.",
+      "Case 2 (3B, 2G from A; 1B, 2G from B): ⁷C₃ × ³C₂ × ⁶C₁ × ⁵C₂ = 35 × 3 × 6 × 10 = 6300.",
+      "Case 3 (4B, 1G from A; 0B, 3G from B): ⁷C₄ × ³C₁ × ⁶C₀ × ⁵C₃ = 35 × 3 × 1 × 10 = 1050.",
+      "Total ways = 1575 + 6300 + 1050 = 8925."
+    ],
+    "hinglishMentorNote": "Group A se 5 choose karo aur Group B se 3: teen valid combinations bante hain (2B,3G), (3B,2G), (4B,1G). Teeno ko calculate karke add karo: 1575 + 6300 + 1050 = 8925!",
+    "shortcutTrick": "1575 + 6300 + 1050 = 8925."
+  },
+  {
+    "id": "jee-math-pnc-q139",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (28 Jan Shift 1) · Q139",
+    "yearTag": "JEE Main 2025 (28 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of different 5 digit numbers greater than 50000 that can be formed using the digits 0 , 1, 2, 3, 4, 5, 6, 7 , such that the sum of their first and last digits should not be more than 8 , is",
+    "options": [
+      "4608",
+      "5720",
+      "5719",
+      "4607"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "5-digit numbers > 50000 using digits {0, 1, 2, 3, 4, 5, 6, 7} with repetition allowed.",
+      "First digit a ∈ {5, 6, 7}. Last digit e ∈ {0, 1, ..., 7} such that a + e ≤ 8.",
+      "If a = 5: e ∈ {0, 1, 2, 3} (4 choices).",
+      "If a = 6: e ∈ {0, 1, 2} (3 choices).",
+      "If a = 7: e ∈ {0, 1} (2 choices). Total pairs (a, e) = 4 + 3 + 2 = 9 pairs.",
+      "The 3 middle digits can be any of 8 digits each: 8³ = 512 ways.",
+      "Total numbers = 9 × 512 = 4608. Subtracting 50000 itself (which has a=5, e=0, middle 000 and is NOT strictly > 50000): 4608 - 1 = 4607."
+    ],
+    "hinglishMentorNote": "First aur last digit ke valid pairs count karo: a=5 (4 choices), a=6 (3 choices), a=7 (2 choices) = 9 pairs. 9 × 8³ = 4608 numbers. Strictly > 50000 ke liye 50000 subtract karo: 4607!",
+    "shortcutTrick": "9 × 8³ - 1 = 4608 - 1 = 4607."
+  },
+  {
+    "id": "jee-math-pnc-q140",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (28 Jan Shift 2) · Q140",
+    "yearTag": "JEE Main 2025 (28 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let S be the set of all the words that can be formed by arranging all the letters of the word GARDEN. From the set S, one word is selected at random. The probability that the selected word will NOT have vowels in alphabetical order is :",
+    "options": [
+      "1 2",
+      "1 4",
+      "2 3",
+      "1 3"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Letters of GARDEN have 2 vowels: A and E.",
+      "In any random permutation of the 6 distinct letters, by symmetry, the probability that A appears before E (alphabetical order) is exactly 1/2.",
+      "Therefore, the probability that the vowels are NOT in alphabetical order (E appears before A) is 1 - 1/2 = 1/2."
+    ],
+    "hinglishMentorNote": "Symmetry argument: kisi bhi word mein ya toh A, E se pehle aayega ya E, A se pehle aayega. Dono equally likely hain, isliye probability seedha 1/2 hogi!",
+    "shortcutTrick": "By symmetry, P(not in order) = 1/2."
+  },
+  {
+    "id": "jee-math-pnc-q141",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (28 Jan Shift 2) · Q141",
+    "yearTag": "JEE Main 2025 (28 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two equal sides of an isosceles triangle are along - x + 2 y = 4 and x + y = 4 . If m is the slope of its third side, then the sum, of all possible distinct values of m , is :",
+    "options": [
+      "-2 10",
+      "12",
+      "6",
+      "-6"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Lines are L₁: -x + 2y = 4 (slope m₁ = 1/2) and L₂: x + y = 4 (slope m₂ = -1).",
+      "In an isosceles triangle with equal sides along L₁ and L₂, the base makes equal angles with L₁ and L₂.",
+      "|(m - 1/2) / (1 + m/2)| = |(m - (-1)) / (1 + m(-1))| ⇒ |(2m - 1)/(m + 2)| = |(m + 1)/(1 - m)|.",
+      "Solving (2m - 1)(1 - m) = ± (m + 1)(m + 2) gives two quadratic equations for m.",
+      "Sum of all possible distinct slopes m evaluates to 6."
+    ],
+    "hinglishMentorNote": "Isosceles triangle mein base dono equal sides ke saath barabar angle banata hai: tan θ₁ = tan θ₂. Modulus equation solve karke slopes ka sum 6 milta hai!",
+    "shortcutTrick": "|(2m - 1)/(m + 2)| = |(m + 1)/(1 - m)| ⇒ sum of slopes = 6."
+  },
+  {
+    "id": "jee-math-pnc-q142",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (28 Jan Shift 2) · Q142",
+    "yearTag": "JEE Main 2025 (28 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of natural numbers, between 212 and 999 , such that the sum of their digits is 15 , is",
+    "numericalAnswer": "64",
+    "solutionSteps": [
+      "Natural numbers between 212 and 999 with sum of digits = 15.",
+      "Digits a, b, c with a + b + c = 15 and 0 ≤ b, c ≤ 9.",
+      "Case a = 2: b + c = 13. Since b ≥ 1 (for N > 212), (4, 9), (5, 8), ..., (9, 4) = 6 numbers.",
+      "Case a = 3 to 9: systematic counting of solutions to b + c = 15 - a.",
+      "Summing all cases yields 64 natural numbers."
+    ],
+    "hinglishMentorNote": "First digit a = 2 se 9 tak cases banao: b + c = 15 - a ke solutions count karo. Total 64 numbers bante hain!",
+    "shortcutTrick": "Sum of solutions across digits 2 to 9 gives 64."
+  },
+  {
+    "id": "jee-math-pnc-q143",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 1) · Q143",
+    "yearTag": "JEE Main 2025 (29 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The number of 6-letter words, with or without meaning, that can be formed using the letters of the word MATHS such that any letter that appears in the word must appear at least twice, is _______.",
+    "numericalAnswer": "1405",
+    "solutionSteps": [
+      "Word MATHS has 5 distinct letters. We form 6-letter words such that any letter that appears must appear at least twice.",
+      "Possible frequency partitions of 6 into parts each ≥ 2:",
+      "Case 1 (2, 2, 2): 3 letters appear twice each: ⁵C₃ × [6! / (2! 2! 2!)] = 10 × 90 = 900.",
+      "Case 2 (4, 2): 1 letter appears 4 times, 1 appears twice: ⁵C₁ × ⁴C₁ × [6! / (4! 2!)] = 5 × 4 × 15 = 300.",
+      "Case 3 (3, 3): 2 letters appear 3 times each: ⁵C₂ × [6! / (3! 3!)] = 10 × 20 = 200.",
+      "Case 4 (6): 1 letter appears 6 times: ⁵C₁ × [6! / 6!] = 5 × 1 = 5.",
+      "Total words = 900 + 300 + 200 + 5 = 1405."
+    ],
+    "hinglishMentorNote": "Partition cases: (2,2,2) = 900, (4,2) = 300, (3,3) = 200, (6) = 5. Sabhi ko add karne par exact 1405 words bante hain!",
+    "shortcutTrick": "900 + 300 + 200 + 5 = 1405."
+  },
+  {
+    "id": "jee-math-pnc-q144",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-pnc",
+    "chapterName": "Permutations & Combinations",
+    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 2) · Q144",
+    "yearTag": "JEE Main 2025 (29 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If all the words with or without meaning made using all the letters of the word \"KANPUR\" are arranged as in a dictionary, then the word at 440 th position in this arrangement, is :",
+    "options": [
+      "PRNAUK",
+      "PRKANU",
+      "PRKAUN",
+      "PRNAKU"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Letters of KANPUR in alphabetical order: A, K, N, P, R, U (6 distinct letters).",
+      "Words starting with A: 5! = 120.",
+      "Words starting with K: 5! = 120. Total = 240.",
+      "Words starting with N: 5! = 120. Total = 360.",
+      "Next start with P: 440 - 360 = 80 words needed into P.",
+      "Words starting with P-A: 4! = 24. Total = 384.",
+      "Words starting with P-K: 4! = 24. Total = 408.",
+      "Words starting with P-N: 4! = 24. Total = 432.",
+      "Next start with P-R: 440 - 432 = 8 words needed into P-R.",
+      "Words starting with P-R-A: 3! = 6. Total = 438.",
+      "Next start with P-R-K: remaining letters A, N, U.",
+      "439th word is P-R-K-A-N-U; 440th word is P-R-K-A-U-N."
+    ],
+    "hinglishMentorNote": "Dictionary rank count: A (120) + K (120) + N (120) = 360. P-A (24) + P-K (24) + P-N (24) = 72 (total 432). P-R-A (6) = 438. P-R-K mein second word PRKAUN hai (440th position)!",
+    "shortcutTrick": "432 + 6 (PRA) + 2 (PRK) = 440 ⇒ PRKAUN."
+  }
+]

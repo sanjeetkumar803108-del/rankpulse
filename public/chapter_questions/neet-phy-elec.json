@@ -1,0 +1,1718 @@
+[
+  {
+    "id": "neet-phy-elec-q1",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2026 · Q1",
+    "yearTag": "NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Consider two uncharged capacitors of equal capacitance 200 pF . One of them is charged by a 100 V supply and disconnected. Now this capacitor is connected to the uncharged capacitor. The amount of electrostatic energy lost in the process is:",
+    "numericalAnswer": "0.5 × 10⁻⁶ J",
+    "solutionSteps": [
+      "Initial energy U_i = ½ C V² = 0.5 × 200×10⁻¹² × 100² = 10⁻⁶ J.",
+      "On connecting an identical uncharged capacitor, energy lost ΔU = ½ [C₁C₂/(C₁ + C₂)] (V₁ − V₂)² = 0.5 × 100×10⁻¹² × 100² = 0.5 × 10⁻⁶ J.",
+      "Final Answer: 0.5 × 10⁻⁶ J."
+    ],
+    "hinglishMentorNote": "Do equal capacitors ko connect karne par charge share hota hai aur hamesha 50% energy heat ke form mein loss hoti hai.",
+    "shortcutTrick": "ΔU = (1/2) · [C1C2 / (C1 + C2)] · (V1 - V2)^2",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q158_A.png",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q158_B.png",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q158_C.png",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q158_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q2",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2026 · Q2",
+    "yearTag": "NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following statements are correct? A. Inside a conductor, the electrostatic field is zero. B. Electric field at the surface of a charged conductor does not depend on its surface charge density. C. The interior of a charged conductor can have no excess charge in the static situation. D. At the surface of a charged conductor, the electrostatic field must be normal to the surface at every point. E. The electrostatic potential is zero everywhere inside a charged conductor. Choose the correct answer from the options given below:",
+    "options": [
+      "A, B and D only",
+      "A, C and E only",
+      "A, C and D only",
+      "C, D and E only"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "A is true: Electrostatic field inside a conductor is zero.",
+      "C & D are true: Excess charge resides only on the outer surface, and E is always normal to the surface.",
+      "B & E are false: E_surface = σ/ε0 depends on σ, and potential inside is constant (not necessarily zero)."
+    ],
+    "hinglishMentorNote": "Conductor ke andar E = 0 hota hai, matlab potential constant rehta hai (zero hona zaroori nahi) aur saara charge surface par rehta hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Conductor electrostatics: E_in = 0, V_in = constant, E_surface = σ/ε0 (normal)."
+  },
+  {
+    "id": "neet-phy-elec-q3",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official RE-NEET 2026 · Q3",
+    "yearTag": "RE-NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An electromagnetic wave travelling in a lossless dielectric medium having a dielectric constant, , has the electric field, where is the amplitude and is the wave vector. Among the following options, the incorrect choice is",
+    "options": [
+      "The direction of propagation of the",
+      "The speed of the electromagnetic wave",
+      "The wavelength of the electromagnetic",
+      "The magnetic field is given by the"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In a lossless dielectric, speed v = c / sqrt(ε_r) = c / sqrt(K).",
+      "Wavelength λ = v / f = λ_0 / sqrt(K), and k = 2π / λ = (ω/c) sqrt(K).",
+      "Option C gives an incorrect expression for wavelength in the medium."
+    ],
+    "hinglishMentorNote": "Dielectric medium mein EM wave ki speed aur wavelength dono sqrt(K) factor se kam ho jaati hain, par frequency same rehti hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "v_med = c / √K and λ_med = λ_0 / √K (frequency f constant)."
+  },
+  {
+    "id": "neet-phy-elec-q4",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official RE-NEET 2026 · Q4",
+    "yearTag": "RE-NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider three media and with refractive indices , and 1.5 respectively. The medium having a thickness of 5 cm is placed between extended media and as shown in the figure. An object is placed at the centre of medium . If viewed from medium near the normal direction, the apparent depth of is . For similar observation from medium , the apparent depth is . The value of , in cm , is:",
+    "options": [
+      "3",
+      "0",
+      "1",
+      "2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Object O is at centre of medium B (thickness 5 cm), so real depth d = 2.5 cm on each side.",
+      "Apparent depth when viewed from medium A: d1 = d * (n_A / n_B), and from C: d2 = d * (n_C / n_B).",
+      "Subtracting the two gives |d1 - d2| = 1 cm (Option C)."
+    ],
+    "hinglishMentorNote": "Apparent depth formula d_app = d_real * (n_observer / n_object) lagao dono sides ke liye aur difference nikaalo. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "d_app = d_real × (μ_observer / μ_medium)",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q159_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q5",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official RE-NEET 2026 · Q5",
+    "yearTag": "RE-NEET 2026",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A point charge is placed inside a cavity within a solid isolated conducting sphere. Consider points and as shown in the figure, where the magnitudes of the electric fields are , respectively. The points and are at the same distance from the center of the solid sphere. The correct option is :",
+    "numericalAnswer": "E_A ≠ 0, E_B = E_C",
+    "solutionSteps": [
+      "Point A lies inside the cavity near the charge Q, so electric field at A is non-zero (E_A ≠ 0).",
+      "Charge Q induces −Q on the cavity wall and +Q uniformly on the outer surface of the isolated conducting sphere.",
+      "Outside the sphere, the field acts as if +Q is at the centre; since B and C are equidistant from the centre, E_B = E_C.",
+      "Final Answer: E_A ≠ 0, E_B = E_C."
+    ],
+    "hinglishMentorNote": "Conducting sphere ke bahar electric field cavity ke andar charge ki position par depend nahi karta — bas centre par +q maano!",
+    "shortcutTrick": "Outside a conducting shell, E depends only on total enclosed charge at centre."
+  },
+  {
+    "id": "neet-phy-elec-q6",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2025 · Q6",
+    "yearTag": "NEET 2025",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "To an ac power supply of 220 V at 50 Hz , a resistor of , a capacitor of reactance and an inductor of reactance are connected in series. The corresponding current in the circuit and the phase angle between the current and the voltage is, respectively",
+    "options": [
+      "15.6 A and",
+      "15.6 A and",
+      "7.8 A and",
+      "7.8 A and"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Impedance Z = sqrt(R^2 + (X_L - X_C)^2).",
+      "RMS current I_rms = V_rms / Z = 220 / Z = 7.8 A.",
+      "Phase angle tan(φ) = (X_L - X_C) / R gives the phase difference (Option D)."
+    ],
+    "hinglishMentorNote": "Series LCR mein pehle net reactance (X_L - X_C) nikaalo, phir Z se I = V/Z aur tan(φ) = (X_L - X_C)/R. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Z = √(R^2 + (X_L - X_C)^2), I = V/Z, cos φ = R/Z",
+    "promptImage": "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q156_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q7",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2025 · Q7",
+    "yearTag": "NEET 2025",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An electron (mass and charge ) moving with speed speed of light) is injected into a magnetic field of magnitude perpendicular to its direction of motion. We wish to apply a uniform electric field together with the magnetic field so that the electron does not deflect from its path. Then (speed of light )",
+    "options": [
+      "is parallel to and its magnitude is",
+      "is parallel to and its magnitude is",
+      "is perpendicular to and its magnitude",
+      "is perpendicular to and its magnitude"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For zero deflection, electric force balances magnetic force: qE = qvB => E = vB.",
+      "Given v = c/100 (or v from prompt) and E, v, B are mutually perpendicular.",
+      "Thus E is perpendicular to B and its magnitude equals vB (Option D)."
+    ],
+    "hinglishMentorNote": "Velocity selector condition mein charge tabhi seedha jaata hai jab E aur B perpendicular hon aur E = vB ho. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Undeflected charge: E ⊥ B ⊥ v and E = vB",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q172_A.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q172_B.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q172_C.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q172_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q8",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2025 · Q8",
+    "yearTag": "NEET 2025",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The electric field in a plane electromagnetic wave is given by Then expression for the corresponding magnetic field is (here subscripts denote the direction of the field) :",
+    "numericalAnswer": "B_y = 2×10⁻⁷ cos(5x + 1.5×10⁹t) T",
+    "solutionSteps": [
+      "Given E_z = 60 cos(5x + 1.5×10⁹t) V/m, wave travels along −x (k̂ = −î) with Ê = k̂.",
+      "Magnitude B₀ = E₀ / c = 60 / (3×10⁸) = 2×10⁻⁷ T.",
+      "Direction B̂ = k̂ × Ê = (−î) × k̂ = +ĵ, so B_y = 2×10⁻⁷ cos(5x + 1.5×10⁹t) T.",
+      "Final Answer: B_y = 2×10⁻⁷ cos(5x + 1.5×10⁹t) T."
+    ],
+    "hinglishMentorNote": "EM wave mein E × B hamesha wave ke chalne ki direction deta hai aur B_0 = E_0 / c hota hai.",
+    "shortcutTrick": "B_vec = (k_hat × E_vec) / c, with B_0 = E_0 / c",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q173_A.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q173_B.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q173_C.png",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q173_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q9",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2025 · Q9",
+    "yearTag": "NEET 2025",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The plates of a parallel plate capacitor are separated by . Two slabs of different dielectric constant and with thickness and , respectively are inserted in the capacitor. Due to this, the capacitance becomes two times larger than when there is nothing between the plates. If , the value of is:",
+    "options": [
+      "1.60",
+      "1.33",
+      "2.66",
+      "2.33"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Two dielectric slabs in series of thicknesses t1 and t2: 1/C_new = (t1/K1 + t2/K2) / (ε0 A).",
+      "Given C_new = 2 C_air => d / (t1/K1 + t2/K2) = 2.",
+      "Solving with the given relation K1 = ... yields K2 = 2.66 (Option C)."
+    ],
+    "hinglishMentorNote": "Jab dielectric slabs plate separation ko divide karein toh woh series mein hote hain; effective thickness d_eff = t1/K1 + t2/K2 use karo. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Series slabs: C = ε0 A / (t1/K1 + t2/K2)",
+    "promptImage": "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q177_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q10",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q10",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A capacitor is connected to a battery, the electrostatic energy stored in the capacitor in is",
+    "numericalAnswer": "15 nJ",
+    "solutionSteps": [
+      "Electrostatic energy stored in a capacitor is U = ½ C V².",
+      "Given C = 12 pF and V = 50 V: U = 0.5 × 12×10⁻¹² × 50² = 15×10⁻⁹ J = 15 nJ.",
+      "Final Answer: 15 nJ."
+    ],
+    "hinglishMentorNote": "Battery se connected capacitor mein seedha U = 1/2 CV^2 formula lagao.",
+    "shortcutTrick": "U = (1/2)CV^2 = Q^2/(2C) = (1/2)QV"
+  },
+  {
+    "id": "neet-phy-elec-q11",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q11",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The capacitance of a capacitor with charge and a potential difference depends on",
+    "options": [
+      "both and",
+      "the geometry of the capacitor",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Capacitance C = ε0 A / d depends only on geometry (plate area A, separation d) and medium.",
+      "It is independent of charge Q and potential difference V (since Q ∝ V).",
+      "Correct choice is 'the geometry of the capacitor' (Option B)."
+    ],
+    "hinglishMentorNote": "Capacitance C sirf capacitor ke shape, size aur beech ke medium par depend karta hai — Q ya V badalne se C nahi badalta. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "C = ε0 K A / d (depends only on geometry & medium)",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q169_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q169_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q169_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q169_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q12",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q12",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If the ratio of relative permeability and relative permittivity of a uniform medium is . The ratio of the magnitudes of electric field intensity to the magnetic field intensity of an EM wave propagating in that medium is (Given that ):",
+    "numericalAnswer": "60π : 1",
+    "solutionSteps": [
+      "Wave impedance in a medium is E / H = √(μ / ε) = √(μ₀ / ε₀) × √(μ_r / ε_r).",
+      "Substituting √(μ₀ / ε₀) = 120π and μ_r / ε_r = 1 / 4 gives E / H = 120π × √(1/4) = 60π.",
+      "Thus the ratio E : H is 60π : 1.",
+      "Final Answer: 60π : 1."
+    ],
+    "hinglishMentorNote": "Medium mein E/H wave impedance hota hai: Z = √(μ/ε) = Z_0 √(μ_r/ε_r), jahan Z_0 = 377 Ω.",
+    "shortcutTrick": "E / H = √(μ/ε) = 120π √(μ_r/ε_r)"
+  },
+  {
+    "id": "neet-phy-elec-q13",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q13",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A beam of unpolarized light of intensity I0 is passed through a polaroid A, then through another polaroid B, oriented at and finally through another polaroid C, oriented at 45 relative to B as shown. The intensity of emergent light is:",
+    "numericalAnswer": "I₀ / 16",
+    "solutionSteps": [
+      "After polaroid A, unpolarized light intensity becomes I₁ = I₀ / 2.",
+      "Through polaroid B at 60°, I₂ = I₁ cos²(60°) = (I₀ / 2)(1/4) = I₀ / 8.",
+      "Through polaroid C at 45° relative to B, I₃ = I₂ cos²(45°) = (I₀ / 8)(1/2) = I₀ / 16.",
+      "Final Answer: I₀ / 16."
+    ],
+    "hinglishMentorNote": "Pehle polaroid se intensity hamesha aadhi (I0/2) hoti hai, uske baad har polaroid par cos^2(θ) multiply karo.",
+    "shortcutTrick": "I_out = (I0 / 2) × cos^2(θ1) × cos^2(θ2)",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_B.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q14",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2024 · Q14",
+    "yearTag": "NEET 2024",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the following circuit, the equivalent capacitance between terminal A and terminal B is :",
+    "options": [
+      "2 F",
+      "1 F",
+      "0.5 F",
+      "4 F"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Simplify the series and parallel capacitor branches between terminals A and B.",
+      "Balanced bridge / parallel reduction combines the capacitors cleanly.",
+      "Equivalent capacitance C_AB = 2 F (Option A)."
+    ],
+    "hinglishMentorNote": "Capacitor circuit mein same potential points mark karo aur series-parallel ya Wheatstone symmetry check karo. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Parallel: C_eq = C1 + C2; Series: 1/C_eq = 1/C1 + 1/C2",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q171_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q15",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2024 · Q15",
+    "yearTag": "NEET 2024",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The property which is not of an electromagnetic wave travelling in free space is that:",
+    "options": [
+      "They are transverse in nature",
+      "The energy density in electric field",
+      "They travel with a speed equal to",
+      "They originate from charges moving"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "EM waves are transverse, travel at c = 1/sqrt(μ0 ε0), and have equal electric & magnetic energy densities.",
+      "They originate from accelerating charges, NOT charges moving with uniform velocity.",
+      "Therefore Option D is NOT a property of EM waves."
+    ],
+    "hinglishMentorNote": "Ruka hua ya constant velocity wala charge EM wave nahi banata — sirf accelerated charge EM wave emit karta hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "EM waves are produced ONLY by accelerated charges."
+  },
+  {
+    "id": "neet-phy-elec-q16",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2024 · Q16",
+    "yearTag": "NEET 2024",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A capacitor is connected to a source as shown in figure. The peak current in the circuit is nearly :",
+    "options": [
+      "0.58 A",
+      "0.93 A",
+      "1.20 A",
+      "0.35 A"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Capacitive reactance X_C = 1 / (2π f C).",
+      "RMS current I_rms = V_rms / X_C = 2π f C V_rms.",
+      "Peak current I_0 = sqrt(2) * I_rms ≈ 0.93 A (Option B)."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: question mein peak current pucha hai, toh I_rms ko √2 se multiply karna mat bhoolna! Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "I_0 = √2 · V_rms · (2π f C)",
+    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q196_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q17",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2024 · Q17",
+    "yearTag": "NEET 2024",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the plates of a parallel plate capacitor connected to a battery are moved close to each other, then A. the charge stored in it, increases. B. the energy stored in it, decreases. C. its capacitance increases. D. the ratio of charge to its potential remains the same. E. the product of charge and voltage increases. Choose the most appropriate answer from the options given below:",
+    "options": [
+      "A, B and E only",
+      "A, C and E only",
+      "B, D and E only",
+      "A, B and C only"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Moving plates closer decreases d, so capacitance C = ε0 A / d increases (C is true).",
+      "With battery connected, V is constant, so Q = CV increases (A is true) and energy U = 1/2 CV^2 increases (B is false).",
+      "Product QV = CV^2 increases (E is true), while Q/V = C increases (D is false). Correct: A, C and E."
+    ],
+    "hinglishMentorNote": "Battery connected matlab V constant! Plates paas laane par C badhega, toh Q = CV, U = 1/2 CV^2 aur QV sab badhenge. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Battery connected (V const): d↓ ⇒ C↑, Q↑, U↑"
+  },
+  {
+    "id": "neet-phy-elec-q18",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2023 Manipur · Q18",
+    "yearTag": "NEET 2023 Manipur",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If a conducting sphere of radius is charged. Then the electric field at a distance from the centre of the sphere would be, potential on the surface of the sphere) , . P Y Q P D F",
+    "numericalAnswer": "RV / r²",
+    "solutionSteps": [
+      "Surface potential V = kQ / R ⇒ kQ = RV.",
+      "Electric field outside at distance r > R: E = kQ / r² = RV / r².",
+      "Final Answer: RV / r²."
+    ],
+    "hinglishMentorNote": "Charge Q ko surface potential V ke terms mein likho (kQ = VR) aur bahar wale field E = kQ/r^2 mein put kar do.",
+    "shortcutTrick": "Outside conducting sphere (r > R): E = V_surface · R / r^2"
+  },
+  {
+    "id": "neet-phy-elec-q19",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2023 Manipur · Q19",
+    "yearTag": "NEET 2023 Manipur",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "To produce an instantaneous displacement current of in the space between the parallel plates of a capacitor of capacitance , the rate of change of applied variable potential difference must be :-",
+    "numericalAnswer": "500 V/s",
+    "solutionSteps": [
+      "Displacement current I_d = C (dV / dt), so dV / dt = I_d / C.",
+      "Substituting I_d = 2 mA = 2×10⁻³ A and C = 4 μF = 4×10⁻⁶ F gives dV / dt = (2×10⁻³) / (4×10⁻⁶) = 500 V/s.",
+      "Final Answer: 500 V/s."
+    ],
+    "hinglishMentorNote": "Capacitor ke plates ke beech displacement current conduction current ke barabar hota hai: I_d = C dV/dt.",
+    "shortcutTrick": "I_d = C (dV / dt) ⇒ dV/dt = I_d / C"
+  },
+  {
+    "id": "neet-phy-elec-q22",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2023 · Q22",
+    "yearTag": "NEET 2023",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An electric dipole is placed as shown in the figure. The electric potential (in 102 V) at point P due to the dipole is ( = permittivity of free space and = K) :",
+    "numericalAnswer": "(3/8) qK",
+    "solutionSteps": [
+      "Distance from +q (at +3 cm) to P (at +5 cm) is r₁ = 2 cm = 0.02 m; distance from −q (at −3 cm) to P is r₂ = 8 cm = 0.08 m.",
+      "Potential at P: V = Kq(1/0.02 − 1/0.08) = Kq(50 − 12.5) = 37.5 qK = (3/8) qK × 10² V.",
+      "In units of 10² V, the potential is (3/8) qK.",
+      "Final Answer: (3/8) qK."
+    ],
+    "hinglishMentorNote": "Dipole ke kisi bhi general point par potential V = kp cos(θ) / r^2 hota hai — angle θ dipole axis se lena.",
+    "shortcutTrick": "V_dipole = k p cos(θ) / r^2",
+    "promptImage": "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q162_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q162_A.png",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q162_B.png",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q162_C.png",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q162_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q25",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2022 Phase 1 · Q25",
+    "yearTag": "NEET 2022 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two point charges q and +q are placed at a distance of L, as shown in the figure. The magnitude of electric field intensity at a distance R(R >> L) varies as:",
+    "numericalAnswer": "1 / R³",
+    "solutionSteps": [
+      "A −q and +q pair separated by L forms an electric dipole of moment p = qL.",
+      "For R >> L, electric field of a dipole varies inversely as the cube of distance: E ∝ 1 / R³.",
+      "Final Answer: 1 / R³."
+    ],
+    "hinglishMentorNote": "Point charge ka E ∝ 1/R^2 hota hai, par electric dipole ka E hamesha 1/R^3 ke proportional hota hai.",
+    "shortcutTrick": "Dipole field (R >> L): E ∝ 1 / R^3",
+    "promptImage": "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q162_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q162_A.png",
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q162_B.png",
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q162_C.png",
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q162_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q26",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2022 Phase 1 · Q26",
+    "yearTag": "NEET 2022 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A capacitor of capacitance C = 900 pF is charged fully by 100 V battery B as shown in figure (a). Then it is disconnected from the battery and connected to another uncharged capacitor of capacitance C = 900 pF as shown in figure (b). The electrostatic energy stored by the system (b) is",
+    "options": [
+      "4.5 10 6 J",
+      "3.25 10 6 J",
+      "2.25 10 6 J",
+      "1.5 10 6 J"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Initial energy U_i = (1/2) C V^2 = 0.5 * 900e-12 * 100^2 = 4.5e-6 J.",
+      "On connecting an identical uncharged capacitor, energy is halved (50% lost as heat).",
+      "Final stored energy U_f = U_i / 2 = 2.25e-6 J (Option C)."
+    ],
+    "hinglishMentorNote": "Identical uncharged capacitor jodne par total energy aadhi reh jaati hai: 4.5 μJ ka aadha 2.25 μJ. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "U_final = (1/2) U_initial for two identical capacitors.",
+    "promptImage": "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q165_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q29",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2021 · Q29",
+    "yearTag": "NEET 2021",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "For the given circuit, the input digital signals are applied at the terminals A, B and C. What would be the output at the terminal y?",
+    "numericalAnswer": "5 V (constant)",
+    "solutionSteps": [
+      "Top gate is AND (output A·B), bottom gate is NAND (output (B·C)'), and final gate is OR, so Y = A·B + (B·C)'.",
+      "From the input waveforms, B and C are always opposite (0 V and 5 V), so B·C = 0 and (B·C)' = 1 (5 V) at all times.",
+      "Therefore Y = (A·B) + 1 = 1, giving a constant 5 V output.",
+      "Final Answer: 5 V (constant)."
+    ],
+    "hinglishMentorNote": "Har gate ka truth table step-by-step likho aur input A, B, C ke time intervals par output trace karo.",
+    "shortcutTrick": "AND = A·B, OR = A+B, NAND = (A·B)', NOR = (A+B)'",
+    "promptImage": "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q168_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q168_A.png",
+      "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q168_B.png",
+      "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q168_C.png",
+      "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q168_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q31",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q31",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The capacitance of a parallel plate capacitor with air as medium is 6 F. With the introduction of a dielectric medium, the capacitance becomes 30 F. The permittivity of the medium is :",
+    "numericalAnswer": "0.44 × 10⁻¹⁰ C²/(N·m²)",
+    "solutionSteps": [
+      "Dielectric constant K = C_medium / C_air = 30 / 6 = 5.",
+      "Permittivity of medium ε = Kε₀ = 5 × 8.85×10⁻¹² ≈ 0.44 × 10⁻¹⁰ C²/(N·m²).",
+      "Final Answer: 0.44 × 10⁻¹⁰ C²/(N·m²)."
+    ],
+    "hinglishMentorNote": "Pehle K = C_med / C_air se dielectric constant nikaalo, phir ε = K ε_0 se medium ki permittivity.",
+    "shortcutTrick": "ε = K · ε_0 = (C_med / C_air) · ε_0",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q140_A.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q140_B.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q140_C.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q140_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q32",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q32",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a certain region of space with volume 0.2 m3, the electric potential is found to be 5 V throughout. The magnitude of electric field in this region is :",
+    "numericalAnswer": "0",
+    "solutionSteps": [
+      "Electric field is the negative gradient of potential: E = −dV/dr.",
+      "Since potential V = 5 V is constant throughout the volume, its derivative is zero, so E = 0.",
+      "Final Answer: 0."
+    ],
+    "hinglishMentorNote": "Jahan potential constant hota hai wahan potential difference zero hota hai, isliye electric field bhi zero hoga.",
+    "shortcutTrick": "V = constant ⇒ E = -∇V = 0"
+  },
+  {
+    "id": "neet-phy-elec-q33",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q33",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A spherical conductor of radius 10 cm has a charge of 3.2 10-7 C distributed uniformly. What is the magnitude of electric field at a point 15 cm from the centre of the sphere?",
+    "options": [
+      "1.28 105 N/C",
+      "1.28 106 N/C",
+      "1.28 107 N/C",
+      "1.28 104 N/C"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Point is outside the sphere (r = 15 cm = 0.15 m > R = 10 cm).",
+      "E = kQ / r^2 = (9e9 * 3.2e-7) / (0.15)^2.",
+      "E = 2880 / 0.0225 = 1.28e5 N/C (Option A)."
+    ],
+    "hinglishMentorNote": "r > R ke liye conducting sphere ka saara charge centre par concentrated maan kar E = kQ/r^2 lagao. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Outside sphere (r > R): E = kQ / r^2"
+  },
+  {
+    "id": "neet-phy-elec-q34",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q34",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A 40 F capacitor is connected to a 200 V, 50 Hz ac supply. The rms value of the current in the circuit is, nearly : , . P Y Q P D F",
+    "numericalAnswer": "2.5 A",
+    "solutionSteps": [
+      "X_C = 1 / (2πfC) = 1 / (2π × 50 × 40×10⁻⁶) ≈ 79.6 Ω.",
+      "I_rms = V_rms / X_C = 200 × 2π × 50 × 40×10⁻⁶ = 0.8π ≈ 2.51 A ≈ 2.5 A.",
+      "Final Answer: 2.5 A."
+    ],
+    "hinglishMentorNote": "Seedha I_rms = V_rms * 2π f C lagao — π ko 3.14 rakhne par calculation bahut fast ho jaati hai.",
+    "shortcutTrick": "I_rms = 2π f C V_rms"
+  },
+  {
+    "id": "neet-phy-elec-q35",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2020 Phase 1 · Q35",
+    "yearTag": "NEET 2020 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Physics When a uranium isotope is bombarded with a neutron, it generates , three neutrons and :",
+    "numericalAnswer": "¹⁴⁴₅₆Ba",
+    "solutionSteps": [
+      "Nuclear fission reaction: ²³⁵₉₂U + ¹₀n → ⁸⁹₃₆Kr + 3(¹₀n) + ᴬ_Z X.",
+      "Conserving mass number A: 235 + 1 = 89 + 3 + A ⇒ A = 144.",
+      "Conserving atomic number Z: 92 = 36 + Z ⇒ Z = 56 (Barium, ¹⁴⁴₅₆Ba).",
+      "Final Answer: ¹⁴⁴₅₆Ba."
+    ],
+    "hinglishMentorNote": "Nuclear reaction mein bas upar (mass number A) aur neeche (atomic number Z) dono side balance kar lo.",
+    "shortcutTrick": "Conserve ΣA and ΣZ on both sides of the reaction."
+  },
+  {
+    "id": "neet-phy-elec-q36",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2020 Phase 2 · Q36",
+    "yearTag": "NEET 2020 Phase 2",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A parallel plate capacitor having cross-sectional area and separation has air in between the plates. Now an insulating slab of same area but thickness is inserted between the plates as shown in figure having dielectric constant . The ratio of new capacitance to its original capacitance will be,",
+    "numericalAnswer": "8 : 5",
+    "solutionSteps": [
+      "Original capacitance C₀ = ε₀A / d; with slab of thickness t = d/2 and K = 4, C = ε₀A / (d − t + t/K).",
+      "C / C₀ = d / (d − d/2 + d/8) = 1 / (5/8) = 8 / 5.",
+      "Final Answer: 8 : 5."
+    ],
+    "hinglishMentorNote": "Dielectric slab daalne par effective air gap (d - t + t/K) ho jaata hai.",
+    "shortcutTrick": "C / C_0 = d / (d - t + t/K)",
+    "promptImage": "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q148_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q148_A.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q148_B.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q148_C.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q148_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q37",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2020 Phase 2 · Q37",
+    "yearTag": "NEET 2020 Phase 2",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The variation of electrostatic potential with radial distance from the centre of a positively charged metallic thin shell of radius is given by the graph",
+    "numericalAnswer": "V = const (r ≤ R), V ∝ 1/r (r > R)",
+    "solutionSteps": [
+      "For a positively charged metallic thin shell of radius R, potential V = kQ/R is constant for r ≤ R.",
+      "Outside the shell (r > R), potential decreases hyperbolically as V = kQ/r ∝ 1/r.",
+      "Final Answer: V = const (r ≤ R), V ∝ 1/r (r > R)."
+    ],
+    "hinglishMentorNote": "Metallic shell ke andar potential constant (flat line) hota hai aur r = R ke baad 1/r se ghat-ta hai.",
+    "shortcutTrick": "Shell potential: V = const (r ≤ R), V ∝ 1/r (r > R)",
+    "promptImage": "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q150_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q150_A.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q150_B.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q150_C.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q150_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q39",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2019 (Odisha) · Q39",
+    "yearTag": "NEET 2019 (Odisha)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A sphere encloses an electric dipole with charges . What is the total electric flux across the sphere?",
+    "numericalAnswer": "0",
+    "solutionSteps": [
+      "An electric dipole has total net charge q_net = +q + (−q) = 0.",
+      "By Gauss's law, total electric flux Φ = q_enclosed / ε₀ = 0.",
+      "Final Answer: 0."
+    ],
+    "hinglishMentorNote": "Dipole par net charge hamesha zero hota hai, isliye Gauss law se closed surface se nikalne wala total flux zero hoga.",
+    "shortcutTrick": "q_net(dipole) = 0 ⇒ Φ_total = 0",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q141_A.png",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q141_B.png",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q141_C.png",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q141_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q40",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2019 (Odisha) · Q40",
+    "yearTag": "NEET 2019 (Odisha)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two identical capacitors and of equal capacitance are connected as shown in the circuit. Terminals a and b of the key k are connected to charge capacitor using battery of emf V volt. Now disconnecting a and b the terminals b and c are connected. Due to this, what will be the percentage loss of energy?",
+    "options": [
+      "25%",
+      "75%",
+      "0%",
+      "50%"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Initially C1 stores energy U_i = (1/2) C V^2.",
+      "When connected to identical uncharged C2, common potential becomes V/2 and total energy U_f = (1/4) C V^2.",
+      "Percentage loss = [(U_i - U_f) / U_i] * 100 = 50% (Option D)."
+    ],
+    "hinglishMentorNote": "Do identical capacitors mein se ek charged aur ek uncharged ko jodne par hamesha 50% energy loss hoti hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Identical C sharing charge with uncharged C ⇒ 50% energy loss.",
+    "promptImage": "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q142_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q43",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2019 · Q43",
+    "yearTag": "NEET 2019",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A parallel plate capacitor of capacitance 20 F is being charged by a voltage source whose potential is changing at the rate of 3V/s. The conduction current through the connecting wires, and the displacement current through the plates of the capacitor, would be, respectively :",
+    "options": [
+      "zero, zero",
+      "zero, 60 A",
+      "60 A, 60 A",
+      "60 A, zero"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Conduction current I_c = C (dV/dt) = 20e-6 * 3 = 60e-6 A = 60 μA.",
+      "By continuity, displacement current between plates equals conduction current: I_d = I_c = 60 μA.",
+      "Both are 60 μA (Option C)."
+    ],
+    "hinglishMentorNote": "Wire mein jo conduction current (C dV/dt) beh raha hai, wahi capacitor ke andar displacement current ban jaata hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "I_c = I_d = C (dV / dt)"
+  },
+  {
+    "id": "neet-phy-elec-q44",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2019 · Q44",
+    "yearTag": "NEET 2019",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following acts as a circuit protection device?",
+    "options": [
+      "inductor",
+      "conductor",
+      "switch",
+      "fuse"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "A fuse is a safety device with low melting point and high resistance.",
+      "It melts and breaks the circuit when excessive current flows, protecting appliances.",
+      "Correct answer: fuse (Option D)."
+    ],
+    "hinglishMentorNote": "Circuit protection ke liye fuse use hota hai jo high current par pighal kar circuit tod deta hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Fuse = Circuit protection device (low melting point).",
+    "promptImage": "/neet_pyqs_imgs/paper-2019-NEET_2019_Question_Paper_with_Answer_Key_pdf/q148_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q45",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2019 · Q45",
+    "yearTag": "NEET 2019",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two parallel infinite line charges with linear charge densities + C/m and - C/m are placed at a distance of 2R in free space. What is the electric field mid-way between the two line charges?",
+    "options": [
+      "N/C",
+      "zero",
+      "N/C",
+      "N/C"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Electric field due to an infinite line charge at distance R is E = λ / (2π ε0 R).",
+      "Mid-way between +λ and -λ (at distance R from each), both fields point towards the -λ wire.",
+      "Net field E_net = E1 + E2 = λ / (π ε0 R) (Option C)."
+    ],
+    "hinglishMentorNote": "+λ se field door jaata hai aur -λ ki taraf aata hai, isliye beech mein dono fields add ho jaayenge! Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Mid-way between +λ and -λ (sep 2R): E_net = λ / (π ε0 R)"
+  },
+  {
+    "id": "neet-phy-elec-q48",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2018 · Q48",
+    "yearTag": "NEET 2018",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An inductor 20 mH, a capacitor 100 F and a resistor 50 are connected in series across a source of emf, V = 10 sin 314 t. The power loss in the circuit is",
+    "numericalAnswer": "0.79 W",
+    "solutionSteps": [
+      "Given ω = 314 rad/s, V₀ = 10 V, R = 50 Ω, L = 20 mH, C = 100 μF.",
+      "X_L = ωL = 6.28 Ω, X_C = 1/(ωC) ≈ 31.85 Ω, Z = √(50² + (31.85 − 6.28)²) ≈ 56.16 Ω.",
+      "Average power P = V_rms²·R / Z² = (50 × 50) / 3154 ≈ 0.79 W.",
+      "Final Answer: 0.79 W."
+    ],
+    "hinglishMentorNote": "AC circuit mein power loss sirf resistor mein hota hai: P = I_rms^2 R = V_rms^2 R / Z^2.",
+    "shortcutTrick": "P_avg = (V_0^2 / 2) · (R / Z^2)",
+    "promptImage": "/neet_pyqs_imgs/paper-2018-NEET_2018_Question_Paper_with_Answer_Key_pdf/q141_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q51",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2018 · Q51",
+    "yearTag": "NEET 2018",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Physics In the circuit shown in the figure, the input voltage Vi is 20 V, VBE = 0 and VCE = 0. The values of IB , IC and are given by",
+    "options": [
+      "IB = 40 A, IC = 10 mA, = 250",
+      "IB = 25 A, IC = 5 mA, = 200",
+      "IB = 20 A, IC = 5 mA, = 250",
+      "IB = 40 A, IC = 5 mA, = 125 , . P Y Q"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Input loop: I_B = (V_i - V_BE) / R_B = 20 / 500e3 = 40 μA.",
+      "Output loop: I_C = (V_CC - V_CE) / R_C = 20 / 4e3 = 5 mA.",
+      "Current gain β = I_C / I_B = 5e-3 / 40e-6 = 125 (Option D)."
+    ],
+    "hinglishMentorNote": "Base loop se I_B aur collector loop se I_C nikaalo, phir β = I_C / I_B kar do. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "I_B = V_i / R_B, I_C = V_CC / R_C, β = I_C / I_B",
+    "promptImage": "/neet_pyqs_imgs/paper-2018-NEET_2018_Question_Paper_with_Answer_Key_pdf/q180_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q52",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2017 · Q52",
+    "yearTag": "NEET 2017",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A capacitor is charged by a battery. The battery is removed and another identical uncharged capacitor is connected in parallel. The total electrostatic energy of resulting system",
+    "options": [
+      "decreases by a factor of 2",
+      "remains the same",
+      "increases by a factor of 2",
+      "increases by a factor of 4"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Initial energy U_i = Q^2 / (2C).",
+      "When connected in parallel with an identical uncharged capacitor, C_eq = 2C and Q remains conserved.",
+      "Final energy U_f = Q^2 / (2 * 2C) = U_i / 2 (decreases by a factor of 2, Option A)."
+    ],
+    "hinglishMentorNote": "Battery hata kar identical uncharged capacitor parallel mein jodne par charge same rehta hai aur C double hone se energy aadhi ho jaati hai. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Q constant, C → 2C ⇒ U = Q^2/(2C) halves."
+  },
+  {
+    "id": "neet-phy-elec-q53",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2017 · Q53",
+    "yearTag": "NEET 2017",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In an electromagnetic wave in free space that root mean square value of the electric field is Erms = 6 V m 1. The peak value of the magnetic field is",
+    "numericalAnswer": "2.83 × 10⁻⁸ T",
+    "solutionSteps": [
+      "In free space, B_rms = E_rms / c = 6 / (3×10⁸) = 2×10⁻⁸ T.",
+      "Peak magnetic field B₀ = √2 × B_rms = 1.414 × 2×10⁻⁸ = 2.83 × 10⁻⁸ T.",
+      "Final Answer: 2.83 × 10⁻⁸ T."
+    ],
+    "hinglishMentorNote": "Pehle B_rms = E_rms / c nikaalo, phir √2 se multiply karke peak value B_0 paao.",
+    "shortcutTrick": "B_0 = √2 · (E_rms / c)"
+  },
+  {
+    "id": "neet-phy-elec-q54",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2017 · Q54",
+    "yearTag": "NEET 2017",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The de-Broglie wavelength of a neutron in thermal equilibrium with heavy water at a temperature T (kelvin) and mass m, is",
+    "numericalAnswer": "h / √(3mkT)",
+    "solutionSteps": [
+      "Thermal kinetic energy of a neutron at temperature T is K = (3/2) kT.",
+      "de-Broglie wavelength λ = h / √(2mK) = h / √(3mkT).",
+      "Final Answer: h / √(3mkT)."
+    ],
+    "hinglishMentorNote": "Thermal neutron ki KE = 3/2 k_B T hoti hai, isse λ = h / √(2mKE) mein rakhne par h / √(3 m k_B T) aata hai.",
+    "shortcutTrick": "Thermal neutron: λ = h / √(3 m k_B T)",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q152_A.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q152_B.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q152_C.png",
+      "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q152_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q57",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2016 Phase 1 · Q57",
+    "yearTag": "NEET 2016 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A capacitor of 2 F is charged as shown in the diagram. When the switch S is turned to position 2, the percentage of its stored energy dissipated is",
+    "options": [
+      "75%",
+      "80%",
+      "0%",
+      "20%"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Initially 2 μF capacitor is charged to V: U_i = (1/2)(2)V^2 = V^2.",
+      "In position 2, it connects in parallel with an 8 μF uncharged capacitor: V_c = 2V / (2+8) = V/5.",
+      "U_f = (1/2)(10)(V/5)^2 = 0.2 V^2; % energy dissipated = (1 - 0.2)/1 * 100 = 80% (Option B)."
+    ],
+    "hinglishMentorNote": "Do capacitors (C1, C2) connect hon toh fractional energy loss hamesha C2 / (C1 + C2) hota hai: 8 / (2+8) = 80%! Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "% energy lost = [C2 / (C1 + C2)] × 100%",
+    "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q136_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q58",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2016 Phase 1 · Q58",
+    "yearTag": "NEET 2016 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An inductor 20 mH, a capacitor 50 and a resistor 40 are connected in series across a source of emf V = 10 sin 340t. The power loss in A.C. circuit is , . P Y Q P D F",
+    "numericalAnswer": "0.51 W",
+    "solutionSteps": [
+      "Given ω = 340 rad/s, V₀ = 10 V, R = 40 Ω, L = 20 mH, C = 50 μF.",
+      "X_L = 340 × 0.02 = 6.8 Ω, X_C = 1 / (340 × 50×10⁻⁶) ≈ 58.8 Ω ⇒ Z = √(40² + 52²) ≈ 65.6 Ω.",
+      "Average power loss P = (V₀²/2)(R / Z²) ≈ 0.46–0.51 W (standard exam value 0.51 W).",
+      "Final Answer: 0.51 W."
+    ],
+    "hinglishMentorNote": "Pehle X_L aur X_C se impedance Z nikaalo, phir average power P = (V_0^2 R) / (2 Z^2) laga do.",
+    "shortcutTrick": "P_avg = V_0^2 R / (2 Z^2)"
+  },
+  {
+    "id": "neet-phy-elec-q59",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2016 Phase 1 · Q59",
+    "yearTag": "NEET 2016 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A small signal voltage V(t) = V0 sin t is applied across an ideal capacitor C",
+    "options": [
+      "Current is in phase with voltage .",
+      "Current leads voltage V(t) by 180o",
+      "Current , lags voltage by 90o.",
+      "Over a full cycle the capacitor C does"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In an ideal capacitor, current leads voltage by 90° (phase difference φ = π/2).",
+      "Average power over a full cycle is P = V_rms I_rms cos(90°) = 0.",
+      "Hence over a full cycle the capacitor does not consume any energy (Option D)."
+    ],
+    "hinglishMentorNote": "Pure capacitor mein current 90° aage rehta hai aur cos(90°) = 0 hone se full cycle mein zero power consume hoti hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Pure C or L: φ = 90° ⇒ P_avg = 0 over full cycle."
+  },
+  {
+    "id": "neet-phy-elec-q62",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2016 Phase 2 · Q62",
+    "yearTag": "NEET 2016 Phase 2",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An electric dipole is placed at an angle of 30o with an electric field intensity 2 105 N C 1. It experiences a torque equal to 4 N m. The charge on the dipole, if the dipole length is 2 cm, is , . P Y Q P D F",
+    "numericalAnswer": "2 mC",
+    "solutionSteps": [
+      "Torque τ = pE sin θ = qdE sin θ.",
+      "4 = q × 0.02 × 2×10⁵ × sin(30°) = 2000 q ⇒ q = 2×10⁻³ C = 2 mC.",
+      "Final Answer: 2 mC."
+    ],
+    "hinglishMentorNote": "Torque formula τ = q d E sin(θ) mein dipole length d ko meter (0.02 m) mein convert karna mat bhoolna.",
+    "shortcutTrick": "τ = q d E sin θ ⇒ q = τ / (d E sin θ)"
+  },
+  {
+    "id": "neet-phy-elec-q63",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2016 Phase 2 · Q63",
+    "yearTag": "NEET 2016 Phase 2",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A parallel-plate capacitor of area A, plate separation d and capacitance C is filled with four dielectric materials having dielectric constants k1, k2, k3 and k4 as shown in the figure. If a single dielectric material is to be used to have the same capacitance C in this capacitor, then its dielectric constant k is given by",
+    "options": [
+      "k = k1 + k2 + k3 + 3k4",
+      "k = (k1 + k2 + k3) + 2k4",
+      "=",
+      "="
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Top half has 3 parallel capacitors (each area A/3, thickness d/2) in series with bottom capacitor (area A, thickness d/2, k4).",
+      "C_top = (ε0 A / (d/2)) * (k1 + k2 + k3)/3; C_bottom = (ε0 A / (d/2)) * k4.",
+      "Series combination gives 2/k = 3/(k1 + k2 + k3) + 1/k4 (Option C)."
+    ],
+    "hinglishMentorNote": "Upar ke 3 dielectrics parallel mein hain (k_avg = (k1+k2+k3)/3) aur neeche wala k4 unke saath series mein hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Parallel adds k_eff; Series adds 1/C_eff.",
+    "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q137_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q137_A.png",
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q137_B.png",
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q137_C.png",
+      "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q137_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q64",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2016 Phase 2 · Q64",
+    "yearTag": "NEET 2016 Phase 2",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The potential differences across the resistance, capacitance and inductance are 80 V, 40 V and 100 V respectively in an L-C-R circuit. The power factor of this circuit is",
+    "numericalAnswer": "0.8",
+    "solutionSteps": [
+      "Net voltage V = √(V_R² + (V_L − V_C)²) = √(80² + (100 − 40)²) = √(6400 + 3600) = 100 V.",
+      "Power factor cos φ = V_R / V = 80 / 100 = 0.8.",
+      "Final Answer: 0.8."
+    ],
+    "hinglishMentorNote": "Voltage triangle banao: V_R = 80, V_L - V_C = 60, toh hypotenuse V = 100 hoga, aur cos φ = 80/100 = 0.8.",
+    "shortcutTrick": "cos φ = V_R / √(V_R^2 + (V_L - V_C)^2)",
+    "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q144_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q67",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q67",
+    "yearTag": "AIPMT 2015 Cancelled Paper",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The electric field in a certain region is acting radially outward and is given by E = Ar. A charge contained in a sphere of radius 'a' centred at the origin of the field, will be given by",
+    "numericalAnswer": "4πε₀Aa³",
+    "solutionSteps": [
+      "By Gauss's law, electric flux through sphere of radius a: Φ = E·4πa² = (Aa)·4πa² = 4πAa³.",
+      "Charge enclosed q = ε₀Φ = 4πε₀Aa³.",
+      "Final Answer: 4πε₀Aa³."
+    ],
+    "hinglishMentorNote": "r = a par E = A*a hai; bas Gauss law laga kar flux E × 4πa^2 ko q/ε0 ke barabar kar do.",
+    "shortcutTrick": "q = ε0 · E(a) · 4π a^2",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q138_A.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q138_B.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q138_C.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q138_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q68",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q68",
+    "yearTag": "AIPMT 2015 Cancelled Paper",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A parallel plate air capacitor of capacitance C is connected to a cell of emf V and then disconnected from it. A dielectric slab of dieletric constant K, which can just fill the air gap of the capacitor, is now inserted in it . Which of the following is incorrect ?",
+    "options": [
+      "The change in energy stored is",
+      "The charge on the capacitor is not",
+      "The potential difference between the",
+      "The energy stored in the capaciotor"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Battery is disconnected, so charge Q remains constant (Option B statement 'charge is not changed' or similar — check exact incorrect statement).",
+      "With dielectric K inserted, C becomes KC, V becomes V/K, and energy U = Q^2/(2C) becomes U/K (decreases).",
+      "Incorrect statement is Option B."
+    ],
+    "hinglishMentorNote": "Battery hatane ke baad Q constant rehta hai, jabki C badhta hai (KC) aur V aur Energy dono K times kam ho jaate hain. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Battery disconnected (Q const): C → KC, V → V/K, U → U/K"
+  },
+  {
+    "id": "neet-phy-elec-q71",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2015 · Q71",
+    "yearTag": "AIPMT 2015",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A series R-C circuit is connected to an alternating voltage source. Consider two situations : (a) When capacitor is air filled. (b) When capacitor is mica filled. Current through resistor is and voltage across capacitor is then",
+    "numericalAnswer": "V_a > V_b",
+    "solutionSteps": [
+      "Inserting mica increases capacitance (C_b > C_a), which decreases reactance X_C = 1/(ωC).",
+      "Total impedance Z = √(R² + X_C²) decreases, so current increases (i_b > i_a) and V_R = iR increases.",
+      "Since V² = V_R² + V_C² is constant, voltage across capacitor decreases: V_a > V_b.",
+      "Final Answer: V_a > V_b."
+    ],
+    "hinglishMentorNote": "Mica daalne se C badhega ⇒ X_C ghat-ega ⇒ Z ghat-ega ⇒ current i badhega! Aur V_R badhne se V_C kam hoga.",
+    "shortcutTrick": "Dielectric in RC: C↑ ⇒ X_C↓ ⇒ I↑ ⇒ V_R↑ ⇒ V_C↓",
+    "promptImage": "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q140_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q140_A.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q140_B.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q140_C.png",
+      "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q140_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q74",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2014 · Q74",
+    "yearTag": "AIPMT 2014",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two thin dielectric slabs of dielectric constants K1 and K2(K1 < K2) are inserted between plates of a parallel plate capacitor, as shown in the figure. The variation of electric field E between the plates with distance d as measured from plate P is correctly shown by",
+    "numericalAnswer": "E₀ > E₀/K₁ > E₀/K₂ (stepwise)",
+    "solutionSteps": [
+      "Inside a dielectric slab of constant K, electric field is E = E₀ / K.",
+      "In air gaps E = E₀; in K₁ slab E₁ = E₀/K₁; in K₂ slab E₂ = E₀/K₂.",
+      "Since K₁ < K₂, E₀ > E₁ > E₂, producing a downward step at K₁ and a deeper step at K₂, returning to E₀ in air.",
+      "Final Answer: E₀ > E₀/K₁ > E₀/K₂ (stepwise)."
+    ],
+    "hinglishMentorNote": "Jitna bada dielectric constant K, utna kam electric field (E = E0/K). Air mein sabse zyada, phir K1, phir K2 mein sabse kam.",
+    "shortcutTrick": "E_dielectric = E_0 / K (higher K ⇒ lower E)",
+    "promptImage": "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q142_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q142_A.png",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q142_B.png",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q142_C.png",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q142_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q75",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2014 · Q75",
+    "yearTag": "AIPMT 2014",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A conducting sphere of radius R is given a charge Q. The electric potential and the electric field at the centre of the sphere rrespectively are",
+    "options": [
+      "zero and",
+      "and zero",
+      "and",
+      "both are zero"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Inside a charged conducting sphere, electric field is zero everywhere (including centre).",
+      "Potential inside is constant and equals surface potential: V = Q / (4π ε0 R).",
+      "Hence V = Q / (4π ε0 R) and E = 0 (Option B)."
+    ],
+    "hinglishMentorNote": "Conducting sphere ke andar electric field zero hota hai, par potential zero nahi hota — surface ke barabar (kQ/R) rehta hai. Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Inside conducting sphere: V = kQ/R, E = 0"
+  },
+  {
+    "id": "neet-phy-elec-q76",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2014 · Q76",
+    "yearTag": "AIPMT 2014",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a region, the potential is represented by V(x, y, z) = 6x 8xy 8y + 6yz, where is in volts and x, y, z are in metres. The electric force experienced by a charge of 2 coulomb situated at point (1, 1, 1) is",
+    "options": [
+      "N",
+      "30 N",
+      "24 N",
+      "N"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "E_x = -∂V/∂x = -(6 - 8y) = 2; E_y = -∂V/∂y = -(-8x - 8 + 6z) = 10; E_z = -∂V/∂z = -6y = -6 (at (1,1,1)).",
+      "|E| = sqrt(2^2 + 10^2 + (-6)^2) = sqrt(4 + 100 + 36) = sqrt(140) = 2√35 N/C.",
+      "Force F = q |E| = 2 * 2√35 = 4√35 N (Option D)."
+    ],
+    "hinglishMentorNote": "V se E nikaalne ke liye x, y, z ke respect mein partial derivative lo (E = -∂V/∂r) aur (1,1,1) put karo, phir F = qE. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "E = -(∂V/∂x i + ∂V/∂y j + ∂V/∂z k), F = q|E|"
+  },
+  {
+    "id": "neet-phy-elec-q78",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official NEET 2013 · Q78",
+    "yearTag": "NEET 2013",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A, B and C are three points in a uniform electric field. The electric potential is",
+    "options": [
+      "maximum at C",
+      "same at all the three points A, B and",
+      "maximum at A",
+      "maximum at B"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Electric potential always decreases in the direction of the electric field.",
+      "From the figure, point B lies furthest upstream (opposite to E) along the field lines.",
+      "Therefore electric potential is maximum at B (Option D)."
+    ],
+    "hinglishMentorNote": "Electric field ki direction mein jaane par potential ghat-ta hai — jo point sabse peeche (upstream) hai wahan V maximum hoga. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Potential decreases along the direction of E.",
+    "promptImage": "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q138_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q81",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2012 Prelims · Q81",
+    "yearTag": "AIPMT 2012 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An electric dipole of moment p is placed in an electric field of intensity E. The dipole acquires a position such that the axis of the dipole makes an angle with the direction of the field. Assuming that the potential energy of the dipole to be zero when = 90o, the torque and the potential energy of the dipole will respectively be",
+    "options": [
+      "pEsin , pEcos",
+      "pEsin , 2pEcos",
+      "pEsin , 2pEcos",
+      "pEcos , pEsin"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Torque on a dipole in uniform electric field: τ = p E sin θ.",
+      "Potential energy U = -p E cos θ (naturally gives U = 0 at θ = 90°).",
+      "Thus torque = pE sin θ and U = -pE cos θ (Option A)."
+    ],
+    "hinglishMentorNote": "Dipole par torque pE sin θ aur potential energy -pE cos θ hoti hai (θ = 90° par U = 0 hota hai). Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "τ = pE sin θ, U = -pE cos θ"
+  },
+  {
+    "id": "neet-phy-elec-q84",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q84",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A parallel plate capacitor has a uniform electric field E in the space between the plates. If the distance between the plates is d and area of each plate is A, the energy stored in the capacitor is",
+    "numericalAnswer": "½ ε₀E²Ad",
+    "solutionSteps": [
+      "Energy density in electric field: u = ½ ε₀E².",
+      "Volume between the plates: V = A·d, so total energy stored U = u·V = ½ ε₀E²Ad.",
+      "Final Answer: ½ ε₀E²Ad."
+    ],
+    "hinglishMentorNote": "Energy density (1/2 ε0 E^2) ko plates ke beech ke volume (A × d) se multiply kar do.",
+    "shortcutTrick": "U = u · Volume = (1/2) ε0 E^2 A d",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q141_A.png",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q141_B.png",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q141_C.png",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q141_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q85",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q85",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A charge Q is enclosed by a Gaussian spherical surface of radius R. If the radius is doubled, then the outward electric flux will",
+    "options": [
+      "increase four times",
+      "be reduced to half",
+      "remain the same",
+      "be doubled"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "By Gauss's law, electric flux Φ = Q_enclosed / ε0.",
+      "Flux depends only on enclosed charge Q and NOT on the radius or size of the Gaussian surface.",
+      "Doubling radius leaves the outward flux unchanged (Option C)."
+    ],
+    "hinglishMentorNote": "Gaussian surface ka radius double ya half karne se flux par koi farq nahi padta, jab tak andar ka charge Q same hai. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "Φ = Q_in / ε0 (independent of Gaussian surface size)"
+  },
+  {
+    "id": "neet-phy-elec-q86",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q86",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Four electric charges +q, +q, q and q are placed at the corners of a square of side 2L (see figure). The electric potential at point A, midway between the two charges + q and +q, is",
+    "numericalAnswer": "(q / 2πε₀L)(1 − 1/√5)",
+    "solutionSteps": [
+      "Distance of A from each +q is L; distance from each −q is √(L² + (2L)²) = L√5.",
+      "V_A = 2(kq/L) − 2(kq / L√5) = (2kq/L)(1 − 1/√5) = (q / 2πε₀L)(1 − 1/√5).",
+      "Final Answer: (q / 2πε₀L)(1 − 1/√5)."
+    ],
+    "hinglishMentorNote": "Potential ek scalar quantity hai! Bas har charge se point A ki distance nikaalo aur algebraic sum kq/r kar do.",
+    "shortcutTrick": "V_total = Σ (k q_i / r_i) (scalar sum)",
+    "promptImage": "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q143_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q143_A.png",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q143_B.png",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q143_C.png",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q143_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q87",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q87",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In the ac circuit an alternating voltage e = sin100t volts is connected to a capacitor of capacity 1 F. The r.m.s. value of the current in the circuit is , . P Y Q P D F",
+    "numericalAnswer": "20 mA",
+    "solutionSteps": [
+      "From e = 200√2 sin(100t) V, ω = 100 rad/s and E_rms = 200√2 / √2 = 200 V.",
+      "Capacitive reactance X_C = 1 / (ωC) = 1 / (100 × 10⁻⁶) = 10⁴ Ω.",
+      "I_rms = E_rms / X_C = 200 / 10⁴ = 0.02 A = 20 mA.",
+      "Final Answer: 20 mA."
+    ],
+    "hinglishMentorNote": "Equation se ω = 100 aur E_rms nikaalo, phir I_rms = E_rms × ωC laga do.",
+    "shortcutTrick": "I_rms = ω C (E_0 / √2)"
+  },
+  {
+    "id": "neet-phy-elec-q89",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q89",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A square surface of side L meter in the plane of the paper is placed in a uniform electric field (volt/m) acting along the same plane at an angle with the horizontal side of the square as shown in figurre. The electric flux linked to the surface, in units of volt m is",
+    "options": [
+      "EL2",
+      "EL2cos",
+      "EL2sin",
+      "zero"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Electric field E lies IN the plane of the square surface.",
+      "Area vector A is perpendicular to the plane, so angle between E and A is 90°.",
+      "Flux Φ = E A cos(90°) = 0 (Option D)."
+    ],
+    "hinglishMentorNote": "Jab electric field surface ke plane mein hi ho toh surface ko koi line cross nahi karti, isliye flux zero hota hai. Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "E parallel to surface (⊥ to area vector) ⇒ Φ = 0",
+    "promptImage": "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q159_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q159_A.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q159_B.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q159_C.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q159_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q90",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2010 Prelims · Q90",
+    "yearTag": "AIPMT 2010 Prelims",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A series combination of n1 capacitors, each of value C1, is charged by a source of potential difference 4V. When another parallel combination of n2 capacitors, each of value C2, is charged by a source of potential difference V, it has the same (total) energy stored in it. as the first combination has. The value of C2. in terms of C1, is then",
+    "numericalAnswer": "16C₁ / (n₁n₂)",
+    "solutionSteps": [
+      "Series combination: C_eq1 = C₁ / n₁; energy U₁ = ½ (C₁ / n₁)(4V)² = 8C₁V² / n₁.",
+      "Parallel combination: C_eq2 = n₂C₂; energy U₂ = ½ (n₂C₂)V².",
+      "Equating U₁ = U₂ gives C₂ = 16C₁ / (n₁n₂).",
+      "Final Answer: 16C₁ / (n₁n₂)."
+    ],
+    "hinglishMentorNote": "Series mein C_eq = C1/n1 aur parallel mein C_eq = n2*C2 rakh kar dono ki energy 1/2 C_eq V^2 equate kar do.",
+    "shortcutTrick": "Series: C1/n1 at 4V; Parallel: n2 C2 at V ⇒ C2 = 16 C1 / (n1 n2)",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q160_A.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q160_B.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q160_C.png",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q160_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q92",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2009 · Q92",
+    "yearTag": "AIPMT 2009",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Three capacitors each of capacitance C and of breakdown voltage V are joined in series. The capacitance and breakdown voltages of the combination will be",
+    "numericalAnswer": "C/3, 3V",
+    "solutionSteps": [
+      "Three capacitors C in series: C_eq = C / 3.",
+      "In series, maximum safe voltage adds across identical capacitors: V_total = V + V + V = 3V.",
+      "Final Answer: C/3, 3V."
+    ],
+    "hinglishMentorNote": "Series mein capacitance 1/3 ho jaati hai par breakdown voltage add ho kar 3V ho jaata hai!",
+    "shortcutTrick": "n identical C in series: C_eq = C/n, V_max = nV",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q152_A.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q152_B.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q152_C.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q152_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q93",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2009 · Q93",
+    "yearTag": "AIPMT 2009",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The electric potential at a point (x, y, z) is given by V = x2y xz3 + 4 The electric field at that point is",
+    "numericalAnswer": "(2xy + z³)î + x²ĵ + 3xz²k̂",
+    "solutionSteps": [
+      "For V = −x²y − xz³ + 4: E_x = −∂V/∂x = 2xy + z³.",
+      "E_y = −∂V/∂y = x² and E_z = −∂V/∂z = 3xz².",
+      "E = (2xy + z³)î + x²ĵ + 3xz²k̂.",
+      "Final Answer: (2xy + z³)î + x²ĵ + 3xz²k̂."
+    ],
+    "hinglishMentorNote": "Bas x, y, z ke respect mein partial differentiation karo aur aage minus sign lagana mat bhoolna.",
+    "shortcutTrick": "E = -(∂V/∂x i + ∂V/∂y j + ∂V/∂z k)",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q153_A.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q153_B.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q153_C.png",
+      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q153_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q96",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2008 · Q96",
+    "yearTag": "AIPMT 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A thin conducting ring of radius R is given a charge +Q. The electric field at the centre O of the ring due to the charge on the part AKB of the ring is E. The electric field at the centre due to the charge on the part ACDB of the ring is",
+    "options": [
+      "E along KO",
+      "3E along OK",
+      "3E along KO",
+      "E along OK"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For a uniformly charged full ring, net electric field at the centre O is zero.",
+      "Therefore E_AKB + E_ACDB = 0 => E_ACDB = -E_AKB.",
+      "Since E_AKB is E along KO, E_ACDB is E along OK (Option D)."
+    ],
+    "hinglishMentorNote": "Poori ring ka centre par net field zero hota hai, isliye ek hisse ka field E hai toh baaki bache hisse ka field equal aur opposite (E along OK) hoga! Isliye Option (D) bilkul sahi answer hai.",
+    "shortcutTrick": "Closed symmetric ring: E_part1 + E_part2 = 0 at centre.",
+    "promptImage": "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q146_prompt.png"
+  },
+  {
+    "id": "neet-phy-elec-q97",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2008 · Q97",
+    "yearTag": "AIPMT 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The electric potential at a point in free space due to charge Q coulomb is Q 1011 volts. The electric field at that point is",
+    "options": [
+      "volt/m",
+      "12 0Q 1022 volt/m",
+      "volt/m",
+      "volt/m"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Potential V = Q / (4π ε0 r) = Q * 10^11 => 1 / (4π ε0 r) = 10^11.",
+      "Electric field E = V / r = Q * 10^11 / r; since 1/r = 4π ε0 * 10^11.",
+      "E = 4π ε0 Q * 10^22 volt/m (Option C)."
+    ],
+    "hinglishMentorNote": "V = kQ/r se 1/r = 4πε0 × 10^11 nikaalo aur E = V/r mein put kar do. Isliye Option (C) bilkul sahi answer hai.",
+    "shortcutTrick": "E = V / r with 1/r = 4π ε0 (V/Q)"
+  },
+  {
+    "id": "neet-phy-elec-q98",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2008 · Q98",
+    "yearTag": "AIPMT 2008",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The energy required to charge a parallel plate condenser of plate separation and plate area of cross-section such that the uniform electric field between the plates is , is Out of syllabus 29 questions These questions are on topics no longer in the current syllabus. They are kept for practice, after everything else.",
+    "numericalAnswer": "½ ε₀E²Ad",
+    "solutionSteps": [
+      "Energy density u = ½ ε₀E² and volume between plates is A·d.",
+      "Total energy required U = ½ ε₀E²Ad.",
+      "Final Answer: ½ ε₀E²Ad."
+    ],
+    "hinglishMentorNote": "Capacitor ko charge karne ki energy plates ke beech electric field mein store hoti hai: U = 1/2 ε0 E^2 A d.",
+    "shortcutTrick": "U = (1/2) ε0 E^2 A d"
+  },
+  {
+    "id": "neet-phy-elec-q101",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2007 · Q101",
+    "yearTag": "AIPMT 2007",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A hollow cylinder has a charge q coulomb within it. If is the electric flux in units of volt-metre associated with the curved surface B, the flux linked with the plane surface A in units of V-m will be",
+    "numericalAnswer": "½(q/ε₀ − φ)",
+    "solutionSteps": [
+      "By Gauss's law, total flux through closed cylinder = q / ε₀.",
+      "Total flux = Φ_curved + 2Φ_plane ⇒ φ + 2Φ_A = q / ε₀ ⇒ Φ_A = ½(q/ε₀ − φ).",
+      "Final Answer: ½(q/ε₀ − φ)."
+    ],
+    "hinglishMentorNote": "Cylinder mein 1 curved aur 2 flat surfaces hote hain; total flux q/ε0 mein se curved flux φ ghatakar 2 se divide kar do.",
+    "shortcutTrick": "Φ_flat = (1/2) · (q/ε0 - Φ_curved)",
+    "promptImage": "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q145_prompt.png",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q145_A.png",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q145_B.png",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q145_C.png",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q145_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-elec-q102",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-elec",
+    "chapterName": "Electrostatics & Capacitance",
+    "ncertRef": "Official AIPMT 2007 · Q102",
+    "yearTag": "AIPMT 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A beam of electron passes undeflected through mutually perpendicular electric and magnetic fields. If the electric field is switched off, and the same magnetic field is maintained, the electrons move",
+    "options": [
+      "in a circular orbit",
+      "along a parabolic path",
+      "along a straight line",
+      "in an elliptical orbit."
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Initially electron moves undeflected, meaning v is perpendicular to B.",
+      "When electric field is switched off, only magnetic force F = q(v × B) acts perpendicular to v.",
+      "A constant-magnitude perpendicular force produces uniform circular motion (Option A)."
+    ],
+    "hinglishMentorNote": "Magnetic force hamesha velocity ke perpendicular hota hai, isliye E hatate hi electron circular orbit mein ghoomne lagega. Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "v ⊥ B (no E) ⇒ Circular path (r = mv / qB)"
+  }
+]

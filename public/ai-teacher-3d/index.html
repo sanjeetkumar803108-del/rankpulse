@@ -1,0 +1,1460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RankPulse 3D Live Class — Photosynthesis</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%; overflow: hidden;
+      background: #0b1018;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #f8fafc;
+    }
+
+    #canvas-wrap {
+      position: fixed; inset: 0;
+      background: radial-gradient(circle at 50% 35%, #1c2536 0%, #0b1018 75%);
+    }
+    canvas { display: block; width: 100%; height: 100%; }
+
+    /* Loading Overlay */
+    #loader {
+      position: fixed; inset: 0; z-index: 60;
+      background: rgba(11, 16, 24, 0.92);
+      backdrop-filter: blur(12px);
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+      transition: opacity 0.35s ease;
+    }
+    #loader.hidden { opacity: 0; pointer-events: none; }
+    .loader-title { font-size: 16px; font-weight: 700; color: #f8fafc; }
+    .loader-sub { font-size: 12px; color: #94a3b8; }
+    .bar-track {
+      width: min(320px, 75vw); height: 7px; border-radius: 999px;
+      background: rgba(148, 163, 184, 0.2); overflow: hidden;
+    }
+    .bar-fill {
+      width: 20%; height: 100%; border-radius: 999px;
+      background: linear-gradient(90deg, #22c55e, #38bdf8, #3b82f6);
+      transition: width 0.25s ease;
+    }
+
+    /* Top Bar */
+    .topbar {
+      position: fixed; top: 12px; left: 16px; right: 16px;
+      display: flex; align-items: center; justify-content: space-between;
+      pointer-events: none; z-index: 30; gap: 10px; flex-wrap: wrap;
+    }
+    .brand {
+      pointer-events: auto;
+      display: flex; align-items: center; gap: 10px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      padding: 8px 14px; border-radius: 14px;
+    }
+    .dot {
+      width: 10px; height: 10px; border-radius: 50%;
+      background: #22c55e; box-shadow: 0 0 12px #22c55e;
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    .brand h1 { font-size: 14px; font-weight: 700; letter-spacing: 0.2px; }
+    .brand p { font-size: 11px; color: #86efac; }
+
+    .right-pills {
+      pointer-events: auto; display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+    }
+    .cam-pills {
+      display: flex; gap: 5px; flex-wrap: wrap; align-items: center;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      padding: 5px; border-radius: 12px;
+    }
+    .cam-btn {
+      border: none; background: transparent; color: #cbd5e1;
+      font-size: 11.5px; font-weight: 600; padding: 6px 10px;
+      border-radius: 8px; cursor: pointer; transition: 0.18s;
+      white-space: nowrap;
+    }
+    .cam-btn:hover, .cam-btn.active { background: #2563eb; color: #fff; }
+    .upload-label {
+      border: 1px dashed rgba(148, 163, 184, 0.45);
+      background: rgba(30, 41, 59, 0.78);
+      color: #e2e8f0; font-size: 11.5px; font-weight: 600;
+      padding: 6px 10px; border-radius: 8px; cursor: pointer;
+      white-space: nowrap; transition: 0.18s;
+    }
+    .upload-label:hover { border-color: #38bdf8; color: #fff; }
+    #glb-input { display: none; }
+
+    /* Status Pill */
+    .status-badge {
+      position: fixed; top: 72px; left: 16px;
+      background: rgba(15, 23, 42, 0.82);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      padding: 6px 12px; border-radius: 10px;
+      font-size: 11.5px; color: #cbd5e1; z-index: 25;
+    }
+    .status-badge strong { color: #38bdf8; }
+
+    /* Collapsible Live Script Panel */
+    .script-panel {
+      position: fixed; top: 72px; right: 16px;
+      width: min(335px, calc(100vw - 32px));
+      max-height: calc(100vh - 230px);
+      background: rgba(15, 23, 42, 0.88);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-radius: 16px;
+      padding: 12px;
+      z-index: 28;
+      display: flex; flex-direction: column; gap: 8px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+    .script-panel.collapsed {
+      transform: translateX(calc(100% + 24px));
+      opacity: 0;
+      pointer-events: none;
+    }
+    .script-head {
+      display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+      padding-bottom: 8px;
+    }
+    .script-head h2 { font-size: 13px; font-weight: 700; color: #86efac; }
+    .script-head span { font-size: 10.5px; color: #94a3b8; }
+    .script-list {
+      overflow-y: auto; display: flex; flex-direction: column; gap: 7px;
+      padding-right: 4px;
+    }
+    .script-item {
+      background: rgba(30, 41, 59, 0.62);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 10px;
+      padding: 8px 10px;
+      cursor: pointer;
+      transition: 0.18s;
+      text-align: left;
+    }
+    .script-item:hover { border-color: #38bdf8; background: rgba(37, 99, 235, 0.18); }
+    .script-item.active {
+      border-color: #22c55e;
+      background: rgba(22, 101, 52, 0.34);
+      box-shadow: 0 0 0 1px rgba(34, 197, 94, 0.25);
+    }
+    .script-item .s-title {
+      font-size: 11.5px; font-weight: 700; color: #f8fafc;
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+    }
+    .script-item .s-tag {
+      font-size: 9.5px; padding: 2px 6px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.18); color: #7dd3fc;
+    }
+    .script-item .s-line {
+      font-size: 11px; color: #cbd5e1; line-height: 1.4; margin-top: 4px;
+      display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+    }
+
+    /* Live Speech Subtitle */
+    #subtitle {
+      position: fixed; left: 50%; bottom: 148px; transform: translateX(-50%);
+      max-width: min(740px, 92vw);
+      background: rgba(10, 15, 28, 0.9);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #e0f2fe; font-size: 13.5px; line-height: 1.48;
+      padding: 10px 18px; border-radius: 12px;
+      text-align: center; z-index: 30;
+      opacity: 0; pointer-events: none; transition: opacity 0.25s;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+    #subtitle.show { opacity: 1; }
+
+    /* Bottom Action & Doubt Dock */
+    .dock {
+      position: fixed; left: 50%; bottom: 12px; transform: translateX(-50%);
+      width: min(980px, calc(100vw - 24px));
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      border-radius: 18px; padding: 10px 14px;
+      z-index: 30; display: flex; flex-direction: column; gap: 8px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+    .dock-row {
+      display: flex; gap: 7px; flex-wrap: wrap; align-items: center;
+    }
+    .act-btn {
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      background: rgba(30, 41, 59, 0.9);
+      color: #e2e8f0;
+      font-size: 12px; font-weight: 600;
+      padding: 7px 12px; border-radius: 10px;
+      cursor: pointer; transition: 0.18s;
+      display: inline-flex; align-items: center; gap: 5px;
+      white-space: nowrap;
+    }
+    .act-btn:hover { border-color: #38bdf8; background: rgba(37, 99, 235, 0.28); color: #fff; }
+    .act-btn.primary {
+      background: linear-gradient(135deg, #16a34a, #0ea5e9);
+      border-color: #4ade80; color: #fff;
+      box-shadow: 0 4px 16px rgba(34, 197, 94, 0.35);
+    }
+    .act-btn.active { background: #2563eb; border-color: #60a5fa; color: #fff; }
+
+    .doubt-pill {
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: rgba(14, 165, 233, 0.14);
+      color: #bae6fd;
+      font-size: 11px; font-weight: 600;
+      padding: 5px 10px; border-radius: 999px;
+      cursor: pointer; transition: 0.16s;
+      white-space: nowrap;
+    }
+    .doubt-pill:hover { background: rgba(14, 165, 233, 0.32); color: #fff; }
+
+    .doubt-input {
+      flex: 1; min-width: 210px;
+      background: rgba(2, 6, 23, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.32);
+      color: #f8fafc; font-size: 12.5px;
+      padding: 8px 12px; border-radius: 10px; outline: none;
+    }
+    .doubt-input:focus { border-color: #22c55e; }
+  </style>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-title">Loading 3D Human Teacher &amp; Photosynthesis Classroom...</div>
+    <div class="bar-track"><div class="bar-fill" id="bar-fill"></div></div>
+    <div class="loader-sub" id="loader-sub">Initializing clean human rig, green chalkboard &amp; voice...</div>
+  </div>
+
+  <div id="canvas-wrap"></div>
+
+  <!-- Top Controls -->
+  <div class="topbar">
+    <div class="brand">
+      <div class="dot"></div>
+      <div>
+        <h1>RankPulse 3D Live Class — Photosynthesis</h1>
+        <p>Real 3D Human Teacher · Green Board + Diagram · Human-Touch Hinglish Voice</p>
+      </div>
+    </div>
+
+    <div class="right-pills">
+      <div class="cam-pills">
+        <button class="cam-btn active" data-avatar="avaturn.glb">Teacher 1 (Avaturn)</button>
+        <button class="cam-btn" data-avatar="brunette.glb">Teacher 2 (Brunette)</button>
+        <label class="upload-label" title="Apna koi bhi Ready Player Me / Avaturn Male .GLB upload karein">
+          📦 Upload Custom .GLB
+          <input id="glb-input" type="file" accept=".glb,.gltf" />
+        </label>
+      </div>
+      <div class="cam-pills">
+        <button class="cam-btn active" data-cam="front">Front</button>
+        <button class="cam-btn" data-cam="face">Face</button>
+        <button class="cam-btn" data-cam="board">Full Board</button>
+        <button class="cam-btn" data-cam="side">Side</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="status-badge">
+    Class Status: <strong id="state-label">Ready — Click ▶ Start Live Class</strong> · Drag 360° · Scroll to Zoom
+  </div>
+
+  <!-- Collapsible Live Script Panel -->
+  <aside class="script-panel" id="script-panel">
+    <div class="script-head">
+      <h2>📜 Live Class Script (6 Scenes)</h2>
+      <span id="scene-counter">Ready</span>
+    </div>
+    <div class="script-list" id="script-list"></div>
+  </aside>
+
+  <!-- Live Subtitle -->
+  <div id="subtitle"></div>
+
+  <!-- Bottom Control & Doubt Dock -->
+  <div class="dock">
+    <div class="dock-row">
+      <button class="act-btn primary" id="btn-start">▶ Start Live Class</button>
+      <button class="act-btn" id="btn-pause">⏸ Pause</button>
+      <button class="act-btn" id="btn-next">⏭ Next Scene</button>
+      <button class="act-btn" id="btn-restart">🔄 Restart</button>
+      <button class="act-btn" id="btn-mute">🔊 Voice: ON</button>
+      <button class="act-btn active" id="btn-toggle-script">📜 Script</button>
+      <button class="act-btn" id="btn-walk-demo">🚶 Walk</button>
+      <button class="act-btn" id="btn-clear-board">🧹 Clear Board</button>
+    </div>
+
+    <div class="dock-row">
+      <span style="font-size:11px;color:#94a3b8;font-weight:600;">Quick Doubts:</span>
+      <button class="doubt-pill" data-doubt="Chlorophyll kya hota hai?">Chlorophyll?</button>
+      <button class="doubt-pill" data-doubt="Stomata kya kaam karta hai?">Stomata?</button>
+      <button class="doubt-pill" data-doubt="Photosynthesis ki equation kya hai?">Equation?</button>
+      <button class="doubt-pill" data-doubt="Kya photosynthesis raat mein hota hai?">Raat mein hota hai?</button>
+      <input
+        id="doubt-input"
+        class="doubt-input"
+        type="text"
+        placeholder="Koi bhi Photosynthesis doubt poochho (e.g. 'Stomata kya hota hai?')..."
+      />
+      <button class="act-btn" id="btn-ask-doubt" style="border-color:#22c55e;color:#86efac;">🙋 Ask Teacher</button>
+    </div>
+  </div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+    // =========================================================================
+    // 1. 6-SCENE HUMAN-TOUCH PHOTOSYNTHESIS LIVE SCRIPT
+    // =========================================================================
+    const CLASS_SCENES = [
+      {
+        id: 1,
+        title: 'Scene 1 · Warm Welcome & Kitchen Analogy',
+        tag: 'Intro',
+        mode: 'explain',
+        camPreset: 'front',
+        boardActions: [
+          { type: 'header' },
+        ],
+        speech:
+          'Namaste bachon! Kaise ho sab? Aaj hum Biology ka sabse pyaara aur scoring topic padhenge — Photosynthesis! Accha ek baat batao, jab tumhe bhookh lagti hai toh mummy kitchen mein khana banati hain na? Lekin paudhe chal kar kitchen mein nahi ja sakte... isliye plants apna khana khud apni hari pattiyon mein banate hain! Isi process ko Photosynthesis kehte hain.',
+      },
+      {
+        id: 2,
+        title: 'Scene 2 · Word Breakdown (Photo + Synthesis)',
+        tag: 'Write & Explain',
+        mode: 'write_and_explain',
+        camPreset: 'board',
+        boardActions: [
+          { type: 'line', text: '1. Meaning of Photosynthesis:', x: 55, y: 155, color: '#ffffff', size: 36 },
+          { type: 'line', text: '   • Photo = Light (सूरज की रोशनी)', x: 55, y: 205, color: '#fde047', size: 32 },
+          { type: 'line', text: '   • Synthesis = To Make / Combine (बनाना)', x: 55, y: 252, color: '#86efac', size: 32 },
+        ],
+        speech:
+          'Dekho naam mein hi poora matlab chhupa hai! Photo ka matlab hota hai Light, yani suraj ki roshni. Aur Synthesis ka matlab hota hai kuch banana. Matlab suraj ki roshni mein apna khana banana — kitna aasaan hai na beta!',
+      },
+      {
+        id: 3,
+        title: 'Scene 3 · 4 Raw Materials & Live Leaf Diagram',
+        tag: 'Diagram + Chalk',
+        mode: 'write_and_explain',
+        camPreset: 'board',
+        boardActions: [
+          { type: 'line', text: '2. 4 Raw Materials (Kitchen ka Samaan):', x: 55, y: 322, color: '#ffffff', size: 36 },
+          { type: 'line', text: '   • Sunlight    • Chlorophyll (Green Pigment)', x: 55, y: 372, color: '#fde047', size: 30 },
+          { type: 'line', text: '   • CO₂ (from Air via Stomata)   • H₂O (Roots)', x: 55, y: 418, color: '#7dd3fc', size: 30 },
+          { type: 'diagram' },
+        ],
+        speech:
+          'Ab jaise ghar mein sabji banane ke liye samaan chahiye, waise hi plant ki kitchen mein chaar cheezein chahiye — pehla Sunlight, doosra pattiyon ka hara rang jise Chlorophyll kehte hain, teesra hawa se Carbon Dioxide jo chhote chhote pores yani Stomata se andar aata hai, aur chautha mitti se paani jo roots kheenchti hain!',
+      },
+      {
+        id: 4,
+        title: 'Scene 4 · The Golden Balanced Equation',
+        tag: 'Board Exam ★',
+        mode: 'write_and_explain',
+        camPreset: 'board',
+        boardActions: [
+          { type: 'line', text: '3. Balanced Equation (★ Board Exam Must!):', x: 55, y: 492, color: '#ffffff', size: 36 },
+          { type: 'line', text: '   6CO₂ + 6H₂O —(Sunlight / Chlorophyll)→ C₆H₁₂O₆ + 6O₂ ↑', x: 55, y: 546, color: '#38bdf8', size: 32 },
+        ],
+        speech:
+          'Beta is equation ko apni copy mein star mark kar lo! Board exam mein ye 100 percent poochha jata hai. Six C-O-2 plus six H-2-O, sunlight aur chlorophyll ki presence mein, banata hai C-6 H-12 O-6 yani Glucose, aur sath mein nikalti hai six O-2 — wahi oxygen jo hum aur aap abhi saans mein le rahe hain!',
+      },
+      {
+        id: 5,
+        title: 'Scene 5 · 3 Main NCERT Steps',
+        tag: 'NCERT 3 Marks',
+        mode: 'write_and_explain',
+        camPreset: 'front',
+        boardActions: [
+          { type: 'line', text: '4. Three Main Steps (NCERT):', x: 55, y: 622, color: '#ffffff', size: 36 },
+          { type: 'line', text: '   (i) Absorption of light energy by Chlorophyll', x: 55, y: 672, color: '#fde047', size: 30 },
+          { type: 'line', text: '   (ii) Light → Chemical energy + H₂O splitting (H₂ + O₂)', x: 55, y: 718, color: '#86efac', size: 30 },
+          { type: 'line', text: '   (iii) Reduction of CO₂ into Carbohydrates (Glucose)', x: 55, y: 764, color: '#fda4af', size: 30 },
+        ],
+        speech:
+          'Exam mein agar 3 marks ka question aaye toh ye teen steps zaroor likhna — pehla, chlorophyll sunlight ko absorb karta hai. Doosra, light energy chemical energy mein badalti hai aur paani toot-ta hai. Aur teesra, Carbon Dioxide reduce hokar Glucose ban jata hai!',
+      },
+      {
+        id: 6,
+        title: 'Scene 6 · Quick Quiz & Live Doubt Time',
+        tag: 'Quiz & Doubt',
+        mode: 'explain',
+        camPreset: 'front',
+        boardActions: [],
+        speech:
+          'Shabash bachon! Tum sabne bohot dhyan se samjha. Chalo ek chhota sa sawaal — pattiyon ka hara rang kis pigment ki wajah se hota hai? Agar koi bhi doubt hai, toh neeche Doubt Box mein poocho, main abhi clear kar dunga!',
+      },
+    ];
+
+    // =========================================================================
+    // 2. THREE.JS SCENE, STUDIO LIGHTING & HIGH-DPI GREEN CHALKBOARD
+    // =========================================================================
+    const wrap = document.getElementById('canvas-wrap');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0f172a);
+    scene.fog = new THREE.Fog(0x0f172a, 9, 22);
+
+    const camera = new THREE.PerspectiveCamera(38, window.innerWidth / window.innerHeight, 0.1, 60);
+    camera.position.set(0.22, 1.52, 4.15);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    wrap.appendChild(renderer.domElement);
+
+    const pmremGenerator = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmremGenerator.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environmentIntensity = 0.72;
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.06;
+    controls.target.set(0.1, 1.24, -0.25);
+    controls.minDistance = 0.9;
+    controls.maxDistance = 8.5;
+    controls.maxPolarAngle = Math.PI * 0.52;
+
+    scene.add(new THREE.HemisphereLight(0xf8fafc, 0x334155, 0.58));
+    const keyLight = new THREE.DirectionalLight(0xfff5e8, 1.75);
+    keyLight.position.set(2.8, 4.8, 3.8);
+    keyLight.castShadow = true;
+    keyLight.shadow.mapSize.set(2048, 2048);
+    keyLight.shadow.camera.near = 0.5;
+    keyLight.shadow.camera.far = 18;
+    keyLight.shadow.camera.left = -4.5;
+    keyLight.shadow.camera.right = 4.5;
+    keyLight.shadow.camera.top = 4.5;
+    keyLight.shadow.camera.bottom = -1.5;
+    keyLight.shadow.bias = -0.0004;
+    scene.add(keyLight);
+
+    const fillLight = new THREE.DirectionalLight(0xbae6fd, 0.55);
+    fillLight.position.set(-3.2, 2.5, 2.5);
+    scene.add(fillLight);
+
+    const rimLight = new THREE.DirectionalLight(0x60a5fa, 0.62);
+    rimLight.position.set(0, 3.0, -3.2);
+    scene.add(rimLight);
+
+    // Classroom Floor
+    const floorCanvas = document.createElement('canvas');
+    floorCanvas.width = 512; floorCanvas.height = 512;
+    const fctx = floorCanvas.getContext('2d');
+    fctx.fillStyle = '#3b2d22';
+    fctx.fillRect(0, 0, 512, 512);
+    for (let y = 0; y < 512; y += 64) {
+      fctx.fillStyle = (y / 64) % 2 === 0 ? '#453528' : '#3e2f23';
+      fctx.fillRect(0, y, 512, 62);
+      fctx.strokeStyle = 'rgba(0,0,0,0.22)';
+      fctx.beginPath(); fctx.moveTo(0, y); fctx.lineTo(512, y); fctx.stroke();
+    }
+    const floorTex = new THREE.CanvasTexture(floorCanvas);
+    floorTex.wrapS = floorTex.wrapT = THREE.RepeatWrapping;
+    floorTex.repeat.set(6, 6);
+
+    const floor = new THREE.Mesh(
+      new THREE.PlaneGeometry(18, 14),
+      new THREE.MeshStandardMaterial({ map: floorTex, roughness: 0.74, metalness: 0.05 })
+    );
+    floor.rotation.x = -Math.PI / 2;
+    floor.receiveShadow = true;
+    scene.add(floor);
+
+    const wall = new THREE.Mesh(
+      new THREE.PlaneGeometry(18, 7),
+      new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.92 })
+    );
+    wall.position.set(0, 3.5, -1.68);
+    wall.receiveShadow = true;
+    scene.add(wall);
+
+    // High-DPI Green Chalkboard (1600x840)
+    const boardCanvas = document.createElement('canvas');
+    boardCanvas.width = 1600;
+    boardCanvas.height = 840;
+    const bctx = boardCanvas.getContext('2d');
+    const boardTexture = new THREE.CanvasTexture(boardCanvas);
+    boardTexture.colorSpace = THREE.SRGBColorSpace;
+
+    function clearBoardCanvas(drawTitle = true) {
+      const grad = bctx.createLinearGradient(0, 0, 1600, 840);
+      grad.addColorStop(0, '#133d2b');
+      grad.addColorStop(0.5, '#174933');
+      grad.addColorStop(1, '#103424');
+      bctx.fillStyle = grad;
+      bctx.fillRect(0, 0, 1600, 840);
+
+      // Subtle slate chalk dust
+      bctx.fillStyle = 'rgba(255, 255, 255, 0.024)';
+      for (let i = 0; i < 48; i++) {
+        bctx.beginPath();
+        bctx.arc((i * 211) % 1600, (i * 149) % 840, 28 + (i % 5) * 15, 0, Math.PI * 2);
+        bctx.fill();
+      }
+
+      if (drawTitle) {
+        drawBoardHeader();
+      }
+      boardTexture.needsUpdate = true;
+    }
+
+    function drawBoardHeader() {
+      bctx.save();
+      bctx.font = 'bold 42px "Segoe UI", sans-serif';
+      bctx.fillStyle = '#fde047';
+      bctx.fillText('CHAPTER: PHOTOSYNTHESIS (प्रकाश संश्लेषण)', 55, 76);
+      bctx.strokeStyle = 'rgba(253, 224, 71, 0.55)';
+      bctx.lineWidth = 3;
+      bctx.beginPath();
+      bctx.moveTo(55, 96);
+      bctx.lineTo(960, 96);
+      bctx.stroke();
+
+      // Right-side Diagram Title Box
+      bctx.font = 'bold 28px "Segoe UI", sans-serif';
+      bctx.fillStyle = '#86efac';
+      bctx.fillText('LIVE CHALK DIAGRAM', 1145, 76);
+      bctx.strokeStyle = 'rgba(134, 239, 172, 0.35)';
+      bctx.lineWidth = 2;
+      bctx.strokeRect(1035, 108, 520, 680);
+      bctx.restore();
+      boardTexture.needsUpdate = true;
+    }
+
+    function drawPhotosynthesisDiagram(step = 5) {
+      // Drawn inside right-side box [1035..1555, 108..788]
+      bctx.save();
+      // 1) Yellow Sun + Sunlight rays
+      if (step >= 1) {
+        const sx = 1150, sy = 205;
+        bctx.fillStyle = '#facc15';
+        bctx.strokeStyle = '#fde047';
+        bctx.lineWidth = 4;
+        bctx.beginPath();
+        bctx.arc(sx, sy, 42, 0, Math.PI * 2);
+        bctx.fill();
+        for (let a = 0; a < 10; a++) {
+          const ang = (a / 10) * Math.PI * 2;
+          bctx.beginPath();
+          bctx.moveTo(sx + Math.cos(ang) * 52, sy + Math.sin(ang) * 52);
+          bctx.lineTo(sx + Math.cos(ang) * 70, sy + Math.sin(ang) * 70);
+          bctx.stroke();
+        }
+        bctx.font = 'bold 24px "Comic Sans MS", cursive';
+        bctx.fillStyle = '#fde047';
+        bctx.fillText('Sunlight', 1098, 298);
+        // Ray arrow to leaf
+        bctx.beginPath();
+        bctx.moveTo(1188, 245);
+        bctx.lineTo(1255, 345);
+        bctx.lineTo(1242, 340);
+        bctx.moveTo(1255, 345);
+        bctx.lineTo(1258, 330);
+        bctx.stroke();
+      }
+
+      // 2) Green Leaf + Veins + Chlorophyll label
+      if (step >= 2) {
+        bctx.fillStyle = 'rgba(34, 197, 94, 0.25)';
+        bctx.strokeStyle = '#4ade80';
+        bctx.lineWidth = 5;
+        bctx.beginPath();
+        bctx.moveTo(1195, 455);
+        bctx.quadraticCurveTo(1295, 320, 1445, 435);
+        bctx.quadraticCurveTo(1320, 560, 1195, 455);
+        bctx.fill();
+        bctx.stroke();
+
+        // Midrib & veins
+        bctx.lineWidth = 3;
+        bctx.beginPath();
+        bctx.moveTo(1170, 468);
+        bctx.lineTo(1432, 436);
+        bctx.moveTo(1275, 455); bctx.lineTo(1310, 408);
+        bctx.moveTo(1325, 448); bctx.lineTo(1360, 404);
+        bctx.moveTo(1285, 454); bctx.lineTo(1322, 495);
+        bctx.moveTo(1340, 447); bctx.lineTo(1375, 488);
+        bctx.stroke();
+
+        bctx.font = 'bold 24px "Comic Sans MS", cursive';
+        bctx.fillStyle = '#86efac';
+        bctx.fillText('Leaf (Chlorophyll)', 1225, 536);
+      }
+
+      // 3) CO2 from Air via Stomata
+      if (step >= 3) {
+        bctx.strokeStyle = '#e2e8f0';
+        bctx.fillStyle = '#e2e8f0';
+        bctx.lineWidth = 4;
+        bctx.beginPath();
+        bctx.moveTo(1062, 435);
+        bctx.lineTo(1178, 435);
+        bctx.lineTo(1162, 424);
+        bctx.moveTo(1178, 435);
+        bctx.lineTo(1162, 446);
+        bctx.stroke();
+        bctx.font = 'bold 22px "Comic Sans MS", cursive';
+        bctx.fillText('CO₂ (Air)', 1056, 405);
+        bctx.font = 'bold 18px "Segoe UI", sans-serif';
+        bctx.fillStyle = '#cbd5e1';
+        bctx.fillText('via Stomata', 1054, 466);
+      }
+
+      // 4) H2O from Roots
+      if (step >= 4) {
+        bctx.strokeStyle = '#38bdf8';
+        bctx.fillStyle = '#38bdf8';
+        bctx.lineWidth = 4;
+        bctx.beginPath();
+        bctx.moveTo(1290, 705);
+        bctx.lineTo(1290, 560);
+        bctx.lineTo(1279, 578);
+        bctx.moveTo(1290, 560);
+        bctx.lineTo(1301, 578);
+        bctx.stroke();
+        bctx.font = 'bold 24px "Comic Sans MS", cursive';
+        bctx.fillText('H₂O (Roots)', 1225, 742);
+      }
+
+      // 5) Outputs: O2 up & Glucose (C6H12O6)
+      if (step >= 5) {
+        bctx.strokeStyle = '#7dd3fc';
+        bctx.fillStyle = '#7dd3fc';
+        bctx.lineWidth = 4;
+        bctx.beginPath();
+        bctx.moveTo(1395, 385);
+        bctx.lineTo(1435, 255);
+        bctx.lineTo(1420, 268);
+        bctx.moveTo(1435, 255);
+        bctx.lineTo(1445, 274);
+        bctx.stroke();
+        bctx.font = 'bold 26px "Comic Sans MS", cursive';
+        bctx.fillText('O₂ ↑ (Oxygen)', 1355, 232);
+
+        // Glucose output box
+        bctx.strokeStyle = '#fda4af';
+        bctx.fillStyle = 'rgba(253, 164, 175, 0.16)';
+        bctx.fillRect(1375, 575, 162, 76);
+        bctx.strokeRect(1375, 575, 162, 76);
+        bctx.fillStyle = '#fda4af';
+        bctx.font = 'bold 22px "Comic Sans MS", cursive';
+        bctx.fillText('Glucose', 1412, 608);
+        bctx.fillText('(C₆H₁₂O₆)', 1396, 638);
+
+        bctx.beginPath();
+        bctx.moveTo(1390, 495);
+        bctx.lineTo(1435, 565);
+        bctx.stroke();
+      }
+      bctx.restore();
+      boardTexture.needsUpdate = true;
+    }
+
+    clearBoardCanvas(true);
+
+    const boardGroup = new THREE.Group();
+    boardGroup.position.set(0.15, 1.78, -1.56);
+    scene.add(boardGroup);
+
+    const boardMesh = new THREE.Mesh(
+      new THREE.PlaneGeometry(4.6, 2.4),
+      new THREE.MeshStandardMaterial({ map: boardTexture, roughness: 0.88, metalness: 0.02 })
+    );
+    boardMesh.receiveShadow = true;
+    boardGroup.add(boardMesh);
+
+    const woodMat = new THREE.MeshStandardMaterial({ color: 0x6b4423, roughness: 0.65 });
+    const topFrame = new THREE.Mesh(new THREE.BoxGeometry(4.76, 0.08, 0.08), woodMat);
+    topFrame.position.set(0, 1.24, 0.01);
+    const botFrame = new THREE.Mesh(new THREE.BoxGeometry(4.76, 0.09, 0.16), woodMat);
+    botFrame.position.set(0, -1.24, 0.05);
+    const leftFrame = new THREE.Mesh(new THREE.BoxGeometry(0.08, 2.56, 0.08), woodMat);
+    leftFrame.position.set(-2.34, 0, 0.01);
+    const rightFrame = new THREE.Mesh(new THREE.BoxGeometry(0.08, 2.56, 0.08), woodMat);
+    rightFrame.position.set(2.34, 0, 0.01);
+    boardGroup.add(topFrame, botFrame, leftFrame, rightFrame);
+
+    const duster = new THREE.Mesh(
+      new THREE.BoxGeometry(0.18, 0.05, 0.07),
+      new THREE.MeshStandardMaterial({ color: 0x92400e, roughness: 0.8 })
+    );
+    duster.position.set(-1.45, -1.17, 0.08);
+    boardGroup.add(duster);
+
+    // =========================================================================
+    // 3. CLEAN UNTOUCHED 3D HUMAN TEACHER RIG (ZERO TEXTURE OVERRIDES)
+    // =========================================================================
+    const gltfLoader = new GLTFLoader();
+    const loaderEl = document.getElementById('loader');
+    const barFillEl = document.getElementById('bar-fill');
+    const loaderSubEl = document.getElementById('loader-sub');
+
+    let avatar = null;
+    const _vA = new THREE.Vector3();
+    const _vB = new THREE.Vector3();
+    const _qChar = new THREE.Quaternion();
+    const _qLocal = new THREE.Quaternion();
+    const _euler = new THREE.Euler();
+
+    function setupBoneRecord(bone, childBone, desiredRestDir) {
+      if (!bone) return null;
+      const restLocal = bone.quaternion.clone();
+      const restWorld = new THREE.Quaternion();
+      bone.getWorldQuaternion(restWorld);
+      let qRelaxChar = new THREE.Quaternion();
+      if (childBone && desiredRestDir) {
+        bone.getWorldPosition(_vA);
+        childBone.getWorldPosition(_vB);
+        const currentDir = _vB.sub(_vA).normalize();
+        if (currentDir.lengthSq() > 0.001) {
+          qRelaxChar.setFromUnitVectors(currentDir, desiredRestDir.clone().normalize());
+        }
+      }
+      return {
+        bone,
+        restLocal,
+        restWorld,
+        restWorldInv: restWorld.clone().invert(),
+        qRelaxChar,
+        targetLocal: restLocal.clone(),
+      };
+    }
+
+    function applyCharRotation(rec, rx, ry, rz, slerpAlpha) {
+      if (!rec) return;
+      _euler.set(rx, ry, rz, 'YXZ');
+      _qChar.setFromEuler(_euler).multiply(rec.qRelaxChar);
+      _qLocal.copy(rec.restWorldInv).multiply(_qChar).multiply(rec.restWorld);
+      rec.targetLocal.copy(rec.restLocal).multiply(_qLocal);
+      rec.bone.quaternion.slerp(rec.targetLocal, slerpAlpha);
+    }
+
+    function buildAvatarRig(gltf) {
+      if (avatar) scene.remove(avatar.wrapper);
+
+      const model = gltf.scene;
+      const morphMeshes = [];
+      model.traverse((obj) => {
+        if (obj.isMesh) {
+          obj.castShadow = true;
+          obj.receiveShadow = true;
+          if (obj.material) obj.material.envMapIntensity = 0.85;
+          if (obj.morphTargetDictionary && obj.morphTargetInfluences) morphMeshes.push(obj);
+        }
+      });
+
+      const box = new THREE.Box3().setFromObject(model);
+      const height = box.max.y - box.min.y || 1.75;
+      model.scale.setScalar(1.76 / height);
+      model.updateMatrixWorld(true);
+      const boxScaled = new THREE.Box3().setFromObject(model);
+      model.position.y -= boxScaled.min.y;
+      model.updateMatrixWorld(true);
+
+      const wrapper = new THREE.Group();
+      wrapper.add(model);
+      scene.add(wrapper);
+      wrapper.updateMatrixWorld(true);
+
+      const findBone = (rx) => {
+        let found = null;
+        model.traverse((o) => { if (!found && o.isBone && rx.test(o.name)) found = o; });
+        return found;
+      };
+
+      const raw = {
+        hips: findBone(/^hips$|mixamorigHips/i),
+        spine: findBone(/^spine$|mixamorigSpine$/i),
+        spine2: findBone(/^spine2$|mixamorigSpine2|chest/i),
+        head: findBone(/^head$|mixamorigHead/i),
+        leftShoulder: findBone(/^leftshoulder$|mixamorigLeftShoulder/i),
+        leftArm: findBone(/^leftarm$|mixamorigLeftArm/i),
+        leftForeArm: findBone(/^leftforearm$|mixamorigLeftForeArm/i),
+        leftHand: findBone(/^lefthand$|mixamorigLeftHand/i),
+        rightShoulder: findBone(/^rightshoulder$|mixamorigRightShoulder/i),
+        rightArm: findBone(/^rightarm$|mixamorigRightArm/i),
+        rightForeArm: findBone(/^rightforearm$|mixamorigRightForeArm/i),
+        rightHand: findBone(/^righthand$|mixamorigRightHand/i),
+        leftUpLeg: findBone(/^leftupleg$|mixamorigLeftUpLeg/i),
+        leftLeg: findBone(/^leftleg$|mixamorigLeftLeg/i),
+        leftFoot: findBone(/^leftfoot$|mixamorigLeftFoot/i),
+        rightUpLeg: findBone(/^rightupleg$|mixamorigRightUpLeg/i),
+        rightLeg: findBone(/^rightleg$|mixamorigRightLeg/i),
+        rightFoot: findBone(/^rightfoot$|mixamorigRightFoot/i),
+      };
+
+      const bones = {
+        hips: setupBoneRecord(raw.hips),
+        spine: setupBoneRecord(raw.spine),
+        spine2: setupBoneRecord(raw.spine2),
+        head: setupBoneRecord(raw.head),
+        leftShoulder: setupBoneRecord(raw.leftShoulder),
+        leftArm: setupBoneRecord(raw.leftArm, raw.leftForeArm, new THREE.Vector3(0.14, -0.98, 0.06)),
+        leftForeArm: setupBoneRecord(raw.leftForeArm, raw.leftHand, new THREE.Vector3(0.06, -0.96, 0.25)),
+        rightShoulder: setupBoneRecord(raw.rightShoulder),
+        rightArm: setupBoneRecord(raw.rightArm, raw.rightForeArm, new THREE.Vector3(-0.14, -0.98, 0.06)),
+        rightForeArm: setupBoneRecord(raw.rightForeArm, raw.rightHand, new THREE.Vector3(-0.06, -0.96, 0.25)),
+        leftUpLeg: setupBoneRecord(raw.leftUpLeg, raw.leftLeg, new THREE.Vector3(0.02, -0.998, 0.02)),
+        leftLeg: setupBoneRecord(raw.leftLeg, raw.leftFoot, new THREE.Vector3(0, -0.998, -0.02)),
+        leftFoot: setupBoneRecord(raw.leftFoot),
+        rightUpLeg: setupBoneRecord(raw.rightUpLeg, raw.rightLeg, new THREE.Vector3(-0.02, -0.998, 0.02)),
+        rightLeg: setupBoneRecord(raw.rightLeg, raw.rightFoot, new THREE.Vector3(0, -0.998, -0.02)),
+        rightFoot: setupBoneRecord(raw.rightFoot),
+      };
+
+      const restHipsPos = raw.hips ? raw.hips.position.clone() : new THREE.Vector3(0, 1, 0);
+
+      const chalk = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.0055, 0.0055, 0.085, 10),
+        new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0x334155, roughness: 0.9 })
+      );
+      chalk.visible = false;
+      if (raw.rightHand) {
+        chalk.position.set(0, 0.08, 0.02);
+        chalk.rotation.x = Math.PI * 0.35;
+        raw.rightHand.add(chalk);
+      }
+
+      avatar = { wrapper, model, bones, restHipsPos, morphMeshes, chalk };
+      applyCharRotation(bones.leftArm, 0, 0, 0, 1);
+      applyCharRotation(bones.leftForeArm, 0, 0, 0, 1);
+      applyCharRotation(bones.rightArm, 0, 0, 0, 1);
+      applyCharRotation(bones.rightForeArm, 0, 0, 0, 1);
+    }
+
+    function loadAvatarUrl(url, labelText) {
+      loaderEl.classList.remove('hidden');
+      barFillEl.style.width = '25%';
+      loaderSubEl.textContent = `Loading ${labelText}...`;
+
+      gltfLoader.load(
+        url,
+        (gltf) => {
+          barFillEl.style.width = '90%';
+          buildAvatarRig(gltf);
+          barFillEl.style.width = '100%';
+          setTimeout(() => loaderEl.classList.add('hidden'), 220);
+        },
+        (xhr) => {
+          if (xhr.total) {
+            barFillEl.style.width = `${Math.min(88, Math.round((xhr.loaded / xhr.total) * 85))}%`;
+          }
+        },
+        (err) => {
+          console.error(err);
+          loaderSubEl.textContent = 'Error loading 3D human model. Check console.';
+        }
+      );
+    }
+
+    loadAvatarUrl('/ai-teacher-3d/models/avaturn.glb', 'Real Human Teacher');
+
+    // =========================================================================
+    // 4. CLASS ORCHESTRATOR, CHALK ANIMATION, VOICE & DOUBT SOLVER
+    // =========================================================================
+    const stateLabel = document.getElementById('state-label');
+    const sceneCounterEl = document.getElementById('scene-counter');
+    const subtitleEl = document.getElementById('subtitle');
+    const scriptListEl = document.getElementById('script-list');
+
+    const CAM_PRESETS = {
+      front: { pos: [0.22, 1.52, 4.15], target: [0.1, 1.24, -0.25] },
+      face: { pos: [-0.25, 1.62, 1.35], target: [-0.35, 1.54, 0.1] },
+      board: { pos: [0.45, 1.72, 3.35], target: [0.15, 1.68, -1.35] },
+      side: { pos: [3.2, 1.42, 0.55], target: [0, 1.15, -0.2] },
+    };
+    let camLerpTarget = null;
+
+    const state = {
+      mode: 'idle', // idle | walk | write | speak
+      targetYaw: 0,
+      curYaw: 0,
+      posX: -0.55,
+      posZ: 0.22,
+      walkDir: 1,
+      isSpeaking: false,
+      speechEnergy: 0,
+      blinkTimer: 2.5,
+      blinkProgress: 0,
+      muted: false,
+      paused: false,
+      classRunning: false,
+      currentSceneIdx: -1,
+      writeQueue: [],
+      activeWriteJob: null,
+      writeCharIdx: 0,
+      writeClock: 0,
+      diagramAnimatedStep: 0,
+      diagramClock: 0,
+      onBoardDone: null,
+    };
+
+    // Populate Script Sidebar
+    function renderScriptList() {
+      scriptListEl.innerHTML = '';
+      CLASS_SCENES.forEach((sc, idx) => {
+        const div = document.createElement('button');
+        div.className = `script-item ${idx === state.currentSceneIdx ? 'active' : ''}`;
+        div.innerHTML = `
+          <div class="s-title">
+            <span>${sc.title}</span>
+            <span class="s-tag">${sc.tag}</span>
+          </div>
+          <div class="s-line">${sc.speech}</div>
+        `;
+        div.addEventListener('click', () => jumpToScene(idx));
+        scriptListEl.appendChild(div);
+      });
+    }
+    renderScriptList();
+
+    function setActiveScriptHighlight(idx) {
+      document.querySelectorAll('.script-item').forEach((el, i) => {
+        el.classList.toggle('active', i === idx);
+      });
+      sceneCounterEl.textContent = idx >= 0 ? `Scene ${idx + 1} / ${CLASS_SCENES.length}` : 'Ready';
+    }
+
+    function applyCameraPreset(name) {
+      if (!CAM_PRESETS[name]) return;
+      camLerpTarget = CAM_PRESETS[name];
+      document.querySelectorAll('.cam-btn[data-cam]').forEach((x) => {
+        x.classList.toggle('active', x.dataset.cam === name);
+      });
+    }
+
+    function stopSpeech() {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      state.isSpeaking = false;
+      subtitleEl.classList.remove('show');
+    }
+
+    let fallbackTimer = null;
+    function speakLine(text, onDone) {
+      stopSpeech();
+      if (fallbackTimer) { clearTimeout(fallbackTimer); fallbackTimer = null; }
+      subtitleEl.textContent = `🗣️ Teacher: "${text}"`;
+      subtitleEl.classList.add('show');
+      state.isSpeaking = true;
+
+      if (state.muted || !('speechSynthesis' in window)) {
+        const approxMs = Math.max(2800, Math.min(9500, text.length * 42));
+        fallbackTimer = setTimeout(() => {
+          state.isSpeaking = false;
+          subtitleEl.classList.remove('show');
+          if (onDone && !state.paused) onDone();
+        }, approxMs);
+        return;
+      }
+
+      const utter = new SpeechSynthesisUtterance(text);
+      const voices = window.speechSynthesis.getVoices();
+      const indianVoice = voices.find((v) => /en-IN|hi-IN|India/i.test(v.lang + ' ' + v.name));
+      if (indianVoice) utter.voice = indianVoice;
+      utter.lang = indianVoice?.lang || 'en-IN';
+      utter.rate = 0.96;
+      utter.pitch = 0.98;
+      utter.onend = () => {
+        state.isSpeaking = false;
+        setTimeout(() => { if (!state.isSpeaking) subtitleEl.classList.remove('show'); }, 900);
+        if (onDone && !state.paused) onDone();
+      };
+      utter.onerror = () => {
+        state.isSpeaking = false;
+        if (onDone && !state.paused) onDone();
+      };
+      window.speechSynthesis.speak(utter);
+    }
+
+    // Draw all scenes strictly BEFORE sceneIdx instantaneously so jump-to-scene keeps board intact
+    function syncBoardUpToScene(sceneIdx) {
+      clearBoardCanvas(true);
+      for (let i = 0; i < sceneIdx; i++) {
+        const sc = CLASS_SCENES[i];
+        sc.boardActions.forEach((act) => {
+          if (act.type === 'line') {
+            bctx.font = `bold ${act.size}px "Comic Sans MS", "Segoe Print", cursive`;
+            bctx.fillStyle = act.color;
+            bctx.fillText(act.text, act.x, act.y);
+          } else if (act.type === 'diagram') {
+            drawPhotosynthesisDiagram(5);
+          }
+        });
+      }
+      boardTexture.needsUpdate = true;
+    }
+
+    function runScene(idx) {
+      if (idx >= CLASS_SCENES.length) {
+        state.classRunning = false;
+        state.mode = 'idle';
+        state.targetYaw = 0;
+        stateLabel.textContent = 'Class Complete! Ask Doubts Below';
+        return;
+      }
+
+      state.currentSceneIdx = idx;
+      state.paused = false;
+      document.getElementById('btn-pause').textContent = '⏸ Pause';
+      setActiveScriptHighlight(idx);
+
+      const sc = CLASS_SCENES[idx];
+      applyCameraPreset(sc.camPreset);
+      syncBoardUpToScene(idx);
+
+      const jobs = sc.boardActions.filter((a) => a.type === 'line' || a.type === 'diagram');
+
+      const finishScene = () => {
+        if (!state.classRunning || state.paused) return;
+        setTimeout(() => {
+          if (state.classRunning && !state.paused && state.currentSceneIdx === idx) {
+            runScene(idx + 1);
+          }
+        }, 700);
+      };
+
+      if (sc.mode === 'write_and_explain' && jobs.length > 0) {
+        state.mode = 'write';
+        state.writeQueue = [...jobs];
+        state.activeWriteJob = null;
+        state.writeCharIdx = 0;
+        state.diagramAnimatedStep = 0;
+        stateLabel.textContent = `Scene ${sc.id}/6 · Writing on Board`;
+
+        // Teacher writes on board first, then turns around to explain with eye contact!
+        state.onBoardDone = () => {
+          if (state.paused) return;
+          state.mode = 'speak';
+          state.targetYaw = 0;
+          stateLabel.textContent = `Scene ${sc.id}/6 · Explaining to Class`;
+          speakLine(sc.speech, finishScene);
+        };
+      } else {
+        state.mode = 'speak';
+        state.targetYaw = 0;
+        stateLabel.textContent = `Scene ${sc.id}/6 · ${sc.title.split('·')[1]?.trim() || 'Explaining'}`;
+        speakLine(sc.speech, finishScene);
+      }
+    }
+
+    function jumpToScene(idx) {
+      stopSpeech();
+      state.writeQueue = [];
+      state.activeWriteJob = null;
+      state.onBoardDone = null;
+      state.classRunning = true;
+      runScene(idx);
+    }
+
+    // Doubt Solver (Human-Touch Hinglish Replies)
+    function getDoubtReply(query) {
+      const q = query.toLowerCase();
+      if (q.includes('chlorophyll')) {
+        return 'Bahut accha sawaal beta! Chlorophyll ek hara natural pigment hota hai jo pattiyon ke chloroplast mein milta hai. Yahi sunlight ko trap karta hai jaise solar panel dhoop pakadta hai!';
+      }
+      if (q.includes('stomata')) {
+        return 'Shabash! Stomata pattiyon ki surface par bahut chhote-chhote pores yani chhed hote hain. Inhi ke zariye Carbon Dioxide andar aata hai aur Photosynthesis ke baad Oxygen bahar nikalti hai.';
+      }
+      if (q.includes('equation') || q.includes('formula') || q.includes('reaction')) {
+        return 'Board par dekho beta! Balanced equation hai: Six C-O-2 plus six H-2-O, sunlight aur chlorophyll ki presence mein, C-6 H-12 O-6 yani Glucose plus six O-2 banata hai!';
+      }
+      if (q.includes('night') || q.includes('raat') || q.includes('dark')) {
+        return 'Smart question! Dekho, Photosynthesis ke liye sunlight chahiye, isliye khana banane ka light step din mein hota hai. Raat mein plants sirf saans lete hain yani respiration karte hain!';
+      }
+      if (q.includes('glucose') || q.includes('food') || q.includes('starch')) {
+        return 'Plants apna khana Glucose ke roop mein banate hain, aur jo extra energy bachti hai use Starch ke form mein store kar lete hain!';
+      }
+      if (q.includes('oxygen') || q.includes('o2')) {
+        return 'Photosynthesis mein paani yani H-2-O ke tootne se Oxygen gas nikalti hai, aur isi wajah se poori Prithvi par humein saans lene ke liye taaza hawa milti hai!';
+      }
+      if (q.includes('step') || q.includes('ncert')) {
+        return 'NCERT ke 3 golden steps yaad rakho: Pehla, chlorophyll se light absorb hona. Doosra, light energy ka chemical energy mein badalna aur paani tootna. Teesra, CO-2 ka reduce hokar Glucose banna!';
+      }
+      return 'Bahut badhiya doubt poocha beta! Simple shabdon mein yaad rakho: Photosynthesis mein paudhe sunlight, chlorophyll, CO-2 aur paani ki madad se apna khana Glucose banate hain aur humein Oxygen dete hain. Koi aur topic poochhna hai toh batao!';
+    }
+
+    function askDoubt(question) {
+      if (!question.trim()) return;
+      state.classRunning = false;
+      state.writeQueue = [];
+      state.activeWriteJob = null;
+      state.onBoardDone = null;
+      state.mode = 'speak';
+      state.targetYaw = 0;
+      applyCameraPreset('face');
+      stateLabel.textContent = 'Answering Your Doubt Live';
+      const reply = getDoubtReply(question);
+      speakLine(reply, () => {
+        state.mode = 'idle';
+        stateLabel.textContent = 'Ready · Ask Another Doubt or Resume Class';
+      });
+    }
+
+    // Button Event Listeners
+    document.getElementById('btn-start').addEventListener('click', () => {
+      state.classRunning = true;
+      runScene(0);
+    });
+
+    document.getElementById('btn-pause').addEventListener('click', () => {
+      if (!state.classRunning && state.mode === 'idle') return;
+      state.paused = !state.paused;
+      const btn = document.getElementById('btn-pause');
+      if (state.paused) {
+        stopSpeech();
+        state.mode = 'idle';
+        state.targetYaw = 0;
+        btn.textContent = '▶ Resume';
+        stateLabel.textContent = `Paused at Scene ${Math.max(1, state.currentSceneIdx + 1)}`;
+      } else {
+        btn.textContent = '⏸ Pause';
+        runScene(Math.max(0, state.currentSceneIdx));
+      }
+    });
+
+    document.getElementById('btn-next').addEventListener('click', () => {
+      const nextIdx = state.currentSceneIdx + 1;
+      jumpToScene(nextIdx >= CLASS_SCENES.length ? 0 : nextIdx);
+    });
+
+    document.getElementById('btn-restart').addEventListener('click', () => {
+      jumpToScene(0);
+    });
+
+    document.getElementById('btn-mute').addEventListener('click', (e) => {
+      state.muted = !state.muted;
+      e.target.textContent = state.muted ? '🔇 Voice: OFF' : '🔊 Voice: ON';
+      if (state.muted && 'speechSynthesis' in window) window.speechSynthesis.cancel();
+    });
+
+    document.getElementById('btn-toggle-script').addEventListener('click', (e) => {
+      const panel = document.getElementById('script-panel');
+      const collapsed = panel.classList.toggle('collapsed');
+      e.target.classList.toggle('active', !collapsed);
+    });
+
+    document.getElementById('btn-walk-demo').addEventListener('click', () => {
+      state.classRunning = false;
+      stopSpeech();
+      state.mode = state.mode === 'walk' ? 'idle' : 'walk';
+      state.targetYaw = state.mode === 'idle' ? 0 : state.targetYaw;
+      stateLabel.textContent = state.mode === 'walk' ? 'Walking Across Classroom' : 'Idle & Breathing';
+    });
+
+    document.getElementById('btn-clear-board').addEventListener('click', () => {
+      state.writeQueue = [];
+      state.activeWriteJob = null;
+      clearBoardCanvas(true);
+    });
+
+    document.querySelectorAll('.doubt-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        const q = pill.dataset.doubt;
+        document.getElementById('doubt-input').value = q;
+        askDoubt(q);
+      });
+    });
+
+    document.getElementById('btn-ask-doubt').addEventListener('click', () => {
+      askDoubt(document.getElementById('doubt-input').value);
+    });
+    document.getElementById('doubt-input').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') askDoubt(e.target.value);
+    });
+
+    document.querySelectorAll('.cam-btn[data-avatar]').forEach((b) => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('.cam-btn[data-avatar]').forEach((x) => x.classList.remove('active'));
+        b.classList.add('active');
+        loadAvatarUrl(`/ai-teacher-3d/models/${b.dataset.avatar}`, b.textContent.trim());
+      });
+    });
+
+    document.querySelectorAll('.cam-btn[data-cam]').forEach((b) => {
+      b.addEventListener('click', () => applyCameraPreset(b.dataset.cam));
+    });
+
+    document.getElementById('glb-input').addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      loadAvatarUrl(URL.createObjectURL(file), file.name);
+      stateLabel.textContent = `Custom 3D Human Loaded: ${file.name}`;
+    });
+
+    // =========================================================================
+    // 5. ANIMATION LOOP (ARKit Morphs + Living Human Kinematics + Chalk Engine)
+    // =========================================================================
+    const clock = new THREE.Clock();
+    const lerp = (a, b, t) => a + (b - a) * Math.min(1, t);
+
+    function lerpAngle(a, b, t) {
+      let diff = ((b - a + Math.PI) % (Math.PI * 2)) - Math.PI;
+      if (diff < -Math.PI) diff += Math.PI * 2;
+      return a + diff * Math.min(1, t);
+    }
+
+    function setMorph(name, value) {
+      if (!avatar) return;
+      for (const m of avatar.morphMeshes) {
+        const idx = m.morphTargetDictionary[name];
+        if (idx !== undefined) m.morphTargetInfluences[idx] = value;
+      }
+    }
+
+    function animate() {
+      requestAnimationFrame(animate);
+      const dt = Math.min(clock.getDelta(), 0.05);
+      const t = clock.elapsedTime;
+
+      if (camLerpTarget) {
+        camera.position.lerp(new THREE.Vector3(...camLerpTarget.pos), dt * 4.2);
+        controls.target.lerp(new THREE.Vector3(...camLerpTarget.target), dt * 4.2);
+        if (camera.position.distanceTo(new THREE.Vector3(...camLerpTarget.pos)) < 0.03) {
+          camLerpTarget = null;
+        }
+      }
+
+      if (avatar) {
+        const B = avatar.bones;
+
+        // 1) Continuous Human Breathing, Smile & Natural Eye Blink
+        const breath = Math.sin(t * 2.0);
+        setMorph('mouthSmileLeft', 0.16);
+        setMorph('mouthSmileRight', 0.16);
+
+        state.blinkTimer -= dt;
+        let blinkVal = 0;
+        if (state.blinkTimer <= 0) {
+          state.blinkProgress += dt * 12;
+          blinkVal = Math.sin(Math.min(state.blinkProgress, Math.PI));
+          if (state.blinkProgress >= Math.PI) {
+            state.blinkProgress = 0;
+            state.blinkTimer = 2.5 + Math.random() * 2.8;
+          }
+        }
+        setMorph('eyeBlinkLeft', blinkVal);
+        setMorph('eyeBlinkRight', blinkVal);
+
+        // 2) Audio-Synced Lip-Sync Morphs
+        if (state.isSpeaking) {
+          const targetEnergy = 0.28 + 0.72 * Math.abs(Math.sin(t * 13.5) * Math.cos(t * 5.8));
+          state.speechEnergy = lerp(state.speechEnergy, targetEnergy, dt * 18);
+        } else {
+          state.speechEnergy = lerp(state.speechEnergy, 0, dt * 12);
+        }
+
+        const vCycle = (Math.sin(t * 9.2) + 1) * 0.5;
+        setMorph('jawOpen', state.speechEnergy * 0.42);
+        setMorph('mouthOpen', state.speechEnergy * 0.35);
+        setMorph('viseme_aa', state.speechEnergy * vCycle * 0.6);
+        setMorph('viseme_O', state.speechEnergy * (1 - vCycle) * 0.45);
+        setMorph('mouthFunnel', state.speechEnergy * Math.max(0, Math.sin(t * 6.5)) * 0.28);
+        setMorph('browInnerUp', state.speechEnergy * 0.25);
+
+        // 3) Living Body Pose Targets
+        let hipOffsetY = 0;
+        let spineRx = -breath * 0.015, spineRy = Math.sin(t * 0.65) * 0.025;
+        let spine2Rx = -breath * 0.025;
+        let headRx = Math.sin(t * 0.85) * 0.03, headRy = Math.sin(t * 0.52) * 0.06;
+        let lArmRx = 0, lArmRy = 0, lArmRz = 0, lForeRx = -0.14;
+        let rArmRx = 0, rArmRy = 0, rArmRz = 0, rForeRx = -0.14;
+        let lHipRx = 0, lKneeRx = 0.04, lFootRx = 0;
+        let rHipRx = 0, rKneeRx = 0.04, rFootRx = 0;
+        avatar.chalk.visible = false;
+
+        if (state.mode === 'walk') {
+          const w = t * 5.8;
+          state.posX += state.walkDir * dt * 1.1;
+          if (state.posX > 1.55) state.walkDir = -1;
+          if (state.posX < -1.55) state.walkDir = 1;
+          state.targetYaw = state.walkDir > 0 ? Math.PI / 2 : -Math.PI / 2;
+          state.posZ = lerp(state.posZ, 0.24, dt * 3);
+
+          hipOffsetY = Math.abs(Math.sin(w)) * 0.035 - 0.015;
+          spineRx = 0.05;
+          spineRy = Math.sin(w) * 0.07;
+          lHipRx = -Math.sin(w) * 0.48;
+          rHipRx = Math.sin(w) * 0.48;
+          lKneeRx = Math.max(0.05, Math.cos(w) * 0.65);
+          rKneeRx = Math.max(0.05, -Math.cos(w) * 0.65);
+          lFootRx = Math.sin(w) * 0.18;
+          rFootRx = -Math.sin(w) * 0.18;
+          lArmRx = Math.sin(w) * 0.36;
+          rArmRx = -Math.sin(w) * 0.36;
+          lForeRx = -0.22 - Math.max(0, -Math.sin(w)) * 0.25;
+          rForeRx = -0.22 - Math.max(0, Math.sin(w)) * 0.25;
+        } else if (state.mode === 'write') {
+          if (!state.activeWriteJob && state.writeQueue.length > 0) {
+            state.activeWriteJob = state.writeQueue.shift();
+            state.writeCharIdx = 0;
+            state.diagramAnimatedStep = 0;
+          }
+
+          let targetX = -0.35;
+          const targetZ = -0.88;
+          if (state.activeWriteJob?.type === 'diagram') {
+            targetX = 1.25;
+          } else if (state.activeWriteJob?.type === 'line') {
+            const p = Math.min(1, state.writeCharIdx / Math.max(1, state.activeWriteJob.text.length));
+            targetX = -1.25 + p * 1.45;
+          }
+
+          const dist = Math.hypot(targetX - state.posX, targetZ - state.posZ);
+          state.posX = lerp(state.posX, targetX, dt * 2.4);
+          state.posZ = lerp(state.posZ, targetZ, dt * 2.6);
+          state.targetYaw = Math.PI;
+
+          if (dist > 0.22) {
+            const w = t * 5.0;
+            lHipRx = -Math.sin(w) * 0.28;
+            rHipRx = Math.sin(w) * 0.28;
+            lKneeRx = Math.max(0.05, Math.cos(w) * 0.35);
+            rKneeRx = Math.max(0.05, -Math.cos(w) * 0.35);
+          }
+
+          avatar.chalk.visible = true;
+          const scribbleY = Math.sin(t * 16) * 0.07;
+          const scribbleX = Math.cos(t * 12) * 0.06;
+          const yNorm = state.activeWriteJob?.y ? 1 - Math.min(state.activeWriteJob.y / 840, 1) : 0.5;
+          const rowLift = yNorm * 0.32;
+
+          rArmRx = -1.25 - rowLift + scribbleX;
+          rArmRz = 0.08 + scribbleY;
+          rForeRx = -0.65 + Math.sin(t * 14) * 0.1;
+          lArmRx = -0.15;
+          lForeRx = -0.45;
+          headRx = -0.14 - rowLift * 0.3;
+          headRy = 0.12;
+
+          if (dist < 0.52 && state.activeWriteJob) {
+            if (state.activeWriteJob.type === 'line') {
+              state.writeClock += dt;
+              if (state.writeClock >= 0.028) {
+                state.writeClock = 0;
+                state.writeCharIdx += 2;
+                const job = state.activeWriteJob;
+                bctx.font = `bold ${job.size}px "Comic Sans MS", "Segoe Print", cursive`;
+                bctx.fillStyle = '#154430';
+                bctx.fillRect(job.x - 4, job.y - job.size - 4, 960, job.size + 16);
+                bctx.fillStyle = job.color;
+                bctx.fillText(job.text.slice(0, state.writeCharIdx), job.x, job.y);
+                boardTexture.needsUpdate = true;
+
+                if (state.writeCharIdx >= job.text.length) {
+                  state.activeWriteJob = null;
+                }
+              }
+            } else if (state.activeWriteJob.type === 'diagram') {
+              state.diagramClock += dt;
+              if (state.diagramClock >= 0.38) {
+                state.diagramClock = 0;
+                state.diagramAnimatedStep++;
+                drawPhotosynthesisDiagram(state.diagramAnimatedStep);
+                if (state.diagramAnimatedStep >= 5) {
+                  state.activeWriteJob = null;
+                }
+              }
+            }
+          }
+
+          if (!state.activeWriteJob && state.writeQueue.length === 0 && state.onBoardDone) {
+            const cb = state.onBoardDone;
+            state.onBoardDone = null;
+            cb();
+          }
+        } else if (state.mode === 'speak') {
+          state.posX = lerp(state.posX, -0.58, dt * 2.2);
+          state.posZ = lerp(state.posZ, 0.25, dt * 2.2);
+          const g = t * 3.4;
+          const amp = 0.28 + state.speechEnergy * 0.72;
+          rArmRx = -0.42 - Math.sin(g) * 0.18 * amp;
+          rArmRz = -0.12 - Math.cos(g * 0.8) * 0.08 * amp;
+          rForeRx = -0.95 - Math.sin(g * 1.4) * 0.22 * amp;
+          lArmRx = -0.28 + Math.cos(g * 0.9) * 0.14 * amp;
+          lArmRz = 0.1 + Math.sin(g * 0.7) * 0.06 * amp;
+          lForeRx = -0.78 - Math.cos(g * 1.2) * 0.18 * amp;
+          headRx = Math.sin(g * 1.1) * 0.06 * amp;
+          headRy = Math.sin(g * 0.6) * 0.1 * amp;
+          spineRy = Math.sin(g * 0.5) * 0.04;
+        } else {
+          state.posX = lerp(state.posX, -0.55, dt * 2.0);
+          state.posZ = lerp(state.posZ, 0.22, dt * 2.0);
+        }
+
+        const alpha = Math.min(1, dt * 9);
+        avatar.wrapper.position.x = state.posX;
+        avatar.wrapper.position.z = state.posZ;
+        state.curYaw = lerpAngle(state.curYaw, state.targetYaw, dt * 5.2);
+        avatar.wrapper.rotation.y = state.curYaw;
+
+        if (B.hips?.bone) {
+          B.hips.bone.position.y = lerp(B.hips.bone.position.y, avatar.restHipsPos.y + hipOffsetY, dt * 10);
+        }
+
+        applyCharRotation(B.spine, spineRx, spineRy, 0, alpha);
+        applyCharRotation(B.spine2, spine2Rx, 0, 0, alpha);
+        applyCharRotation(B.head, headRx, headRy, 0, alpha);
+
+        applyCharRotation(B.leftShoulder, -breath * 0.03, 0, 0, alpha);
+        applyCharRotation(B.rightShoulder, -breath * 0.03, 0, 0, alpha);
+
+        applyCharRotation(B.leftArm, lArmRx, lArmRy, lArmRz, alpha);
+        applyCharRotation(B.leftForeArm, lForeRx, 0, 0, alpha);
+        applyCharRotation(B.rightArm, rArmRx, rArmRy, rArmRz, alpha);
+        applyCharRotation(B.rightForeArm, rForeRx, 0, 0, alpha);
+
+        applyCharRotation(B.leftUpLeg, lHipRx, 0, 0, alpha);
+        applyCharRotation(B.leftLeg, lKneeRx, 0, 0, alpha);
+        applyCharRotation(B.leftFoot, lFootRx, 0, 0, alpha);
+
+        applyCharRotation(B.rightUpLeg, rHipRx, 0, 0, alpha);
+        applyCharRotation(B.rightLeg, rKneeRx, 0, 0, alpha);
+        applyCharRotation(B.rightFoot, rFootRx, 0, 0, alpha);
+      }
+
+      controls.update();
+      renderer.render(scene, camera);
+    }
+
+    animate();
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+  </script>
+</body>
+</html>

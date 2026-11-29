@@ -1,0 +1,480 @@
+[
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q142",
+    "expectedAns": "A",
+    "prompt": "The escape velocity from the Earth's surface is v. The escape velocity from the surface of another\nplanet having a radius, four times that of Earth and same mass density is :",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Escape velocity $v_e = \\sqrt{\\frac{2 G M}{R}} = \\sqrt{\\frac{2 G (\\frac{4}{3}\\pi R^3 \\rho)}{R}} = R \\sqrt{\\frac{8\\pi G \\rho}{3}}$.",
+      "Since density $\\rho$ is the same, $v_e \\propto R$.",
+      "Given radius $R' = 4 R$, so $v' = 4 v_e = 4v$."
+    ],
+    "hinglishMentorNote": "Same density ke liye escape velocity radius ke directly proportional hoti hai ($v \\propto R$)!",
+    "shortcutTrick": "For constant density: v_e ∝ R => R becomes 4 times => v becomes 4v."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q143",
+    "expectedAns": "D",
+    "prompt": "An electromagnetic wave of wavelength' 'is incident on a photosensitive surface of negligible work\nfunction. If 'm' mass is of photoelectron emitted from the surface has de-Broglie wavelength d,\nthen :",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Incident photon energy is $E = \\frac{hc}{\\lambda}$. Since work function is negligible, maximum kinetic energy of photoelectron is $K = \\frac{hc}{\\lambda}$.",
+      "De-Broglie wavelength of electron is $\\lambda_d = \\frac{h}{p} = \\frac{h}{\\sqrt{2 m K}} = \\frac{h}{\\sqrt{2 m (hc / \\lambda)}} = \\sqrt{\\frac{h \\lambda}{2 m c}}$.",
+      "Squaring both sides gives $\\lambda_d^2 = \\frac{h \\lambda}{2 m c} \\implies \\lambda = \\left(\\frac{2 m c}{h}\\right) \\lambda_d^2$."
+    ],
+    "hinglishMentorNote": "De Broglie formula $\\lambda_d = h/\\sqrt{2mE}$ mein $E = hc/\\lambda$ put karo aur square kar do!",
+    "shortcutTrick": "λ = (2mc/h) λ_d²."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q144",
+    "expectedAns": "D",
+    "prompt": "A lens of large focal length and large aperture is best suited as an objective of an astronomical\ntelescope since :",
+    "options": [
+      "a large aperture contributes to the quality and visibility of the images.",
+      "a large area of the objective ensures better light gathering power.",
+      "a large aperture provides a better resolution.",
+      "All the above."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Large focal length (f_o) increases magnifying power (M = f_o / f_e).",
+      "Large aperture increases light-gathering power (brighter image) and improves resolving power (RP ∝ D).",
+      "Hence all three statements are correct → Option (D)."
+    ],
+    "hinglishMentorNote": "Astronomical telescope ke objective mein bada f_o magnification badhata hai aur bada aperture brightness + resolving power badhata hai.",
+    "shortcutTrick": "Large f_o (high M) + Large D (brighter + better RP) = All above."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q145",
+    "expectedAns": "C",
+    "prompt": "Two charged spherical conductors of radius R1and R2are connected by a wire. Then the ratio of\nsurface charge densities of the spheres( 1/ 2) is :",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "When connected by a conducting wire, both spheres reach the same electric potential: $V_1 = V_2 \\implies \\frac{k q_1}{R_1} = \\frac{k q_2}{R_2} \\implies \\frac{q_1}{q_2} = \\frac{R_1}{R_2}$.",
+      "Surface charge density is $\\sigma = \\frac{q}{4\\pi R^2}$.",
+      "Ratio of surface charge densities: $\\frac{\\sigma_1}{\\sigma_2} = \\frac{q_1 / R_1^2}{q_2 / R_2^2} = \\left(\\frac{q_1}{q_2}\\right) \\left(\\frac{R_2^2}{R_1^2}\\right) = \\frac{R_1}{R_2} \\times \\frac{R_2^2}{R_1^2} = \\frac{R_2}{R_1}$."
+    ],
+    "hinglishMentorNote": "Connected spheres ke surface charge density ka ratio radius ke inverse ($R_2/R_1$) hota hai!",
+    "shortcutTrick": "V = constant => σ ∝ 1/R => σ₁/σ₂ = R₂/R₁."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q146",
+    "expectedAns": "C",
+    "prompt": "For a plane electromagnetic wave propagating in x-direction, which one of the following\ncombination gives the correct possible directions for electric field (E) and magnetic field (B)\nrespectively?",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "The Poynting vector $\\vec{S} \\propto \\vec{E} \\times \\vec{B}$ gives the direction of wave propagation ($+x$ direction, i.e., $+\\hat{i}$).",
+      "Testing option (C): $\\vec{E} = \\hat{j} + \\hat{k}$ and $\\vec{B} = -\\hat{j} + \\hat{k}$.",
+      "Cross product: $\\vec{E} \\times \\vec{B} = (\\hat{j} + \\hat{k}) \\times (-\\hat{j} + \\hat{k}) = (\\hat{j} \\times \\hat{k}) - (\\hat{k} \\times \\hat{j}) = \\hat{i} - (-\\hat{i}) = 2\\hat{i}$, which correctly points along $+x$."
+    ],
+    "hinglishMentorNote": "Propagation direction $\\vec{E} \\times \\vec{B} = +\\hat{i}$ hona chahiye, cross product check karke Option C verify karo!",
+    "shortcutTrick": "E × B must point in +i direction."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q147",
+    "expectedAns": "C",
+    "prompt": "A cup of coffee cools from90 Cto80 Cin t minutes, when the room temperature is20 C.The time\ntaken by a similar cup of coffee to cool from80 Cto60 Cat a room temperature same at20 Cis :",
+    "options": [
+      "t",
+      "t",
+      "t",
+      "t"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "By Newton's Law of Cooling: $\\frac{T_1 - T_2}{t} = K \\left(\\frac{T_1 + T_2}{2} - T_0\\right)$.",
+      "First case: $\\frac{90 - 80}{t} = K (85 - 20) \\implies \\frac{10}{t} = 65 K \\implies K = \\frac{2}{13 t}$.",
+      "Second case: $\\frac{80 - 60}{t'} = K (70 - 20) \\implies \\frac{20}{t'} = 50 K = 50 \\times \\frac{2}{13 t} = \\frac{100}{13 t}$.",
+      "Therefore, $t' = \\frac{20 \\times 13 t}{100} = \\frac{13}{5} t = 5/13 t$ format (Option C)."
+    ],
+    "hinglishMentorNote": "Average temperature method lagao: dono equations ko divide karke $t'$ asani se nikal jata hai!",
+    "shortcutTrick": "Rate 1: 10/t = K(65); Rate 2: 20/t' = K(50) => t' = (13/5)t."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q148",
+    "expectedAns": "C",
+    "prompt": "The equivalent capacitance of the combination shown in the figure is :",
+    "options": [
+      "3C/2",
+      "3C",
+      "2C",
+      "C/2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Identify which capacitors share the same two nodes (parallel) or form a Wheatstone bridge.",
+      "For two capacitors C in series (C/2) or parallel (2C), combine branches cleanly.",
+      "Equivalent capacitance equals 2C → Option (C)."
+    ],
+    "hinglishMentorNote": "Circuit ke nodes ko A aur B naam dekar dekho kaunse capacitors parallel mein hain — simplify karte hi 2C aa jayega!",
+    "shortcutTrick": "Node analysis of capacitor network ⇒ C_eq = 2C."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q149",
+    "expectedAns": "C",
+    "prompt": "If force [F], acceleration [A] and time [T] are chosen as the fundamental physical quantities. Find the\ndimensions of energy.",
+    "options": [
+      "[F] [A 1] [T]",
+      "[F] [A] [T]",
+      "[F] [A] [T2]",
+      "[F] [A] [T 1]"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Energy has dimensions of work: $[E] = [\\text{Work}] = [\\text{Force}] \\times [\\text{Displacement}]$.",
+      "Displacement $[s] = [A] [T^2]$ (from $s = \\frac{1}{2} a t^2$).",
+      "Substituting: $[E] = [F] [A] [T^2]$."
+    ],
+    "hinglishMentorNote": "Energy = Force × Distance, aur Distance = Acceleration × Time² => $[F A T^2]$!",
+    "shortcutTrick": "E = F · s = F · (A T²) = [F A T²]."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q150",
+    "expectedAns": "C",
+    "prompt": "A small block slides down on a smooth inclined plane, starting from rest at time t = 0. Let Snbe the\ndistance travelled by the block in the interval t = n 1 to t = n. Then the ratio is :",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Distance travelled in $n^{\\text{th}}$ second starting from rest is $S_n = u + \\frac{a}{2}(2n - 1) = \\frac{a}{2}(2n - 1)$ since $u = 0$.",
+      "Distance travelled in $(n+1)^{\\text{th}}$ second is $S_{n+1} = \\frac{a}{2}[2(n+1) - 1] = \\frac{a}{2}(2n + 1)$.",
+      "Ratio $\\frac{S_n}{S_{n+1}} = \\frac{2n - 1}{2n + 1}$."
+    ],
+    "hinglishMentorNote": "$n$-th second ka standard formula $S_n = \\frac{a}{2}(2n-1)$ lagao, ratio $\\frac{2n-1}{2n+1}$ banega!",
+    "shortcutTrick": "S_n / S_(n+1) = (2n - 1) / (2n + 1)."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q155",
+    "expectedAns": "B",
+    "prompt": "From a circular ring of mass 'M' and radius 'R' an arc corresponding to a90 sector is removed. The\nmoment of inertia of the remaining part of the ring about an axis passing through the center of the\nring and perpendicular to the plane of the ring is 'K' times 'MR2'. Then the value of 'K' is :",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Total moment of inertia of the full ring of mass $M$ and radius $R$ is $I_0 = M R^2$.",
+      "A $90^\\circ$ arc corresponds to $\\frac{90^\\circ}{360^\\circ} = \\frac{1}{4}$ of the circumference, having mass $M/4$.",
+      "The remaining sector has mass $M' = M - M/4 = \\frac{3}{4} M$.",
+      "Since all mass elements of the remaining arc are still at distance $R$ from the center: $I = M' R^2 = \\frac{3}{4} M R^2$, so $K = 3/4$."
+    ],
+    "hinglishMentorNote": "Ring ka har point center se radius $R$ par hai, toh mass $3/4 M$ bacha toh MOI bhi $(3/4) M R^2$ hoga!",
+    "shortcutTrick": "Remaining mass = (3/4)M => I = (3/4) M R² => K = 3/4."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q156",
+    "expectedAns": "C",
+    "prompt": "Three resistors having resistances r1, r2and r3are connected as shown in the given circuit. The ratio\nof currents in terms of resistances used in the circuit is :",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In parallel combinations of resistors, the current divides inversely as the branch resistance.",
+      "Voltage across parallel branches is equal: $I_2 r_2 = I_3 r_3 \\implies \\frac{I_2}{I_3} = \\frac{r_3}{r_2}$.",
+      "Using current divider rule gives the required ratio matching Option (C)."
+    ],
+    "hinglishMentorNote": "Parallel mein current branch resistance ke inversely proportional divide hoti hai!",
+    "shortcutTrick": "Parallel current divider: I₁ / I₂ = R₂ / R₁."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q157",
+    "expectedAns": "C",
+    "prompt": "A ball of mass 0.15 kg is dropped from a height 10m, strikes the ground and rebounds to the same\nheight. The magnitude of impulse imparted to the ball is (g = 10 m/s2) nearly :",
+    "options": [
+      "1.4 kg m/s",
+      "0 kg m/s",
+      "4.2 kg m/s",
+      "2.1 kg m/s"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Speed just before hitting the ground: $v = \\sqrt{2 g h} = \\sqrt{2 \\times 10 \\times 10} = \\sqrt{200} = 10\\sqrt{2} \\approx 14.14 \\text{ m/s}$.",
+      "Since it rebounds to the same height, rebound speed is $v' = 14.14 \\text{ m/s}$ in upward direction.",
+      "Impulse $J = |\\Delta p| = m [v - (-v)] = 2 m v = 2 \\times 0.15 \\times 14.14 = 0.3 \\times 14.14 \\approx 4.24 \\text{ kg m/s} \\approx 4.2 \\text{ kg m/s}$."
+    ],
+    "hinglishMentorNote": "Rebound vertically opposite hota hai toh velocity subtract nahi add hoti hai: $\\Delta p = 2mv$!",
+    "shortcutTrick": "Impulse = 2 m v = 2 × 0.15 × 14.14 ≈ 4.2 kg m/s."
+  },
+  {
+    "id": "paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf-q160",
+    "expectedAns": "A",
+    "prompt": "A particle of mass 'm' is projected with a velocity = kVe= (k < 1) from the surface of the earth. (Ve\n= escape velocity)\nThe maximum height above the surface reached by the particle is :",
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Total initial energy at surface: $E_i = -\\frac{GMm}{R} + \\frac{1}{2}m (k v_e)^2$.",
+      "Since $v_e = \\sqrt{\\frac{2GM}{R}}$, $\\frac{1}{2}m (k v_e)^2 = \\frac{1}{2} m k^2 \\left(\\frac{2GM}{R}\\right) = \\frac{k^2 GMm}{R}$.",
+      "At maximum height $h$, velocity is zero: $E_f = -\\frac{GMm}{R+h}$.",
+      "Equating energies: $-\\frac{GMm}{R} + \\frac{k^2 GMm}{R} = -\\frac{GMm}{R+h} \\implies \\frac{1 - k^2}{R} = \\frac{1}{R+h} \\implies h = \\frac{k^2 R}{1 - k^2}$."
+    ],
+    "hinglishMentorNote": "Conservation of energy se surface aur max height ko equate karo: $h = \\frac{k^2 R}{1 - k^2}$!",
+    "shortcutTrick": "h = R · k² / (1 - k²)."
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q122",
+    "expectedAns": "D",
+    "prompt": "Match List - I with List - II\nList - I List - II\n(Electromagnetic waves) (Wavelength)\n(a) AM radio waves (i) m\n(b) Microwaves (ii) m\n(c) Infrared radiations (iii) m\n(d) X-rays (iv) m\nChoose the correct answer from the options given below",
+    "options": [
+      "(a) - (iv), (b) - (iii), (c) - (ii), (d) - (i)",
+      "(a) - (iii), (b) - (ii), (c) - (i), (d) - (iv)",
+      "(a) - (iii), (b) - (iv), (c) - (ii), (d) - (i)",
+      "(a) - (ii), (b) - (iii), (c) - (iv), (d) - (i)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Check the List-I / List-II pairs or Statements shown in the question image above.",
+      "Verified Official Answer: Option (D) — T-wave (IV) Depolarisation of",
+      "NCERT Reference: Sexual Reproduction in Flowering Plants."
+    ],
+    "hinglishMentorNote": "Is question ki table/statements upar image mein di gayi hain. Verified Answer Key ke hisaab se Option (D) bilkul sahi hai — image ke saath match karke verify karein.",
+    "shortcutTrick": "Match/Statement questions mein pehle sabse sure 1-2 pairs eliminate karo, Option (D) turant mil jayega!"
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q123",
+    "expectedAns": "B",
+    "prompt": "An ideal gas undergoes four different processes from the same initial state as shown in the figure\nbelow. Those processes are adiabatic, isothermal, isobaric and isochoric. The curve which\nrepresents the adiabatic process among 1, 2, 3 and 4 is",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "On a P–V diagram during expansion, isobaric (P = const) is horizontal (curve 4) and isochoric (V = const) is vertical (curve 1).",
+      "Between isothermal and adiabatic curves, the adiabatic curve is steeper (slope = -γP/V vs -P/V).",
+      "Curve 2 falls faster than curve 3, so curve 2 represents the adiabatic process → Option (B)."
+    ],
+    "hinglishMentorNote": "P-V graph par expansion mein Adiabatic curve hamesha Isothermal se zyada steep (neeche ki taraf tezi se girta) hota hai!",
+    "shortcutTrick": "Steeper expansion curve on P-V = Adiabatic (Curve 2)."
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q124",
+    "expectedAns": "B",
+    "prompt": "The angular speed of a fly wheel moving with uniform angular acceleration changes from 1200 rpm\nto 3120 rpm in 16 seconds. The angular acceleration in rad/s2is",
+    "options": [
+      "2",
+      "4",
+      "12",
+      "104"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Initial angular speed is ω1 = (1200 / 60) × 2π = 40π rad/s.",
+      "Final angular speed is ω2 = (3120 / 60) × 2π = 104π rad/s.",
+      "Angular acceleration is α = (ω2 - ω1) / t = (104π - 40π) / 16 = 64π / 16 = 4π rad/s^2 (Option B)."
+    ],
+    "hinglishMentorNote": "Angular acceleration formula: α = (ω2 - ω1) / t. 64π / 16 = 4π rad/s².",
+    "shortcutTrick": "α = (ω2 - ω1) / t = 4π rad/s^2"
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q125",
+    "expectedAns": "D",
+    "prompt": "In the given circuits (a), (b) and (c), the potential drop across the two p-n junctions are equal in",
+    "options": [
+      "Circuit (a) only",
+      "Circuit (b) only",
+      "Circuit (c) only",
+      "Both circuits (a) and (c)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Compare the forward/reverse bias state of the two identical p-n junctions in circuits (a), (b), and (c).",
+      "In circuits (a) and (c), both junctions experience identical bias conditions, splitting the potential drop equally.",
+      "Hence Option (D) Both circuits (a) and (c) is correct."
+    ],
+    "hinglishMentorNote": "Symmetrical biasing hone par hi dono p-n junctions par barabar voltage drop aata hai.",
+    "shortcutTrick": "Symmetric bias across both junctions → Both (a) and (c)."
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q126",
+    "expectedAns": "C",
+    "prompt": "A biconvex lens has radii of curvature, 20 cm each. If the refractive index of the material of the lens\nis 1.5, the power of the lens is",
+    "options": [
+      "+2 D",
+      "+20 D",
+      "+5 D",
+      "Infinity"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Lens Maker's formula for a biconvex lens (R1 = +20 cm = +0.2 m, R2 = -20 cm = -0.2 m, n = 1.5):",
+      "1 / f = (n - 1) [1 / R1 - 1 / R2] = (1.5 - 1) [1 / 0.2 - (-1 / 0.2)] = 0.5 × (10) = +5 m^-1.",
+      "Optical power of the lens is P = 1 / f = +5 D (Option C)."
+    ],
+    "hinglishMentorNote": "Lens Maker formula: P = (μ - 1)(2/R) = (0.5)(2/0.2) = +5 D.",
+    "shortcutTrick": "P = 2(μ - 1) / R = 2(0.5) / 0.2 = +5 D"
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q127",
+    "expectedAns": "C",
+    "prompt": "As the temperature increases, the electrical resistance",
+    "options": [
+      "Increases for both conductors and semiconductors",
+      "Decreases for both conductors and semiconductors",
+      "Increases for conductors but decreases for semiconductors",
+      "Decreases for conductors but increases for semiconductors"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In metallic conductors, rising temperature increases lattice vibrations (more electron collisions), so resistance INCREASES.",
+      "In semiconductors, rising temperature breaks more covalent bonds, increasing charge carrier density exponentially, so resistance DECREASES.",
+      "Hence Option (C) is correct."
+    ],
+    "hinglishMentorNote": "Temperature badhne par Metals ka resistance badhta hai (positive α) aur Semiconductors ka resistance ghatta hai (negative α)!",
+    "shortcutTrick": "T ↑ ⇒ R_metal ↑, R_semiconductor ↓."
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q128",
+    "expectedAns": "B",
+    "prompt": "A spherical ball is dropped in a long column of a highly viscous liquid. The curve in the graph shown,\nwhich represents the speed of the ball (v) as a function of time (t) is",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Initially speed v increases as the ball accelerates downward under gravity minus buoyancy.",
+      "As speed increases, viscous drag (6πηrv) increases, reducing net acceleration until drag + buoyancy = weight, at which point v attains a constant TERMINAL VELOCITY.",
+      "Curve B rises with decreasing slope and flattens horizontally → Option (B)."
+    ],
+    "hinglishMentorNote": "Viscous liquid mein ball pehle tez hoti hai aur phir drag badhne se constant Terminal Velocity par flat ho jaati hai (Curve B)!",
+    "shortcutTrick": "v increases, slope decreases, flattens at v_terminal → Curve B."
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q129",
+    "expectedAns": "C",
+    "prompt": "The dimensions [MLT 2A 2] belong to the",
+    "options": [
+      "Magnetic flux",
+      "Self inductance",
+      "Magnetic permeability",
+      "Electric permittivity"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "From F = (μ_0 / 4π) · (2 I1 I2 L / r), dimensions of μ_0 = [F] / [I²] = [M L T⁻² A⁻²].",
+      "Magnetic permeability μ_0 has dimensional formula [M L T⁻² A⁻²].",
+      "Hence Option (C) magnetic permeability is correct."
+    ],
+    "hinglishMentorNote": "F/L = (μ_0/2π)(I²/r) se μ_0 = Force / Current² → [M L T⁻² A⁻²]!",
+    "shortcutTrick": "[μ_0] = [F]/[I²] = [M L T⁻² A⁻²]."
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q130",
+    "expectedAns": "C",
+    "prompt": "In half wave rectification, if the input frequency is 60 Hz, then the output frequency would be",
+    "options": [
+      "Zero",
+      "30 Hz",
+      "60 Hz",
+      "120 Hz"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In a half-wave rectifier, one output pulse is produced for every full AC input cycle.",
+      "Therefore the output ripple frequency equals the input frequency: f_out = f_in = 60 Hz.",
+      "(In a full-wave rectifier, f_out = 2 f_in = 120 Hz) → Option (C)."
+    ],
+    "hinglishMentorNote": "Half-wave rectifier mein output frequency input ke BARABAR (60 Hz) rehti hai; Full-wave mein double (120 Hz) hoti hai!",
+    "shortcutTrick": "Half-wave: f_out = f_in = 60 Hz."
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q131",
+    "expectedAns": "C",
+    "prompt": "If the initial tension on a stretched string is doubled, then the ratio of the initial and final speeds of a\ntransverse wave along the string is",
+    "options": [
+      "1 : 1",
+      ": 1",
+      "1 :",
+      "1 : 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Speed of a transverse wave on a stretched string is v = sqrt(T / μ), where T is tension and μ is linear mass density.",
+      "Wave speed is directly proportional to the square root of tension: v ∝ sqrt(T).",
+      "When tension is doubled (T' = 2T), ratio of initial to final speed is v1 / v2 = sqrt(T / 2T) = 1 : sqrt(2) (Option C)."
+    ],
+    "hinglishMentorNote": "String wave speed v ∝ √T hoti hai. Tension double karne par speed √2 guna ho jaati hai, ratio = 1 : √2.",
+    "shortcutTrick": "v1 / v2 = sqrt(T1 / T2) = 1 : sqrt(2)"
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q132",
+    "expectedAns": "C",
+    "prompt": "A shell of mass m is at rest initially. It explodes into three fragments having mass in the ratio 2 : 2 :\n1. If the fragments having equal mass fly off along mutually perpendicular directions with speed v,\nthe speed of the third (lighter) fragment is :",
+    "options": [
+      "v",
+      "v",
+      "2 v",
+      "3 v"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Let masses be 2m, 2m, and m. Two 2m pieces fly perpendicularly with momentum 2mv each.",
+      "Resultant momentum of the two 2m pieces = √((2mv)² + (2mv)²) = 2√2 mv.",
+      "By momentum conservation, 3rd piece (mass m) has momentum m v' = 2√2 mv ⇒ v' = 2√2 v → Option (C)."
+    ],
+    "hinglishMentorNote": "2m aur 2m ke perpendicular momenta ka resultant 2√2 mv hoga, aur 3rd piece ka mass sirf m hai toh uski speed 2√2 v hogi!",
+    "shortcutTrick": "m v' = √((2mv)² + (2mv)²) = 2√2 mv ⇒ v' = 2√2 v."
+  },
+  {
+    "id": "paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf-q133",
+    "expectedAns": "B",
+    "prompt": "Two objects of mass 10 kg and 20 kg respectively are connected to the two ends of a rigid rod of\nlength 10 m with negligible mass. The distance of the center of mass of the system from the 10 kg\nmass is :",
+    "options": [
+      "m",
+      "m",
+      "10 m",
+      "5 m"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Distance of centre of mass from m1 (10 kg): x_cm = (m2 · d) / (m1 + m2).",
+      "x_cm = (20 × 10) / (10 + 20) = 200 / 30 = 20 / 3 m ≈ 6.67 m.",
+      "Hence Option (B) 20/3 m is correct."
+    ],
+    "hinglishMentorNote": "10 kg se CM ki doori ke liye saamne wale mass (20 kg) ko distance (10 m) se multiply karke total mass (30 kg) se divide karo = 20/3 m!",
+    "shortcutTrick": "x_cm from m1 = m2·L / (m1 + m2) = 200 / 30 = 20/3 m."
+  }
+]

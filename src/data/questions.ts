@@ -1,30 +1,6 @@
 import { Question } from '../types';
-import { NEET_SET_01_APP_QUESTIONS } from './neetSet01AppQuestions';
-import { NEET_SET_02_APP_QUESTIONS } from './neetSet02AppQuestions';
-import { NEET_SET_03_APP_QUESTIONS } from './neetSet03AppQuestions';
-import { NEET_SET_04_APP_QUESTIONS } from './neetSet04AppQuestions';
-import { NEET_SET_05_APP_QUESTIONS } from './neetSet05AppQuestions';
-import { NEET_SET_06_APP_QUESTIONS } from './neetSet06AppQuestions';
-import { NEET_SET_07_APP_QUESTIONS } from './neetSet07AppQuestions';
-import { NEET_SET_08_APP_QUESTIONS } from './neetSet08AppQuestions';
-import { NEET_SET_09_APP_QUESTIONS } from './neetSet09AppQuestions';
-import { NEET_SET_10_APP_QUESTIONS } from './neetSet10AppQuestions';
-import { JEE_INTERACTIVE_QUESTIONS } from './jeeInteractiveQuestions';
-import { JEE_PRACTICE_SETS_QUESTIONS } from './jeePracticeSetsQuestions';
 
-export const QUESTIONS: Question[] = [
-  ...NEET_SET_01_APP_QUESTIONS,
-  ...NEET_SET_02_APP_QUESTIONS,
-  ...NEET_SET_03_APP_QUESTIONS,
-  ...NEET_SET_04_APP_QUESTIONS,
-  ...NEET_SET_05_APP_QUESTIONS,
-  ...NEET_SET_06_APP_QUESTIONS,
-  ...NEET_SET_07_APP_QUESTIONS,
-  ...NEET_SET_08_APP_QUESTIONS,
-  ...NEET_SET_09_APP_QUESTIONS,
-  ...NEET_SET_10_APP_QUESTIONS,
-  ...JEE_INTERACTIVE_QUESTIONS,
-  ...JEE_PRACTICE_SETS_QUESTIONS,
+export const BASE_QUESTIONS: Question[] = [
   // =========================================================
   // BASE NEET QUESTIONS (12)
   // =========================================================
@@ -634,3 +610,44 @@ export const QUESTIONS: Question[] = [
     shortcutTrick: 'P(At least 1) = 1 − P(None). Saves 90% calculation time!',
   },
 ];
+
+export const QUESTIONS: Question[] = BASE_QUESTIONS;
+
+let fullBankPromise: Promise<Question[]> | null = null;
+
+/**
+ * Lazily loads all 10 NEET sets + JEE question banks on demand so initial app boot stays tiny.
+ */
+export function loadFullQuestionBank(): Promise<Question[]> {
+  if (!fullBankPromise) {
+    fullBankPromise = Promise.all([
+      import('./neetSet01AppQuestions'),
+      import('./neetSet02AppQuestions'),
+      import('./neetSet03AppQuestions'),
+      import('./neetSet04AppQuestions'),
+      import('./neetSet05AppQuestions'),
+      import('./neetSet06AppQuestions'),
+      import('./neetSet07AppQuestions'),
+      import('./neetSet08AppQuestions'),
+      import('./neetSet09AppQuestions'),
+      import('./neetSet10AppQuestions'),
+      import('./jeeInteractiveQuestions'),
+      import('./jeePracticeSetsQuestions'),
+    ]).then(([s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, jeeInt, jeePrac]) => [
+      ...s1.NEET_SET_01_APP_QUESTIONS,
+      ...s2.NEET_SET_02_APP_QUESTIONS,
+      ...s3.NEET_SET_03_APP_QUESTIONS,
+      ...s4.NEET_SET_04_APP_QUESTIONS,
+      ...s5.NEET_SET_05_APP_QUESTIONS,
+      ...s6.NEET_SET_06_APP_QUESTIONS,
+      ...s7.NEET_SET_07_APP_QUESTIONS,
+      ...s8.NEET_SET_08_APP_QUESTIONS,
+      ...s9.NEET_SET_09_APP_QUESTIONS,
+      ...s10.NEET_SET_10_APP_QUESTIONS,
+      ...jeeInt.JEE_INTERACTIVE_QUESTIONS,
+      ...jeePrac.JEE_PRACTICE_SETS_QUESTIONS,
+      ...BASE_QUESTIONS,
+    ]);
+  }
+  return fullBankPromise;
+}

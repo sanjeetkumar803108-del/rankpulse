@@ -1,7 +1,9 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import {
+  AppSettings,
   AppState,
   BookmarkTag,
+  DailyGoalsConfig,
   DailyProgressStat,
   ExamAttempt,
   ExamTrack,
@@ -29,11 +31,18 @@ function accumulateDailyProgress(
   prevDaily: Record<string, DailyProgressStat> | undefined,
   correctDelta: number,
   wrongDelta: number,
-  timeSpentSec: number
+  timeSpentSec: number,
+  testsDelta = 0
 ): Record<string, DailyProgressStat> {
   const todayKey = getLocalDateKey();
   const base = prevDaily ?? {};
-  const cur = base[todayKey] ?? { date: todayKey, correct: 0, wrong: 0, timeSpentSec: 0 };
+  const cur = base[todayKey] ?? {
+    date: todayKey,
+    correct: 0,
+    wrong: 0,
+    timeSpentSec: 0,
+    testsTaken: 0,
+  };
   const safeSec = Math.max(0, Math.round(timeSpentSec));
   return {
     ...base,
@@ -42,6 +51,7 @@ function accumulateDailyProgress(
       correct: cur.correct + correctDelta,
       wrong: cur.wrong + wrongDelta,
       timeSpentSec: cur.timeSpentSec + safeSec,
+      testsTaken: (cur.testsTaken ?? 0) + testsDelta,
     },
   };
 }
@@ -50,6 +60,14 @@ const DEFAULT_OWNER_CONTENT: OwnerContentState = {
   customQuestions: [],
   customLiveExams: [],
   customMixedSets: [],
+};
+
+export const DEFAULT_SETTINGS: AppSettings = {
+  questionOrder: 'newest',
+  timeFormat: 'hms',
+  vibrationOnWrong: true,
+  showPredictedPercentile: true,
+  dailyReminderNotif: false,
 };
 
 const DEFAULT_STATE: AppState = {
@@ -71,6 +89,8 @@ const DEFAULT_STATE: AppState = {
   completedTaskIds: [],
   ownerContent: DEFAULT_OWNER_CONTENT,
   dailyProgress: {},
+  dailyGoals: { pyqTarget: 0, testTarget: 0 },
+  settings: DEFAULT_SETTINGS,
 };
 
 function loadInitialState(): AppState {
@@ -135,6 +155,11 @@ function loadInitialState(): AppState {
       ),
       completedTaskIds: (parsed.completedTaskIds ?? []).filter((t) => t !== 'neet-d1-t1'),
       ownerContent: parsed.ownerContent ?? ownerContent,
+      dailyGoals: parsed.dailyGoals ?? DEFAULT_STATE.dailyGoals,
+      settings: {
+        ...DEFAULT_SETTINGS,
+        ...(parsed.settings ?? {}),
+      },
     };
   } catch {
     return DEFAULT_STATE;
@@ -143,6 +168,8 @@ function loadInitialState(): AppState {
 
 export function useAppStore() {
   const [state, setState] = useState<AppState>(loadInitialState);
+  const vibrationRef = useRef(state.settings?.vibrationOnWrong ?? DEFAULT_SETTINGS.vibrationOnWrong);
+  vibrationRef.current = state.settings?.vibrationOnWrong ?? DEFAULT_SETTINGS.vibrationOnWrong;
 
   useEffect(() => {
     try {
@@ -298,6 +325,14 @@ export function useAppStore() {
   }, []);
 
   const recordAnswer = useCallback((question: Question, isCorrect: boolean, timeSpentSec = 0) => {
+    if (
+      !isCorrect &&
+      vibrationRef.current &&
+      typeof navigator !== 'undefined' &&
+      typeof navigator.vibrate === 'function'
+    ) {
+      navigator.vibrate([70, 40, 70]);
+    }
     setState((prev) => {
       const nextSolved = prev.solvedQuestionIds.includes(question.id)
         ? prev.solvedQuestionIds
@@ -491,7 +526,8 @@ export function useAppStore() {
           prev.dailyProgress,
           correct,
           wrong,
-          Math.max(0, Math.round(timeSpentMin * 60))
+          Math.max(0, Math.round(timeSpentMin * 60)),
+          1
         ),
       }));
 
@@ -633,6 +669,28 @@ export function useAppStore() {
     }));
   }, []);
 
+  const setDailyGoals = useCallback((updates: Partial<DailyGoalsConfig>) => {
+    setState((prev) => ({
+      ...prev,
+      dailyGoals: {
+        pyqTarget: prev.dailyGoals?.pyqTarget ?? 0,
+        testTarget: prev.dailyGoals?.testTarget ?? 0,
+        ...updates,
+      },
+    }));
+  }, []);
+
+  const updateSettings = useCallback((updates: Partial<AppSettings>) => {
+    setState((prev) => ({
+      ...prev,
+      settings: {
+        ...DEFAULT_SETTINGS,
+        ...(prev.settings ?? {}),
+        ...updates,
+      },
+    }));
+  }, []);
+
   const resetAllDemoData = useCallback(() => {
     localStorage.removeItem(STORAGE_KEY);
     localStorage.removeItem(OWNER_STORAGE_KEY);
@@ -656,6 +714,8 @@ export function useAppStore() {
     submitLiveExam,
     toggleTaskComplete,
     updateProfile,
+    setDailyGoals,
+    updateSettings,
     resetAllDemoData,
     // Owner Actions
     addCustomQuestion,

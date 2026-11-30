@@ -18,6 +18,7 @@ import { MathText } from './MathText';
 interface ExamHallViewProps {
   exam: LiveExamMeta;
   questions: Question[];
+  timeFormat?: 'hms' | 'ms';
   onFinishExam: (responses: Record<string, string | number>, timeSpentMin: number) => void;
   onExitExam: () => void;
 }
@@ -25,6 +26,7 @@ interface ExamHallViewProps {
 export const ExamHallView: React.FC<ExamHallViewProps> = ({
   exam,
   questions,
+  timeFormat = 'hms',
   onFinishExam,
   onExitExam,
 }) => {
@@ -226,7 +228,9 @@ export const ExamHallView: React.FC<ExamHallViewProps> = ({
         <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834] font-mono text-xs font-bold tabular-nums shrink-0">
           <Clock className="w-3.5 h-3.5 text-accent" />
           <span>
-            {hrs}:{mins}:{secs}
+            {timeFormat === 'ms'
+              ? `${String(Math.floor(secondsLeft / 60)).padStart(2, '0')}:${secs}`
+              : `${hrs}:${mins}:${secs}`}
           </span>
         </div>
 

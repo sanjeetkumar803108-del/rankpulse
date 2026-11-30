@@ -225,6 +225,284 @@ body.dark,
   animation: wordPop2 0.4s cubic-bezier(0.16, 1, 0.3, 1) 0.48s both;
 }
 
+/* Premium Splash: 3D Letter Emergence + Tagline Word-by-Word + Magic Miracle Line + Infinity Portal */
+@keyframes letterEmergeOut {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, -240px) scale(0.32) rotateX(22deg);
+    filter: blur(10px);
+    text-shadow: 0 0 0 rgba(255, 255, 255, 0);
+  }
+  62% {
+    opacity: 1;
+    transform: translate3d(0, -3px, 28px) scale(1.12) rotateX(-3deg);
+    filter: blur(0);
+    text-shadow:
+      -4px 4px 0 rgba(255, 255, 255, 0.22),
+      -7px 7px 16px rgba(0, 0, 0, 0.75),
+      0 0 26px rgba(56, 189, 248, 0.48);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1) rotateX(0deg);
+    filter: blur(0);
+    text-shadow:
+      -3px 3px 0 rgba(255, 255, 255, 0.18),
+      -6px 6px 14px rgba(0, 0, 0, 0.8),
+      0 0 20px rgba(56, 189, 248, 0.24);
+  }
+}
+
+.animate-letter-emerge {
+  animation: letterEmergeOut 0.52s cubic-bezier(0.16, 1, 0.3, 1) both;
+  will-change: transform, opacity, filter;
+}
+
+@keyframes taglineWordReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.92);
+    filter: blur(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.animate-tagline-word-1 {
+  animation: taglineWordReveal 0.42s cubic-bezier(0.16, 1, 0.3, 1) 1.12s both;
+}
+
+.animate-tagline-word-2 {
+  animation: taglineWordReveal 0.42s cubic-bezier(0.16, 1, 0.3, 1) 1.38s both;
+}
+
+.animate-tagline-word-3 {
+  animation: taglineWordReveal 0.48s cubic-bezier(0.16, 1, 0.3, 1) 1.64s both;
+}
+
+@keyframes miracleLineDraw {
+  0% {
+    transform: scaleX(0);
+    opacity: 0.3;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+.animate-miracle-line {
+  transform-origin: left center;
+  animation: miracleLineDraw 0.95s cubic-bezier(0.22, 1, 0.36, 1) 1.1s both;
+}
+
+@keyframes miracleSparkTravel {
+  0% {
+    left: 0%;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.5);
+  }
+  12% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.25);
+  }
+  85% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+  100% {
+    left: 100%;
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.35);
+  }
+}
+
+.animate-miracle-spark {
+  animation: miracleSparkTravel 0.95s cubic-bezier(0.22, 1, 0.36, 1) 1.1s both;
+}
+
+@keyframes miracleTwinkle {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0.4) rotate(0deg);
+  }
+  45%, 60% {
+    opacity: 1;
+    transform: scale(1.15) rotate(25deg);
+  }
+}
+
+.animate-miracle-twinkle {
+  animation: miracleTwinkle 0.9s ease-in-out both;
+}
+
+@keyframes brandDissolve {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.9);
+    filter: blur(8px);
+  }
+}
+
+.animate-brand-dissolve {
+  animation: brandDissolve 0.36s cubic-bezier(0.4, 0, 0.2, 1) 2.28s forwards;
+}
+
+@keyframes infinityContainerIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.84);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-infinity-container {
+  animation: infinityContainerIn 0.25s ease-out 2.4s both;
+}
+
+@keyframes infinityDraw {
+  0% {
+    stroke-dashoffset: 100;
+    opacity: 0.2;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+.animate-infinity-draw {
+  animation: infinityDraw 0.72s cubic-bezier(0.45, 0, 0.2, 1) 2.42s both;
+}
+
+@keyframes infinityOrbit {
+  0% {
+    stroke-dashoffset: 100;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.9;
+  }
+}
+
+.animate-infinity-orbit {
+  animation: infinityOrbit 0.68s ease-in-out 2.74s both;
+}
+
+@keyframes infinityPulse {
+  0% {
+    transform: scale(1);
+  }
+  55% {
+    transform: scale(1.09);
+  }
+  100% {
+    transform: scale(1.04);
+  }
+}
+
+.animate-infinity-pulse {
+  animation: infinityPulse 0.28s ease-out 3.1s forwards;
+}
+
+@keyframes infinityBurst {
+  0% {
+    opacity: 1;
+    transform: scale(1.04);
+    filter: blur(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.8);
+    filter: blur(5px);
+  }
+}
+
+.animate-infinity-burst {
+  animation: infinityBurst 0.62s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes portalReveal {
+  0% {
+    clip-path: circle(0% at 50% 50%);
+    -webkit-clip-path: circle(0% at 50% 50%);
+    transform: scale(0.94);
+    opacity: 0.85;
+  }
+  100% {
+    clip-path: circle(150% at 50% 50%);
+    -webkit-clip-path: circle(150% at 50% 50%);
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-portal-reveal {
+  animation: portalReveal 0.78s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes portalRingExpand {
+  0% {
+    transform: scale(0.15);
+    opacity: 0.95;
+  }
+  100% {
+    transform: scale(4.8);
+    opacity: 0;
+  }
+}
+
+.animate-portal-ring {
+  animation: portalRingExpand 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-word-pop-1,
+  .animate-word-pop-2,
+  .animate-letter-emerge,
+  .animate-tagline-word-1,
+  .animate-tagline-word-2,
+  .animate-tagline-word-3,
+  .animate-miracle-line,
+  .animate-miracle-spark,
+  .animate-miracle-twinkle,
+  .animate-brand-dissolve,
+  .animate-infinity-container,
+  .animate-infinity-draw,
+  .animate-infinity-orbit,
+  .animate-infinity-pulse,
+  .animate-infinity-burst,
+  .animate-portal-reveal,
+  .animate-portal-ring {
+    animation-duration: 0.25s !important;
+    animation-delay: 0s !important;
+  }
+}
+
 button {
   transition: transform 0.12s ease, opacity 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
 }

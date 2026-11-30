@@ -2,17 +2,13 @@ import React, { useMemo, useState } from 'react';
 import { MathText } from './MathText';
 import {
   ArrowLeft,
-  Atom,
   Bookmark,
   BookOpen,
-  Calculator,
   CheckSquare,
   ChevronRight,
   Clock,
-  Dna,
   Download,
   FileText,
-  FlaskConical,
   History,
   Layers,
   MoreVertical,
@@ -22,6 +18,7 @@ import {
   X,
 } from 'lucide-react';
 import { CHAPTERS, MIXED_SETS } from '../data/chapters';
+import { FEATURE_ICONS } from '../assets/featureIcons';
 import { OFFICIAL_NEET_PAPERS, OfficialPaper } from '../data/officialPapers';
 import { JEE_MAIN_PAPERS } from '../data/jeeMainPapers';
 import { ExamStreamType } from './ExamGoalViews';
@@ -62,23 +59,21 @@ interface ChapterwisePyqsViewProps {
 interface SubjectMeta {
   subject: Subject;
   name: string;
-  icon: React.ComponentType<{ className?: string }>;
-  iconColor: string;
-  iconBg: string;
+  iconImg: string;
 }
 
 const getSubjectsForStream = (stream: ExamStreamType): SubjectMeta[] => {
   if (stream === 'NEET') {
     return [
-      { subject: 'Physics', name: 'Physics', icon: Atom, iconColor: 'text-sky-400', iconBg: 'bg-sky-500/15' },
-      { subject: 'Chemistry', name: 'Chemistry', icon: FlaskConical, iconColor: 'text-emerald-400', iconBg: 'bg-emerald-500/15' },
-      { subject: 'Biology', name: 'Biology', icon: Dna, iconColor: 'text-rose-400', iconBg: 'bg-rose-500/15' },
+      { subject: 'Physics', name: 'Physics', iconImg: FEATURE_ICONS.subjectPhysics },
+      { subject: 'Chemistry', name: 'Chemistry', iconImg: FEATURE_ICONS.subjectChemistry },
+      { subject: 'Biology', name: 'Biology', iconImg: FEATURE_ICONS.subjectBiology },
     ];
   }
   return [
-    { subject: 'Physics', name: 'Physics', icon: Atom, iconColor: 'text-sky-400', iconBg: 'bg-sky-500/15' },
-    { subject: 'Chemistry', name: 'Chemistry', icon: FlaskConical, iconColor: 'text-emerald-400', iconBg: 'bg-emerald-500/15' },
-    { subject: 'Mathematics', name: 'Mathematics', icon: Calculator, iconColor: 'text-amber-400', iconBg: 'bg-amber-500/15' },
+    { subject: 'Physics', name: 'Physics', iconImg: FEATURE_ICONS.subjectPhysics },
+    { subject: 'Chemistry', name: 'Chemistry', iconImg: FEATURE_ICONS.subjectChemistry },
+    { subject: 'Mathematics', name: 'Mathematics', iconImg: FEATURE_ICONS.subjectMathematics },
   ];
 };
 
@@ -797,7 +792,6 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
       {mainTab === 'subjects' && (
         <div className="space-y-2 pt-1">
           {subjectList.map((sub) => {
-            const Icon = sub.icon;
             const chCount = streamChapters.filter((c) => c.subject === sub.subject).length;
             return (
               <button
@@ -811,11 +805,11 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
                 className="w-full py-4 px-2 flex items-center justify-between gap-3 rounded-2xl hover:bg-slate-100/70 dark:hover:bg-white/[0.03] transition-colors text-left"
               >
                 <div className="flex items-center gap-4">
-                  <div
-                    className={`w-12 h-12 rounded-2xl ${sub.iconBg} ${sub.iconColor} flex items-center justify-center shrink-0`}
-                  >
-                    <Icon className="w-6 h-6" />
-                  </div>
+                  <img
+                    src={sub.iconImg}
+                    alt={sub.name}
+                    className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
+                  />
                   <div>
                     <h2 className="font-display font-bold text-base">{sub.name}</h2>
                     <p className="text-xs text-[#64748B] mt-0.5">

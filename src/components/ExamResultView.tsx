@@ -16,6 +16,7 @@ interface ExamResultViewProps {
   studentName: string;
   attempt: ExamAttempt;
   examMeta?: LiveExamMeta | undefined;
+  showPredictedPercentile?: boolean;
   onBack: () => void;
   onOpenStudyPlan: () => void;
   onShowToast: (msg: string) => void;
@@ -24,6 +25,7 @@ interface ExamResultViewProps {
 export const ExamResultView: React.FC<ExamResultViewProps> = ({
   studentName,
   attempt,
+  showPredictedPercentile = true,
   onBack,
   onOpenStudyPlan,
   onShowToast,
@@ -140,6 +142,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
       </div>
 
       {/* Rank Predictor + Score Jump Simulator */}
+      {showPredictedPercentile && (
       <div className="p-4 rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] space-y-4">
         <div className="flex items-start justify-between gap-2">
           <div className="min-w-0">
@@ -203,6 +206,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           />
         </div>
       </div>
+      )}
 
       {/* Subject Breakdown (Single-Column Mobile Stack) */}
       <div className="p-4 rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] space-y-3.5">

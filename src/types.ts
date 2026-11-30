@@ -165,6 +165,20 @@ export interface DailyProgressStat {
   correct: number;
   wrong: number;
   timeSpentSec: number;
+  testsTaken?: number;
+}
+
+export interface DailyGoalsConfig {
+  pyqTarget: number;  // 0 means unset
+  testTarget: number; // 0 means unset
+}
+
+export interface AppSettings {
+  questionOrder: 'newest' | 'oldest' | 'shuffled';
+  timeFormat: 'hms' | 'ms';
+  vibrationOnWrong: boolean;
+  showPredictedPercentile: boolean;
+  dailyReminderNotif: boolean;
 }
 
 export interface AppState {
@@ -188,4 +202,6 @@ export interface AppState {
   completedTaskIds: string[];
   ownerContent: OwnerContentState;
   dailyProgress?: Record<string, DailyProgressStat>;
+  dailyGoals?: DailyGoalsConfig;
+  settings?: AppSettings;
 }

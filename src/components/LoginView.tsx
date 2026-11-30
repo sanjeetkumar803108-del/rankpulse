@@ -530,8 +530,8 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
             </div>
             <p className="text-xs text-[#CBD5E1] leading-relaxed">
               {legalModal === 'privacy'
-                ? 'RankPulse stores your study progress, bookmarks, test history, and account details securely on your device to personalize your NEET & JEE preparation. We do not sell your personal information.'
-                : 'By creating an account or logging into RankPulse, you agree to use the practice sets, PYQs, and mock exams solely for personal educational preparation.'}
+                ? 'RankPulse is built in line with India’s IT Act, 2000 and DPDP Act, 2023. Your study progress, bookmarks, test history, and account info are stored locally on your device with zero third-party ads or data selling. Under-18 aspirants should use RankPulse with parent/guardian consent. Grievance desk: support@rankpulse.in.'
+                : 'RankPulse is an independent NEET & JEE study companion governed by Indian law and is NOT affiliated with NTA, IITs, NMC, or NCERT. Estimated ranks, AI study plans, and solutions are educational aids only; verify official exam notices directly with NTA/NCERT.'}
             </p>
             <button
               type="button"

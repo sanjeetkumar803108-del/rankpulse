@@ -4,20 +4,17 @@ import {
   Award,
   Bookmark,
   BookOpen,
-  CheckCircle2,
   ClipboardList,
   Database,
   FileText,
   Home,
-  LayoutGrid,
   Menu,
   Moon,
   Settings,
-  Sun,
-  Target,
   User,
   X,
 } from 'lucide-react';
+import { FEATURE_ICONS } from '../assets/featureIcons';
 import { ExamStreamType } from './ExamGoalViews';
 import { ExamTrack, NavTab, PlanTier } from '../types';
 
@@ -35,7 +32,7 @@ interface LayoutShellProps {
   onOpenProfile: () => void;
   onOpenOwnerPortal: () => void;
   onOpenSection: (
-    section: 'pyqs' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'settings'
+    section: 'pyqs' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'goals' | 'settings'
   ) => void;
   showHeader?: boolean;
   showBottomNav?: boolean;
@@ -97,43 +94,52 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                 </span>
               </div>
 
-              <div className="flex items-center gap-2.5">
+              <div className="flex items-center gap-2">
                 <button
                   type="button"
-                  onClick={() => onOpenSection('today')}
-                  title="Today's Progress"
-                  className="p-1.5 rounded-lg hover:bg-slate-200/60 dark:hover:bg-white/10 transition-colors"
+                  onClick={() => onOpenSection('goals')}
+                  title="Daily Goals"
+                  aria-label="Daily Goals"
+                  className="rounded-xl overflow-hidden active:scale-95 transition-transform shadow-sm border border-slate-200/80 dark:border-white/10"
                 >
-                  <Target className="w-5 h-5" />
+                  <img
+                    src={FEATURE_ICONS.topbarTarget}
+                    alt="Daily Goals"
+                    className="w-8 h-8 object-cover block"
+                  />
                 </button>
 
                 <button
                   type="button"
                   onClick={() => onOpenSection('history')}
                   title="My Tests History"
-                  className="p-1.5 rounded-lg hover:bg-slate-200/60 dark:hover:bg-white/10 transition-colors"
+                  aria-label="My Tests History"
+                  className="rounded-xl overflow-hidden active:scale-95 transition-transform shadow-sm border border-slate-200/80 dark:border-white/10"
                 >
-                  <LayoutGrid className="w-5 h-5" />
+                  <img
+                    src={FEATURE_ICONS.topbarGrid}
+                    alt="My Tests History"
+                    className="w-8 h-8 object-cover block"
+                  />
                 </button>
 
                 <button
                   type="button"
                   onClick={onToggleTheme}
-                  title="Toggle Theme"
-                  className="p-1.5 rounded-lg hover:bg-slate-200/60 dark:hover:bg-white/10 transition-colors"
+                  title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+                  aria-label="Toggle Theme"
+                  className="w-8 h-8 rounded-xl flex items-center justify-center active:scale-95 transition-transform shadow-sm border border-slate-200/80 dark:border-white/10 bg-slate-100/70 dark:bg-white/[0.06]"
                 >
-                  {theme === 'dark' ? (
-                    <Sun className="w-5 h-5 text-amber-300" />
-                  ) : (
-                    <Moon className="w-5 h-5 text-slate-700" />
-                  )}
+                  <span className="text-base select-none leading-none">
+                    {theme === 'dark' ? '☀️' : '🌙'}
+                  </span>
                 </button>
 
                 <button
                   type="button"
                   onClick={() => onSelectTab('profile')}
                   aria-label="Open Profile"
-                  className="w-8 h-8 rounded-full bg-purple-600 text-white text-xs font-bold flex items-center justify-center ring-2 ring-purple-500/50 ring-offset-2 ring-offset-white dark:ring-offset-black"
+                  className="w-8 h-8 rounded-full bg-gradient-to-br from-violet-500 to-purple-700 text-white text-xs font-bold flex items-center justify-center shadow-sm ring-2 ring-purple-500/50 ring-offset-2 ring-offset-white dark:ring-offset-black"
                 >
                   {initials}
                 </button>
@@ -144,9 +150,9 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
             <div className="flex items-center gap-2 overflow-x-auto scrollbar-none pb-0.5">
               {(
                 [
-                  { id: 'NEET', label: 'NEET', badgeColor: 'bg-emerald-500' },
-                  { id: 'JEE_MAIN', label: 'JEE Main', badgeColor: 'bg-amber-500' },
-                ] as { id: ExamStreamType; label: string; badgeColor: string }[]
+                  { id: 'NEET', label: 'NEET', icon: FEATURE_ICONS.ntaLogo },
+                  { id: 'JEE_MAIN', label: 'JEE Main', icon: FEATURE_ICONS.ntaLogo },
+                ] as { id: ExamStreamType; label: string; icon: string }[]
               ).map((item) => {
                 const active = activeStream === item.id;
                 return (
@@ -154,17 +160,17 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                     key={item.id}
                     type="button"
                     onClick={() => onChangeStream(item.id)}
-                    className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold whitespace-nowrap transition-all border ${
+                    className={`inline-flex items-center gap-2 pl-2 pr-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all border ${
                       active
                         ? 'bg-[#0F172A] text-white border-[#0F172A] dark:bg-white dark:text-[#1E3A8A] dark:border-white shadow-sm'
                         : 'bg-white text-[#0F172A] border-slate-200 dark:bg-[#0D1117] dark:text-slate-200 dark:border-white/10 hover:border-slate-400'
                     }`}
                   >
-                    <span
-                      className={`w-4 h-4 rounded-full ${item.badgeColor} text-white flex items-center justify-center shrink-0`}
-                    >
-                      <CheckCircle2 className="w-3 h-3" />
-                    </span>
+                    <img
+                      src={item.icon}
+                      alt={item.label}
+                      className="w-5 h-5 rounded-full object-cover shrink-0 shadow-sm ring-1 ring-black/10 dark:ring-white/20"
+                    />
                     <span>{item.label}</span>
                   </button>
                 );

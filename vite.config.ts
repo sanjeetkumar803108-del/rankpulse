@@ -43,6 +43,16 @@ export default defineConfig({
   plugins: [react(), serveJeePdfsPlugin()],
   build: {
     emptyOutDir: false,
+    chunkSizeWarningLimit: 850,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          'react-vendor': ['react', 'react-dom'],
+          katex: ['katex'],
+          icons: ['lucide-react'],
+        },
+      },
+    },
   },
   server: {
     port: 5175,

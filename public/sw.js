@@ -1,5 +1,5 @@
-// RankPulse Offline Asset Caching Service Worker
-const CACHE_NAME = 'rankpulse-offline-v1';
+// RankPulse Offline Asset Caching Service Worker (Web HTTPS only)
+const CACHE_NAME = 'rankpulse-offline-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -10,17 +10,19 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(
-        keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))
+    caches
+      .keys()
+      .then((keys) =>
+        Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
       )
-    ).then(() => self.clients.claim())
+      .then(() => self.clients.claim())
   );
 });
 
 function isCacheableAsset(url) {
   if (url.origin !== self.location.origin) return false;
   const p = url.pathname;
+  if (p.startsWith('/api/')) return false;
   if (p.startsWith('/assets/')) return true;
   if (p.startsWith('/feature_icons/')) return true;
   if (p.startsWith('/chapter_questions/')) return true;
@@ -53,7 +55,7 @@ self.addEventListener('fetch', (event) => {
       }
       const net = await networkFetch;
       if (net) return net;
-      return new Response('', { status: 503, statusText: 'Offline' });
+      return fetch(req);
     })
   );
 });

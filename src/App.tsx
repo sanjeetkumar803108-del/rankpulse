@@ -1,4 +1,5 @@
-import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { ComponentType, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import type { ExamStreamType } from './components/ExamGoalViews';
 import { HomeDashboard } from './components/HomeDashboard';
 import { LayoutShell } from './components/LayoutShell';
@@ -23,61 +24,74 @@ import {
   stripQuestionAnswers,
 } from './utils/antiCheat';
 
-const AiStudyPlanView = lazy(() =>
+function lazyWithRetry<T extends ComponentType<any>>(
+  factory: () => Promise<{ default: T }>
+) {
+  return lazy(async () => {
+    try {
+      return await factory();
+    } catch {
+      await new Promise((r) => setTimeout(r, 250));
+      return await factory();
+    }
+  });
+}
+
+const AiStudyPlanView = lazyWithRetry(() =>
   import('./components/AiStudyPlanView').then((m) => ({ default: m.AiStudyPlanView }))
 );
-const ChapterwisePyqsView = lazy(() =>
+const ChapterwisePyqsView = lazyWithRetry(() =>
   import('./components/ChapterwisePyqsView').then((m) => ({ default: m.ChapterwisePyqsView }))
 );
-const DailyGoalsView = lazy(() =>
+const DailyGoalsView = lazyWithRetry(() =>
   import('./components/DailyGoalsView').then((m) => ({ default: m.DailyGoalsView }))
 );
-const BookmarksView = lazy(() =>
+const BookmarksView = lazyWithRetry(() =>
   import('./components/ExamGoalViews').then((m) => ({ default: m.BookmarksView }))
 );
-const ExamSyllabusView = lazy(() =>
+const ExamSyllabusView = lazyWithRetry(() =>
   import('./components/ExamGoalViews').then((m) => ({ default: m.ExamSyllabusView }))
 );
-const MyTestsHistoryView = lazy(() =>
+const MyTestsHistoryView = lazyWithRetry(() =>
   import('./components/ExamGoalViews').then((m) => ({ default: m.MyTestsHistoryView }))
 );
-const PreparationTrackerView = lazy(() =>
+const PreparationTrackerView = lazyWithRetry(() =>
   import('./components/ExamGoalViews').then((m) => ({ default: m.PreparationTrackerView }))
 );
-const SettingsView = lazy(() =>
+const SettingsView = lazyWithRetry(() =>
   import('./components/ExamGoalViews').then((m) => ({ default: m.SettingsView }))
 );
-const TodaysProgressView = lazy(() =>
+const TodaysProgressView = lazyWithRetry(() =>
   import('./components/ExamGoalViews').then((m) => ({ default: m.TodaysProgressView }))
 );
-const ExamHallView = lazy(() =>
+const ExamHallView = lazyWithRetry(() =>
   import('./components/ExamHallView').then((m) => ({ default: m.ExamHallView }))
 );
-const ExamResultView = lazy(() =>
+const ExamResultView = lazyWithRetry(() =>
   import('./components/ExamResultView').then((m) => ({ default: m.ExamResultView }))
 );
-const LiveExamsView = lazy(() =>
+const LiveExamsView = lazyWithRetry(() =>
   import('./components/LiveExamsView').then((m) => ({ default: m.LiveExamsView }))
 );
-const OwnerAdminPortal = lazy(() =>
+const OwnerAdminPortal = lazyWithRetry(() =>
   import('./components/OwnerAdminPortal').then((m) => ({ default: m.OwnerAdminPortal }))
 );
-const PracticeSessionView = lazy(() =>
+const PracticeSessionView = lazyWithRetry(() =>
   import('./components/PracticeSessionView').then((m) => ({ default: m.PracticeSessionView }))
 );
-const PricingModal = lazy(() =>
+const PricingModal = lazyWithRetry(() =>
   import('./components/PricingModal').then((m) => ({ default: m.PricingModal }))
 );
-const PyqHubView = lazy(() =>
+const PyqHubView = lazyWithRetry(() =>
   import('./components/PyqHubView').then((m) => ({ default: m.PyqHubView }))
 );
-const SundayMegaTestView = lazy(() =>
+const SundayMegaTestView = lazyWithRetry(() =>
   import('./components/SundayMegaTestView').then((m) => ({ default: m.SundayMegaTestView }))
 );
-const ExemplarHubView = lazy(() =>
+const ExemplarHubView = lazyWithRetry(() =>
   import('./components/ExemplarHubView').then((m) => ({ default: m.ExemplarHubView }))
 );
-const LegalDocsView = lazy(() =>
+const LegalDocsView = lazyWithRetry(() =>
   import('./components/LegalDocsView').then((m) => ({ default: m.LegalDocsView }))
 );
 
@@ -696,7 +710,15 @@ export function App() {
           </Suspense>
         )}
 
-        <Suspense fallback={<RankPulseLoader visible label="Loading View..." />}>
+        <ErrorBoundary
+          onReset={() => {
+            setActiveSection(null);
+            setChapterwiseOpen(false);
+            setPracticeSetsOpen(false);
+            setActiveTab('home');
+          }}
+        >
+          <Suspense fallback={<RankPulseLoader visible label="Loading View..." />}>
           <div className={isOverlayOpen ? 'hidden' : 'space-y-3.5'}>
           {activeSection === 'pyqs' || chapterwiseOpen || activeTab === 'pyqs' ? (
             <ChapterwisePyqsView
@@ -912,6 +934,7 @@ export function App() {
           )}
           </div>
         </Suspense>
+        </ErrorBoundary>
       </LayoutShell>
 
       {/* Full-Screen Distraction-Free Practice Session Overlay (Matching Screenshot 1 Layout) */}

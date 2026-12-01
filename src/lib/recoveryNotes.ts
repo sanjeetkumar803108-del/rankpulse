@@ -1,5 +1,7 @@
-/// <reference types="vite/client" />
+import { CHAPTERS } from '../data/chapters';
+import { loadFullQuestionBank } from '../data/questions';
 import { ExamTrack, Question } from '../types';
+import { getApiEndpoint } from './apiBase';
 
 export interface RecoveryNotesSheet {
   title: string;
@@ -89,16 +91,97 @@ export function getCachedRecoveryNotes(
   }
 }
 
+function normalizeChapterText(value: string | undefined): string {
+  return String(value ?? '')
+    .toLowerCase()
+    .replace(/&/g, ' ')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function resolveCandidateChapterIds(
+  track: ExamTrack,
+  chapterId: string | undefined,
+  chapterName: string
+): string[] {
+  const candidates: string[] = [];
+  if (chapterId && !/^neet-set\d+-\d+$/i.test(chapterId)) {
+    candidates.push(chapterId);
+  }
+
+  const targetNorm = normalizeChapterText(chapterName);
+  const targetTokens = targetNorm.split(' ').filter((w) => w.length > 2);
+  const trackChapters = CHAPTERS.filter((c) => c.track === track);
+
+  const exact = trackChapters.find((c) => normalizeChapterText(c.name) === targetNorm);
+  if (exact && !candidates.includes(exact.id)) {
+    candidates.push(exact.id);
+  }
+
+  if (targetTokens.length > 0) {
+    let bestId: string | null = null;
+    let bestScore = 0;
+    for (const c of trackChapters) {
+      const cTokens = normalizeChapterText(c.name).split(' ').filter((w) => w.length > 2);
+      const overlap = targetTokens.filter((t) => cTokens.includes(t)).length;
+      const score = overlap / Math.max(targetTokens.length, cTokens.length, 1);
+      if (overlap >= 1 && score > bestScore) {
+        bestScore = score;
+        bestId = c.id;
+      }
+    }
+    if (bestId && !candidates.includes(bestId)) {
+      candidates.push(bestId);
+    }
+  }
+
+  return candidates;
+}
+
+async function loadChapterQuestionsForSheet(
+  track: ExamTrack,
+  chapterId: string | undefined,
+  chapterName: string
+): Promise<Question[]> {
+  for (const cid of resolveCandidateChapterIds(track, chapterId, chapterName)) {
+    try {
+      const res = await fetch(`/chapter_questions/${cid}.json`);
+      if (!res.ok) continue;
+      const raw = (await res.text()).trim();
+      if (!raw.startsWith('[')) continue;
+      const parsed = JSON.parse(raw) as Question[];
+      if (Array.isArray(parsed) && parsed.length > 0) {
+        return parsed;
+      }
+    } catch {
+      // Try next candidate chapter file
+    }
+  }
+
+  try {
+    const allQs = await loadFullQuestionBank();
+    const targetNorm = normalizeChapterText(chapterName);
+    const matched = allQs.filter((q) => {
+      if (q.track !== track) return false;
+      if (chapterId && q.chapterId === chapterId) return true;
+      const qNorm = normalizeChapterText(q.chapterName);
+      return Boolean(targetNorm && (qNorm === targetNorm || qNorm.includes(targetNorm) || targetNorm.includes(qNorm)));
+    });
+    if (matched.length > 0) return matched;
+  } catch {
+    // Ignore bank fallback errors
+  }
+
+  return [];
+}
+
 async function buildOfflineChapterSheet(
+  track: ExamTrack,
   chapterId: string | undefined,
   chapterName: string
 ): Promise<RecoveryNotesSheet | null> {
-  if (!chapterId) return null;
   try {
-    const res = await fetch(`/chapter_questions/${chapterId}.json`);
-    const isJson = res.headers.get('content-type')?.includes('application/json');
-    if (!res.ok || !isJson) return null;
-    const qs = (await res.json()) as Question[];
+    const qs = await loadChapterQuestionsForSheet(track, chapterId, chapterName);
     if (!Array.isArray(qs) || qs.length === 0) return null;
 
     const concepts: string[] = [];
@@ -177,10 +260,7 @@ export async function fetchRecoveryNotes(params: {
     }
   }
 
-  const apiBase = (import.meta.env.VITE_API_BASE_URL as string | undefined)
-    ?.trim()
-    .replace(/\/+$/, '');
-  const endpoint = apiBase ? `${apiBase}/api/recovery-notes` : '/api/recovery-notes';
+  const endpoint = getApiEndpoint('/api/recovery-notes');
 
   const controller = new AbortController();
   const timerId = window.setTimeout(() => controller.abort(), 16000);
@@ -211,7 +291,7 @@ export async function fetchRecoveryNotes(params: {
 
     return { notes: sanitized, cached: false };
   } catch (err: any) {
-    const offlineSheet = await buildOfflineChapterSheet(chapterId, chapterName);
+    const offlineSheet = await buildOfflineChapterSheet(track, chapterId, chapterName);
     if (offlineSheet) {
       return { notes: offlineSheet, cached: false, offlineFallback: true };
     }

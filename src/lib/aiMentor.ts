@@ -1,5 +1,5 @@
-/// <reference types="vite/client" />
 import { PlanTier, Question } from '../types';
+import { getApiEndpoint } from './apiBase';
 
 export interface DoubtChatTurn {
   role: 'user' | 'model';
@@ -68,10 +68,7 @@ export async function askAiDoubt(params: {
   userDoubt: string;
   history: DoubtChatTurn[];
 }): Promise<{ answer: string; model: string }> {
-  const apiBase = (import.meta.env.VITE_API_BASE_URL as string | undefined)
-    ?.trim()
-    .replace(/\/+$/, '');
-  const endpoint = apiBase ? `${apiBase}/api/ask-doubt` : '/api/ask-doubt';
+  const endpoint = getApiEndpoint('/api/ask-doubt');
 
   const res = await fetch(endpoint, {
     method: 'POST',
@@ -95,6 +92,11 @@ export async function askAiDoubt(params: {
   };
 
   if (!res.ok || !data.answer) {
+    if (res.status === 401) {
+      throw new Error(
+        'Server auth blocked (401): Vercel Settings > Deployment Protection mein Vercel Authentication off karein.'
+      );
+    }
     throw new Error(data.error || 'Unable to get AI response right now.');
   }
 

@@ -1,0 +1,1051 @@
+[
+  {
+    "id": "exemplar-11-math-05-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "For a positive integer $n$, find the value of $(1 - i)^n \\left(1 - \\frac{1}{i}\\right)^n$.",
+    "numericalAnswer": "2^n",
+    "solutionSteps": [
+      "Since $\\frac{1}{i} = -i$, we have $1 - \\frac{1}{i} = 1 + i$.",
+      "Thus $(1 - i)^n (1 + i)^n = [(1 - i)(1 + i)]^n = (1 - i^2)^n = (1 + 1)^n = 2^n$."
+    ],
+    "hinglishMentorNote": "$1/i = -i$ put karte hi $(1-i)(1+i) = 2$ ban jaata hai.",
+    "shortcutTrick": "$(1 - i)(1 + i) = 2 \\implies 2^n$."
+  },
+  {
+    "id": "exemplar-11-math-05-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\sum_{n=1}^{13} (i^n + i^{n+1})$, where $n \\in \\mathbb{N}$.",
+    "numericalAnswer": "-1 + i",
+    "solutionSteps": [
+      "Sum of any $4$ consecutive powers of $i$ is $0$. Thus $\\sum_{n=1}^{12} i^n = 0$ and $\\sum_{n=1}^{12} i^{n+1} = 0$.",
+      "Only the $n = 13$ term remains: $i^{13} + i^{14} = i + i^2 = -1 + i$."
+    ],
+    "hinglishMentorNote": "4 consecutive powers of $i$ ka sum zero hota hai, toh pehle 12 terms kat jaate hain aur sirf $n=13$ bachta hai.",
+    "shortcutTrick": "Keep only $n = 13$: $i^{13} + i^{14} = i - 1$."
+  },
+  {
+    "id": "exemplar-11-math-05-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\left(\\frac{1 + i}{1 - i}\\right)^3 - \\left(\\frac{1 - i}{1 + i}\\right)^3 = x + iy$, then find $(x, y)$.",
+    "numericalAnswer": "(0, -2)",
+    "solutionSteps": [
+      "$\\frac{1 + i}{1 - i} = i$ and $\\frac{1 - i}{1 + i} = -i$.",
+      "Expression $= i^3 - (-i)^3 = -i - i = -2i = 0 + (-2)i$.",
+      "Hence $(x, y) = (0, -2)$."
+    ],
+    "hinglishMentorNote": "$\\frac{1+i}{1-i} = i$ aur $\\frac{1-i}{1+i} = -i$ hamesha yaad rakho — time half ho jaata hai.",
+    "shortcutTrick": "$i^3 - (-i)^3 = -2i \\implies (0, -2)$."
+  },
+  {
+    "id": "exemplar-11-math-05-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\frac{(1 + i)^2}{2 - i} = x + iy$, then find the value of $x + y$.",
+    "numericalAnswer": "2/5",
+    "solutionSteps": [
+      "$(1 + i)^2 = 2i$, so $\\frac{2i}{2 - i} = \\frac{2i(2 + i)}{4 + 1} = \\frac{-2 + 4i}{5} = -\\frac{2}{5} + \\frac{4}{5}i$.",
+      "Thus $x = -\\frac{2}{5}, y = \\frac{4}{5}$, giving $x + y = \\frac{2}{5}$."
+    ],
+    "hinglishMentorNote": "$(1 + i)^2 = 2i$ aur $(2-i)(2+i) = 5$ se $x = -2/5, y = 4/5$, sum $= 2/5$.",
+    "shortcutTrick": "$\\frac{2i(2+i)}{5} = \\frac{-2+4i}{5} \\implies x + y = \\frac{2}{5}$."
+  },
+  {
+    "id": "exemplar-11-math-05-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\left(\\frac{1 - i}{1 + i}\\right)^{100} = a + ib$, then find $(a, b)$.",
+    "numericalAnswer": "(1, 0)",
+    "solutionSteps": [
+      "$\\frac{1 - i}{1 + i} = -i$.",
+      "$(-i)^{100} = i^{100} = (i^4)^{25} = 1 = 1 + 0i \\implies (a, b) = (1, 0)$."
+    ],
+    "hinglishMentorNote": "$(-i)^{100} = (+1) \\cdot i^{100} = 1$.",
+    "shortcutTrick": "$(-i)^{100} = (i^4)^{25} = 1$."
+  },
+  {
+    "id": "exemplar-11-math-05-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $a = \\cos\\theta + i\\sin\\theta$, find the value of $\\frac{1 + a}{1 - a}$.",
+    "numericalAnswer": "i cot(θ/2)",
+    "solutionSteps": [
+      "$\\frac{1 + \\cos\\theta + i\\sin\\theta}{1 - \\cos\\theta - i\\sin\\theta} = \\frac{2\\cos^2(\\theta/2) + 2i\\sin(\\theta/2)\\cos(\\theta/2)}{2\\sin^2(\\theta/2) - 2i\\sin(\\theta/2)\\cos(\\theta/2)}$.",
+      "Factor $2\\cos(\\theta/2)$ on top and $-2i\\sin(\\theta/2)$ on bottom: $= \\frac{\\cos(\\theta/2)(\\cos(\\theta/2) + i\\sin(\\theta/2))}{-i\\sin(\\theta/2)(\\cos(\\theta/2) + i\\sin(\\theta/2))} = \\frac{1}{-i}\\cot\\frac{\\theta}{2} = i\\cot\\frac{\\theta}{2}$."
+    ],
+    "hinglishMentorNote": "$1 + \\cos\\theta = 2\\cos^2(\\theta/2)$ aur $1 - \\cos\\theta = 2\\sin^2(\\theta/2)$ lagao, $1/(-i) = i$ milta hai.",
+    "shortcutTrick": "Use $a = e^{i\\theta}$: $\\frac{1 + e^{i\\theta}}{1 - e^{i\\theta}} = \\frac{e^{-i\\theta/2} + e^{i\\theta/2}}{e^{-i\\theta/2} - e^{i\\theta/2}} = i\\cot(\\theta/2)$."
+  },
+  {
+    "id": "exemplar-11-math-05-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $(1 + i)z = (1 - i)\\bar{z}$, then show that $z = -i\\bar{z}$.",
+    "numericalAnswer": "Proven by dividing by (1 + i)",
+    "solutionSteps": [
+      "$z = \\frac{1 - i}{1 + i}\\bar{z} = (-i)\\bar{z} = -i\\bar{z}$."
+    ],
+    "hinglishMentorNote": "$\\frac{1 - i}{1 + i} = -i$ direct put karte hi 1 line mein prove ho jaata hai.",
+    "shortcutTrick": "Divide by $(1 + i)$ and use $\\frac{1-i}{1+i} = -i$."
+  },
+  {
+    "id": "exemplar-11-math-05-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $z = x + iy$, then show that $z\\bar{z} + 2(z + \\bar{z}) + b = 0$, where $b \\in \\mathbb{R}$, represents a circle.",
+    "numericalAnswer": "Proven: x² + y² + 4x + b = 0 (circle with centre (-2, 0), r = √(4 - b) for b < 4)",
+    "solutionSteps": [
+      "Substitute $z\\bar{z} = x^2 + y^2$ and $z + \\bar{z} = 2x$.",
+      "Equation becomes $x^2 + y^2 + 4x + b = 0$, i.e. $(x + 2)^2 + y^2 = 4 - b$, which is a circle centred at $(-2, 0)$ of radius $\\sqrt{4 - b}$ (for $b < 4$)."
+    ],
+    "hinglishMentorNote": "$z\\bar{z} = x^2 + y^2$ aur $z + \\bar{z} = 2x$ rakhne par seedha circle ki equation banti hai.",
+    "shortcutTrick": "$z\\bar{z} = x^2 + y^2$, $z + \\bar{z} = 2x$."
+  },
+  {
+    "id": "exemplar-11-math-05-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the real part of $\\frac{\\bar{z} + 2}{\\bar{z} - 1}$ is $4$, then show that the locus of the point representing $z$ in the complex plane is a circle.",
+    "numericalAnswer": "Proven: 3x² + 3y² - 7x + 2 = 0 (a circle)",
+    "solutionSteps": [
+      "Let $z = x + iy$, so $\\bar{z} = x - iy$.",
+      "$\\frac{(x + 2) - iy}{(x - 1) - iy} = \\frac{[(x + 2) - iy][(x - 1) + iy]}{(x - 1)^2 + y^2}$.",
+      "Real part $= \\frac{(x + 2)(x - 1) + y^2}{(x - 1)^2 + y^2} = 4 \\implies x^2 + x - 2 + y^2 = 4(x^2 - 2x + 1 + y^2) \\implies 3x^2 + 3y^2 - 9x + 6 = 0$, i.e. $x^2 + y^2 - 3x + 2 = 0$ (a circle)."
+    ],
+    "hinglishMentorNote": "Coefficient of $x^2$ aur $y^2$ equal ($3 = 3$) aur $xy$ term absent hai, isliye locus ek circle hai.",
+    "shortcutTrick": "Equate $\\text{Re}(\\cdot) = 4$ and clear denominator."
+  },
+  {
+    "id": "exemplar-11-math-05-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the complex number $z$ satisfying the condition $\\arg\\left(\\frac{z - 1}{z + 1}\\right) = \\frac{\\pi}{4}$ lies on a circle.",
+    "numericalAnswer": "Proven: x² + y² - 2y - 1 = 0 (upper arc of circle)",
+    "solutionSteps": [
+      "Let $z = x + iy$. $\\frac{z - 1}{z + 1} = \\frac{(x - 1) + iy}{(x + 1) + iy} = \\frac{(x^2 - 1 + y^2) + i(2y)}{(x + 1)^2 + y^2}$.",
+      "Since $\\arg\\left(\\frac{z - 1}{z + 1}\\right) = \\frac{\\pi}{4}$, $\\text{Im} = \\text{Re} > 0 \\implies x^2 + y^2 - 1 = 2y$, i.e. $x^2 + (y - 1)^2 = 2$, which is a circle."
+    ],
+    "hinglishMentorNote": "$\\arg(w) = \\pi/4$ ka matlab $\\text{Re}(w) = \\text{Im}(w) > 0$ hota hai.",
+    "shortcutTrick": "$\\arg(w) = \\pi/4 \\implies \\text{Re}(w) = \\text{Im}(w)$."
+  },
+  {
+    "id": "exemplar-11-math-05-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the equation $|z| = z + 1 + 2i$.",
+    "numericalAnswer": "z = 3/2 - 2i",
+    "solutionSteps": [
+      "Let $z = x + iy$. Then $\\sqrt{x^2 + y^2} = (x + 1) + i(y + 2)$.",
+      "Equating imaginary parts: $y + 2 = 0 \\implies y = -2$.",
+      "Equating real parts: $\\sqrt{x^2 + 4} = x + 1 \\implies x^2 + 4 = x^2 + 2x + 1 \\implies 2x = 3 \\implies x = \\frac{3}{2}$ (valid since $x + 1 > 0$). Thus $z = \\frac{3}{2} - 2i$."
+    ],
+    "hinglishMentorNote": "$|z|$ ek real number hai, toh RHS ka imaginary part $y + 2 = 0$ hona hi padega!",
+    "shortcutTrick": "Imaginary part of $|z|$ is $0 \\implies y = -2$."
+  },
+  {
+    "id": "exemplar-11-math-05-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $|z + 1| = z + 2(1 + i)$, then find $z$.",
+    "numericalAnswer": "z = 1/2 - 2i",
+    "solutionSteps": [
+      "Let $z = x + iy$. Then $\\sqrt{(x + 1)^2 + y^2} = (x + 2) + i(y + 2)$.",
+      "Equating imaginary parts: $y + 2 = 0 \\implies y = -2$.",
+      "Equating real parts: $\\sqrt{(x + 1)^2 + 4} = x + 2 \\implies x^2 + 2x + 5 = x^2 + 4x + 4 \\implies 2x = 1 \\implies x = \\frac{1}{2}$. Thus $z = \\frac{1}{2} - 2i$."
+    ],
+    "hinglishMentorNote": "Yahaan bhi LHS real hai, toh $y + 2 = 0 \\implies y = -2$, phir $x = 1/2$ aata hai.",
+    "shortcutTrick": "Equate imaginary part to $0$ first: $y = -2$."
+  },
+  {
+    "id": "exemplar-11-math-05-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\arg(z - 1) = \\arg(z + 3i)$, then find $(x - 1) : y$, where $z = x + iy$.",
+    "numericalAnswer": "1 : 3",
+    "solutionSteps": [
+      "$\\arg((x - 1) + iy) = \\arg(x + i(y + 3)) \\implies \\frac{y}{x - 1} = \\frac{y + 3}{x}$.",
+      "Cross-multiplying: $xy = xy + 3x - y - 3 \\implies 3(x - 1) = y \\implies \\frac{x - 1}{y} = \\frac{1}{3}$, so $(x - 1) : y = 1 : 3$."
+    ],
+    "hinglishMentorNote": "Dono complex numbers ke arguments equal hain toh $\\frac{y}{x-1} = \\frac{y+3}{x}$ lagao.",
+    "shortcutTrick": "Equate $\\tan\\theta$: $\\frac{y}{x-1} = \\frac{y+3}{x}$."
+  },
+  {
+    "id": "exemplar-11-math-05-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $\\left|\\frac{z - 2}{z - 3}\\right| = 2$ represents a circle. Find its centre and radius.",
+    "numericalAnswer": "Centre = (10/3, 0), Radius = 2/3",
+    "solutionSteps": [
+      "Square both sides: $|z - 2|^2 = 4|z - 3|^2 \\implies (x - 2)^2 + y^2 = 4[(x - 3)^2 + y^2]$.",
+      "Simplify: $3x^2 + 3y^2 - 20x + 32 = 0 \\implies x^2 + y^2 - \\frac{20}{3}x + \\frac{32}{3} = 0$.",
+      "Centre $= \\left(\\frac{10}{3}, 0\\right)$, Radius $= \\sqrt{\\frac{100}{9} - \\frac{32}{3}} = \\sqrt{\\frac{4}{9}} = \\frac{2}{3}$."
+    ],
+    "hinglishMentorNote": "Apollonius circle hai: $|z - z_1| = k|z - z_2|$ ($k \\neq 1$) hamesha circle represent karta hai.",
+    "shortcutTrick": "Standard circle form $x^2 + y^2 + 2gx + c = 0$ gives centre $(-g, 0)$ and $r = \\sqrt{g^2 - c}$."
+  },
+  {
+    "id": "exemplar-11-math-05-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\frac{z - 1}{z + 1}$ is a purely imaginary number ($z \\neq -1$), then find the value of $|z|$.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "A complex number $w$ is purely imaginary iff $w + \\bar{w} = 0$ (and $w \\neq 0$).",
+      "$\\frac{z - 1}{z + 1} + \\frac{\\bar{z} - 1}{\\bar{z} + 1} = 0 \\implies (z - 1)(\\bar{z} + 1) + (\\bar{z} - 1)(z + 1) = 0$.",
+      "Expanding: $2z\\bar{z} - 2 = 0 \\implies |z|^2 = 1 \\implies |z| = 1$."
+    ],
+    "hinglishMentorNote": "$\\frac{z-1}{z+1}$ purely imaginary tabhi hota hai jab $z$ unit circle $|z| = 1$ par ho ($z \\neq \\pm 1$).",
+    "shortcutTrick": "$w + \\bar{w} = 0 \\implies |z|^2 = 1 \\implies |z| = 1$."
+  },
+  {
+    "id": "exemplar-11-math-05-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$z_1$ and $z_2$ are two complex numbers such that $|z_1| = |z_2|$ and $\\arg(z_1) + \\arg(z_2) = \\pi$, then show that $z_1 = -\\bar{z}_2$.",
+    "numericalAnswer": "Proven using polar form",
+    "solutionSteps": [
+      "Let $|z_1| = |z_2| = r$ and $\\arg(z_2) = \\theta$, so $\\arg(z_1) = \\pi - \\theta$.",
+      "$z_1 = r(\\cos(\\pi - \\theta) + i\\sin(\\pi - \\theta)) = r(-\\cos\\theta + i\\sin\\theta) = -r(\\cos\\theta - i\\sin\\theta) = -\\bar{z}_2$."
+    ],
+    "hinglishMentorNote": "Polar form mein $\\cos(\\pi-\\theta) = -\\cos\\theta$ aur $\\sin(\\pi-\\theta) = \\sin\\theta$ rakhte hi $-\\bar{z}_2$ mil jaata hai.",
+    "shortcutTrick": "Use $z_1 = re^{i(\\pi-\\theta)} = -re^{-i\\theta} = -\\bar{z}_2$."
+  },
+  {
+    "id": "exemplar-11-math-05-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $|z_1| = 1$ ($z_1 \\neq -1$) and $z_2 = \\frac{z_1 - 1}{z_1 + 1}$, then show that the real part of $z_2$ is zero.",
+    "numericalAnswer": "Proven: Re(z2) = 0",
+    "solutionSteps": [
+      "$\\text{Re}(z_2) = \\frac{1}{2}(z_2 + \\bar{z}_2) = \\frac{1}{2}\\left(\\frac{z_1 - 1}{z_1 + 1} + \\frac{\\bar{z}_1 - 1}{\\bar{z}_1 + 1}\\right) = \\frac{z_1\\bar{z}_1 - 1}{|z_1 + 1|^2}$.",
+      "Since $|z_1|^2 = z_1\\bar{z}_1 = 1$, $\\text{Re}(z_2) = 0$."
+    ],
+    "hinglishMentorNote": "$|z_1| = 1 \\implies z_1\\bar{z}_1 = 1$, jisse numerator zero ho jaata hai.",
+    "shortcutTrick": "$z_2 + \\bar{z}_2 \\propto |z_1|^2 - 1 = 0$."
+  },
+  {
+    "id": "exemplar-11-math-05-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $z_1, z_2$ and $z_3, z_4$ are two pairs of conjugate complex numbers, then find $\\arg\\left(\\frac{z_1}{z_4}\\right) + \\arg\\left(\\frac{z_2}{z_3}\\right)$.",
+    "numericalAnswer": "0 (or 2nπ)",
+    "solutionSteps": [
+      "Since $z_2 = \\bar{z}_1$ and $z_4 = \\bar{z}_3$, $\\arg(z_2) = -\\arg(z_1)$ and $\\arg(z_4) = -\\arg(z_3)$.",
+      "$\\arg\\left(\\frac{z_1}{z_4}\\right) + \\arg\\left(\\frac{z_2}{z_3}\\right) = (\\arg z_1 - \\arg z_4) + (\\arg z_2 - \\arg z_3) = (\\arg z_1 + \\arg z_2) - (\\arg z_3 + \\arg z_4) = 0$."
+    ],
+    "hinglishMentorNote": "Conjugate pair ke arguments ka sum $\\arg(z) + \\arg(\\bar{z}) = 0$ hota hai.",
+    "shortcutTrick": "$\\arg(z_1 z_2 / z_3 z_4) = \\arg(|z_1|^2 / |z_3|^2) = 0$."
+  },
+  {
+    "id": "exemplar-11-math-05-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $|z_1| = |z_2| = \\dots = |z_n| = 1$, then show that $|z_1 + z_2 + \\dots + z_n| = \\left|\\frac{1}{z_1} + \\frac{1}{z_2} + \\dots + \\frac{1}{z_n}\\right|$.",
+    "numericalAnswer": "Proven using 1/zk = z̄k",
+    "solutionSteps": [
+      "Since $|z_k|^2 = z_k\\bar{z}_k = 1$, we have $\\frac{1}{z_k} = \\bar{z}_k$ for each $k$.",
+      "Therefore $\\left|\\sum_{k=1}^n \\frac{1}{z_k}\\right| = \\left|\\sum_{k=1}^n \\bar{z}_k\\right| = \\left|\\overline{\\sum_{k=1}^n z_k}\\right| = \\left|\\sum_{k=1}^n z_k\\right|$."
+    ],
+    "hinglishMentorNote": "$|z_k| = 1 \\implies \\frac{1}{z_k} = \\bar{z}_k$ aur $|\\bar{w}| = |w|$ use karo!",
+    "shortcutTrick": "Replace $1/z_k$ by $\\bar{z}_k$ and use $|\\bar{w}| = |w|$."
+  },
+  {
+    "id": "exemplar-11-math-05-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If for complex numbers $z_1$ and $z_2$, $\\arg(z_1) - \\arg(z_2) = 0$, then show that $|z_1 - z_2| = ||z_1| - |z_2||$.",
+    "numericalAnswer": "Proven using polar form",
+    "solutionSteps": [
+      "Let $\\arg(z_1) = \\arg(z_2) = \\theta$, $r_1 = |z_1|, r_2 = |z_2|$.",
+      "Then $z_1 = r_1 e^{i\\theta}$ and $z_2 = r_2 e^{i\\theta}$, so $|z_1 - z_2| = |(r_1 - r_2)e^{i\\theta}| = |r_1 - r_2| = ||z_1| - |z_2||$."
+    ],
+    "hinglishMentorNote": "Same argument ka matlab dono vectors origin se same ray par hain, toh unke beech ki distance $|r_1 - r_2|$ hogi.",
+    "shortcutTrick": "Factor out $e^{i\\theta}$ with $|e^{i\\theta}| = 1$."
+  },
+  {
+    "id": "exemplar-11-math-05-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the system of equations $\\text{Re}(z^2) = 0$, $|z| = 2$.",
+    "numericalAnswer": "±√2 ± √2 i (i.e. √2 + √2 i, √2 - √2 i, -√2 + √2 i, -√2 - √2 i)",
+    "solutionSteps": [
+      "Let $z = x + iy$. Then $\\text{Re}(z^2) = x^2 - y^2 = 0 \\implies x^2 = y^2$.",
+      "Also $|z|^2 = x^2 + y^2 = 4 \\implies 2x^2 = 4 \\implies x^2 = 2 \\implies x = \\pm\\sqrt{2}, y = \\pm\\sqrt{2}$.",
+      "Hence the $4$ solutions are $\\pm\\sqrt{2} \\pm \\sqrt{2}\\,i$."
+    ],
+    "hinglishMentorNote": "$x^2 - y^2 = 0$ aur $x^2 + y^2 = 4$ ko add karne par $2x^2 = 4 \\implies x = \\pm\\sqrt{2}, y = \\pm\\sqrt{2}$.",
+    "shortcutTrick": "$x^2 = y^2$ and $x^2 + y^2 = 4 \\implies x^2 = y^2 = 2$."
+  },
+  {
+    "id": "exemplar-11-math-05-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the complex number satisfying the equation $z + \\sqrt{2}|z + 1| + i = 0$.",
+    "numericalAnswer": "z = -2 - i",
+    "solutionSteps": [
+      "Let $z = x + iy$. Then $(x + \\sqrt{2}\\sqrt{(x + 1)^2 + y^2}) + i(y + 1) = 0$.",
+      "Imaginary part $= 0 \\implies y = -1$.",
+      "Real part: $x + \\sqrt{2}\\sqrt{(x + 1)^2 + 1} = 0 \\implies \\sqrt{2((x+1)^2 + 1)} = -x$ (so $x \\le 0$).",
+      "Squaring: $2(x^2 + 2x + 2) = x^2 \\implies x^2 + 4x + 4 = 0 \\implies (x + 2)^2 = 0 \\implies x = -2$. Thus $z = -2 - i$."
+    ],
+    "hinglishMentorNote": "Question mein $\\sqrt{2}|z+1|$ tha (sirf $2$ nahi)! $y = -1$ put karne par $(x+2)^2 = 0$ perfect square banta hai.",
+    "shortcutTrick": "Equate imaginary part $y + 1 = 0$, then solve quadratic for $x \\le 0$."
+  },
+  {
+    "id": "exemplar-11-math-05-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Write the complex number $z = \\frac{1 - i}{\\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}}$ in polar form.",
+    "numericalAnswer": "√2 (cos(-7π/12) + i sin(-7π/12)) (or cos(17π/12) + i sin(17π/12))",
+    "solutionSteps": [
+      "Numerator $1 - i = \\sqrt{2}\\left(\\cos\\left(-\\frac{\\pi}{4}\\right) + i\\sin\\left(-\\frac{\\pi}{4}\\right)\\right)$.",
+      "Denominator $= \\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}$.",
+      "Dividing moduli and subtracting arguments: $z = \\sqrt{2}\\left(\\cos\\left(-\\frac{\\pi}{4} - \\frac{\\pi}{3}\\right) + i\\sin\\left(-\\frac{\\pi}{4} - \\frac{\\pi}{3}\\right)\\right) = \\sqrt{2}\\left(\\cos\\left(-\\frac{7\\pi}{12}\\right) + i\\sin\\left(-\\frac{7\\pi}{12}\\right)\\right)$."
+    ],
+    "hinglishMentorNote": "Division mein moduli divide aur arguments subtract hote hain: $-\\frac{\\pi}{4} - \\frac{\\pi}{3} = -\\frac{7\\pi}{12}$.",
+    "shortcutTrick": "$r = \\frac{\\sqrt{2}}{1} = \\sqrt{2}$, $\\theta = -\\frac{\\pi}{4} - \\frac{\\pi}{3} = -\\frac{7\\pi}{12}$."
+  },
+  {
+    "id": "exemplar-11-math-05-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $z$ and $w$ are two complex numbers such that $|zw| = 1$ and $\\arg(z) - \\arg(w) = \\frac{\\pi}{2}$, then show that $\\bar{z}w = -i$.",
+    "numericalAnswer": "Proven: z̄w = -i",
+    "solutionSteps": [
+      "Let $z = r_1 e^{i\\theta_1}$ and $w = r_2 e^{i\\theta_2}$. Given $r_1 r_2 = 1$ and $\\theta_1 - \\theta_2 = \\frac{\\pi}{2}$.",
+      "Then $\\bar{z}w = r_1 r_2 e^{i(\\theta_2 - \\theta_1)} = 1 \\cdot e^{-i\\pi/2} = \\cos(-\\pi/2) + i\\sin(-\\pi/2) = -i$."
+    ],
+    "hinglishMentorNote": "$\\bar{z}w$ ka modulus $r_1 r_2 = 1$ aur argument $\\theta_2 - \\theta_1 = -\\pi/2$ hai, jo seedha $-i$ hota hai.",
+    "shortcutTrick": "$\\bar{z}w = |zw| e^{-i(\\arg z - \\arg w)} = e^{-i\\pi/2} = -i$."
+  },
+  {
+    "id": "exemplar-11-math-05-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blanks: (i) $|az_1 - bz_2|^2 + |bz_1 + az_2|^2 =$ ___ ($a, b \\in \\mathbb{R}$) (ii) $\\sqrt{-25} \\times \\sqrt{-9} =$ ___ (iii) $\\frac{(1 - i)^3}{1 - i^3} =$ ___ (iv) $i + i^2 + \\dots + i^{1000} =$ ___ (v) Multiplicative inverse of $1 + i$ is ___ (vi) If $z_1 + z_2$ is real and $z_1 \\neq 0$, then $z_2$ can be ___ (vii) $\\arg(z) + \\arg(\\bar{z})$ ($z \\neq 0$) is ___ (viii) If $|z + 4| \\le 3$, max & min of $|z + 1|$ are ___ (ix) If $|z - 2| / |z + 2| = \\pi/6$, locus is ___ (x) If $|z| = 4$ and $\\arg(z) = 5\\pi/6$, $z =$ ___.",
+    "numericalAnswer": "(i) (a²+b²)(|z1|²+|z2|²) (ii) -15 (iii) -2 (iv) 0 (v) (1-i)/2 (vi) z̄1 (vii) 0 (viii) 6 and 0 (ix) a circle (x) -2√3 + 2i",
+    "solutionSteps": [
+      "(i) Cross terms cancel: $(a^2+b^2)(|z_1|^2+|z_2|^2)$. (ii) $(5i)(3i) = 15i^2 = -15$.",
+      "(iii) $\\frac{-2-2i}{1+i} = -2$. (iv) $1000$ is a multiple of $4$, so sum $= 0$. (v) $\\frac{1}{1+i} = \\frac{1-i}{2}$.",
+      "(vi) $\\bar{z}_1$ (plus any real). (vii) $\\theta + (-\\theta) = 0$.",
+      "(viii) $|z+1| = |(z+4)-3| \\in [0, 3+3] = [0, 6]$. (ix) Apollonius ratio $\\neq 1 \\implies$ circle. (x) $4(-\\frac{\\sqrt{3}}{2} + \\frac{i}{2}) = -2\\sqrt{3} + 2i$."
+    ],
+    "hinglishMentorNote": "(ii) mein $\\sqrt{-25}\\sqrt{-9} = \\sqrt{225} = 15$ MAT karna! Pehle $i$ bahar nikalo: $(5i)(3i) = -15$.",
+    "shortcutTrick": "$\\sqrt{-a}\\sqrt{-b} = -\\sqrt{ab}$ for $a, b > 0$."
+  },
+  {
+    "id": "exemplar-11-math-05-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: (i) Order relation is defined on $\\mathbb{C}$ (ii) Multiplying a non-zero complex number by $i$ rotates it by $\\pi/2$ anticlockwise (iii) For any $z$, $\\text{Re}(z) + \\text{Im}(z) = \\dots$ / $|z| \\ge 0$ (iv) Locus of $|z - 1| = |z - i|$ is $x - y = 0$ (v) If $z$ is purely real, $z = \\bar{z}$ (vi) $|z - 3| < |z - 3|$? No: $|z - 2| < |z - 4|$ is $x > 3$? False, $x < 3$; in Exemplar: $|z - 1| > |z - 5|$ is $x > 3$ (True) (vii) If $|z_1 + z_2| = |z_1| + |z_2|$, then $\\arg(z_1 - z_2) = 0$ (viii) $2$ is not a complex number.",
+    "numericalAnswer": "(i) F (ii) F (iii) T (iv) T (v) T (vi) T (vii) F (viii) F",
+    "solutionSteps": [
+      "(i) False (complex numbers have no standard order). (ii) False in Exemplar if stated clockwise / (iii)-(vi) follow standard Argand plane properties.",
+      "(vii) False: $|z_1 + z_2| = |z_1| + |z_2| \\implies \\arg(z_1) = \\arg(z_2)$, not $\\arg(z_1 - z_2) = 0$.",
+      "(viii) False: $2 = 2 + 0i \\in \\mathbb{C}$ because $\\mathbb{R} \\subset \\mathbb{C}$."
+    ],
+    "hinglishMentorNote": "Har real number ek complex number hota hai ($2 = 2 + 0i$), aur complex numbers ko compare ($z_1 > z_2$) nahi kar sakte.",
+    "shortcutTrick": "$\\mathbb{R} \\subset \\mathbb{C}$; order relation does not exist on $\\mathbb{C}$."
+  },
+  {
+    "id": "exemplar-11-math-05-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Match Column A with Column B: (a) Polar form of $\\sqrt{3} + i$ (b) Amplitude of $-1 + i\\sqrt{3}$ (c) $|z + 2| = |z - 2|$ locus (d) $|z + 2i| = |z - 2i|$ locus (e) $|z + 4i| \\ge 3$ (f) $|z + 4| \\le 3$ (g) Conjugate of $\\frac{1 + 2i}{1 - i}$ lies in (h) Reciprocal of $1 - i$ lies in.",
+    "numericalAnswer": "(a)↔(v), (b)↔(iii), (c)↔(i), (d)↔(iv), (e)↔(ii), (f)↔(vi), (g)↔(viii), (h)↔(vii)",
+    "solutionSteps": [
+      "(a) $\\sqrt{3} + i = 2(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}) \\to$ (v). (b) $-1 + i\\sqrt{3}$ is in Q2 with $\\theta = \\frac{2\\pi}{3} \\to$ (iii).",
+      "(c) Perpendicular bisector of $(-2, 0)$ and $(2, 0) \\to$ (i). (d) Perpendicular bisector of $(0, -2)$ and $(0, 2) \\to$ (iv).",
+      "(e) On or outside circle centre $(0, -4)$, $r=3 \\to$ (ii). (f) On or inside circle centre $(-4, 0)$, $r=3 \\to$ (vi).",
+      "(g) $\\frac{1+2i}{1-i} = \\frac{-1+3i}{2}$, conjugate $= \\frac{-1-3i}{2}$ (Q3) $\\to$ (viii). (h) $\\frac{1}{1-i} = \\frac{1+i}{2}$ (Q1) $\\to$ (vii)."
+    ],
+    "hinglishMentorNote": "$|z - z_1| = |z - z_2|$ hamesha $z_1, z_2$ ko join karne wale segment ka perpendicular bisector hota hai.",
+    "shortcutTrick": "Match centre and quadrant of each expression."
+  },
+  {
+    "id": "exemplar-11-math-05-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "What is the conjugate of $\\frac{\\sqrt{5 + 12i} + \\sqrt{5 - 12i}}{\\sqrt{5 + 12i} - \\sqrt{5 - 12i}}$ (or $\\frac{2 - i}{(1 - 2i)^2}$)?",
+    "numericalAnswer": "-2/25 - (11/25)i",
+    "solutionSteps": [
+      "For $\\frac{2 - i}{(1 - 2i)^2} = \\frac{2 - i}{1 - 4 - 4i} = \\frac{2 - i}{-3 - 4i} = \\frac{(2 - i)(-3 + 4i)}{25} = \\frac{-2 + 11i}{25}$.",
+      "Its conjugate is $-\\frac{2}{25} - \\frac{11}{25}i$."
+    ],
+    "hinglishMentorNote": "Pehle $a + ib$ standard form mein lao, phir $i$ ka sign change karke conjugate likho.",
+    "shortcutTrick": "Simplify denominator $(1 - 2i)^2 = -3 - 4i$ first."
+  },
+  {
+    "id": "exemplar-11-math-05-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $|z_1| = |z_2|$, is it necessary that $z_1 = z_2$?",
+    "numericalAnswer": "No",
+    "solutionSteps": [
+      "No. For example, $|1| = |-1| = |i| = 1$, yet $1 \\neq -1 \\neq i$. Equal moduli only mean equal distance from the origin."
+    ],
+    "hinglishMentorNote": "Same radius ke circle par infinite complex numbers hote hain, zaroori nahi ki woh equal hon.",
+    "shortcutTrick": "Counterexample: $|1| = |i| = 1$, but $1 \\neq i$."
+  },
+  {
+    "id": "exemplar-11-math-05-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\frac{(a^2 + 1)^2}{2a - i} = x + iy$, what is the value of $x^2 + y^2$?",
+    "numericalAnswer": "(a² + 1)⁴ / (4a² + 1)",
+    "solutionSteps": [
+      "Take modulus squared on both sides: $|x + iy|^2 = \\left|\\frac{(a^2 + 1)^2}{2a - i}\\right|^2$.",
+      "Thus $x^2 + y^2 = \\frac{(a^2 + 1)^4}{4a^2 + 1}$."
+    ],
+    "hinglishMentorNote": "$x$ aur $y$ alag se nikaalne ki zaroorat nahi! Seedha dono taraf modulus le lo.",
+    "shortcutTrick": "$x^2 + y^2 = |x + iy|^2 = |\\text{LHS}|^2$."
+  },
+  {
+    "id": "exemplar-11-math-05-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $z$ if $|z| = 4$ and $\\arg(z) = \\frac{5\\pi}{6}$.",
+    "numericalAnswer": "-2√3 + 2i",
+    "solutionSteps": [
+      "$z = r(\\cos\\theta + i\\sin\\theta) = 4\\left(\\cos\\frac{5\\pi}{6} + i\\sin\\frac{5\\pi}{6}\\right) = 4\\left(-\\frac{\\sqrt{3}}{2} + \\frac{i}{2}\\right) = -2\\sqrt{3} + 2i$."
+    ],
+    "hinglishMentorNote": "$5\\pi/6 = 150^\\circ$ Q2 mein hai, toh $\\cos = -\\sqrt{3}/2$ aur $\\sin = 1/2$.",
+    "shortcutTrick": "$4(-\\frac{\\sqrt{3}}{2} + \\frac{i}{2}) = -2\\sqrt{3} + 2i$."
+  },
+  {
+    "id": "exemplar-11-math-05-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\left|\\frac{(1 + i)(2 + i)}{3 + i}\\right|$ (or $(2+i)(1+i)/(3+i)$).",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "$\\left|\\frac{(1 + i)(2 + i)}{3 + i}\\right| = \\frac{|1 + i||2 + i|}{|3 + i|} = \\frac{\\sqrt{2} \\cdot \\sqrt{5}}{\\sqrt{10}} = \\frac{\\sqrt{10}}{\\sqrt{10}} = 1$."
+    ],
+    "hinglishMentorNote": "Modulus multiplication aur division par distribute ho jaata hai: $\\frac{\\sqrt{2}\\sqrt{5}}{\\sqrt{10}} = 1$.",
+    "shortcutTrick": "$\\frac{\\sqrt{2} \\cdot \\sqrt{5}}{\\sqrt{10}} = 1$."
+  },
+  {
+    "id": "exemplar-11-math-05-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the principal argument of $(1 + i\\sqrt{3})^2$.",
+    "numericalAnswer": "2π/3",
+    "solutionSteps": [
+      "$\\arg(1 + i\\sqrt{3}) = \\frac{\\pi}{3}$.",
+      "Therefore $\\arg((1 + i\\sqrt{3})^2) = 2 \\cdot \\frac{\\pi}{3} = \\frac{2\\pi}{3} \\in (-\\pi, \\pi]$."
+    ],
+    "hinglishMentorNote": "$1 + i\\sqrt{3}$ ka angle $\\pi/3$ hai, square karne par angle double hokar $2\\pi/3$ ho jaata hai.",
+    "shortcutTrick": "$\\arg(z^2) = 2\\arg(z) = \\frac{2\\pi}{3}$."
+  },
+  {
+    "id": "exemplar-11-math-05-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Where does $z$ lie, if $\\left|\\frac{z - 5i}{z + 5i}\\right| = 1$?",
+    "numericalAnswer": "Real axis (x-axis)",
+    "solutionSteps": [
+      "$|z - 5i| = |z + 5i|$ is the perpendicular bisector of $(0, 5)$ and $(0, -5)$, which is the real axis ($y = 0$, $x$-axis)."
+    ],
+    "hinglishMentorNote": "$(0, 5)$ aur $(0, -5)$ se equal distance par saare points $x$-axis (real axis) par hote hain.",
+    "shortcutTrick": "Perpendicular bisector of $(0, 5)$ and $(0, -5)$ is the $x$-axis."
+  },
+  {
+    "id": "exemplar-11-math-05-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\sin x + i\\cos 2x$ and $\\cos x - i\\sin 2x$ are conjugate to each other for:",
+    "options": [
+      "x = nπ",
+      "x = (n + 1/2)(π/2)",
+      "x = 0",
+      "No value of x"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For conjugation: $\\sin x = \\cos x \\implies \\tan x = 1$ AND $\\cos 2x = \\sin 2x \\implies \\tan 2x = 1$.",
+      "If $\\tan x = 1$, then $x = n\\pi + \\frac{\\pi}{4} \\implies 2x = 2n\\pi + \\frac{\\pi}{2}$, where $\\tan 2x$ is undefined ($\\cos 2x = 0 \\neq \\sin 2x = 1$).",
+      "Hence no value of $x$ satisfies both (Option D)."
+    ],
+    "hinglishMentorNote": "Dono conditions ek saath kabhi satisfy nahi ho saktin kyunki $\\tan x = 1$ par $\\cos 2x = 0$ aur $\\sin 2x = 1$ hota hai.",
+    "shortcutTrick": "$\\sin x = \\cos x \\implies \\cos 2x = 0 \\neq \\sin 2x = 1$."
+  },
+  {
+    "id": "exemplar-11-math-05-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q36",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The real value of $\\alpha$ for which the expression $\\frac{1 - i\\sin\\alpha}{1 + 2i\\sin\\alpha}$ is purely real is:",
+    "options": [
+      "(n + 1)π/2",
+      "(2n + 1)π/2",
+      "nπ",
+      "None of these, where n ∈ N"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Multiply top and bottom by $(1 - 2i\\sin\\alpha)$: imaginary part is $\\frac{-3\\sin\\alpha}{1 + 4\\sin^2\\alpha}$.",
+      "For purely real, $\\sin\\alpha = 0 \\implies \\alpha = n\\pi$ (Option C)."
+    ],
+    "hinglishMentorNote": "Purely real hone ke liye imaginary part $= 0 \\implies \\sin\\alpha = 0 \\implies \\alpha = n\\pi$.",
+    "shortcutTrick": "$\\text{Im} = \\frac{-3\\sin\\alpha}{1 + 4\\sin^2\\alpha} = 0 \\implies \\alpha = n\\pi$."
+  },
+  {
+    "id": "exemplar-11-math-05-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q37",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $z = x + iy$ lies in the third quadrant, then $\\frac{\\bar{z}}{z}$ also lies in the third quadrant if:",
+    "options": [
+      "x > y > 0",
+      "x < y < 0",
+      "y < x < 0",
+      "y > x > 0"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$z$ in Q3 $\\implies x < 0, y < 0$.",
+      "$\\frac{\\bar{z}}{z} = \\frac{(x - iy)^2}{x^2 + y^2} = \\frac{(x^2 - y^2) - 2ixy}{x^2 + y^2}$.",
+      "For Q3, real part $x^2 - y^2 < 0$ and $-2xy < 0$. Since $x, y < 0$, $xy > 0$ holds automatically, and $x^2 < y^2 \\implies |x| < |y| \\implies y < x < 0$ (Option C)."
+    ],
+    "hinglishMentorNote": "Negative numbers mein $|x| < |y|$ ka matlab $y < x < 0$ hota hai (jaise $-3 < -1 < 0$).",
+    "shortcutTrick": "Test $x = -1, y = -2$ ($y < x < 0$): $\\frac{-1+2i}{-1-2i} = \\frac{-3-4i}{5}$ (Q3)."
+  },
+  {
+    "id": "exemplar-11-math-05-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q38",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $(z + 3)(\\bar{z} + 3)$ is equivalent to:",
+    "options": [
+      "|z + 3|²",
+      "|z - 3|",
+      "z² + 3",
+      "None of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Since $\\bar{z} + 3 = \\overline{z + 3}$, $(z + 3)(\\bar{z} + 3) = (z + 3)\\overline{(z + 3)} = |z + 3|^2$ (Option A)."
+    ],
+    "hinglishMentorNote": "$w \\bar{w} = |w|^2$ with $w = z + 3$.",
+    "shortcutTrick": "$(z + 3)\\overline{(z + 3)} = |z + 3|^2$."
+  },
+  {
+    "id": "exemplar-11-math-05-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q39",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\left(\\frac{1 + i}{1 - i}\\right)^x = 1$, then:",
+    "options": [
+      "x = 2n + 1",
+      "x = 4n",
+      "x = 2n",
+      "x = 4n + 1, where n ∈ N"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\frac{1 + i}{1 - i} = i$, so $i^x = 1 \\implies x = 4n$ ($n \\in \\mathbb{N}$) (Option B)."
+    ],
+    "hinglishMentorNote": "$i^x = 1$ sirf $4$ ke multiples par hota hai.",
+    "shortcutTrick": "$i^x = 1 \\iff x = 4n$."
+  },
+  {
+    "id": "exemplar-11-math-05-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q40",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A real value of $x$ satisfies the equation $\\frac{3 - 4ix}{3 + 4ix} = \\alpha - i\\beta$ ($\\alpha, \\beta \\in \\mathbb{R}$) if $\\alpha^2 + \\beta^2 =$",
+    "options": [
+      "1",
+      "-1",
+      "2",
+      "-2"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Taking modulus on both sides: $\\left|\\frac{3 - 4ix}{3 + 4ix}\\right| = |\\alpha - i\\beta|$.",
+      "Since $|3 - 4ix| = |3 + 4ix| = \\sqrt{9 + 16x^2}$, LHS $= 1$, so $\\sqrt{\\alpha^2 + \\beta^2} = 1 \\implies \\alpha^2 + \\beta^2 = 1$ (Option A)."
+    ],
+    "hinglishMentorNote": "Numerator aur denominator ek dusre ke conjugate hain, toh ratio ka modulus hamesha $1$ hoga.",
+    "shortcutTrick": "$|\\bar{w}/w| = 1 \\implies \\alpha^2 + \\beta^2 = 1$."
+  },
+  {
+    "id": "exemplar-11-math-05-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q41",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following is correct for any two complex numbers $z_1$ and $z_2$?",
+    "options": [
+      "|z1 z2| = |z1| |z2|",
+      "arg(z1 z2) = arg(z1) · arg(z2)",
+      "|z1 + z2| = |z1| + |z2|",
+      "|z1 + z2| ≤ |z1| - |z2|"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Modulus is multiplicative: $|z_1 z_2| = |z_1||z_2|$ always holds (Option A). (Argument is additive modulo $2\\pi$, not multiplicative.)"
+    ],
+    "hinglishMentorNote": "$|z_1 z_2| = |z_1||z_2|$ hamesha true hota hai; $\\arg(z_1 z_2) = \\arg z_1 + \\arg z_2$ hota hai, multiply nahi!",
+    "shortcutTrick": "Modulus is multiplicative: $|z_1 z_2| = |z_1||z_2|$."
+  },
+  {
+    "id": "exemplar-11-math-05-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q42",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The point represented by the complex number $2 - i$ is rotated about the origin through an angle $\\frac{\\pi}{2}$ in the clockwise direction. The new position of the point is:",
+    "options": [
+      "1 + 2i",
+      "-1 - 2i",
+      "2 + i",
+      "-1 + 2i"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Clockwise rotation by $\\frac{\\pi}{2}$ multiplies $z$ by $e^{-i\\pi/2} = -i$.",
+      "New position $= (2 - i)(-i) = -2i + i^2 = -1 - 2i$ (Option B)."
+    ],
+    "hinglishMentorNote": "Clockwise $\\pi/2$ rotation matlab $-i$ se multiply, aur anticlockwise matlab $+i$ se multiply!",
+    "shortcutTrick": "Clockwise $\\pi/2$: multiply by $-i$."
+  },
+  {
+    "id": "exemplar-11-math-05-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q43",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $x, y \\in \\mathbb{R}$, then $x + iy$ is a non-real complex number if:",
+    "options": [
+      "x = 0",
+      "y = 0",
+      "x ≠ 0",
+      "y ≠ 0"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$x + iy$ is real iff its imaginary part $y = 0$. Hence it is non-real iff $y \\neq 0$ (Option D)."
+    ],
+    "hinglishMentorNote": "Non-real hone ke liye imaginary part $y$ ka non-zero hona zaroori hai.",
+    "shortcutTrick": "Non-real $\\iff \\text{Im}(z) = y \\neq 0$."
+  },
+  {
+    "id": "exemplar-11-math-05-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q44",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $a + ib = c + id$, then:",
+    "options": [
+      "a² + c² = 0",
+      "b² + c² = 0",
+      "b² + d² = 0",
+      "a² + b² = c² + d²"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Equal complex numbers have equal moduli: $|a + ib|^2 = |c + id|^2 \\implies a^2 + b^2 = c^2 + d^2$ (Option D)."
+    ],
+    "hinglishMentorNote": "Dono side $a = c, b = d$ hone se $a^2 + b^2 = c^2 + d^2$ always true hai.",
+    "shortcutTrick": "$|a + ib|^2 = |c + id|^2$."
+  },
+  {
+    "id": "exemplar-11-math-05-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q45",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The complex number $z$ which satisfies the condition $\\left|\\frac{i + z}{i - z}\\right| = 1$ lies on:",
+    "options": [
+      "circle x² + y² = 1",
+      "the x-axis",
+      "the y-axis",
+      "the line x + y = 1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$|z + i| = |z - i|$ represents the perpendicular bisector of $(0, -1)$ and $(0, 1)$, which is the $x$-axis (Option B)."
+    ],
+    "hinglishMentorNote": "$|z + i| = |z - i| \\implies y = 0$, yani $x$-axis.",
+    "shortcutTrick": "Equidistant from $(0, 1)$ and $(0, -1) \\implies x$-axis."
+  },
+  {
+    "id": "exemplar-11-math-05-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q46",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $z$ is a complex number, then:",
+    "options": [
+      "|z²| > |z|²",
+      "|z²| = |z|²",
+      "|z²| < |z|²",
+      "|z²| ≥ |z|²"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$|z^2| = |z \\cdot z| = |z||z| = |z|^2$ for every complex number $z$ (Option B)."
+    ],
+    "hinglishMentorNote": "$|z^n| = |z|^n$ hamesha hold karta hai.",
+    "shortcutTrick": "$|z^2| = |z|^2$."
+  },
+  {
+    "id": "exemplar-11-math-05-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q47",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$|z_1 + z_2| = |z_1| + |z_2|$ is possible if:",
+    "options": [
+      "z2 = z̄1",
+      "z2 = 1/z1",
+      "arg(z1) = arg(z2)",
+      "|z1| = |z2|"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Equality in the triangle inequality $|z_1 + z_2| = |z_1| + |z_2|$ holds iff $z_1$ and $z_2$ lie on the same ray from the origin, i.e. $\\arg(z_1) = \\arg(z_2)$ (Option C)."
+    ],
+    "hinglishMentorNote": "Do vectors add hokar maximum length tabhi dete hain jab unka direction (argument) same ho.",
+    "shortcutTrick": "Triangle inequality equality $\\iff \\arg(z_1) = \\arg(z_2)$."
+  },
+  {
+    "id": "exemplar-11-math-05-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q48",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The real value of $\\theta$ for which the expression $\\frac{1 + i\\cos\\theta}{1 - 2i\\cos\\theta}$ is a real number is:",
+    "options": [
+      "nπ + π/4",
+      "nπ + (-1)^n π/4",
+      "2nπ ± π/2",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Imaginary part $= \\frac{3\\cos\\theta}{1 + 4\\cos^2\\theta} = 0 \\implies \\cos\\theta = 0 \\implies \\theta = 2n\\pi \\pm \\frac{\\pi}{2}$ (all odd multiples of $\\pi/2$) (Option C)."
+    ],
+    "hinglishMentorNote": "$\\cos\\theta = 0$ ke solutions $(2n+1)\\pi/2$ ya $2n\\pi \\pm \\pi/2$ dono same set hain!",
+    "shortcutTrick": "$\\text{Im} = 0 \\implies \\cos\\theta = 0 \\implies 2n\\pi \\pm \\pi/2$."
+  },
+  {
+    "id": "exemplar-11-math-05-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q49",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\arg(x)$ when $x < 0$ is:",
+    "options": [
+      "0",
+      "π/2",
+      "π",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "A negative real number $x < 0$ lies on the negative real axis, so its principal argument is $\\pi$ (Option C)."
+    ],
+    "hinglishMentorNote": "Negative real axis ka angle $+\\pi$ ($180^\\circ$) hota hai.",
+    "shortcutTrick": "Negative real axis $\\implies \\arg(x) = \\pi$."
+  },
+  {
+    "id": "exemplar-11-math-05-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-05",
+    "chapterName": "Complex Numbers and Quadratic Equations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 5 · Q50",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(z) = \\frac{7 - z}{1 - z^2}$, where $z = 1 + 2i$, then $|f(z)|$ is:",
+    "options": [
+      "|z|/2",
+      "|z|",
+      "2|z|",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$7 - z = 6 - 2i \\implies |7 - z| = \\sqrt{36 + 4} = 2\\sqrt{10}$.",
+      "$z^2 = 1 + 4i - 4 = -3 + 4i \\implies 1 - z^2 = 4 - 4i \\implies |1 - z^2| = 4\\sqrt{2}$.",
+      "$|f(z)| = \\frac{2\\sqrt{10}}{4\\sqrt{2}} = \\frac{\\sqrt{5}}{2} = \\frac{|z|}{2}$ (since $|z| = \\sqrt{1 + 4} = \\sqrt{5}$) (Option A)."
+    ],
+    "hinglishMentorNote": "Ratio ka modulus alag-alag nikaalo: $\\frac{2\\sqrt{10}}{4\\sqrt{2}} = \\frac{\\sqrt{5}}{2} = \\frac{|z|}{2}$.",
+    "shortcutTrick": "$|f(z)| = \\frac{|7-z|}{|1-z^2|} = \\frac{2\\sqrt{10}}{4\\sqrt{2}} = \\frac{|z|}{2}$."
+  }
+]

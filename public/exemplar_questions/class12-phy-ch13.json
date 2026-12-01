@@ -1,0 +1,587 @@
+[
+  {
+    "id": "exemplar-12-phy-13-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Suppose we consider a large number of containers each containing initially 10000 atoms of a radioactive material with a half life of 1 year. After 1 year,",
+    "options": [
+      "all the containers will have 5000 atoms of the material.",
+      "all the containers will contain the same number of atoms of the material but that number will only be approximately 5000.",
+      "the containers will in general have different numbers of the atoms of the material but their average will be close to 5000.",
+      "none of the containers can have more than 5000 atoms."
+    ],
+    "solutionSteps": [
+      "Radioactive decay is a spontaneous, probabilistic process governed by the exponential decay law $N = N_0 (1/2)^{t/T_{1/2}}$, which predicts the statistical average (expected) number of undecayed nuclei rather than an exact deterministic count for a single sample.",
+      "With $N_0 = 10000$ atoms and $t = T_{1/2} = 1\\text{ year}$, each atom independently has a $50\\%$ probability of surviving after one half-life, giving an expected count of $\\langle N \\rangle = 10000 \\times (1/2) = 5000$ atoms per container.",
+      "Because individual atomic decays are random and independent, statistical fluctuations occur from container to container—some end up with more than $5000$ atoms and some with fewer—while the mean across a large number of containers is close to $5000$. Thus, Option (C) is correct."
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.1.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The gravitational force between a H-atom and another particle of mass m will be given by Newton’s law: 2 . M m F G r = , where r is in km and",
+    "options": [
+      "M = mproton + m electron.",
+      "M = mproton + melectron 2 B c − (B = 13.6 eV).",
+      "M is not related to the mass of the hydrogen atom.",
+      "M = mproton + m electron 2 | | V c − (| | V = magnitude of the potential energy of electron in the H-atom)."
+    ],
+    "solutionSteps": [
+      "By Einstein's mass–energy equivalence ($\\Delta E = \\Delta m\\,c^2$), the mass of any bound system is smaller than the sum of the rest masses of its free constituent particles by its mass defect, $\\Delta m = B/c^2$, where $B$ is the binding energy.",
+      "In a ground-state hydrogen atom, the binding energy of the electron–proton bound system is $B = 13.6\\text{ eV}$ (the energy released when a free proton and free electron combine to form the atom).",
+      "Hence, the effective gravitational mass $M$ of the hydrogen atom is $M = m_{\\text{proton}} + m_{\\text{electron}} - \\frac{B}{c^2}$ with $B = 13.6\\text{ eV}$, making Option (B) correct."
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.2.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "When a nucleus in an atom undergoes a radioactive decay, the electronic energy levels of the atom",
+    "options": [
+      "do not change for any type of radioactivity .",
+      "change for α and β radioactivity but not for γ-radioactivity.",
+      "change for α-radioactivity but not for others.",
+      "change for β-radioactivity but not for others."
+    ],
+    "solutionSteps": [
+      "Atomic electronic energy levels depend directly on the nuclear charge $Z$ (for instance, $E_n \\propto Z^2$ in hydrogen-like ions), because the Coulomb attraction binding the orbital electrons scales with $Z$.",
+      "In $\\alpha$-decay ($^A_Z X \\to {}^{A-4}_{Z-2}Y + {}^4_2\\text{He}$), $Z$ decreases by $2$; in $\\beta$-decay ($\\beta^-$ or $\\beta^+$), $Z$ changes by $+1$ or $-1$. Since $Z$ changes in both $\\alpha$ and $\\beta$ decays, the Coulomb potential and electronic energy levels change.",
+      "In $\\gamma$-decay, an excited nucleus drops to a lower nuclear energy level by emitting a $\\gamma$-ray photon without changing $Z$ or $A$, so the nuclear charge remains unaltered and the electronic energy levels do not change. Thus, Option (B) is correct."
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.3.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Mx and My denote the atomic masses of the parent and the daughter nuclei respectively in a radioactive decay. The Q-value for a β – decay is Q1 and that for a β + decay is Q2. If me denotes the mass of an electron, then which of the following statements is correct?",
+    "options": [
+      "Q1 = (Mx – My) c2 and Q2 = (Mx – My – 2me)c2",
+      "Q1 = (Mx – My) c2 and Q2 = (Mx – My )c2",
+      "Q1 = (Mx – My – 2me) c2 and Q2 = (Mx – My +2 me)c2",
+      "Q1 = (Mx – My + 2me) c2 and Q2 = (Mx – My +2 me)c2"
+    ],
+    "solutionSteps": [
+      "Here $M_x$ and $M_y$ are atomic masses (nucleus plus $Z$ or daughter electrons). Neglecting small electron binding energies, the nuclear mass of an atom with atomic number $Z$ is $m_{\\text{nuc}}(Z) = M_{\\text{atom}} - Z m_e$.",
+      "For $\\beta^-$ decay ($^A_Z X \\to {}^A_{Z+1}Y + e^- + \\bar{\\nu}_e$), the mass defect is $\\Delta m_1 = (M_x - Z m_e) - [(M_y - (Z+1)m_e) + m_e] = M_x - M_y$, which gives $Q_1 = (M_x - M_y)c^2$.",
+      "For $\\beta^+$ decay ($^A_Z X \\to {}^A_{Z-1}Y + e^+ + \\nu_e$), the mass defect is $\\Delta m_2 = (M_x - Z m_e) - [(M_y - (Z-1)m_e) + m_e] = M_x - M_y - 2m_e$, which gives $Q_2 = (M_x - M_y - 2m_e)c^2$. Hence, Option (A) is correct."
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.4.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Tritium is an isotope of hydrogen whose nucleus Triton contains 2 neutrons and 1 proton. Free neutrons decay into e p ν + + . If one of the neutrons in Triton decays, it would transform into He 3 nucleus. This does not happen. This is because",
+    "options": [
+      "Triton energy is less than that of a He 3 nucleus.",
+      "the electron created in the beta decay process cannot remain in the nucleus.",
+      "both the neutrons in triton have to decay simultaneously resulting in a nucleus with 3 protons, which is not a He3 nucleus.",
+      "because free neutrons decay due to external perturbations which is absent in a triton nucleus."
+    ],
+    "solutionSteps": [
+      "A spontaneous nuclear decay proceeds only when the process is exoergic ($Q > 0$), meaning the total rest energy of the parent nucleus must exceed the combined rest energy of the daughter nucleus and the emitted particles.",
+      "Unlike a free neutron, a neutron inside a triton ($^3_1\\text{H}$) is bound by nuclear forces, so its decay into a $^3_2\\text{He}$ nucleus depends on the total energy difference between the initial bound state ($^3_1\\text{H}$) and final state ($^3_2\\text{He} + e^- + \\bar{\\nu}$).",
+      "Under the condition that this transformation does not occur, conservation of energy implies that the energy of the triton nucleus is less than that of the $^3\\text{He}$ nucleus ($Q < 0$), making the transition energetically forbidden. Thus, Option (A) is correct."
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.5.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Heavy stable nuclei have more neutrons than protons. This is because of the fact that",
+    "options": [
+      "neutrons are heavier than protons.",
+      "electrostatic force between protons are repulsive.",
+      "neutrons decay into protons through beta decay.",
+      "nuclear forces between neutrons are weaker than that between protons."
+    ],
+    "solutionSteps": [
+      "– n E n = , and electons having different energies belong to different levels having different values of n.",
+      "So, their angular momenta will be different, as . nh mvr π =",
+      "Correct Answer: Option (B) — electrostatic force between protons are repulsive."
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.6.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.7",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "In a nuclear reactor, moderators slow down the neutrons which come out in a fission process. The moderator used have light nuclei. Heavy nuclei will not serve the purpose because 83",
+    "options": [
+      "they will break up.",
+      "elastic collision of neutrons with heavy nuclei will not slow them down.",
+      "the net weight of the reactor would be unbearably high.",
+      "substances with heavy nuclei do not occur in liquid or gaseous state at room temperature."
+    ],
+    "solutionSteps": [
+      "Moderators in a nuclear reactor thermalize (slow down) fast fission neutrons through successive elastic collisions with the moderator nuclei.",
+      "In a head-on elastic collision of a neutron (mass $m$) with a stationary nucleus (mass $M$), the fractional kinetic energy transferred to the nucleus is $\\frac{\\Delta K}{K_0} = \\frac{4mM}{(m+M)^2}$.",
+      "When $M \\approx m$ (light nuclei such as $^1\\text{H}$ or $^2\\text{H}$), nearly $100\\%$ of the neutron's energy can be transferred per head-on collision; for heavy nuclei ($M \\gg m$), $\\frac{\\Delta K}{K_0} \\approx \\frac{4m}{M} \\ll 1$, so the neutron rebounds with almost its full speed and is not effectively slowed down. Thus, Option (B) is correct."
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.7.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.8",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Fusion processes, like combining two deuterons to form a He nucleus are impossible at ordinary temperatures and pressure. The reasons for this can be traced to the fact:",
+    "options": [
+      "nuclear forces have short range.",
+      "nuclei are positively charged.",
+      "the original nuclei must be completely ionized before fusion can take place.",
+      "the original nuclei must first break up before combining with each other."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) nuclear forces have short range.; (B) nuclei are positively charged."
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.8.",
+    "correctIndices": [
+      0,
+      1
+    ],
+    "answer": "Option (A, B)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.9",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Samples of two radioactive nuclides A and B are taken. λA and λB are the disintegration constants of A and B respectively. In which of the following cases, the two samples can simultaneously have the same decay rate at any time?",
+    "options": [
+      "Initial rate of decay of A is twice the initial rate of decay of B and λA = λB.",
+      "Initial rate of decay of A is twice the initial rate of decay of B and λA > λB.",
+      "Initial rate of decay of B is twice the initial rate of decay of A and λA > λB.",
+      "Initial rate of decay of B is same as the rate of decay of A at t = 2h and λB < λA."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) Initial rate of decay of A is twice the initial rate of decay of B and λA > λB.; (D) Initial rate of decay of B is same as the rate of decay of A at t = 2h and λB < λA."
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.9.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.10",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The variation of decay rate of two radioactive samples A and B with time is shown in Fig. 13.1. Which of the following statements are true?",
+    "options": [
+      "Decay constant of A is greater than that of B, hence A always decays faster than B.",
+      "Decay constant of B is greater than that of A but its decay rate is always smaller than that of A.",
+      "Decay constant of A is greater than that of B but it does not always decay faster than B.",
+      "Decay constant of B is smaller than that of A but still its decay rate becomes equal to that of A at a later instant."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (C) Decay constant of A is greater than that of B but it does not always decay faster than B.; (D) Decay constant of B is smaller than that of A but still its decay rate becomes equal to that of A at a later instant. A B t dN dt 84"
+    ],
+    "shortcutTrick": "Apply core Nuclei conservation/kinematic relation directly for Q13.10.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch13/fig_13_1.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      2,
+      3
+    ],
+    "answer": "Option (C, D)"
+  },
+  {
+    "id": "exemplar-12-phy-13-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.11",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "3 2 He and 3 1 He nuclei have the same mass number. Do they have the same binding energy?",
+    "numericalAnswer": "No, the binding energy of H1 3 is greater.",
+    "solutionSteps": [
+      "No, the binding energy of H1 3 is greater."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.11): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.11 into independent components/steps before substituting values.",
+    "answer": "No, the binding energy of H1 3 is greater."
+  },
+  {
+    "id": "exemplar-12-phy-13-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.12",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Draw a graph showing the variation of decay rate with number of active nuclei.",
+    "numericalAnswer": "N dN dt",
+    "solutionSteps": [
+      "N dN dt"
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.12): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.12 into independent components/steps before substituting values.",
+    "answer": "N dN dt"
+  },
+  {
+    "id": "exemplar-12-phy-13-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.13",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Which sample, A or B shown in Fig. 13.2 has shorter mean-life?",
+    "numericalAnswer": "B has shorter mean life as λ is greater for B.",
+    "solutionSteps": [
+      "B has shorter mean life as λ is greater for B."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.13): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.13 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch13/fig_13_2.webp",
+    "hasDiagram": true,
+    "answer": "B has shorter mean life as λ is greater for B."
+  },
+  {
+    "id": "exemplar-12-phy-13-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.14",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Which one of the following cannot emit radiation and why? Excited nucleus, excited electron.",
+    "numericalAnswer": "Excited electron because energy of electronic energy levels is in the range of eV, only not in MeV. as γ -radiation has energy in MeV.",
+    "solutionSteps": [
+      "Excited electron because energy of electronic energy levels is in the range of eV, only not in MeV. as γ -radiation has energy in MeV."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.14): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.14 into independent components/steps before substituting values.",
+    "answer": "Excited electron because energy of electronic energy levels is in the range of eV, only not in MeV. as γ -radiation has energy in MeV."
+  },
+  {
+    "id": "exemplar-12-phy-13-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.15",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In pair annihilation, an electron and a positron destroy each other to produce gamma radiation. How is the momentum conserved?",
+    "numericalAnswer": "2γ photons are produced which move in opposite directions to conserve momentum.",
+    "solutionSteps": [
+      "2γ photons are produced which move in opposite directions to conserve momentum."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.15): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.15 into independent components/steps before substituting values.",
+    "answer": "2γ photons are produced which move in opposite directions to conserve momentum."
+  },
+  {
+    "id": "exemplar-12-phy-13-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.16",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why do stable nuclei never have more protons than neutrons?",
+    "numericalAnswer": "Protons are positively charged and repel one another electrically. This repulsion becomes so great in nuclei with more than 10 protons or so, that an excess of neutrons which produce only attractive forces, is required for stability.",
+    "solutionSteps": [
+      "Protons are positively charged and repel one another electrically.",
+      "This repulsion becomes so great in nuclei with more than 10 protons or so, that an excess of neutrons which produce only attractive forces, is required for stability."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.16): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.16 into independent components/steps before substituting values.",
+    "answer": "Protons are positively charged and repel one another electrically. This repulsion becomes so great in nuclei with more than 10 protons or so, that an excess of neutrons which produce only attractive forces, is required f..."
+  },
+  {
+    "id": "exemplar-12-phy-13-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.17",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Consider a radioactive nucleus A which decays to a stable nucleus C through the following sequence: A → B → C Here B is an intermediate nuclei which is also radioactive. Considering that there are N0 atoms of A initially, plot the graph showing the variation of number of atoms of A and B versus time.",
+    "numericalAnswer": "No. of atoms time A B At t = 0, NA = NO while NB = 0. As time increases, NA falls off exponentially, the number of atoms of B increases, becomes maximum and finally decays to zero at ∞ (following exponential decay law).",
+    "solutionSteps": [
+      "No. of atoms time A B At t = 0, NA = NO while NB = 0.",
+      "As time increases, NA falls off exponentially, the number of atoms of B increases, becomes maximum and finally decays to zero at ∞ (following exponential decay law)."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.17): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.17 into independent components/steps before substituting values.",
+    "answer": "No. of atoms time A B At t = 0, NA = NO while NB = 0. As time increases, NA falls off exponentially, the number of atoms of B increases, becomes maximum and finally decays to zero at ∞ (following exponential decay law)."
+  },
+  {
+    "id": "exemplar-12-phy-13-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.18",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A piece of wood from the ruins of an ancient building was found to have a 14C activity of 12 disintegrations per minute per gram of its carbon content. The 14C activity of the living wood is 16 disintegrations per minute per gram. How long ago did the tree, from which the wooden sample came, die? Given half-life of 14C is 5760 years.",
+    "numericalAnswer": "1 ln R t R λ = = 5760 ln 0.693 12 = 5760 ln 0.693 = 5760 2.303log 0.693 × = 2391.12 years.",
+    "solutionSteps": [
+      "1 ln R t R λ = = 5760 ln 0.693 12 = 5760 ln 0.693 = 5760 2.303log 0.693 × = 2391.12 years."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.18): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.18 into independent components/steps before substituting values.",
+    "answer": "1 ln R t R λ = = 5760 ln 0.693 12 = 5760 ln 0.693 = 5760 2.303log 0.693 × = 2391.12 years."
+  },
+  {
+    "id": "exemplar-12-phy-13-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.19",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Are the nucleons fundamental particles, or do they consist of still smaller parts? One way to find out is to probe a nucleon just as Rutherford probed an atom. What should be the kinetic energy of an electron for it to be able to probe a nucleon? Assume the diameter of a nucleon to be approximately 10–15 m.",
+    "numericalAnswer": "To resolve two objects separated by distance d, the wavelength λ of the proving signal must be less than d. Therefore, to detect separate parts inside a nucleon, the electron must have a wavelength less than 10–15 m. and h hc K pc K pc p λ ",
+    "solutionSteps": [
+      "To resolve two objects separated by distance d, the wavelength λ of the proving signal must be less than d.",
+      "Therefore, to detect separate parts inside a nucleon, the electron must have a wavelength less than 10–15 m. and h hc K pc K pc p λ λ = ≈ ≈ = –19 –15"
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.19 into independent components/steps before substituting values.",
+    "answer": "To resolve two objects separated by distance d, the wavelength λ of the proving signal must be less than d. Therefore, to detect separate parts inside a nucleon, the electron must have a wavelength less than 10–15 m. and..."
+  },
+  {
+    "id": "exemplar-12-phy-13-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.20",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A nuclide 1 is said to be the mirror isobar of nuclide 2 if Z1 =N2 and Z2 =N1 . (a) What nuclide is a mirror isobar of 23 11 Na ? (b) Which nuclide out of the two mirror isobars have greater binding energy and why? A B t dN dt 85",
+    "numericalAnswer": "(a) 23 11 Na : Z1 = 11, N1 = 12 ∴ Mirror isobar of 23 11 Na = 23 12 Mg . (b) Since Z2 > Z1, Mg has greater binding energy than Na.",
+    "solutionSteps": [
+      "(a) 23 11 Na : Z1 = 11, N1 = 12 ∴ Mirror isobar of 23 11 Na = 23 12 Mg .",
+      "(b) Since Z2 > Z1, Mg has greater binding energy than Na."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.20 into independent components/steps before substituting values.",
+    "answer": "(a) 23 11 Na : Z1 = 11, N1 = 12 ∴ Mirror isobar of 23 11 Na = 23 12 Mg . (b) Since Z2 > Z1, Mg has greater binding energy than Na."
+  },
+  {
+    "id": "exemplar-12-phy-13-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.21",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Sometimes a radioactive nucleus decays into a nucleus which itself is radioactive. An example is: $^{38}\\text{Sulphur} \\xrightarrow{t_{1/2} = 2.48\\text{ h}} {}^{38}\\text{Cl} \\xrightarrow{t_{1/2} = 0.62\\text{ h}} {}^{38}\\text{Ar (stable)}$. Assume that we start with $1000$ $^{38}\\text{S}$ nuclei at time $t = 0$. The number of $^{38}\\text{Cl}$ is of count zero at $t = 0$ and will again be zero at $t = \\infty$. At what value of $t$, would the number of counts be a maximum?",
+    "numericalAnswer": "2.48 h 0.62 h S Cl Ar → → At time t, Let 38S have N1(t ) active nuclei and 38Cl have N2(t) active nuclei. d – rateof formation of Cl .Also d N N t λ = = d – d N N N t λ λ = + But – t N N e λ = – d – – d t N N e N t λ λ λ = Multiplyi",
+    "solutionSteps": [
+      "Let $N_1(t)$ and $N_2(t)$ be the numbers of $^{38}\\text{S}$ and $^{38}\\text{Cl}$ nuclei at time $t$, with $N_1(0) = N_0 = 1000$ and $N_2(0) = 0$. Their decay constants are $\\lambda_1 = \\frac{\\ln 2}{2.48\\text{ h}}$ and $\\lambda_2 = \\frac{\\ln 2}{0.62\\text{ h}} = 4\\lambda_1$.",
+      "Using $N_1(t) = N_0 e^{-\\lambda_1 t}$, the rate of change of $^{38}\\text{Cl}$ nuclei is $\\frac{dN_2}{dt} = \\lambda_1 N_1(t) - \\lambda_2 N_2(t) = \\lambda_1 N_0 e^{-\\lambda_1 t} - \\lambda_2 N_2(t)$. Solving this first-order linear differential equation with $N_2(0) = 0$ gives the Bateman equation: $N_2(t) = \\frac{\\lambda_1 N_0}{\\lambda_2 - \\lambda_1}\\left(e^{-\\lambda_1 t} - e^{-\\lambda_2 t}\\right)$.",
+      "At the maximum count of $^{38}\\text{Cl}$ (and likewise its maximum activity $\\lambda_2 N_2$), $\\frac{dN_2}{dt} = 0$, which yields $\\lambda_1 e^{-\\lambda_1 t_{\\max}} = \\lambda_2 e^{-\\lambda_2 t_{\\max}}$, or $t_{\\max} = \\frac{\\ln(\\lambda_2 / \\lambda_1)}{\\lambda_2 - \\lambda_1}$.",
+      "Substituting $\\frac{\\lambda_2}{\\lambda_1} = \\frac{2.48}{0.62} = 4$ and $\\lambda_2 - \\lambda_1 = \\ln 2 \\left(\\frac{1}{0.62} - \\frac{1}{2.48}\\right) = \\frac{3\\ln 2}{2.48}\\text{ h}^{-1}$, we get $t_{\\max} = \\frac{\\ln 4}{(3\\ln 2)/2.48} = \\frac{2 \\times 2.48}{3} \\approx 1.65\\text{ h}$ (about $1\\text{ h } 39\\text{ min}$)."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.21 into independent components/steps before substituting values."
+  },
+  {
+    "id": "exemplar-12-phy-13-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.22",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Deuteron is a bound state of a neutron and a proton with a binding energy B = 2.2 MeV. A γ -ray of energy E is aimed at a deuteron nucleus to try to break it into a (neutron + proton) such that the n and p move in the direction of the incident γ-ray. If E = B, show that this cannot happen. Hence calculate how much bigger than B must E be for such a process to happen.",
+    "numericalAnswer": "From conservation of energy p n n p p p E B K K m m − = + = + (1) From conservation of momentum + = n p E p p c (2) If E = B, the first equation gives pn = pp = 0 and hence the second equation cannot be satisfied, and the process cannot tak",
+    "solutionSteps": [
+      "From conservation of energy p n n p p p E B K K m m − = + = + (1) From conservation of momentum + = n p E p p c (2) If E = B, the first equation gives pn = pp = 0 and hence the second equation cannot be satisfied, and the process cannot take place.",
+      "For the process to take place, Let E = B + λ, where λ would be <<B.",
+      "Then : substituting for pn from Equation (2) into Equation (1), ( ) ( ) ( ) / p n p p p p p E c p m m λ = + = − + λ ∴ − + = − p p E E p p m c c / / p E E c E c m c p λ ± − − ∴ = Since the determinant must be positive for pp to be real : – 8 E E m c c λ = − Or, λ = E m c , λ ∴ = ≈ E B mc mc ."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.22 into independent components/steps before substituting values.",
+    "answer": "From conservation of energy p n n p p p E B K K m m − = + = + (1) From conservation of momentum + = n p E p p c (2) If E = B, the first equation gives pn = pp = 0 and hence the second equation cannot be satisfied, and th..."
+  },
+  {
+    "id": "exemplar-12-phy-13-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.23",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "The deuteron is bound by nuclear forces just as H-atom is made up of p and e bound by electrostatic forces. If we consider the force between neutron and proton in deuteron as given in the form of a Coulomb potential but with an effective charge e′: 2 0 1 4 e F r πε ′ = estimate the value of (e’/e) given that the binding energy of a deuteron is 2.2 MeV.",
+    "numericalAnswer": "The binding energy in H atom",
+    "solutionSteps": [
+      "The binding energy in H atom 13.6eV me E h ε = = .",
+      "(1) If proton and neutron had charge e′ each and were governed by the same electrostatic force, then in the above equation we would need to replace electronic mass m by the reduced mass m′ of proton-neutron and the electronic charge e by e′ . 1836 M m m m ′ = = = . ∴ Binding energy 2.2MeV m e h ε ′ = = (given) (2) Diving (2) by (1) 2.2MeV 13.6eV e e ′ = e e ′ ≈ ."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.23 into independent components/steps before substituting values.",
+    "answer": "The binding energy in H atom 13.6eV me E h ε = = . (1) If proton and neutron had charge e′ each and were governed by the same electrostatic force, then in the above equation we would need to replace electronic mass m by ..."
+  },
+  {
+    "id": "exemplar-12-phy-13-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.24",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Before the neutrino hypothesis, the beta decay process was throught to be the transition, n p e → + If this was true, show that if the neutron was at rest, the proton and electron would emerge with fixed energies and calculate them. Experimentally, the electron energy was found to have a large range.",
+    "numericalAnswer": "Before β decay, neutron is at rest. Hence En = mnc2, pn = 0 After β decay, from conservation of momentum: = + p p p n p e Or + =  = = p p p p p e p e p Also, 2 2 ( ) p p p E m c p c = + , ( ) ( ) = + = + e e e e p E m c p c m c p c From co",
+    "solutionSteps": [
+      "Before β decay, neutron is at rest.",
+      "Hence En = mnc2, pn = 0 After β decay, from conservation of momentum: = + p p p n p e Or + = = = p p p p p e p e p Also, 2 2 ( ) p p p E m c p c = + , ( ) ( ) = + = + e e e e p E m c p c m c p c From conservation of energy: ( ) ( ) + + + = p e n m c p c m c p c m c 936MeV, 938MeV, 0.51MeV p n e m c m c m c ≈ ≈ = Since the energy difference between n and p is small, pc will be small, pc << mpc2, while pc may be greater than mec2. – + p n p p c m c m c pc m c To first order – 938MeV – 936MeV 2MeV n p pc m c m c = = This gives the momentum.",
+      "Then, ( ) 936MeV p p E m c p c = + = + ( ) (0.51) 2.06MeV e e E m c p c = + = +"
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.24 into independent components/steps before substituting values.",
+    "answer": "Before β decay, neutron is at rest. Hence En = mnc2, pn = 0 After β decay, from conservation of momentum: = + p p p n p e Or + = = = p p p p p e p e p Also, 2 2 ( ) p p p E m c p c = + , ( ) ( ) = + = + e e e e p E m c p..."
+  },
+  {
+    "id": "exemplar-12-phy-13-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.25",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "The activity $R$ of an unknown radioactive nuclide is measured at hourly intervals. The results found are tabulated as follows:\n$t\\text{ (h)}$: $0, 1, 2, 3, 4$\n$R\\text{ (MBq)}$: $100, 35.36, 12.51, 4.42, 1.56$\n(i) Plot the graph of $R$ versus $t$ and calculate half-life from the graph.\n(ii) Plot the graph of $\\ln\\left(\\frac{R}{R_0}\\right)$ versus $t$ and obtain the value of half-life from the graph.",
+    "numericalAnswer": "(i) t1/2 = 40 min (approx). (ii) Slope of graph = –λ –1.04 –2.08 –3.11 –4.16 t(h) ln(R/R ) So –4.16+3.11 – 1.05h λ   = =     So 1/2 0.693 0.66h 39.6 min 40min( ). 1.05 t or approx = = =",
+    "solutionSteps": [
+      "(i) t1/2 = 40 min (approx).",
+      "(ii) Slope of graph = –λ –1.04 –2.08 –3.11 –4.16 t(h) ln(R/R ) So –4.16+3.11 – 1.05h λ = = So 1/2 0.693 0.66h"
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.25 into independent components/steps before substituting values.",
+    "answer": "(i) t1/2 = 40 min (approx). (ii) Slope of graph = –λ –1.04 –2.08 –3.11 –4.16 t(h) ln(R/R ) So –4.16+3.11 – 1.05h λ = = So 1/2 0.693 0.66h"
+  },
+  {
+    "id": "exemplar-12-phy-13-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-13",
+    "chapterName": "Nuclei",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 13 · Q13.26",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Nuclei with magic no. of proton Z = 2, 8, 20, 28, 50, 52 and magic no. of neutrons N = 2, 8, 20, 28, 50, 82 and 126 are found to be very stable. (i) Verify this by calculating the proton separation energy Sp for 120Sn (Z = 50) and 121Sb = (Z = 51). The proton separation energy for a nuclide is the minimum energy required to separate the least tightly bound proton from a nucleus of that nuclide. It is given by Sp = (MZ–1, N + MH – MZ,N) c 2. Given 119In = 118.9058u, 120Sn = 119.902199u, 121Sb = 120.903824u, 1H = 1.0078252u. (ii) What does the existance of magic number indicate?",
+    "numericalAnswer": "(i) SpSn = (M119,70 + MH – M120,70)c2 = (118.9058 + 1.0078252 – 119.902199)c2 = 0.0114362 c2 SpSb = (M120,70 + MH – M121,70)c2 = (119.902199 + 1.0078252 – 120.903822)c2 = 0.0059912 c2 Since SpSn > SpSb, Sn nucleus is more stable than Sb nuc",
+    "solutionSteps": [
+      "(i) SpSn = (M119,70 + MH – M120,70)c2 = (118.9058 + 1.0078252 – 119.902199)c2 = 0.0114362 c2 SpSb = (M120,70 + MH – M121,70)c2 = (119.902199 + 1.0078252 – 120.903822)c2 = 0.0059912 c2 Since SpSn > SpSb, Sn nucleus is more stable than Sb nucleus.",
+      "(ii) It indicates shell structure of nucleus similar to the shell structure of an atom.",
+      "This also explains the peaks in BE/ nucleon curve."
+    ],
+    "hinglishMentorNote": "Subjective tip (Nuclei Q13.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Nuclei Q13.26 into independent components/steps before substituting values.",
+    "answer": "(i) SpSn = (M119,70 + MH – M120,70)c2 = (118.9058 + 1.0078252 – 119.902199)c2 = 0.0114362 c2 SpSb = (M120,70 + MH – M121,70)c2 = (119.902199 + 1.0078252 – 120.903822)c2 = 0.0059912 c2 Since SpSn > SpSb, Sn nucleus is mor..."
+  }
+]

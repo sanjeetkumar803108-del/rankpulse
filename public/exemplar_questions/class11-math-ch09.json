@@ -1,0 +1,747 @@
+[
+  {
+    "id": "exemplar-11-math-09-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The first term of an A.P. is $a$, and the sum of the first $p$ terms is zero. Show that the sum of its next $q$ terms is $-\\frac{a(p + q)q}{p - 1}$.",
+    "numericalAnswer": "Proven: -a(p + q)q / (p - 1)",
+    "solutionSteps": [
+      "$S_p = \\frac{p}{2}[2a + (p - 1)d] = 0 \\implies d = -\\frac{2a}{p - 1}$ (for $p > 1$).",
+      "Sum of next $q$ terms $= S_{p+q} - S_p = S_{p+q} = \\frac{p + q}{2}[2a + (p + q - 1)d]$.",
+      "Substitute $2a = -(p - 1)d$: $= \\frac{p + q}{2}[qd] = \\frac{(p + q)q}{2}\\left(-\\frac{2a}{p - 1}\\right) = -\\frac{a(p + q)q}{p - 1}$."
+    ],
+    "hinglishMentorNote": "$S_p = 0$ se $2a = -(p-1)d$ milta hai, jise $S_{p+q}$ mein rakhte hi answer aa jaata hai.",
+    "shortcutTrick": "Use $S_{p+q} - S_p = S_{p+q}$ and $2a = -(p-1)d$."
+  },
+  {
+    "id": "exemplar-11-math-09-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A man saved ₹$66,000$ in $20$ years. In each succeeding year after the first year he saved ₹$200$ more than what he saved in the previous year. How much did he save in the first year?",
+    "numericalAnswer": "₹1400",
+    "solutionSteps": [
+      "$n = 20, d = 200, S_{20} = 66000$.",
+      "$\\frac{20}{2}[2a + 19(200)] = 66000 \\implies 10(2a + 3800) = 66000 \\implies 2a = 2800 \\implies a = 1400$."
+    ],
+    "hinglishMentorNote": "Simple AP sum formula $S_n = \\frac{n}{2}[2a + (n-1)d]$ se $a = 1400$ aata hai.",
+    "shortcutTrick": "$6600 - 3800 = 2800 \\implies a = 1400$."
+  },
+  {
+    "id": "exemplar-11-math-09-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A man accepts a position with an initial salary of ₹$5200$ per month. He receives an automatic increase of ₹$320$ in the very next month and each month thereafter. (a) Find his salary for the tenth month (b) What are his total earnings during the first year?",
+    "numericalAnswer": "(a) ₹8080 (b) ₹83520",
+    "solutionSteps": [
+      "(a) $a = 5200, d = 320 \\implies a_{10} = 5200 + 9(320) = 5200 + 2880 = 8080$.",
+      "(b) $S_{12} = \\frac{12}{2}[2(5200) + 11(320)] = 6(10400 + 3520) = 6(13920) = 83520$."
+    ],
+    "hinglishMentorNote": "1 year = 12 months, isliye part (b) mein $S_{12}$ nikaalna hai.",
+    "shortcutTrick": "$a_{10} = 5200 + 2880 = 8080$; $S_{12} = 6 \\times 13920 = 83520$."
+  },
+  {
+    "id": "exemplar-11-math-09-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the $p$-th and $q$-th terms of a G.P. are $q$ and $p$ respectively, show that its $(p + q)$-th term is $\\left(\\frac{q^p}{p^q}\\right)^{\\frac{1}{p - q}}$.",
+    "numericalAnswer": "Proven: T_{p+q} = (q^p / p^q)^(1/(p-q))",
+    "solutionSteps": [
+      "Let first term be $a$ and common ratio $r$. Then $ar^{p-1} = q$ and $ar^{q-1} = p$.",
+      "Divide: $r^{p-q} = \\frac{q}{p} \\implies r = \\left(\\frac{q}{p}\\right)^{\\frac{1}{p-q}}$.",
+      "$T_{p+q} = ar^{p+q-1} = (ar^{p-1}) r^q = q \\left(\\frac{q}{p}\\right)^{\\frac{q}{p-q}} = \\left(\\frac{q^p}{p^q}\\right)^{\\frac{1}{p-q}}$."
+    ],
+    "hinglishMentorNote": "$T_{p+q} = T_p \\cdot r^q$ likhne se $a$ nikaalne ki zaroorat hi nahi padti!",
+    "shortcutTrick": "Use $T_{p+q} = (ar^{p-1})r^q = q(q/p)^{q/(p-q)}$."
+  },
+  {
+    "id": "exemplar-11-math-09-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A carpenter was hired to build $192$ window frames. The first day he made $5$ frames and each day thereafter he made $2$ more frames than he made the day before. How many days did it take him to finish the job?",
+    "numericalAnswer": "12 days",
+    "solutionSteps": [
+      "$a = 5, d = 2, S_n = 192$.",
+      "$\\frac{n}{2}[10 + (n - 1)2] = 192 \\implies n(n + 4) = 192 \\implies n^2 + 4n - 192 = 0$.",
+      "$(n + 16)(n - 12) = 0 \\implies n = 12$ days."
+    ],
+    "hinglishMentorNote": "$n(n + 4) = 192 = 12 \\times 16$ se seedha $n = 12$ milta hai.",
+    "shortcutTrick": "$n(n + 4) = 12 \\times 16 \\implies n = 12$."
+  },
+  {
+    "id": "exemplar-11-math-09-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "We know the sum of the interior angles of a triangle is $180^\\circ$. Show that the sums of the interior angles of polygons with $3, 4, 5, 6, \\dots$ sides form an arithmetic progression. Find the sum of the interior angles for a $21$-sided polygon.",
+    "numericalAnswer": "3420°",
+    "solutionSteps": [
+      "Sum for $n$-gon is $(n - 2)180^\\circ$, giving $180^\\circ, 360^\\circ, 540^\\circ, \\dots$ (AP with $a = 180^\\circ, d = 180^\\circ$).",
+      "For $n = 21$ (which is the $19$-th term): $(21 - 2) \\times 180^\\circ = 19 \\times 180^\\circ = 3420^\\circ$."
+    ],
+    "hinglishMentorNote": "Polygon ke interior angles ka sum $(n - 2) \\times 180^\\circ$ hota hai: $19 \\times 180^\\circ = 3420^\\circ$.",
+    "shortcutTrick": "$(21 - 2) \\times 180^\\circ = 3420^\\circ$."
+  },
+  {
+    "id": "exemplar-11-math-09-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A side of an equilateral triangle is $20\\text{ cm}$ long. A second equilateral triangle is inscribed in it by joining the mid-points of the sides of the first triangle. The process is continued. Find the perimeter of the sixth inscribed equilateral triangle.",
+    "numericalAnswer": "15/8 cm (Wait: 6th inscribed = 6th triangle overall -> 15/8 cm; 7th overall -> 15/16 cm)",
+    "solutionSteps": [
+      "Side lengths form a G.P.: $20, 10, 5, \\frac{5}{2}, \\frac{5}{4}, \\frac{5}{8}, \\dots$ ($r = \\frac{1}{2}$).",
+      "Perimeter of $6$-th triangle $= 3 \\times 20 \\times \\left(\\frac{1}{2}\\right)^5 = \\frac{60}{32} = \\frac{15}{8}\\text{ cm}$."
+    ],
+    "hinglishMentorNote": "Har naya triangle pichle triangle ka half perimeter rakhta hai ($r = 1/2$).",
+    "shortcutTrick": "$60 \\times (1/2)^5 = \\frac{15}{8}\\text{ cm}$.",
+    "promptImage": "/exemplar_imgs/class11-math-ch09/fig_1.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-11-math-09-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In a potato race, $20$ potatoes are placed in a line at intervals of $4\\text{ m}$ with the first potato $24\\text{ m}$ from the starting point. A contestant brings the potatoes back one at a time. How far would he run in bringing back all the potatoes?",
+    "numericalAnswer": "2480 m",
+    "solutionSteps": [
+      "Round-trip distances: $48, 56, 64, \\dots$ ($a = 48, d = 8, n = 20$).",
+      "$S_{20} = \\frac{20}{2}[2(48) + 19(8)] = 10(96 + 152) = 2480\\text{ m}$."
+    ],
+    "hinglishMentorNote": "Har potato ko laane ke liye aana aur jaana dono count hoga, isliye $a = 2 \\times 24 = 48$ aur $d = 2 \\times 4 = 8$.",
+    "shortcutTrick": "$10(96 + 152) = 2480\\text{ m}$."
+  },
+  {
+    "id": "exemplar-11-math-09-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In a cricket tournament $16$ school teams participated. A sum of ₹$8000$ is awarded among them. If the last-placed team is awarded ₹$275$ and the award increases by the same amount for successive finishing places, how much will the first-place team receive?",
+    "numericalAnswer": "₹725",
+    "solutionSteps": [
+      "$n = 16, a = 275, S_{16} = 8000$.",
+      "$S_{16} = \\frac{16}{2}(a + l) = 8000 \\implies 8(275 + l) = 8000 \\implies 275 + l = 1000 \\implies l = 725$."
+    ],
+    "hinglishMentorNote": "$d$ nikaalne ki zaroorat hi nahi! Seedha $S_n = \\frac{n}{2}(a + l)$ lagao.",
+    "shortcutTrick": "$8(275 + l) = 8000 \\implies l = 725$."
+  },
+  {
+    "id": "exemplar-11-math-09-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $a_1, a_2, \\dots, a_n$ are in A.P., where $a_i > 0$ for all $i$, show that $\\frac{1}{\\sqrt{a_1}+\\sqrt{a_2}} + \\frac{1}{\\sqrt{a_2}+\\sqrt{a_3}} + \\dots + \\frac{1}{\\sqrt{a_{n-1}}+\\sqrt{a_n}} = \\frac{n - 1}{\\sqrt{a_1} + \\sqrt{a_n}}$.",
+    "numericalAnswer": "Proven by rationalizing and telescoping",
+    "solutionSteps": [
+      "Rationalize each term: $\\frac{1}{\\sqrt{a_k} + \\sqrt{a_{k+1}}} = \\frac{\\sqrt{a_{k+1}} - \\sqrt{a_k}}{d}$ (since $a_{k+1} - a_k = d$).",
+      "Telescoping sum $= \\frac{\\sqrt{a_n} - \\sqrt{a_1}}{d} = \\frac{a_n - a_1}{d(\\sqrt{a_n} + \\sqrt{a_1})} = \\frac{(n - 1)d}{d(\\sqrt{a_1} + \\sqrt{a_n})} = \\frac{n - 1}{\\sqrt{a_1} + \\sqrt{a_n}}$."
+    ],
+    "hinglishMentorNote": "Rationalize karte hi beech ke saare root terms cancel ho jaate hain aur $a_n - a_1 = (n-1)d$ se $d$ kat jaata hai.",
+    "shortcutTrick": "Rationalize each term and telescope."
+  },
+  {
+    "id": "exemplar-11-math-09-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the sum of the series $(3^3 - 2^3) + (5^3 - 4^3) + (7^3 - 6^3) + \\dots$ to: (i) $n$ terms (ii) $10$ terms.",
+    "numericalAnswer": "(i) 4n³ + 9n² + 6n (or n(4n²+9n+6)) (ii) 4960",
+    "solutionSteps": [
+      "$k$-th term $T_k = (2k + 1)^3 - (2k)^3 = 12k^2 + 6k + 1$.",
+      "(i) $S_n = 12\\frac{n(n+1)(2n+1)}{6} + 6\\frac{n(n+1)}{2} + n = 2n(2n^2 + 3n + 1) + 3n(n + 1) + n = 4n^3 + 9n^2 + 6n$.",
+      "(ii) For $n = 10$: $4(1000) + 9(100) + 60 = 4960$."
+    ],
+    "hinglishMentorNote": "$T_k = (2k+1)^3 - (2k)^3 = 12k^2 + 6k + 1$ likhkar $\\sum k^2, \\sum k$ lagao.",
+    "shortcutTrick": "$T_k = 12k^2 + 6k + 1 \\implies S_{10} = 4000 + 900 + 60 = 4960$."
+  },
+  {
+    "id": "exemplar-11-math-09-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the $r$-th term of an A.P., the sum of whose first $n$ terms is $2n + 3n^2$.",
+    "numericalAnswer": "T_r = 6r - 1",
+    "solutionSteps": [
+      "$T_r = S_r - S_{r-1} = (2r + 3r^2) - [2(r - 1) + 3(r - 1)^2] = 6r - 1$."
+    ],
+    "hinglishMentorNote": "Shortcut: $S_n = An^2 + Bn$ ho toh $T_r = 2Ar + (B - A) = 6r + (2 - 3) = 6r - 1$!",
+    "shortcutTrick": "$S_n = An^2 + Bn \\implies d = 2A = 6, a = A + B = 5 \\implies T_r = 6r - 1$."
+  },
+  {
+    "id": "exemplar-11-math-09-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is the arithmetic mean and $G_1, G_2$ be two geometric means between any two numbers $a$ and $b$, then prove that $\\frac{G_1^2}{G_2} + \\frac{G_2^2}{G_1} = 2A$.",
+    "numericalAnswer": "Proven: G1²/G2 + G2²/G1 = a + b = 2A",
+    "solutionSteps": [
+      "Since $a, G_1, G_2, b$ are in G.P. with ratio $r$, $G_1 = ar, G_2 = ar^2, b = ar^3$.",
+      "$\\frac{G_1^2}{G_2} + \\frac{G_2^2}{G_1} = \\frac{a^2 r^2}{ar^2} + \\frac{a^2 r^4}{ar} = a + ar^3 = a + b = 2A$."
+    ],
+    "hinglishMentorNote": "$a, G_1, G_2, b$ ko $a, ar, ar^2, ar^3$ likhte hi 2 second mein $a + b = 2A$ aa jaata hai.",
+    "shortcutTrick": "Use $G_1 = ar, G_2 = ar^2, b = ar^3$."
+  },
+  {
+    "id": "exemplar-11-math-09-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\theta_1, \\theta_2, \\dots, \\theta_n$ are in A.P. with common difference $d$, show that $\\sec\\theta_1\\sec\\theta_2 + \\sec\\theta_2\\sec\\theta_3 + \\dots + \\sec\\theta_{n-1}\\sec\\theta_n = \\frac{\\tan\\theta_n - \\tan\\theta_1}{\\sin d}$.",
+    "numericalAnswer": "Proven by telescoping with sin d = sin(θ_{k+1} - θ_k)",
+    "solutionSteps": [
+      "Multiply each term by $\\sin d = \\sin(\\theta_{k+1} - \\theta_k)$: $\\frac{\\sin(\\theta_{k+1} - \\theta_k)}{\\cos\\theta_k\\cos\\theta_{k+1}} = \\tan\\theta_{k+1} - \\tan\\theta_k$.",
+      "Summing from $k = 1$ to $n - 1$ telescopes to $\\tan\\theta_n - \\tan\\theta_1$, then divide by $\\sin d$."
+    ],
+    "hinglishMentorNote": "$\\sin d$ se multiply aur divide karne par har term $\\tan\\theta_{k+1} - \\tan\\theta_k$ mein toot jaata hai!",
+    "shortcutTrick": "Write $\\sin d = \\sin(\\theta_{k+1} - \\theta_k)$ in each numerator."
+  },
+  {
+    "id": "exemplar-11-math-09-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the sum of $p$ terms of an A.P. is $q$ and the sum of $q$ terms is $p$, show that the sum of $p + q$ terms is $-(p + q)$. Also find the sum of first $p - q$ terms ($p > q$).",
+    "numericalAnswer": "S_{p+q} = -(p + q); S_{p-q} = (p - q)(p + 2q)/p",
+    "solutionSteps": [
+      "$S_p = \\frac{p}{2}[2a + (p - 1)d] = q$ and $S_q = \\frac{q}{2}[2a + (q - 1)d] = p$.",
+      "Subtracting $\\frac{2q}{p} - \\frac{2p}{q} = (p - q)d \\implies d = -\\frac{2(p + q)}{pq}$.",
+      "Then $S_{p+q} = -(p + q)$ and $S_{p-q} = \\frac{p - q}{2}[2a + (p - q - 1)d] = \\frac{(p - q)(p + 2q)}{p}$."
+    ],
+    "hinglishMentorNote": "$S_p = q$ aur $S_q = p$ ho toh $S_{p+q} = -(p + q)$ hamesha hota hai (JEE standard result).",
+    "shortcutTrick": "Standard AP result: $S_p=q, S_q=p \\implies d = -\\frac{2(p+q)}{pq}, S_{p+q} = -(p+q)$."
+  },
+  {
+    "id": "exemplar-11-math-09-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $p$-th, $q$-th, and $r$-th terms of an A.P. and a G.P. are both $a, b$ and $c$ respectively, show that $a^{b-c} \\cdot b^{c-a} \\cdot c^{a-b} = 1$.",
+    "numericalAnswer": "Proven using A.P. and G.P. term formulas",
+    "solutionSteps": [
+      "From A.P. ($A, D$): $a - b = (p - q)D$, $b - c = (q - r)D$, $c - a = (r - p)D$.",
+      "From G.P. ($G, R$): $a = GR^{p-1}, b = GR^{q-1}, c = GR^{r-1}$.",
+      "Power of $G$ is $(b-c)+(c-a)+(a-b) = 0$; power of $R$ is $D[(p-1)(q-r) + (q-1)(r-p) + (r-1)(p-q)] = 0$. Product $= G^0 R^0 = 1$."
+    ],
+    "hinglishMentorNote": "Exponent cyclic symmetry se $G$ aur $R$ dono ki powers $0$ ban jaati hain!",
+    "shortcutTrick": "Check cyclic sum of exponents $= 0$."
+  },
+  {
+    "id": "exemplar-11-math-09-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q17",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the sum of $n$ terms of an A.P. is given by $S_n = 3n + 2n^2$, then the common difference of the A.P. is:",
+    "options": [
+      "3",
+      "2",
+      "6",
+      "4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$S_1 = 5 = a_1$, $S_2 = 14 = a_1 + a_2 \\implies a_2 = 9 \\implies d = 9 - 5 = 4$ (Option D)."
+    ],
+    "hinglishMentorNote": "$S_n = An^2 + Bn$ mein common difference $d = 2A = 2(2) = 4$ hota hai!",
+    "shortcutTrick": "$d = 2 \\times \\text{coeff}(n^2) = 4$."
+  },
+  {
+    "id": "exemplar-11-math-09-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q18",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The third term of a G.P. is $4$. The product of its first $5$ terms is:",
+    "options": [
+      "4^3",
+      "4^4",
+      "4^5",
+      "None of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Let terms be $\\frac{a}{r^2}, \\frac{a}{r}, a, ar, ar^2$ where $a = T_3 = 4$.",
+      "Product $= a^5 = 4^5$ (Option C)."
+    ],
+    "hinglishMentorNote": "5 symmetric terms ka product $(T_3)^5 = 4^5$ hota hai.",
+    "shortcutTrick": "Product of $5$ terms $= (T_3)^5 = 4^5$."
+  },
+  {
+    "id": "exemplar-11-math-09-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q19",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $9$ times the $9$-th term of an A.P. is equal to $13$ times the $13$-th term, then the $22$-nd term of the A.P. is:",
+    "options": [
+      "0",
+      "22",
+      "220",
+      "198"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$9(a + 8d) = 13(a + 12d) \\implies 4a + 84d = 0 \\implies a + 21d = 0 \\implies T_{22} = 0$ (Option A)."
+    ],
+    "hinglishMentorNote": "Classic AP shortcut: agar $p T_p = q T_q$ ($p \\neq q$), toh $T_{p+q} = 0$ hota hai ($9 + 13 = 22$)!",
+    "shortcutTrick": "$p T_p = q T_q \\implies T_{p+q} = 0 \\implies T_{22} = 0$."
+  },
+  {
+    "id": "exemplar-11-math-09-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q20",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $x, 2y, 3z$ are in A.P., where the distinct numbers $x, y, z$ are in G.P., then the common ratio of the G.P. is:",
+    "options": [
+      "3",
+      "1/3",
+      "2",
+      "1/2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let $y = xr, z = xr^2$ ($r \\neq 1$). AP condition: $4y = x + 3z \\implies 4r = 1 + 3r^2$.",
+      "$3r^2 - 4r + 1 = 0 \\implies (3r - 1)(r - 1) = 0$. Since $x, y, z$ are distinct ($r \\neq 1$), $r = \\frac{1}{3}$ (Option B)."
+    ],
+    "hinglishMentorNote": "$x, y, z$ distinct hain, isliye $r = 1$ reject hoga aur $r = 1/3$ answer aayega.",
+    "shortcutTrick": "$3r^2 - 4r + 1 = 0$ with $r \\neq 1 \\implies r = 1/3$."
+  },
+  {
+    "id": "exemplar-11-math-09-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q21",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If in an A.P., $S_n = qn^2$ and $S_m = qm^2$, where $S_r$ denotes the sum of $r$ terms of the A.P., then $S_q$ equals:",
+    "options": [
+      "q^3 / 2",
+      "mnq",
+      "q^3",
+      "(m + n)q^2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Clearly $S_r = qr^2$ for all $r$ (an AP with $a = q, d = 2q$). Thus $S_q = q \\cdot q^2 = q^3$ (Option C)."
+    ],
+    "hinglishMentorNote": "$S_n = qn^2$ pattern se seedha $S_q = q(q^2) = q^3$.",
+    "shortcutTrick": "$S_r = qr^2 \\implies S_q = q^3$."
+  },
+  {
+    "id": "exemplar-11-math-09-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q22",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $S_n$ denote the sum of the first $n$ terms of an A.P. If $S_{2n} = 3S_n$, then $S_{3n} : S_n$ is equal to:",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Test with $n = 1$: $S_2 = 3S_1 \\implies a_1 + a_2 = 3a_1 \\implies a_2 = 2a_1 \\implies d = a_1$.",
+      "So the AP is $1, 2, 3, \\dots$: $S_1 = 1, S_3 = 1 + 2 + 3 = 6 \\implies S_3 : S_1 = 6$ (Option B)."
+    ],
+    "hinglishMentorNote": "$n = 1$ aur AP $1, 2, 3, \\dots$ check karo: $S_2 = 3 = 3S_1$, toh $S_3/S_1 = 6/1 = 6$!",
+    "shortcutTrick": "Take AP $1, 2, 3, \\dots$ ($n=1$): $S_3/S_1 = 6$."
+  },
+  {
+    "id": "exemplar-11-math-09-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q23",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The minimum value of $4^x + 4^{1-x}$, $x \\in \\mathbb{R}$, is:",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "0"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "By AM-GM on positive terms $4^x$ and $4^{1-x}$: $4^x + 4^{1-x} \\ge 2\\sqrt{4^x \\cdot 4^{1-x}} = 2\\sqrt{4} = 4$ (Option B)."
+    ],
+    "hinglishMentorNote": "AM $\\ge$ GM se $4^x + \\frac{4}{4^x} \\ge 2\\sqrt{4} = 4$ (achieved at $x = 1/2$).",
+    "shortcutTrick": "$2\\sqrt{4^x \\cdot 4^{1-x}} = 2\\sqrt{4} = 4$."
+  },
+  {
+    "id": "exemplar-11-math-09-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q24",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $S_n$ denote the sum of the cubes of the first $n$ natural numbers and $s_n$ denote the sum of the first $n$ natural numbers. Then $\\sum_{r=1}^n \\frac{S_r}{s_r}$ equals:",
+    "options": [
+      "n(n+1)(n+2)/6",
+      "n(n+1)/2",
+      "(n² + 3n + 2)/2",
+      "None of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$S_r = \\left(\\frac{r(r+1)}{2}\\right)^2 = s_r^2$, so $\\frac{S_r}{s_r} = s_r = \\frac{r(r + 1)}{2}$.",
+      "$\\sum_{r=1}^n \\frac{r(r+1)}{2} = \\frac{1}{2}\\left(\\frac{n(n+1)(2n+1)}{6} + \\frac{n(n+1)}{2}\\right) = \\frac{n(n+1)(n+2)}{6}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$n = 1$ par sum $1$ aana chahiye — sirf Option A ($\\frac{1 \\cdot 2 \\cdot 3}{6} = 1$) aur Option B ($1$) match karte hain; $n = 2$ par $1 + 3 = 4$ sirf Option A ($\\frac{2 \\cdot 3 \\cdot 4}{6} = 4$) deta hai!",
+    "shortcutTrick": "Test $n = 2$: $\\frac{S_1}{s_1} + \\frac{S_2}{s_2} = 1 + 3 = 4$."
+  },
+  {
+    "id": "exemplar-11-math-09-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q25",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $t_n$ denotes the $n$-th term of the series $2 + 3 + 6 + 11 + 18 + \\dots$, then $t_{50}$ is:",
+    "options": [
+      "49² - 1",
+      "49²",
+      "50² + 1",
+      "49² + 2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Differences are $1, 3, 5, 7, \\dots$ (odd numbers).",
+      "$t_n = 2 + (1 + 3 + \\dots + (2n - 3)) = 2 + (n - 1)^2$.",
+      "For $n = 50$: $t_{50} = 49^2 + 2$ (Option D)."
+    ],
+    "hinglishMentorNote": "Pattern dekho: $t_1 = 0^2 + 2$, $t_2 = 1^2 + 2$, $t_3 = 2^2 + 2 \\implies t_{50} = 49^2 + 2$.",
+    "shortcutTrick": "$t_n = (n - 1)^2 + 2 \\implies t_{50} = 49^2 + 2$."
+  },
+  {
+    "id": "exemplar-11-math-09-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The lengths of three unequal edges of a rectangular solid block are in G.P. The volume of the block is $216\\text{ cm}^3$ and the total surface area is $252\\text{ cm}^2$. The length of the longest edge is:",
+    "options": [
+      "12 cm",
+      "6 cm",
+      "18 cm",
+      "3 cm"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Let edges be $\\frac{a}{r}, a, ar$. Volume $= a^3 = 216 \\implies a = 6$.",
+      "TSA $= 2\\left(\\frac{a^2}{r} + a^2 r + a^2\\right) = 252 \\implies 36\\left(\\frac{1}{r} + r + 1\\right) = 126 \\implies r + \\frac{1}{r} = \\frac{5}{2} \\implies r = 2$ (or $1/2$).",
+      "Edges are $3, 6, 12\\text{ cm}$, so longest edge $= 12\\text{ cm}$ (Option A)."
+    ],
+    "hinglishMentorNote": "Edges $3, 6, 12$: volume $3 \\times 6 \\times 12 = 216$ aur TSA $2(18 + 72 + 36) = 252$!",
+    "shortcutTrick": "$a = 216^{1/3} = 6$, edges $3, 6, 12$."
+  },
+  {
+    "id": "exemplar-11-math-09-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: For $a, b, c$ to be in G.P., the value of $\\frac{a - b}{b - c}$ is equal to ______________.",
+    "numericalAnswer": "a/b or b/c",
+    "solutionSteps": [
+      "If $a, b, c$ are in G.P. with ratio $r$, then $b = ar, c = ar^2$.",
+      "$\\frac{a - b}{b - c} = \\frac{a(1 - r)}{ar(1 - r)} = \\frac{1}{r} = \\frac{a}{b} = \\frac{b}{c}$."
+    ],
+    "hinglishMentorNote": "$b = ar, c = ar^2$ put karte hi $(1-r)$ kat jaata hai aur $1/r = a/b = b/c$ bachta hai.",
+    "shortcutTrick": "$\\frac{a - ar}{ar - ar^2} = \\frac{1}{r} = \\frac{a}{b}$."
+  },
+  {
+    "id": "exemplar-11-math-09-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The sum of terms equidistant from the beginning and end in an A.P. is equal to ______________.",
+    "numericalAnswer": "First term + Last term (a + l)",
+    "solutionSteps": [
+      "$(a + kd) + (l - kd) = a + l$, constant for all $k$."
+    ],
+    "hinglishMentorNote": "AP mein shuru aur aakhir se barabar doori wale terms ka sum hamesha $a + l$ hota hai.",
+    "shortcutTrick": "$T_{k+1} + T_{n-k} = a + l$."
+  },
+  {
+    "id": "exemplar-11-math-09-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The third term of a G.P. is $4$, then the product of the first five terms is ______________.",
+    "numericalAnswer": "4^5 (= 1024)",
+    "solutionSteps": [
+      "Product $= (T_3)^5 = 4^5 = 1024$."
+    ],
+    "hinglishMentorNote": "Middle term ki power $5$: $4^5 = 1024$.",
+    "shortcutTrick": "$4^5 = 1024$."
+  },
+  {
+    "id": "exemplar-11-math-09-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Two sequences cannot be in both A.P. and G.P. together.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "A constant non-zero sequence like $a, a, a, \\dots$ ($d = 0, r = 1$) is both an A.P. and a G.P. Hence False."
+    ],
+    "hinglishMentorNote": "Constant non-zero sequence (jaise $2, 2, 2, \\dots$) AP aur GP dono hoti hai!",
+    "shortcutTrick": "Counterexample: $1, 1, 1, \\dots$."
+  },
+  {
+    "id": "exemplar-11-math-09-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Every progression is a sequence, but the converse (every sequence is also a progression) need not necessarily be true.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Progressions follow a specific formula/pattern (like AP, GP), whereas a general sequence (e.g., primes $2, 3, 5, 7, 11, \\dots$) need not follow an algebraic rule. Hence True."
+    ],
+    "hinglishMentorNote": "Prime numbers ka sequence hai par progression nahi.",
+    "shortcutTrick": "Primes form a sequence, not a progression."
+  },
+  {
+    "id": "exemplar-11-math-09-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Any term of an A.P. (except the first) is equal to half the sum of terms which are equidistant from it.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$T_n = \\frac{T_{n-k} + T_{n+k}}{2}$ holds for every $1 \\le k < n$ (True)."
+    ],
+    "hinglishMentorNote": "AP mein har term apne aas-paas ke equidistant terms ka average hota hai.",
+    "shortcutTrick": "$T_{n-k} + T_{n+k} = 2T_n$."
+  },
+  {
+    "id": "exemplar-11-math-09-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The sum or difference of two G.P.s is again a G.P.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "E.g., $(1, 2, 4, \\dots) + (1, 3, 9, \\dots) = (2, 5, 13, \\dots)$, which is not a G.P. ($5^2 \\neq 2 \\cdot 13$). Hence False."
+    ],
+    "hinglishMentorNote": "Do GP ka product ya quotient GP hota hai, par sum ya difference GP nahi hota.",
+    "shortcutTrick": "Counterexample: $2^n + 3^n$ is not a G.P."
+  },
+  {
+    "id": "exemplar-11-math-09-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If the sum of $n$ terms of a sequence is a quadratic expression, then it always represents an A.P.",
+    "numericalAnswer": "False (only if constant term is 0, i.e. An² + Bn)",
+    "solutionSteps": [
+      "If $S_n = An^2 + Bn + C$ with $C \\neq 0$ (e.g. $S_n = n^2 + 1$), then $a_1 = 2, a_2 = 3, a_3 = 5$, which is NOT an A.P. It is an A.P. iff $C = 0$. Hence False."
+    ],
+    "hinglishMentorNote": "Agar $S_n = An^2 + Bn + C$ mein constant $C \\neq 0$ ho, toh pehla term AP tod deta hai!",
+    "shortcutTrick": "$S_n = n^2 + 1 \\implies a_1=2, a_2=3, a_3=5$ (not AP)."
+  },
+  {
+    "id": "exemplar-11-math-09-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Match Column I with Column II: (a) $4, 1, \\frac{1}{4}, \\frac{1}{16}, \\dots$ (b) $2, 3, 5, 7, \\dots$ (c) $13, 8, 3, -2, -7, \\dots$ with (i) A.P. (ii) sequence (iii) G.P.",
+    "numericalAnswer": "(a) ↔ (iii), (b) ↔ (ii), (c) ↔ (i)",
+    "solutionSteps": [
+      "(a) Common ratio $r = 1/4 \\implies$ G.P. $\\to$ (iii).",
+      "(b) Prime numbers: a sequence (neither AP nor GP) $\\to$ (ii).",
+      "(c) Common difference $d = -5 \\implies$ A.P. $\\to$ (i)."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: prime numbers `(b)` sequence hai `(ii)` aur `13, 8, 3, -2` AP hai `(i)` (purane JSON mein (b) aur (c) swap ho gaye the!).",
+    "shortcutTrick": "(a) $r=1/4$ (GP), (b) primes (sequence), (c) $d=-5$ (AP)."
+  },
+  {
+    "id": "exemplar-11-math-09-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-09",
+    "chapterName": "Sequence and Series",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 9 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Match Column I with Column II: (a) $1^2 + 2^2 + \\dots + n^2$ (b) $1^3 + 2^3 + \\dots + n^3$ (c) $2 + 4 + 6 + \\dots + 2n$ (d) $1 + 2 + 3 + \\dots + n$ with (i) $\\left(\\frac{n(n+1)}{2}\\right)^2$ (ii) $n(n + 1)$ (iii) $\\frac{n(n+1)(2n+1)}{6}$ (iv) $\\frac{n(n+1)}{2}$.",
+    "numericalAnswer": "(a) ↔ (iii), (b) ↔ (i), (c) ↔ (ii), (d) ↔ (iv)",
+    "solutionSteps": [
+      "(a) $\\sum k^2 = \\frac{n(n+1)(2n+1)}{6} \\to$ (iii).",
+      "(b) $\\sum k^3 = \\left(\\frac{n(n+1)}{2}\\right)^2 \\to$ (i).",
+      "(c) $2\\sum k = n(n + 1) \\to$ (ii).",
+      "(d) $\\sum k = \\frac{n(n+1)}{2} \\to$ (iv)."
+    ],
+    "hinglishMentorNote": "Yeh chaaro standard summation formulas hain — har exam mein kaam aate hain.",
+    "shortcutTrick": "Standard $\\sum k, \\sum k^2, \\sum k^3$ formulas."
+  }
+]

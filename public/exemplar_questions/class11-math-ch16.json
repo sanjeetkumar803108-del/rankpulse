@@ -1,0 +1,876 @@
+[
+  {
+    "id": "exemplar-11-math-16-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the letters of the word `ALGORITHM` are arranged at random in a row, what is the probability that the letters `GOR` must remain together as a unit?",
+    "numericalAnswer": "1/72",
+    "solutionSteps": [
+      "`ALGORITHM` has $9$ distinct letters ($9!$ total arrangements).",
+      "Treat `GOR` as $1$ unit: $(9 - 3 + 1) = 7$ units arranged in $7!$ ways (order `GOR` fixed in $1$ way).",
+      "Probability $= \\frac{7!}{9!} = \\frac{1}{9 \\times 8} = \\frac{1}{72}$."
+    ],
+    "hinglishMentorNote": "`GOR` ko exact isi order mein ek unit rakhna hai, toh $7! / 9! = 1/72$.",
+    "shortcutTrick": "$\\frac{7!}{9!} = \\frac{1}{72}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Six new employees, two of whom are married to each other, are to be assigned six desks lined up in a row. What is the probability that the married couple will have non-adjacent desks?",
+    "numericalAnswer": "2/3",
+    "solutionSteps": [
+      "Total arrangements $= 6!$. Adjacent arrangements (bundle couple) $= 5! \\times 2!$.",
+      "$P(\\text{adjacent}) = \\frac{5! \\times 2!}{6!} = \\frac{2}{6} = \\frac{1}{3}$.",
+      "$P(\\text{non-adjacent}) = 1 - \\frac{1}{3} = \\frac{2}{3}$."
+    ],
+    "hinglishMentorNote": "1 mein se adjacent hone ki probability $1/3$ minus karo $\\implies 2/3$.",
+    "shortcutTrick": "$1 - \\frac{2}{6} = \\frac{2}{3}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Suppose an integer from $1$ through $1000$ is chosen at random. Find the probability that the integer is a multiple of $2$ or a multiple of $9$.",
+    "numericalAnswer": "0.556 (556/1000 = 139/250)",
+    "solutionSteps": [
+      "Multiples of $2$: $\\lfloor 1000/2 \\rfloor = 500$; multiples of $9$: $\\lfloor 1000/9 \\rfloor = 111$; multiples of $18$: $\\lfloor 1000/18 \\rfloor = 55$.",
+      "Favourable $= 500 + 111 - 55 = 556$. Probability $= \\frac{556}{1000} = 0.556$."
+    ],
+    "hinglishMentorNote": "$2$ aur $9$ ke common multiples ($18$) ko subtract karna mat bhoolna.",
+    "shortcutTrick": "$\\frac{500 + 111 - 55}{1000} = 0.556$."
+  },
+  {
+    "id": "exemplar-11-math-16-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "An experiment consists of rolling a die until a $2$ appears. (i) How many elements of the sample space correspond to the event that the $2$ appears on the $k$-th roll? (ii) How many correspond to the event that the $2$ appears not later than the $k$-th roll?",
+    "numericalAnswer": "(i) 5^(k-1) (ii) (5^k - 1) / 4",
+    "solutionSteps": [
+      "(i) First $(k - 1)$ rolls can be any of $5$ numbers $\\{1,3,4,5,6\\}$ and $k$-th roll is $2$: $5^{k-1}$ outcomes.",
+      "(ii) Sum $1 + 5 + 5^2 + \\dots + 5^{k-1} = \\frac{5^k - 1}{5 - 1} = \\frac{5^k - 1}{4}$."
+    ],
+    "hinglishMentorNote": "Geometric series $1 + 5 + \\dots + 5^{k-1} = \\frac{5^k - 1}{4}$ banti hai.",
+    "shortcutTrick": "(i) $5^{k-1}$; (ii) GP sum $= \\frac{5^k - 1}{4}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A die is loaded in such a way that each odd number is twice as likely to occur as each even number. Find $P(G)$, where $G$ is the event that a number greater than $3$ occurs on a single roll.",
+    "numericalAnswer": "4/9",
+    "solutionSteps": [
+      "Let $P(\\text{even}) = p$, $P(\\text{odd}) = 2p$. Total: $3(p) + 3(2p) = 9p = 1 \\implies p = \\frac{1}{9}$.",
+      "$G = \\{4, 5, 6\\}$ (two even, one odd): $P(G) = p + 2p + p = 4p = \\frac{4}{9}$."
+    ],
+    "hinglishMentorNote": "3 odd ($2p$) + 3 even ($p$) = $9p = 1 \\implies p = 1/9$, aur $\\{4,5,6\\}$ ka sum $4p = 4/9$.",
+    "shortcutTrick": "Weights $(2,1,2,1,2,1)$ sum to $9$; $G=\\{4,5,6\\}$ sums to $4 \\implies 4/9$."
+  },
+  {
+    "id": "exemplar-11-math-16-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In a large area, the probabilities are $0.87, 0.36, 0.30$ that a family owns a colour TV, a B&W TV, or both. What is the probability that a family owns either one or both kinds of sets?",
+    "numericalAnswer": "0.93",
+    "solutionSteps": [
+      "$P(C \\cup B) = 0.87 + 0.36 - 0.30 = 0.93$."
+    ],
+    "hinglishMentorNote": "$0.87 + 0.36 - 0.30 = 0.93$.",
+    "shortcutTrick": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$."
+  },
+  {
+    "id": "exemplar-11-math-16-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are mutually exclusive events, $P(A) = 0.35$ and $P(B) = 0.45$, find: (a) $P(A')$ (b) $P(B')$ (c) $P(A \\cup B)$ (d) $P(A \\cap B)$ (e) $P(A \\cap B')$ (f) $P(A' \\cap B')$.",
+    "numericalAnswer": "(a) 0.65 (b) 0.55 (c) 0.80 (d) 0 (e) 0.35 (f) 0.20",
+    "solutionSteps": [
+      "(a) $1 - 0.35 = 0.65$; (b) $1 - 0.45 = 0.55$; (d) mutually exclusive $\\implies 0$.",
+      "(c) $0.35 + 0.45 = 0.80$; (e) $P(A) - 0 = 0.35$; (f) $1 - P(A \\cup B) = 1 - 0.80 = 0.20$."
+    ],
+    "hinglishMentorNote": "Mutually exclusive mein $P(A \\cap B) = 0$ hota hai.",
+    "shortcutTrick": "Use $P(A \\cap B) = 0$."
+  },
+  {
+    "id": "exemplar-11-math-16-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Surgeries rated very complex, complex, routine, simple, very simple have probabilities $0.15, 0.20, 0.31, 0.26, 0.08$. Find probabilities of: (a) complex or very complex (b) neither very complex nor very simple (c) routine or complex (d) routine or simple.",
+    "numericalAnswer": "(a) 0.35 (b) 0.77 (c) 0.51 (d) 0.57",
+    "solutionSteps": [
+      "(a) $0.20 + 0.15 = 0.35$; (b) $1 - (0.15 + 0.08) = 0.77$.",
+      "(c) $0.31 + 0.20 = 0.51$; (d) $0.31 + 0.26 = 0.57$."
+    ],
+    "hinglishMentorNote": "Categories mutually exclusive hain, isliye seedha add karo.",
+    "shortcutTrick": "Add disjoint probabilities."
+  },
+  {
+    "id": "exemplar-11-math-16-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Four candidates $A, B, C, D$ applied. $A$ is twice as likely as $B$, $B$ and $C$ have equal chances, and $C$ is twice as likely as $D$. Find: (a) $P(C)$ (b) $P(\\text{not } A)$.",
+    "numericalAnswer": "(a) 2/9 (b) 5/9",
+    "solutionSteps": [
+      "Let $P(D) = p \\implies P(C) = P(B) = 2p, P(A) = 4p$.",
+      "Sum $= 4p + 2p + 2p + p = 9p = 1 \\implies p = \\frac{1}{9}$.",
+      "(a) $P(C) = \\frac{2}{9}$; (b) $P(A') = 1 - \\frac{4}{9} = \\frac{5}{9}$."
+    ],
+    "hinglishMentorNote": "Ratios $4:2:2:1$ (sum $= 9$) se $P(C) = 2/9$ aur $P(A') = 5/9$.",
+    "shortcutTrick": "Weights $4:2:2:1$."
+  },
+  {
+    "id": "exemplar-11-math-16-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "John, Rita, Aslam, or Gurpreet will be promoted. John = Gurpreet, Rita = $2\\times$ John, Aslam = $4\\times$ John. (a) Find individual probabilities (b) Find $P(\\text{John or Gurpreet})$. ",
+    "numericalAnswer": "(a) 1/8, 1/4, 1/2, 1/8 (b) 1/4",
+    "solutionSteps": [
+      "Let $P(\\text{John}) = p = P(\\text{Gurpreet})$, $P(\\text{Rita}) = 2p$, $P(\\text{Aslam}) = 4p$.",
+      "Sum $= 8p = 1 \\implies p = \\frac{1}{8}$. Thus $1/8, 1/4, 1/2, 1/8$, and (b) $P(A) = 1/8 + 1/8 = 1/4$."
+    ],
+    "hinglishMentorNote": "Weights $1:2:4:1$ (sum $= 8$).",
+    "shortcutTrick": "$8p = 1 \\implies p = 1/8$."
+  },
+  {
+    "id": "exemplar-11-math-16-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In a Venn diagram for three events $A, B, C$: $P(A \\text{ only}) = 0.13$, $P(B \\text{ only}) = 0.10$, $P(C \\text{ only}) = 0.28$, $P(A \\cap B \\text{ only}) = 0.07$, $P(B \\cap C \\text{ only}) = 0.15$, $P(A \\cap C) = 0$, $P(A \\cap B \\cap C) = 0$. Find: (a) $P(A)$ (b) $P(B \\cap C')$ (c) $P(A \\cup B)$ (d) $P(A \\cap B')$ (e) $P(B \\cap C)$ (f) Exactly one of the three.",
+    "numericalAnswer": "(a) 0.20 (b) 0.17 (c) 0.45 (d) 0.13 (e) 0.15 (f) 0.51",
+    "solutionSteps": [
+      "Note: $P(A) = 0.13 + 0.07 = 0.20$; $P(B \\cap C') = 0.10 + 0.07 = 0.17$; $P(A \\cup B) = 0.13 + 0.07 + 0.10 + 0.15 = 0.45$.",
+      "$P(A \\cap B') = 0.13$; $P(B \\cap C) = 0.15$; Exactly one $= 0.13 + 0.10 + 0.28 = 0.51$."
+    ],
+    "hinglishMentorNote": "Missing Venn diagram ke saare region values ab prompt mein hi de diye gaye hain!",
+    "shortcutTrick": "Sum respective disjoint Venn regions.",
+    "promptImage": "/exemplar_imgs/class11-math-ch16/fig_2.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-11-math-16-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Urn I has $B_1, B_2, W$. Urn II has $B, W_1, W_2$. One urn is chosen at random, then two balls are drawn without replacement. (a) Write sample space (b) Probability two black balls are chosen?",
+    "numericalAnswer": "(b) 1/6 (and opposite colour = 2/3)",
+    "solutionSteps": [
+      "(a) $12$ equally likely outcomes ($6$ from Urn I, $6$ from Urn II): $\\{B_1B_2, B_2B_1, B_1W, WB_1, B_2W, WB_2, BW_1, W_1B, BW_2, W_2B, W_1W_2, W_2W_1\\}$.",
+      "(b) Two black balls ($B_1B_2, B_2B_1$): $\\frac{2}{12} = \\frac{1}{6}$. Opposite colour ($8$ outcomes): $\\frac{8}{12} = \\frac{2}{3}$."
+    ],
+    "hinglishMentorNote": "Dono urns mein 3-3 balls hain, toh $3 \\times 2 = 6$ outcomes per urn, total $12$ equally likely outcomes.",
+    "shortcutTrick": "$\\frac{1}{2} \\cdot \\frac{1}{3} + \\frac{1}{2} \\cdot 0 = \\frac{1}{6}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A bag contains $8$ red and $5$ white balls. Three balls are drawn at random. Find the probability that: (a) all three are white (b) all three are red (c) one is red and two are white.",
+    "numericalAnswer": "(a) 5/143 (b) 28/143 (c) 40/143",
+    "solutionSteps": [
+      "Total ways $= {^{13}C_3} = 286$.",
+      "(a) $\\frac{^5C_3}{286} = \\frac{10}{286} = \\frac{5}{143}$. (b) $\\frac{^8C_3}{286} = \\frac{56}{286} = \\frac{28}{143}$. (c) $\\frac{^8C_1 \\cdot ^5C_2}{286} = \\frac{80}{286} = \\frac{40}{143}$."
+    ],
+    "hinglishMentorNote": "Total $^{13}C_3 = 286$; har numerator ko $2$ se divide karne par denominator $143$ aata hai.",
+    "shortcutTrick": "Denominator $^{13}C_3 = 286$."
+  },
+  {
+    "id": "exemplar-11-math-16-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the letters of the word `ASSASSINATION` are arranged at random, find the probability that: (a) four S's come consecutively (b) two I's and two N's come together (c) all A's are not coming together (d) no two A's are coming together.",
+    "numericalAnswer": "(a) 2/143 (b) 2/143 (c) 25/26 (d) 15/26",
+    "solutionSteps": [
+      "Total letters $= 13$ ($3$ A, $4$ S, $2$ I, $2$ N, $1$ T, $1$ O). Total $= \\frac{13!}{3!4!2!2!}$.",
+      "(a) Bundle 4 S's: $\\frac{10!/(3!2!2!)}{13!/(3!4!2!2!)} = \\frac{4! \\cdot 10!}{13!} = \\frac{24}{1716} = \\frac{2}{143}$.",
+      "(b) Bundle (I,I,N,N) as 1 unit ($10$ units, internal $\\frac{4!}{2!2!} = 6$): $\\frac{6 \\cdot 10! \\cdot 2!2!}{13!} = \\frac{2}{143}$.",
+      "(c) $1 - \\frac{11!\\cdot 3!}{13!} = 1 - \\frac{1}{26} = \\frac{25}{26}$.",
+      "(d) Arrange 10 non-A's, place 3 A's in 11 gaps: $\\frac{^{11}C_3 \\cdot 10! \\cdot 3!}{13!} = \\frac{165 \\cdot 6}{1716} = \\frac{15}{26}$."
+    ],
+    "hinglishMentorNote": "Note: (d) mein $11$ gaps hain aur $3$ A's, toh $^{11}C_3 / {^{13}C_3} = 165/286 = 15/26$ direct aata hai!",
+    "shortcutTrick": "For (c) $1 - \\frac{1}{^{13}C_3} \\dots$ wait: $\\frac{11}{^{13}C_3} = \\frac{1}{26}$, and for (d) $\\frac{^{11}C_3}{^{13}C_3} = \\frac{15}{26}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A card is drawn from a deck of $52$ cards. Find the probability of getting a king or a heart or a red card.",
+    "numericalAnswer": "7/13 (28/52)",
+    "solutionSteps": [
+      "All hearts ($13$) are already red ($26$). Red cards + black kings $= 26 + 2 = 28$.",
+      "Probability $= \\frac{28}{52} = \\frac{7}{13}$."
+    ],
+    "hinglishMentorNote": "Hearts toh red cards ke andar hi aa jaate hain, toh bas $26$ red $+ 2$ black kings $= 28$ cards!",
+    "shortcutTrick": "$\\frac{26 + 2}{52} = \\frac{7}{13}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Sample space has $e_1 \\dots e_9$ with $P(e_1)=P(e_2)=0.08$, $P(e_3)=P(e_4)=P(e_5)=0.1$, $P(e_6)=P(e_7)=0.2$, $P(e_8)=P(e_9)=0.07$. $A=\\{e_1,e_5,e_8\\}, B=\\{e_2,e_5,e_8,e_9\\}$. Find: (a) $P(A), P(B), P(A\\cap B)$ (b) $P(A\\cup B)$ (c) $A\\cup B$ (d) $P(B')$.",
+    "numericalAnswer": "(a) 0.25, 0.32, 0.17 (b) 0.40 (c) 0.40 (d) 0.68",
+    "solutionSteps": [
+      "(a) $P(A) = 0.08+0.1+0.07 = 0.25$; $P(B) = 0.08+0.1+0.07+0.07 = 0.32$; $P(A\\cap B) = P(\\{e_5, e_8\\}) = 0.17$.",
+      "(b) $0.25 + 0.32 - 0.17 = 0.40$. (d) $1 - 0.32 = 0.68$."
+    ],
+    "hinglishMentorNote": "Elementary probabilities ko add karke addition theorem verify karna hai.",
+    "shortcutTrick": "$0.25 + 0.32 - 0.17 = 0.40$."
+  },
+  {
+    "id": "exemplar-11-math-16-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine the probability $p$ for each: (a) An odd number on a single die toss (b) At least one head in two coin tosses (c) A king, $9$ of hearts, or $3$ of spades from $52$ cards (d) Sum of $6$ in a single toss of two dice.",
+    "numericalAnswer": "(a) 1/2 (b) 3/4 (c) 3/26 (d) 5/36",
+    "solutionSteps": [
+      "(a) $3/6 = 1/2$; (b) $3/4$; (c) $(4 + 1 + 1)/52 = 6/52 = 3/26$; (d) $(1,5),(2,4),(3,3),(4,2),(5,1) \\implies 5/36$."
+    ],
+    "hinglishMentorNote": "(c) mein $4$ kings $+ 1 + 1 = 6$ cards hain (koi overlap nahi).",
+    "shortcutTrick": "(c) $6/52 = 3/26$; (d) $5/36$."
+  },
+  {
+    "id": "exemplar-11-math-16-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q18",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a non-leap year, the probability of having $53$ Tuesdays or $53$ Wednesdays is:",
+    "options": [
+      "1/7",
+      "2/7",
+      "3/7",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "A non-leap year has $365 = 52 \\times 7 + 1$ day. The $1$ extra day can be any of $7$ weekdays; $2$ of them (Tuesday, Wednesday) are favourable: $\\frac{2}{7}$ (Option B)."
+    ],
+    "hinglishMentorNote": "Non-leap year mein 1 extra din hota hai, aur \"Tuesday OR Wednesday\" mein 2 choices: $2/7$.",
+    "shortcutTrick": "$2$ favourable days out of $7 \\implies 2/7$."
+  },
+  {
+    "id": "exemplar-11-math-16-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q19",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Three numbers are chosen from $1$ to $20$. Find the probability that they are NOT consecutive:",
+    "options": [
+      "186/190",
+      "187/190",
+      "188/190",
+      "18 / 20C3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Total ways $= {^{20}C_3} = 1140$. Consecutive triplets: $(1,2,3), \\dots, (18,19,20)$ ($18$ ways).",
+      "Not consecutive $= 1 - \\frac{18}{1140} = 1 - \\frac{3}{190} = \\frac{187}{190}$ (Option B)."
+    ],
+    "hinglishMentorNote": "Question mein \"NOT consecutive\" pucha hai: $1 - \\frac{18}{1140} = \\frac{187}{190}$.",
+    "shortcutTrick": "$1 - \\frac{18}{1140} = \\frac{187}{190}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q20",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "While shuffling a pack of $52$ playing cards, $2$ are accidentally dropped. Find the probability that the missing cards are of different colours:",
+    "options": [
+      "29/52",
+      "1/2",
+      "26/51",
+      "27/51"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P = \\frac{^{26}C_1 \\times {^{26}C_1}}{^{52}C_2} = \\frac{26 \\times 26}{26 \\times 51} = \\frac{26}{51}$ (Option C)."
+    ],
+    "hinglishMentorNote": "Pehla card koi bhi ho, dusra opposite colour ($26$ cards out of $51$) hona chahiye $\\implies 26/51$!",
+    "shortcutTrick": "$1 \\times \\frac{26}{51} = \\frac{26}{51}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q21",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Seven persons are to be seated in a row. The probability that two particular persons sit next to each other is:",
+    "options": [
+      "1/3",
+      "1/6",
+      "2/7",
+      "1/2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$\\frac{6! \\times 2!}{7!} = \\frac{2}{7}$ (Option C)."
+    ],
+    "hinglishMentorNote": "Bundle 2 persons $\\implies 6! \\times 2! / 7! = 2/7$.",
+    "shortcutTrick": "$\\frac{2}{7}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q22",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Without repetition of digits, four-digit numbers are formed with the digits $0, 2, 3, 5$. The probability of such a number being divisible by $5$ is:",
+    "options": [
+      "1/5",
+      "4/5",
+      "1/30",
+      "5/9"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Total $4$-digit numbers (first digit $\\neq 0$) $= 3 \\times 3 \\times 2 \\times 1 = 18$.",
+      "Divisible by $5$: ending in $0$ ($3! = 6$) or ending in $5$ ($2 \\times 2 \\times 1 = 4$). Total $= 10$.",
+      "Probability $= \\frac{10}{18} = \\frac{5}{9}$ (Option D)."
+    ],
+    "hinglishMentorNote": "Last digit $0$ wale $6$ numbers aur $5$ wale $4$ numbers: $10/18 = 5/9$.",
+    "shortcutTrick": "$\\frac{6 + 4}{18} = \\frac{5}{9}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q23",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are mutually exclusive events, then:",
+    "options": [
+      "P(A) ≤ P(B)",
+      "P(A) ≤ P(B')",
+      "P(A) ≥ P(B')",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Mutually exclusive means $A \\cap B = \\phi \\implies A \\subset B' \\implies P(A) \\le P(B')$ (Option B)."
+    ],
+    "hinglishMentorNote": "Mutually exclusive events mein $A$ hamesha $B'$ ke andar hota hai, isliye $P(A) \\le P(B')$.",
+    "shortcutTrick": "$A \\cap B = \\phi \\implies A \\subset B' \\implies P(A) \\le P(B')$."
+  },
+  {
+    "id": "exemplar-11-math-16-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q24",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $P(A \\cup B) = P(A \\cap B)$ for any two events $A$ and $B$, then:",
+    "options": [
+      "P(A) < P(B)",
+      "P(A) > P(B)",
+      "P(A) = P(B)",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = P(A \\cap B) \\implies (P(A) - P(A\\cap B)) + (P(B) - P(A\\cap B)) = 0$.",
+      "Since both terms are $\\ge 0$, both must be $0$, so $P(A) = P(B) = P(A \\cap B)$ (Option C)."
+    ],
+    "hinglishMentorNote": "Union aur intersection ki probability tabhi barabar hoti hai jab $P(A) = P(B)$.",
+    "shortcutTrick": "$P(A - B) + P(B - A) = 0 \\implies P(A) = P(B)$."
+  },
+  {
+    "id": "exemplar-11-math-16-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q25",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$6$ boys and $6$ girls sit in a row at random. The probability that all the girls sit together is:",
+    "options": [
+      "1/432",
+      "12/431",
+      "1/132",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$\\frac{7! \\times 6!}{12!} = \\frac{6 \\times 5 \\times 4 \\times 3 \\times 2}{12 \\times 11 \\times 10 \\times 9 \\times 8} = \\frac{1}{132}$ (Option C)."
+    ],
+    "hinglishMentorNote": "6 girls ko 1 bundle maan kar $\\frac{7!6!}{12!} = \\frac{1}{132}$.",
+    "shortcutTrick": "$\\frac{6!}{12 \\cdot 11 \\cdot 10 \\cdot 9 \\cdot 8} = \\frac{1}{132}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A single letter is selected at random from the word `PROBABILITY`. The probability that it is a vowel is:",
+    "options": [
+      "1/3",
+      "4/11",
+      "2/11",
+      "3/11"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Total letters $= 11$; vowels are O, A, I, I ($4$). Probability $= \\frac{4}{11}$ (Option B)."
+    ],
+    "hinglishMentorNote": "`PROBABILITY` mein 11 letters hain aur 4 vowels (O, A, I, I).",
+    "shortcutTrick": "$4/11$."
+  },
+  {
+    "id": "exemplar-11-math-16-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q27",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the probability for $A$ to fail in an examination is $0.2$ and that for $B$ is $0.3$, then the probability that either $A$ or $B$ fails is:",
+    "options": [
+      "> 0.5",
+      "0.5",
+      "≤ 0.5",
+      "0"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0.5 - P(A \\cap B) \\le 0.5$ (Option C)."
+    ],
+    "hinglishMentorNote": "Independence diya nahi hai, isliye $P(A \\cup B) \\le 0.2 + 0.3 = 0.5$.",
+    "shortcutTrick": "$P(A \\cup B) \\le P(A) + P(B) = 0.5$."
+  },
+  {
+    "id": "exemplar-11-math-16-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The probability that at least one of the events $A$ and $B$ occurs is $0.6$. If $A$ and $B$ occur simultaneously with probability $0.2$, then $P(\\bar{A}) + P(\\bar{B})$ is:",
+    "options": [
+      "0.4",
+      "0.8",
+      "1.2",
+      "1.6"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P(A) + P(B) = P(A \\cup B) + P(A \\cap B) = 0.6 + 0.2 = 0.8$.",
+      "$P(\\bar{A}) + P(\\bar{B}) = 2 - (P(A) + P(B)) = 2 - 0.8 = 1.2$ (Option C)."
+    ],
+    "hinglishMentorNote": "Question mein $P(\\bar{A}) + P(\\bar{B})$ pucha hai, toh $2 - 0.8 = 1.2$ aayega!",
+    "shortcutTrick": "$2 - (0.6 + 0.2) = 1.2$."
+  },
+  {
+    "id": "exemplar-11-math-16-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $M$ and $N$ are any two events, the probability that at least one of them occurs is:",
+    "options": [
+      "P(M) + P(N) - 2P(M ∩ N)",
+      "P(M) + P(N) - P(M ∩ N)",
+      "P(M) + P(N) + P(M ∩ N)",
+      "P(M) + P(N) + 2P(M ∩ N)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Addition theorem: $P(M \\cup N) = P(M) + P(N) - P(M \\cap N)$ (Option B)."
+    ],
+    "hinglishMentorNote": "Standard addition rule: $P(M) + P(N) - P(M \\cap N)$.",
+    "shortcutTrick": "Addition theorem."
+  },
+  {
+    "id": "exemplar-11-math-16-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The probability that a person visiting a zoo will see the giraffe is $0.72$, the bears is $0.84$ and both is $0.52$.",
+    "numericalAnswer": "False (P(G ∪ B) = 0.72 + 0.84 - 0.52 = 1.04 > 1)",
+    "solutionSteps": [
+      "$P(G \\cup B) = 0.72 + 0.84 - 0.52 = 1.04 > 1$, which is impossible. Hence False."
+    ],
+    "hinglishMentorNote": "Union ki probability $1$ se badi ($1.04$) aa rahi hai, jo impossible hai!",
+    "shortcutTrick": "$0.72 + 0.84 - 0.52 = 1.04 > 1$."
+  },
+  {
+    "id": "exemplar-11-math-16-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The probability that a student will pass is $0.73$, get a compartment is $0.13$, and either pass or get compartment is $0.96$.",
+    "numericalAnswer": "False (mutually exclusive sum = 0.86 ≠ 0.96)",
+    "solutionSteps": [
+      "Pass and compartment are mutually exclusive, so $P(P \\cup C) = 0.73 + 0.13 = 0.86 \\neq 0.96$. Hence False."
+    ],
+    "hinglishMentorNote": "$0.73 + 0.13 = 0.86 \\neq 0.96$, isliye False.",
+    "shortcutTrick": "$0.73 + 0.13 = 0.86 \\neq 0.96$."
+  },
+  {
+    "id": "exemplar-11-math-16-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The probabilities that a typist makes $0, 1, 2, 3, 4, 5\\text{ or more}$ mistakes are $0.12, 0.25, 0.36, 0.14, 0.08, 0.11$.",
+    "numericalAnswer": "False (sum = 1.06 ≠ 1)",
+    "solutionSteps": [
+      "Sum $= 0.12 + 0.25 + 0.36 + 0.14 + 0.08 + 0.11 = 1.06 \\neq 1$. Hence False."
+    ],
+    "hinglishMentorNote": "Exhaustive outcomes ka sum $1.06 > 1$ aa raha hai!",
+    "shortcutTrick": "Total sum $= 1.06 \\neq 1$."
+  },
+  {
+    "id": "exemplar-11-math-16-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $P(A) = 0.5$ and $P(A \\cap B) \\le 0.3$, is it possible that $P(B) = 0.7$?",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "For $P(A)=0.5, P(B)=0.7$, we need $P(A\\cap B) \\ge 0.5 + 0.7 - 1 = 0.2$, which is compatible with $P(A\\cap B) \\le 0.3$ (e.g. $0.25$). Hence True."
+    ],
+    "hinglishMentorNote": "$P(A \\cap B)$ ki range $[0.2, 0.5]$ hai, jo $\\le 0.3$ ke saath possible hai!",
+    "shortcutTrick": "$0.2 \\le P(A\\cap B) \\le 0.3$ is feasible."
+  },
+  {
+    "id": "exemplar-11-math-16-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The probability of intersection of two events $A$ and $B$ is always less than or equal to that of event $A$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Since $A \\cap B \\subset A$, $P(A \\cap B) \\le P(A)$ always holds (True)."
+    ],
+    "hinglishMentorNote": "$A \\cap B \\subset A \\implies P(A \\cap B) \\le P(A)$.",
+    "shortcutTrick": "$A \\cap B \\subset A$."
+  },
+  {
+    "id": "exemplar-11-math-16-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: $P(A) = 0.7$, $P(B) = 0.3$, and $P(A \\cap B) = 0.4$.",
+    "numericalAnswer": "False (P(A ∩ B) ≤ P(B) = 0.3)",
+    "solutionSteps": [
+      "$P(A \\cap B) \\le \\min(P(A), P(B)) = 0.3$, so $0.4$ is impossible (False)."
+    ],
+    "hinglishMentorNote": "Intersection kabhi $B$ ($0.3$) se bada ($0.4$) nahi ho sakta!",
+    "shortcutTrick": "$0.4 > 0.3 = P(B)$."
+  },
+  {
+    "id": "exemplar-11-math-16-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The sum of probabilities of two students getting distinction in their final examinations is $1.2$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "These are two independent/non-mutually-exclusive events (both can get distinction), so $P(A) + P(B)$ can exceed $1$ (up to $2$). Hence True."
+    ],
+    "hinglishMentorNote": "Dono students ek saath distinction laa sakte hain, isliye $P(A) + P(B) = 1.2$ bilkul possible hai!",
+    "shortcutTrick": "Non-mutually-exclusive events can have $P(A)+P(B) \\le 2$."
+  },
+  {
+    "id": "exemplar-11-math-16-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The probability that the home team wins is $0.77$, ties is $0.08$, and loses is ______________.",
+    "numericalAnswer": "0.15",
+    "solutionSteps": [
+      "$1 - (0.77 + 0.08) = 1 - 0.85 = 0.15$."
+    ],
+    "hinglishMentorNote": "$1 - 0.85 = 0.15$.",
+    "shortcutTrick": "$1 - 0.85 = 0.15$."
+  },
+  {
+    "id": "exemplar-11-math-16-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $e_1, e_2, e_3, e_4$ are the four elementary outcomes in a sample space and $P(e_1) = 0.1, P(e_2) = 0.5, P(e_3) = 0.1$, then $P(e_4) =$ ______________.",
+    "numericalAnswer": "0.3",
+    "solutionSteps": [
+      "$1 - (0.1 + 0.5 + 0.1) = 0.3$."
+    ],
+    "hinglishMentorNote": "$1 - 0.7 = 0.3$.",
+    "shortcutTrick": "$1 - 0.7 = 0.3$."
+  },
+  {
+    "id": "exemplar-11-math-16-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: Let $S = \\{1, 2, 3, 4, 5, 6\\}$ and $E = \\{1, 3, 5\\}$, then $E' =$ ______________.",
+    "numericalAnswer": "{2, 4, 6}",
+    "solutionSteps": [
+      "$E' = S - E = \\{2, 4, 6\\}$."
+    ],
+    "hinglishMentorNote": "Complement $E' = \\{2, 4, 6\\}$.",
+    "shortcutTrick": "$S - E = \\{2, 4, 6\\}$."
+  },
+  {
+    "id": "exemplar-11-math-16-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $P(A) = 0.3, P(B) = 0.2$ and $P(A \\cap B) = 0.1$, then $P(A \\cap B') =$ ______________.",
+    "numericalAnswer": "0.2",
+    "solutionSteps": [
+      "$P(A \\cap B') = P(A) - P(A \\cap B) = 0.3 - 0.1 = 0.2$."
+    ],
+    "hinglishMentorNote": "$P(A - B) = P(A) - P(A \\cap B) = 0.2$.",
+    "shortcutTrick": "$0.3 - 0.1 = 0.2$."
+  },
+  {
+    "id": "exemplar-11-math-16-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: $P(A) = 0.5$, $P(B) = 0.3$. If $A$ and $B$ are mutually exclusive, then the probability of neither $A$ nor $B$ is ______________.",
+    "numericalAnswer": "0.2",
+    "solutionSteps": [
+      "$1 - (0.5 + 0.3) = 0.2$."
+    ],
+    "hinglishMentorNote": "$1 - 0.8 = 0.2$.",
+    "shortcutTrick": "$1 - 0.8 = 0.2$."
+  },
+  {
+    "id": "exemplar-11-math-16-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Match probability with description: (a) $0.95$ (b) $0.02$ (c) $-0.3$ (d) $0.5$ (e) $0$ with (i) An incorrect assignment (ii) No chance of happening (iii) As much chance of happening as not (iv) Very likely to happen (v) Very little chance of happening.",
+    "numericalAnswer": "(a)↔(iv), (b)↔(v), (c)↔(i), (d)↔(iii), (e)↔(ii)",
+    "solutionSteps": [
+      "(a) $0.95 \\to$ very likely; (b) $0.02 \\to$ very little; (c) $-0.3 \\to$ invalid; (d) $0.5 \\to$ 50-50; (e) $0 \\to$ impossible."
+    ],
+    "hinglishMentorNote": "Negative probability ($-0.3$) hamesha invalid hoti hai.",
+    "shortcutTrick": "Direct probability intuition."
+  },
+  {
+    "id": "exemplar-11-math-16-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-16",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 16 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Match the following: (a) $E_1, E_2$ mutually exclusive (b) mutually exclusive and exhaustive (c) $E_1, E_2$ have common outcomes (d) $E_1 \\subset E_2$ with (i) $E_1 \\cap E_2 = E_1$ (ii) $(E_1 - E_2) \\cup (E_1 \\cap E_2) = E_1$ (iii) $E_1 \\cap E_2 = \\phi, E_1 \\cup E_2 = S$ (iv) $E_1 \\cap E_2 = \\phi$.",
+    "numericalAnswer": "(a)↔(iv), (b)↔(iii), (c)↔(ii), (d)↔(i)",
+    "solutionSteps": [
+      "(a)↔(iv), (b)↔(iii), (c)↔(ii), (d)↔(i)."
+    ],
+    "hinglishMentorNote": "Set-theoretic probability relations.",
+    "shortcutTrick": "Standard event definitions."
+  }
+]

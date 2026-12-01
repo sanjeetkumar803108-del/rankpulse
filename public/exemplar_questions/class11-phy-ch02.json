@@ -1,0 +1,997 @@
+[
+  {
+    "id": "exemplar-11-phy-02-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The number of significant figures in 0.06900 is",
+    "options": [
+      "5",
+      "4",
+      "2",
+      "3"
+    ],
+    "solutionSteps": [
+      "In a number less than $1$, all leading zeros to the left of the first non-zero digit (both before and immediately after the decimal point) are NOT significant. Thus, the leading zeros in $0.06900$ are excluded.",
+      "All non-zero digits ($6$ and $9$) and all trailing zeros after a decimal point to the right of a non-zero digit ($00$) ARE significant.",
+      "Counting the significant digits in $0.06900$ gives $6, 9, 0, 0$, which is $4$ significant figures (Option B)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.1.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The sum of the numbers 436.32, 227.2 and 0.301 in appropriate significant figures is",
+    "options": [
+      "663.821",
+      "664",
+      "663.8",
+      "663.82"
+    ],
+    "solutionSteps": [
+      "Add the three numbers directly: $436.32 + 227.2 + 0.301 = 663.821$.",
+      "By the standard addition rule for significant figures, the sum should retain the fewest decimal places among the inputs ($1$ decimal place from $227.2$), giving $663.8$.",
+      "Rounding $663.8$ to the nearest whole number ($3$ significant figures, as used in the NCERT Exemplar key since the first dropped digit $8 > 5$) yields $664$, matching Option (B)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.2.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The mass and volume of a body are 4.237 g and 2.5 cm3, respectively. The density of the material of the body in correct significant figures is",
+    "options": [
+      "1.6048 g cm–3",
+      "1.69 g cm–3",
+      "1.7 g cm–3",
+      "1.695 g cm–3"
+    ],
+    "solutionSteps": [
+      "Calculate density using $\\rho = \\frac{m}{V} = \\frac{4.237\\text{ g}}{2.5\\text{ cm}^3} = 1.6948\\text{ g cm}^{-3}$.",
+      "For multiplication and division, the final answer must keep as many significant figures as the measurement with the fewest significant figures: $4.237\\text{ g}$ has $4$ significant figures, while $2.5\\text{ cm}^3$ has only $2$.",
+      "Rounding $1.6948\\text{ g cm}^{-3}$ to $2$ significant figures gives $1.7\\text{ g cm}^{-3}$, which is Option (C)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.3.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The numbers 2.745 and 2.735 on rounding off to 3 significant figures will give",
+    "options": [
+      "2.75 and 2.74",
+      "2.74 and 2.73",
+      "2.75 and 2.73",
+      "2.74 and 2.74"
+    ],
+    "solutionSteps": [
+      "When the digit to be dropped is $5$ (with no non-zero digits after it), the preceding digit stays unchanged if it is even and increases by $1$ if it is odd.",
+      "For $2.745$, the digit to be dropped is $5$ and the preceding digit is $4$ (even), so it remains unchanged: $2.74$.",
+      "For $2.735$, the digit to be dropped is $5$ and the preceding digit is $3$ (odd), so it increases by $1$: $2.74$. Thus both numbers round to $2.74$ and $2.74$ (Option D)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.4.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The length and breadth of a rectangular sheet are 16.2 cm and 10.1cm, respectively. The area of the sheet in appropriate significant figures and error is",
+    "options": [
+      "164 ± 3 cm2",
+      "163.62 ± 2.6 cm2",
+      "163.6 ± 2.6 cm2",
+      "163.62 ± 3 cm2"
+    ],
+    "solutionSteps": [
+      "Compute the area $A = l \\times b = 16.2\\text{ cm} \\times 10.1\\text{ cm} = 163.62\\text{ cm}^2$. Since both $l$ and $b$ have $3$ significant figures, round $A$ to $3$ significant figures: $164\\text{ cm}^2$.",
+      "Taking the absolute error in each measurement as one unit in the last decimal place ($\\Delta l = 0.1\\text{ cm}$ and $\\Delta b = 0.1\\text{ cm}$), the fractional error is $\\frac{\\Delta A}{A} = \\frac{\\Delta l}{l} + \\frac{\\Delta b}{b} = \\frac{0.1}{16.2} + \\frac{0.1}{10.1} \\approx 0.00617 + 0.00990 = 0.01607$.",
+      "The absolute error is $\\Delta A = 163.62 \\times 0.01607 \\approx 2.63\\text{ cm}^2$, which rounds to $1$ significant figure as $3\\text{ cm}^2$. Hence the area is $164 \\pm 3\\text{ cm}^2$ (Option A)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.5.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Which of the following pairs of physical quantities does not have same dimensional formula?",
+    "options": [
+      "Work and torque.",
+      "Angular momentum and Planck’s constant.",
+      "Tension and surface tension.",
+      "Impulse and linear momentum."
+    ],
+    "solutionSteps": [
+      "Check the pairs that share identical dimensions: work and torque both have $[M^1 L^2 T^{-2}]$; angular momentum ($mvr$) and Planck's constant ($E/\\nu$) both have $[M^1 L^2 T^{-1}]$; impulse ($F\\Delta t$) and linear momentum ($mv$) both have $[M^1 L^1 T^{-1}]$.",
+      "For Option (C), tension is a force with dimensional formula $[M^1 L^1 T^{-2}]$, whereas surface tension is force per unit length ($F/l$).",
+      "Therefore, surface tension has dimensions $\\frac{[M^1 L^1 T^{-2}]}{[L]} = [M^1 L^0 T^{-2}]$, which differs from tension, making Option (C) the correct answer."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.6.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.7",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Measure of two quantities along with the precision of respective measuring instrument is A = 2.5 m s–1 ± 0.5 m s–1 B = 0.10 s ± 0.01 s The value of A B will be",
+    "options": [
+      "(0.25 ± 0.08) m",
+      "(0.25 ± 0.5) m",
+      "(0.25 ± 0.05) m",
+      "(0.25 ± 0.135) m"
+    ],
+    "solutionSteps": [
+      "Compute the central value of the product: $AB = (2.5\\text{ m s}^{-1})(0.10\\text{ s}) = 0.25\\text{ m}$ ($2$ significant figures, matching both $A$ and $B$).",
+      "For a product $X = AB$, the maximum fractional error adds: $\\frac{\\Delta X}{X} = \\frac{\\Delta A}{A} + \\frac{\\Delta B}{B} = \\frac{0.5}{2.5} + \\frac{0.01}{0.10} = 0.2 + 0.1 = 0.3$.",
+      "The absolute error is $\\Delta X = 0.3 \\times 0.25\\text{ m} = 0.075\\text{ m}$, which rounds to two decimal places (matching $0.25\\text{ m}$) as $0.08\\text{ m}$. Thus $AB = (0.25 \\pm 0.08)\\text{ m}$ (Option A)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.7.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.8",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "You measure two quantities as A = 1.0 m ± 0.2 m, B = 2.0 m ± 0.2 m. We should report correct value for as:",
+    "options": [
+      "1.4 m ± 0.4 m",
+      "1.41m ± 0.15 m",
+      "1.4m ± 0.3 m",
+      "1.4m ± 0.2 m AB"
+    ],
+    "solutionSteps": [
+      "The expression being evaluated is $Y = \\sqrt{AB}$. Its central value is $Y = \\sqrt{1.0\\text{ m} \\times 2.0\\text{ m}} = \\sqrt{2}\\text{ m} \\approx 1.414\\text{ m}$, which rounds to $2$ significant figures as $1.4\\text{ m}$.",
+      "For $Y = (AB)^{1/2}$, the fractional error is $\\frac{\\Delta Y}{Y} = \\frac{1}{2}\\left(\\frac{\\Delta A}{A} + \\frac{\\Delta B}{B}\\right) = \\frac{1}{2}\\left(\\frac{0.2}{1.0} + \\frac{0.2}{2.0}\\right) = \\frac{1}{2}(0.2 + 0.1) = 0.15$.",
+      "Multiplying gives $\\Delta Y = 0.15 \\times 1.414\\text{ m} \\approx 0.212\\text{ m}$, which rounds to $0.2\\text{ m}$ ($1$ decimal place). Thus $\\sqrt{AB}$ is reported as $1.4\\text{ m} \\pm 0.2\\text{ m}$ (Option D)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.8.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.9",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Which of the following measurements is most precise?",
+    "options": [
+      "5.00 mm",
+      "5.00 cm",
+      "5.00 m",
+      "5.00 km."
+    ],
+    "solutionSteps": [
+      "Precision reflects the smallest resolution (least count) of the measuring instrument, shown by the smallest place value in the reported number.",
+      "Compare the resolution of each option in metres: $0.01\\text{ mm} = 10^{-5}\\text{ m}$, $0.01\\text{ cm} = 10^{-4}\\text{ m}$, $0.01\\text{ m} = 10^{-2}\\text{ m}$, and $0.01\\text{ km} = 10\\text{ m}$.",
+      "Since $5.00\\text{ mm}$ has the smallest least count ($10^{-5}\\text{ m}$), it is the most precise measurement (Option A)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.9.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.10",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The mean length of an object is 5 cm. Which of the following measurements is most accurate?",
+    "options": [
+      "4.9 cm",
+      "4.805 cm",
+      "5.25 cm",
+      "5.4 cm"
+    ],
+    "solutionSteps": [
+      "Accuracy indicates how close a measurement is to the true/mean value ($5\\text{ cm}$), meaning the smallest absolute error $|\\text{measured} - 5\\text{ cm}|$.",
+      "Calculate the absolute deviation for each option: $|4.9 - 5| = 0.1\\text{ cm}$, $|4.805 - 5| = 0.195\\text{ cm}$, $|5.25 - 5| = 0.25\\text{ cm}$, and $|5.4 - 5| = 0.4\\text{ cm}$.",
+      "Although $4.805\\text{ cm}$ has more decimal places (higher precision), $4.9\\text{ cm}$ has the smallest error ($0.1\\text{ cm}$) and is therefore the most accurate (Option A)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.10.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.11",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Young’s modulus of steel is 1.9 × 1011 N/m2. When expressed in CGS units of dynes/cm2, it will be equal to (1N = 105 dyne, 1m2 = 104 cm2)",
+    "options": [
+      "1.9 × 1010",
+      "1.9 × 1011",
+      "1.9 × 1012",
+      "1.9 × 1013"
+    ],
+    "solutionSteps": [
+      "Write the given Young's modulus in SI units: $Y = 1.9 \\times 10^{11}\\text{ N/m}^2$.",
+      "Substitute the unit conversions $1\\text{ N} = 10^5\\text{ dyne}$ and $1\\text{ m}^2 = 10^4\\text{ cm}^2$: $Y = 1.9 \\times 10^{11} \\times \\frac{10^5\\text{ dyne}}{10^4\\text{ cm}^2}$.",
+      "Simplifying the powers of ten gives $Y = 1.9 \\times 10^{11+5-4}\\text{ dyne/cm}^2 = 1.9 \\times 10^{12}\\text{ dyne/cm}^2$ (Option C)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.11.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.12",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "If momentum (P ), area (A) and time (T ) are taken to be fundamental quantities, then energy has the dimensional formula",
+    "options": [
+      "(P1 A–1 T1)",
+      "(P2 A1 T1)",
+      "(P1 A–1/2 T1)",
+      "(P1 A1/2 T–1)"
+    ],
+    "solutionSteps": [
+      "Let the dimensional formula of energy $E$ in terms of momentum ($P$), area ($A$), and time ($T$) be $[E] = [P]^a [A]^b [T]^c$.",
+      "Substitute standard $[M, L, T]$ dimensions: $[M^1 L^2 T^{-2}] = [M^1 L^1 T^{-1}]^a [L^2]^b [T^1]^c = [M^a L^{a+2b} T^{-a+c}]$.",
+      "Equating exponents of $M$, $L$, and $T$: $a = 1$, $a + 2b = 2 \\Rightarrow 1 + 2b = 2 \\Rightarrow b = 1/2$, and $-a + c = -2 \\Rightarrow -1 + c = -2 \\Rightarrow c = -1$.",
+      "Hence the dimensional formula of energy is $[P^1 A^{1/2} T^{-1}]$, corresponding to Option (D)."
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.12.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.13",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "On the basis of dimensions, decide which of the following relations for the displacement of a particle undergoing simple harmonic motion is not correct:",
+    "options": [
+      "$y = a \\sin\\left(\\frac{2\\pi t}{T}\\right)$",
+      "$y = a \\sin(vt)$",
+      "$y = \\left(\\frac{a}{T}\\right) \\sin\\left(\\frac{t}{a}\\right)$",
+      "$y = a\\sqrt{2}\\left(\\sin\\frac{2\\pi t}{T} - \\cos\\frac{2\\pi t}{T}\\right)$"
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) $y = a \\sin(vt)$; (C) $y = \\left(\\frac{a}{T}\\right) \\sin\\left(\\frac{t}{a}\\right)$"
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.13.",
+    "correctIndices": [
+      1,
+      2
+    ],
+    "answer": "Option (B, C)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.14",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "If P, Q, R are physical quantities, having different dimensions, which of the following combinations can never be a meaningful quantity?",
+    "options": [
+      "$(P - Q)/R$",
+      "$PQ - R$",
+      "$PQ/R$",
+      "$(PR - Q^2)/R$",
+      "$(R + Q)/P$"
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) $(P - Q)/R$; (E) $(R + Q)/P$"
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.14.",
+    "correctIndices": [
+      0,
+      4
+    ],
+    "answer": "Option (A, E)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.15",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Photon is quantum of radiation with energy E = hν where ν is frequency and h is Planck’s constant. The dimensions of h are the same as that of",
+    "options": [
+      "Linear impulse",
+      "Angular impulse",
+      "Linear momentum",
+      "Angular momentum"
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) Angular impulse; (D) Angular momentum"
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.15.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.16",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "If Planck’s constant (h ) and speed of light in vacuum (c ) are taken as two fundamental quantities, which one of the following can, in addition, be taken to express length, mass and time in terms of the three chosen fundamental quantities?",
+    "options": [
+      "Mass of electron (me )",
+      "Universal gravitational constant (G )",
+      "Charge of electron (e )",
+      "Mass of proton (mp )"
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) Mass of electron (me ); (B) Universal gravitational constant (G ); (D) Mass of proton (mp )"
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.16.",
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "answer": "Option (A, B, D)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.17",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following ratios express pressure?",
+    "options": [
+      "Force/ Area",
+      "Energy/ Volume",
+      "Energy/ Area",
+      "Force/ Volume"
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) Force/ Area; (B) Energy/ Volume"
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.17.",
+    "correctIndices": [
+      0,
+      1
+    ],
+    "answer": "Option (A, B)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.18",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following are not a unit of time?",
+    "options": [
+      "Second",
+      "Parsec",
+      "Year",
+      "Light year"
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) Parsec; (D) Light year"
+    ],
+    "shortcutTrick": "Apply core Units and Measurements conservation/kinematic relation directly for Q2.18.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-11-phy-02-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.19",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why do we have different units for the same physical quantity?",
+    "numericalAnswer": "Because, bodies differ in order of magnitude significantly in respect to the same physical quantity. For example, interatomic distances are of the order of angstroms, inter-city distances are of the order of km, and interstellar distances a",
+    "solutionSteps": [
+      "Because, bodies differ in order of magnitude significantly in respect to the same physical quantity.",
+      "For example, interatomic distances are of the order of angstroms, inter-city distances are of the order of km, and interstellar distances are of the order of light year."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.19 into independent components/steps before substituting values.",
+    "answer": "Because, bodies differ in order of magnitude significantly in respect to the same physical quantity. For example, interatomic distances are of the order of angstroms, inter-city distances are of the order of km, and inte..."
+  },
+  {
+    "id": "exemplar-11-phy-02-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.20",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The radius of atom is of the order of 1 Å and radius of nucleus is of the order of fermi. How many magnitudes higher is the volume of atom as compared to the volume of nucleus?",
+    "numericalAnswer": "Refer to step-by-step derivation.",
+    "solutionSteps": [
+      "1015"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.20 into independent components/steps before substituting values.",
+    "answer": "1015"
+  },
+  {
+    "id": "exemplar-11-phy-02-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.21",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Name the device used for measuring the mass of atoms and molecules.",
+    "numericalAnswer": "Mass spectrograph",
+    "solutionSteps": [
+      "Mass spectrograph"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.21 into independent components/steps before substituting values.",
+    "answer": "Mass spectrograph"
+  },
+  {
+    "id": "exemplar-11-phy-02-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.22",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Express unified atomic mass unit in kg.",
+    "numericalAnswer": "1 u = 1.67 × 10–27 kg",
+    "solutionSteps": [
+      "1 u = 1.67 × 10–27 kg"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.22 into independent components/steps before substituting values.",
+    "answer": "1 u = 1.67 × 10–27 kg"
+  },
+  {
+    "id": "exemplar-11-phy-02-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.23",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A function f (θ ) is defined as: ( ) 2 3 4 1– + – + 2! 3! 4! f θ θ θ θ θ = Why is it necessary for q to be a dimensionless quantity?",
+    "numericalAnswer": "Since ( ) f θ is a sum of different powers of θ, it has to be dimensionless",
+    "solutionSteps": [
+      "Since ( ) f θ is a sum of different powers of θ, it has to be dimensionless"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.23 into independent components/steps before substituting values.",
+    "answer": "Since ( ) f θ is a sum of different powers of θ, it has to be dimensionless"
+  },
+  {
+    "id": "exemplar-11-phy-02-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.24",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why length, mass and time are chosen as base quantities in mechanics?",
+    "numericalAnswer": "Because all other quantities of mechanics can be expressed in terms of length, mass and time through simple relations.",
+    "solutionSteps": [
+      "Because all other quantities of mechanics can be expressed in terms of length, mass and time through simple relations."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.24 into independent components/steps before substituting values.",
+    "answer": "Because all other quantities of mechanics can be expressed in terms of length, mass and time through simple relations."
+  },
+  {
+    "id": "exemplar-11-phy-02-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.25",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "(a) The earth-moon distance is about 60 earth radius. What will be the diameter of the earth (approximately in degrees) as seen from the moon? (b) Moon is seen to be of (½)°diameter from the earth. What must be the relative size compared to the earth? (c) From parallax measurement, the sun is found to be at a distance of about 400 times the earth-moon distance. Estimate the ratio of sun-earth diameters.",
+    "numericalAnswer": "( ) rad o E E R a R θ = = ∴ Diameter of the earth as seen from the moon is about 2°. (b) At earth-moon distance, moon is seen as (1/2)° diameter and earth is seen as 2° diameter. Hence, diameter of earth is 4 times the diameter of moon. ear",
+    "solutionSteps": [
+      "( ) rad o E E R a R θ = = ∴ Diameter of the earth as seen from the moon is about 2°.",
+      "(b) At earth-moon distance, moon is seen as (1/2)° diameter and earth is seen as 2° diameter.",
+      "Hence, diameter of earth is 4 times the diameter of moon. earth moon D D = (c) sun moon r r = (Here r stands for distance, and D for diameter.) Sun and moon both appear to be of the same angular diameter as seen from the earth. sun moon sun moon D D r r ∴ = ∴ = sun moon D D But = ∴ = earth sun moon earth D D D D ."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.25 into independent components/steps before substituting values.",
+    "answer": "( ) rad o E E R a R θ = = ∴ Diameter of the earth as seen from the moon is about 2°. (b) At earth-moon distance, moon is seen as (1/2)° diameter and earth is seen as 2° diameter. Hence, diameter of earth is 4 times the d..."
+  },
+  {
+    "id": "exemplar-11-phy-02-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.26",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following time measuring devices is most precise? (a) A wall clock. (b) A stop watch. (c) A digital watch. (d) An atomic clock. Give reason for your answer.",
+    "numericalAnswer": "An atomic clock is the most precise time measuring device because atomic oscillations are repeated with a precision of 1s in 1013 s.",
+    "solutionSteps": [
+      "An atomic clock is the most precise time measuring device because atomic oscillations are repeated with a precision of 1s in 1013 s."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.26 into independent components/steps before substituting values.",
+    "answer": "An atomic clock is the most precise time measuring device because atomic oscillations are repeated with a precision of 1s in 1013 s."
+  },
+  {
+    "id": "exemplar-11-phy-02-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.27",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The distance of a galaxy is of the order of 1025 m. Calculate the order of magnitude of time taken by light to reach us from the galaxy.",
+    "numericalAnswer": "3 × 1016 s",
+    "solutionSteps": [
+      "3 × 1016 s"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.27): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.27 into independent components/steps before substituting values.",
+    "answer": "3 × 1016 s"
+  },
+  {
+    "id": "exemplar-11-phy-02-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.28",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The vernier scale of a travelling microscope has 50 divisions which coincide with 49 main scale divisions. If each main scale division is 0.5 mm, calculate the minimum inaccuracy in the measurement of distance.",
+    "numericalAnswer": "0.01 mm \u0002",
+    "solutionSteps": [
+      "**Concept:** The minimum inaccuracy (smallest measurable length) of a vernier instrument equals its **Least Count (LC)**, defined as $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD}$.",
+      "**Relate VSD to MSD:** Since $50$ vernier scale divisions coincide with $49$ main scale divisions, $50\\text{ VSD} = 49\\text{ MSD}$, which gives $1\\text{ VSD} = \\frac{49}{50}\\text{ MSD}$.",
+      "**Substitute Values:** Given $1\\text{ MSD} = 0.5\\text{ mm}$, we get $\\text{LC} = 1\\text{ MSD} - \\frac{49}{50}\\text{ MSD} = \\frac{1}{50}\\text{ MSD} = \\frac{0.5\\text{ mm}}{50} = 0.01\\text{ mm}$ (or $0.001\\text{ cm}$).",
+      "**Result:** Therefore, the minimum inaccuracy in the measurement of distance is **$0.01\\text{ mm}$**."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.28): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.28 into independent components/steps before substituting values."
+  },
+  {
+    "id": "exemplar-11-phy-02-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.29",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "During a total solar eclipse the moon almost entirely covers the sphere of the sun. Write the relation between the distances and sizes of the sun and moon.",
+    "numericalAnswer": "( )( ) e /R / = s s m em R R R θ π π s es m em R R R R ⇒ =",
+    "solutionSteps": [
+      "( )( ) e /R / = s s m em R R R θ π π s es m em R R R R ⇒ ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.29): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.29 into independent components/steps before substituting values.",
+    "answer": "( )( ) e /R / = s s m em R R R θ π π s es m em R R R R ⇒ ="
+  },
+  {
+    "id": "exemplar-11-phy-02-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.30",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the unit of force is 100 N, unit of length is 10 m and unit of time is 100 s, what is the unit of mass in this system of units?",
+    "numericalAnswer": "105 kg",
+    "solutionSteps": [
+      "105 kg"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.30): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.30 into independent components/steps before substituting values.",
+    "answer": "105 kg"
+  },
+  {
+    "id": "exemplar-11-phy-02-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.31",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Give an example of (a) a physical quantity which has a unit but no dimensions. (b) a physical quantity which has neither unit nor dimensions. (c) a constant which has a unit. (d) a constant which has no unit.",
+    "numericalAnswer": "(a) Angle or solid angle (b) Relative density, etc. (c) Planck’s constant, universal gravitational constant, etc. (d) Raynold number",
+    "solutionSteps": [
+      "(a) Angle or solid angle (b) Relative density, etc.",
+      "(c) Planck’s constant, universal gravitational constant, etc.",
+      "(d) Raynold number"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.31): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.31 into independent components/steps before substituting values.",
+    "answer": "(a) Angle or solid angle (b) Relative density, etc. (c) Planck’s constant, universal gravitational constant, etc. (d) Raynold number"
+  },
+  {
+    "id": "exemplar-11-phy-02-q32",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.32",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Calculate the length of the arc of a circle of radius 31.0 cm which subtends an angle of 6 π at the centre.",
+    "numericalAnswer": "3.14 cm 16.3cm = ⇒ = ⇒ = × = l l r l r θ θ",
+    "solutionSteps": [
+      "**Concept & Formula:** By the definition of plane angle in radians, $\\theta = \\frac{l}{r}$, so the arc length is $l = r\\theta$, where $\\theta$ must be in radians.",
+      "**Identify Given Data:** Radius $r = 31.0\\text{ cm}$ (3 significant figures) and central angle $\\theta = \\frac{\\pi}{6}\\text{ rad}$ (printed here as `6 π` due to fraction formatting).",
+      "**Calculate Arc Length:** Substituting $r = 31.0\\text{ cm}$ and $\\theta = \\frac{\\pi}{6}\\text{ rad}$ ($\\pi \\approx 3.1416$), $l = 31.0 \\times \\frac{3.1416}{6} \\approx 16.2\\text{ cm}$ (to 3 significant figures). *(If taken literally as $\\theta = 6\\pi\\text{ rad}$, i.e., 3 full revolutions, $l = 31.0 \\times 6\\pi \\approx 584\\text{ cm}$.)*"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.32): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.32 into independent components/steps before substituting values."
+  },
+  {
+    "id": "exemplar-11-phy-02-q33",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.33",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Calculate the solid angle subtended by the periphery of an area of 1cm2 at a point situated symmetrically at a distance of 5 cm from the area.",
+    "numericalAnswer": "4 × 10 – 2 steradian",
+    "solutionSteps": [
+      "4 × 10 – 2 steradian"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.33): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.33 into independent components/steps before substituting values.",
+    "answer": "4 × 10 – 2 steradian"
+  },
+  {
+    "id": "exemplar-11-phy-02-q34",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.34",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The displacement of a progressive wave is represented by y = A sin(wt – k x ), where x is distance and t is time. Write the dimensional formula of (i) ω and (ii) k.",
+    "numericalAnswer": "Dimensional formula of ω =T – 1 Dimensional formula of k = L –1",
+    "solutionSteps": [
+      "Dimensional formula of ω =T – 1 Dimensional formula of k = L –1"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.34): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.34 into independent components/steps before substituting values.",
+    "answer": "Dimensional formula of ω =T – 1 Dimensional formula of k = L –1"
+  },
+  {
+    "id": "exemplar-11-phy-02-q35",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.35",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Time for 20 oscillations of a pendulum is measured as t1= 39.6 s; t2= 39.9 s; t3= 39.5 s. What is the precision in the measurements? What is the accuracy of the measurement?",
+    "numericalAnswer": "(a) Precision is given by the least count of the instrument. For 20 oscillations, precision = 0.1 s For 1 oscillation, precision = 0.005 s. (b) Average time 39.6 39.9 39.5 s 39.6s + + = = t Period 39.6 1.98 = = s Max. observed error = (1.99",
+    "solutionSteps": [
+      "(a) Precision is given by the least count of the instrument.",
+      "For 20 oscillations, precision = 0.1 s For 1 oscillation, precision = 0.005 s.",
+      "(b) Average time"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.35): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.35 into independent components/steps before substituting values.",
+    "answer": "(a) Precision is given by the least count of the instrument. For 20 oscillations, precision = 0.1 s For 1 oscillation, precision = 0.005 s. (b) Average time"
+  },
+  {
+    "id": "exemplar-11-phy-02-q36",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.36",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A new system of units is proposed in which unit of mass is α kg, unit of length β m and unit of time γ s. How much will 5 J measure in this new system?",
+    "numericalAnswer": "Since energy has dimensions of ML 2 T –2, 1J in new units becomes / γ αβ J. Hence 5 J becomes / γ αβ .",
+    "solutionSteps": [
+      "Since energy has dimensions of ML 2 T –2, 1J in new units becomes / γ αβ J.",
+      "Hence 5 J becomes / γ αβ ."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.36): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.36 into independent components/steps before substituting values.",
+    "answer": "Since energy has dimensions of ML 2 T –2, 1J in new units becomes / γ αβ J. Hence 5 J becomes / γ αβ ."
+  },
+  {
+    "id": "exemplar-11-phy-02-q37",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.37",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "The volume of a liquid flowing out per second of a pipe of length l and radius r is written by a student as 4 8 Pr v l π η = where P is the pressure difference between the two ends of the pipe and η is coefficent of viscosity of the liquid having dimensional formula ML–1 T–1. Check whether the equation is dimensionally correct.",
+    "numericalAnswer": "The dimensional part in the expression is ρ η r l . Therefore, the dimensions of the right hand side comes out to be –1 –2 –1 –1 [ML T ][L ] [L ] [T] [ML T ][L] = , which is volume upon time. Hence, the formula is dimensionally correct.",
+    "solutionSteps": [
+      "The dimensional part in the expression is ρ η r l .",
+      "Therefore, the dimensions of the right hand side comes out to be –1 –2 –1 –1 [ML T ][L ] [L ] [T] [ML T ][L] = , which is volume upon time.",
+      "Hence, the formula is dimensionally correct."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.37): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.37 into independent components/steps before substituting values.",
+    "answer": "The dimensional part in the expression is ρ η r l . Therefore, the dimensions of the right hand side comes out to be –1 –2 –1 –1 [ML T ][L ] [L ] [T] [ML T ][L] = , which is volume upon time. Hence, the formula is dimens..."
+  },
+  {
+    "id": "exemplar-11-phy-02-q38",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.38",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A physical quantity X is related to four measurable quantities a, b, c and d as follows: X = a2 b3 c5/2 d–2. The percentage error in the measurement of a, b, c and d are 1%, 2%, 3% and 4%, respectively. What is the percentage error in quantity X ? If the value of X calculated on the basis of the above relation is 2.763, to what value should you round off the result.",
+    "numericalAnswer": "The fractional error in X is d 2d 3d",
+    "solutionSteps": [
+      "The fractional error in X is d 2d 3d 2.5d 2d = X a b c (d) + + + X a b c d 0.235"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.38): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.38 into independent components/steps before substituting values.",
+    "answer": "The fractional error in X is d 2d 3d 2.5d 2d = X a b c (d) + + + X a b c d 0.235"
+  },
+  {
+    "id": "exemplar-11-phy-02-q39",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.39",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "In the expression P = E l 2 m–5 G–2, E, m, l and G denote energy, mass, angular momentum and gravitational constant, respectively. Show that P is a dimensionless quantity.",
+    "numericalAnswer": "Since E, l and G have dimensional formulas: –2 E ML T → –1 ML T → l –1 –2 G L M T → Hence, P = E l 2 m–5 G–2 will have dimensions: [ ] [ ][ ][ ] [ ][ ] –2 –2 ML T M L T M T P M L = = M0 L0 T 0 Thus, P is dimensionless.",
+    "solutionSteps": [
+      "Since E, l and G have dimensional formulas: –2 E ML T → –1 ML T → l –1 –2 G L M T → Hence, P = E l 2 m–5 G–2 will have dimensions: [ ] [ ][ ][ ] [ ][ ] –2 –2 ML T M L T M T P M L = = M0 L0 T 0 Thus, P is dimensionless."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.39): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.39 into independent components/steps before substituting values.",
+    "answer": "Since E, l and G have dimensional formulas: –2 E ML T → –1 ML T → l –1 –2 G L M T → Hence, P = E l 2 m–5 G–2 will have dimensions: [ ] [ ][ ][ ] [ ][ ] –2 –2 ML T M L T M T P M L = = M0 L0 T 0 Thus, P is dimensionless."
+  },
+  {
+    "id": "exemplar-11-phy-02-q40",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.40",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "If velocity of light c, Planck’s constant h and gravitational contant G are taken as fundamental quantities then express mass, length and time in terms of dimensions of these quantities.",
+    "numericalAnswer": "M, L, T, in terms of new units become ch hG hG M , L , T G c c → → →",
+    "solutionSteps": [
+      "M, L, T, in terms of new units become ch hG hG M , L , T G c c → → →"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.40): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.40 into independent components/steps before substituting values.",
+    "answer": "M, L, T, in terms of new units become ch hG hG M , L , T G c c → → →"
+  },
+  {
+    "id": "exemplar-11-phy-02-q41",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.41",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "An artificial satellite is revolving around a planet of mass M and radius R, in a circular orbit of radius r. From Kepler’s Third law about the period of a satellite around a common central body, square of the period of revolution T is proportional to the cube of the radius of the orbit r. Show using dimensional analysis, that 3 k r T R g = , where k is a dimensionless constant and g is acceleration due to gravity.",
+    "numericalAnswer": "Given α α 3 / 2 T r T r . T is also function of g and x y R T g R α ⇒ [ ] [ ][ ] [ ] x y o o 3/2 o o o -2 o o = L M T L M T L M T L M T ∴ For L, x y = + + For T, x x = − ⇒ = − Therefore, y y = − + ⇒ = − Thus, 3/2 1/2 k r T k r g R R g − − =",
+    "solutionSteps": [
+      "Given α α 3 / 2 T r T r .",
+      "T is also function of g and x y R T g R α ⇒ [ ] [ ][ ] [ ] x y o o 3/2 o o o -2 o o = L M T L M T L M T L M T ∴ For L, x y = + + For T, x x = − ⇒ = − Therefore, y y = − + ⇒ = − Thus, 3/2 1/2 k r T k r g R R g − − = ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.41): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.41 into independent components/steps before substituting values.",
+    "answer": "Given α α 3 / 2 T r T r . T is also function of g and x y R T g R α ⇒ [ ] [ ][ ] [ ] x y o o 3/2 o o o -2 o o = L M T L M T L M T L M T ∴ For L, x y = + + For T, x x = − ⇒ = − Therefore, y y = − + ⇒ = − Thus, 3/2 1/2 k r..."
+  },
+  {
+    "id": "exemplar-11-phy-02-q42",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.42",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "In an experiment to estimate the size of a molecule of oleic acid 1 mL of oleic acid is dissolved in 19 mL of alcohol. Then 1 mL of this solution is diluted to 20 mL by adding alcohol. Now 1 drop of this diluted solution is placed on water in a shallow trough. The solution spreads over the surface of water forming one molecule thick layer. Now, lycopodium powder is sprinkled evenly over the film and its diameter is measured. Knowing the volume of the drop and area of the film we can calculate the thickness of the film which will give us the size of oleic acid molecule. Read the passage carefully and answer the following questions: (a) Why do we dissolve oleic acid in alcohol? (b) What is the role of lycopodium powder? (c) What would be the volume of oleic acid in each mL of solution prepared? (d) How will you calculate the volume of n drops of this solution of oleic acid? (e) What will be the volume of oleic acid in one drop of this solution?",
+    "numericalAnswer": "(a) Because oleic acid dissolves in alcohol but does not disssolve in water. (b) When lycopodium powder is spread on water, it spreads on the entire surface. When a drop of the prepared solution is dropped on water, oleic acid does not diss",
+    "solutionSteps": [
+      "(a) Because oleic acid dissolves in alcohol but does not disssolve in water.",
+      "(b) When lycopodium powder is spread on water, it spreads on the entire surface.",
+      "When a drop of the prepared solution is dropped on water, oleic acid does not dissolve in water, it spreads on the water surface pushing the lycopodium powder away to clear a circular area where the drop falls.",
+      "This allows measuring the area where oleic acid spreads. ⇒ (c) mL mL × = (d) By means of a burette and measuring cylinder and measuring the number of drops.",
+      "(e) If n drops of the solution make 1 mL, the volume of oleic acid in one drop will be (1/400)n mL."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.42): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.42 into independent components/steps before substituting values.",
+    "answer": "(a) Because oleic acid dissolves in alcohol but does not disssolve in water. (b) When lycopodium powder is spread on water, it spreads on the entire surface. When a drop of the prepared solution is dropped on water, olei..."
+  },
+  {
+    "id": "exemplar-11-phy-02-q43",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.43",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "(a) How many astronomical units (A.U.) make 1 parsec? (b) Consider a sunlike star at a distance of 2 parsecs. When it is seen through a telescope with 100 magnification, what should be the angular size of the star? Sun appears to be (1/2)° from the earth. Due to atmospheric fluctuations, eye can’t resolve objects smaller than 1 arc minute. (c) Mars has approximately half of the earth’s diameter. When it is closest to the earth it is at about 1/2 A.U. from the earth. Calculate what size it will appear when seen through the same telescope. (Comment : This is to illustrate why a telescope can magnify planets but not stars.)",
+    "numericalAnswer": "(a) By definition of parsec ∴ 1 parsec 1A.U. 1arc sec   =     1 deg = 3600 arc sec ∴ 1 arcsec π = × radians ∴ 1 parsec π × = A.U. = 206265 A.U. ≈ × A.U. (b) At 1 A.U. distance, sun is (1/2°) in diameter. Therefore, at 1 parsec, star i",
+    "solutionSteps": [
+      "(a) By definition of parsec ∴ 1 parsec 1A.U. 1arc sec ( ) = ) ) 1 deg = 3600 arc sec ∴ 1 arcsec 3600 π = × radians ∴ 1 parsec 3600 π × = A.U. = 206265 A.U. ≈ × A.U.",
+      "(b) At 1 A.U. distance, sun is (1/2°) in diameter. Therefore, at 1 parsec, star is 1/2 2 10 × degree in diameter = 15 × 10-5 arcmin.",
+      "With 100 magnification, it should look 15 × 10-3 arcmin. However, due to atmospheric fluctuations, it will still look of about 1 arcmin.",
+      "It can’t be magnified using telescope. (c) , = = mars earth earth sun D D D D [from Answer 2.25 (c)] . ∴ = mars sun D D At 1 A.U. sun is seen as 1/2 degree in diameter, and mars will be seen as 1/1600 degree in diameter.",
+      "At 1/2 A.U, mars will be seen as 1/800 degree in diameter. With 100 magnification mars will be seen as 1/8 degree"
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.43): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.43 into independent components/steps before substituting values.",
+    "answer": "(a) By definition of parsec ∴ 1 parsec 1A.U. 1arc sec ( ) = ) ) 1 deg = 3600 arc sec ∴ 1 arcsec 3600 π = × radians ∴ 1 parsec 3600 π × = A.U. = 206265 A.U. ≈ × A.U. (b) At 1 A.U. distance, sun is (1/2°) in diameter. Ther..."
+  },
+  {
+    "id": "exemplar-11-phy-02-q44",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-02",
+    "chapterName": "Units and Measurements",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 2 · Q2.44",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Einstein’s mass - energy relation emerging out of his famous theory of relativity relates mass (m ) to energy (E ) as E = mc 2, where c is speed of light in vacuum. At the nuclear level, the magnitudes of energy are very small. The energy at nuclear level is usually measured in MeV, where 1 MeV= 1.6×10–13J; the masses are measured in unified atomic mass unit (u) where 1u = 1.67 × 10–27 kg. (a) Show that the energy equivalent of 1 u is 931.5 MeV. (b) A student writes the relation as 1 u = 931.5 MeV. The teacher points out that the relation is dimensionally incorrect. Write the correct relation.",
+    "numericalAnswer": "(a) Since 1 u = 1.67 × 10–27 kg, its energy equivalent is 1.67×10–27 c2 in SI units. When converted to eV and MeV, it turns out to be 1 u ≡ 931.5 MeV. (b) 1 u × c2 = 931.5 MeV.",
+    "solutionSteps": [
+      "(a) Since 1 u = 1.67 × 10–27 kg, its energy equivalent is 1.67×10–27 c2 in SI units.",
+      "When converted to eV and MeV, it turns out to be 1 u ≡ 931.5 MeV.",
+      "(b) 1 u × c2 = 931.5 MeV."
+    ],
+    "hinglishMentorNote": "Subjective tip (Units and Measurements Q2.44): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Units and Measurements Q2.44 into independent components/steps before substituting values.",
+    "answer": "(a) Since 1 u = 1.67 × 10–27 kg, its energy equivalent is 1.67×10–27 c2 in SI units. When converted to eV and MeV, it turns out to be 1 u ≡ 931.5 MeV. (b) 1 u × c2 = 931.5 MeV."
+  }
+]

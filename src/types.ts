@@ -2,7 +2,14 @@ export type ExamTrack = 'NEET' | 'JEE';
 
 export type Subject = 'Physics' | 'Chemistry' | 'Biology' | 'Mathematics';
 
-export type QuestionFormat = 'MCQ' | 'Assertion-Reason' | 'Statement' | 'Match' | 'Numerical';
+export type QuestionFormat =
+  | 'MCQ'
+  | 'MCQ Multiple'
+  | 'Subjective'
+  | 'Assertion-Reason'
+  | 'Statement'
+  | 'Match'
+  | 'Numerical';
 
 export type MistakeReason =
   | 'Silly Mistake'
@@ -29,10 +36,12 @@ export interface Question {
   options?: string[];
   optionImages?: string[];
   correctIndex?: number;
+  correctIndices?: number[];
   numericalAnswer?: string;
   solutionSteps: string[];
   hinglishMentorNote: string;
   shortcutTrick: string;
+  solutionImage?: string;
   pdfUrl?: string;
   pdfPage?: number;
   hasDiagram?: boolean;
@@ -165,6 +174,20 @@ export interface DailyProgressStat {
   correct: number;
   wrong: number;
   timeSpentSec: number;
+  testsTaken?: number;
+}
+
+export interface DailyGoalsConfig {
+  pyqTarget: number;  // 0 means unset
+  testTarget: number; // 0 means unset
+}
+
+export interface AppSettings {
+  questionOrder: 'newest' | 'oldest' | 'shuffled';
+  timeFormat: 'hms' | 'ms';
+  vibrationOnWrong: boolean;
+  showPredictedPercentile: boolean;
+  dailyReminderNotif: boolean;
 }
 
 export interface AppState {
@@ -188,4 +211,6 @@ export interface AppState {
   completedTaskIds: string[];
   ownerContent: OwnerContentState;
   dailyProgress?: Record<string, DailyProgressStat>;
+  dailyGoals?: DailyGoalsConfig;
+  settings?: AppSettings;
 }

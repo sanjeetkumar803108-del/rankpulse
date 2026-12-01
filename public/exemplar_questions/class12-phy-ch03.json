@@ -1,0 +1,721 @@
+[
+  {
+    "id": "exemplar-12-phy-03-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Consider a current carrying wire (current I ) in the shape of a circle. Note that as the current progresses along the wire, the direction of j (current density) changes in an exact manner, while the current I remain unaffected. The agent that is essentially responsible for is",
+    "options": [
+      "source of emf.",
+      "electric field produced by charges accumulated on the surface of wire.",
+      "the charges just behind a given segment of wire which push them just the right way by repulsion.",
+      "the charges ahead."
+    ],
+    "solutionSteps": [
+      "By Ohm's law in microscopic form, current density is $\\vec{j} = \\sigma \\vec{E}$, where $\\sigma$ is conductivity and $\\vec{E}$ is the electric field inside the wire.",
+      "For $\\vec{j}$ to continuously change direction along the circular wire while keeping current $I$ constant, $\\vec{E}$ must remain tangential to the wire at every point.",
+      "A source of emf alone only maintains a potential difference at the terminals; instead, charges accumulate non-uniformly on the surface of the wire to produce the required tangential electric field."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.1.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Two batteries of emf ε1 and ε2 (ε2 > ε1) and internal resistances r1 and r2 respectively are connected in parallel as shown in Fig 3.1.",
+    "options": [
+      "The equivalent emf εeq of the two cells is between ε1 and ε2, i.e. ε1< εeq < ε2.",
+      "The equivalent emf εeq is smaller than ε1 .",
+      "The εeq is given by εeq = ε1 + ε2 always.",
+      "εeq is independent of internal resistances r1 and r2."
+    ],
+    "solutionSteps": [
+      "When two cells of emfs $\\varepsilon_1, \\varepsilon_2$ and internal resistances $r_1, r_2$ are connected in parallel (with like terminals together), the equivalent emf is $\\varepsilon_{\\text{eq}} = \\frac{\\varepsilon_1 r_2 + \\varepsilon_2 r_1}{r_1 + r_2}$.",
+      "This expression is a weighted average of $\\varepsilon_1$ and $\\varepsilon_2$ with positive weights $r_2$ and $r_1$.",
+      "Since $\\varepsilon_2 > \\varepsilon_1$ and $r_1, r_2 > 0$, the weighted average lies strictly between the two emfs: $\\varepsilon_1 < \\varepsilon_{\\text{eq}} < \\varepsilon_2$."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.2.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_1.webp",
+    "hasDiagram": true,
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A resistance R is to be measured using a meter bridge. Student chooses the standard resistance S to be 100Ω. He finds the null point at l1 = 2.9 cm. He is told to attempt to improve the accuracy. Which of the following is a useful way?",
+    "options": [
+      "He should measure l1 more accurately.",
+      "He should change S to 1000Ω and repeat the experiment.",
+      "He should change S to 3Ω and repeat the experiment.",
+      "He should give up hope of a more accurate measurement with a meter bridge."
+    ],
+    "solutionSteps": [
+      "At the null point $l_1$ of a meter bridge, the unknown resistance is $R = S\\left(\\frac{l_1}{100 - l_1}\\right)$. With $S = 100\\,\\Omega$ and $l_1 = 2.9\\text{ cm}$, we get $R = 100 \\times \\frac{2.9}{97.1} \\approx 2.99\\,\\Omega \\approx 3\\,\\Omega$.",
+      "The fractional error in $R$ due to length measurement is $\\frac{\\Delta R}{R} = \\frac{100\\,\\Delta l}{l_1(100 - l_1)}$, which is minimum when $l_1$ is near the middle of the wire ($l_1 \\approx 50\\text{ cm}$).",
+      "To bring the null point close to $50\\text{ cm}$, the standard resistance $S$ must be comparable to $R$, so changing $S$ to $3\\,\\Omega$ and repeating the experiment maximizes accuracy."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.3.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Two cells of emf’s approximately 5V and 10V are to be accurately compared using a potentiometer of length 400cm.",
+    "options": [
+      "The battery that runs the potentiometer should have voltage of 8V.",
+      "The battery of potentiometer can have a voltage of 15V and R adjusted so that the potential drop across the wire slightly exceeds 10V.",
+      "The first portion of 50 cm of wire itself should have a potential drop of 10V.",
+      "Potentiometer is usually used for comparing resistances and not voltages."
+    ],
+    "solutionSteps": [
+      "To obtain a null point for a cell of emf $E$, the total potential drop across the potentiometer wire must exceed $E$; here it must be greater than $10\\text{ V}$.",
+      "Using a $15\\text{ V}$ driver battery with a series resistor $R$ adjusted so the potential drop across the $400\\text{ cm}$ wire slightly exceeds $10\\text{ V}$ allows balancing both the $5\\text{ V}$ and $10\\text{ V}$ cells.",
+      "Keeping the potential drop across the wire just above $10\\text{ V}$ also keeps the potential gradient $k = \\frac{V_{\\text{wire}}}{L}$ small, which yields larger balancing lengths and higher accuracy."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.4.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A metal rod of length 10 cm and a rectangular cross-section of 1cm × 1 2 cm is connected to a battery across opposite faces. The resistance will be",
+    "options": [
+      "maximum when the battery is connected across 1 cm × 1 2 cm faces.",
+      "maximum when the battery is connected across 10 cm × 1 cm faces.",
+      "maximum when the battery is connected across 10 cm × 1 2 cm faces.",
+      "same irrespective of the three faces."
+    ],
+    "solutionSteps": [
+      "Resistance of a uniform conductor is given by $R = \\rho \\frac{L}{A}$, where $L$ is the length along the current flow and $A$ is the cross-sectional area perpendicular to it.",
+      "To maximize $R$, current must flow along the longest dimension ($L = 10\\text{ cm}$) and pass through the smallest cross-sectional area ($A = 1\\text{ cm} \\times \\frac{1}{2}\\text{ cm} = 0.5\\text{ cm}^2$).",
+      "Connecting the battery across the opposite $1\\text{ cm} \\times \\frac{1}{2}\\text{ cm}$ faces achieves this maximum $\\frac{L}{A}$ ratio, giving maximum resistance."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.5.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Which of the following characteristics of electrons determines the current in a conductor?",
+    "options": [
+      "Drift velocity alone.",
+      "Thermal velocity alone.",
+      "Both drift velocity and thermal velocity.",
+      "Neither drift nor thermal velocity."
+    ],
+    "solutionSteps": [
+      "The electric current in a conductor is given by $I = n e A v_d$, where $n$ is free electron density, $e$ is electronic charge, $A$ is cross-sectional area, and $v_d$ is drift velocity.",
+      "Although free electrons have large thermal velocities ($\\sim 10^5\\text{ m/s}$), their motion is completely random in all directions, so the average thermal velocity and net thermal current are zero.",
+      "Hence, the electric current in a conductor is determined by the drift velocity $v_d$ alone."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.6.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.7",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Kirchhoff ’s junction rule is a reflection of",
+    "options": [
+      "conservation of current density vector.",
+      "conservation of charge.",
+      "the fact that the momentum with which a charged particle approaches a junction is unchanged (as a vector) as the charged particle leaves the junction.",
+      "the fact that there is no accumulation of charges at a junction."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) conservation of charge.; (D) the fact that there is no accumulation of charges at a junction."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.7.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.8",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Consider a simple circuit shown in Fig 3.2. stands for a variable resistance R ′. R ′ can vary from R0 to infinity. r is internal resistance of the battery (r<<R<<R0).",
+    "options": [
+      "Potential drop across AB is nearly constant as R′ is varied.",
+      "Current through R′ is nearly a constant as R′ is varied.",
+      "Current I depends sensitively on R ′.",
+      "V I r R ≥ + always."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) Potential drop across AB is nearly constant as R′ is varied.; (D) V I r R ≥ + always."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.8.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_2.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      0,
+      3
+    ],
+    "answer": "Option (A, D)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.9",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Temperature dependence of resistivity ρ(T) of semiconductors, insulators and metals is significantly based on the following factors:",
+    "options": [
+      "number of charge carriers can change with temperature T.",
+      "time interval between two successive collisions can depend on T.",
+      "length of material can be a function of T.",
+      "mass of carriers is a function of T."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) number of charge carriers can change with temperature T.; (B) time interval between two successive collisions can depend on T."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.9.",
+    "correctIndices": [
+      0,
+      1
+    ],
+    "answer": "Option (A, B)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.10",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The measurement of an unknown resistance R is to be carried out using Wheatstones bridge (see Fig. 3.25 of NCERT Book). Two students perform an experiment in two ways. The first students takes R2 = 10Ω and R1 = 5Ω. The other student takes R2 = 1000Ω and R1 = 500Ω. In the standard arm, both take R3 = 5Ω. Both find 2 3 1 10 R R R R = = Ω within errors.",
+    "options": [
+      "The errors of measurement of the two students are the same.",
+      "Errors of measurement do depend on the accuracy with which R2 and R1 can be measured.",
+      "If the student uses large values of R2 and R1, the currents through the arms will be feeble. This will make determination of null point accurately more difficult.",
+      "Wheatstone bridge is a very accurate instrument and has no errors of measurement. V R I A R B r 19 R S ( ) A C D G B l1 100 \u0013 l1"
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) Errors of measurement do depend on the accuracy with which R2 and R1 can be measured.; (C) If the student uses large values of R2 and R1, the currents through the arms will be feeble. This will make determination of null point accurately more difficult."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.10.",
+    "correctIndices": [
+      1,
+      2
+    ],
+    "answer": "Option (B, C)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.11",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "In a meter bridge the point $D$ is a neutral point (Fig. 3.3).",
+    "options": [
+      "The meter bridge can have no other neutral point for this set of resistances.",
+      "When the jockey contacts a point on meter wire left of D, current flows to B from the wire.",
+      "When the jockey contacts a point on the meter wire to the right of D, current flows from B to the wire through galvanometer.",
+      "When R is increased, the neutral point shifts to left."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) The meter bridge can have no other neutral point for this set of resistances.; (C) When the jockey contacts a point on the meter wire to the right of D, current flows from B to the wire through galvanometer."
+    ],
+    "shortcutTrick": "Apply core Current Electricity conservation/kinematic relation directly for Q3.11.",
+    "correctIndices": [
+      0,
+      2
+    ],
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_3.webp",
+    "answer": "Option (A, C)"
+  },
+  {
+    "id": "exemplar-12-phy-03-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.12",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Is the momentum conserved when charge crosses a junction in an electric circuit? Why or why not?",
+    "numericalAnswer": "When an electron approaches a junction, in addition to the uniform E that it normally faces (which keep the drift velocity d v fixed), there are accumulation of charges on the surface of wires at the junction. These produce electric field. ",
+    "solutionSteps": [
+      "When an electron approaches a junction, in addition to the uniform E that it normally faces (which keep the drift velocity d v fixed), there are accumulation of charges on the surface of wires at the junction.",
+      "These produce electric field.",
+      "These fields alter direction of momentum."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.12): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.12 into independent components/steps before substituting values.",
+    "answer": "When an electron approaches a junction, in addition to the uniform E that it normally faces (which keep the drift velocity d v fixed), there are accumulation of charges on the surface of wires at the junction. These prod..."
+  },
+  {
+    "id": "exemplar-12-phy-03-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.13",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The relaxation time τ is nearly independent of applied E field whereas it changes significantly with temperature T. First fact is (in part) responsible for Ohm’s law whereas the second fact leads to variation of ρ with temperature. Elaborate why?",
+    "numericalAnswer": "Relaxation time is bound to depend on velocities of electrons and ions. Applied electric field affects the velocities of electrons by speeds at the order of 1mm/s, an insignificant effect. Change in T, on the other hand, affects velocities ",
+    "solutionSteps": [
+      "Relaxation time is bound to depend on velocities of electrons and ions.",
+      "Applied electric field affects the velocities of electrons by speeds at the order of 1mm/s, an insignificant effect.",
+      "Change in T, on the other hand, affects velocities at the order of 102 m/s.",
+      "This can affect τ significantly. [ρ = ρ(E,T ) in which E dependence is ignorable for ordinary applied voltages.]"
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.13): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.13 into independent components/steps before substituting values.",
+    "answer": "Relaxation time is bound to depend on velocities of electrons and ions. Applied electric field affects the velocities of electrons by speeds at the order of 1mm/s, an insignificant effect. Change in T, on the other hand,..."
+  },
+  {
+    "id": "exemplar-12-phy-03-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.14",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "What are the advantages of the null-point method in a Wheatstone bridge? What additional measurements would be required to calculate Runknown by any other method?",
+    "numericalAnswer": "The advantage of null point method in a Wheatstone bridge is that the resistance of galvanometer does not affect the balance point and there is no need to determine current in resistances and galvanometer and the internal resistance of a ga",
+    "solutionSteps": [
+      "The advantage of null point method in a Wheatstone bridge is that the resistance of galvanometer does not affect the balance point and there is no need to determine current in resistances and galvanometer and the internal resistance of a galvanometer.",
+      "Runknown can be calculated applying Kirchhoff ’s rules to the circuit.",
+      "We would need additional accurate measurement of all the currents in resistances and galvanometer and internal resistance of the galvanometer."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.14): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.14 into independent components/steps before substituting values.",
+    "answer": "The advantage of null point method in a Wheatstone bridge is that the resistance of galvanometer does not affect the balance point and there is no need to determine current in resistances and galvanometer and the interna..."
+  },
+  {
+    "id": "exemplar-12-phy-03-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.15",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "What is the advantage of using thick metallic strips to join wires in a potentiometer?",
+    "numericalAnswer": "The metal strips have low resistance and need not be counted in the potentiometer length l1 of the null point. One measures only their lengths along the straight segments (of lengths 1 meter each). This is easily done with the help of centi",
+    "solutionSteps": [
+      "The metal strips have low resistance and need not be counted in the potentiometer length l1 of the null point.",
+      "One measures only their lengths along the straight segments (of lengths 1 meter each).",
+      "This is easily done with the help of centimeter rulings or meter ruler and leads to accurate measurements."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.15): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.15 into independent components/steps before substituting values.",
+    "answer": "The metal strips have low resistance and need not be counted in the potentiometer length l1 of the null point. One measures only their lengths along the straight segments (of lengths 1 meter each). This is easily done wi..."
+  },
+  {
+    "id": "exemplar-12-phy-03-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.16",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "For wiring in the home, one uses Cu wires or Al wires. What considerations are involved in this?",
+    "numericalAnswer": "Two considerations are required: (i) cost of metal, and (ii) good conductivity of metal. Cost factor inhibits silver. Cu and Al are the next best conductors.",
+    "solutionSteps": [
+      "Two considerations are required: (i) cost of metal, and (ii) good conductivity of metal.",
+      "Cost factor inhibits silver.",
+      "Cu and Al are the next best conductors."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.16): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.16 into independent components/steps before substituting values.",
+    "answer": "Two considerations are required: (i) cost of metal, and (ii) good conductivity of metal. Cost factor inhibits silver. Cu and Al are the next best conductors."
+  },
+  {
+    "id": "exemplar-12-phy-03-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.17",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why are alloys used for making standard resistance coils?",
+    "numericalAnswer": "Alloys have low value of temperature co-efficient (less temperature sensitivity) of resistance and high resistivity.",
+    "solutionSteps": [
+      "Alloys have low value of temperature co-efficient (less temperature sensitivity) of resistance and high resistivity."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.17): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.17 into independent components/steps before substituting values.",
+    "answer": "Alloys have low value of temperature co-efficient (less temperature sensitivity) of resistance and high resistivity."
+  },
+  {
+    "id": "exemplar-12-phy-03-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.18",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Power P is to be delivered to a device via transmission cables having resistance RC. If V is the voltage across R and I the current through it, find the power wasted and how can it be reduced.",
+    "numericalAnswer": "Power wasted PC = I2RC where RC is the resistance of the connecting wires. C C P P R V = In order to reduce PC, power should be transmitted at high voltage.",
+    "solutionSteps": [
+      "Power wasted PC = I2RC where RC is the resistance of the connecting wires.",
+      "C C P P R V = In order to reduce PC, power should be transmitted at high voltage."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.18): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.18 into independent components/steps before substituting values.",
+    "answer": "Power wasted PC = I2RC where RC is the resistance of the connecting wires. C C P P R V = In order to reduce PC, power should be transmitted at high voltage."
+  },
+  {
+    "id": "exemplar-12-phy-03-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.19",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "AB is a potentiometer wire (Fig 3.4). If the value of R is increased, in which direction will the balance point J shift? ( ) G E J R B A 20",
+    "numericalAnswer": "If R is increased, the current through the wire will decrease and hence the potential gradient will also decrease, which will result in increase in balance length. So J will shift towards B.",
+    "solutionSteps": [
+      "If R is increased, the current through the wire will decrease and hence the potential gradient will also decrease, which will result in increase in balance length.",
+      "So J will shift towards B."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.19 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_4.webp",
+    "hasDiagram": true,
+    "answer": "If R is increased, the current through the wire will decrease and hence the potential gradient will also decrease, which will result in increase in balance length. So J will shift towards B."
+  },
+  {
+    "id": "exemplar-12-phy-03-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.20",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "While doing an experiment with potentiometer (Fig 3.5) it was found that the deflection is one sided and (i) the deflection decreased while moving from one end A of the wire to the end B; (ii) the deflection increased. while the jockey was moved towards the end B. E1 E2 A B (i) Which terminal +or –ve of the cell E1, is connected at X in case (i) and how is E1 related to E ? (ii) Which terminal of the cell E1 is connected at X in case (ii)?",
+    "numericalAnswer": "(i) Positive terminal of E1 is connected at X and E1 > E. (ii) Negative terminal of E1 is connected at X.",
+    "solutionSteps": [
+      "(i) Positive terminal of E1 is connected at X and E1 > E.",
+      "(ii) Negative terminal of E1 is connected at X."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.20 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_5.webp",
+    "hasDiagram": true,
+    "answer": "(i) Positive terminal of E1 is connected at X and E1 > E. (ii) Negative terminal of E1 is connected at X."
+  },
+  {
+    "id": "exemplar-12-phy-03-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.21",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A cell of emf E and internal resistance r is connected across an external resistance R. Plot a graph showing the variation of P.D. across R, verses R.",
+    "numericalAnswer": "E R V",
+    "solutionSteps": [
+      "E R V"
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.21 into independent components/steps before substituting values.",
+    "answer": "E R V"
+  },
+  {
+    "id": "exemplar-12-phy-03-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.22",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "First a set of n equal resistors of R each are connected in series to a battery of emf E and internal resistance R. A current I is observed to flow. Then the n resistors are connected in parallel to the same battery. It is observed that the current is increased 10 times. What is ‘n’?",
+    "numericalAnswer": "; E E I I R R nR R n = = + + n n n n n n + + = = = + + ∴ n = 10.",
+    "solutionSteps": [
+      "; E E I I R R nR R n = = + + n n n n n n + + = = = + + ∴ n = 10."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.22 into independent components/steps before substituting values.",
+    "answer": "; E E I I R R nR R n = = + + n n n n n n + + = = = + + ∴ n = 10."
+  },
+  {
+    "id": "exemplar-12-phy-03-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.23",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let there be n resistors R1 ............Rn with Rmax = max (R1......... Rn) and Rmin = min {R1 ..... Rn}. Show that when they are connected in parallel, the resultant resistance RP< Rmin and when they are connected in series, the resultant resistance RS > Rmax. Interpret the result physically.",
+    "numericalAnswer": "....... p n R R R = + + , min min min min ....... P n R R R R R R R R = + + + > V Rmin V Rmax Rmin V V Rmax (a) (b) (c) (d) E1 E2 A B and RS = R1 + ...... + Rn ≥ Rmax. In Fig. (b), Rmin provides an equivalent route as in Fig. (a) for curren",
+    "solutionSteps": [
+      "....... p n R R R = + + , min min min min ....... P n R R R R R R R R = + + + > V Rmin V Rmax Rmin V V Rmax (a) (b) (c) (d) E1 E2 A B and RS = R1 + ...... + Rn ≥ Rmax.",
+      "In Fig. (b), Rmin provides an equivalent route as in Fig. (a) for current. But in addition there are (n – 1) routes by the remaining (n – 1) resistors.",
+      "Current in Fig.(b) > current in Fig. (a). Effective Resistance in Fig. (b) < Rmin. Second circuit evidently affords a greater resistance.",
+      "You can use Fig. (c) and (d) and prove Rs > Rmax."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.23 into independent components/steps before substituting values.",
+    "answer": "....... p n R R R = + + , min min min min ....... P n R R R R R R R R = + + + > V Rmin V Rmax Rmin V V Rmax (a) (b) (c) (d) E1 E2 A B and RS = R1 + ...... + Rn ≥ Rmax. In Fig. (b), Rmin provides an equivalent route as in..."
+  },
+  {
+    "id": "exemplar-12-phy-03-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.24",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The circuit in Fig 3.6 shows two cells connected in opposition to each other. Cell E1 is of emf 6V and internal resistance 2Ω; the cell E2 is of emf 4V and internal resistance 8Ω. Find the potential difference between the points A and B.",
+    "numericalAnswer": "6 – 4 0.2A I = = + P.D. across E1 = 6 – 0.2 × 2 = 5.6 V P.D. across E2 = VAB = 4 + 0.2 × 8 = 5.6 V Point B is at a higher potential than A",
+    "solutionSteps": [
+      "6 – 4 0.2A I = = + P.D. across E1 = 6 – 0.2 × 2 = 5.6 V P.D. across E2 = VAB = 4 + 0.2 × 8 = 5.6 V Point B is at a higher potential than A"
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.24 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_6.webp",
+    "hasDiagram": true,
+    "answer": "6 – 4 0.2A I = = + P.D. across E1 = 6 – 0.2 × 2 = 5.6 V P.D. across E2 = VAB = 4 + 0.2 × 8 = 5.6 V Point B is at a higher potential than A"
+  },
+  {
+    "id": "exemplar-12-phy-03-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.25",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two cells of same emf E but internal resistance r1 and r2 are connected in series to an external resistor R (Fig 3.7). What should be the value of R so that the potential difference across the terminals of the first cell becomes zero. ( ) G E B A E1 X y E E B R 21",
+    "numericalAnswer": "E E R I r r + = + + V1 = E – Ir1 = 2E – R E r r r = + + or 2E R r E r r = + + r r 2r R = + + r1 + r2 + R = 2r1 R = r1 – r2",
+    "solutionSteps": [
+      "E E R I r r + = + + V1 = E – Ir1 = 2E – R E r r r = + + or 2E R r E r r = + + r r 2r R = + + r1 + r2 + R = 2r1 R = r1 – r2"
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.25 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_7.webp",
+    "hasDiagram": true,
+    "answer": "E E R I r r + = + + V1 = E – Ir1 = 2E – R E r r r = + + or 2E R r E r r = + + r r 2r R = + + r1 + r2 + R = 2r1 R = r1 – r2"
+  },
+  {
+    "id": "exemplar-12-phy-03-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.26",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two conductors are made of the same material and have the same length. Conductor A is a solid wire of diameter 1mm. Conductor B is a hollow tube of outer diameter 2mm and inner diameter 1mm. Find the ratio of resistance RA to RB.",
+    "numericalAnswer": "A l R –3 (10 0.5) ρ π = × B l R –3 2 –3 2 [(10 ) – (0.5 10 ) ] ρ π = × A B R R –3 2 –3 2 –3 2 (10 ) – (0.5 10 ) (.5 10 ) × = × = 3 : 1",
+    "solutionSteps": [
+      "A l R –3 (10 0.5) ρ π = × B l R –3 2 –3 2 [(10 ) – (0.5 10 ) ] ρ π = × A B R R –3 2 –3 2 –3 2 (10 ) – (0.5 10 ) (.5 10 ) × = × = 3 : 1"
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.26 into independent components/steps before substituting values.",
+    "answer": "A l R –3 (10 0.5) ρ π = × B l R –3 2 –3 2 [(10 ) – (0.5 10 ) ] ρ π = × A B R R –3 2 –3 2 –3 2 (10 ) – (0.5 10 ) (.5 10 ) × = × = 3 : 1"
+  },
+  {
+    "id": "exemplar-12-phy-03-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.27",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Suppose there is a circuit consisting of only resistances and batteries and we have to double (or increase it to n-times) all voltages and all resistances. Show that currents are unaltered. Do this for circuit of Example 3.7 in the NCERT Text Book for Class XII.",
+    "numericalAnswer": "We can think of reducing entire network to a simple one for any branch R as shown in Fig. Then current through R is eff eff V I R R = + Dimensionally Veff = Veff (V1, V2, ...... Vn) has a dimension of voltage and Reff = Reff (R1, R2, ......",
+    "solutionSteps": [
+      "We can think of reducing entire network to a simple one for any branch R as shown in Fig.",
+      "Then current through R is eff eff V I R R = + Dimensionally Veff = Veff (V1, V2, ......",
+      "Vn) has a dimension of voltage and Reff = Reff (R1, R2, .......",
+      "Rm) has a dimension of resistance.",
+      "Therefore if all are increased n-fold , R new new eff eff eff eff V nV R n = = and Rnew = nR.",
+      "Current thus remains the same."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.27): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.27 into independent components/steps before substituting values.",
+    "answer": "We can think of reducing entire network to a simple one for any branch R as shown in Fig. Then current through R is eff eff V I R R = + Dimensionally Veff = Veff (V1, V2, ...... Vn) has a dimension of voltage and Reff = ..."
+  },
+  {
+    "id": "exemplar-12-phy-03-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.28",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Two cells of voltage 10V and 2V and internal resistances 10Ω and 5Ω respectively, are connected in parallel with the positive end of 10V battery connected to negative pole of 2V battery (Fig 3.8). Find the effective voltage and effective resistance of the combination.",
+    "numericalAnswer": "Applying Kirchhoff’s junction rule: I1 = I + I2 Kirchhoff’s loop rule gives: 10 = IR + 10I1....(i) 2 = 5I2 – RI = 5 (I1 – I) – RI 4 = 10I1 – 10I – 2RI..... (ii) (i) – (ii) ⇒ 6 = 3RI + 10I or, 2 = I R 10 + 3       2 = (R+ Reff)I Compar",
+    "solutionSteps": [
+      "Applying Kirchhoff’s junction rule: I1 = I + I2 Kirchhoff’s loop rule gives: 10 = IR + 10I1....(i) 2 = 5I2 – RI = 5 (I1 – I) – RI 4 = 10I1 – 10I – 2RI.....",
+      "(ii) (i) – (ii) ⇒ 6 = 3RI + 10I or, 2 = I R 10 + 3 2 = (R+ Reff)I Comparing with Veff = (R + Reff)I and Veff = 2V Reff = 10 Ω.",
+      "I Veff Reff R I2 I1 R I2 10V 10\u001b \u001a\u001b 2V R Veff I Reff"
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.28): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.28 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_8.webp",
+    "hasDiagram": true,
+    "answer": "Applying Kirchhoff’s junction rule: I1 = I + I2 Kirchhoff’s loop rule gives: 10 = IR + 10I1....(i) 2 = 5I2 – RI = 5 (I1 – I) – RI 4 = 10I1 – 10I – 2RI..... (ii) (i) – (ii) ⇒ 6 = 3RI + 10I or, 2 = I R 10 + 3 2 = (R+ Reff)..."
+  },
+  {
+    "id": "exemplar-12-phy-03-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.29",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A room has AC run for 5 hours a day at a voltage of 220V. The wiring of the room consists of Cu of 1 mm radius and a length of 10 m. Power consumption per day is 10 commercial units. What fraction of it goes in the joule heating in wires? What would happen if the wiring is made of aluminium of the same dimensions? [ρcu = 1.7 × –8 10 m Ω, ρAl = 2.7 × 10–8 Ωm]",
+    "numericalAnswer": "Power consumption = 2units/hour = 2KW = 2000J/s P I V = =  A Power loss in wire = RI2 J/s = –8 –6 1.7 10 l I A ρ π = × × × × J/s  J/s = 0.2% Power loss in Al wire = 4 1.6 6.4J/s=0.32% Al Cu ρ ρ = × =",
+    "solutionSteps": [
+      "Power consumption = 2units/hour = 2KW = 2000J/s 2000 P I V = = A Power loss in wire = RI2 J/s = –8 –6"
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.29): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.29 into independent components/steps before substituting values.",
+    "answer": "Power consumption = 2units/hour = 2KW = 2000J/s 2000 P I V = = A Power loss in wire = RI2 J/s = –8 –6"
+  },
+  {
+    "id": "exemplar-12-phy-03-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.30",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "In an experiment with a potentiometer, VB = 10V. R is adjusted to be 50Ω (Fig. 3.9). A student wanting to measure voltage E1 of a battery (approx. 8V) finds no null point possible. He then diminishes R to 10Ω and is able to locate the null point on the last (4th) segment of the potentiometer. Find the resistance of the potentiometer wire and potential drop per unit length across the wire in the second case.",
+    "numericalAnswer": "Let R′ be the resistance of the potentiometer wire. R R ′ × <  ′ + 10R ′ < 400 + 8R′ 2R ′ < 400 or R′ < 200Ω. R R R R ′ × ′ ′ >  >  > ′ + R R ′ × <  ′ + 7.5R′ < 80 + 8R′ R′ > 160 ⇒ 160 < R′ < 200. Any R′ between 160Ω and 200Ω will achie",
+    "solutionSteps": [
+      "Let R′ be the resistance of the potentiometer wire.",
+      "R R ′ × < ′ + 10R ′ < 400 + 8R′ 2R ′ < 400 or R′ < 200Ω.",
+      "R R R R ′ × ′ ′ > > > ′ + R R ′ × < ′ + 7.5R′ < 80 + 8R′ R′ > 160 ⇒ 160 < R′ < 200.",
+      "Any R′ between 160Ω and 200Ω will achieve.",
+      "Potential drop across 400 cm of wire > 8V.",
+      "Potential drop across 300 cm of wire < 8V. φ × 400 > 8V (φ → potential gradient) φ × 300 < 8V φ > 2V/m < 2 3 V/m."
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.30): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.30 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_9.webp",
+    "hasDiagram": true,
+    "answer": "Let R′ be the resistance of the potentiometer wire. R R ′ × < ′ + 10R ′ < 400 + 8R′ 2R ′ < 400 or R′ < 200Ω. R R R R ′ × ′ ′ > > > ′ + R R ′ × < ′ + 7.5R′ < 80 + 8R′ R′ > 160 ⇒ 160 < R′ < 200. Any R′ between 160Ω and 200..."
+  },
+  {
+    "id": "exemplar-12-phy-03-q32",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-03",
+    "chapterName": "Current Electricity",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 3 · Q3.31",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "(a) Consider circuit in Fig 3.10. How much energy is absorbed by electrons from the initial state of no current (ignore thermal motion) to the state of drift velocity? (b) Electrons give up energy at the rate of RI2 per second to the thermal energy. What time scale would one associate with energy in problem (a)? n = no of electron/volume = 1029/m3, length of circuit = 10 cm, cross-section = A = (1mm)2 B ( ) A G N1 C K1 R E1 E2 1 2 3 R = 6 I V = 6V I 2V I2 I R 10 10V I1",
+    "numericalAnswer": "(a) I = 6 6 = 1 A = nevd A vd = –4 –19 –6 1.6 10 1.6 = × × × × m/s e d K E m v nAl –31 –8 –6 –1 –17 . 9.1 10 2 10 J 2.56 = × = × × × × × × × ×  (b) Ohmic loss = RI2 = 6 × 12 = 6 J/s All of KE of electrons would be lost in –17 –17 2 10 s × ",
+    "solutionSteps": [
+      "(a) I = 6 6 = 1 A = nevd A vd = –4 –19 –6"
+    ],
+    "hinglishMentorNote": "Subjective tip (Current Electricity Q3.31): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Current Electricity Q3.31 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch03/fig_3_10.webp",
+    "hasDiagram": true,
+    "answer": "(a) I = 6 6 = 1 A = nevd A vd = –4 –19 –6"
+  }
+]

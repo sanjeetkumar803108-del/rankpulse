@@ -1,0 +1,1209 @@
+[
+  {
+    "id": "exemplar-11-math-11-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the circle which touches both axes in the first quadrant and whose radius is $a$.",
+    "numericalAnswer": "x² + y² - 2ax - 2ay + a² = 0",
+    "solutionSteps": [
+      "Centre is $(a, a)$ and radius is $a$, so $(x - a)^2 + (y - a)^2 = a^2 \\implies x^2 + y^2 - 2ax - 2ay + a^2 = 0$."
+    ],
+    "hinglishMentorNote": "First quadrant mein dono axes ko touch karne wale circle ka centre $(a, a)$ hota hai.",
+    "shortcutTrick": "$(x - a)^2 + (y - a)^2 = a^2$."
+  },
+  {
+    "id": "exemplar-11-math-11-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the point $(x, y)$ given by $x = \\frac{2at}{1 + t^2}$ and $y = \\frac{a(1 - t^2)}{1 + t^2}$ lies on a circle for all real values of $t$ such that $-1 < t < 1$, where $a$ is any given real number.",
+    "numericalAnswer": "Proven: x² + y² = a²",
+    "solutionSteps": [
+      "$x^2 + y^2 = \\frac{4a^2 t^2 + a^2(1 - t^2)^2}{(1 + t^2)^2} = \\frac{a^2(1 + 2t^2 + t^4)}{(1 + t^2)^2} = a^2$.",
+      "Hence $(x, y)$ lies on the circle $x^2 + y^2 = a^2$."
+    ],
+    "hinglishMentorNote": "$t = \\tan(\\theta/2)$ rakhne par $x = a\\sin\\theta, y = a\\cos\\theta$ banta hai, toh $x^2 + y^2 = a^2$!",
+    "shortcutTrick": "Square and add $x^2 + y^2$."
+  },
+  {
+    "id": "exemplar-11-math-11-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If a circle passes through the points $(0, 0), (a, 0)$ and $(0, b)$, then find the coordinates of its centre.",
+    "numericalAnswer": "(a/2, b/2)",
+    "solutionSteps": [
+      "Since $(a, 0)$ and $(0, b)$ subtend $90^\\circ$ at $(0, 0)$, the segment joining $(a, 0)$ and $(0, b)$ is a diameter.",
+      "Centre is its midpoint: $\\left(\\frac{a}{2}, \\frac{b}{2}\\right)$."
+    ],
+    "hinglishMentorNote": "Origin par $90^\\circ$ angle ban raha hai, toh $(a, 0)$ aur $(0, b)$ diameter ke endpoints honge.",
+    "shortcutTrick": "Midpoint of $(a, 0)$ and $(0, b)$ is $(a/2, b/2)$."
+  },
+  {
+    "id": "exemplar-11-math-11-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the circle which touches the $x$-axis and whose centre is $(1, 2)$.",
+    "numericalAnswer": "x² + y² - 2x - 4y + 1 = 0",
+    "solutionSteps": [
+      "Touching the $x$-axis gives radius $r = |y\\text{-coord of centre}| = 2$.",
+      "$(x - 1)^2 + (y - 2)^2 = 4 \\implies x^2 + y^2 - 2x - 4y + 1 = 0$."
+    ],
+    "hinglishMentorNote": "$x$-axis ko touch karne par radius $|k| = 2$ hota hai.",
+    "shortcutTrick": "$(x - 1)^2 + (y - 2)^2 = 2^2$."
+  },
+  {
+    "id": "exemplar-11-math-11-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the lines $3x - 4y + 4 = 0$ and $6x - 8y - 7 = 0$ are tangents to a circle, then find the radius of the circle.",
+    "numericalAnswer": "3/4",
+    "solutionSteps": [
+      "Rewrite the first line as $6x - 8y + 8 = 0$, parallel to $6x - 8y - 7 = 0$.",
+      "Diameter $=$ distance between parallel tangents $= \\frac{|8 - (-7)|}{\\sqrt{6^2 + (-8)^2}} = \\frac{15}{10} = \\frac{3}{2}$.",
+      "Radius $= \\frac{1}{2} \\times \\frac{3}{2} = \\frac{3}{4}$."
+    ],
+    "hinglishMentorNote": "Dono parallel tangents ke beech ki doori diameter hoti hai, toh radius uska half ($3/4$) hoga!",
+    "shortcutTrick": "$r = \\frac{1}{2} \\cdot \\frac{|8 - (-7)|}{10} = \\frac{3}{4}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a circle which touches both the axes and the line $3x - 4y + 8 = 0$ and lies in the third quadrant.",
+    "numericalAnswer": "x² + y² + 4x + 4y + 4 = 0",
+    "solutionSteps": [
+      "In Q3, centre is $(-a, -a)$ with radius $a > 0$.",
+      "Tangent distance: $\\frac{|3(-a) - 4(-a) + 8|}{5} = a \\implies |a + 8| = 5a$.",
+      "For $a > 0$: $a + 8 = 5a \\implies a = 2$ (since $-a - 8 = 5a$ gives $a < 0$).",
+      "Equation: $(x + 2)^2 + (y + 2)^2 = 4 \\implies x^2 + y^2 + 4x + 4y + 4 = 0$."
+    ],
+    "hinglishMentorNote": "3rd quadrant mein centre $(-a, -a)$ hota hai, radius $a > 0$.",
+    "shortcutTrick": "$|a + 8| = 5a \\implies a = 2$."
+  },
+  {
+    "id": "exemplar-11-math-11-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If one end of a diameter of the circle $x^2 + y^2 - 4x - 6y + 11 = 0$ is $(3, 4)$, then find the coordinates of the other end of the diameter.",
+    "numericalAnswer": "(1, 2)",
+    "solutionSteps": [
+      "Centre of circle is $(2, 3)$, which is the midpoint of $(3, 4)$ and $(x, y)$.",
+      "$\\frac{3 + x}{2} = 2 \\implies x = 1$ and $\\frac{4 + y}{2} = 3 \\implies y = 2$. Other end is $(1, 2)$."
+    ],
+    "hinglishMentorNote": "Other end $= 2 \\times \\text{Centre} - \\text{One end} = (4-3, 6-4) = (1, 2)$.",
+    "shortcutTrick": "$(2(2)-3, 2(3)-4) = (1, 2)$."
+  },
+  {
+    "id": "exemplar-11-math-11-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the circle having $(1, -2)$ as its centre and passing through the intersection of $3x + y = 14$ and $2x + 5y = 18$.",
+    "numericalAnswer": "x² + y² - 2x + 4y - 20 = 0",
+    "solutionSteps": [
+      "Solving $3x + y = 14$ and $2x + 5y = 18$ gives intersection $(4, 2)$.",
+      "Radius $r = \\sqrt{(4 - 1)^2 + (2 - (-2))^2} = \\sqrt{9 + 16} = 5$.",
+      "Equation: $(x - 1)^2 + (y + 2)^2 = 25 \\implies x^2 + y^2 - 2x + 4y - 20 = 0$."
+    ],
+    "hinglishMentorNote": "Intersection point $(4, 2)$ se centre $(1, -2)$ ki distance $5$ hai.",
+    "shortcutTrick": "Intersection $(4, 2) \\implies r = 5$."
+  },
+  {
+    "id": "exemplar-11-math-11-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the line $y = \\sqrt{3}x + k$ touches the circle $x^2 + y^2 = 16$, then find the values of $k$.",
+    "numericalAnswer": "k = ±8",
+    "solutionSteps": [
+      "Distance from $(0, 0)$ to $\\sqrt{3}x - y + k = 0$ equals radius $4$: $\\frac{|k|}{\\sqrt{3 + 1}} = 4 \\implies |k| = 8 \\implies k = \\pm 8$."
+    ],
+    "hinglishMentorNote": "Tangency condition $c = \\pm a\\sqrt{1 + m^2} = \\pm 4\\sqrt{1 + 3} = \\pm 8$.",
+    "shortcutTrick": "$|k| = r\\sqrt{1 + m^2} = 4(2) = 8$."
+  },
+  {
+    "id": "exemplar-11-math-11-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a circle concentric with the circle $x^2 + y^2 - 6x + 12y + 15 = 0$ and having double its area.",
+    "numericalAnswer": "x² + y² - 6x + 12y - 15 = 0",
+    "solutionSteps": [
+      "Centre is $(3, -6)$, old radius $r_1^2 = 9 + 36 - 15 = 30$.",
+      "Double area $\\implies r_2^2 = 2r_1^2 = 60$.",
+      "Equation: $(x - 3)^2 + (y + 6)^2 = 60 \\implies x^2 + y^2 - 6x + 12y - 15 = 0$."
+    ],
+    "hinglishMentorNote": "Area double matlab $r^2$ double ($30 \\to 60$), aur centre same $(3, -6)$ rahega.",
+    "shortcutTrick": "$c_2 = 9 + 36 - 60 = -15$."
+  },
+  {
+    "id": "exemplar-11-math-11-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the latus rectum of an ellipse is equal to half of its minor axis, then find its eccentricity.",
+    "numericalAnswer": "√3 / 2",
+    "solutionSteps": [
+      "Latus rectum $= \\frac{2b^2}{a} = \\frac{1}{2}(2b) = b \\implies 2b = a \\implies \\frac{b}{a} = \\frac{1}{2}$.",
+      "$e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\sqrt{1 - \\frac{1}{4}} = \\frac{\\sqrt{3}}{2}$."
+    ],
+    "hinglishMentorNote": "$\\frac{2b^2}{a} = b \\implies b/a = 1/2$, toh $e = \\sqrt{1 - 1/4} = \\sqrt{3}/2$.",
+    "shortcutTrick": "$b/a = 1/2 \\implies e = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Given the ellipse with equation $9x^2 + 25y^2 = 225$, find the eccentricity and foci.",
+    "numericalAnswer": "e = 4/5, foci = (±4, 0)",
+    "solutionSteps": [
+      "Standard form: $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, so $a = 5, b = 3$.",
+      "$e = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$, and foci $= (\\pm ae, 0) = (\\pm 4, 0)$."
+    ],
+    "hinglishMentorNote": "3-4-5 triangle! $a=5, b=3 \\implies c = ae = 4, e = 4/5$.",
+    "shortcutTrick": "$c = \\sqrt{25 - 9} = 4 \\implies e = 4/5$, foci $(\\pm 4, 0)$."
+  },
+  {
+    "id": "exemplar-11-math-11-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the eccentricity of an ellipse is $\\frac{5}{8}$ and the distance between its foci is $10$, then find the latus rectum of the ellipse.",
+    "numericalAnswer": "39/4",
+    "solutionSteps": [
+      "$2ae = 10 \\implies ae = 5$. Since $e = \\frac{5}{8}$, $a = 8$.",
+      "$b^2 = a^2(1 - e^2) = 64\\left(1 - \\frac{25}{64}\\right) = 39$.",
+      "Latus rectum $= \\frac{2b^2}{a} = \\frac{2(39)}{8} = \\frac{39}{4}$."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: Latus rectum $\\frac{2b^2}{a} = \\frac{39}{4}$ hai, sirf $39$ ($= b^2$) nahi!",
+    "shortcutTrick": "$a = 8, b^2 = 39 \\implies \\text{LR} = \\frac{2(39)}{8} = \\frac{39}{4}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the ellipse whose eccentricity is $\\frac{2}{3}$, latus rectum is $5$ and the centre is $(0, 0)$ (major axis along $x$-axis).",
+    "numericalAnswer": "x²/(81/4) + y²/(45/4) = 1 (or 4x²/81 + 4y²/45 = 1)",
+    "solutionSteps": [
+      "$\\frac{2b^2}{a} = 5 \\implies b^2 = \\frac{5a}{2}$. Also $b^2 = a^2\\left(1 - \\frac{4}{9}\\right) = \\frac{5}{9}a^2$.",
+      "Equating: $\\frac{5}{9}a^2 = \\frac{5a}{2} \\implies a = \\frac{9}{2}$, so $a^2 = \\frac{81}{4}$ and $b^2 = \\frac{45}{4}$.",
+      "Equation: $\\frac{4x^2}{81} + \\frac{4y^2}{45} = 1$."
+    ],
+    "hinglishMentorNote": "$b^2 = \\frac{5}{2}a$ aur $b^2 = \\frac{5}{9}a^2$ equate karne par $a = 9/2$ milta hai.",
+    "shortcutTrick": "$a = \\frac{9}{2}, a^2 = \\frac{81}{4}, b^2 = \\frac{45}{4}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the distance between the directrices of the ellipse $\\frac{x^2}{36} + \\frac{y^2}{20} = 1$.",
+    "numericalAnswer": "18",
+    "solutionSteps": [
+      "$a = 6, b^2 = 20 \\implies e = \\sqrt{1 - \\frac{20}{36}} = \\frac{4}{6} = \\frac{2}{3}$.",
+      "Distance between directrices $= \\frac{2a}{e} = \\frac{12}{2/3} = 18$."
+    ],
+    "hinglishMentorNote": "Directrices ke beech ki distance $\\frac{2a}{e}$ hoti hai.",
+    "shortcutTrick": "$c = \\sqrt{36-20} = 4 \\implies \\frac{2a^2}{c} = \\frac{72}{4} = 18$."
+  },
+  {
+    "id": "exemplar-11-math-11-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the coordinates of a point on the parabola $y^2 = 8x$ whose focal distance is $4$.",
+    "numericalAnswer": "(2, 4) and (2, -4)",
+    "solutionSteps": [
+      "Here $4a = 8 \\implies a = 2$. Focal distance $= x + a = 4 \\implies x + 2 = 4 \\implies x = 2$.",
+      "$y^2 = 8(2) = 16 \\implies y = \\pm 4$. Points are $(2, 4)$ and $(2, -4)$."
+    ],
+    "hinglishMentorNote": "$y^2 = 4ax$ par kisi point $(x, y)$ ki focal distance $x + a$ hoti hai.",
+    "shortcutTrick": "$x + 2 = 4 \\implies x = 2, y = \\pm 4$."
+  },
+  {
+    "id": "exemplar-11-math-11-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the length of the line-segment joining the vertex of the parabola $y^2 = 4ax$ and a point on the parabola where the line-segment makes an angle $\\theta$ with the $x$-axis.",
+    "numericalAnswer": "4a cos θ / sin² θ",
+    "solutionSteps": [
+      "Let the point be $(r\\cos\\theta, r\\sin\\theta)$ on $y^2 = 4ax$.",
+      "$(r\\sin\\theta)^2 = 4a(r\\cos\\theta) \\implies r = \\frac{4a\\cos\\theta}{\\sin^2\\theta}$ ($\\sin\\theta \\neq 0$)."
+    ],
+    "hinglishMentorNote": "Polar coordinates $(r\\cos\\theta, r\\sin\\theta)$ ko $y^2 = 4ax$ mein put karte hi 1 line mein $r$ nikalta hai.",
+    "shortcutTrick": "Plug $(r\\cos\\theta, r\\sin\\theta)$ into $y^2 = 4ax$."
+  },
+  {
+    "id": "exemplar-11-math-11-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the points $(0, 4)$ and $(0, 2)$ are respectively the vertex and focus of a parabola, then find the equation of the parabola.",
+    "numericalAnswer": "x² + 8y = 32 (or x² = -8(y - 4))",
+    "solutionSteps": [
+      "Vertex $(0, 4)$ and focus $(0, 2)$ lie on $x = 0$, opening downward with $a = 4 - 2 = 2$.",
+      "Equation: $(x - 0)^2 = -4(2)(y - 4) \\implies x^2 = -8y + 32 \\implies x^2 + 8y = 32$."
+    ],
+    "hinglishMentorNote": "Focus $(0, 2)$ vertex $(0, 4)$ ke niche hai, isliye parabola downward open karega ($-4a$).",
+    "shortcutTrick": "Downward parabola: $x^2 = -8(y - 4)$."
+  },
+  {
+    "id": "exemplar-11-math-11-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the line $y = mx + 1$ is tangent to the parabola $y^2 = 4x$, then find the value of $m$.",
+    "numericalAnswer": "m = 1",
+    "solutionSteps": [
+      "For $y^2 = 4ax$ ($a = 1$), tangency condition for $y = mx + c$ is $c = \\frac{a}{m}$.",
+      "Here $c = 1, a = 1 \\implies 1 = \\frac{1}{m} \\implies m = 1$."
+    ],
+    "hinglishMentorNote": "Standard tangency condition $c = a/m$ lagao: $1 = 1/m \\implies m = 1$.",
+    "shortcutTrick": "$c = a/m \\implies m = 1/1 = 1$."
+  },
+  {
+    "id": "exemplar-11-math-11-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the distance between the foci of a hyperbola is $16$ and its eccentricity is $\\sqrt{2}$, then obtain the equation of the hyperbola.",
+    "numericalAnswer": "x² - y² = 32",
+    "solutionSteps": [
+      "$2ae = 16 \\implies ae = 8$. With $e = \\sqrt{2}$, $a = 4\\sqrt{2}$, so $a^2 = 32$.",
+      "$b^2 = a^2(e^2 - 1) = 32(2 - 1) = 32$. Equation: $\\frac{x^2}{32} - \\frac{y^2}{32} = 1 \\implies x^2 - y^2 = 32$."
+    ],
+    "hinglishMentorNote": "$e = \\sqrt{2}$ matlab rectangular hyperbola ($a = b$), toh $x^2 - y^2 = a^2 = 32$.",
+    "shortcutTrick": "$e = \\sqrt{2} \\implies b^2 = a^2 = 32$."
+  },
+  {
+    "id": "exemplar-11-math-11-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the eccentricity of the hyperbola $9y^2 - 4x^2 = 36$.",
+    "numericalAnswer": "√13 / 2",
+    "solutionSteps": [
+      "Standard form: $\\frac{y^2}{4} - \\frac{x^2}{9} = 1$ (conjugate/vertical hyperbola with $b^2 = 4, a^2 = 9$).",
+      "$e = \\sqrt{1 + \\frac{a^2}{b^2}} = \\sqrt{1 + \\frac{9}{4}} = \\frac{\\sqrt{13}}{2}$."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: yeh $y^2/4 - x^2/9 = 1$ vertical hyperbola hai, isliye denominator mein $b^2 = 4$ aayega!",
+    "shortcutTrick": "$e = \\sqrt{1 + \\frac{9}{4}} = \\frac{\\sqrt{13}}{2}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the hyperbola with eccentricity $\\frac{3}{2}$ and foci at $(\\pm 2, 0)$.",
+    "numericalAnswer": "x²/4 - y²/5 = 4/9 (or 9x²/16 - 9y²/20 = 1)",
+    "solutionSteps": [
+      "$ae = 2$ and $e = \\frac{3}{2} \\implies a = \\frac{4}{3}$, so $a^2 = \\frac{16}{9}$.",
+      "$b^2 = (ae)^2 - a^2 = 4 - \\frac{16}{9} = \\frac{20}{9}$.",
+      "Equation: $\\frac{9x^2}{16} - \\frac{9y^2}{20} = 1$, i.e. $\\frac{x^2}{4} - \\frac{y^2}{5} = \\frac{4}{9}$."
+    ],
+    "hinglishMentorNote": "$b^2 = c^2 - a^2 = 4 - 16/9 = 20/9$ lagane par calculation fast hoti hai.",
+    "shortcutTrick": "$a = 4/3, b^2 = 4 - 16/9 = 20/9$."
+  },
+  {
+    "id": "exemplar-11-math-11-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the lines $2x - 3y = 5$ and $3x - 4y = 7$ are the diameters of a circle of area $154$ square units, then obtain the equation of the circle (use $\\pi = \\frac{22}{7}$).",
+    "numericalAnswer": "x² + y² - 2x + 2y = 47",
+    "solutionSteps": [
+      "Intersection of diameters gives centre $(1, -1)$.",
+      "$\\pi r^2 = 154 \\implies \\frac{22}{7} r^2 = 154 \\implies r^2 = 49$.",
+      "Equation: $(x - 1)^2 + (y + 1)^2 = 49 \\implies x^2 + y^2 - 2x + 2y = 47$."
+    ],
+    "hinglishMentorNote": "Diameters ka intersection point centre $(1, -1)$ hota hai.",
+    "shortcutTrick": "Centre $(1, -1), r = 7 \\implies (x-1)^2 + (y+1)^2 = 49$."
+  },
+  {
+    "id": "exemplar-11-math-11-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the circle which passes through the points $(2, 3)$ and $(4, 5)$ and whose centre lies on the straight line $y - 4x + 3 = 0$.",
+    "numericalAnswer": "x² + y² - 4x - 10y + 25 = 0",
+    "solutionSteps": [
+      "Perpendicular bisector of $(2, 3)$ and $(4, 5)$ has midpoint $(3, 4)$ and slope $-1$: $x + y = 7$.",
+      "Intersect $x + y = 7$ with $y - 4x + 3 = 0 \\implies x = 2, y = 5$ (centre).",
+      "$r^2 = (2 - 2)^2 + (5 - 3)^2 = 4 \\implies (x - 2)^2 + (y - 5)^2 = 4 \\implies x^2 + y^2 - 4x - 10y + 25 = 0$."
+    ],
+    "hinglishMentorNote": "Chord ka perpendicular bisector hamesha centre se guzarta hai — usko di gayi line se intersect kar do!",
+    "shortcutTrick": "Perp bisector $x + y = 7$ meets $y = 4x - 3$ at $(2, 5)$."
+  },
+  {
+    "id": "exemplar-11-math-11-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a circle whose centre is $(3, -1)$ and which cuts off a chord of length $6$ units on the line $2x - 5y + 18 = 0$.",
+    "numericalAnswer": "(x - 3)² + (y + 1)² = 38",
+    "solutionSteps": [
+      "Distance from $(3, -1)$ to line: $d = \\frac{|6 + 5 + 18|}{\\sqrt{4 + 25}} = \\frac{29}{\\sqrt{29}} = \\sqrt{29}$.",
+      "Half-chord $= 3$, so $r^2 = d^2 + 3^2 = 29 + 9 = 38$.",
+      "Equation: $(x - 3)^2 + (y + 1)^2 = 38$."
+    ],
+    "hinglishMentorNote": "$r^2 = d^2 + (L/2)^2 = 29 + 9 = 38$.",
+    "shortcutTrick": "$d = \\sqrt{29} \\implies r^2 = 29 + 3^2 = 38$."
+  },
+  {
+    "id": "exemplar-11-math-11-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a circle of radius $5$ which is touching another circle $x^2 + y^2 - 2x - 4y - 20 = 0$ at $(5, 5)$.",
+    "numericalAnswer": "x² + y² - 18x - 16y + 120 = 0",
+    "solutionSteps": [
+      "Given circle has centre $C_1(1, 2)$ and radius $r_1 = \\sqrt{1 + 4 + 20} = 5$.",
+      "Since both circles have radius $5$ and touch externally at $P(5, 5)$, $P$ is the midpoint of $C_1 C_2$.",
+      "$C_2 = (2(5) - 1, 2(5) - 2) = (9, 8)$. Equation: $(x - 9)^2 + (y - 8)^2 = 25 \\implies x^2 + y^2 - 18x - 16y + 120 = 0$."
+    ],
+    "hinglishMentorNote": "Dono circles ka radius $5$ hai, toh contact point $(5, 5)$ dono centres ka midpoint hoga!",
+    "shortcutTrick": "$C_2 = 2(5, 5) - (1, 2) = (9, 8)$."
+  },
+  {
+    "id": "exemplar-11-math-11-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a circle passing through the point $(7, 3)$ having radius $3$ units and whose centre lies on the line $y = x - 1$.",
+    "numericalAnswer": "x² + y² - 8x - 6y + 16 = 0 or x² + y² - 14x - 12y + 76 = 0",
+    "solutionSteps": [
+      "Let centre be $(h, h - 1)$. Distance to $(7, 3)$ is $3$: $(h - 7)^2 + (h - 4)^2 = 9$.",
+      "$2h^2 - 22h + 56 = 0 \\implies h^2 - 11h + 28 = 0 \\implies h = 4$ or $h = 7$.",
+      "Centres $(4, 3)$ and $(7, 6)$ give $x^2 + y^2 - 8x - 6y + 16 = 0$ and $x^2 + y^2 - 14x - 12y + 76 = 0$."
+    ],
+    "hinglishMentorNote": "Centre $(h, h-1)$ lene se $h = 4$ aur $h = 7$ do possible centres milte hain.",
+    "shortcutTrick": "$(h-7)^2 + (h-4)^2 = 9 \\implies h = 4, 7$."
+  },
+  {
+    "id": "exemplar-11-math-11-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of each of the following parabolas: (a) Directrix $x = 0$, focus at $(6, 0)$ (b) Vertex at $(0, 4)$, focus at $(0, 2)$ (c) Focus at $(-1, -2)$, directrix $x - 2y + 3 = 0$.",
+    "numericalAnswer": "(a) y² = 12x - 36 (b) x² = 32 - 8y (c) 4x² + 4xy + y² + 4x + 32y + 16 = 0",
+    "solutionSteps": [
+      "(a) $SP^2 = PM^2 \\implies (x - 6)^2 + y^2 = x^2 \\implies y^2 = 12x - 36$.",
+      "(b) Downward parabola with vertex $(0, 4)$, $a = 2$: $x^2 = -8(y - 4) \\implies x^2 = 32 - 8y$.",
+      "(c) $(x + 1)^2 + (y + 2)^2 = \\frac{(x - 2y + 3)^2}{5} \\implies 4x^2 + 4xy + y^2 + 4x + 32y + 16 = 0$."
+    ],
+    "hinglishMentorNote": "General directrix ke liye hamesha definition $SP^2 = PM^2$ use karte hain.",
+    "shortcutTrick": "Use $SP^2 = PM^2$ for (a) and (c)."
+  },
+  {
+    "id": "exemplar-11-math-11-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the set of all points the sum of whose distances from the points $(3, 0)$ and $(9, 0)$ is $12$.",
+    "numericalAnswer": "3x² + 4y² - 36x = 0 (or (x-6)²/36 + y²/27 = 1)",
+    "solutionSteps": [
+      "This is an ellipse with foci $(3, 0), (9, 0)$ $\\implies$ centre $(6, 0)$, $2ae = 6 \\implies ae = 3$, and $2a = 12 \\implies a = 6$.",
+      "$b^2 = a^2 - (ae)^2 = 36 - 9 = 27$.",
+      "Equation: $\\frac{(x - 6)^2}{36} + \\frac{y^2}{27} = 1 \\implies 3x^2 + 4y^2 - 36x = 0$."
+    ],
+    "hinglishMentorNote": "Foci ka midpoint centre $(6, 0)$ aur $2a = 12 \\implies a = 6$ se direct ellipse equation banti hai!",
+    "shortcutTrick": "Centre $(6, 0)$, $a = 6$, $c = 3 \\implies b^2 = 27$."
+  },
+  {
+    "id": "exemplar-11-math-11-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the set of all points whose distances from $(0, 4)$ are $\\frac{2}{3}$ of their distance from the line $y = 9$.",
+    "numericalAnswer": "9x² + 5y² = 180",
+    "solutionSteps": [
+      "$\\sqrt{x^2 + (y - 4)^2} = \\frac{2}{3}|y - 9|$.",
+      "Square and multiply by $9$: $9(x^2 + y^2 - 8y + 16) = 4(y^2 - 18y + 81)$.",
+      "$9x^2 + 5y^2 = 324 - 144 = 180$."
+    ],
+    "hinglishMentorNote": "Directrix-focus property $SP = e \\cdot PM$ ($e = 2/3 < 1$) se ellipse $9x^2 + 5y^2 = 180$ milta hai.",
+    "shortcutTrick": "$9(x^2 + (y-4)^2) = 4(y-9)^2$."
+  },
+  {
+    "id": "exemplar-11-math-11-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the set of all points such that the difference of their distances from $(4, 0)$ and $(-4, 0)$ is always equal to $2$ represents a hyperbola.",
+    "numericalAnswer": "Proven: x²/1 - y²/15 = 1 (i.e. 15x² - y² = 15)",
+    "solutionSteps": [
+      "Foci at $(\\pm 4, 0) \\implies ae = 4$, and $|PS - PS'| = 2a = 2 \\implies a = 1$.",
+      "$b^2 = (ae)^2 - a^2 = 16 - 1 = 15$.",
+      "Equation: $\\frac{x^2}{1} - \\frac{y^2}{15} = 1$, i.e. $15x^2 - y^2 = 15$, which is a hyperbola."
+    ],
+    "hinglishMentorNote": "Difference of focal distances constant ($2a = 2$) hona hyperbola ki definition hai.",
+    "shortcutTrick": "$a = 1, c = 4 \\implies b^2 = 16 - 1 = 15$."
+  },
+  {
+    "id": "exemplar-11-math-11-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the hyperbola with: (a) Vertices $(\\pm 5, 0)$, foci $(\\pm 7, 0)$ (b) Vertices $(0, \\pm 7)$, $e = \\frac{4}{3}$ (c) Foci $(0, \\pm\\sqrt{10})$, passing through $(2, 3)$.",
+    "numericalAnswer": "(a) x²/25 - y²/24 = 1 (b) 9y² - 7x² = 441 (Wait: 7/9... let us check: y²/49 - x²/(343/9) = 1 -> 9x² - 7y² + 343 = 0) (c) y² - x² = 5",
+    "solutionSteps": [
+      "(a) $a = 5, c = 7 \\implies b^2 = 49 - 25 = 24 \\implies \\frac{x^2}{25} - \\frac{y^2}{24} = 1$.",
+      "(b) Vertical hyperbola: $b = 7, e = \\frac{4}{3} \\implies a^2 = b^2(e^2 - 1) = 49\\left(\\frac{16}{9} - 1\\right) = \\frac{343}{9} \\implies \\frac{y^2}{49} - \\frac{9x^2}{343} = 1 \\implies 7y^2 - 9x^2 = 343$.",
+      "(c) Vertical hyperbola with $c^2 = a^2 + b^2 = 10$ and $\\frac{9}{b^2} - \\frac{4}{a^2} = 1 \\implies b^2 = 5, a^2 = 5 \\implies y^2 - x^2 = 5$."
+    ],
+    "hinglishMentorNote": "Part (a) mein $x^2/25 - y^2/24 = 1$ sahi hai; purane JSON mein Q31 ka answer `15x^2 - y^2 = 15` Q32(a) mein chipak gaya tha!",
+    "shortcutTrick": "Use $c^2 = a^2 + b^2$ for hyperbola."
+  },
+  {
+    "id": "exemplar-11-math-11-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The line $x + 3y = 0$ is a diameter of the circle $x^2 + y^2 + 6x + 2y = 0$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Centre is $(-3, -1)$. Plugging into $x + 3y$: $-3 + 3(-1) = -6 \\neq 0$, so the line does not pass through the centre (False)."
+    ],
+    "hinglishMentorNote": "Diameter hamesha centre $(-3, -1)$ se pass karta hai, jo $x + 3y = 0$ ko satisfy nahi karta.",
+    "shortcutTrick": "Plug $(-3, -1)$ into $x + 3y = 0$: $-6 \\neq 0$."
+  },
+  {
+    "id": "exemplar-11-math-11-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The shortest distance from the point $(2, -7)$ to the circle $x^2 + y^2 - 14x - 10y - 151 = 0$ is equal to $5$.",
+    "numericalAnswer": "False (shortest distance is 2)",
+    "solutionSteps": [
+      "Centre $C = (7, 5)$, radius $r = \\sqrt{49 + 25 + 151} = \\sqrt{225} = 15$.",
+      "Distance $CP = \\sqrt{(7 - 2)^2 + (5 + 7)^2} = \\sqrt{25 + 144} = 13 < 15$ (point is inside).",
+      "Shortest distance $= |r - CP| = 15 - 13 = 2 \\neq 5$. Hence False."
+    ],
+    "hinglishMentorNote": "5-12-13 triangle se $CP = 13$ aur radius $r = 15$, toh shortest distance $15 - 13 = 2$ hogi, $5$ nahi.",
+    "shortcutTrick": "$|r - CP| = |15 - 13| = 2 \\neq 5$."
+  },
+  {
+    "id": "exemplar-11-math-11-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If the line $lx + my = 1$ is a tangent to the circle $x^2 + y^2 = a^2$, then the point $(l, m)$ lies on a circle.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Distance from $(0, 0)$ to $lx + my - 1 = 0$ is $\\frac{1}{\\sqrt{l^2 + m^2}} = a \\implies l^2 + m^2 = \\frac{1}{a^2}$, a circle (True)."
+    ],
+    "hinglishMentorNote": "$l^2 + m^2 = 1/a^2$ ek circle ki equation hai.",
+    "shortcutTrick": "$\\frac{1}{\\sqrt{l^2+m^2}} = a \\implies l^2 + m^2 = \\frac{1}{a^2}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The point $(1, 2)$ lies inside the circle $x^2 + y^2 - 2x + 6y + 1 = 0$.",
+    "numericalAnswer": "False (it lies outside)",
+    "solutionSteps": [
+      "$S(1, 2) = 1 + 4 - 2 + 12 + 1 = 16 > 0$, so $(1, 2)$ lies outside the circle (False)."
+    ],
+    "hinglishMentorNote": "$S_1 = 16 > 0$ matlab point circle ke bahar hai.",
+    "shortcutTrick": "$S(1, 2) = 16 > 0 \\implies$ outside."
+  },
+  {
+    "id": "exemplar-11-math-11-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The line $lx + my + n = 0$ will touch the parabola $y^2 = 4ax$ if $ln = am^2$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Rewrite line as $y = -\\frac{l}{m}x - \\frac{n}{m}$. Tangency $c = \\frac{a}{M}$ gives $-\\frac{n}{m} = \\frac{a}{-l/m} \\implies ln = am^2$ (True)."
+    ],
+    "hinglishMentorNote": "Standard tangency condition $ln = am^2$ bilkul sahi hai.",
+    "shortcutTrick": "Use $c = a/M$ with $M = -l/m, c = -n/m$."
+  },
+  {
+    "id": "exemplar-11-math-11-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $P$ is a point on the ellipse $\\frac{x^2}{16} + \\frac{y^2}{25} = 1$ whose foci are $S$ and $S'$, then $PS + PS' = 8$.",
+    "numericalAnswer": "False (PS + PS' = 10)",
+    "solutionSteps": [
+      "Here $b^2 = 25 > a^2 = 16$, so the major axis is along $y$-axis of length $2b = 10$. Thus $PS + PS' = 10 \\neq 8$ (False)."
+    ],
+    "hinglishMentorNote": "Major axis $2b = 10$ hai (kyunki $25 > 16$), isliye $PS + PS' = 10$ hoga, $8$ nahi!",
+    "shortcutTrick": "Major axis $= 2\\sqrt{25} = 10 \\neq 8$."
+  },
+  {
+    "id": "exemplar-11-math-11-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The line $2x + 3y = 12$ touches the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 2$ at the point $(3, 2)$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Check $(3, 2)$ on ellipse: $\\frac{9}{9} + \\frac{4}{4} = 2$ (lies on ellipse).",
+      "Tangent at $(3, 2)$ is $\\frac{3x}{9} + \\frac{2y}{4} = 2 \\implies \\frac{x}{3} + \\frac{y}{2} = 2 \\implies 2x + 3y = 12$ (True)."
+    ],
+    "hinglishMentorNote": "Tangent at $(x_1, y_1)$ ke liye $T = 0$ ($\\frac{xx_1}{9} + \\frac{yy_1}{4} = 2$) lagao, seedha $2x + 3y = 12$ aata hai.",
+    "shortcutTrick": "Check $T = 0$ at $(3, 2)$."
+  },
+  {
+    "id": "exemplar-11-math-11-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The locus of the point of intersection of lines $\\sqrt{3}x - y - 4\\sqrt{3}k = 0$ and $\\sqrt{3}kx + ky - 4\\sqrt{3} = 0$ for different values of $k$ is a hyperbola whose eccentricity is $2$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "From first: $k = \\frac{\\sqrt{3}x - y}{4\\sqrt{3}}$; from second: $k(\\sqrt{3}x + y) = 4\\sqrt{3}$.",
+      "Eliminating $k$: $(\\sqrt{3}x - y)(\\sqrt{3}x + y) = 48 \\implies 3x^2 - y^2 = 48 \\implies \\frac{x^2}{16} - \\frac{y^2}{48} = 1$.",
+      "$e = \\sqrt{1 + \\frac{48}{16}} = \\sqrt{4} = 2$ (True)."
+    ],
+    "hinglishMentorNote": "$k$ eliminate karne par $3x^2 - y^2 = 48$ milta hai, jiski eccentricity $\\sqrt{1 + 48/16} = 2$ hai.",
+    "shortcutTrick": "Eliminate $k \\implies \\frac{x^2}{16} - \\frac{y^2}{48} = 1 \\implies e = 2$."
+  },
+  {
+    "id": "exemplar-11-math-11-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The equation of the circle having centre at $(3, -4)$ and touching the line $5x + 12y - 12 = 0$ is ______________.",
+    "numericalAnswer": "(x - 3)² + (y + 4)² = (45/13)²",
+    "solutionSteps": [
+      "Radius $r = \\frac{|5(3) + 12(-4) - 12|}{\\sqrt{5^2 + 12^2}} = \\frac{|15 - 48 - 12|}{13} = \\frac{45}{13}$.",
+      "Equation: $(x - 3)^2 + (y + 4)^2 = \\left(\\frac{45}{13}\\right)^2$."
+    ],
+    "hinglishMentorNote": "5-12-13 triplet se radius $45/13$ aata hai.",
+    "shortcutTrick": "$r = \\frac{45}{13}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The equation of the circle circumscribing the triangle whose sides are the lines $y = x + 2$, $3y = 4x$, $2y = 3x$ is ______________.",
+    "numericalAnswer": "x² + y² - 46x + 22y = 0",
+    "solutionSteps": [
+      "Vertices by pairwise intersections: $(0, 0)$, $(6, 8)$, and $(4, 6)$.",
+      "Circle $x^2 + y^2 + 2gx + 2fy = 0$ through $(6, 8)$ and $(4, 6)$ gives $g = -23, f = 11$.",
+      "Equation: $x^2 + y^2 - 46x + 22y = 0$."
+    ],
+    "hinglishMentorNote": "Origin $(0,0)$ ek vertex hai, toh $c = 0$ hoga; baaki 2 vertices $(6,8)$ aur $(4,6)$ daalkar $g, f$ nikaal lo.",
+    "shortcutTrick": "Vertices $(0,0), (6,8), (4,6) \\implies x^2+y^2-46x+22y=0$."
+  },
+  {
+    "id": "exemplar-11-math-11-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: An ellipse is described by using an endless string passed over two pins. If the axes are $6\\text{ cm}$ and $4\\text{ cm}$, the length of the string and distance between the pins are ______________.",
+    "numericalAnswer": "(6 + 2√5) cm and 2√5 cm",
+    "solutionSteps": [
+      "$2a = 6 \\implies a = 3$, $2b = 4 \\implies b = 2$. Distance between foci $= 2c = 2\\sqrt{a^2 - b^2} = 2\\sqrt{9 - 4} = 2\\sqrt{5}\\text{ cm}$.",
+      "Endless string length $= 2a + 2c = 6 + 2\\sqrt{5}\\text{ cm}$."
+    ],
+    "hinglishMentorNote": "Endless (closed loop) string ki length $PS + PS' + SS' = 2a + 2c = 6 + 2\\sqrt{5}$ hoti hai.",
+    "shortcutTrick": "Pins apart $= 2\\sqrt{3^2-2^2} = 2\\sqrt{5}$; loop $= 6 + 2\\sqrt{5}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The equation of the ellipse having foci $(0, 1), (0, -1)$ and minor axis of length $1$ is ______________.",
+    "numericalAnswer": "4x² + (4/5)y² = 1 (or 20x² + 4y² = 5)",
+    "solutionSteps": [
+      "Vertical ellipse: $c = 1$, $2a = 1 \\implies a = \\frac{1}{2}, a^2 = \\frac{1}{4}$.",
+      "$b^2 = a^2 + c^2 = \\frac{1}{4} + 1 = \\frac{5}{4}$. Equation: $\\frac{x^2}{1/4} + \\frac{y^2}{5/4} = 1 \\implies 4x^2 + \\frac{4y^2}{5} = 1$."
+    ],
+    "hinglishMentorNote": "Minor axis length $1 \\implies 2a = 1 \\implies a = 1/2$, aur foci $(0, \\pm 1)$ se $c = 1$.",
+    "shortcutTrick": "$a^2 = 1/4, b^2 = 5/4$."
+  },
+  {
+    "id": "exemplar-11-math-11-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The equation of the parabola having focus at $(-1, -2)$ and directrix $x - 2y + 3 = 0$ is ______________.",
+    "numericalAnswer": "4x² + 4xy + y² + 4x + 32y + 16 = 0",
+    "solutionSteps": [
+      "$(x + 1)^2 + (y + 2)^2 = \\frac{(x - 2y + 3)^2}{5} \\implies 4x^2 + 4xy + y^2 + 4x + 32y + 16 = 0$."
+    ],
+    "hinglishMentorNote": "$5[(x+1)^2 + (y+2)^2] = (x - 2y + 3)^2$ expand karo.",
+    "shortcutTrick": "Apply $SP^2 = PM^2$."
+  },
+  {
+    "id": "exemplar-11-math-11-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The equation of the hyperbola with vertices at $(0, \\pm 6)$ and eccentricity $\\frac{5}{3}$ is ______________ and its foci are ______________.",
+    "numericalAnswer": "y²/36 - x²/64 = 1 and foci (0, ±10)",
+    "solutionSteps": [
+      "Vertical hyperbola: $b = 6$, $e = \\frac{5}{3} \\implies c = be = 10$ (foci $(0, \\pm 10)$).",
+      "$a^2 = c^2 - b^2 = 100 - 36 = 64$. Equation: $\\frac{y^2}{36} - \\frac{x^2}{64} = 1$."
+    ],
+    "hinglishMentorNote": "Vertices $y$-axis par hain, toh $y^2/36 - x^2/64 = 1$ aur foci $(0, \\pm 10)$.",
+    "shortcutTrick": "$b = 6, c = 10 \\implies a = 8$."
+  },
+  {
+    "id": "exemplar-11-math-11-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q47",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The area of the circle centred at $(1, 2)$ and passing through $(4, 6)$ is:",
+    "options": [
+      "5π",
+      "10π",
+      "25π",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$r^2 = (4 - 1)^2 + (6 - 2)^2 = 9 + 16 = 25 \\implies \\text{Area} = \\pi r^2 = 25\\pi$ (Option C)."
+    ],
+    "hinglishMentorNote": "3-4-5 triplet se $r = 5 \\implies \\text{Area} = 25\\pi$.",
+    "shortcutTrick": "$r^2 = 3^2 + 4^2 = 25 \\implies 25\\pi$."
+  },
+  {
+    "id": "exemplar-11-math-11-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q48",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Equation of a circle which passes through $(3, 6)$ and touches the axes is:",
+    "options": [
+      "x² + y² + 6x + 6y + 3 = 0",
+      "x² + y² - 6x - 6y - 9 = 0",
+      "x² + y² - 6x - 6y + 9 = 0",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Circle touching both axes in Q1 has centre $(a, a)$ and radius $a$: $(3 - a)^2 + (6 - a)^2 = a^2 \\implies a^2 - 18a + 45 = 0 \\implies a = 3$ or $15$.",
+      "For $a = 3$: $(x - 3)^2 + (y - 3)^2 = 9 \\implies x^2 + y^2 - 6x - 6y + 9 = 0$ (Option C)."
+    ],
+    "hinglishMentorNote": "$(3, 6)$ daalkar check karo: Option C mein $9 + 36 - 18 - 36 + 9 = 0$!",
+    "shortcutTrick": "Test $(3, 6)$ in options $\\implies$ Option C."
+  },
+  {
+    "id": "exemplar-11-math-11-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q49",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Equation of the circle with centre on the $y$-axis and passing through the origin and the point $(2, 3)$ is:",
+    "options": [
+      "x² + y² + 13y = 0",
+      "3x² + 3y² + 13x + 3 = 0",
+      "3x² + 3y² - 13y = 0",
+      "x² + y² + 13x + 3 = 0"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Centre $(0, k)$ and passes through $(0, 0) \\implies x^2 + y^2 - 2ky = 0$.",
+      "Passes through $(2, 3) \\implies 4 + 9 - 6k = 0 \\implies 2k = \\frac{13}{3}$.",
+      "Equation: $x^2 + y^2 - \\frac{13}{3}y = 0 \\implies 3x^2 + 3y^2 - 13y = 0$ (Option C)."
+    ],
+    "hinglishMentorNote": "Centre $y$-axis par aur $(0,0)$ se pass karne par sirf $x^2 + y^2 - 2ky = 0$ bachta hai.",
+    "shortcutTrick": "$4 + 9 - 6k = 0 \\implies 3x^2 + 3y^2 - 13y = 0$."
+  },
+  {
+    "id": "exemplar-11-math-11-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q50",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The equation of a circle with origin as centre and passing through the vertices of an equilateral triangle whose median is of length $3a$ is:",
+    "options": [
+      "x² + y² = 9a²",
+      "x² + y² = 16a²",
+      "x² + y² = 4a²",
+      "x² + y² = a²"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Circumcentre coincides with centroid; radius $r = \\frac{2}{3}(\\text{median}) = \\frac{2}{3}(3a) = 2a$.",
+      "Equation: $x^2 + y^2 = 4a^2$ (Option C)."
+    ],
+    "hinglishMentorNote": "Equilateral triangle mein circumradius $R = \\frac{2}{3} \\times \\text{median} = 2a$.",
+    "shortcutTrick": "$r = \\frac{2}{3}(3a) = 2a \\implies r^2 = 4a^2$."
+  },
+  {
+    "id": "exemplar-11-math-11-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q51",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the focus of a parabola is $(0, -3)$ and its directrix is $y = 3$, then its equation is:",
+    "options": [
+      "x² = -12y",
+      "x² = 12y",
+      "y² = -12x",
+      "y² = 12x"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Downward parabola with $a = 3$: $x^2 = -4(3)y = -12y$ (Option A)."
+    ],
+    "hinglishMentorNote": "Focus $(0, -3)$ par hai, toh downward parabola $x^2 = -12y$ hoga.",
+    "shortcutTrick": "$x^2 = -4ay$ with $a = 3$."
+  },
+  {
+    "id": "exemplar-11-math-11-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q52",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the parabola $y^2 = 4ax$ passes through the point $(3, 2)$, then the length of its latus rectum is:",
+    "options": [
+      "2/3",
+      "4/3",
+      "1/3",
+      "4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Plug $(3, 2)$: $4 = 4a(3) \\implies 4a = \\frac{4}{3}$ (Option B)."
+    ],
+    "hinglishMentorNote": "Latus rectum ki length khud $4a$ hoti hai: $2^2 = 4a(3) \\implies 4a = 4/3$.",
+    "shortcutTrick": "$4a = \\frac{y^2}{x} = \\frac{4}{3}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q53",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the vertex of a parabola is the point $(-3, 0)$ and the directrix is the line $x + 5 = 0$, then its equation is:",
+    "options": [
+      "y² = 8(x + 3)",
+      "x² = 8(y + 3)",
+      "y² = -8(x + 3)",
+      "y² = 8(x + 5)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Vertex $(-3, 0)$ is to the right of directrix $x = -5$, so $a = -3 - (-5) = 2$, opening right: $y^2 = 8(x + 3)$ (Option A)."
+    ],
+    "hinglishMentorNote": "Directrix $x = -5$ vertex $(-3, 0)$ ke left mein hai, isliye parabola right open karega.",
+    "shortcutTrick": "$a = 2$, rightward $\\implies y^2 = 8(x + 3)$."
+  },
+  {
+    "id": "exemplar-11-math-11-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q54",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The equation of the ellipse whose focus is $(1, -1)$, directrix is $x - y - 3 = 0$ and eccentricity is $\\frac{1}{2}$ is:",
+    "options": [
+      "7x² + 2xy + 7y² - 10x + 10y + 7 = 0",
+      "7x² + 2xy + 7y² + 7 = 0",
+      "7x² + 2xy + 7y² + 10x - 10y - 7 = 0",
+      "none"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$(x - 1)^2 + (y + 1)^2 = \\frac{1}{4}\\cdot\\frac{(x - y - 3)^2}{2} \\implies 8(x^2 - 2x + y^2 + 2y + 2) = x^2 + y^2 - 2xy - 6x + 6y + 9$.",
+      "Simplifying gives $7x^2 + 2xy + 7y^2 - 10x + 10y + 7 = 0$ (Option A)."
+    ],
+    "hinglishMentorNote": "$SP^2 = e^2 PM^2$ lagao; $-16x + 6x = -10x$ se Option A confirm ho jaata hai.",
+    "shortcutTrick": "Check $x$-coeff: $-16 + 6 = -10 \\implies$ Option A."
+  },
+  {
+    "id": "exemplar-11-math-11-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q55",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The length of the latus rectum of the ellipse $3x^2 + y^2 = 12$ is:",
+    "options": [
+      "4",
+      "3",
+      "8",
+      "4/√3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\frac{x^2}{4} + \\frac{y^2}{12} = 1 \\implies a = 2, b = 2\\sqrt{3}$ ($b > a$).",
+      "Latus rectum $= \\frac{2a^2}{b} = \\frac{8}{2\\sqrt{3}} = \\frac{4}{\\sqrt{3}}$ (Option D)."
+    ],
+    "hinglishMentorNote": "$y^2$ ke niche $12 > 4$ hai, toh major axis $y$-axis par hai ($\\text{LR} = \\frac{2a^2}{b} = \\frac{4}{\\sqrt{3}}$).",
+    "shortcutTrick": "$a^2=4, b=2\\sqrt{3} \\implies \\text{LR} = \\frac{4}{\\sqrt{3}}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q56",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $e$ is the eccentricity of the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a < b$), then:",
+    "options": [
+      "b² = a²(1 - e²)",
+      "a² = b²(1 - e²)",
+      "a² = b²(e² - 1)",
+      "b² = a²(e² - 1)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For $a < b$, $b$ is semi-major and $a$ is semi-minor, so $a^2 = b^2(1 - e^2)$ (Option B)."
+    ],
+    "hinglishMentorNote": "Chota axis hamesha $(1 - e^2) \\times$ bada axis hota hai.",
+    "shortcutTrick": "$(\\text{minor})^2 = (\\text{major})^2(1 - e^2)$."
+  },
+  {
+    "id": "exemplar-11-math-11-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q57",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The eccentricity of the hyperbola whose latus rectum is $8$ and conjugate axis is equal to half of the distance between the foci is:",
+    "options": [
+      "4/3",
+      "4/√3",
+      "2/√3",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$2b = \\frac{1}{2}(2ae) \\implies 2b = ae \\implies 4b^2 = a^2 e^2 = a^2 + b^2 \\implies 3b^2 = a^2$.",
+      "Thus $e = \\sqrt{1 + \\frac{b^2}{a^2}} = \\sqrt{1 + \\frac{1}{3}} = \\frac{2}{\\sqrt{3}}$ (Option C)."
+    ],
+    "hinglishMentorNote": "$2b = ae$ aur $a^2 e^2 = a^2 + b^2$ se seedha $b^2/a^2 = 1/3 \\implies e = 2/\\sqrt{3}$ milta hai!",
+    "shortcutTrick": "$4b^2 = a^2 + b^2 \\implies \\frac{b^2}{a^2} = \\frac{1}{3} \\implies e = \\frac{2}{\\sqrt{3}}$."
+  },
+  {
+    "id": "exemplar-11-math-11-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q58",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The distance between the foci of a hyperbola is $16$ and its eccentricity is $\\sqrt{2}$. Its equation is:",
+    "options": [
+      "x² - y² = 32",
+      "x²/4 - y²/9 = 1",
+      "2x² - 3y² = 7",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$ae = 8, e = \\sqrt{2} \\implies a = 4\\sqrt{2}, b^2 = a^2 = 32 \\implies x^2 - y^2 = 32$ (Option A)."
+    ],
+    "hinglishMentorNote": "$e = \\sqrt{2}$ matlab $a = b$ aur $x^2 - y^2 = 32$.",
+    "shortcutTrick": "$a^2 = 32 = b^2 \\implies x^2 - y^2 = 32$."
+  },
+  {
+    "id": "exemplar-11-math-11-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-11",
+    "chapterName": "Conic Sections",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 11 · Q59",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Equation of the hyperbola with eccentricity $\\frac{3}{2}$ and foci at $(\\pm 2, 0)$ is:",
+    "options": [
+      "x²/4 - y²/5 = 4/9",
+      "x²/9 - y²/9 = 4/9",
+      "x²/4 - y²/9 = 1",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$ae = 2, e = \\frac{3}{2} \\implies a^2 = \\frac{16}{9}, b^2 = 4 - \\frac{16}{9} = \\frac{20}{9}$.",
+      "Equation: $\\frac{x^2}{16/9} - \\frac{y^2}{20/9} = 1 \\implies \\frac{x^2}{4} - \\frac{y^2}{5} = \\frac{4}{9}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$4/9$ ko RHS mein laane par $\\frac{x^2}{4} - \\frac{y^2}{5} = \\frac{4}{9}$ banta hai.",
+    "shortcutTrick": "$a^2 = 16/9, b^2 = 20/9$."
+  }
+]

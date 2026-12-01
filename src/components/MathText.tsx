@@ -213,7 +213,9 @@ function renderLatexSegment(tex: string, displayMode: boolean, key: string): Rea
  */
 export const MathText: React.FC<MathTextProps> = React.memo(({ text, className }) => {
   if (text === undefined || text === null) return null;
-  const raw = String(text);
+  const raw = String(text)
+    // Ensure a space after a sentence period before a Capitalized word (without touching decimals or abbreviations)
+    .replace(/([a-z0-9)\]}])\.(?=[A-Z])/g, '$1. ');
   if (!raw) return null;
 
   // Match $$...$$ (display) or $...$ (inline, single-line, non-empty)

@@ -4,11 +4,10 @@ import {
   Gift,
   Lock,
   Menu,
-  Sparkles,
   Sun,
   Target,
-  TrendingUp,
 } from 'lucide-react';
+import { FEATURE_ICONS } from '../assets/featureIcons';
 
 interface LoginRequiredViewProps {
   onOpenLogin: () => void;
@@ -16,27 +15,23 @@ interface LoginRequiredViewProps {
 
 const BENEFITS = [
   {
-    icon: BadgeCheck,
-    bgClass: 'bg-[#162844]',
-    textClass: 'text-[#60A5FA]',
+    iconImg: FEATURE_ICONS.loginVerified,
+    alt: 'Verified PYQs',
     label: '20-Year verified NEET & JEE PYQs (Chapterwise & Official Papers)',
   },
   {
-    icon: Sparkles,
-    bgClass: 'bg-[#2E2414]',
-    textClass: 'text-[#FBBF24]',
+    iconImg: FEATURE_ICONS.loginSolutions,
+    alt: 'Step-by-step solutions',
     label: 'Step-by-step solutions, exam shortcuts & Hinglish mentor notes',
   },
   {
-    icon: Target,
-    bgClass: 'bg-[#252447]',
-    textClass: 'text-[#818CF8]',
+    iconImg: FEATURE_ICONS.liveTests,
+    alt: 'Real NTA CBT Mock Tests',
     label: 'Real NTA CBT mock tests & All-India rank predictor',
   },
   {
-    icon: TrendingUp,
-    bgClass: 'bg-[#122B24]',
-    textClass: 'text-[#34D399]',
+    iconImg: FEATURE_ICONS.tracker,
+    alt: 'AI study plan & growth',
     label: 'AI study plan, mistake bank & smart bookmark revision',
   },
 ] as const;
@@ -69,9 +64,6 @@ export const LoginRequiredView: React.FC<LoginRequiredViewProps> = ({ onOpenLogi
             </span>
             <span className="px-3 py-1 rounded-lg bg-white text-[#0F172A] text-[11px] font-bold shrink-0">
               JEE Main
-            </span>
-            <span className="px-3 py-1 rounded-lg bg-[#1A202C] text-[11px] font-semibold text-white/70 shrink-0">
-              JEE Advanced
             </span>
           </div>
         </div>
@@ -109,13 +101,13 @@ export const LoginRequiredView: React.FC<LoginRequiredViewProps> = ({ onOpenLogi
             <h2 className="text-[15px] font-semibold text-[#E2E8F0]">What you get</h2>
 
             <div className="space-y-3.5">
-              {BENEFITS.map(({ icon: Icon, bgClass, textClass, label }) => (
+              {BENEFITS.map(({ iconImg, alt, label }) => (
                 <div key={label} className="flex items-center gap-3.5">
-                  <div
-                    className={`w-9 h-9 rounded-xl ${bgClass} ${textClass} flex items-center justify-center shrink-0`}
-                  >
-                    <Icon className="w-4 h-4" />
-                  </div>
+                  <img
+                    src={iconImg}
+                    alt={alt}
+                    className="w-10 h-10 rounded-xl object-cover shadow-sm ring-1 ring-white/15 shrink-0"
+                  />
                   <span className="text-[14px] text-[#E2E8F0] leading-snug">{label}</span>
                 </div>
               ))}

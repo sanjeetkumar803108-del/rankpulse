@@ -1,0 +1,607 @@
+[
+  {
+    "id": "exemplar-11-phy-03-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Among the four graphs (Fig. 3.1), there is only one graph for which average velocity over the time intervel (0, T ) can vanish for a suitably chosen T. Which one is it?",
+    "options": [
+      "Option (A)",
+      "Option (B)",
+      "Option (C)",
+      "Option (D)"
+    ],
+    "solutionSteps": [
+      "Average velocity over the time interval $(0, T)$ is defined as $v_{\\text{avg}} = \\frac{x(T) - x(0)}{T - 0}$. Thus, $v_{\\text{avg}} = 0$ if and only if the net displacement vanishes, i.e., $x(T) = x(0)$ for some $T > 0$.",
+      "Geometrically on a position-time ($x$–$t$) graph, $x(T) = x(0)$ means a horizontal line drawn through the starting point $(0, x(0))$ must intersect the curve again at a later time $t = T > 0$, which requires the particle to reverse direction.",
+      "Graphs (A), (C), and (D) vary monotonically with time so $x(T)$ never returns to $x(0)$ for $T > 0$; only Graph (B) turns back to reach its initial position $x(0)$ at a later time $T$. Hence, Option (B) is correct."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.1.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch03/fig_3_1.webp",
+    "hasDiagram": true,
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A lift is coming from 8th floor and is just about to reach 4 th floor. Taking ground floor as origin and positive direction upwards for all quantities, which one of the following is correct?",
+    "options": [
+      "x < 0, v < 0, a > 0",
+      "x > 0, v < 0, a < 0",
+      "x > 0, v < 0, a > 0",
+      "x > 0, v > 0, a < 0"
+    ],
+    "solutionSteps": [
+      "Take the upward direction as positive. Because the lift is moving downward from the 8th floor toward the 4th floor, its velocity is directed downward, so $v < 0$.",
+      "Since the lift is just about to reach and stop at the 4th floor, it is slowing down (decelerating). For downward motion to slow down, acceleration must oppose velocity and point upward, giving $a > 0$.",
+      "Measuring $x$ as the displacement from the starting level (8th floor, as followed by the NCERT Exemplar key; note that literal height above the ground floor would be $x > 0$), the downward displacement is negative, so $x < 0$. Thus $x < 0, v < 0, a > 0$, matching Option (A)."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.2.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "In one dimensional motion, instantaneous speed v satisfies 0 ≤ v < v0.",
+    "options": [
+      "The displacement in time T must always take non-negative values.",
+      "The displacement x in time T satisfies – vo T < x < vo T.",
+      "The acceleration is always a non-negative number.",
+      "The motion has no turning points."
+    ],
+    "solutionSteps": [
+      "In one-dimensional motion, instantaneous speed $v = |v_x|$ satisfies $0 \\le v < v_0$, which bounds the instantaneous velocity $v_x$ strictly within $-v_0 < v_x < v_0$.",
+      "Displacement over time $T > 0$ is $x = \\int_0^T v_x \\, dt$. Integrating the strict inequality $-v_0 < v_x < v_0$ from $0$ to $T$ yields $-\\int_0^T v_0 \\, dt < \\int_0^T v_x \\, dt < \\int_0^T v_0 \\, dt$, i.e., $-v_0 T < x < v_0 T$.",
+      "The other options are not guaranteed: the particle may move in the negative direction ($x < 0$), decelerate ($a < 0$), or reverse direction (turning points) while keeping $0 \\le v < v_0$. Hence, Option (B) is correct."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.3.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A vehicle travels half the distance L with speed V1 and the other half with speed V2, then its average speed is",
+    "options": [
+      "$\\frac{V_1 + V_2}{2}$",
+      "$\\frac{2V_1 + V_2}{V_1 + V_2}$",
+      "$\\frac{2V_1 V_2}{V_1 + V_2}$",
+      "$\\frac{L(V_1 + V_2)}{V_1 V_2}$"
+    ],
+    "solutionSteps": [
+      "Average speed is $v_{\\text{avg}} = \\frac{\\text{Total distance}}{\\text{Total time}}$. Here the total distance $L$ is split into two equal halves of length $\\frac{L}{2}$ each.",
+      "The time taken for the first half is $t_1 = \\frac{L/2}{V_1} = \\frac{L}{2V_1}$, and for the second half is $t_2 = \\frac{L/2}{V_2} = \\frac{L}{2V_2}$.",
+      "Total time is $t_1 + t_2 = \\frac{L}{2}\\left(\\frac{1}{V_1} + \\frac{1}{V_2}\\right) = \\frac{L(V_1 + V_2)}{2V_1 V_2}$. Therefore, $v_{\\text{avg}} = \\frac{L}{t_1 + t_2} = \\frac{2V_1 V_2}{V_1 + V_2}$ (the harmonic mean of the speeds), matching Option (C)."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.4.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The displacement of a particle is given by x = (t – 2)2 where x is in metres and t in seconds. The distance covered by the particle in first 4 seconds is",
+    "options": [
+      "4 m",
+      "8 m",
+      "12 m",
+      "16 m"
+    ],
+    "solutionSteps": [
+      "Given position $x(t) = (t - 2)^2$, differentiate with respect to time $t$ to get instantaneous velocity: $v(t) = \\frac{dx}{dt} = 2(t - 2)\\text{ m/s}$.",
+      "Locate any turning point where $v(t) = 0$: this gives $t = 2\\text{ s}$. The particle moves backward ($v < 0$) for $0 \\le t < 2\\text{ s}$ and forward ($v > 0$) for $2 < t \\le 4\\text{ s}$.",
+      "Evaluate positions at the start, turning point, and end: $x(0) = (-2)^2 = 4\\text{ m}$, $x(2) = 0\\text{ m}$, and $x(4) = (4 - 2)^2 = 4\\text{ m}$.",
+      "Total distance is the sum of path lengths in each monotonic segment: $|x(2) - x(0)| + |x(4) - x(2)| = |0 - 4| + |4 - 0| = 4 + 4 = 8\\text{ m}$. Hence, Option (B) is correct."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.5.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "At a metro station, a girl walks up a stationary escalator in time t1. If she remains stationary on the escalator, then the escalator take her up in time t2. The time taken by her to walk up on the moving escalator will be",
+    "options": [
+      "(t1 + t2)/2",
+      "t1t2/(t2–t1)",
+      "t1t2/(t2+t1)",
+      "t1–t2"
+    ],
+    "solutionSteps": [
+      "Let $L$ be the length of the escalator. Walking up the stationary escalator in time $t_1$ gives the girl's walking speed relative to the escalator as $v_g = \\frac{L}{t_1}$.",
+      "Standing still on the moving escalator takes time $t_2$, so the escalator's speed is $v_e = \\frac{L}{t_2}$.",
+      "When she walks up on the moving escalator, both speeds add in the same direction, giving net ground speed $v_{\\text{net}} = v_g + v_e = \\frac{L}{t_1} + \\frac{L}{t_2} = L\\left(\\frac{t_1 + t_2}{t_1 t_2}\\right)$.",
+      "Hence, the time taken to cover length $L$ is $t = \\frac{L}{v_{\\text{net}}} = \\frac{t_1 t_2}{t_1 + t_2}$, which is Option (C)."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.6.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.7",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The variation of quantity A with quantity B, plotted in Fig. 3.2 describes the motion of a particle in a straight line.",
+    "options": [
+      "Quantity B may represent time.",
+      "Quantity A is velocity if motion is uniform.",
+      "Quantity A is displacement if motion is uniform.",
+      "Quantity A is velocity if motion is uniformly accelerated."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) Quantity B may represent time.; (C) Quantity A is displacement if motion is uniform.; (D) Quantity A is velocity if motion is uniformly accelerated."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.7.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch03/fig_3_2.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "answer": "Option (A, C, D)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.8",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "A graph of x versus t is shown in Fig. 3.3. Choose correct alternatives from below.",
+    "options": [
+      "The particle was released from rest at $t = 0$.",
+      "At $B$, the acceleration $a > 0$.",
+      "At $C$, the velocity and the acceleration vanish.",
+      "Average velocity for the motion between $A$ and $D$ is positive.",
+      "The speed at $D$ exceeds that at $E$."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) The particle was released from rest at $t = 0$.; (C) At $C$, the velocity and the acceleration vanish.; (E) The speed at $D$ exceeds that at $E$."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.8.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch03/fig_3_3.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      0,
+      2,
+      4
+    ],
+    "answer": "Option (A, C, E)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.9",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "For the one-dimensional motion, described by x = t–sint",
+    "options": [
+      "x (t) > 0 for all t > 0.",
+      "v (t) > 0 for all t > 0.",
+      "a (t) > 0 for all t > 0.",
+      "v (t) lies between 0 and 2."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) x (t) > 0 for all t > 0.; (D) v (t) lies between 0 and 2."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.9.",
+    "correctIndices": [
+      0,
+      3
+    ],
+    "answer": "Option (A, D)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.10",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "A spring with one end attached to a mass and the other to a rigid support is stretched and released.",
+    "options": [
+      "Magnitude of acceleration, when just released is maximum.",
+      "Magnitude of acceleration, when at equilibrium position, is maximum.",
+      "Speed is maximum when mass is at equilibrium position.",
+      "Magnitude of displacement is always maximum whenever speed is minimum. A B x A B C t E D"
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) Magnitude of acceleration, when just released is maximum.; (C) Speed is maximum when mass is at equilibrium position."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.10.",
+    "correctIndices": [
+      0,
+      2
+    ],
+    "answer": "Option (A, C)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.11",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "A ball is bouncing elastically with a speed 1 m/s between walls of a railway compartment of size 10 m in a direction perpendicular to walls. The train is moving at a constant velocity of 10 m/s parallel to the direction of motion of the ball. As seen from the ground,",
+    "options": [
+      "the direction of motion of the ball changes every 10 seconds.",
+      "speed of ball changes every 10 seconds.",
+      "average speed of ball over any 20 second interval is fixed.",
+      "the acceleration of ball is the same as from the train."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) speed of ball changes every 10 seconds.; (C) average speed of ball over any 20 second interval is fixed.; (D) the acceleration of ball is the same as from the train."
+    ],
+    "shortcutTrick": "Apply core Motion in a Straight Line conservation/kinematic relation directly for Q3.11.",
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "answer": "Option (B, C, D)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.12",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Refer to the graphs in Fig 3.1. Match the following. Graph Characteristic (a) (i) has v > 0 and a < 0 throughout. (b) (ii) has x > 0 throughout and has a point with v = 0 and a point with a = 0. (c) (iii) has a point with zero displacement for t > 0. (d) (iv) has v < 0 and a > 0.",
+    "numericalAnswer": "(a) (iii), (b) (ii), (c) iv, (d) (i)",
+    "solutionSteps": [
+      "(a) (iii), (b) (ii), (c) iv, (d) (i)"
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.12): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.12 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch03/fig_3_1.webp",
+    "hasDiagram": true,
+    "answer": "(a) (iii), (b) (ii), (c) iv, (d) (i)"
+  },
+  {
+    "id": "exemplar-11-phy-03-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.13",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A uniformly moving cricket ball is turned back by hitting it with a bat for a very short time interval. Show the variation of its acceleration with time. (Take acceleration in the backward direction as positive).",
+    "numericalAnswer": "Refer to step-by-step derivation.",
+    "solutionSteps": [
+      "Before hitting the bat ($t < t_1$) and after leaving it ($t > t_2$), the cricket ball moves with uniform (constant) velocity, so its acceleration is zero ($a = 0$) in both intervals.",
+      "During the very short contact interval $\\Delta t = t_2 - t_1$, the bat reverses the ball's velocity from $-u$ (forward toward the bat) to $+v$ (backward, taken as positive), producing a large positive velocity change $\\Delta v = v - (-u) > 0$.",
+      "Thus, on the $a$–$t$ graph, acceleration remains $0$ up to $t_1$, rises sharply to a tall positive peak during $(t_1, t_2)$, and drops back to $0$ after $t_2$, forming a narrow positive pulse whose area $\\int_{t_1}^{t_2} a\\,dt = \\Delta v$ equals the total change in velocity."
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.13): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.13 into independent components/steps before substituting values."
+  },
+  {
+    "id": "exemplar-11-phy-03-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.14",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Give examples of a one-dimensional motion where (a) the particle moving along positive x-direction comes to rest periodically and moves forward. (b) the particle moving along positive x-direction comes to rest periodically and moves backward.",
+    "numericalAnswer": "(i) x (t) = t - sin t (ii) x (t) = sin t",
+    "solutionSteps": [
+      "cm 16.3cm = ⇒ = ⇒ = × = l l r l r θ θ"
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.14): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.14 into independent components/steps before substituting values.",
+    "answer": "cm 16.3cm = ⇒ = ⇒ = × = l l r l r θ θ"
+  },
+  {
+    "id": "exemplar-11-phy-03-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.15",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Give example of a motion where x > 0, v < 0, a > 0 at a particular instant.",
+    "numericalAnswer": "x(t) = A + ; t B e −γ A > B, γ > are suitably chosen positive constants.",
+    "solutionSteps": [
+      "x(t) = A + ; t B e −γ A > B, γ > are suitably chosen positive constants."
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.15): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.15 into independent components/steps before substituting values.",
+    "answer": "x(t) = A + ; t B e −γ A > B, γ > are suitably chosen positive constants."
+  },
+  {
+    "id": "exemplar-11-phy-03-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.16",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "An object falling through a fluid is observed to have acceleration given by a = g – bv where g = gravitational acceleration and b is constant. After a long time of release, it is observed to fall with constant speed. What must be the value of constant speed?",
+    "numericalAnswer": "v = g/b",
+    "solutionSteps": [
+      "v = g/b"
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.16): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.16 into independent components/steps before substituting values.",
+    "answer": "v = g/b"
+  },
+  {
+    "id": "exemplar-11-phy-03-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.17",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A ball is dropped and its displacement vs time graph is as shown Fig. 3.4 (displacement x is from ground and all quantities are +ve upwards). (a) Plot qualitatively velocity vs time graph. (b) Plot qualitatively acceleration vs time graph.",
+    "numericalAnswer": "The ball is released and is falling under gravity. Acceleration is –g , except for the short time intervals in which the ball collides with a t -g ground, and when the impulsive force acts and produces a large acceleration.",
+    "solutionSteps": [
+      "The ball is released and is falling under gravity.",
+      "Acceleration is –g , except for the short time intervals in which the ball collides with a t -g ground, and when the impulsive force acts and produces a large acceleration."
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.17): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.17 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch03/fig_3_4.webp",
+    "hasDiagram": true,
+    "answer": "The ball is released and is falling under gravity. Acceleration is –g , except for the short time intervals in which the ball collides with a t -g ground, and when the impulsive force acts and produces a large accelerati..."
+  },
+  {
+    "id": "exemplar-11-phy-03-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.18",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A particle executes the motion described by ( ) ( ) ; 1 − = − t o x t x e γ 0 ≥ t , x0 > 0. (a) Where does the particle start and with what velocity? (b) Find maximum and minimum values of x (t), v (t), a (t). Show that x (t) and a (t) increase with time and v (t) decreases with time.",
+    "numericalAnswer": "(a) x = 0, γ = o v x",
+    "solutionSteps": [
+      "(a) x = 0, γ = o v x"
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.18): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.18 into independent components/steps before substituting values.",
+    "answer": "(a) x = 0, γ = o v x"
+  },
+  {
+    "id": "exemplar-11-phy-03-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.19",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A bird is tossing (flying to and fro) between two cars moving towards each other on a straight road. One car has a speed of 18 m/h while the other has the speed of 27km/h. The bird starts moving from first car towards the other and is moving with the speed of 36km/h and when the two cars were separted by 36 km. What is the total distance covered by the bird? What is the total displacement of the bird?",
+    "numericalAnswer": "Relative speed of cars = 45km/h, time required to meet 36 km 0.80h 45 km/h = = Thus, distance covered by the bird = 36 km/h × 0.8h = 28.8 km.",
+    "solutionSteps": [
+      "Relative speed of cars = 45km/h, time required to meet 36 km 0.80h 45 km/h = = Thus, distance covered by the bird = 36 km/h × 0.8h = 28.8 km."
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.19 into independent components/steps before substituting values.",
+    "answer": "Relative speed of cars = 45km/h, time required to meet 36 km 0.80h 45 km/h = = Thus, distance covered by the bird = 36 km/h × 0.8h = 28.8 km."
+  },
+  {
+    "id": "exemplar-11-phy-03-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.20",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A man runs across the roof-top of a tall building and jumps horizontally with the hope of landing on the roof of the next building which is of a lower height than the first. If his speed is 9 m/s, the (horizontal) distance between the two buildings is 10 m and the height difference is 9 m, will he be able to land on the next building? (take g = 10 m/s2)",
+    "numericalAnswer": "Suppose that the fall of 9 m will take time t. Hence o oy gt y y v − = − Since 0, = oy v 2( ) 9 m 1.8 1.34 10 m/s − × = → = ≈ o y y t g seconds. In this time, the distance moved horizontally is x-xo = voxt = 9 m/s × 1.34s = 12.06 m. Yes-he ",
+    "solutionSteps": [
+      "Suppose that the fall of 9 m will take time t.",
+      "Hence o oy gt y y v − = − Since 0, = oy v 2( ) 9 m"
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.20 into independent components/steps before substituting values.",
+    "answer": "Suppose that the fall of 9 m will take time t. Hence o oy gt y y v − = − Since 0, = oy v 2( ) 9 m"
+  },
+  {
+    "id": "exemplar-11-phy-03-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.21",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A ball is dropped from a building of height 45 m. Simultaneously another ball is thrown up with a speed 40 m/s. Calculate the relative speed of the balls as a function of time.",
+    "numericalAnswer": "Both are free falling. Hence, there is no acceleration of one w.r.t. another. Therefore, relative speed remains constant (=40 m/s ).",
+    "solutionSteps": [
+      "Both are free falling.",
+      "Hence, there is no acceleration of one w.r.t. another.",
+      "Therefore, relative speed remains constant (=40 m/s )."
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.21 into independent components/steps before substituting values.",
+    "answer": "Both are free falling. Hence, there is no acceleration of one w.r.t. another. Therefore, relative speed remains constant (=40 m/s )."
+  },
+  {
+    "id": "exemplar-11-phy-03-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.22",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The velocity-displacement graph of a particle is shown in Fig. 3.5. (a) Write the relation between v and x. (b) Obtain the relation between acceleration and displacement and plot it. xo x vo v O",
+    "numericalAnswer": "v = (-vo/xo) x + vo, a = (vo/xo)2 x - vo 2/xo The variation of a with x is shown in the figure. It is a straight line with a positive slope and a negative intercept.",
+    "solutionSteps": [
+      "v = (-vo/xo) x + vo, a = (vo/xo)2 x - vo 2/xo The variation of a with x is shown in the figure.",
+      "It is a straight line with a positive slope and a negative intercept."
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.22 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch03/fig_3_5.webp",
+    "hasDiagram": true,
+    "answer": "v = (-vo/xo) x + vo, a = (vo/xo)2 x - vo 2/xo The variation of a with x is shown in the figure. It is a straight line with a positive slope and a negative intercept."
+  },
+  {
+    "id": "exemplar-11-phy-03-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.23",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "It is a common observation that rain clouds can be at about a kilometre altitude above the ground. (a) If a rain drop falls from such a height freely under gravity, what will be its speed? Also calculate in km/h. (g = 10m/s2) (b) A typical rain drop is about 4mm diameter. Momentum is mass x speed in magnitude. Estimate its momentum when it hits ground. (c) Estimate the time required to flatten the drop. (d) Rate of change of momentum is force. Estimate how much force such a drop would exert on you. (e) Estimate the order of magnitude force on umbrella. Typical lateral separation between two rain drops is 5 cm. (Assume that umbrella is circular and has a diameter of 1m and cloth is not pierced through !!)",
+    "numericalAnswer": "(a) 141m/s 510 km/h. = = × × = = v gh (b) 3 3 (2 ) (10 )",
+    "solutionSteps": [
+      "(a) 1000 141m/s 510 km/h. = = × × = = v gh (b) 3 3 (2 ) (10 )"
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.23 into independent components/steps before substituting values.",
+    "answer": "(a) 1000 141m/s 510 km/h. = = × × = = v gh (b) 3 3 (2 ) (10 )"
+  },
+  {
+    "id": "exemplar-11-phy-03-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.24",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A motor car moving at a speed of 72km/h can not come to a stop in less than 3.0 s while for a truck this time interval is 5.0 s. On a higway the car is behind the truck both moving at 72km/h. The truck gives a signal that it is going to stop at emergency. At what distance the car should be from the truck so that it does not bump onto (collide with) the truck. Human response time is 0.5s. (Comment : This is to illustrate why vehicles carry the message on the rear side. “Keep safe Distance”)",
+    "numericalAnswer": "Car behind the truck Regardation of truck –2 4ms = = Regardation of car –2 20 ms = Let the truck be at a distance x from the car when breaks are applied Distance of truck from A at t > 0.5 s is x + 20t – 2t2. Distance of car from A is 10 + ",
+    "solutionSteps": [
+      "Car behind the truck Regardation of truck –2 4ms = = Regardation of car –2 20 ms = Let the truck be at a distance x from the car when breaks are applied Distance of truck from A at t > 0.5 s is x + 20t – 2t2.",
+      "Distance of car from A is 10 + 20(t – 0.5) – 10 ( – 0.5) 3 t . If the two meet x + 20t – 2t2 = 10 + 20t – 10 – – 0.25 + × t t . x = – – t t + .",
+      "To find xmin, – = + = dx t dt which gives tmin= 10 5 s = . Therefore, xmin= – – ( )+ × = ) ) .",
+      "Therefore, x > 1.25m. Second method: This method does not require the use of calculus. If the car is behind the truck, Vcar = 20 – (20/3)(t – 0.5) for t > 0.5 s as car declerate only after 0.5 s.",
+      "Vtruck = 20 – 4t Find t from equating the two or from velocity vs time graph. This yields t = 5/4 s.",
+      "In this time truck would travel truck, Struck= 20(5/4) – (1/2)(4)(5/4)2 = 21.875m and car would travel, Scar = 20(0.5) + 20(5/4 – 0.5) – (20/3) 23.125m – 0.5 ( ) ( ) × = ) ) ) ) Thus Scar – Struck = 1.25m."
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.24 into independent components/steps before substituting values.",
+    "answer": "Car behind the truck Regardation of truck –2 4ms = = Regardation of car –2 20 ms = Let the truck be at a distance x from the car when breaks are applied Distance of truck from A at t > 0.5 s is x + 20t – 2t2. Distance of..."
+  },
+  {
+    "id": "exemplar-11-phy-03-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.25",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A monkey climbs up a slippery pole for 3 seconds and subsequently slips for 3 seconds. Its velocity at time t is given by v(t) = 2t (3-t); 0< t < 3 and v (t)=–(t–3)(6–t) for 3 < t < 6 s in m/s. It repeats this cycle till it reaches the height of 20 m. (a) At what time is its velocity maximum? (b) At what time is its average velocity maximum? (c) At what time is its acceleration maximum in magnitude? (d) How many cycles (counting fractions) are required to reach the top?",
+    "numericalAnswer": "(a) (3/2)s, (b) (9/4)s, (c) 0,3s, (d) 6 cycles.",
+    "solutionSteps": [
+      "(a) (3/2)s, (b) (9/4)s, (c) 0,3s, (d) 6 cycles."
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.25 into independent components/steps before substituting values.",
+    "answer": "(a) (3/2)s, (b) (9/4)s, (c) 0,3s, (d) 6 cycles."
+  },
+  {
+    "id": "exemplar-11-phy-03-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-03",
+    "chapterName": "Motion in a Straight Line",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 3 · Q3.26",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A man is standing on top of a building 100 m high. He throws two balls vertically, one at t = 0 and other after a time interval (less than 2 seconds). The later ball is thrown at a velocity of half the first. The vertical gap between first and second ball is +15 m at t = 2 s. The gap is found to remain constant. Calculate the velocity with which the balls were thrown and the exact time interval between their throw.",
+    "numericalAnswer": "v1=20 m/s, v2 = 10m/s, time difference = 1s.",
+    "solutionSteps": [
+      "v1=20 m/s, v2 = 10m/s, time difference = 1s."
+    ],
+    "hinglishMentorNote": "Subjective tip (Motion in a Straight Line Q3.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Motion in a Straight Line Q3.26 into independent components/steps before substituting values.",
+    "answer": "v1=20 m/s, v2 = 10m/s, time difference = 1s."
+  }
+]

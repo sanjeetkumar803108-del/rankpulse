@@ -1,0 +1,2286 @@
+[
+  {
+    "id": "exemplar-12-math-13-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "For a loaded die, the probabilities of outcomes are given as under: $P(1) = P(2) = 0.2$, $P(3) = P(5) = P(6) = 0.1$ and $P(4) = 0.3$. The die is thrown two times. Let $A$ and $B$ be the events, \"same number each time\", and \"a total score is $10$ or more\", respectively. Determine whether or not $A$ and $B$ are independent.",
+    "numericalAnswer": "Independent",
+    "solutionSteps": [
+      "$P(A) = 0.2^2 + 0.2^2 + 0.1^2 + 0.3^2 + 0.1^2 + 0.1^2 = 0.20$.",
+      "$B = \\{(4,6), (6,4), (5,5), (5,6), (6,5), (6,6)\\}$: $P(B) = 2(0.03) + 0.01 + 2(0.01) + 0.01 = 0.10$.",
+      "$A \\cap B = \\{(5,5), (6,6)\\}$: $P(A \\cap B) = 0.01 + 0.01 = 0.02 = (0.20)(0.10) = P(A)P(B)$.",
+      "Hence $A$ and $B$ are independent."
+    ],
+    "hinglishMentorNote": "$P(A \\cap B) = P(A)P(B)$ check karne par $0.02 = 0.20 \\times 0.10$ aata hai.",
+    "shortcutTrick": "$P(A) = 0.20, P(B) = 0.10, P(A \\cap B) = 0.02$."
+  },
+  {
+    "id": "exemplar-12-math-13-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 1 above. If the die were fair, determine whether or not the events $A$ and $B$ are independent.",
+    "numericalAnswer": "Not independent",
+    "solutionSteps": [
+      "For a fair die, $P(A) = \\frac{6}{36} = \\frac{1}{6}$, $P(B) = \\frac{6}{36} = \\frac{1}{6}$, and $P(A \\cap B) = \\frac{2}{36} = \\frac{1}{18}$.",
+      "Since $P(A \\cap B) = \\frac{1}{18} \\neq \\frac{1}{36} = P(A)P(B)$, $A$ and $B$ are not independent."
+    ],
+    "hinglishMentorNote": "Fair die par $1/18 \\neq 1/36$, isliye independent nahi hain.",
+    "shortcutTrick": "$\\frac{1}{18} \\neq \\frac{1}{6} \\cdot \\frac{1}{6}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The probability that at least one of the two events $A$ and $B$ occurs is $0.6$. If $A$ and $B$ occur simultaneously with probability $0.3$, evaluate $P(\\bar{A}) + P(\\bar{B})$.",
+    "numericalAnswer": "$1.1$",
+    "solutionSteps": [
+      "Given $P(A \\cup B) = 0.6$ and $P(A \\cap B) = 0.3$.",
+      "$P(A) + P(B) = P(A \\cup B) + P(A \\cap B) = 0.6 + 0.3 = 0.9$.",
+      "$P(\\bar{A}) + P(\\bar{B}) = (1 - P(A)) + (1 - P(B)) = 2 - 0.9 = 1.1$."
+    ],
+    "hinglishMentorNote": "$P(A) + P(B) = P(A \\cup B) + P(A \\cap B)$ use karo.",
+    "shortcutTrick": "$2 - (0.6 + 0.3) = 1.1$."
+  },
+  {
+    "id": "exemplar-12-math-13-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A bag contains $5$ red marbles and $3$ black marbles. Three marbles are drawn one by one without replacement. What is the probability that at least one of the three marbles drawn be black, if the first marble is red?",
+    "numericalAnswer": "$\\frac{5}{7}$ (conditional on 1st being red; joint probability $= \\frac{25}{56}$)",
+    "solutionSteps": [
+      "Given that the first marble drawn is red, there remain $4$ red and $3$ black marbles ($7$ total).",
+      "For the next two draws without replacement, $P(\\text{both red}) = \\frac{4}{7} \\times \\frac{3}{6} = \\frac{2}{7}$.",
+      "Hence $P(\\text{at least one black} \\mid \\text{first is red}) = 1 - \\frac{2}{7} = \\frac{5}{7}$."
+    ],
+    "hinglishMentorNote": "First marble red fix hone ke baad $7$ mein se $4$ red aur $3$ black bachte hain.",
+    "shortcutTrick": "$1 - \\frac{\\binom{4}{2}}{\\binom{7}{2}} = 1 - \\frac{6}{21} = \\frac{5}{7}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two dice are thrown together and the total score is noted. The events $E, F$ and $G$ are \"a total of $4$\", \"a total of $9$ or more\", and \"a total divisible by $5$\", respectively. Calculate $P(E), P(F)$ and $P(G)$ and decide which pairs of events, if any, are independent.",
+    "numericalAnswer": "$P(E) = \\frac{1}{12}, P(F) = \\frac{5}{18}, P(G) = \\frac{7}{36}$; no pair is independent",
+    "solutionSteps": [
+      "$E$ (sum $= 4$): $\\{(1,3),(2,2),(3,1)\\} \\implies P(E) = \\frac{3}{36} = \\frac{1}{12}$.",
+      "$F$ (sum $\\ge 9$): $4 + 3 + 2 + 1 = 10$ outcomes $\\implies P(F) = \\frac{10}{36} = \\frac{5}{18}$.",
+      "$G$ (sum $= 5$ or $10$): $4 + 3 = 7$ outcomes $\\implies P(G) = \\frac{7}{36}$.",
+      "$P(E \\cap F) = 0 \\neq P(E)P(F)$, $P(E \\cap G) = 0 \\neq P(E)P(G)$, and $P(F \\cap G) = P(\\text{sum}=10) = \\frac{3}{36} = \\frac{1}{12} \\neq \\frac{5}{18}\\cdot\\frac{7}{36}$. Thus no pair is independent."
+    ],
+    "hinglishMentorNote": "$E \\cap F = \\phi$ aur $E \\cap G = \\phi$ mutually exclusive hain, isliye independent nahi ho sakte.",
+    "shortcutTrick": "Check $P(F \\cap G) = \\frac{1}{12} \\neq \\frac{35}{648}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Explain why the experiment of tossing a coin three times is said to have binomial distribution.",
+    "numericalAnswer": "Satisfies all 4 Bernoulli trial conditions ($n = 3$, independent, $2$ outcomes, constant $p$).",
+    "solutionSteps": [
+      "1. Fixed number of trials ($n = 3$).",
+      "2. Each trial has only $2$ outcomes: Head (success) or Tail (failure).",
+      "3. Trials are mutually independent.",
+      "4. Probability of success $p$ remains constant across all trials."
+    ],
+    "hinglishMentorNote": "Binomial distribution ke chaar conditions: fixed $n$, 2 outcomes, independent trials, constant $p$.",
+    "shortcutTrick": "4 Bernoulli conditions: Fixed $n$, Binary, Independent, Constant $p$."
+  },
+  {
+    "id": "exemplar-12-math-13-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$A$ and $B$ are two events such that $P(A) = \\frac{1}{2}$, $P(B) = \\frac{1}{3}$ and $P(A \\cap B) = \\frac{1}{4}$. Find: (i) $P(A | B)$, (ii) $P(B | A)$, (iii) $P(A' | B)$, (iv) $P(A' | B')$.",
+    "numericalAnswer": "(i) $\\frac{3}{4}$, (ii) $\\frac{1}{2}$, (iii) $\\frac{1}{4}$, (iv) $\\frac{5}{8}$",
+    "solutionSteps": [
+      "(i) $P(A | B) = \\frac{1/4}{1/3} = \\frac{3}{4}$.",
+      "(ii) $P(B | A) = \\frac{1/4}{1/2} = \\frac{1}{2}$.",
+      "(iii) $P(A' | B) = 1 - P(A | B) = 1 - \\frac{3}{4} = \\frac{1}{4}$.",
+      "(iv) $P(A \\cup B) = \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{4} = \\frac{7}{12}$, so $P(A' | B') = \\frac{1 - 7/12}{1 - 1/3} = \\frac{5/12}{2/3} = \\frac{5}{8}$."
+    ],
+    "hinglishMentorNote": "Part (iii) ke liye $1 - P(A|B)$ aur part (iv) ke liye De Morgan’s law $A' \\cap B' = (A \\cup B)'$ use karo.",
+    "shortcutTrick": "$P(A' | B') = \\frac{1 - P(A \\cup B)}{1 - P(B)}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Three events $A, B$ and $C$ have probabilities $\\frac{2}{5}, \\frac{1}{3}$ and $\\frac{1}{2}$, respectively. Given that $P(A \\cap C) = \\frac{1}{5}$ and $P(B \\cap C) = \\frac{1}{4}$, find the values of $P(C | B)$ and $P(A' \\cap C')$.",
+    "numericalAnswer": "$P(C | B) = \\frac{3}{4}$, $P(A' \\cap C') = \\frac{3}{10}$",
+    "solutionSteps": [
+      "$P(C | B) = \\frac{P(B \\cap C)}{P(B)} = \\frac{1/4}{1/3} = \\frac{3}{4}$.",
+      "$P(A \\cup C) = \\frac{2}{5} + \\frac{1}{2} - \\frac{1}{5} = \\frac{7}{10}$, so $P(A' \\cap C') = 1 - \\frac{7}{10} = \\frac{3}{10}$."
+    ],
+    "hinglishMentorNote": "$P(A' \\cap C') = 1 - P(A \\cup C)$ hota hai.",
+    "shortcutTrick": "$P(C|B) = \\frac{1/4}{1/3} = \\frac{3}{4}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $E_1$ and $E_2$ be two independent events such that $P(E_1) = p_1$ and $P(E_2) = p_2$. Describe in words the events whose probabilities are: (i) $p_1 p_2$, (ii) $(1 - p_1)p_2$, (iii) $1 - (1 - p_1)(1 - p_2)$, (iv) $p_1 + p_2 - 2p_1 p_2$.",
+    "numericalAnswer": "(i) Both $E_1$ and $E_2$ occur; (ii) $E_1$ does not occur, $E_2$ occurs; (iii) At least one of $E_1, E_2$ occurs; (iv) Exactly one of $E_1, E_2$ occurs",
+    "solutionSteps": [
+      "(i) $P(E_1 \\cap E_2) = p_1 p_2$: both $E_1$ and $E_2$ occur.",
+      "(ii) $P(E_1' \\cap E_2) = (1 - p_1)p_2$: $E_1$ does not occur, but $E_2$ occurs.",
+      "(iii) $P(E_1 \\cup E_2) = 1 - P(E_1' \\cap E_2') = 1 - (1 - p_1)(1 - p_2)$: either $E_1$ or $E_2$ or both occur.",
+      "(iv) $P(E_1 \\cap E_2') + P(E_1' \\cap E_2) = p_1 + p_2 - 2p_1 p_2$: exactly one of $E_1$ or $E_2$ occurs."
+    ],
+    "hinglishMentorNote": "Yeh chaar standard probability expressions hain independent events ke liye.",
+    "shortcutTrick": "Symmetric difference $P(E_1 \\Delta E_2) = p_1 + p_2 - 2p_1 p_2$."
+  },
+  {
+    "id": "exemplar-12-math-13-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A discrete random variable $X$ has probability distribution: $X = 0.5, 1, 1.5, 2$ with $P(X) = k, k^2, 2k^2, k$, respectively. (i) Find the value of $k$, (ii) Determine the mean of the distribution.",
+    "numericalAnswer": "(i) $k = \\frac{1}{3}$, (ii) Mean $= \\frac{23}{18}$",
+    "solutionSteps": [
+      "(i) Sum of probabilities $= 1 \\implies 3k^2 + 2k = 1 \\implies (3k - 1)(k + 1) = 0 \\implies k = \\frac{1}{3}$ (since $k > 0$).",
+      "(ii) $E(X) = 0.5\\left(\\frac{1}{3}\\right) + 1\\left(\\frac{1}{9}\\right) + 1.5\\left(\\frac{2}{9}\\right) + 2\\left(\\frac{1}{3}\\right) = \\frac{1}{6} + \\frac{1}{9} + \\frac{1}{3} + \\frac{2}{3} = \\frac{23}{18}$."
+    ],
+    "hinglishMentorNote": "$\\sum P(X) = 1$ se $k$ nikalkar $E(X) = \\sum x_i p_i$ compute karo.",
+    "shortcutTrick": "$3k^2 + 2k - 1 = 0 \\implies k = 1/3$."
+  },
+  {
+    "id": "exemplar-12-math-13-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that (i) $P(A) = P(A \\cap B) + P(A \\cap \\bar{B})$, (ii) $P(A \\cup B) = P(A \\cap B) + P(A \\cap \\bar{B}) + P(\\bar{A} \\cap B)$.",
+    "numericalAnswer": "Proven using disjoint partitions.",
+    "solutionSteps": [
+      "(i) Since $B$ and $\\bar{B}$ partition the sample space, $A = (A \\cap B) \\cup (A \\cap \\bar{B})$ is a disjoint union, so $P(A) = P(A \\cap B) + P(A \\cap \\bar{B})$.",
+      "(ii) Similarly, $A \\cup B = A \\cup (\\bar{A} \\cap B)$ (disjoint), so $P(A \\cup B) = P(A) + P(\\bar{A} \\cap B) = P(A \\cap B) + P(A \\cap \\bar{B}) + P(\\bar{A} \\cap B)$."
+    ],
+    "hinglishMentorNote": "Venn diagram mein $A \\cup B$ teen disjoint regions ka sum hota hai.",
+    "shortcutTrick": "Disjoint union $\\implies$ probabilities add."
+  },
+  {
+    "id": "exemplar-12-math-13-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $X$ is the number of tails in three tosses of a coin, determine the standard deviation of $X$.",
+    "numericalAnswer": "$\\frac{\\sqrt{3}}{2}$",
+    "solutionSteps": [
+      "$X \\sim \\text{Binomial}(n = 3, p = \\frac{1}{2})$.",
+      "Variance $\\sigma^2 = npq = 3 \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} = \\frac{3}{4}$.",
+      "Standard deviation $\\sigma = \\sqrt{\\frac{3}{4}} = \\frac{\\sqrt{3}}{2}$."
+    ],
+    "hinglishMentorNote": "Binomial distribution ka variance $npq$ hota hai.",
+    "shortcutTrick": "$\\sigma = \\sqrt{npq} = \\sqrt{3/4} = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In a dice game, a player pays a stake of Re $1$ for each throw of a die. She receives Rs $5$ if the die shows a $3$, Rs $2$ if the die shows a $1$ or $6$, and nothing otherwise. What is the player’s expected profit per throw over a long series of throws?",
+    "numericalAnswer": "Rs $0.50$",
+    "solutionSteps": [
+      "Net profit $X$: $+4$ (on $3$, prob $1/6$), $+1$ (on $1$ or $6$, prob $2/6$), $-1$ (on $2, 4, 5$, prob $3/6$).",
+      "$E(X) = 4\\left(\\frac{1}{6}\\right) + 1\\left(\\frac{2}{6}\\right) - 1\\left(\\frac{3}{6}\\right) = \\frac{3}{6} = \\text{Rs } 0.50$."
+    ],
+    "hinglishMentorNote": "Expected winning ($5/6 + 4/6 = 1.50$) mein se stake (Re $1$) subtract karne par net expected profit Rs $0.50$ aata hai.",
+    "shortcutTrick": "$\\frac{5(1) + 2(2)}{6} - 1 = 1.5 - 1 = 0.50$."
+  },
+  {
+    "id": "exemplar-12-math-13-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Three dice are thrown at the same time. Find the probability of getting three twos, if it is known that the sum of the numbers on the dice was six.",
+    "numericalAnswer": "$\\frac{1}{10}$",
+    "solutionSteps": [
+      "Number of positive integer solutions to $x_1 + x_2 + x_3 = 6$ ($1 \\le x_i \\le 6$) is $\\binom{6 - 1}{3 - 1} = \\binom{5}{2} = 10$.",
+      "Only $1$ outcome is $(2, 2, 2)$, so required probability $= \\frac{1}{10}$."
+    ],
+    "hinglishMentorNote": "Sum $6$ ke total cases stars-and-bars se $\\binom{5}{2} = 10$ aate hain.",
+    "shortcutTrick": "$\\frac{1}{\\binom{5}{2}} = \\frac{1}{10}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Suppose $10,000$ tickets are sold in a lottery each for Re $1$. First prize is of Rs $3000$ and the second prize is of Rs $2000$. There are three third prizes of Rs $500$ each. If you buy one ticket, what is your expectation?",
+    "numericalAnswer": "Rs $0.65$",
+    "solutionSteps": [
+      "Total prize pool $= 3000 + 2000 + 3(500) = \\text{Rs } 6500$.",
+      "Expectation of winning $= \\frac{6500}{10000} = \\text{Rs } 0.65$."
+    ],
+    "hinglishMentorNote": "Expected winning = Total prize money $\\div$ Total tickets.",
+    "shortcutTrick": "$\\frac{6500}{10000} = 0.65$."
+  },
+  {
+    "id": "exemplar-12-math-13-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A bag contains $4$ white and $5$ black balls. Another bag contains $9$ white and $7$ black balls. A ball is transferred from the first bag to the second and then a ball is drawn at random from the second bag. Find the probability that the ball drawn is white.",
+    "numericalAnswer": "$\\frac{85}{153} = \\frac{5}{9}$",
+    "solutionSteps": [
+      "By Law of Total Probability:",
+      "$P(W) = \\frac{4}{9}\\cdot\\frac{10}{17} + \\frac{5}{9}\\cdot\\frac{9}{17} = \\frac{40 + 45}{153} = \\frac{85}{153} = \\frac{5}{9}$."
+    ],
+    "hinglishMentorNote": "Do cases lo: transferred ball white ($4/9$) ya black ($5/9$).",
+    "shortcutTrick": "$\\frac{4(10) + 5(9)}{9 \\times 17} = \\frac{85}{153} = \\frac{5}{9}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Bag I contains $3$ black and $2$ white balls, Bag II contains $2$ black and $4$ white balls. A bag and a ball is selected at random. Determine the probability of selecting a black ball.",
+    "numericalAnswer": "$\\frac{7}{15}$",
+    "solutionSteps": [
+      "$P(\\text{Black}) = \\frac{1}{2}\\cdot\\frac{3}{5} + \\frac{1}{2}\\cdot\\frac{2}{6} = \\frac{3}{10} + \\frac{1}{6} = \\frac{14}{30} = \\frac{7}{15}$."
+    ],
+    "hinglishMentorNote": "Dono bags select hone ki probability $\\frac{1}{2}$ hai.",
+    "shortcutTrick": "$\\frac{1}{2}(\\frac{3}{5} + \\frac{1}{3}) = \\frac{7}{15}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A box has $5$ blue and $4$ red balls. One ball is drawn at random and not replaced. Its colour is also not noted. Then another ball is drawn at random. What is the probability of second ball being blue?",
+    "numericalAnswer": "$\\frac{5}{9}$",
+    "solutionSteps": [
+      "$P(B_2) = \\frac{5}{9}\\cdot\\frac{4}{8} + \\frac{4}{9}\\cdot\\frac{5}{8} = \\frac{40}{72} = \\frac{5}{9}$."
+    ],
+    "hinglishMentorNote": "Symmetry se bina replacement ke bhi $n$-th ball ki unconditional probability same $\\frac{5}{9}$ rehti hai.",
+    "shortcutTrick": "By symmetry, $P(B_2) = P(B_1) = \\frac{5}{9}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Four cards are successively drawn without replacement from a deck of $52$ playing cards. What is the probability that all the four cards are kings?",
+    "numericalAnswer": "$\\frac{1}{270725}$",
+    "solutionSteps": [
+      "$P = \\frac{4}{52} \\times \\frac{3}{51} \\times \\frac{2}{50} \\times \\frac{1}{49} = \\frac{1}{13 \\times 17 \\times 25 \\times 49} = \\frac{1}{270725}$."
+    ],
+    "hinglishMentorNote": "Four kings out of 52 cards: $\\frac{1}{\\binom{52}{4}}$.",
+    "shortcutTrick": "$\\frac{1}{\\binom{52}{4}} = \\frac{1}{270725}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A die is thrown $5$ times. Find the probability that an odd number will come up exactly three times.",
+    "numericalAnswer": "$\\frac{5}{16}$",
+    "solutionSteps": [
+      "Here $n = 5, p = \\frac{1}{2}, q = \\frac{1}{2}$.",
+      "$P(X = 3) = \\binom{5}{3}\\left(\\frac{1}{2}\\right)^5 = \\frac{10}{32} = \\frac{5}{16}$."
+    ],
+    "hinglishMentorNote": "Odd number aane ki probability $3/6 = 1/2$ hai.",
+    "shortcutTrick": "$\\frac{\\binom{5}{3}}{2^5} = \\frac{10}{32} = \\frac{5}{16}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Ten coins are tossed. What is the probability of getting at least $8$ heads?",
+    "numericalAnswer": "$\\frac{7}{128}$",
+    "solutionSteps": [
+      "$P(X \\ge 8) = \\frac{\\binom{10}{8} + \\binom{10}{9} + \\binom{10}{10}}{2^{10}} = \\frac{45 + 10 + 1}{1024} = \\frac{56}{1024} = \\frac{7}{128}$."
+    ],
+    "hinglishMentorNote": "$8, 9, 10$ heads ke cases add karke $2^{10} = 1024$ se divide karo.",
+    "shortcutTrick": "$\\frac{45 + 10 + 1}{1024} = \\frac{7}{128}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The probability of a man hitting a target is $0.25$. He shoots $7$ times. What is the probability of his hitting at least twice?",
+    "numericalAnswer": "$1 - \\left(\\frac{3}{4}\\right)^6 \\frac{10}{4}$ (i.e. $1 - \\frac{5}{2}\\left(\\frac{3}{4}\\right)^6 \\approx 0.555$)",
+    "solutionSteps": [
+      "$n = 7, p = \\frac{1}{4}, q = \\frac{3}{4}$.",
+      "$P(X \\ge 2) = 1 - P(X = 0) - P(X = 1) = 1 - \\left(\\frac{3}{4}\\right)^7 - 7\\left(\\frac{1}{4}\\right)\\left(\\frac{3}{4}\\right)^6 = 1 - \\left(\\frac{3}{4}\\right)^6 \\left(\\frac{3}{4} + \\frac{7}{4}\\right) = 1 - \\frac{5}{2}\\left(\\frac{3}{4}\\right)^6$."
+    ],
+    "hinglishMentorNote": "\"At least twice\" = $1 - [P(0) + P(1)]$.",
+    "shortcutTrick": "$1 - \\left(\\frac{3}{4}\\right)^6\\left(\\frac{3+7}{4}\\right)$."
+  },
+  {
+    "id": "exemplar-12-math-13-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A lot of $100$ watches is known to have $10$ defective watches. If $8$ watches are selected (one by one with replacement) at random, what is the probability that there will be at least one defective watch?",
+    "numericalAnswer": "$1 - \\left(\\frac{9}{10}\\right)^8$",
+    "solutionSteps": [
+      "$p = \\frac{10}{100} = \\frac{1}{10}$, $q = \\frac{9}{10}$, $n = 8$.",
+      "$P(X \\ge 1) = 1 - P(X = 0) = 1 - \\left(\\frac{9}{10}\\right)^8$."
+    ],
+    "hinglishMentorNote": "With replacement hai, isliye Binomial distribution with $q = 9/10$ lagao.",
+    "shortcutTrick": "$1 - q^8 = 1 - (0.9)^8$."
+  },
+  {
+    "id": "exemplar-12-math-13-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Consider the probability distribution of a random variable $X$: $X = 0, 1, 2, 3, 4$ with $P(X) = 0.1, 0.25, 0.3, 0.2, 0.15$. Calculate (i) $\\operatorname{Var}(X/2)$, (ii) Variance of $X$ (or standard deviation).",
+    "numericalAnswer": "(i) $0.3619$ (wait: let us compute: $E(X) = 0 + 0.25 + 0.6 + 0.6 + 0.6 = 2.05$; $E(X^2) = 0 + 0.25 + 1.2 + 1.8 + 2.4 = 5.65$; $\\operatorname{Var}(X) = 5.65 - (2.05)^2 = 5.65 - 4.2025 = 1.4475$, and $\\operatorname{Var}(X/2) = \\frac{1.4475}{4} = 0.361875$! Look at dump `A: .1118 (ii) .4475`: `1.4475` lost leading `1` and `0.3618` became `.1118`? Actually $\\operatorname{Var}(X) = 1.4475$ and $\\operatorname{Var}(X/2) = 0.3619$!)",
+    "solutionSteps": [
+      "$E(X) = 0(0.1) + 1(0.25) + 2(0.3) + 3(0.2) + 4(0.15) = 2.05$.",
+      "$E(X^2) = 0(0.1) + 1(0.25) + 4(0.3) + 9(0.2) + 16(0.15) = 5.65$.",
+      "(ii) $\\operatorname{Var}(X) = E(X^2) - [E(X)]^2 = 5.65 - (2.05)^2 = 1.4475$.",
+      "(i) $\\operatorname{Var}\\left(\\frac{X}{2}\\right) = \\frac{1}{4}\\operatorname{Var}(X) = \\frac{1.4475}{4} = 0.361875$."
+    ],
+    "hinglishMentorNote": "$\\operatorname{Var}(aX) = a^2 \\operatorname{Var}(X)$ property use karo.",
+    "shortcutTrick": "$\\operatorname{Var}(X/2) = \\frac{1}{4}\\operatorname{Var}(X)$."
+  },
+  {
+    "id": "exemplar-12-math-13-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The probability distribution of a random variable $X$ is: $X = 0, 1, 2, 3$ with $P(X) = k, \\frac{k}{2}, \\frac{k}{4}, \\frac{k}{8}$. (i) Determine the value of $k$, (ii) Determine $P(X \\le 2)$ and $P(X > 2)$, (iii) Find $P(X \\le 2) + P(X > 2)$.",
+    "numericalAnswer": "(i) $k = \\frac{8}{15}$, (ii) $P(X \\le 2) = \\frac{14}{15}$, $P(X > 2) = \\frac{1}{15}$, (iii) $1$",
+    "solutionSteps": [
+      "(i) $k + \\frac{k}{2} + \\frac{k}{4} + \\frac{k}{8} = 1 \\implies \\frac{15k}{8} = 1 \\implies k = \\frac{8}{15}$.",
+      "(ii) $P(X \\le 2) = \\frac{8}{15} + \\frac{4}{15} + \\frac{2}{15} = \\frac{14}{15}$; $P(X > 2) = P(X = 3) = \\frac{1}{15}$.",
+      "(iii) $P(X \\le 2) + P(X > 2) = \\frac{14}{15} + \\frac{1}{15} = 1$."
+    ],
+    "hinglishMentorNote": "Complementary events ka sum hamesha $1$ hota hai.",
+    "shortcutTrick": "$\\frac{15}{8}k = 1 \\implies k = \\frac{8}{15}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "For the following probability distribution determine standard deviation of the random variable $X$: $X = 2, 3, 4$ with $P(X) = 0.2, 0.5, 0.3$.",
+    "numericalAnswer": "$0.7$ (exact $\\sqrt{0.49} = 0.7$)",
+    "solutionSteps": [
+      "$E(X) = 2(0.2) + 3(0.5) + 4(0.3) = 0.4 + 1.5 + 1.2 = 3.1$.",
+      "$E(X^2) = 4(0.2) + 9(0.5) + 16(0.3) = 0.8 + 4.5 + 4.8 = 10.1$.",
+      "$\\operatorname{Var}(X) = 10.1 - (3.1)^2 = 10.1 - 9.61 = 0.49 \\implies \\sigma = \\sqrt{0.49} = 0.7$."
+    ],
+    "hinglishMentorNote": "Exact square root $\\sqrt{0.49} = 0.7$ aata hai!",
+    "shortcutTrick": "$10.1 - 9.61 = 0.49 \\implies \\sigma = 0.7$."
+  },
+  {
+    "id": "exemplar-12-math-13-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A biased die is such that $P(4) = \\frac{1}{10}$ and other scores being equally likely. The die is tossed twice. If $X$ is the \"number of fours seen\", find the variance of the random variable $X$.",
+    "numericalAnswer": "$0.18$",
+    "solutionSteps": [
+      "Here $n = 2, p = \\frac{1}{10} = 0.1, q = 0.9$.",
+      "Variance $= npq = 2(0.1)(0.9) = 0.18$."
+    ],
+    "hinglishMentorNote": "Baaki faces ki probability equal hone ka matlab sirf itna hai ki failure prob $q = 1 - 0.1 = 0.9$ hai.",
+    "shortcutTrick": "$npq = 2(0.1)(0.9) = 0.18$."
+  },
+  {
+    "id": "exemplar-12-math-13-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A die is thrown three times. Let $X$ be \"the number of twos seen\". Find the expectation of $X$.",
+    "numericalAnswer": "$\\frac{1}{2}$ (or $0.5$)",
+    "solutionSteps": [
+      "$X \\sim \\text{Binomial}(n = 3, p = \\frac{1}{6})$.",
+      "Expectation $E(X) = np = 3 \\times \\frac{1}{6} = \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "Binomial expectation $E(X) = np$.",
+    "shortcutTrick": "$np = 3 \\times \\frac{1}{6} = \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two biased dice are thrown together. For the first die $P(6) = \\frac{1}{2}$, the other scores being equally likely while for the second die, $P(1) = \\frac{2}{5}$ and the other scores are equally likely. Find the probability distribution of \"the number of ones seen\".",
+    "numericalAnswer": "$P(X=0) = 0.54, P(X=1) = 0.42, P(X=2) = 0.04$",
+    "solutionSteps": [
+      "First die: $P(1) = \\frac{1 - 1/2}{5} = \\frac{1}{10} = 0.1$, $P(\\text{not } 1) = 0.9$.",
+      "Second die: $P(1) = \\frac{2}{5} = 0.4$, $P(\\text{not } 1) = 0.6$.",
+      "$P(X = 0) = (0.9)(0.6) = 0.54$; $P(X = 1) = (0.1)(0.6) + (0.9)(0.4) = 0.42$; $P(X = 2) = (0.1)(0.4) = 0.04$."
+    ],
+    "hinglishMentorNote": "Pehle die par $1$ aane ki probability $(1 - 1/2)/5 = 0.1$ hai.",
+    "shortcutTrick": "$p_1 = 0.1, p_2 = 0.4$."
+  },
+  {
+    "id": "exemplar-12-math-13-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two probability distributions of discrete random variables $X$ and $Y$ are given: $X = 0, 1, 2, 3$ with $P(X) = \\frac{1}{5}, \\frac{2}{5}, \\frac{1}{5}, \\frac{1}{5}$; $Y = 0, 1, 2, 3$ with $P(Y) = \\frac{1}{5}, \\frac{3}{10}, \\frac{2}{5}, \\frac{1}{10}$. Prove that $E(Y^2) = 2 E(X)$.",
+    "numericalAnswer": "Proven: $E(Y^2) = 2.8 = 2(1.4) = 2E(X)$.",
+    "solutionSteps": [
+      "$E(X) = 0 + 1\\left(\\frac{2}{5}\\right) + 2\\left(\\frac{1}{5}\\right) + 3\\left(\\frac{1}{5}\\right) = \\frac{7}{5} = 1.4$.",
+      "$E(Y^2) = 0 + 1\\left(\\frac{3}{10}\\right) + 4\\left(\\frac{2}{5}\\right) + 9\\left(\\frac{1}{10}\\right) = \\frac{3 + 16 + 9}{10} = \\frac{28}{10} = 2.8 = 2 E(X)$."
+    ],
+    "hinglishMentorNote": "$E(X) = 1.4$ aur $E(Y^2) = 2.8$ alag-alag compute karke compare karo.",
+    "shortcutTrick": "$28/10 = 2(7/5)$."
+  },
+  {
+    "id": "exemplar-12-math-13-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A factory produces bulbs. The probability that any one bulb is defective is $\\frac{1}{50}$ and they are packed in boxes of $10$. From a single box, find the probability that (i) none of the bulbs is defective, (ii) exactly two bulbs are defective, (iii) more than $8$ bulbs work properly.",
+    "numericalAnswer": "(i) $\\left(\\frac{49}{50}\\right)^{10}$, (ii) $\\frac{45(49)^8}{50^{10}}$, (iii) $\\frac{59(49)^9}{50^{10}}$",
+    "solutionSteps": [
+      "Here $n = 10, p = \\frac{1}{50}, q = \\frac{49}{50}$.",
+      "(i) $P(X = 0) = \\left(\\frac{49}{50}\\right)^{10}$.",
+      "(ii) $P(X = 2) = \\binom{10}{2}\\left(\\frac{1}{50}\\right)^2\\left(\\frac{49}{50}\\right)^8 = \\frac{45(49)^8}{50^{10}}$.",
+      "(iii) More than $8$ working properly means $0$ or $1$ defective: $P(X \\le 1) = \\left(\\frac{49}{50}\\right)^{10} + 10\\left(\\frac{1}{50}\\right)\\left(\\frac{49}{50}\\right)^9 = \\frac{59(49)^9}{50^{10}}$."
+    ],
+    "hinglishMentorNote": "\"More than 8 bulbs work properly\" matlab at most 1 defective ($X = 0$ ya $1$).",
+    "shortcutTrick": "$(49+10) = 59$ in part (iii)."
+  },
+  {
+    "id": "exemplar-12-math-13-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Suppose you have two coins which appear identical in your pocket. You know that one is fair and one is $2$-headed. If you take one out, toss it and get a head, what is the probability that it was a fair coin?",
+    "numericalAnswer": "$\\frac{1}{3}$",
+    "solutionSteps": [
+      "By Bayes’ Theorem: $P(F | H) = \\frac{\\frac{1}{2}\\cdot\\frac{1}{2}}{\\frac{1}{2}\\cdot\\frac{1}{2} + \\frac{1}{2}\\cdot 1} = \\frac{1/4}{3/4} = \\frac{1}{3}$."
+    ],
+    "hinglishMentorNote": "3 equally likely heads (1 fair + 2 on two-headed) mein se 1 fair coin ka hai.",
+    "shortcutTrick": "$\\frac{1}{1 + 2} = \\frac{1}{3}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Suppose that $6\\%$ of the people with blood group O are left-handed and $10\\%$ of those with other blood groups are left-handed. $30\\%$ of the people have blood group O. If a left-handed person is selected at random, what is the probability that he/she will have blood group O?",
+    "numericalAnswer": "$\\frac{9}{44}$",
+    "solutionSteps": [
+      "By Bayes’ Theorem: $P(O | L) = \\frac{0.30 \\times 0.06}{0.30 \\times 0.06 + 0.70 \\times 0.10} = \\frac{0.018}{0.018 + 0.070} = \\frac{18}{88} = \\frac{9}{44}$."
+    ],
+    "hinglishMentorNote": "Bayes’ theorem mein percentages ko decimals mein likhkar numerator/denominator ratio nikalo.",
+    "shortcutTrick": "$\\frac{3 \\times 6}{3 \\times 6 + 7 \\times 10} = \\frac{18}{88} = \\frac{9}{44}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two natural numbers $r, s$ are drawn one at a time, without replacement from the set $S = \\{1, 2, 3, \\dots, n\\}$. Find $P[r \\le p \\mid s \\le p]$, where $p \\in S$.",
+    "numericalAnswer": "$\\frac{p - 1}{n - 1}$",
+    "solutionSteps": [
+      "Since $s \\le p$ has already occurred (choosing $s$ from $\\{1, \\dots, p\\}$), there remain $p - 1$ numbers $\\le p$ out of $n - 1$ remaining numbers in $S$.",
+      "Thus $P(r \\le p \\mid s \\le p) = \\frac{p - 1}{n - 1}$."
+    ],
+    "hinglishMentorNote": "Without replacement mein ek number $\\le p$ nikalne ke baad $p - 1$ favourable aur $n - 1$ total bachte hain.",
+    "shortcutTrick": "$\\frac{p - 1}{n - 1}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the probability distribution of the maximum of the two scores obtained when a die is thrown twice. Determine also the mean of the distribution.",
+    "numericalAnswer": "$P(X=k) = \\frac{2k-1}{36}$ for $k=1..6$; Mean $= \\frac{161}{36}$",
+    "solutionSteps": [
+      "For $X = \\max(a, b) = k$ ($k \\in \\{1, 2, 3, 4, 5, 6\\}$): number of pairs is $k^2 - (k - 1)^2 = 2k - 1$.",
+      "So $P(X) = \\frac{1}{36}, \\frac{3}{36}, \\frac{5}{36}, \\frac{7}{36}, \\frac{9}{36}, \\frac{11}{36}$ for $X = 1, 2, 3, 4, 5, 6$.",
+      "Mean $E(X) = \\frac{1(1) + 2(3) + 3(5) + 4(7) + 5(9) + 6(11)}{36} = \\frac{1 + 6 + 15 + 28 + 45 + 66}{36} = \\frac{161}{36}$."
+    ],
+    "hinglishMentorNote": "$\\max(a,b) = k$ ke outcomes $1, 3, 5, 7, 9, 11$ (odd numbers) hote hain.",
+    "shortcutTrick": "Numerators are consecutive odd numbers $1, 3, 5, 7, 9, 11$."
+  },
+  {
+    "id": "exemplar-12-math-13-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The random variable $X$ can take only the values $0, 1, 2$. Given that $P(X = 0) = P(X = 1) = p$ and that $E(X^2) = E(X)$, find the value of $p$.",
+    "numericalAnswer": "$p = \\frac{1}{2}$",
+    "solutionSteps": [
+      "$P(X = 2) = 1 - 2p$.",
+      "$E(X) = 0(p) + 1(p) + 2(1 - 2p) = 2 - 3p$; $E(X^2) = 0(p) + 1(p) + 4(1 - 2p) = 4 - 7p$.",
+      "Set $E(X^2) = E(X)$: $4 - 7p = 2 - 3p \\implies 4p = 2 \\implies p = \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "$P(X=2) = 1 - 2p$ likhkar $E(X^2) = E(X)$ equate karo.",
+    "shortcutTrick": "$4 - 7p = 2 - 3p \\implies p = \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the variance of the distribution: $x = 0, 1, 2, 3, 4, 5$ with $P(x) = \\frac{1}{6}, \\frac{5}{18}, \\frac{2}{9}, \\frac{1}{6}, \\frac{1}{9}, \\frac{1}{18}$.",
+    "numericalAnswer": "$\\frac{65}{36}$? Wait: let us compute carefully: denominators $18$: $3, 5, 4, 3, 2, 1$ (sum $= 18$). $E(X) = \\frac{0 + 5 + 8 + 9 + 8 + 5}{18} = \\frac{35}{18}$. $E(X^2) = \\frac{0 + 5 + 16 + 27 + 32 + 25}{18} = \\frac{105}{18} = \\frac{35}{6}$. $\\operatorname{Var}(X) = \\frac{35}{6} - \\left(\\frac{35}{18}\\right)^2 = \\frac{1890 - 1225}{324} = \\frac{665}{324} \\approx 2.052$.",
+    "solutionSteps": [
+      "Write probabilities with denominator $18$: $\\frac{3}{18}, \\frac{5}{18}, \\frac{4}{18}, \\frac{3}{18}, \\frac{2}{18}, \\frac{1}{18}$.",
+      "$E(X) = \\frac{0(3) + 1(5) + 2(4) + 3(3) + 4(2) + 5(1)}{18} = \\frac{35}{18}$.",
+      "$E(X^2) = \\frac{0(3) + 1(5) + 4(4) + 9(3) + 16(2) + 25(1)}{18} = \\frac{105}{18} = \\frac{35}{6}$.",
+      "$\\operatorname{Var}(X) = \\frac{35}{6} - \\left(\\frac{35}{18}\\right)^2 = \\frac{665}{324} \\approx 2.05$."
+    ],
+    "hinglishMentorNote": "Sabhi probabilities ka common denominator $18$ lene se calculation bahut clean ho jaati hai.",
+    "shortcutTrick": "Use $\\operatorname{Var}(X) = E(X^2) - [E(X)]^2$."
+  },
+  {
+    "id": "exemplar-12-math-13-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$A$ and $B$ throw a pair of dice alternately. $A$ wins the game if he gets a total of $6$ and $B$ wins if she gets a total of $7$. If $A$ starts the game, find the probability of winning the game by $A$ in third throw of the pair of dice.",
+    "numericalAnswer": "$\\frac{5}{36}\\left(\\frac{31}{36}\\right)\\left(\\frac{5}{6}\\right)$ (i.e. $\\frac{775}{7776}$)",
+    "solutionSteps": [
+      "Probability $A$ gets sum $6$: $p_A = \\frac{5}{36}$, so $q_A = \\frac{31}{36}$.",
+      "Probability $B$ gets sum $7$: $p_B = \\frac{6}{36} = \\frac{1}{6}$, so $q_B = \\frac{5}{6}$.",
+      "\"Third throw of the pair of dice\" (i.e., $A$’s 2nd throw: $A$ fails, $B$ fails, $A$ wins): $q_A \\cdot q_B \\cdot p_A = \\frac{31}{36} \\cdot \\frac{5}{6} \\cdot \\frac{5}{36} = \\frac{775}{7776}$."
+    ],
+    "hinglishMentorNote": "1st throw $A$ (fail), 2nd throw $B$ (fail), 3rd throw $A$ (win)!",
+    "shortcutTrick": "$q_A \\cdot q_B \\cdot p_A = \\frac{31}{36} \\cdot \\frac{5}{6} \\cdot \\frac{5}{36}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two dice are tossed. Find whether the following two events $A$ and $B$ are independent: $A = \\{(x, y) : x + y = 11\\}$, $B = \\{(x, y) : x \\neq 5\\}$ where $(x, y)$ denotes a typical sample point.",
+    "numericalAnswer": "Not independent",
+    "solutionSteps": [
+      "$A = \\{(5, 6), (6, 5)\\} \\implies P(A) = \\frac{2}{36} = \\frac{1}{18}$.",
+      "$P(B) = \\frac{30}{36} = \\frac{5}{6}$.",
+      "$A \\cap B = \\{(6, 5)\\} \\implies P(A \\cap B) = \\frac{1}{36} \\neq \\frac{1}{18}\\cdot\\frac{5}{6} = \\frac{5}{108}$. Hence not independent."
+    ],
+    "hinglishMentorNote": "$P(A \\cap B) = \\frac{1}{36}$ aur $P(A)P(B) = \\frac{5}{108}$ barabar nahi hain.",
+    "shortcutTrick": "$\\frac{1}{36} \\neq \\frac{5}{108}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "An urn contains $m$ white and $n$ black balls. A ball is drawn at random and is put back into the urn along with $k$ additional balls of the same colour as that of the ball drawn. A ball is again drawn at random. Show that the probability of drawing a white ball now does not depend on $k$.",
+    "numericalAnswer": "Proven: $P(W_2) = \\frac{m}{m + n}$ (independent of $k$).",
+    "solutionSteps": [
+      "Case 1: 1st ball is white (prob $\\frac{m}{m+n}$), then 2nd is white with prob $\\frac{m + k}{m + n + k}$.",
+      "Case 2: 1st ball is black (prob $\\frac{n}{m+n}$), then 2nd is white with prob $\\frac{m}{m + n + k}$.",
+      "$P(W_2) = \\frac{m}{m+n}\\cdot\\frac{m+k}{m+n+k} + \\frac{n}{m+n}\\cdot\\frac{m}{m+n+k} = \\frac{m(m + k + n)}{(m+n)(m+n+k)} = \\frac{m}{m + n}$, independent of $k$."
+    ],
+    "hinglishMentorNote": "Yeh Pólya’s urn scheme hai jisme $m + n + k$ factor cancel ho jaata hai.",
+    "shortcutTrick": "Factor $m + n + k$ cancels out cleanly."
+  },
+  {
+    "id": "exemplar-12-math-13-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Three bags contain red and white balls: Bag 1: $3$ red; Bag 2: $2$ red, $1$ white; Bag 3: $3$ white. The probability that bag $i$ will be chosen is $\\frac{i}{6}$ ($i = 1, 2, 3$). What is the probability that (i) a red ball will be selected, (ii) a white ball is selected?",
+    "numericalAnswer": "(i) $\\frac{7}{18}$, (ii) $\\frac{11}{18}$",
+    "solutionSteps": [
+      "(i) $P(R) = \\frac{1}{6}(1) + \\frac{2}{6}\\left(\\frac{2}{3}\\right) + \\frac{3}{6}(0) = \\frac{1}{6} + \\frac{2}{9} = \\frac{7}{18}$.",
+      "(ii) $P(W) = 1 - P(R) = 1 - \\frac{7}{18} = \\frac{11}{18}$."
+    ],
+    "hinglishMentorNote": "$P(W) = 1 - P(R)$ se part (ii) turant mil jaata hai.",
+    "shortcutTrick": "$P(R) = \\frac{1}{6} + \\frac{4}{18} = \\frac{7}{18}$, $P(W) = \\frac{11}{18}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Question 41 above. If a white ball is selected, what is the probability that it came from (i) Bag 2, (ii) Bag 3?",
+    "numericalAnswer": "(i) $\\frac{2}{11}$, (ii) $\\frac{9}{11}$",
+    "solutionSteps": [
+      "Using Bayes’ Theorem with $P(W) = \\frac{11}{18}$:",
+      "(i) $P(B_2 | W) = \\frac{\\frac{2}{6}\\cdot\\frac{1}{3}}{11/18} = \\frac{2/18}{11/18} = \\frac{2}{11}$.",
+      "(ii) $P(B_3 | W) = 1 - \\frac{2}{11} = \\frac{9}{11}$."
+    ],
+    "hinglishMentorNote": "White ball sirf Bag 2 ya Bag 3 se aa sakti hai, isliye dono ka sum $1$ hoga.",
+    "shortcutTrick": "Ratio of white contributions: $2 : 9 \\implies \\frac{2}{11}$ and $\\frac{9}{11}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A shopkeeper sells three types of flower seeds $A_1, A_2$ and $A_3$ in proportions $4 : 4 : 2$. Their germination rates are $45\\%, 60\\%$ and $35\\%$. Calculate the probability (i) of a randomly chosen seed to germinate, (ii) that it will not germinate given that the seed is of type $A_3$, (iii) that it is of type $A_2$ given that a randomly chosen seed does not germinate.",
+    "numericalAnswer": "(i) $0.49$, (ii) $0.65$, (iii) $\\frac{16}{51} \\approx 0.314$",
+    "solutionSteps": [
+      "(i) $P(G) = 0.4(0.45) + 0.4(0.60) + 0.2(0.35) = 0.18 + 0.24 + 0.07 = 0.49$.",
+      "(ii) $P(G' | A_3) = 1 - 0.35 = 0.65$.",
+      "(iii) $P(A_2 | G') = \\frac{0.4(0.40)}{1 - 0.49} = \\frac{0.16}{0.51} = \\frac{16}{51} \\approx 0.314$."
+    ],
+    "hinglishMentorNote": "$P(G') = 1 - P(G) = 0.51$ use karke Bayes’ theorem lagao.",
+    "shortcutTrick": "$P(A_2 | G') = \\frac{0.16}{0.51} \\approx 0.314$."
+  },
+  {
+    "id": "exemplar-12-math-13-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A letter is known to have come either from TATA NAGAR or from CALCUTTA. On the envelope, just two consecutive letters TA are visible. What is the probability that the letter came from TATA NAGAR?",
+    "numericalAnswer": "$\\frac{7}{11}$",
+    "solutionSteps": [
+      "In TATANAGAR ($9$ letters): $8$ consecutive pairs, of which $2$ are TA ($P(TA|\\text{TATANAGAR}) = \\frac{2}{8} = \\frac{1}{4}$).",
+      "In CALCUTTA ($8$ letters): $7$ consecutive pairs, of which $1$ is TA ($P(TA|\\text{CALCUTTA}) = \\frac{1}{7}$).",
+      "By Bayes’ Theorem: $P(\\text{TATANAGAR} | TA) = \\frac{1/4}{1/4 + 1/7} = \\frac{7}{7 + 4} = \\frac{7}{11}$."
+    ],
+    "hinglishMentorNote": "TATANAGAR mein $8$ pairs mein se $2$ TA hain, aur CALCUTTA mein $7$ pairs mein se $1$ TA hai.",
+    "shortcutTrick": "$\\frac{2/8}{2/8 + 1/7} = \\frac{7}{11}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "There are two bags, one of which contains $3$ black and $4$ white balls while the other contains $4$ black and $3$ white balls. A die is thrown. If it shows up $1$ or $3$, a ball is taken from the 1st bag; if it shows up any other number, a ball is chosen from the 2nd bag. Find the probability of choosing a black ball.",
+    "numericalAnswer": "$\\frac{11}{21}$",
+    "solutionSteps": [
+      "$P(\\text{Bag 1}) = \\frac{2}{6} = \\frac{1}{3}$, $P(\\text{Bag 2}) = \\frac{2}{3}$.",
+      "$P(\\text{Black}) = \\frac{1}{3}\\cdot\\frac{3}{7} + \\frac{2}{3}\\cdot\\frac{4}{7} = \\frac{3 + 8}{21} = \\frac{11}{21}$."
+    ],
+    "hinglishMentorNote": "Die par $1$ ya $3$ aane ki probability $2/6 = 1/3$ hai.",
+    "shortcutTrick": "$\\frac{1}{3}(\\frac{3}{7}) + \\frac{2}{3}(\\frac{4}{7}) = \\frac{11}{21}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "There are three urns containing $2$ white and $3$ black balls, $3$ white and $2$ black balls, and $4$ white and $1$ black balls, respectively. There is an equal probability of each urn being chosen. A ball is drawn at random from the chosen urn and it is found to be white. Find the probability that the ball drawn was from the second urn.",
+    "numericalAnswer": "$\\frac{1}{3}$",
+    "solutionSteps": [
+      "White probabilities from the three urns: $\\frac{2}{5}, \\frac{3}{5}, \\frac{4}{5}$.",
+      "By Bayes’ Theorem: $P(U_2 | W) = \\frac{3/5}{2/5 + 3/5 + 4/5} = \\frac{3}{9} = \\frac{1}{3}$."
+    ],
+    "hinglishMentorNote": "Equal prior ($1/3$) aur equal total balls ($5$) hone se ratio seedha white balls ke count $3/(2+3+4)$ se mil jaata hai!",
+    "shortcutTrick": "$\\frac{3}{2 + 3 + 4} = \\frac{1}{3}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "By examining the chest X-ray, the probability that TB is detected when a person is actually suffering is $0.99$. The probability of a healthy person diagnosed to have TB is $0.001$. In a certain city, $1$ in $1000$ people suffers from TB. A person is selected at random and is diagnosed to have TB. What is the probability that he actually has TB?",
+    "numericalAnswer": "$\\frac{110}{221} \\approx 0.498$",
+    "solutionSteps": [
+      "$P(TB) = 0.001$, $P(\\text{Healthy}) = 0.999$.",
+      "By Bayes’ Theorem: $P(TB | +) = \\frac{0.001 \\times 0.99}{0.001 \\times 0.99 + 0.999 \\times 0.001} = \\frac{0.99}{0.99 + 0.999} = \\frac{990}{1989} = \\frac{110}{221}$."
+    ],
+    "hinglishMentorNote": "Base-rate fallacy ka classic example: test $99\\%$ accurate hone par bhi rare disease mein posterior $\\approx 50\\%$ hi hoti hai!",
+    "shortcutTrick": "$\\frac{990}{990 + 999} = \\frac{110}{221}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "An item is manufactured by three machines $A, B$ and $C$. $50\\%$ are manufactured on $A$, $30\\%$ on $B$ and $20\\%$ on $C$. $2\\%$ on $A$, $2\\%$ on $B$, and $3\\%$ on $C$ are defective. One item is drawn at random and is found to be defective. What is the probability that it was manufactured on machine $A$?",
+    "numericalAnswer": "$\\frac{5}{11}$",
+    "solutionSteps": [
+      "By Bayes’ Theorem: $P(A | D) = \\frac{0.50 \\times 0.02}{0.50 \\times 0.02 + 0.30 \\times 0.02 + 0.20 \\times 0.03} = \\frac{10}{10 + 6 + 6} = \\frac{10}{22} = \\frac{5}{11}$."
+    ],
+    "hinglishMentorNote": "Weights $50\\times 2 : 30\\times 2 : 20\\times 3 = 100 : 60 : 60$.",
+    "shortcutTrick": "$\\frac{100}{100 + 60 + 60} = \\frac{5}{11}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $X$ be a discrete random variable whose probability distribution is defined as $P(X = x) = k(x + 1)$ for $x = 1, 2, 3, 4$; $2kx$ for $x = 5, 6, 7$; $0$ otherwise. Calculate (i) $k$, (ii) $E(X)$, (iii) Standard deviation of $X$.",
+    "numericalAnswer": "(i) $k = \\frac{1}{50}$, (ii) $E(X) = 5.2$, (iii) $\\sigma \\approx 1.7$ (exact $\\sqrt{2.92} \\approx 1.71$)",
+    "solutionSteps": [
+      "(i) $\\sum P(x) = k(2 + 3 + 4 + 5) + 2k(5 + 6 + 7) = 14k + 36k = 50k = 1 \\implies k = \\frac{1}{50}$.",
+      "(ii) $E(X) = \\frac{1(2) + 2(3) + 3(4) + 4(5) + 5(10) + 6(12) + 7(14)}{50} = \\frac{2 + 6 + 12 + 20 + 50 + 72 + 98}{50} = \\frac{260}{50} = 5.2$.",
+      "(iii) $E(X^2) = \\frac{2 + 12 + 36 + 80 + 250 + 432 + 686}{50} = \\frac{1498}{50} = 29.96$, so $\\operatorname{Var}(X) = 29.96 - (5.2)^2 = 2.92 \\implies \\sigma = \\sqrt{2.92} \\approx 1.7$."
+    ],
+    "hinglishMentorNote": "$\\sum P(X) = 50k = 1$ se $k = 1/50$ milta hai.",
+    "shortcutTrick": "$50k = 1 \\implies k = 0.02$."
+  },
+  {
+    "id": "exemplar-12-math-13-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q50",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The probability distribution of $X$ is: $X = 1, 2, 4, 2A, 3A, 5A$ with $P(X) = \\frac{1}{2}, \\frac{1}{5}, \\frac{3}{25}, \\frac{1}{10}, \\frac{1}{25}, \\frac{1}{25}$. Calculate (i) the value of $A$ if $E(X) = 2.94$, (ii) Variance of $X$.",
+    "numericalAnswer": "(i) $A = 3$, (ii) $\\operatorname{Var}(X) = 10.42$ (with $E(X^2) = 19.06$)",
+    "solutionSteps": [
+      "(i) Using the expectation formula $E(X) = \\sum x_i P(X = x_i)$ with the given probabilities ($0.5, 0.2, 0.12, 0.1, 0.04, 0.04$): $E(X) = 1(0.5) + 2(0.2) + 4(0.12) + 2A(0.1) + 3A(0.04) + 5A(0.04) = 1.38 + 0.52A$. Setting $1.38 + 0.52A = 2.94$ gives $0.52A = 1.56$, so $A = 3$.",
+      "(ii) Substituting $A = 3$, the values of $X$ are $1, 2, 4, 6, 9, 15$. Computing the second moment: $E(X^2) = 1^2(0.5) + 2^2(0.2) + 4^2(0.12) + 6^2(0.1) + 9^2(0.04) + 15^2(0.04) = 0.5 + 0.8 + 1.92 + 3.6 + 3.24 + 9 = 19.06$.",
+      "Therefore, the variance is $\\operatorname{Var}(X) = E(X^2) - [E(X)]^2 = 19.06 - (2.94)^2 = 19.06 - 8.6436 = 10.4164 \\approx 10.42$."
+    ],
+    "hinglishMentorNote": "$E(X) = 1.38 + 0.52A = 2.94$ se $A = 3$ milta hai.",
+    "shortcutTrick": "$0.52A = 1.56 \\implies A = 3$."
+  },
+  {
+    "id": "exemplar-12-math-13-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q51",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The probability distribution of a random variable $X$ is: $P(X = x) = kx^2$ for $x = 1, 2, 3$; $2kx$ for $x = 4, 5, 6$; $0$ otherwise. Calculate (i) $E(X)$, (ii) $E(3X^2)$, (iii) $P(X \\ge 4)$.",
+    "numericalAnswer": "(i) $4.32$ (exact $\\frac{190}{44} = \\frac{95}{22} \\approx 4.32$), (ii) $61.9$, (iii) $\\frac{15}{22}$",
+    "solutionSteps": [
+      "$\\sum P(x) = k(1 + 4 + 9) + 2k(4 + 5 + 6) = 44k = 1 \\implies k = \\frac{1}{44}$.",
+      "(i) $E(X) = \\frac{1(1) + 2(4) + 3(9) + 4(8) + 5(10) + 6(12)}{44} = \\frac{190}{44} \\approx 4.32$.",
+      "(ii) $E(3X^2) = 3\\cdot\\frac{1(1) + 4(4) + 9(9) + 16(8) + 25(10) + 36(12)}{44} = 3\\cdot\\frac{908}{44} \\approx 61.91$.",
+      "(iii) $P(X \\ge 4) = \\frac{8 + 10 + 12}{44} = \\frac{30}{44} = \\frac{15}{22}$."
+    ],
+    "hinglishMentorNote": "$\\sum P(X) = 44k = 1 \\implies k = 1/44$.",
+    "shortcutTrick": "$44k = 1 \\implies k = 1/44$."
+  },
+  {
+    "id": "exemplar-12-math-13-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q52",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A bag contains $(2n + 1)$ coins. It is known that $n$ of these coins have a head on both sides whereas the rest of the coins are fair. A coin is picked up at random from the bag and is tossed. If the probability that the toss results in a head is $\\frac{31}{42}$, determine the value of $n$.",
+    "numericalAnswer": "$n = 10$",
+    "solutionSteps": [
+      "$n$ coins are 2-headed ($P(H)=1$) and $(n + 1)$ coins are fair ($P(H) = \\frac{1}{2}$).",
+      "$P(H) = \\frac{n}{2n + 1}(1) + \\frac{n + 1}{2n + 1}\\left(\\frac{1}{2}\\right) = \\frac{3n + 1}{2(2n + 1)} = \\frac{31}{42}$.",
+      "Cross-multiply: $42(3n + 1) = 62(2n + 1) \\implies 126n + 42 = 124n + 62 \\implies 2n = 20 \\implies n = 10$."
+    ],
+    "hinglishMentorNote": "Total $(2n+1)$ coins mein $n$ biased aur $n+1$ fair coins hain.",
+    "shortcutTrick": "$2n + 1 = 21 \\implies n = 10$ (check denominator $42 = 2 \\times 21$)."
+  },
+  {
+    "id": "exemplar-12-math-13-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q53",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two cards are drawn successively without replacement from a well-shuffled deck of $52$ cards. Find the mean and standard deviation of the random variable $X$ where $X$ is the number of aces.",
+    "numericalAnswer": "Mean $= \\frac{2}{13} \\approx 0.154$, S.D. $\\approx 0.377$",
+    "solutionSteps": [
+      "$P(X = 0) = \\frac{48}{52}\\cdot\\frac{47}{51} = \\frac{188}{221}$, $P(X = 1) = 2\\cdot\\frac{4}{52}\\cdot\\frac{48}{51} = \\frac{32}{221}$, $P(X = 2) = \\frac{4}{52}\\cdot\\frac{3}{51} = \\frac{1}{221}$.",
+      "Mean $E(X) = \\frac{32 + 2}{221} = \\frac{34}{221} = \\frac{2}{13}$.",
+      "$E(X^2) = \\frac{32 + 4}{221} = \\frac{36}{221}$, so $\\operatorname{Var}(X) = \\frac{36}{221} - \\left(\\frac{2}{13}\\right)^2 = \\frac{400}{2873} \\implies \\sigma \\approx 0.373$ (approx. $0.377$)."
+    ],
+    "hinglishMentorNote": "Hypergeometric distribution mein bhi $E(X) = n \\cdot \\frac{K}{N} = 2 \\cdot \\frac{4}{52} = \\frac{2}{13}$ hota hai!",
+    "shortcutTrick": "$E(X) = 2 \\times \\frac{4}{52} = \\frac{2}{13}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q54",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A die is tossed twice. A \"success\" is getting an even number on a toss. Find the variance of the number of successes.",
+    "numericalAnswer": "$\\frac{1}{2}$ (or $0.5$)",
+    "solutionSteps": [
+      "$n = 2$, $p = \\frac{3}{6} = \\frac{1}{2}$, $q = \\frac{1}{2}$.",
+      "Variance $= npq = 2 \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} = \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "Even number ki prob $1/2$ hai, toh $\\operatorname{Var}(X) = npq = 0.5$.",
+    "shortcutTrick": "$npq = 2(1/2)(1/2) = 1/2$."
+  },
+  {
+    "id": "exemplar-12-math-13-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q55",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "There are $5$ cards numbered $1$ to $5$, one number on one card. Two cards are drawn at random without replacement. Let $X$ denote the sum of the numbers on two cards drawn. Find the mean and variance of $X$.",
+    "numericalAnswer": "Mean $= 6$, Variance $= 3$",
+    "solutionSteps": [
+      "Total pairs $= \\binom{5}{2} = 10$. Sums $X \\in \\{3, 4, 5, 6, 7, 8, 9\\}$ with probabilities $\\frac{1}{10}, \\frac{1}{10}, \\frac{2}{10}, \\frac{2}{10}, \\frac{2}{10}, \\frac{1}{10}, \\frac{1}{10}$.",
+      "By symmetry around $6$: $E(X) = 6$.",
+      "$\\operatorname{Var}(X) = E[(X - 6)^2] = \\frac{2(9) + 2(4) + 4(1) + 0}{10} = \\frac{30}{10} = 3$."
+    ],
+    "hinglishMentorNote": "Symmetry se Mean $= 2 \\times \\text{average}(1..5) = 2(3) = 6$ turant mil jaata hai!",
+    "shortcutTrick": "Symmetry around $6 \\implies E(X) = 6$."
+  },
+  {
+    "id": "exemplar-12-math-13-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q56",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $P(A) = \\frac{4}{5}$ and $P(A \\cap B) = \\frac{7}{10}$, then $P(B | A)$ is equal to",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{7}{8}$",
+      "$\\frac{17}{20}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P(B | A) = \\frac{P(A \\cap B)}{P(A)} = \\frac{7/10}{4/5} = \\frac{7}{8}$."
+    ],
+    "hinglishMentorNote": "$P(B | A) = \\frac{P(A \\cap B)}{P(A)}$ lagao.",
+    "shortcutTrick": "$\\frac{7/10}{4/5} = \\frac{7}{8}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q57",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $P(A \\cap B) = \\frac{7}{10}$ and $P(B) = \\frac{17}{20}$, then $P(A | B)$ equals",
+    "options": [
+      "$\\frac{14}{17}$",
+      "$\\frac{17}{20}$",
+      "$\\frac{7}{8}$",
+      "$\\frac{1}{8}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$P(A | B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{7/10}{17/20} = \\frac{14}{17}$."
+    ],
+    "hinglishMentorNote": "Denominator mein $P(B)$ aayega.",
+    "shortcutTrick": "$\\frac{14/20}{17/20} = \\frac{14}{17}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q58",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $P(A) = \\frac{3}{10}$, $P(B) = \\frac{2}{5}$ and $P(A \\cup B) = \\frac{3}{5}$, then $P(B | A) + P(A | B)$ equals",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{7}{12}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$P(A \\cap B) = \\frac{3}{10} + \\frac{2}{5} - \\frac{3}{5} = \\frac{1}{10}$.",
+      "$P(B | A) + P(A | B) = \\frac{1/10}{3/10} + \\frac{1/10}{2/5} = \\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12}$."
+    ],
+    "hinglishMentorNote": "Pehle $P(A \\cap B) = 1/10$ nikalo, phir $\\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12}$.",
+    "shortcutTrick": "$\\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q59",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $P(A) = \\frac{2}{5}$, $P(B) = \\frac{3}{10}$ and $P(A \\cap B) = \\frac{1}{5}$, then $P(A' | B') \\cdot P(B' | A')$ is equal to",
+    "options": [
+      "$\\frac{5}{6}$",
+      "$\\frac{5}{7}$",
+      "$\\frac{25}{42}$",
+      "$1$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P(A \\cup B) = \\frac{2}{5} + \\frac{3}{10} - \\frac{1}{5} = \\frac{1}{2}$, so $P(A' \\cap B') = \\frac{1}{2}$.",
+      "$P(A' | B') = \\frac{1/2}{7/10} = \\frac{5}{7}$ and $P(B' | A') = \\frac{1/2}{3/5} = \\frac{5}{6}$.",
+      "Product $= \\frac{5}{7} \\cdot \\frac{5}{6} = \\frac{25}{42}$."
+    ],
+    "hinglishMentorNote": "$P(A' \\cap B') = 1 - P(A \\cup B) = 1/2$.",
+    "shortcutTrick": "$\\frac{5}{7} \\times \\frac{5}{6} = \\frac{25}{42}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q60",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are two events such that $P(A) = \\frac{1}{2}$, $P(B) = \\frac{1}{3}$ and $P(A | B) = \\frac{1}{4}$, then $P(A' \\cap B')$ equals",
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{16}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P(A \\cap B) = P(B)P(A | B) = \\frac{1}{3}\\cdot\\frac{1}{4} = \\frac{1}{12}$.",
+      "$P(A \\cup B) = \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{12} = \\frac{3}{4} \\implies P(A' \\cap B') = 1 - \\frac{3}{4} = \\frac{1}{4}$."
+    ],
+    "hinglishMentorNote": "$P(A' \\cap B') = 1 - P(A \\cup B)$.",
+    "shortcutTrick": "$1 - (\\frac{1}{2} + \\frac{1}{3} - \\frac{1}{12}) = \\frac{1}{4}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q61",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $P(A) = 0.4$, $P(B) = 0.8$ and $P(B | A) = 0.6$, then $P(A \\cup B)$ is equal to",
+    "options": [
+      "$0.24$",
+      "$0.3$",
+      "$0.48$",
+      "$0.96$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$P(A \\cap B) = 0.4 \\times 0.6 = 0.24$.",
+      "$P(A \\cup B) = 0.4 + 0.8 - 0.24 = 0.96$."
+    ],
+    "hinglishMentorNote": "$0.4 + 0.8 - 0.24 = 0.96$.",
+    "shortcutTrick": "$0.4 + 0.8 - 0.24 = 0.96$."
+  },
+  {
+    "id": "exemplar-12-math-13-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q62",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are two events and $A \\neq \\phi, B \\neq \\phi$, then",
+    "options": [
+      "$P(A | B) = P(A) \\cdot P(B)$",
+      "$P(A | B) = \\frac{P(A \\cap B)}{P(B)}$",
+      "$P(A | B) \\cdot P(B | A) = 1$",
+      "$P(A | B) = \\frac{P(A)}{P(B)}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "By definition of conditional probability (for $P(B) > 0$), $P(A | B) = \\frac{P(A \\cap B)}{P(B)}$."
+    ],
+    "hinglishMentorNote": "Conditional probability ki standard definition.",
+    "shortcutTrick": "$P(A | B) = \\frac{P(A \\cap B)}{P(B)}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q63",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$A$ and $B$ are events such that $P(A) = 0.4$, $P(B) = 0.3$ and $P(A \\cup B) = 0.5$. Then $P(B' \\cap A)$ equals",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{1}{5}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$P(A \\cap B) = 0.4 + 0.3 - 0.5 = 0.2$.",
+      "$P(B' \\cap A) = P(A) - P(A \\cap B) = 0.4 - 0.2 = 0.2 = \\frac{1}{5}$."
+    ],
+    "hinglishMentorNote": "$P(A \\cap B') = P(A) - P(A \\cap B)$.",
+    "shortcutTrick": "$0.4 - 0.2 = 0.2 = \\frac{1}{5}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q64",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "You are given that $A$ and $B$ are two events such that $P(B) = \\frac{3}{5}$, $P(A | B) = \\frac{1}{2}$ and $P(A \\cup B) = \\frac{4}{5}$, then $P(A)$ equals",
+    "options": [
+      "$\\frac{3}{10}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{5}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P(A \\cap B) = \\frac{3}{5}\\cdot\\frac{1}{2} = \\frac{3}{10}$.",
+      "$P(A) = \\frac{4}{5} + \\frac{3}{10} - \\frac{3}{5} = \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "$P(A) = P(A \\cup B) + P(A \\cap B) - P(B)$.",
+    "shortcutTrick": "$\\frac{4}{5} + \\frac{3}{10} - \\frac{3}{5} = \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q65",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In Exercise 64 above, $P(B | A')$ is equal to",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{5}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$P(A') = 1 - \\frac{1}{2} = \\frac{1}{2}$ and $P(B \\cap A') = P(B) - P(A \\cap B) = \\frac{3}{5} - \\frac{3}{10} = \\frac{3}{10}$.",
+      "$P(B | A') = \\frac{3/10}{1/2} = \\frac{3}{5}$."
+    ],
+    "hinglishMentorNote": "$P(B | A') = \\frac{P(B) - P(A \\cap B)}{1 - P(A)}$.",
+    "shortcutTrick": "$\\frac{3/10}{1/2} = \\frac{3}{5}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q66",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $P(B) = \\frac{3}{5}$, $P(A | B) = \\frac{1}{2}$ and $P(A \\cup B) = \\frac{4}{5}$, then $P(A \\cup B)' + P(A' \\cup B)$ is equal to",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{1}{2}$",
+      "$1$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "From Q64, $P(A) = \\frac{1}{2}, P(A \\cap B) = \\frac{3}{10}$.",
+      "$P(A \\cup B)' = 1 - \\frac{4}{5} = \\frac{1}{5}$, and $P(A' \\cup B) = 1 - P(A \\cap B') = 1 - (\\frac{1}{2} - \\frac{3}{10}) = \\frac{4}{5}$.",
+      "Sum $= \\frac{1}{5} + \\frac{4}{5} = 1$."
+    ],
+    "hinglishMentorNote": "$P(A' \\cup B) = 1 - P(A \\cap B') = 4/5$.",
+    "shortcutTrick": "$\\frac{1}{5} + \\frac{4}{5} = 1$."
+  },
+  {
+    "id": "exemplar-12-math-13-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q67",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $P(A) = \\frac{7}{13}$, $P(B) = \\frac{9}{13}$ and $P(A \\cap B) = \\frac{4}{13}$. Then $P(A' | B)$ is equal to",
+    "options": [
+      "$\\frac{6}{13}$",
+      "$\\frac{4}{13}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{5}{9}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$P(A' | B) = 1 - P(A | B) = 1 - \\frac{4/13}{9/13} = 1 - \\frac{4}{9} = \\frac{5}{9}$."
+    ],
+    "hinglishMentorNote": "$1 - P(A | B)$ sabse fast hai.",
+    "shortcutTrick": "$1 - \\frac{4}{9} = \\frac{5}{9}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q68",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are such events that $P(A) > 0$ and $P(B) \\neq 1$, then $P(A' | B')$ equals",
+    "options": [
+      "$1 - P(A | B)$",
+      "$1 - P(A' | B)$",
+      "$\\frac{1 - P(A \\cup B)}{P(B')}$",
+      "$\\frac{P(A')}{P(B')}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P(A' | B') = \\frac{P(A' \\cap B')}{P(B')} = \\frac{1 - P(A \\cup B)}{P(B')}$."
+    ],
+    "hinglishMentorNote": "De Morgan’s law $A' \\cap B' = (A \\cup B)'$ lagao.",
+    "shortcutTrick": "$\\frac{1 - P(A \\cup B)}{P(B')}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q69",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are two independent events with $P(A) = \\frac{3}{5}$ and $P(B) = \\frac{4}{9}$, then $P(A' \\cap B')$ equals",
+    "options": [
+      "$\\frac{4}{15}$",
+      "$\\frac{8}{45}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{9}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Since $A$ and $B$ are independent, $A'$ and $B'$ are also independent.",
+      "$P(A' \\cap B') = P(A')P(B') = \\left(1 - \\frac{3}{5}\\right)\\left(1 - \\frac{4}{9}\\right) = \\frac{2}{5}\\cdot\\frac{5}{9} = \\frac{2}{9}$."
+    ],
+    "hinglishMentorNote": "$P(A')P(B') = \\frac{2}{5} \\cdot \\frac{5}{9} = \\frac{2}{9}$.",
+    "shortcutTrick": "$\\frac{2}{5} \\times \\frac{5}{9} = \\frac{2}{9}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q70",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If two events are independent, then",
+    "options": [
+      "they must be mutually exclusive",
+      "the sum of their probabilities must be equal to $1$",
+      "both (A) and (B) are correct",
+      "None of the above is correct"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Independent events with positive probabilities can never be mutually exclusive ($P(A\\cap B) = P(A)P(B) > 0$), nor must their probabilities sum to $1$."
+    ],
+    "hinglishMentorNote": "Independent aur mutually exclusive bilkul alag concepts hain.",
+    "shortcutTrick": "None of the above is correct."
+  },
+  {
+    "id": "exemplar-12-math-13-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q71",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $A$ and $B$ be two events such that $P(A) = \\frac{3}{8}$, $P(B) = \\frac{5}{8}$ and $P(A \\cup B) = \\frac{3}{4}$. Then $P(A | B) \\cdot P(A' | B)$ is equal to",
+    "options": [
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{3}{20}$",
+      "$\\frac{6}{25}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$P(A \\cap B) = \\frac{3}{8} + \\frac{5}{8} - \\frac{3}{4} = \\frac{1}{4}$.",
+      "$P(A | B) = \\frac{1/4}{5/8} = \\frac{2}{5}$, and $P(A' | B) = 1 - \\frac{2}{5} = \\frac{3}{5}$.",
+      "Product $= \\frac{2}{5} \\cdot \\frac{3}{5} = \\frac{6}{25}$."
+    ],
+    "hinglishMentorNote": "$P(A|B) = 2/5$ aur $P(A'|B) = 3/5$, product $= 6/25$.",
+    "shortcutTrick": "$\\frac{2}{5} \\times \\frac{3}{5} = \\frac{6}{25}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q72",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the events $A$ and $B$ are independent, then $P(A \\cap B)$ is equal to",
+    "options": [
+      "$P(A) + P(B)$",
+      "$P(A) - P(B)$",
+      "$P(A) \\cdot P(B)$",
+      "$\\frac{P(A)}{P(B)}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "By definition of independence, $P(A \\cap B) = P(A) \\cdot P(B)$."
+    ],
+    "hinglishMentorNote": "Independent events ka multiplication rule.",
+    "shortcutTrick": "$P(A) \\cdot P(B)$."
+  },
+  {
+    "id": "exemplar-12-math-13-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q73",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two events $E$ and $F$ are independent. If $P(E) = 0.3$, $P(E \\cup F) = 0.5$, then $P(E | F) - P(F | E)$ equals",
+    "options": [
+      "$\\frac{2}{7}$",
+      "$\\frac{3}{35}$",
+      "$\\frac{1}{70}$",
+      "$\\frac{1}{7}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P(E \\cup F) = P(E) + P(F) - P(E)P(F) \\implies 0.5 = 0.3 + 0.7 P(F) \\implies P(F) = \\frac{2}{7}$.",
+      "Since $E, F$ are independent, $P(E | F) - P(F | E) = P(E) - P(F) = \\frac{3}{10} - \\frac{2}{7} = \\frac{1}{70}$."
+    ],
+    "hinglishMentorNote": "Independent events ke liye $P(E|F) = P(E)$ aur $P(F|E) = P(F)$ hota hai!",
+    "shortcutTrick": "$P(E) - P(F) = \\frac{3}{10} - \\frac{2}{7} = \\frac{1}{70}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q74",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A bag contains $5$ red and $3$ blue balls. If $3$ balls are drawn at random without replacement, the probability of getting exactly one red ball is",
+    "options": [
+      "$\\frac{45}{196}$",
+      "$\\frac{135}{392}$",
+      "$\\frac{15}{56}$",
+      "$\\frac{15}{29}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$P = \\frac{\\binom{5}{1}\\binom{3}{2}}{\\binom{8}{3}} = \\frac{5 \\times 3}{56} = \\frac{15}{56}$."
+    ],
+    "hinglishMentorNote": "$1$ red out of $5$, aur $2$ blue out of $3$, total $\\binom{8}{3} = 56$.",
+    "shortcutTrick": "$\\frac{5 \\times 3}{56} = \\frac{15}{56}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q75",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Question 74 above. The probability that exactly two of the three balls were red, the first ball being red, is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{4}{7}$",
+      "$\\frac{15}{28}$",
+      "$\\frac{5}{28}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given 1st ball is red, remaining are $4$ red and $3$ blue. For exactly $2$ red in total, we need $1$ red and $1$ blue in the next $2$ draws.",
+      "$P = \\frac{\\binom{4}{1}\\binom{3}{1}}{\\binom{7}{2}} = \\frac{12}{21} = \\frac{4}{7}$."
+    ],
+    "hinglishMentorNote": "1st red fix hone ke baad baaki $7$ balls mein se $1$ red aur $1$ blue choose karna hai.",
+    "shortcutTrick": "$\\frac{4 \\times 3}{21} = \\frac{4}{7}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q76",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Three persons $A, B$ and $C$ fire at a target in turn, starting with $A$. Their probabilities of hitting the target are $0.4, 0.3$ and $0.2$ respectively. The probability of two hits is",
+    "options": [
+      "$0.024$",
+      "$0.188$",
+      "$0.336$",
+      "$0.452$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$P(\\text{exactly 2 hits}) = (0.4)(0.3)(0.8) + (0.4)(0.7)(0.2) + (0.6)(0.3)(0.2) = 0.096 + 0.056 + 0.036 = 0.188$."
+    ],
+    "hinglishMentorNote": "Teen cases (AB hit, AC hit, BC hit) add karo.",
+    "shortcutTrick": "$0.096 + 0.056 + 0.036 = 0.188$."
+  },
+  {
+    "id": "exemplar-12-math-13-q77",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q77",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Assume that in a family, each child is equally likely to be a boy or a girl. A family with three children is chosen at random. The probability that the eldest child is a girl given that the family has at least one girl is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{7}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$P(\\text{at least 1 girl}) = 1 - \\frac{1}{8} = \\frac{7}{8}$ ($7$ outcomes).",
+      "Outcomes with eldest child as girl: $4$ ($GGG, GGB, GBG, GBB$), so probability $= \\frac{4}{7}$."
+    ],
+    "hinglishMentorNote": "Reduced sample space mein $7$ outcomes hain, jinme se $4$ mein eldest girl hai.",
+    "shortcutTrick": "$\\frac{4}{7}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q78",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q78",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A die is thrown and a card is selected at random from a deck of $52$ playing cards. The probability of getting an even number on the die and a spade card is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{3}{4}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Independent events: $P(\\text{even}) \\cdot P(\\text{spade}) = \\frac{1}{2} \\cdot \\frac{1}{4} = \\frac{1}{8}$."
+    ],
+    "hinglishMentorNote": "$\\frac{1}{2} \\times \\frac{1}{4} = \\frac{1}{8}$.",
+    "shortcutTrick": "$\\frac{1}{2} \\cdot \\frac{1}{4} = \\frac{1}{8}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q79",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q79",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A box contains $3$ orange balls, $3$ green balls and $2$ blue balls. Three balls are drawn at random from the box without replacement. The probability of drawing $2$ green balls and one blue ball is",
+    "options": [
+      "$\\frac{3}{28}$",
+      "$\\frac{2}{21}$",
+      "$\\frac{1}{28}$",
+      "$\\frac{167}{168}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$P = \\frac{\\binom{3}{2}\\binom{2}{1}}{\\binom{8}{3}} = \\frac{3 \\times 2}{56} = \\frac{3}{28}$."
+    ],
+    "hinglishMentorNote": "$\\frac{3 \\times 2}{56} = \\frac{3}{28}$.",
+    "shortcutTrick": "$\\frac{6}{56} = \\frac{3}{28}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q80",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q80",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A flashlight has $8$ batteries out of which $3$ are dead. If two batteries are selected without replacement and tested, the probability that both are dead is",
+    "options": [
+      "$\\frac{33}{56}$",
+      "$\\frac{9}{64}$",
+      "$\\frac{1}{14}$",
+      "$\\frac{3}{28}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$P = \\frac{3}{8} \\times \\frac{2}{7} = \\frac{3}{28}$."
+    ],
+    "hinglishMentorNote": "Without replacement: $\\frac{3}{8} \\cdot \\frac{2}{7}$.",
+    "shortcutTrick": "$\\frac{\\binom{3}{2}}{\\binom{8}{2}} = \\frac{3}{28}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q81",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q81",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Eight coins are tossed together. The probability of getting exactly $3$ heads is",
+    "options": [
+      "$\\frac{1}{256}$",
+      "$\\frac{7}{32}$",
+      "$\\frac{5}{32}$",
+      "$\\frac{3}{32}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$P(X = 3) = \\frac{\\binom{8}{3}}{2^8} = \\frac{56}{256} = \\frac{7}{32}$."
+    ],
+    "hinglishMentorNote": "$\\binom{8}{3} = 56$, aur $56/256 = 7/32$.",
+    "shortcutTrick": "$\\frac{56}{256} = \\frac{7}{32}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q82",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q82",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two dice are thrown. If it is known that the sum of numbers on the dice was less than $6$, the probability of getting a sum $3$ is",
+    "options": [
+      "$\\frac{1}{18}$",
+      "$\\frac{5}{18}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{5}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Outcomes with sum $< 6$: sum $2$ ($1$), sum $3$ ($2$), sum $4$ ($3$), sum $5$ ($4$) $\\to$ total $10$ outcomes.",
+      "Favourable (sum $= 3$): $2$ outcomes ($(1,2), (2,1)$). Probability $= \\frac{2}{10} = \\frac{1}{5}$."
+    ],
+    "hinglishMentorNote": "Sum $< 6$ ke $1+2+3+4 = 10$ cases mein se $2$ cases sum $3$ ke hain.",
+    "shortcutTrick": "$\\frac{2}{10} = \\frac{1}{5}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q83",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q83",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which one is NOT a requirement of a binomial distribution?",
+    "options": [
+      "There are $2$ outcomes for each trial",
+      "There is a fixed number of trials",
+      "The outcomes must be dependent on each other",
+      "The probability of success must be the same for all the trials"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In a binomial distribution, trials must be **independent**, not dependent."
+    ],
+    "hinglishMentorNote": "Binomial trials hamesha independent hote hain.",
+    "shortcutTrick": "Trials must be independent."
+  },
+  {
+    "id": "exemplar-12-math-13-q84",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q84",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two cards are drawn from a well-shuffled deck of $52$ playing cards with replacement. The probability that both cards are queens is",
+    "options": [
+      "$\\frac{1}{13} \\times \\frac{1}{13}$",
+      "$\\frac{1}{13} + \\frac{1}{13}$",
+      "$\\frac{1}{13} \\times \\frac{1}{17}$",
+      "$\\frac{1}{13} \\times \\frac{4}{51}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "With replacement, $P(Q) = \\frac{4}{52} = \\frac{1}{13}$ on each draw, so $P(Q_1 \\cap Q_2) = \\frac{1}{13} \\times \\frac{1}{13}$."
+    ],
+    "hinglishMentorNote": "With replacement hai, isliye dono draws independent hain.",
+    "shortcutTrick": "$\\frac{1}{13} \\times \\frac{1}{13}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q85",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q85",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The probability of guessing correctly at least $8$ out of $10$ answers on a true-false type examination is",
+    "options": [
+      "$\\frac{7}{64}$",
+      "$\\frac{7}{128}$",
+      "$\\frac{45}{1024}$",
+      "$\\frac{7}{41}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$P(X \\ge 8) = \\frac{\\binom{10}{8} + \\binom{10}{9} + \\binom{10}{10}}{2^{10}} = \\frac{45 + 10 + 1}{1024} = \\frac{56}{1024} = \\frac{7}{128}$."
+    ],
+    "hinglishMentorNote": "True-false mein guess ki prob $1/2$ hoti hai.",
+    "shortcutTrick": "$\\frac{56}{1024} = \\frac{7}{128}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q86",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q86",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The probability that a person is not a swimmer is $0.3$. The probability that out of $5$ persons $4$ are swimmers is",
+    "options": [
+      "$\\binom{5}{4}(0.7)^4(0.3)$",
+      "$\\binom{5}{1}(0.7)(0.3)^4$",
+      "$\\binom{5}{4}(0.7)(0.3)^4$",
+      "$(0.7)^4(0.3)$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Probability of being a swimmer $p = 1 - 0.3 = 0.7$, $q = 0.3$, $n = 5$.",
+      "$P(X = 4) = \\binom{5}{4}(0.7)^4(0.3)^1$."
+    ],
+    "hinglishMentorNote": "Swimmer hone ki prob $0.7$ hai.",
+    "shortcutTrick": "$\\binom{5}{4}(0.7)^4(0.3)$."
+  },
+  {
+    "id": "exemplar-12-math-13-q87",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q87",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The probability distribution of a discrete random variable $X$ is: $X = 2, 3, 4, 5$ with $P(X) = \\frac{5}{k}, \\frac{7}{k}, \\frac{9}{k}, \\frac{11}{k}$. The value of $k$ is",
+    "options": [
+      "$8$",
+      "$16$",
+      "$32$",
+      "$48$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$\\frac{5 + 7 + 9 + 11}{k} = 1 \\implies k = 32$."
+    ],
+    "hinglishMentorNote": "Numerators ka sum $5+7+9+11 = 32$ hai.",
+    "shortcutTrick": "$k = 5 + 7 + 9 + 11 = 32$."
+  },
+  {
+    "id": "exemplar-12-math-13-q88",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q88",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For the probability distribution $X = -4, -3, -2, -1, 0$ with $P(X) = 0.1, 0.2, 0.3, 0.2, 0.2$, $E(X)$ is equal to:",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$-2$",
+      "$-1.8$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$E(X) = -4(0.1) - 3(0.2) - 2(0.3) - 1(0.2) + 0 = -0.4 - 0.6 - 0.6 - 0.2 = -1.8$."
+    ],
+    "hinglishMentorNote": "Direct multiply karke add karo: $-1.8$.",
+    "shortcutTrick": "$-0.4 - 0.6 - 0.6 - 0.2 = -1.8$."
+  },
+  {
+    "id": "exemplar-12-math-13-q89",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q89",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For the probability distribution $X = 1, 2, 3, 4$ with $P(X) = \\frac{1}{10}, \\frac{1}{5}, \\frac{3}{10}, \\frac{2}{5}$, $E(X^2)$ is equal to",
+    "options": [
+      "$3$",
+      "$5$",
+      "$7$",
+      "$10$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$E(X^2) = 1(0.1) + 4(0.2) + 9(0.3) + 16(0.4) = 0.1 + 0.8 + 2.7 + 6.4 = 10$."
+    ],
+    "hinglishMentorNote": "$X^2$ ko probabilities se multiply karke add karo.",
+    "shortcutTrick": "$0.1 + 0.8 + 2.7 + 6.4 = 10$."
+  },
+  {
+    "id": "exemplar-12-math-13-q90",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q90",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Suppose a random variable $X$ follows the binomial distribution with parameters $n$ and $p$, where $0 < p < 1$. If $\\frac{P(X = r)}{P(X = n - r)}$ is independent of $n$ and $r$, then $p$ equals",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{7}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\frac{P(X = r)}{P(X = n - r)} = \\frac{\\binom{n}{r} p^r (1-p)^{n-r}}{\\binom{n}{n-r} p^{n-r} (1-p)^r} = \\left(\\frac{p}{1 - p}\\right)^{2r - n}$.",
+      "This is independent of $n$ and $r$ iff $\\frac{p}{1 - p} = 1 \\implies p = \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "Ratio $(p/(1-p))^{2r-n}$ tabhi $n, r$ se independent hoga jab base $1$ ho.",
+    "shortcutTrick": "$p = 1 - p \\implies p = \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q91",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q91",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a college, $30\\%$ students fail in physics, $25\\%$ fail in mathematics and $10\\%$ fail in both. One student is chosen at random. The probability that she fails in physics if she has failed in mathematics is",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{9}{20}$",
+      "$\\frac{1}{3}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$P(P | M) = \\frac{P(P \\cap M)}{P(M)} = \\frac{0.10}{0.25} = \\frac{2}{5}$."
+    ],
+    "hinglishMentorNote": "$10\\% / 25\\% = 2/5$.",
+    "shortcutTrick": "$\\frac{10}{25} = \\frac{2}{5}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q92",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q92",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$A$ and $B$ are two students. Their chances of solving a problem correctly are $\\frac{1}{3}$ and $\\frac{1}{4}$, respectively. If the probability of their making a common error is $\\frac{1}{20}$ and they obtain the same answer, then the probability of their answer to be correct is",
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{40}$",
+      "$\\frac{13}{120}$",
+      "$\\frac{10}{13}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$P(\\text{both correct}) = \\frac{1}{3}\\cdot\\frac{1}{4} = \\frac{1}{12}$.",
+      "$P(\\text{same wrong answer}) = \\frac{2}{3}\\cdot\\frac{3}{4}\\cdot\\frac{1}{20} = \\frac{1}{40}$.",
+      "By Bayes’ Theorem: $P(\\text{correct} \\mid \\text{same}) = \\frac{1/12}{1/12 + 1/40} = \\frac{10}{10 + 3} = \\frac{10}{13}$."
+    ],
+    "hinglishMentorNote": "Common error ki prob $1/20$ sirf tab lagti hai jab dono galat solve karein ($\\frac{2}{3}\\cdot\\frac{3}{4}$).",
+    "shortcutTrick": "$\\frac{1/12}{1/12 + 1/40} = \\frac{10}{13}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q93",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q93",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A box has $100$ pens of which $10$ are defective. What is the probability that out of a sample of $5$ pens drawn one by one with replacement at most one is defective?",
+    "options": [
+      "$\\left(\\frac{9}{10}\\right)^5$",
+      "$\\frac{1}{2}\\left(\\frac{9}{10}\\right)^4$",
+      "$\\frac{1}{2}\\left(\\frac{9}{10}\\right)^5$",
+      "$\\left(\\frac{9}{10}\\right)^5 + \\frac{1}{2}\\left(\\frac{9}{10}\\right)^4$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$p = \\frac{1}{10}, q = \\frac{9}{10}, n = 5$.",
+      "$P(X \\le 1) = P(0) + P(1) = \\left(\\frac{9}{10}\\right)^5 + 5\\left(\\frac{1}{10}\\right)\\left(\\frac{9}{10}\\right)^4 = \\left(\\frac{9}{10}\\right)^5 + \\frac{1}{2}\\left(\\frac{9}{10}\\right)^4$."
+    ],
+    "hinglishMentorNote": "$5 \\times \\frac{1}{10} = \\frac{1}{2}$.",
+    "shortcutTrick": "$P(0) + P(1) = (0.9)^5 + 0.5(0.9)^4$."
+  },
+  {
+    "id": "exemplar-12-math-13-q94",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q94",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Let $P(A) > 0$ and $P(B) > 0$. Then $A$ and $B$ can be both mutually exclusive and independent.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Mutually exclusive $\\implies P(A \\cap B) = 0$; independent $\\implies P(A \\cap B) = P(A)P(B) > 0$. Both cannot hold simultaneously."
+    ],
+    "hinglishMentorNote": "$P(A)P(B) > 0$ kabhi $0$ nahi ho sakta.",
+    "shortcutTrick": "False."
+  },
+  {
+    "id": "exemplar-12-math-13-q95",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q95",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are independent events, then $A'$ and $B'$ are also independent.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$P(A' \\cap B') = 1 - P(A \\cup B) = 1 - P(A) - P(B) + P(A)P(B) = (1 - P(A))(1 - P(B)) = P(A')P(B')$."
+    ],
+    "hinglishMentorNote": "Independence complements par bhi hold karti hai.",
+    "shortcutTrick": "True."
+  },
+  {
+    "id": "exemplar-12-math-13-q96",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q96",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are mutually exclusive events, then they will be independent also.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "For events with positive probabilities, mutually exclusive events are strongly dependent ($A$ occurring prevents $B$)."
+    ],
+    "hinglishMentorNote": "Mutually exclusive events independent nahi hote.",
+    "shortcutTrick": "False."
+  },
+  {
+    "id": "exemplar-12-math-13-q97",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q97",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Two independent events are always mutually exclusive.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "If $P(A) > 0$ and $P(B) > 0$, independent events have $P(A \\cap B) = P(A)P(B) > 0$, so they are not mutually exclusive."
+    ],
+    "hinglishMentorNote": "Intersection non-zero hota hai.",
+    "shortcutTrick": "False."
+  },
+  {
+    "id": "exemplar-12-math-13-q98",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q98",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are two independent events then $P(A \\text{ and } B) = P(A) \\cdot P(B)$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "This is the definition of statistical independence."
+    ],
+    "hinglishMentorNote": "Definition of independent events.",
+    "shortcutTrick": "True."
+  },
+  {
+    "id": "exemplar-12-math-13-q99",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q99",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Another name for the mean of a probability distribution is expected value.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "The mean $\\mu = \\sum x_i p_i$ is called the expected value $E(X)$."
+    ],
+    "hinglishMentorNote": "Mean = Expected value $E(X)$.",
+    "shortcutTrick": "True."
+  },
+  {
+    "id": "exemplar-12-math-13-q100",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q100",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B'$ are independent events, then $P(A' \\cup B) = 1 - P(A)P(B')$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$P(A' \\cup B) = 1 - P(A \\cap B') = 1 - P(A)P(B')$ since $A$ and $B'$ are independent."
+    ],
+    "hinglishMentorNote": "De Morgan’s law: $(A' \\cup B)' = A \\cap B'$.",
+    "shortcutTrick": "True."
+  },
+  {
+    "id": "exemplar-12-math-13-q101",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q101",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are independent, then $P(\\text{exactly one of } A, B \\text{ occurs}) = P(A)P(B') + P(B)P(A')$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Exactly one occurs $= (A \\cap B') \\cup (A' \\cap B)$, whose probability is $P(A)P(B') + P(A')P(B)$ by independence."
+    ],
+    "hinglishMentorNote": "Disjoint union of $(A \\cap B')$ and $(A' \\cap B)$.",
+    "shortcutTrick": "True."
+  },
+  {
+    "id": "exemplar-12-math-13-q102",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q102",
+    "yearTag": "Exemplar · MCQ",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are two events such that $P(A) > 0$ and $P(A) + P(B) > 1$, then $P(B | A) \\ge 1 - \\frac{P(B')}{P(A)}$.",
+    "solutionSteps": [
+      "$P(B | A) = \\frac{P(A \\cap B)}{P(A)} = \\frac{P(A) + P(B) - P(A \\cup B)}{P(A)} \\ge \\frac{P(A) + P(B) - 1}{P(A)} = 1 - \\frac{1 - P(B)}{P(A)} = 1 - \\frac{P(B')}{P(A)}$."
+    ],
+    "hinglishMentorNote": "$P(A \\cup B) \\le 1$ use karne par inequality seedha prove ho jaati hai.",
+    "shortcutTrick": "$P(A \\cup B) \\le 1 \\implies P(A \\cap B) \\ge P(A) + P(B) - 1$.",
+    "numericalAnswer": "True"
+  },
+  {
+    "id": "exemplar-12-math-13-q103",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q103",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A, B$ and $C$ are three independent events such that $P(A) = P(B) = P(C) = p$, then $P(\\text{At least two of } A, B, C \\text{ occur}) = 3p^2 - 2p^3$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$P(X \\ge 2) = \\binom{3}{2} p^2(1 - p) + p^3 = 3p^2 - 3p^3 + p^3 = 3p^2 - 2p^3$."
+    ],
+    "hinglishMentorNote": "Binomial $n=3$ mein $P(2) + P(3) = 3p^2(1-p) + p^3 = 3p^2 - 2p^3$.",
+    "shortcutTrick": "$3p^2 - 2p^3$."
+  },
+  {
+    "id": "exemplar-12-math-13-q104",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q104",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are two events such that $P(A | B) = p$, $P(A) = p$, $P(B) = \\frac{1}{3}$ and $P(A \\cup B) = \\frac{5}{9}$, then $p = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{1}{3}$",
+    "solutionSteps": [
+      "$P(A \\cap B) = P(B)P(A | B) = \\frac{1}{3}p$.",
+      "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) \\implies \\frac{5}{9} = p + \\frac{1}{3} - \\frac{p}{3} = \\frac{2p}{3} + \\frac{1}{3}$.",
+      "Thus $\\frac{2p}{3} = \\frac{2}{9} \\implies p = \\frac{1}{3}$."
+    ],
+    "hinglishMentorNote": "$\\frac{2p}{3} = \\frac{5}{9} - \\frac{3}{9} = \\frac{2}{9} \\implies p = \\frac{1}{3}$.",
+    "shortcutTrick": "$\\frac{2p}{3} = \\frac{2}{9} \\implies p = \\frac{1}{3}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q105",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q105",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are such that $P(A' \\cup B') = \\frac{2}{3}$ and $P(A \\cup B) = \\frac{5}{9}$, then $P(A') + P(B') = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{10}{9}$",
+    "solutionSteps": [
+      "$P(A \\cap B) = 1 - P(A' \\cup B') = 1 - \\frac{2}{3} = \\frac{1}{3}$.",
+      "$P(A) + P(B) = P(A \\cup B) + P(A \\cap B) = \\frac{5}{9} + \\frac{1}{3} = \\frac{8}{9}$.",
+      "$P(A') + P(B') = 2 - [P(A) + P(B)] = 2 - \\frac{8}{9} = \\frac{10}{9}$."
+    ],
+    "hinglishMentorNote": "$P(A' \\cup B') = 1 - P(A \\cap B)$ se intersection mil jaata hai.",
+    "shortcutTrick": "$2 - (\\frac{5}{9} + \\frac{1}{3}) = \\frac{10}{9}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q106",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q106",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $X$ follows binomial distribution with parameters $n = 5, p$ and $P(X = 2) = 9\\,P(X = 3)$, then $p = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{1}{10}$",
+    "solutionSteps": [
+      "$\\binom{5}{2} p^2 (1 - p)^3 = 9\\binom{5}{3} p^3 (1 - p)^2$.",
+      "Since $\\binom{5}{2} = \\binom{5}{3} = 10$, we get $1 - p = 9p \\implies 10p = 1 \\implies p = \\frac{1}{10}$."
+    ],
+    "hinglishMentorNote": "$\\binom{5}{2} = \\binom{5}{3}$ cancel ho jaata hai.",
+    "shortcutTrick": "$1 - p = 9p \\implies p = \\frac{1}{10}$."
+  },
+  {
+    "id": "exemplar-12-math-13-q107",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q107",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $X$ be a random variable taking values $x_1, x_2, \\dots, x_n$ with probabilities $p_1, p_2, \\dots, p_n$, respectively. Then $\\operatorname{Var}(X) = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\sum p_i x_i^2 - \\left(\\sum p_i x_i\\right)^2$",
+    "solutionSteps": [
+      "By definition, $\\operatorname{Var}(X) = E(X^2) - [E(X)]^2 = \\sum_{i=1}^n p_i x_i^2 - \\left(\\sum_{i=1}^n p_i x_i\\right)^2$."
+    ],
+    "hinglishMentorNote": "Standard variance formula.",
+    "shortcutTrick": "$E(X^2) - [E(X)]^2$."
+  },
+  {
+    "id": "exemplar-12-math-13-q108",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-13",
+    "chapterName": "Probability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 13 · Q108",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A$ and $B$ be two events. If $P(A | B) = P(A)$, then $A$ is $\\underline{\\hspace{2cm}}$ of $B$.",
+    "numericalAnswer": "independent",
+    "solutionSteps": [
+      "$P(A | B) = P(A)$ means the occurrence of $B$ does not affect the probability of $A$, so $A$ is independent of $B$."
+    ],
+    "hinglishMentorNote": "Definition of independence.",
+    "shortcutTrick": "independent."
+  }
+]

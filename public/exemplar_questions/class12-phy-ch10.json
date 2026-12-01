@@ -1,0 +1,547 @@
+[
+  {
+    "id": "exemplar-12-phy-10-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Consider a light beam incident from air to a glass slab at Brewster’s angle as shown in Fig. 10.1. A polaroid is placed in the path of the emergent ray at point P and rotated about an axis passing through the centre and perpendicular to the plane of the polaroid.",
+    "options": [
+      "For a particular orientation there shall be darkness as observed through the polaoid.",
+      "The intensity of light as seen through the polaroid shall be independent of the rotation.",
+      "The intensity of light as seen through the Polaroid shall go through a minimum but not zero for two orientations of the polaroid.",
+      "The intensity of light as seen through the polaroid shall go through a minimum for four orientations of the polaroid."
+    ],
+    "solutionSteps": [
+      "When unpolarised light is incident from air onto a glass slab at Brewster's angle ($i_B$), the reflected ray is completely plane-polarised perpendicular to the plane of incidence, while the refracted ray inside the glass is partially polarised (it retains all of the parallel component and part of the perpendicular component).",
+      "At the bottom glass-air interface, the ray strikes at the angle of refraction $r$, which satisfies $\\\\tan r = \\\\frac{1}{n}$ (since $\\\\tan i_B = n$ and $i_B + r = 90^\\\\circ$), meaning it is also at Brewster's angle for internal reflection. Part of the perpendicular component is reflected again, so the emergent ray at point P remains partially polarised rather than completely plane-polarised.",
+      "When the polaroid at P is rotated through $360^\\\\circ$ about the ray axis, the transmitted intensity $I = I_{\\\\parallel}\\\\cos^2\\\\theta + I_{\\\\perp}\\\\sin^2\\\\theta$ drops to a minimum whenever the pass-axis aligns with the weaker perpendicular component ($\\\\theta = 90^\\\\circ$ and $270^\\\\circ$), giving two non-zero minima per full rotation (Option C)."
+    ],
+    "shortcutTrick": "Apply core Wave Optics conservation/kinematic relation directly for Q10.1.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch10/fig_10_1.webp",
+    "hasDiagram": true,
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-10-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Consider sunlight incident on a slit of width 104 A. The image seen through the slit shall P 63",
+    "options": [
+      "be a fine sharp slit white in colour at the center.",
+      "a bright slit white at the center diffusing to zero intensities at the edges.",
+      "a bright slit white at the center diffusing to regions of different colours.",
+      "only be a diffused slit white in colour."
+    ],
+    "solutionSteps": [
+      "The slit has width $a = 10^4\\\\text{ \\\\AA} = 10^{-6}\\\\text{ m}$, which is comparable to the wavelengths of visible sunlight ($\\\\lambda \\\\approx 4000\\\\text{ \\\\AA}$ to $7500\\\\text{ \\\\AA}$).",
+      "At the center of the viewing direction ($\\\\theta = 0$), wavelets from all points across the slit travel equal optical paths and have zero path difference for every wavelength in sunlight, so all colours interfere constructively to produce a bright white center.",
+      "For a narrow slit of width $10^4\\\\text{ \\\\AA}$, the central maximum is sharply peaked in intensity at $\\\\theta = 0$ and falls off rapidly away from the center, so the image seen through the slit appears as a fine sharp slit white in colour at the center (Option A)."
+    ],
+    "shortcutTrick": "Apply core Wave Optics conservation/kinematic relation directly for Q10.2.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-10-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Consider a ray of light incident from air onto a slab of glass (refractive index n) of width d, at an angle θ. The phase difference between the ray reflected by the top surface of the glass and the bottom surface is",
+    "options": [
+      "$\\frac{4\\pi d}{\\lambda}\\left(1 - \\frac{1}{n^2}\\sin^2\\theta\\right)^{1/2} + \\pi$",
+      "$\\frac{4\\pi d}{\\lambda}\\left(1 - \\frac{1}{n^2}\\sin^2\\theta\\right)^{1/2}$",
+      "$\\frac{4\\pi d}{\\lambda}\\left(1 - \\frac{1}{n^2}\\sin^2\\theta\\right)^{1/2} + \\frac{\\pi}{2}$",
+      "$\\frac{4\\pi d}{\\lambda}\\left(1 - \\frac{1}{n^2}\\sin^2\\theta\\right)^{1/2} + 2\\pi$"
+    ],
+    "solutionSteps": [
+      "When light is incident from air onto glass of refractive index $n$ at angle $\\\\theta$, Snell's law gives $\\\\sin\\\\theta = n\\\\sin r$, so $\\\\cos r = \\\\sqrt{1 - \\\\sin^2 r} = \\\\left(1 - \\\\frac{1}{n^2}\\\\sin^2\\\\theta\\\\right)^{1/2}$.",
+      "The ray reflected from the bottom surface traverses the slab thickness $d$ twice at angle $r$, giving a geometric path difference $\\\\Delta x = 2d\\\\cos r$ and a corresponding path phase difference $\\\\Delta\\\\phi_{\\\\text{path}} = \\\\frac{2\\\\pi}{\\\\lambda}(2d\\\\cos r) = \\\\frac{4\\\\pi d}{\\\\lambda}\\\\left(1 - \\\\frac{1}{n^2}\\\\sin^2\\\\theta\\\\right)^{1/2}$, where $\\\\lambda$ is the wavelength in the glass medium.",
+      "Reflection of the first ray at the top air-to-glass boundary (rarer to denser medium) introduces an additional phase shift of $\\\\pi$, whereas reflection at the bottom glass-to-air boundary (denser to rarer medium) introduces zero phase shift.",
+      "Adding the path phase difference and the boundary reflection phase shift gives the total phase difference $\\\\Delta\\\\phi = \\\\frac{4\\\\pi d}{\\\\lambda}\\\\left(1 - \\\\frac{1}{n^2}\\\\sin^2\\\\theta\\\\right)^{1/2} + \\\\pi$ (Option A)."
+    ],
+    "shortcutTrick": "Apply core Wave Optics conservation/kinematic relation directly for Q10.3.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-10-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "In a Young’s double slit experiment, the source is white light. One of the holes is covered by a red filter and another by a blue filter. In this case",
+    "options": [
+      "there shall be alternate interference patterns of red and blue.",
+      "there shall be an interference pattern for red distinct from that for blue.",
+      "there shall be no interference fringes.",
+      "there shall be an interference pattern for red mixing with one for blue."
+    ],
+    "solutionSteps": [
+      "With white light passing through a red filter at one slit and a blue filter at the other, the two slits transmit light of different wavelengths ($\\\\lambda_{\\\\text{red}} \\\\neq \\\\lambda_{\\\\text{blue}}$) and therefore different frequencies ($\\\\nu_{\\\\text{red}} \\\\neq \\\\nu_{\\\\text{blue}}$).",
+      "Sustained interference requires the two superposing waves to be coherent—having the same frequency and a constant phase difference over time.",
+      "Because waves of different frequencies have a rapidly varying phase difference at every point on the screen, their intensities simply add without forming stationary maxima or minima, resulting in no interference fringes (Option C)."
+    ],
+    "shortcutTrick": "Apply core Wave Optics conservation/kinematic relation directly for Q10.4.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-10-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Figure 10.2 shows a standard two slit arrangement with slits S1, S2. P1, P2 are the two minima points on either side of P (Fig. 10.2). At P2 on the screen, there is a hole and behind P2 is a second 2- slit arrangement with slits S3, S4 and a second screen behind them.",
+    "options": [
+      "There would be no interference pattern on the second screen but it would be lighted.",
+      "The second screen would be totally dark.",
+      "There would be a single bright point on the second screen.",
+      "There would be a regular two slit pattern on the second screen."
+    ],
+    "solutionSteps": [
+      "Although $P_2$ marks a destructive-interference minimum on the first screen, any physical hole at $P_2$ has a finite aperture and therefore admits light from the nonzero intensity region immediately surrounding the minimum.",
+      "By Huygens' principle, the illuminated hole at $P_2$ acts as a single secondary source, emitting coherent wavefronts toward the second double-slit arrangement ($S_3$ and $S_4$).",
+      "Because $S_3$ and $S_4$ are illuminated by the same single source at $P_2$, they behave as two coherent sources and produce a regular two-slit interference pattern of bright and dark fringes on the second screen (Option D)."
+    ],
+    "shortcutTrick": "Apply core Wave Optics conservation/kinematic relation directly for Q10.5.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch10/fig_10_2.webp",
+    "hasDiagram": true,
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-12-phy-10-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.6",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Two source S1 and S2 of intensity I1 and I2 are placed in front of a screen [Fig. 10.3 (a)]. The patteren of intensity distribution seen in the central portion is given by Fig. 10.3 (b). In this case which of the following statements are true.",
+    "options": [
+      "S1 and S2 have the same intensities.",
+      "S1 and S2 have a constant phase difference.",
+      "S1 and S2 have the same phase.",
+      "S1 and S2 have the same wavelength."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) S1 and S2 have the same intensities.; (B) S1 and S2 have a constant phase difference.; (D) S1 and S2 have the same wavelength."
+    ],
+    "shortcutTrick": "Apply core Wave Optics conservation/kinematic relation directly for Q10.6.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch10/fig_10_3.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "answer": "Option (A, B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-10-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.7",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Consider sunlight incident on a pinhole of width 103A. The image of the pinhole seen on a screen shall be",
+    "options": [
+      "a sharp white ring.",
+      "different from a geometrical image.",
+      "a diffused central spot, white in colour.",
+      "diffused coloured region around a sharp central white spot."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) different from a geometrical image.; (D) diffused coloured region around a sharp central white spot."
+    ],
+    "shortcutTrick": "Apply core Wave Optics conservation/kinematic relation directly for Q10.7.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-10-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.8",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Consider the diffraction patern for a small pinhole. As the size of the hole is increased",
+    "options": [
+      "the size decreases.",
+      "the intensity increases.",
+      "the size increases.",
+      "the intensity decreases."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) the size decreases.; (B) the intensity increases."
+    ],
+    "shortcutTrick": "Apply core Wave Optics conservation/kinematic relation directly for Q10.8.",
+    "correctIndices": [
+      0,
+      1
+    ],
+    "answer": "Option (A, B)"
+  },
+  {
+    "id": "exemplar-12-phy-10-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.9",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "For light diverging from a point source",
+    "options": [
+      "the wavefront is spherical.",
+      "the intensity decreases in proportion to the distance squared.",
+      "the wavefront is parabolic.",
+      "the intensity at the wavefront does not depend on the distance."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) the wavefront is spherical.; (B) the intensity decreases in proportion to the distance squared."
+    ],
+    "shortcutTrick": "Apply core Wave Optics conservation/kinematic relation directly for Q10.9.",
+    "correctIndices": [
+      0,
+      1
+    ],
+    "answer": "Option (A, B)"
+  },
+  {
+    "id": "exemplar-12-phy-10-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.10",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Is Huygen’s principle valid for longitudunal sound waves?",
+    "numericalAnswer": "Yes.",
+    "solutionSteps": [
+      "Yes."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.10): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.10 into independent components/steps before substituting values.",
+    "answer": "Yes."
+  },
+  {
+    "id": "exemplar-12-phy-10-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.11",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Consider a point at the focal point of a convergent lens. Another convergent lens of short focal length is placed on the other side. What is the nature of the wavefronts emerging from the final image?",
+    "numericalAnswer": "Spherical.",
+    "solutionSteps": [
+      "Spherical."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.11): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.11 into independent components/steps before substituting values.",
+    "answer": "Spherical."
+  },
+  {
+    "id": "exemplar-12-phy-10-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.12",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "What is the shape of the wavefront on earth for sunlight? x x = 0 Fig. 10.3 (b) x S1 S2 Fig. 10.3 (a) 65",
+    "numericalAnswer": "Spherical with huge radius as compared to the earth’s radius so that it is almost a plane.",
+    "solutionSteps": [
+      "Spherical with huge radius as compared to the earth’s radius so that it is almost a plane."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.12): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.12 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch10/fig_10_3.webp",
+    "hasDiagram": true,
+    "answer": "Spherical with huge radius as compared to the earth’s radius so that it is almost a plane."
+  },
+  {
+    "id": "exemplar-12-phy-10-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.13",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why is the diffraction of sound waves more evident in daily experience than that of light wave?",
+    "numericalAnswer": "Sound wave have frequencies 20 Hz to 20 kHz. The corresponding wavelengths are 15m and 15mm, respectively. Diffraction effects are seen if there are slits of width a such that. . α λ  For light waves, wavelengths 10–7m. Thus diffraction e",
+    "solutionSteps": [
+      "Sound wave have frequencies 20 Hz to 20 kHz.",
+      "The corresponding wavelengths are 15m and 15mm, respectively.",
+      "Diffraction effects are seen if there are slits of width a such that. . α λ For light waves, wavelengths 10–7m.",
+      "Thus diffraction effects will show when –7 a m. whereas for sound they will show for 15mm 15m a < < ."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.13): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.13 into independent components/steps before substituting values.",
+    "answer": "Sound wave have frequencies 20 Hz to 20 kHz. The corresponding wavelengths are 15m and 15mm, respectively. Diffraction effects are seen if there are slits of width a such that. . α λ For light waves, wavelengths 10–7m. T..."
+  },
+  {
+    "id": "exemplar-12-phy-10-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.14",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The human eye has an approximate angular resolution of –4 5.8 10 = × φ rad and a typical photoprinter prints a minimum of 300 dpi (dots per inch, 1 inch = 2.54 cm). At what minimal distance z should a printed page be held so that one does not see the individual dots.",
+    "numericalAnswer": "The linear distance between two dots is –2 2.54 cm 0.84 10 cm. l = ×  At a distance of Z cm this subtends an angle. –2 –4 0.84 10 cm / 14.5cm 5.8 10 l l z z φ φ × ∴ = = ×   .",
+    "solutionSteps": [
+      "The linear distance between two dots is –2"
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.14): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.14 into independent components/steps before substituting values.",
+    "answer": "The linear distance between two dots is –2"
+  },
+  {
+    "id": "exemplar-12-phy-10-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.15",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A polariod (I) is placed in front of a monochromatic source. Another polatiod (II) is placed in front of this polaroid (I) and rotated till no light passes. A third polaroid (III) is now placed in between (I) and (II). In this case, will light emerge from (II). Explain.",
+    "numericalAnswer": "Only in the special cases when the pass axis of (III) is parollel to (I) or (II) there shall be no light emerging. In all other cases there shall be light emerging because the pass axis of (II) is no longer perpendicular to the pass axis of",
+    "solutionSteps": [
+      "Only in the special cases when the pass axis of (III) is parollel to (I) or (II) there shall be no light emerging.",
+      "In all other cases there shall be light emerging because the pass axis of (II) is no longer perpendicular to the pass axis of (III)."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.15): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.15 into independent components/steps before substituting values.",
+    "answer": "Only in the special cases when the pass axis of (III) is parollel to (I) or (II) there shall be no light emerging. In all other cases there shall be light emerging because the pass axis of (II) is no longer perpendicular..."
+  },
+  {
+    "id": "exemplar-12-phy-10-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.16",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Can reflection result in plane polarised light if the light is incident on the interface from the side with higher refractive index?",
+    "numericalAnswer": "Polarisation by reflection occurs when the angle of incidence is the Brewster’s angle i.e. tan B n n θ = where n2 < n1. When light travels in such a medium the critical angle is sin c n n θ = where n2 < n1. As |tan θB|>|sin θc|for large ang",
+    "solutionSteps": [
+      "Polarisation by reflection occurs when the angle of incidence is the Brewster’s angle i.e. tan B n n θ = where n2 < n1.",
+      "When light travels in such a medium the critical angle is sin c n n θ = where n2 < n1.",
+      "As |tan θB|>|sin θc|for large angles, B C θ θ < .",
+      "Thus, polarisation by reflection shall definitely occur."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.16): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.16 into independent components/steps before substituting values.",
+    "answer": "Polarisation by reflection occurs when the angle of incidence is the Brewster’s angle i.e. tan B n n θ = where n2 < n1. When light travels in such a medium the critical angle is sin c n n θ = where n2 < n1. As |tan θB|>|..."
+  },
+  {
+    "id": "exemplar-12-phy-10-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.17",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "For the same objective, find the ratio of the least separation between two points to be distinguished by a microscope for light of $5000\\text{ \\AA}$ and electrons accelerated through $100\\text{ V}$ used as the illuminating substance.",
+    "numericalAnswer": "min 1.22 2sin d λ β = where β is the angle subtended by the objective at the object. For light of 5500 A  –7 min 1.22 5.5 10 m 2sin d β × × = For electrons accelerated through 100V the deBroglie wavelength is –9 1.227 0.13nm 0.13 10 m h p ",
+    "solutionSteps": [
+      "min"
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.17): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.17 into independent components/steps before substituting values.",
+    "answer": "min"
+  },
+  {
+    "id": "exemplar-12-phy-10-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.18",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Consider a two slit interference arrangements (Fig. 10.4) such that the distance of the screen from the slits is half the distance between the slits. Obtain the value of D in terms of λ such that the first minima on the screen falls at a distance D from the centre O. S1 P S S2 1 2 S1 T1 P O T2 S Source C S2 Screen OP = x CO = D S1C = CS2 = D",
+    "numericalAnswer": "T2P = D + x, T1 P = D – x S P (S T ) (PT ) = + = [D 2 + (D – x)2]1/2 S2P = [D 2 + (D + x)2]1/2 Minima will occur when [D 2 + (D + x)2]1/2 – [D2 + (D – x)2]1/2 = 2 λ If x = D (D2 + 4D2)1/2 = 2 λ (5D2)1/2 = 2 λ , 2 5 D λ ∴ = .",
+    "solutionSteps": [
+      "T2P = D + x, T1 P = D – x S P (S T ) (PT ) = + = [D 2 + (D – x)2]1/2 S2P = [D 2 + (D + x)2]1/2 Minima will occur when [D 2 + (D + x)2]1/2 – [D2 + (D – x)2]1/2 = 2 λ If x = D (D2 + 4D2)1/2 = 2 λ (5D2)1/2 = 2 λ , 2 5 D λ ∴ = ."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.18): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.18 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch10/fig_10_4.webp",
+    "hasDiagram": true,
+    "answer": "T2P = D + x, T1 P = D – x S P (S T ) (PT ) = + = [D 2 + (D – x)2]1/2 S2P = [D 2 + (D + x)2]1/2 Minima will occur when [D 2 + (D + x)2]1/2 – [D2 + (D – x)2]1/2 = 2 λ If x = D (D2 + 4D2)1/2 = 2 λ (5D2)1/2 = 2 λ , 2 5 D λ ∴..."
+  },
+  {
+    "id": "exemplar-12-phy-10-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.19",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Figure 10.5 shown a two slit arrangement with a source which emits unpolarised light. P is a polariser with axis whose direction is not given. If I0 is the intensity of the principal maxima when no polariser is present, calculate in the present case, the intensity of the principal maxima as well as of the first minima. 66 R1 A B C D /2 /2 /2 R2",
+    "numericalAnswer": "Without P: A A A ⊥ = + A A A A sin( – )+A sin( – ) kx t kx t ω ω φ ⊥ ⊥ ⊥ ⊥ ⊥ = + = + (1) (2) A A A = + A A [sin( – ) sin( – ] kx wt kx t ω φ = + + where A ⊥, A are the amplitudes of either of the beam in ⊥ and 11 polarizations. ∴ Intensity ",
+    "solutionSteps": [
+      "Without P: A A A ⊥ = + A A A A sin( – )+A sin( – ) kx t kx t ω ω φ ⊥ ⊥ ⊥ ⊥ ⊥ = + = + (1) (2) A A A = + A A [sin( – ) sin( – ] kx wt kx t ω φ = + + where A ⊥, A are the amplitudes of either of the beam in ⊥ and 11 polarizations. ∴ Intensity = { } ( ) average [sin (1+cos 2sin )+sin ( – ) sin ] – A A kx t kx wt φ φ ω φ ⊥ = + + { } 1 .2(1+cos ) A A φ ⊥ = + = 2 average average .(1 cos )since A A A φ ⊥ ⊥ + = With P: Assume A ⊥ is blocked: Intensity = (A A ) (A ) ⊥ + + (1 cos ) .",
+      "A A φ ⊥ ⊥ = + + Given: I0 = 4 A ⊥ = Intensity without polariser at principal maxima.",
+      "Intensity at principal maxima with polariser A ⊥ = + 5 I = Intensity at first minima with polariser ( ) A A 1 –1 ⊥ ⊥ = + I = ."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.19 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch10/fig_10_5.webp",
+    "hasDiagram": true,
+    "answer": "Without P: A A A ⊥ = + A A A A sin( – )+A sin( – ) kx t kx t ω ω φ ⊥ ⊥ ⊥ ⊥ ⊥ = + = + (1) (2) A A A = + A A [sin( – ) sin( – ] kx wt kx t ω φ = + + where A ⊥, A are the amplitudes of either of the beam in ⊥ and 11 polariz..."
+  },
+  {
+    "id": "exemplar-12-phy-10-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.20",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Screen P1 S1 S2 A C O L d = /4 AC = CO = D, S1C = S2C = d << D A small transparent slab containing material of 1.5 µ = is placed along AS2 (Fig.10.6). What will be the distance from O of the principal maxima and of the first minima on either side of the principal maxima obtained in the absence of the glass slab. .",
+    "numericalAnswer": "Path difference = 2 sin ( –1) d l θ µ + ∴ For principal maxima, sin 0.5 d l θ + = – –1 sin l d l d θ   = = =      ∴ OP tan – D D θ = ≈ For the first minima: ∴ sin +0.5 = d l λ θ ± /2 – 0.5 /2 – /8 sin – l d λ λ λ θ λ ± ± = = = ± On t",
+    "solutionSteps": [
+      "Path difference = 2 sin ( –1) d l θ µ + ∴ For principal maxima, sin"
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.20 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch10/fig_10_6.webp",
+    "hasDiagram": true,
+    "answer": "Path difference = 2 sin ( –1) d l θ µ + ∴ For principal maxima, sin"
+  },
+  {
+    "id": "exemplar-12-phy-10-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.21",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Four identical monochromatic sources A,B,C,D as shown in the (Fig.10.7) produce waves of the same wavelength λ and are coherent. Two receiver R1 and R2 are at great but equal distaces from B. (i) Which of the two receivers picks up the larger signal? (ii) Which of the two receivers picks up the larger signal when B is turned off? (iii) Which of the two receivers picks up the larger signal when D is turned off? (iv) Which of the two receivers can distinguish which of the sources B or D has been turned off? R1B = d = R2B AB = BC = BD = λ/2 67",
+    "numericalAnswer": "(i) Consider the disturbances at R1 which is a distance d from A. Let the wave at R1 because of A be YA = a cos ωt. The path difference of the signal from A with that from B is λ/2 and hence the phase difference is π. Thus the wave at R1 be",
+    "solutionSteps": [
+      "(i) Consider the disturbances at R1 which is a distance d from A. Let the wave at R1 because of A be YA = a cos ωt.",
+      "The path difference of the signal from A with that from B is λ/2 and hence the phase difference is π.",
+      "Thus the wave at R1 because of B is cos( – ) – cos . B y a t a t ω π ω = = The path difference of the signal from C with that from A is λ and hence the phase difference is 2π.",
+      "Thus the wave at R1 because of C is yc = a cos ωt. The path difference between the signal from D with that of A is ( ) /2 d d λ λ + − − 1/2 d d d λ λ = − + + 1/2 d d d λ λ = − + + If d >>λ the path difference λ and hence the phase difference is π.",
+      "R1 A B C D /2 /2 /2 R2 cos D y a t ω ∴ = − . Thus, the signal picked up at R1 is yA + yB + yC + yD = 0 Let the signal picked up at R2 from B be yB = a1 cos ωt.",
+      "The path difference between signal at D and that at B is λ/2. – cos D y a t ∴ = ω The path difference between signal at A and that at B is 1/2 ( ) d d d d d λ λ + − = − + 8 d λ ∴ The phase difference is . 0. d d π λ πλ φ λ = = Hence, yA = a1 cos (ωt-φ) Similarly, yC = a1 cos (ωt-φ) ∴ Signal picked up by R2 is yA + yB + yC + yD = y = 2a1 cos (ωt-φ) | | cos ( – ) y a t ω φ ∴ = 2a I ∴ = Thus R1 picks up the larger signal."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.21 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch10/fig_10_7.webp",
+    "hasDiagram": true,
+    "answer": "(i) Consider the disturbances at R1 which is a distance d from A. Let the wave at R1 because of A be YA = a cos ωt. The path difference of the signal from A with that from B is λ/2 and hence the phase difference is π. Th..."
+  },
+  {
+    "id": "exemplar-12-phy-10-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.22",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "The optical properties of a medium are governed by the relative permitivity ( ) rε and relative permeability (µr ). The refractive index is defined as r r n. µ ε = For ordinary material rε > 0 and µr > 0 and the positive sign is taken for the square root. In 1964, a Russian scientist V. Veselago postulated the existence of material with rε < 0 and µr < 0. Since then such ‘metamaterials’ have been produced in the laboratories and their optical properties studied. For such materials r r n – = µ ε . As light enters a medium of such refractive index the phases travel away from the direction of propagation. (i) According to the description above show that if rays of light enter such a medium from air (refractive index =1) at an angle θ in 2nd quadrant, them the refracted beam is in the 3rd quadrant. (ii) Prove that Snell’s law holds for such a medium.",
+    "numericalAnswer": "(i) Suppose the postulate is true, then two parallel rays would proceed as shown in Fig. 1. Assuming ED shows a wave front then all points on this must have the same phase. All points with the same optical path length must have the same pha",
+    "solutionSteps": [
+      "(i) Suppose the postulate is true, then two parallel rays would proceed as shown in Fig. 1.",
+      "Assuming ED shows a wave front then all points on this must have the same phase. All points with the same optical path length must have the same phase.",
+      "Thus – BC – CD r r r r AE ε µ ε µ = or ( ) r r BC CD AE ε µ = − BC > 0, CD > AE As showing that the postulate is reasonable.",
+      "If however, the light proceeded in the sense it does for ordinary material (viz. in the fourth quadrant, Fig. 2) Then – BC – CD r r r r AE ε µ ε µ = or, ( ) r r BC CD AE ε µ = − As AE > CD, BC < O showing that this is not possible.",
+      "Hence the postalate is correct. (ii) From Fig. 1. BC = AC sin θi and CD-AE = AC sin θr: Since ( ) r r BC AE CD ε µ − = − –n sin θr = sin θi."
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.22 into independent components/steps before substituting values.",
+    "answer": "(i) Suppose the postulate is true, then two parallel rays would proceed as shown in Fig. 1. Assuming ED shows a wave front then all points on this must have the same phase. All points with the same optical path length mu..."
+  },
+  {
+    "id": "exemplar-12-phy-10-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-10",
+    "chapterName": "Wave Optics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 10 · Q10.23",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "To ensure almost $100$ per cent transmittivity, photographic lenses are often coated with a thin layer of dielectric material. The refractive index of this material is intermediate between that of air and glass (which makes the optical element of the lens). A typically used dielectric film is $\\text{MgF}_2$ ($n = 1.38$). What should the thickness of the film be so that at the center of the visible spectrum ($5500\\text{ \\AA}$) there is maximum transmission.",
+    "numericalAnswer": "Consider a ray incident at an angle i. A part of this ray is reflected from the air-film interface and a part refracted inside. This is partly reflected at the film-glass interface and a part transmitted. A part of the reflected ray is refl",
+    "solutionSteps": [
+      "Consider a ray incident at an angle i. A part of this ray is reflected from the air-film interface and a part refracted inside.",
+      "This is partly reflected at the film-glass interface and a part transmitted. A part of the reflected ray is reflected at the film-air interface and a part transmitted as r2 parallel to r1.",
+      "Of course succesive reflections and transmissions will keep on decreasing the amplitude of the wave.",
+      "Hence rays r1 and r2 shall dominate the behavior. If incident light is to be transmitted through the lens, r1 and r2 should interfere destructively.",
+      "Both the reflections at A and D are from lower to higher refractive index and hence there is no phase change on reflection.",
+      "The optical path difference between r2 and r1 is n (AD + CD) – AB. If d is the thickness of the film, then cos d AD CD r = = sin AB AC i = tan AC d r = tan AC d r ∴ = Hence, AB = 2d tanr sini Thus the optical path difference is i i i r E D C B air medium A E D C B air medium A Fig.1 Fig. 2 tan sin cos d n d r i r − sin sin 2. sin sin cos cos i d r d i r r r = − sin sin sin cos r d r r − = = 2nd cosr For these waves to interefere destructively this must be λ/2. cos nd r λ = or nd cos r = λ/4 For a camera lens, the sources are in the vertical plane and hence i r nd λ ∴ . 5500 A 1000 A"
+    ],
+    "hinglishMentorNote": "Subjective tip (Wave Optics Q10.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Wave Optics Q10.23 into independent components/steps before substituting values.",
+    "answer": "Consider a ray incident at an angle i. A part of this ray is reflected from the air-film interface and a part refracted inside. This is partly reflected at the film-glass interface and a part transmitted. A part of the r..."
+  }
+]

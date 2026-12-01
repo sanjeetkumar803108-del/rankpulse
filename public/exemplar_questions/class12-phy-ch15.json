@@ -1,0 +1,700 @@
+[
+  {
+    "id": "exemplar-12-phy-15-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Three waves A, B and C of frequencies 1600 kHz, 5 MHz and 60 MHz, respectively are to be transmitted from one place to another. Which of the following is the most appropriate mode of communication:",
+    "options": [
+      "A is transmitted via space wave while B and C are transmitted via sky wave.",
+      "A is transmitted via ground wave, B via sky wave and C via space wave.",
+      "B and C are transmitted via ground wave while A is transmitted via sky wave.",
+      "B is transmitted via ground wave while A and C are transmitted via space wave."
+    ],
+    "solutionSteps": [
+      "Ground wave propagation is effective for low-frequency radio waves (typically below $2\\text{ MHz}$) that bend around the Earth's surface; wave A ($1600\\text{ kHz} = 1.6\\text{ MHz}$) lies in this range and uses ground wave propagation.",
+      "Sky wave propagation relies on ionospheric reflection and works for frequencies roughly between $3\\text{ MHz}$ and $30\\text{ MHz}$; wave B ($5\\text{ MHz}$) falls in this band and is transmitted via sky wave.",
+      "Waves above $40\\text{ MHz}$ penetrate the ionosphere instead of reflecting back, so wave C ($60\\text{ MHz}$) must be transmitted via line-of-sight space wave propagation. Thus, Option (B) is correct."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.1.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A 100m long antenna is mounted on a 500m tall building. The complex can become a transmission tower for waves with λ",
+    "options": [
+      "~ 400 m.",
+      "~ 25 m.",
+      "~ 150 m.",
+      "~ 2400 m."
+    ],
+    "solutionSteps": [
+      "For efficient transmission of electromagnetic waves, the minimum length $l$ of the radiating antenna must be at least a quarter of the wavelength: $l \\ge \\frac{\\lambda}{4}$, or $\\lambda \\approx 4l$.",
+      "Here, the radiating antenna has length $l = 100\\text{ m}$; the $500\\text{ m}$ building acts only as an elevated support structure to increase line-of-sight range, not as the antenna itself.",
+      "Substituting $l = 100\\text{ m}$ gives $\\lambda \\approx 4 \\times 100\\text{ m} = 400\\text{ m}$, matching Option (A)."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.2.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A $1\\text{ kW}$ signal is transmitted using a communication channel which provides attenuation at the rate of $-2\\text{ dB}$ per km. If the communication channel has a total length of $5\\text{ km}$, the power of the signal received is [gain in dB $= 10\\log_{10}\\left(\\frac{P_o}{P_i}\\right)$]",
+    "options": [
+      "900 W.",
+      "100 W.",
+      "990 W.",
+      "1010 W."
+    ],
+    "solutionSteps": [
+      "Given input power $P_i = 1\\text{ kW} = 1000\\text{ W}$ and channel length $5\\text{ km}$ with attenuation $-2\\text{ dB/km}$, the total gain in dB is $-2 \\times 5 = -10\\text{ dB}$.",
+      "Using $\\text{Gain (dB)} = 10\\log_{10}\\left(\\frac{P_o}{P_i}\\right)$, substitute the values: $-10 = 10\\log_{10}\\left(\\frac{P_o}{1000}\\right)$, which simplifies to $\\log_{10}\\left(\\frac{P_o}{1000}\\right) = -1$.",
+      "Taking the antilog gives $\\frac{P_o}{1000} = 10^{-1} = 0.1$, so the received power is $P_o = 100\\text{ W}$ (Option B)."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.3.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A speech signal of 3 kHz is used to modulate a carrier signal of frequency 1 MHz, using amplitude modulation. The frequencies of the side bands will be",
+    "options": [
+      "1.003 MHz and 0.997 MHz.",
+      "3001 kHz and 2997 kHz.",
+      "1003 kHz and 1000 kHz.",
+      "1 MHz and 0.997 MHz."
+    ],
+    "solutionSteps": [
+      "Given modulating speech frequency $f_m = 3\\text{ kHz} = 0.003\\text{ MHz}$ and carrier frequency $f_c = 1\\text{ MHz}$.",
+      "An amplitude modulated (AM) wave produces two sidebands around the carrier: the Upper Side Band ($\\text{USB} = f_c + f_m$) and the Lower Side Band ($\\text{LSB} = f_c - f_m$).",
+      "Calculating both sidebands: $\\text{USB} = 1 + 0.003 = 1.003\\text{ MHz}$ and $\\text{LSB} = 1 - 0.003 = 0.997\\text{ MHz}$, which is Option (A)."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.4.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A message signal of frequency ωm is superposed on a carrier wave of frequency ωc to get an amplitude modulated wave (AM). The frequency of the AM wave will be",
+    "options": [
+      "ωm.",
+      "ωC.",
+      "2 c m ω ω + .",
+      "– 2 c m ω ω ."
+    ],
+    "solutionSteps": [
+      "In amplitude modulation, the message signal of angular frequency $\\omega_m$ varies the amplitude envelope of the carrier wave of angular frequency $\\omega_c$, giving $c_m(t) = (A_c + A_m\\sin\\omega_m t)\\sin\\omega_c t$.",
+      "Since $\\omega_c \\gg \\omega_m$, the rapid oscillations of the modulated wave occur at the carrier frequency $\\omega_c$ while the envelope varies slowly at $\\omega_m$.",
+      "Hence, the frequency of the AM wave is $\\omega_c$, corresponding to Option (B)."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.5.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "I-V characteristics of four devices are shown in Fig. 15.1 I V I V I V I V (i) (ii) (iii) (iv) 100 Identify devices that can be used for modulation:",
+    "options": [
+      "‘i’ and ‘iii’.",
+      "only ‘iii’.",
+      "‘ii’ and some regions of ‘iv’.",
+      "All the devices can be used."
+    ],
+    "solutionSteps": [
+      "Amplitude modulation requires multiplying (mixing) the message signal $v_m(t)$ and carrier wave $v_c(t)$ when their sum $V = v_m + v_c$ is applied to a device, which only occurs if the $I\\text{-}V$ characteristic is non-linear (e.g., square-law, $I = aV + bV^2$).",
+      "Devices with linear $I\\text{-}V$ characteristics (curves ‘i’ and ‘iii’) obey superposition and cannot generate the cross-product term $2v_m v_c$ needed for modulation.",
+      "Device ‘ii’ has a non-linear (square-law) characteristic and device ‘iv’ has curved non-linear regions suitable for mixing, so ‘ii’ and some regions of ‘iv’ (Option C) can be used for modulation."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.6.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch15/fig_15_1.webp",
+    "hasDiagram": true,
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.7",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A male voice after modulation-transmission sounds like that of a female to the receiver. The problem is due to",
+    "options": [
+      "poor selection of modulation index (selected 0 < m < 1)",
+      "poor bandwidth selection of amplifiers.",
+      "poor selection of carrier frequency",
+      "loss of energy in transmission."
+    ],
+    "solutionSteps": [
+      "Human speech contains a range of frequencies, with a male voice having lower fundamental frequencies (pitch) than a female voice.",
+      "If the amplifiers in the communication system have poorly selected bandwidth that attenuates or cuts off the lower frequencies while passing higher-frequency components, the pitch of the received audio shifts upward.",
+      "Consequently, the male voice loses its low-frequency content and sounds like a female voice at the receiver, making Option (B) correct."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.7.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.8",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A basic communication system consists of (A) transmitter. (B) information source. (C) user of information. (D) channel. (E) receiver. Choose the correct sequence in which these are arranged in a basic communication system:",
+    "options": [
+      "ABCDE.",
+      "BADEC.",
+      "BDACE.",
+      "BEADC."
+    ],
+    "solutionSteps": [
+      "A basic communication system begins at the information source (B), which produces the message, and passes it to the transmitter (A) to convert it into a signal suitable for transmission.",
+      "The signal then propagates through the communication channel (D) to reach the receiver (E), which reconstructs the original message from the received signal.",
+      "Finally, the receiver delivers the recovered message to the user of information (C), giving the sequence B → A → D → E → C, or BADEC (Option B)."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.8.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.9",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Identify the mathematical expression for amplitude modulated wave:",
+    "options": [
+      "Ac sin [{ωc + k1vm(t)}t + φ ].",
+      "Ac sin {ωct + φ + k2 vm(t)}.",
+      "{Ac + k2 vm(t)} sin (ωct + φ ).",
+      "Ac vm(t) sin (ωct + φ )."
+    ],
+    "solutionSteps": [
+      "For a carrier wave $c(t) = A_c \\sin(\\omega_c t + \\phi)$, amplitude modulation varies the carrier amplitude $A_c$ linearly with the message signal $v_m(t)$ while keeping frequency $\\omega_c$ and phase $\\phi$ constant.",
+      "Replacing $A_c$ with the modulated amplitude $A_c + k_2 v_m(t)$ gives the AM wave equation $c_m(t) = \\{A_c + k_2 v_m(t)\\}\\sin(\\omega_c t + \\phi)$.",
+      "Option (A) represents frequency modulation and Option (B) represents phase modulation, so Option (C) is the correct expression for an amplitude modulated wave."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.9.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.10",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "An audio signal of 15kHz frequency cannot be transmitted over long distances without modulation because",
+    "options": [
+      "the size of the required antenna would be at least 5 km which is not convenient.",
+      "the audio signal can not be transmitted through sky waves.",
+      "the size of the required antenna would be at least 20 km, which is not convenient.",
+      "effective power transmitted would be very low, if the size of the antenna is less than 5 km."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) the size of the required antenna would be at least 5 km which is not convenient.; (B) the audio signal can not be transmitted through sky waves.; (D) effective power transmitted would be very low, if the size of the antenna is less than 5 km."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.10.",
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "answer": "Option (A, B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.11",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Audio sine waves of 3 kHz frequency are used to amplitude modulate a carrier signal of 1.5 MHz. Which of the following statements are true?",
+    "options": [
+      "The side band frequencies are 1506 kHz and 1494 kHz.",
+      "The bandwidth required for amplitude modulation is 6kHz.",
+      "The bandwidth required for amplitude modulation is 3 MHz.",
+      "The side band frequencies are 1503 kHz and 1497 kHz."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) The bandwidth required for amplitude modulation is 6kHz.; (D) The side band frequencies are 1503 kHz and 1497 kHz."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.11.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.12",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "A TV trasmission tower has a height of 240 m. Signals broadcast from this tower will be received by LOS communication at a distance of (assume the radius of earth to be 6.4 × 106 m)",
+    "options": [
+      "100 km.",
+      "24 km.",
+      "55 km.",
+      "50 km."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) 24 km.; (C) 55 km.; (D) 50 km."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.12.",
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "answer": "Option (B, C, D)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.13",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The frequency response curve (Fig. 15.2) for the filter circuit used for production of AM wave should be ωc – ωm Gain Gain ωc – ωm ωc + ωm ω Gain ωc – ωm ωc + ωm ω (i) (ii) (iii) (iv) Gain ωc + ωm ω 102",
+    "options": [
+      "(i) followed by (ii).",
+      "(ii) followed by (i).",
+      "(iii).",
+      "(iv)."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) (i) followed by (ii).; (B) (ii) followed by (i).; (C) (iii)."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.13.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch15/fig_15_2.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "answer": "Option (A, B, C)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.14",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "In amplitude modulation, the modulation index m, is kept less than or equal to 1 because",
+    "options": [
+      "m > 1, will result in interference between carrier frequency and message frequency, resulting into distortion.",
+      "m > 1 will result in overlapping of both side bands resulting into loss of information.",
+      "m > 1 will result in change in phase between carrier signal and message signal.",
+      "m > 1 indicates amplitude of message signal greater than amplitude of carrier signal resulting into distortion."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) m > 1 will result in overlapping of both side bands resulting into loss of information.; (D) m > 1 indicates amplitude of message signal greater than amplitude of carrier signal resulting into distortion."
+    ],
+    "shortcutTrick": "Apply core Communication Systems conservation/kinematic relation directly for Q15.14.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-15-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.15",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following would produce analog signals and which would produce digital signals? (i) A vibrating tuning fork. (ii) Musical sound due to a vibrating sitar string. (iii) Light pulse. (iv) Output of NAND gate.",
+    "numericalAnswer": "(i) analog (ii) analog (iii) digital (iv) digital",
+    "solutionSteps": [
+      "(i) analog (ii) analog (iii) digital (iv) digital"
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.15): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.15 into independent components/steps before substituting values.",
+    "answer": "(i) analog (ii) analog (iii) digital (iv) digital"
+  },
+  {
+    "id": "exemplar-12-phy-15-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.16",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Would sky waves be suitable for transmission of TV signals of 60 MHz frequency?",
+    "numericalAnswer": "No, signals of frequency greater than 30 MHz will not be reflected by the ionosphere, but will penetrate through the ionosphere.",
+    "solutionSteps": [
+      "No, signals of frequency greater than 30 MHz will not be reflected by the ionosphere, but will penetrate through the ionosphere."
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.16): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.16 into independent components/steps before substituting values.",
+    "answer": "No, signals of frequency greater than 30 MHz will not be reflected by the ionosphere, but will penetrate through the ionosphere."
+  },
+  {
+    "id": "exemplar-12-phy-15-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.17",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two waves A and B of frequencies 2 MHz and 3 MHz, respectively are beamed in the same direction for communication via sky wave. Which one of these is likely to travel longer distance in the ionosphere before suffering total internal reflection?",
+    "numericalAnswer": "The refractive index increases with increase in frequency which implies that for higher frequency waves, angle of refraction is less, i.e. bending is less. Hence, the condition of total internal relection is atained after travelling larger ",
+    "solutionSteps": [
+      "The refractive index increases with increase in frequency which implies that for higher frequency waves, angle of refraction is less, i.e. bending is less.",
+      "Hence, the condition of total internal relection is atained after travelling larger distance (by 3MHz wave)."
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.17): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.17 into independent components/steps before substituting values.",
+    "answer": "The refractive index increases with increase in frequency which implies that for higher frequency waves, angle of refraction is less, i.e. bending is less. Hence, the condition of total internal relection is atained afte..."
+  },
+  {
+    "id": "exemplar-12-phy-15-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.18",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The maximum amplitude of an A.M. wave is found to be 15 V while its minimum amplitude is found to be 3 V. What is the modulation index?",
+    "numericalAnswer": "Ac + Am = 15, Ac – Am = 3 ∴ 2Ac = 18, 2Am = 12 ∴ m c A m A = =",
+    "solutionSteps": [
+      "Ac + Am = 15, Ac – Am = 3 ∴ 2Ac = 18, 2Am = 12 ∴ m c A m A = ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.18): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.18 into independent components/steps before substituting values.",
+    "answer": "Ac + Am = 15, Ac – Am = 3 ∴ 2Ac = 18, 2Am = 12 ∴ m c A m A = ="
+  },
+  {
+    "id": "exemplar-12-phy-15-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.19",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Compute the LC product of a tuned amplifier circuit required to generate a carrier wave of 1 MHz for amplitude modulation.",
+    "numericalAnswer": "1MHz LC π = LC π = ×",
+    "solutionSteps": [
+      "1MHz LC π = LC π = ×"
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.19 into independent components/steps before substituting values.",
+    "answer": "1MHz LC π = LC π = ×"
+  },
+  {
+    "id": "exemplar-12-phy-15-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.20",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why is a AM signal likely to be more noisy than a FM signal upon transmission through a channel? 103",
+    "numericalAnswer": "In AM, the carrier waves instantaneous voltage is varied by modulating waves voltage. On transmission, noise signals can also be added and receiver assumes noise a part of the modulating signal. However in FM, the carriers frequency is chan",
+    "solutionSteps": [
+      "In AM, the carrier waves instantaneous voltage is varied by modulating waves voltage.",
+      "On transmission, noise signals can also be added and receiver assumes noise a part of the modulating signal.",
+      "However in FM, the carriers frequency is changed as per modulating waves instantaneous voltage.",
+      "This can only be done at the mixing/ modulating stage and not while signal is transmitting in channel.",
+      "Hence, noise doesn’t effect FM signal."
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.20 into independent components/steps before substituting values.",
+    "answer": "In AM, the carrier waves instantaneous voltage is varied by modulating waves voltage. On transmission, noise signals can also be added and receiver assumes noise a part of the modulating signal. However in FM, the carrie..."
+  },
+  {
+    "id": "exemplar-12-phy-15-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.21",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Figure 15.3 shows a communication system. What is the output power when input signal is of 1.01mW ? (gain in dB = 10 log10 (Po/Pi ).",
+    "numericalAnswer": "Loss suffered in transmission path = – 2 dB km–1 × 5 km = – 10 dB Total amplifier gain = 10 dB + 20 dB = 30 dB Overall gain of signal = 30 dB – 10 dB = 20 dB 10log o i P P       = 12 or Po = Pi × 102 = 1.01 mW × 100 = 101 mW.",
+    "solutionSteps": [
+      "Loss suffered in transmission path = – 2 dB km–1 × 5 km = – 10 dB Total amplifier gain = 10 dB + 20 dB = 30 dB Overall gain of signal = 30 dB – 10 dB = 20 dB 10log o i P P = 12 or Po = Pi × 102 = 1.01 mW × 100 = 101 mW."
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.21 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch15/fig_15_3.webp",
+    "hasDiagram": true,
+    "answer": "Loss suffered in transmission path = – 2 dB km–1 × 5 km = – 10 dB Total amplifier gain = 10 dB + 20 dB = 30 dB Overall gain of signal = 30 dB – 10 dB = 20 dB 10log o i P P = 12 or Po = Pi × 102 = 1.01 mW × 100 = 101 mW."
+  },
+  {
+    "id": "exemplar-12-phy-15-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.22",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A TV transmission tower antenna is at a height of 20 m. How much service area can it cover if the receiving antenna is (i) at ground level, (ii) at a height of 25 m? Calculate the percentage increase in area covered in case (ii) relative to case (i).",
+    "numericalAnswer": "(i) Range = 6.4 × × × = 16 km Area covered = 803.84 km2 (ii) Range = 6.4 6.4 × × × + × × × = (16 + 17.9) km = 33.9 km Area covered = 3608.52 km2 ∴ Percentage increase in area = (3608.52 – 803.84) 803.84 × = 348.9%",
+    "solutionSteps": [
+      "(i) Range ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.22 into independent components/steps before substituting values.",
+    "answer": "(i) Range ="
+  },
+  {
+    "id": "exemplar-12-phy-15-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.23",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the whole earth is to be connected by LOS communication using space waves (no restriction of antenna size or tower height), what is the minimum number of antennas required? Calculate the tower height of these antennas in terms of earths radius?",
+    "numericalAnswer": "2( ) m T d R h = + 8RhT = 2(R+hT)2 ( 2 2 ) T dm Rh =  T T T Rh R h Rh = + + (R – hT)2 = 0 R = hT Since space wave frequency is used, λ << hT, hence only tower height is taken to consideration. In three diamensions, 6 antenna towers of hT =",
+    "solutionSteps": [
+      "2( ) m T d R h = + 8RhT = 2(R+hT)2 ( 2 2 ) T dm Rh = T T T Rh R h Rh = + + (R – hT)2 = 0 R = hT Since space wave frequency is used, λ << hT, hence only tower height is taken to consideration.",
+      "In three diamensions, 6 antenna towers of hT = R would do."
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.23 into independent components/steps before substituting values.",
+    "answer": "2( ) m T d R h = + 8RhT = 2(R+hT)2 ( 2 2 ) T dm Rh = T T T Rh R h Rh = + + (R – hT)2 = 0 R = hT Since space wave frequency is used, λ << hT, hence only tower height is taken to consideration. In three diamensions, 6 ante..."
+  },
+  {
+    "id": "exemplar-12-phy-15-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.24",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The maximum frequency for reflection of sky waves from a certain layer of the ionosphere is found to be fmax = 9(Nmax)1/2, where Nmax is the maximum electron density at that layer of the ionosphere. On a certain day it is observed that signals of frequencies higher than 5MHz are not received by reflection from the F1 layer of the ionosphere while signals of frequencies higher than 8MHz are not received by reflection from the F2 layer of the inonosphere. Estimate the maximum electron densities of the F1 and F2 layers on that day.",
+    "numericalAnswer": "For F1 layer 5 × 106 = 9(Nmax)1/2 or Nmax =   ×     = 3.086 × 1011 m–3 For F2 layer 8 × 106 = 9 (Nmax)1/2 or Nmax = –3 7.9 10 m  = × ×     = 7.9 × 1011 m–3.",
+    "solutionSteps": [
+      "For F1 layer 5 × 106 = 9(Nmax)1/2 or Nmax = × = 3.086 × 1011 m–3 For F2 layer 8 × 106 = 9 (Nmax)1/2 or Nmax = –3"
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.24 into independent components/steps before substituting values.",
+    "answer": "For F1 layer 5 × 106 = 9(Nmax)1/2 or Nmax = × = 3.086 × 1011 m–3 For F2 layer 8 × 106 = 9 (Nmax)1/2 or Nmax = –3"
+  },
+  {
+    "id": "exemplar-12-phy-15-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.25",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "On radiating (sending out) an AM modulated signal, the total radiated power is due to energy carried by ωc, ωc – ωm & ωc + ωm. Suggest ways to minimise cost of radiation without compromising on information. Input Output 10dB 5.0 km \u0010 2dB km –1 20dB Amplifier Amplifier Loss 104",
+    "numericalAnswer": "Of ωc – ωm, ωc and ωm+ ωm, only ωc + ωm or ωc – ωm contains information. Hence cost can be reduced by transmitting ωc + ωm, ωc – ωm, both ωc + ωm & ωc – ωm dm R R hT",
+    "solutionSteps": [
+      "Of ωc – ωm, ωc and ωm+ ωm, only ωc + ωm or ωc – ωm contains information.",
+      "Hence cost can be reduced by transmitting ωc + ωm, ωc – ωm, both ωc + ωm & ωc – ωm dm R R hT"
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.25 into independent components/steps before substituting values.",
+    "answer": "Of ωc – ωm, ωc and ωm+ ωm, only ωc + ωm or ωc – ωm contains information. Hence cost can be reduced by transmitting ωc + ωm, ωc – ωm, both ωc + ωm & ωc – ωm dm R R hT"
+  },
+  {
+    "id": "exemplar-12-phy-15-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.26",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "(i) The intensity of a light pulse travelling along a communication channel decreases exponentially with distance $x$ according to the relation $I = I_0 e^{-\\alpha x}$, where $I_0$ is the intensity at $x = 0$ and $\\alpha$ is the attenuation constant. Show that the intensity reduces by $75$ per cent after a distance of $\\frac{\\ln 4}{\\alpha}$.\n(ii) Attenuation of a signal can be expressed in decibel (dB) according to the relation $\\text{dB} = 10\\log_{10}\\left(\\frac{I}{I_0}\\right)$. What is the attenuation in dB/km for an optical fibre in which the intensity falls by $50$ per cent over a distance of $50\\text{ km}$?",
+    "numericalAnswer": "(i) o I I = , so ln 1 – x α  =     or ln4 = ax or ln x α   =     (ii) 10log10 – o I x I α = where α is the attunation in dB/km. Here o I I = or 10log 1 –50 or log2 = 5 α α  =     or log2 0.3010 0.0602 B/km d α = = =",
+    "solutionSteps": [
+      "(i) o I I = , so ln 1 – x α = or ln4 = ax or ln x α = (ii) 10log10 – o I x I α = where α is the attunation in dB/km.",
+      "Here o I I = or 10log 1 –50 or log2 = 5 α α = or log2 0.3010 0.0602 B/km d α = = ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.26 into independent components/steps before substituting values.",
+    "answer": "(i) o I I = , so ln 1 – x α = or ln4 = ax or ln x α = (ii) 10log10 – o I x I α = where α is the attunation in dB/km. Here o I I = or 10log 1 –50 or log2 = 5 α α = or log2 0.3010 0.0602 B/km d α = = ="
+  },
+  {
+    "id": "exemplar-12-phy-15-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.27",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A 50 MHz sky wave takes 4.04 ms to reach a receiver via re-transmission from a satellite 600 km above earth’s surface. Assuming re-transmission time by satellite negligible, find the distance between source and receiver. If communication between the two was to be done by Line of Sight (LOS) method, what should size and placement of receiving and transmitting antenna be?",
+    "numericalAnswer": "velocity time x = 2x = 3 × 108 m/s × 4.04 × 10–3s 12.12 × 10 = m x = 6.06 × 105m = 606 km – (606) – (600) s d x h = = = 7236; d = 85.06 km Distance between source and receiver = 2d ≅170 km 2 2 m T d Rh = , 2d = dm, 4d2 = 8 RhT T d h R = = ×",
+    "solutionSteps": [
+      "velocity time x = 2x = 3 × 108 m/s × 4.04 × 10–3s"
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.27): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.27 into independent components/steps before substituting values.",
+    "answer": "velocity time x = 2x = 3 × 108 m/s × 4.04 × 10–3s"
+  },
+  {
+    "id": "exemplar-12-phy-15-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.28",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "An amplitude modulated wave is as shown in Fig. 15.4. Calculate (i) the percentage modulation, (ii) peak carrier voltage and, (iii) peak value of information voltage. 100V 20V V t 105",
+    "numericalAnswer": "From the figure Vmax = 100 2 = 50V, Vmin = 20 2 = 10 V. (i) Percentage modulation max min max min – 50 –10 (%) V V V V µ   = × = ×   + +   = 40 × = 66.67% (ii) Peak carrier voltage = Vc = max min V V + = 50 30V + = (iii) Peak informat",
+    "solutionSteps": [
+      "From the figure Vmax = 100 2 = 50V, Vmin = 20 2 = 10 V.",
+      "(i) Percentage modulation max min max min – 50 –10 (%) V V V V µ = × = × + + = 40 × = 66.67% (ii) Peak carrier voltage = Vc = max min V V + = 50 30V + = (iii) Peak information voltage = Vm = µVc 20V = × = . x hs d m ω m ω m m ω ω + – c m ω ω – m m ω ω c m ω ω + c ω c m ω ω + – c m ω ω"
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.28): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.28 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch15/fig_15_4.webp",
+    "hasDiagram": true,
+    "answer": "From the figure Vmax = 100 2 = 50V, Vmin = 20 2 = 10 V. (i) Percentage modulation max min max min – 50 –10 (%) V V V V µ = × = × + + = 40 × = 66.67% (ii) Peak carrier voltage = Vc = max min V V + = 50 30V + = (iii) Peak ..."
+  },
+  {
+    "id": "exemplar-12-phy-15-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.29",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "(i) Draw the plot of amplitude versus ‘ω’ for an amplitude modulated wave whose carrier wave (ωc) is carrying two modulating signals, ω1 and ω2 (ω2 > ω1). [Hint: Follow derivation from Eq 15.6 of NCERT Textbook of XII] (ii) Is the plot symmetrical about ωc? Comment especially about plot in region ω < ωc. (iii) Extrapolate and predict the problems one can expect if more waves are to be modulated. (iv) Suggest solutions to the above problem. In the process can one understand another advantage of modulation in terms of bandwidth?",
+    "numericalAnswer": "(a) ( )= A(A sin sin sin ) m m m m c c v t t A t A t ω ω ω + + ( sin sin sin ) m m m m c c B A t A t A t ω ω ω + + + = ( sin sin sin ) m m m m c c A A t A t A t ω ω ω + + (( sin ) sin ( sin ) ω ω ω ω + + + + + m m m c c c m m m c B A t A t ",
+    "solutionSteps": [
+      "(a) ( )= A(A sin sin sin ) m m m m c c v t t A t A t ω ω ω + + ( sin sin sin ) m m m m c c B A t A t A t ω ω ω + + + = ( sin sin sin ) m m m m c c A A t A t A t ω ω ω + + (( sin ) sin ( sin ) ω ω ω ω + + + + + m m m c c c m m m c B A t A t A t A A t A sin t ( sin sin sin ) [ sin sin sin sin ( sin sin sin ] m m m c c m m m m m m m m c c c m m c m m c A A t A t A t B A t A sin t A A t t A t A A sin t t A t ω ω ω ω ω ω ω ω ω ω ω ω = + + + + + + + + + ( sin sin sin ) [ sin sin [cos( – ) – cos( ) ] m m m m c c m m m m c c m m m m m m A A t A t A t B A t A sin t A t A A t t ω ω ω ω ω ω ω ω ω ω = + + + + + + + [cos( – ) – cos( ) ] c m c m c m A A t t ω ω ω ω + + [cos( – ) – cos( ) ] c m c m c m A A t t ω ω ω ω + + ∴ Frequencies present are , , ω ω ω m m c ( – ),( ) m m m m ω ω ω ω + ( – ),( ) c m c m ω ω ω ω + ( – ),( ) c m c m ω ω ω ω + (i) Plot of amplitude versus ω is shown in the Figure.",
+      "(ii) As can be seen frequency spectrum is not symmetrical about ωc.",
+      "Crowding of spectrum is present for ω < ωc.",
+      "(iii) Adding more modulating signals lead to more crowding in ω < ωc and more chances of mixing of signals.",
+      "(iv) Increase band-width and ωc to accommodate more signals.",
+      "This shows that large carrier frequency enables to carry more information (more ωm) and which will in turn increase band- width."
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.29): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.29 into independent components/steps before substituting values.",
+    "answer": "(a) ( )= A(A sin sin sin ) m m m m c c v t t A t A t ω ω ω + + ( sin sin sin ) m m m m c c B A t A t A t ω ω ω + + + = ( sin sin sin ) m m m m c c A A t A t A t ω ω ω + + (( sin ) sin ( sin ) ω ω ω ω + + + + + m m m c c ..."
+  },
+  {
+    "id": "exemplar-12-phy-15-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-15",
+    "chapterName": "Communication Systems",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 15 · Q15.30",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "An audio signal is modulated by a carrier wave of 20MHz such that the bandwidth required for modulation is 3kHz. Could this wave be demodulated by a diode detector which has the values of R and C as (i) R = 1 kΩ, C = 0.01µF. (ii) R = 10 kΩ, C = 0.01µF. (iii) R = 10 kΩ, C = 0.1µF.",
+    "numericalAnswer": "fm = 1.5kHz, –3 0.7 10 s m f = × fc = 20MHz, –7 0.5 10 s cf = × (i) RC = 103 × 10–8 = 10–5 s So, c m RC f f << < is satisfied So it can be demodulated. (ii) RC = 104 × 10–8 = 10–4 s. Here too << < c m RC f f . So this too can be demodulated",
+    "solutionSteps": [
+      "fm = 1.5kHz, –3"
+    ],
+    "hinglishMentorNote": "Subjective tip (Communication Systems Q15.30): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Communication Systems Q15.30 into independent components/steps before substituting values.",
+    "answer": "fm = 1.5kHz, –3"
+  }
+]

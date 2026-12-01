@@ -1,37 +1,85 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { AiStudyPlanView } from './components/AiStudyPlanView';
-import { ChapterwisePyqsView } from './components/ChapterwisePyqsView';
-import {
-  BookmarksView,
-  ExamStreamType,
-  ExamSyllabusView,
-  MyTestsHistoryView,
-  PreparationTrackerView,
-  SettingsView,
-  TodaysProgressView,
-} from './components/ExamGoalViews';
-import { ExamHallView } from './components/ExamHallView';
-import { ExamResultView } from './components/ExamResultView';
+import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { ExamStreamType } from './components/ExamGoalViews';
 import { HomeDashboard } from './components/HomeDashboard';
 import { LayoutShell } from './components/LayoutShell';
-import { LiveExamsView } from './components/LiveExamsView';
 import { LoginRequiredView } from './components/LoginRequiredView';
 import { LoginView } from './components/LoginView';
 import { OnboardingView } from './components/OnboardingView';
-import { OwnerAdminPortal } from './components/OwnerAdminPortal';
-import { PracticeSessionView } from './components/PracticeSessionView';
-import { PricingModal } from './components/PricingModal';
 import { ProfileDrawer } from './components/ProfileDrawer';
 import { ProfileView } from './components/ProfileView';
-import { PyqHubView } from './components/PyqHubView';
 import { RankPulseLoader } from './components/RankPulseLoader';
+import { RankPulseSplash } from './components/RankPulseSplash';
 import { MIXED_SETS } from './data/chapters';
-import { LIVE_EXAMS } from './data/liveExams';
+import { getSundayMegaExamMeta, LIVE_EXAMS } from './data/liveExams';
 import { OfficialPaper } from './data/officialPapers';
-import { getQuestionsForExam } from './data/officialPaperQuestions';
-import { QUESTIONS } from './data/questions';
-import { useAppStore } from './store/useAppStore';
+import { getQuestionsForExam, loadQuestionsForExamAsync } from './data/officialPaperQuestions';
+import { loadFullQuestionBank, QUESTIONS } from './data/questions';
+import { DEFAULT_SETTINGS, useAppStore } from './store/useAppStore';
 import { ExamAttempt, LiveExamMeta, NavTab, Question, StudyTask } from './types';
+import { getCloudUserKey } from './lib/cloudSync';
+import {
+  extractUnitMap,
+  shuffleExamQuestions,
+  stripQuestionAnswers,
+} from './utils/antiCheat';
+
+const AiStudyPlanView = lazy(() =>
+  import('./components/AiStudyPlanView').then((m) => ({ default: m.AiStudyPlanView }))
+);
+const ChapterwisePyqsView = lazy(() =>
+  import('./components/ChapterwisePyqsView').then((m) => ({ default: m.ChapterwisePyqsView }))
+);
+const DailyGoalsView = lazy(() =>
+  import('./components/DailyGoalsView').then((m) => ({ default: m.DailyGoalsView }))
+);
+const BookmarksView = lazy(() =>
+  import('./components/ExamGoalViews').then((m) => ({ default: m.BookmarksView }))
+);
+const ExamSyllabusView = lazy(() =>
+  import('./components/ExamGoalViews').then((m) => ({ default: m.ExamSyllabusView }))
+);
+const MyTestsHistoryView = lazy(() =>
+  import('./components/ExamGoalViews').then((m) => ({ default: m.MyTestsHistoryView }))
+);
+const PreparationTrackerView = lazy(() =>
+  import('./components/ExamGoalViews').then((m) => ({ default: m.PreparationTrackerView }))
+);
+const SettingsView = lazy(() =>
+  import('./components/ExamGoalViews').then((m) => ({ default: m.SettingsView }))
+);
+const TodaysProgressView = lazy(() =>
+  import('./components/ExamGoalViews').then((m) => ({ default: m.TodaysProgressView }))
+);
+const ExamHallView = lazy(() =>
+  import('./components/ExamHallView').then((m) => ({ default: m.ExamHallView }))
+);
+const ExamResultView = lazy(() =>
+  import('./components/ExamResultView').then((m) => ({ default: m.ExamResultView }))
+);
+const LiveExamsView = lazy(() =>
+  import('./components/LiveExamsView').then((m) => ({ default: m.LiveExamsView }))
+);
+const OwnerAdminPortal = lazy(() =>
+  import('./components/OwnerAdminPortal').then((m) => ({ default: m.OwnerAdminPortal }))
+);
+const PracticeSessionView = lazy(() =>
+  import('./components/PracticeSessionView').then((m) => ({ default: m.PracticeSessionView }))
+);
+const PricingModal = lazy(() =>
+  import('./components/PricingModal').then((m) => ({ default: m.PricingModal }))
+);
+const PyqHubView = lazy(() =>
+  import('./components/PyqHubView').then((m) => ({ default: m.PyqHubView }))
+);
+const SundayMegaTestView = lazy(() =>
+  import('./components/SundayMegaTestView').then((m) => ({ default: m.SundayMegaTestView }))
+);
+const ExemplarHubView = lazy(() =>
+  import('./components/ExemplarHubView').then((m) => ({ default: m.ExemplarHubView }))
+);
+const LegalDocsView = lazy(() =>
+  import('./components/LegalDocsView').then((m) => ({ default: m.LegalDocsView }))
+);
 
 export function App() {
   const {
@@ -51,7 +99,10 @@ export function App() {
     submitLiveExam,
     toggleTaskComplete,
     updateProfile,
+    setDailyGoals,
+    updateSettings,
     resetAllDemoData,
+    deleteAllUserData,
     addCustomQuestion,
     addBulkQuestions,
     deleteCustomQuestion,
@@ -67,21 +118,41 @@ export function App() {
   const [activeStream, setActiveStream] = useState<ExamStreamType>(() =>
     state.track === 'NEET' ? 'NEET' : 'JEE_MAIN'
   );
-  const [activeSection, setActiveSection] = useState<
-    'pyqs' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'settings' | null
-  >(null);
-  const [showSplash, setShowSplash] = useState(true);
-  const [loginSkipped, setLoginSkipped] = useState(false);
 
   useEffect(() => {
-    const id = window.setTimeout(() => setShowSplash(false), 1250);
-    return () => window.clearTimeout(id);
+    setActiveStream(state.track === 'NEET' ? 'NEET' : 'JEE_MAIN');
+  }, [state.track]);
+  const [activeSection, setActiveSection] = useState<
+    | 'pyqs'
+    | 'exemplar'
+    | 'syllabus'
+    | 'history'
+    | 'bookmarks'
+    | 'tracker'
+    | 'today'
+    | 'goals'
+    | 'mega'
+    | 'settings'
+    | 'privacy'
+    | 'terms'
+    | null
+  >(null);
+  const [splashStage, setSplashStage] = useState<'active' | 'revealing' | 'done'>('active');
+  const [loginSkipped, setLoginSkipped] = useState(false);
+
+  const handleSplashStartReveal = useCallback(() => {
+    setSplashStage('revealing');
+  }, []);
+
+  const handleSplashComplete = useCallback(() => {
+    setSplashStage('done');
   }, []);
 
   const [activePractice, setActivePractice] = useState<{
     title: string;
     questions: Question[];
     initialIndex?: number;
+    isExemplar?: boolean;
   } | null>(null);
   const [activeExam, setActiveExam] = useState<LiveExamMeta | null>(null);
   const [activeExamQuestionsOverride, setActiveExamQuestionsOverride] = useState<Question[] | null>(null);
@@ -97,6 +168,8 @@ export function App() {
   });
   const [toast, setToast] = useState<string | null>(null);
   const [loadingOverlay, setLoadingOverlay] = useState<{ label: string; sublabel?: string } | null>(null);
+  const [activePlanTaskId, setActivePlanTaskId] = useState<string | null>(null);
+  const planTaskSolvedRef = useRef(false);
   const mainRef = useRef<HTMLElement>(null);
   const savedScrollRef = useRef<number>(0);
 
@@ -119,15 +192,51 @@ export function App() {
     }
   };
 
-  const openPracticeSession = (title: string, questions: Question[], initialIndex = 0) => {
+  const appSettings = useMemo(
+    () => ({
+      ...DEFAULT_SETTINGS,
+      ...(state.settings ?? {}),
+    }),
+    [state.settings]
+  );
+
+  const openPracticeSession = (
+    title: string,
+    questions: Question[],
+    initialIndex = 0,
+    options?: { isExemplar?: boolean }
+  ) => {
     if (mainRef.current) {
       savedScrollRef.current = mainRef.current.scrollTop;
       mainRef.current.scrollTop = 0;
     }
-    setActivePractice({ title, questions, initialIndex });
+    let orderedQuestions = questions;
+    if (initialIndex === 0 && questions.length > 1) {
+      if (appSettings.questionOrder === 'oldest') {
+        orderedQuestions = [...questions].reverse();
+      } else if (appSettings.questionOrder === 'shuffled') {
+        orderedQuestions = [...questions];
+        for (let i = orderedQuestions.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [orderedQuestions[i], orderedQuestions[j]] = [orderedQuestions[j], orderedQuestions[i]];
+        }
+      }
+    }
+    const isExemplar = Boolean(options?.isExemplar || title.includes('(Exemplar)'));
+    setActivePractice({ title, questions: orderedQuestions, initialIndex, isExemplar });
   };
 
   const closePracticeSession = () => {
+    if (
+      activePlanTaskId &&
+      planTaskSolvedRef.current &&
+      !state.completedTaskIds.includes(activePlanTaskId)
+    ) {
+      toggleTaskComplete(activePlanTaskId);
+      showToast('Recovery task completed!');
+    }
+    setActivePlanTaskId(null);
+    planTaskSolvedRef.current = false;
     setActivePractice(null);
     window.requestAnimationFrame(() => {
       if (mainRef.current) {
@@ -158,10 +267,34 @@ export function App() {
     window.setTimeout(() => setToast(null), 2800);
   };
 
-  // Merge base questions and owner custom uploaded questions
+  const [loadedBank, setLoadedBank] = useState<Question[]>(QUESTIONS);
+  const bankLoadedRef = useRef(false);
+
+  const ensureQuestionBankLoaded = useCallback(async (): Promise<Question[]> => {
+    if (bankLoadedRef.current) return loadedBank;
+    const bank = await loadFullQuestionBank();
+    bankLoadedRef.current = true;
+    setLoadedBank(bank);
+    return bank;
+  }, [loadedBank]);
+
+  useEffect(() => {
+    if (
+      activeSection === 'pyqs' ||
+      activeSection === 'bookmarks' ||
+      chapterwiseOpen ||
+      practiceSetsOpen ||
+      activeTab === 'pyqs' ||
+      activeTab === 'plan'
+    ) {
+      void ensureQuestionBankLoaded();
+    }
+  }, [activeSection, chapterwiseOpen, practiceSetsOpen, activeTab, ensureQuestionBankLoaded]);
+
+  // Merge base/loaded questions and owner custom uploaded questions
   const allQuestions = useMemo(
-    () => [...(state.ownerContent?.customQuestions ?? []), ...QUESTIONS],
-    [state.ownerContent?.customQuestions]
+    () => [...(state.ownerContent?.customQuestions ?? []), ...loadedBank],
+    [state.ownerContent?.customQuestions, loadedBank]
   );
 
   // Merge base exams and owner custom scheduled exams
@@ -183,6 +316,35 @@ export function App() {
 
   const latestAttempt = trackAttempts[trackAttempts.length - 1];
 
+  const sundayMegaExam = useMemo(() => getSundayMegaExamMeta(state.track), [state.track]);
+  const sundayMegaAttempt = useMemo(
+    () => state.attempts.find((a) => a.examId === sundayMegaExam.id),
+    [state.attempts, sundayMegaExam.id]
+  );
+
+  const activeExamRawQuestions = useMemo(() => {
+    if (!activeExam) return [];
+    return activeExamQuestionsOverride && activeExamQuestionsOverride.length > 0
+      ? activeExamQuestionsOverride
+      : getQuestionsForExam(activeExam, allQuestions);
+  }, [activeExam, activeExamQuestionsOverride, allQuestions]);
+
+  const activeExamShuffledQuestions = useMemo(() => {
+    if (!activeExam || activeExamRawQuestions.length === 0) return [];
+    const seed = `${activeExam.id}:${getCloudUserKey(state.userEmail) ?? 'guest'}`;
+    return shuffleExamQuestions(activeExamRawQuestions, seed);
+  }, [activeExam, activeExamRawQuestions, state.userEmail]);
+
+  const activeExamStrippedQuestions = useMemo(
+    () => stripQuestionAnswers(activeExamShuffledQuestions),
+    [activeExamShuffledQuestions]
+  );
+
+  const activeExamUnitHints = useMemo(
+    () => extractUnitMap(activeExamShuffledQuestions),
+    [activeExamShuffledQuestions]
+  );
+
   const liveExam = useMemo(
     () =>
       allLiveExams.find((e) => e.track === state.track && e.status === 'live') ||
@@ -190,69 +352,46 @@ export function App() {
     [allLiveExams, state.track]
   );
 
+  const nextRecoveryExam = useMemo(
+    () =>
+      allLiveExams.find(
+        (e) => e.track === state.track && !state.attempts.some((a) => a.examId === e.id)
+      ) ?? liveExam,
+    [allLiveExams, state.track, state.attempts, liveExam]
+  );
+
   const trackQuestions = useMemo(
     () => allQuestions.filter((q) => q.track === state.track),
     [allQuestions, state.track]
   );
 
-  if (showSplash) {
-    return (
-      <div className="min-h-[100dvh] w-full bg-[#000000] text-white flex items-center justify-center p-6 select-none overflow-hidden">
-        <h1 className="flex items-center justify-center font-display font-black text-5xl sm:text-6xl tracking-tight">
-          <span className="inline-block text-white animate-word-pop-1">
-            Rank
-          </span>
-          <span className="inline-block text-white animate-word-pop-2">
-            Pulse
-          </span>
-        </h1>
-      </div>
-    );
-  }
-
-  if (!state.isAuthenticated) {
-    if (loginSkipped) {
-      return <LoginRequiredView onOpenLogin={() => setLoginSkipped(false)} />;
-    }
-    return (
-      <LoginView
-        onSkip={() => setLoginSkipped(true)}
-        onAuthSuccess={(payload) => {
-          setLoginSkipped(false);
-          loginUser(payload);
-          showToast(`Welcome to RankPulse, ${payload.name || payload.email.split('@')[0]}!`);
-        }}
-      />
-    );
-  }
-
-  if (!state.onboarded) {
-    return (
-      <OnboardingView
-        defaultName={state.studentName}
-        onComplete={(track, name, year, score) => {
-          completeOnboarding(track, name, year, score);
-          showToast(`Welcome ${name}! ${track} workspace ready.`);
-        }}
-      />
-    );
-  }
-
-  const handleStartMixedDrill = () => {
+  const handleStartMixedDrill = async () => {
     setActiveResult(null);
-    const subjects =
-      state.track === 'NEET'
-        ? (['Physics', 'Chemistry', 'Biology'] as const)
-        : (['Physics', 'Chemistry', 'Mathematics'] as const);
-    const mixed: Question[] = [];
-    for (const sub of subjects) {
-      mixed.push(...trackQuestions.filter((q) => q.subject === sub).slice(0, 4));
-    }
-    runWithLoader('Launching Mixed PYQ Drill', 'Building 12-question all-subject test...', () => {
+    await runWithLoader('Launching Mixed PYQ Drill', 'Building 12-question all-subject test...', async () => {
+      const bank = await ensureQuestionBankLoaded();
+      const merged = [...(state.ownerContent?.customQuestions ?? []), ...bank];
+      const trQs = merged.filter((q) => q.track === state.track);
+      const subjects =
+        state.track === 'NEET'
+          ? (['Physics', 'Chemistry', 'Biology'] as const)
+          : (['Physics', 'Chemistry', 'Mathematics'] as const);
+      const mixed: Question[] = [];
+      for (const sub of subjects) {
+        mixed.push(...trQs.filter((q) => q.subject === sub).slice(0, 4));
+      }
       openPracticeSession(
         `${state.track} 20-Yr High-Yield Mixed Drill`,
-        mixed.length > 0 ? mixed : trackQuestions.slice(0, 12)
+        mixed.length > 0 ? mixed : trQs.slice(0, 12)
       );
+    });
+  };
+
+  const handleStartLiveExam = async (exam: LiveExamMeta) => {
+    setActiveResult(null);
+    await runWithLoader('Entering Exam Hall', `${exam.title} · ${exam.totalMarks} Marks`, async () => {
+      const qs = await loadQuestionsForExamAsync(exam, allQuestions);
+      setActiveExamQuestionsOverride(qs);
+      setActiveExam(exam);
     });
   };
 
@@ -343,12 +482,11 @@ export function App() {
     setActiveResult(null);
     await runWithLoader(
       `Loading ${paper.title}`,
-      `Preparing ${paper.isAdvanced ? 'IIT JEE Advanced' : 'NTA JEE Main'} CBT Hall...`,
+      'Preparing NTA JEE Main CBT Hall...',
       async () => {
         let loadedQuestions: Question[] | null = null;
         try {
-          const folder = paper.isAdvanced ? 'jee_adv_pyqs_json' : 'jee_main_pyqs_json';
-          const res = await fetch(`/${folder}/${paper.id}.json`);
+          const res = await fetch(`/jee_main_pyqs_json/${paper.id}.json`);
           if (res.ok) {
             const data = await res.json();
             if (Array.isArray(data) && data.length > 0) {
@@ -383,28 +521,66 @@ export function App() {
     );
   };
 
-  const handleExecutePlanTask = (task: StudyTask) => {
-    if (task.actionType === 'mistake_drill') {
-      const mQs = Object.values(state.mistakes)
-        .sort((a, b) => b.lastAttemptedAt - a.lastAttemptedAt)
-        .map((m) => trackQuestions.find((q) => q.id === m.questionId) ?? m.question)
-        .filter((q): q is Question => Boolean(q))
-        .filter((q) => q.track === state.track);
-      openPracticeSession('Mistake Bank Recovery Drill', mQs.length ? mQs : trackQuestions.slice(0, 4));
-      return;
-    }
+  const handleExecutePlanTask = async (task: StudyTask) => {
+    setActivePlanTaskId(task.id);
+    planTaskSolvedRef.current = false;
 
-    if (task.actionType === 'booster_quiz') {
-      openPracticeSession(`${state.track} Pre-Exam Mixed Booster`, trackQuestions.slice(0, 10));
-      return;
-    }
+    await runWithLoader('Preparing Drill', task.title, async () => {
+      const bank = await ensureQuestionBankLoaded();
+      const merged = [...(state.ownerContent?.customQuestions ?? []), ...bank];
+      const trQs = merged.filter((q) => q.track === state.track);
 
-    // Weak Chapter PYQs
-    const chQs = trackQuestions.filter((q) => q.chapterId === task.chapterId);
-    openPracticeSession(
-      `Targeted Repair: ${task.chapterName ?? 'High-Yield PYQs'}`,
-      chQs.length ? chQs : trackQuestions.slice(0, 6)
-    );
+      if (task.actionType === 'mistake_drill') {
+        const mQs = Object.values(state.mistakes)
+          .sort((a, b) => b.lastAttemptedAt - a.lastAttemptedAt)
+          .map((m) => trQs.find((q) => q.id === m.questionId) ?? m.question)
+          .filter((q): q is Question => Boolean(q))
+          .filter((q) => q.track === state.track);
+        openPracticeSession('Mistake Bank Recovery Drill', mQs.length ? mQs : trQs.slice(0, 6));
+        return;
+      }
+
+      if (task.actionType === 'booster_quiz') {
+        const shuffled = [...trQs];
+        for (let i = shuffled.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+        }
+        openPracticeSession(`${state.track} Mixed Booster Drill`, shuffled.slice(0, 15));
+        return;
+      }
+
+      // Weak Chapter PYQs: load exact chapter JSON first
+      let chapterQs: Question[] = [];
+      if (task.chapterId) {
+        try {
+          const res = await fetch(`/chapter_questions/${task.chapterId}.json`);
+          const isJson = res.headers.get('content-type')?.includes('application/json');
+          if (res.ok && isJson) {
+            const data = await res.json();
+            if (Array.isArray(data) && data.length > 0) {
+              chapterQs = data.slice(0, 20);
+            }
+          }
+        } catch {
+          // fallback to in-memory bank below
+        }
+      }
+      if (chapterQs.length === 0) {
+        chapterQs = trQs.filter((q) => q.chapterId === task.chapterId).slice(0, 20);
+      }
+      if (chapterQs.length === 0 && task.chapterName) {
+        const targetName = task.chapterName.toLowerCase();
+        chapterQs = trQs
+          .filter((q) => q.chapterName?.toLowerCase() === targetName)
+          .slice(0, 20);
+      }
+
+      openPracticeSession(
+        `Targeted Repair: ${task.chapterName ?? 'High-Yield PYQs'}`,
+        chapterQs.length ? chapterQs : trQs.slice(0, 6)
+      );
+    });
   };
 
   const isHomePage =
@@ -427,9 +603,39 @@ export function App() {
 
   const isOverlayOpen = Boolean(activePractice || activeResult);
 
-  return (
-    <>
-      <LayoutShell
+  const renderAppContent = (): React.ReactNode => {
+    if (!state.isAuthenticated) {
+      if (loginSkipped) {
+        return <LoginRequiredView onOpenLogin={() => setLoginSkipped(false)} />;
+      }
+      return (
+        <LoginView
+          onSkip={() => setLoginSkipped(true)}
+          onAuthSuccess={(payload) => {
+            setLoginSkipped(false);
+            loginUser(payload);
+            showToast(`Welcome to RankPulse, ${payload.name || payload.email.split('@')[0]}!`);
+          }}
+        />
+      );
+    }
+
+    if (!state.onboarded) {
+      return (
+        <OnboardingView
+          defaultName={state.studentName}
+          onComplete={(track, name, year, score) => {
+            completeOnboarding(track, name, year, score);
+            setActiveStream(track === 'NEET' ? 'NEET' : 'JEE_MAIN');
+            showToast(`Welcome ${name}! ${track} workspace ready.`);
+          }}
+        />
+      );
+    }
+
+    return (
+      <>
+        <LayoutShell
         showHeader={isHomePage}
         showBottomNav={showBottomBar}
         activeTab={activeTab}
@@ -450,9 +656,7 @@ export function App() {
           setPracticeSetsOpen(false);
           setActivePractice(null);
           setActiveResult(null);
-          showToast(
-            `Switched to ${s === 'NEET' ? 'NEET' : s === 'JEE_MAIN' ? 'JEE Main' : 'JEE Advanced'}`
-          );
+          showToast(`Switched to ${s === 'NEET' ? 'NEET' : 'JEE Main'}`);
         }}
         theme={state.theme}
         onToggleTheme={toggleTheme}
@@ -474,21 +678,26 @@ export function App() {
         }}
       >
         {activeResult && (
-          <ExamResultView
-            studentName={state.studentName}
-            attempt={activeResult}
-            examMeta={allLiveExams.find((e) => e.id === activeResult.examId)}
-            onBack={closeResultView}
-            onOpenStudyPlan={() => {
-              setActiveResult(null);
-              setActiveSection(null);
-              setActiveTab('plan');
-            }}
-            onShowToast={showToast}
-          />
+          <Suspense fallback={<RankPulseLoader visible label="Loading Result..." />}>
+            <ExamResultView
+              studentName={state.studentName}
+              userEmail={state.userEmail}
+              attempt={activeResult}
+              examMeta={allLiveExams.find((e) => e.id === activeResult.examId)}
+              showPredictedPercentile={appSettings.showPredictedPercentile}
+              onBack={closeResultView}
+              onOpenStudyPlan={() => {
+                setActiveResult(null);
+                setActiveSection(null);
+                setActiveTab('plan');
+              }}
+              onShowToast={showToast}
+            />
+          </Suspense>
         )}
 
-        <div className={isOverlayOpen ? 'hidden' : 'space-y-3.5'}>
+        <Suspense fallback={<RankPulseLoader visible label="Loading View..." />}>
+          <div className={isOverlayOpen ? 'hidden' : 'space-y-3.5'}>
           {activeSection === 'pyqs' || chapterwiseOpen || activeTab === 'pyqs' ? (
             <ChapterwisePyqsView
               track={state.track}
@@ -515,6 +724,25 @@ export function App() {
                 setActiveSection(null);
                 setActiveTab('home');
               }}
+            />
+          ) : activeSection === 'exemplar' ? (
+            <ExemplarHubView
+              onLaunchPractice={(title, qs, initialIndex = 0) =>
+                runWithLoader('Launching Exemplar', `${title} · ${qs.length} Questions`, () =>
+                  openPracticeSession(title, qs, initialIndex, { isExemplar: true })
+                )
+              }
+              onBack={() => setActiveSection(null)}
+            />
+          ) : activeSection === 'mega' ? (
+            <SundayMegaTestView
+              track={state.track}
+              exam={sundayMegaExam}
+              attempt={sundayMegaAttempt}
+              userEmail={state.userEmail}
+              onBack={() => setActiveSection(null)}
+              onStartExam={handleStartLiveExam}
+              onOpenResult={openResultView}
             />
           ) : activeSection === 'syllabus' ? (
             <ExamSyllabusView
@@ -553,10 +781,41 @@ export function App() {
               dailyProgress={state.dailyProgress ?? {}}
               onBack={() => setActiveSection(null)}
             />
+          ) : activeSection === 'goals' ? (
+            <DailyGoalsView
+              dailyProgress={state.dailyProgress ?? {}}
+              dailyGoals={state.dailyGoals ?? { pyqTarget: 0, testTarget: 0 }}
+              onUpdateGoals={(updates) => {
+                setDailyGoals(updates);
+                showToast('Daily goal updated!');
+              }}
+              onStartPractice={() => setActiveSection('pyqs')}
+              onStartTest={() => {
+                setActiveSection(null);
+                setActiveTab('exams');
+              }}
+              onBack={() => setActiveSection(null)}
+            />
           ) : activeSection === 'settings' ? (
             <SettingsView
               theme={state.theme}
+              settings={appSettings}
               onToggleTheme={toggleTheme}
+              onUpdateSettings={updateSettings}
+              onDeleteAllData={async () => {
+                await deleteAllUserData();
+                setActiveSection(null);
+                setActiveTab('home');
+                setLoginSkipped(false);
+                showToast('All your RankPulse data has been permanently deleted.');
+              }}
+              onShowToast={showToast}
+              onBack={() => setActiveSection(null)}
+            />
+          ) : activeSection === 'privacy' || activeSection === 'terms' ? (
+            <LegalDocsView
+              doc={activeSection}
+              onSwitchDoc={(doc) => setActiveSection(doc)}
               onBack={() => setActiveSection(null)}
             />
           ) : practiceSetsOpen ? (
@@ -595,11 +854,7 @@ export function App() {
                   completedTaskIds={state.completedTaskIds}
                   streakDays={state.streakDays}
                   onNavigateTab={setActiveTab}
-                  onStartExam={(exam) =>
-                    runWithLoader('Entering Exam Hall', `${exam.title} · ${exam.totalMarks} Marks`, () =>
-                      setActiveExam(exam)
-                    )
-                  }
+                  onStartExam={handleStartLiveExam}
                   onOpenResult={openResultView}
                   onStartMixedDrill={handleStartMixedDrill}
                   onOpenPricing={() => setPricingOpen(true)}
@@ -615,12 +870,9 @@ export function App() {
                   exams={allLiveExams}
                   attempts={trackAttempts}
                   planTier={state.planTier}
+                  userEmail={state.userEmail}
                   onBack={() => setActiveTab('home')}
-                  onStartExam={(exam) =>
-                    runWithLoader('Entering Exam Hall', `${exam.title} · ${exam.totalMarks} Marks`, () =>
-                      setActiveExam(exam)
-                    )
-                  }
+                  onStartExam={handleStartLiveExam}
                   onOpenResult={openResultView}
                   onOpenPricing={() => setPricingOpen(true)}
                   onOpenOwnerPortal={() => setOwnerPortalOpen(true)}
@@ -633,8 +885,11 @@ export function App() {
                   latestAttempt={latestAttempt}
                   mistakes={state.mistakes}
                   completedTaskIds={state.completedTaskIds}
+                  nextExam={nextRecoveryExam}
                   onToggleTask={toggleTaskComplete}
                   onExecuteTask={handleExecutePlanTask}
+                  onStartNextExam={handleStartLiveExam}
+                  onBack={() => setActiveTab('home')}
                 />
               )}
 
@@ -647,30 +902,43 @@ export function App() {
                   onOpenPricing={() => setPricingOpen(true)}
                   onOpenOwnerPortal={() => setOwnerPortalOpen(true)}
                   onOpenSettings={() => setActiveSection('settings')}
+                  onOpenPrivacy={() => setActiveSection('privacy')}
+                  onOpenTerms={() => setActiveSection('terms')}
                   onResetDemo={resetAllDemoData}
                   onShowToast={showToast}
                 />
               )}
             </>
           )}
-        </div>
+          </div>
+        </Suspense>
       </LayoutShell>
 
       {/* Full-Screen Distraction-Free Practice Session Overlay (Matching Screenshot 1 Layout) */}
       {activePractice && (
         <div className="fixed inset-0 z-[70] h-[100dvh] w-screen overflow-hidden bg-[#070A0F] flex items-center justify-center p-0 sm:p-3 select-none">
           <div className="w-full max-w-[420px] h-full sm:h-[844px] sm:max-h-[92vh] bg-[#FAFAFB] dark:bg-[#0B0D10] text-[#0F172A] dark:text-[#F8FAFC] flex flex-col relative overflow-hidden sm:rounded-[44px] sm:border-[8px] sm:border-[#1E2533] sm:shadow-[0_0_60px_-15px_rgba(0,0,0,0.85)]">
-            <PracticeSessionView
-              title={activePractice.title}
-              questions={activePractice.questions}
-              initialIndex={activePractice.initialIndex}
-              bookmarks={state.bookmarks}
-              mistakes={state.mistakes}
-              onToggleBookmark={toggleBookmark}
-              onRecordAnswer={recordAnswer}
-              onTagMistakeReason={tagMistakeReason}
-              onExit={closePracticeSession}
-            />
+            <Suspense fallback={<RankPulseLoader visible label="Opening Practice..." />}>
+              <PracticeSessionView
+                title={activePractice.title}
+                questions={activePractice.questions}
+                initialIndex={activePractice.initialIndex}
+                isExemplar={activePractice.isExemplar}
+                planTier={state.planTier}
+                bookmarks={state.bookmarks}
+                mistakes={state.mistakes}
+                onToggleBookmark={toggleBookmark}
+                onRecordAnswer={(q, isCorrect, timeSpentSec) => {
+                  if (activePlanTaskId) {
+                    planTaskSolvedRef.current = true;
+                  }
+                  recordAnswer(q, isCorrect, timeSpentSec);
+                }}
+                onTagMistakeReason={tagMistakeReason}
+                onOpenPricing={() => setPricingOpen(true)}
+                onExit={closePracticeSession}
+              />
+            </Suspense>
           </div>
         </div>
       )}
@@ -679,71 +947,79 @@ export function App() {
       {activeExam && (
         <div className="fixed inset-0 z-[70] h-[100dvh] w-screen overflow-hidden bg-[#070A0F] flex items-center justify-center p-0 sm:p-3 select-none">
           <div className="w-full max-w-[420px] h-full sm:h-[844px] sm:max-h-[92vh] bg-[#FAFAFB] dark:bg-[#0B0D10] text-[#0F172A] dark:text-[#F8FAFC] flex flex-col relative overflow-hidden sm:rounded-[44px] sm:border-[8px] sm:border-[#1E2533] sm:shadow-[0_0_60px_-15px_rgba(0,0,0,0.85)]">
-            <ExamHallView
-              exam={activeExam}
-              questions={
-                activeExamQuestionsOverride && activeExamQuestionsOverride.length > 0
-                  ? activeExamQuestionsOverride
-                  : getQuestionsForExam(activeExam, allQuestions)
-              }
-              onFinishExam={(responses, spentMin) => {
-                const currentExamQuestions =
-                  activeExamQuestionsOverride && activeExamQuestionsOverride.length > 0
-                    ? activeExamQuestionsOverride
-                    : getQuestionsForExam(activeExam, allQuestions);
-                const newAttempt = submitLiveExam(
-                  activeExam.id,
-                  activeExam.title,
-                  activeExam.track,
-                  currentExamQuestions,
-                  responses,
-                  spentMin
-                );
-                setActiveExam(null);
-                setActiveExamQuestionsOverride(null);
-                openResultView(newAttempt);
-                showToast('Copy evaluated! Rank & 3-Day Plan updated.');
-              }}
-              onExitExam={() => {
-                setActiveExam(null);
-                setActiveExamQuestionsOverride(null);
-              }}
-            />
+            <Suspense fallback={<RankPulseLoader visible label="Opening Exam Hall..." />}>
+              <ExamHallView
+                exam={activeExam}
+                timeFormat={appSettings.timeFormat}
+                proctored
+                unitHints={activeExamUnitHints}
+                questions={activeExamStrippedQuestions}
+                onFinishExam={(responses, spentMin, antiCheat) => {
+                  const newAttempt = submitLiveExam(
+                    activeExam.id,
+                    activeExam.title,
+                    activeExam.track,
+                    activeExamRawQuestions,
+                    responses,
+                    spentMin,
+                    antiCheat
+                  );
+                  setActiveExam(null);
+                  setActiveExamQuestionsOverride(null);
+                  openResultView(newAttempt);
+                  showToast(
+                    antiCheat?.flagged
+                      ? 'Submitted (flagged by proctor — excluded from prize leaderboard).'
+                      : 'Copy evaluated! Rank & 3-Day Plan updated.'
+                  );
+                }}
+                onExitExam={() => {
+                  setActiveExam(null);
+                  setActiveExamQuestionsOverride(null);
+                }}
+              />
+            </Suspense>
           </div>
         </div>
       )}
 
       {/* Owner / Admin Portal Modal */}
-      <OwnerAdminPortal
-        isOpen={ownerPortalOpen}
-        onClose={() => setOwnerPortalOpen(false)}
-        activeTrack={state.track}
-        ownerContent={state.ownerContent ?? { customQuestions: [], customLiveExams: [], customMixedSets: [] }}
-        onAddQuestion={addCustomQuestion}
-        onAddBulkQuestions={addBulkQuestions}
-        onDeleteQuestion={deleteCustomQuestion}
-        onAddLiveExam={addCustomLiveExam}
-        onDeleteLiveExam={deleteCustomLiveExam}
-        onToggleExamStatus={toggleLiveExamStatus}
-        onAddMixedSet={addCustomMixedSet}
-        onDeleteMixedSet={deleteCustomMixedSet}
-        onResetOwnerContent={resetOwnerContent}
-        onToast={showToast}
-      />
+      {ownerPortalOpen && (
+        <Suspense fallback={<RankPulseLoader visible label="Loading Portal..." />}>
+          <OwnerAdminPortal
+            isOpen={ownerPortalOpen}
+            onClose={() => setOwnerPortalOpen(false)}
+            activeTrack={state.track}
+            ownerContent={state.ownerContent ?? { customQuestions: [], customLiveExams: [], customMixedSets: [] }}
+            onAddQuestion={addCustomQuestion}
+            onAddBulkQuestions={addBulkQuestions}
+            onDeleteQuestion={deleteCustomQuestion}
+            onAddLiveExam={addCustomLiveExam}
+            onDeleteLiveExam={deleteCustomLiveExam}
+            onToggleExamStatus={toggleLiveExamStatus}
+            onAddMixedSet={addCustomMixedSet}
+            onDeleteMixedSet={deleteCustomMixedSet}
+            onResetOwnerContent={resetOwnerContent}
+            onToast={showToast}
+          />
+        </Suspense>
+      )}
 
       {pricingOpen && (
-        <PricingModal
-          currentTier={state.planTier}
-          onSelectTier={(tier) => {
-            setPlanTier(tier);
-            showToast(
-              tier === 'PRO_499'
-                ? 'All 15 Live Exams + AI Plan Unlocked! 🎉'
-                : '20-Yr PYQ Mastery Pass Unlocked! 🎉'
-            );
-          }}
-          onClose={() => setPricingOpen(false)}
-        />
+        <Suspense fallback={<RankPulseLoader visible label="Loading Plans..." />}>
+          <PricingModal
+            currentTier={state.planTier}
+            onSelectTier={(tier) => {
+              setPlanTier(tier);
+              showToast(
+                tier === 'PRO_499'
+                  ? 'All 15 Live Exams + AI Plan Unlocked! 🎉'
+                  : '20-Yr PYQ Mastery Pass Unlocked! 🎉'
+              );
+            }}
+            onClose={() => setPricingOpen(false)}
+          />
+        </Suspense>
       )}
 
       {profileOpen && (
@@ -780,6 +1056,41 @@ export function App() {
           {toast}
         </div>
       )}
+    </>
+    );
+  };
+
+  if (splashStage === 'done') {
+    return <>{renderAppContent()}</>;
+  }
+
+  return (
+    <>
+      {/* Layer 0: Pure AMOLED Black Backdrop behind expanding portal */}
+      <div className="fixed inset-0 z-[100] bg-[#000000]" aria-hidden="true" />
+
+      {/* Layer 1: Live App / Home Page clipped to center point, then opening from middle */}
+      <div
+        className={
+          splashStage === 'revealing'
+            ? 'fixed inset-0 z-[110] pointer-events-none animate-portal-reveal'
+            : 'fixed inset-0 z-[110] pointer-events-none opacity-0'
+        }
+        style={
+          splashStage === 'active'
+            ? { clipPath: 'circle(0% at 50% 50%)', WebkitClipPath: 'circle(0% at 50% 50%)' }
+            : undefined
+        }
+      >
+        {renderAppContent()}
+      </div>
+
+      {/* Layer 2: Premium Splash Foreground ("RankPulse" -> "Learn to Infinity" + miracle line -> ∞ -> Portal Ring) */}
+      <RankPulseSplash
+        stage={splashStage}
+        onStartReveal={handleSplashStartReveal}
+        onComplete={handleSplashComplete}
+      />
     </>
   );
 }

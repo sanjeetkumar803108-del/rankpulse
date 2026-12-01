@@ -1,0 +1,2060 @@
+[
+  {
+    "id": "exemplar-12-math-03-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If a matrix has $28$ elements, what are the possible orders it can have? What if it has $13$ elements?",
+    "numericalAnswer": "For 28 elements: $1 \\times 28, 28 \\times 1, 2 \\times 14, 14 \\times 2, 4 \\times 7, 7 \\times 4$. For 13 elements: $1 \\times 13, 13 \\times 1$.",
+    "solutionSteps": [
+      "If a matrix is of order $m \\times n$, it has $mn$ elements.",
+      "For $28$ elements, find all ordered pairs $(m, n)$ of positive integers with $mn = 28$: $(1, 28), (28, 1), (2, 14), (14, 2), (4, 7), (7, 4)$.",
+      "Since $13$ is prime, its only positive factor pairs are $(1, 13)$ and $(13, 1)$, so the possible orders are $1 \\times 13$ and $13 \\times 1$."
+    ],
+    "hinglishMentorNote": "Number of elements = rows × columns, isliye factors ke sabhi ordered pairs check karo.",
+    "shortcutTrick": "Prime number of elements always gives exactly $2$ possible orders: $1 \\times p$ and $p \\times 1$."
+  },
+  {
+    "id": "exemplar-12-math-03-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In the matrix $A = \\begin{bmatrix} a & x & 2 \\\\ 1 & 2 & -y \\\\ 0 & 5 & \\frac{5}{3} \\end{bmatrix}$ (of order $3 \\times 3$), write: (i) The order of the matrix $A$, (ii) The number of elements, (iii) The elements $a_{23}, a_{31}, a_{12}$.",
+    "numericalAnswer": "(i) $3 \\times 3$, (ii) $9$, (iii) $a_{23} = -y$, $a_{31} = 0$, $a_{12} = x$",
+    "solutionSteps": [
+      "The matrix $A$ has $3$ rows and $3$ columns, so its order is $3 \\times 3$.",
+      "Total number of elements $= 3 \\times 3 = 9$.",
+      "Reading $a_{ij}$ (row $i$, column $j$): $a_{23} = -y$, $a_{31} = 0$, and $a_{12} = x$."
+    ],
+    "hinglishMentorNote": "Subscript $a_{ij}$ mein pehla index row aur doosra column hota hai.",
+    "shortcutTrick": "Row-first, column-second ($R \\times C$) yaad rakho."
+  },
+  {
+    "id": "exemplar-12-math-03-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Construct a $2 \\times 2$ matrix $A = [a_{ij}]$ where (i) $a_{ij} = \\frac{(i - 2j)^2}{2}$, (ii) $a_{ij} = |-2i + 3j|$.",
+    "numericalAnswer": "(i) $\\begin{bmatrix} \\frac{1}{2} & \\frac{9}{2} \\\\ 0 & 2 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & 4 \\\\ 1 & 2 \\end{bmatrix}$",
+    "solutionSteps": [
+      "For (i): $a_{11} = \\frac{(1-2)^2}{2} = \\frac{1}{2}$, $a_{12} = \\frac{(1-4)^2}{2} = \\frac{9}{2}$, $a_{21} = \\frac{(2-2)^2}{2} = 0$, $a_{22} = \\frac{(2-4)^2}{2} = 2$.",
+      "Thus $A = \\begin{bmatrix} 1/2 & 9/2 \\\\ 0 & 2 \\end{bmatrix}$.",
+      "For (ii): $a_{11} = |-2+3| = 1$, $a_{12} = |-2+6| = 4$, $a_{21} = |-4+3| = 1$, $a_{22} = |-4+6| = 2$.",
+      "Thus $A = \\begin{bmatrix} 1 & 4 \\\\ 1 & 2 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Har $(i, j)$ pair ke liye $i, j \\in \\{1, 2\\}$ put karke elements nikalo.",
+    "shortcutTrick": "Modulus $|\\cdot|$ always makes the result non-negative."
+  },
+  {
+    "id": "exemplar-12-math-03-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Construct a $3 \\times 2$ matrix whose elements are given by $a_{ij} = e^{ix} \\sin(jx)$.",
+    "numericalAnswer": "$\\begin{bmatrix} e^x \\sin x & e^x \\sin 2x \\\\ e^{2x} \\sin x & e^{2x} \\sin 2x \\\\ e^{3x} \\sin x & e^{3x} \\sin 2x \\end{bmatrix}$",
+    "solutionSteps": [
+      "A $3 \\times 2$ matrix has $i \\in \\{1, 2, 3\\}$ and $j \\in \\{1, 2\\}$.",
+      "Substitute $i$ and $j$ into $a_{ij} = e^{ix} \\sin(jx)$ for each row.",
+      "Row 1: $e^x \\sin x, e^x \\sin 2x$; Row 2: $e^{2x} \\sin x, e^{2x} \\sin 2x$; Row 3: $e^{3x} \\sin x, e^{3x} \\sin 2x$."
+    ],
+    "hinglishMentorNote": "Row index $i$ exponential mein hai aur column index $j$ sine ke angle mein.",
+    "shortcutTrick": "Row-wise $e^{ix}$ common factor ki tarah behave karta hai."
+  },
+  {
+    "id": "exemplar-12-math-03-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find values of $a$ and $b$ if $A = B$, where $A = \\begin{bmatrix} a+4 & 3b \\\\ 8 & -6 \\end{bmatrix}$ and $B = \\begin{bmatrix} 2a+2 & b^2+2 \\\\ 8 & b^2-5b \\end{bmatrix}$.",
+    "numericalAnswer": "$a = 2, b = 2$",
+    "solutionSteps": [
+      "Equating corresponding entries of $A$ and $B$:",
+      "$a + 4 = 2a + 2 \\implies a = 2$.",
+      "$3b = b^2 + 2 \\implies b^2 - 3b + 2 = 0 \\implies b = 1$ or $b = 2$.",
+      "Also $-6 = b^2 - 5b \\implies b^2 - 5b + 6 = 0 \\implies b = 2$ or $b = 3$.",
+      "The common value satisfying both equations is $b = 2$. Hence $a = 2, b = 2$."
+    ],
+    "hinglishMentorNote": "Dono quadratic equations se common $b$ ki value leni zaroori hai.",
+    "shortcutTrick": "Check $b=2$ in both $3b = b^2+2$ and $b^2-5b=-6$."
+  },
+  {
+    "id": "exemplar-12-math-03-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If possible, find the sum of the matrices $A$ and $B$, where $A = \\begin{bmatrix} \\sqrt{3} & 1 \\\\ 2 & 3 \\end{bmatrix}$ and $B = \\begin{bmatrix} x & y & z \\\\ a & b & 6 \\end{bmatrix}$.",
+    "numericalAnswer": "Not possible",
+    "solutionSteps": [
+      "Matrix $A$ has order $2 \\times 2$, while matrix $B$ has order $2 \\times 3$.",
+      "Matrix addition $A + B$ is defined only when both matrices have the same order.",
+      "Since $2 \\times 2 \\neq 2 \\times 3$, $A + B$ is not possible."
+    ],
+    "hinglishMentorNote": "Do matrices tabhi add ho sakte hain jab unka order bilkul same ho.",
+    "shortcutTrick": "Different number of columns $\\implies$ sum not defined."
+  },
+  {
+    "id": "exemplar-12-math-03-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $X = \\begin{bmatrix} 3 & 1 & -1 \\\\ 5 & -2 & -3 \\end{bmatrix}$ and $Y = \\begin{bmatrix} 2 & 1 & -1 \\\\ 7 & 2 & 4 \\end{bmatrix}$, find (i) $X + Y$, (ii) $2X - 3Y$, (iii) a matrix $Z$ such that $X + Y + Z$ is a zero matrix.",
+    "numericalAnswer": "(i) $\\begin{bmatrix} 5 & 2 & -2 \\\\ 12 & 0 & 1 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 0 & -1 & 1 \\\\ -11 & -10 & -18 \\end{bmatrix}$, (iii) $\\begin{bmatrix} -5 & -2 & 2 \\\\ -12 & 0 & -1 \\end{bmatrix}$",
+    "solutionSteps": [
+      "(i) $X + Y = \\begin{bmatrix} 3+2 & 1+1 & -1-1 \\\\ 5+7 & -2+2 & -3+4 \\end{bmatrix} = \\begin{bmatrix} 5 & 2 & -2 \\\\ 12 & 0 & 1 \\end{bmatrix}$.",
+      "(ii) $2X - 3Y = \\begin{bmatrix} 6 & 2 & -2 \\\\ 10 & -4 & -6 \\end{bmatrix} - \\begin{bmatrix} 6 & 3 & -3 \\\\ 21 & 6 & 12 \\end{bmatrix} = \\begin{bmatrix} 0 & -1 & 1 \\\\ -11 & -10 & -18 \\end{bmatrix}$.",
+      "(iii) $X + Y + Z = O \\implies Z = -(X + Y) = \\begin{bmatrix} -5 & -2 & 2 \\\\ -12 & 0 & -1 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Part (iii) ke liye sirf part (i) ke har element ka sign flip karna hai.",
+    "shortcutTrick": "$Z = -(X + Y)$ directly from part (i)."
+  },
+  {
+    "id": "exemplar-12-math-03-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find non-zero values of $x$ satisfying the matrix equation: $x\\begin{bmatrix} 2x & 2 \\\\ 3 & x \\end{bmatrix} + 2\\begin{bmatrix} 8 & 5x \\\\ 4 & 4x \\end{bmatrix} = 2\\begin{bmatrix} x^2+8 & 24 \\\\ 10 & 6x \\end{bmatrix}$.",
+    "numericalAnswer": "$x = 4$",
+    "solutionSteps": [
+      "Simplifying the LHS: $\\begin{bmatrix} 2x^2+16 & 2x+10x \\\\ 3x+8 & x^2+8x \\end{bmatrix} = \\begin{bmatrix} 2x^2+16 & 12x \\\\ 3x+8 & x^2+8x \\end{bmatrix}$.",
+      "Equating to RHS $\\begin{bmatrix} 2x^2+16 & 48 \\\\ 20 & 12x \\end{bmatrix}$:",
+      "$12x = 48 \\implies x = 4$, $3x + 8 = 20 \\implies x = 4$, and $x^2 + 8x = 12x \\implies x(x-4) = 0$.",
+      "Since $x \\neq 0$, we get $x = 4$."
+    ],
+    "hinglishMentorNote": "Sabhi corresponding equations ko satisfy karne wali non-zero value choose karo.",
+    "shortcutTrick": "$12x = 48$ gives $x = 4$ immediately; verify in the remaining entries."
+  },
+  {
+    "id": "exemplar-12-math-03-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 1 \\end{bmatrix}$ and $B = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix}$, show that $(A + B)(A - B) \\neq A^2 - B^2$.",
+    "numericalAnswer": "Proven: $(A+B)(A-B) = \\begin{bmatrix} 0 & 0 \\\\ 2 & 0 \\end{bmatrix} \\neq \\begin{bmatrix} 2 & 1 \\\\ 1 & 3 \\end{bmatrix} = A^2 - B^2$",
+    "solutionSteps": [
+      "Compute $A + B = \\begin{bmatrix} 0 & 0 \\\\ 2 & 1 \\end{bmatrix}$ and $A - B = \\begin{bmatrix} 0 & 2 \\\\ 0 & 1 \\end{bmatrix}$.",
+      "Multiply to get $(A + B)(A - B) = \\begin{bmatrix} 0 & 0 \\\\ 2 & 1 \\end{bmatrix}\\begin{bmatrix} 0 & 2 \\\\ 0 & 1 \\end{bmatrix} = \\begin{bmatrix} 0 & 0 \\\\ 0 & 5 \\end{bmatrix}$.",
+      "Next, compute $A^2 = \\begin{bmatrix} 1 & 1 \\\\ 1 & 2 \\end{bmatrix}$ and $B^2 = \\begin{bmatrix} -1 & 0 \\\\ 0 & -1 \\end{bmatrix}$, which gives $A^2 - B^2 = \\begin{bmatrix} 2 & 1 \\\\ 1 & 3 \\end{bmatrix}$.",
+      "Comparing the two results, $\\begin{bmatrix} 0 & 0 \\\\ 0 & 5 \\end{bmatrix} \\neq \\begin{bmatrix} 2 & 1 \\\\ 1 & 3 \\end{bmatrix}$, hence $(A + B)(A - B) \\neq A^2 - B^2$."
+    ],
+    "hinglishMentorNote": "Matrix algebra mein $(A+B)(A-B) = A^2 - AB + BA - B^2$ hota hai, jo $A^2 - B^2$ tabhi hota hai jab $AB = BA$.",
+    "shortcutTrick": "Check $AB \\neq BA$ to see why the identity fails."
+  },
+  {
+    "id": "exemplar-12-math-03-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $x$ if $\\begin{bmatrix} 1 & x & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 3 & 2 \\\\ 2 & 5 & 1 \\\\ 15 & 3 & 2 \\end{bmatrix} \\begin{bmatrix} 1 \\\\ 2 \\\\ x \\end{bmatrix} = O$.",
+    "numericalAnswer": "$x = -2, -14$",
+    "solutionSteps": [
+      "Multiply the first two matrices: $\\begin{bmatrix} 1+2x+15 & 3+5x+3 & 2+x+2 \\end{bmatrix} = \\begin{bmatrix} 2x+16 & 5x+6 & x+4 \\end{bmatrix}$.",
+      "Multiply with $\\begin{bmatrix} 1 \\\\ 2 \\\\ x \\end{bmatrix}$: $(2x+16)(1) + (5x+6)(2) + (x+4)x = 0$.",
+      "Simplify: $x^2 + 16x + 28 = 0 \\implies (x + 2)(x + 14) = 0$.",
+      "Hence $x = -2$ or $x = -14$."
+    ],
+    "hinglishMentorNote": "Order $(1 \\times 3)(3 \\times 3)(3 \\times 1) = 1 \\times 1$ scalar equation banega.",
+    "shortcutTrick": "Factorize $x^2 + 16x + 28 = (x+2)(x+14)$."
+  },
+  {
+    "id": "exemplar-12-math-03-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $A = \\begin{bmatrix} 5 & 3 \\\\ -1 & -2 \\end{bmatrix}$ satisfies the equation $A^2 - 3A - 7I = O$ and hence find $A^{-1}$.",
+    "numericalAnswer": "$A^{-1} = \\frac{1}{7}\\begin{bmatrix} 2 & 3 \\\\ -1 & -5 \\end{bmatrix}$",
+    "solutionSteps": [
+      "$A^2 = \\begin{bmatrix} 5 & 3 \\\\ -1 & -2 \\end{bmatrix}\\begin{bmatrix} 5 & 3 \\\\ -1 & -2 \\end{bmatrix} = \\begin{bmatrix} 22 & 9 \\\\ -3 & 1 \\end{bmatrix}$.",
+      "$A^2 - 3A - 7I = \\begin{bmatrix} 22 & 9 \\\\ -3 & 1 \\end{bmatrix} - \\begin{bmatrix} 15 & 9 \\\\ -3 & -6 \\end{bmatrix} - \\begin{bmatrix} 7 & 0 \\\\ 0 & 7 \\end{bmatrix} = \\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix} = O$.",
+      "Multiply by $A^{-1}$: $A - 3I - 7A^{-1} = O \\implies A^{-1} = \\frac{1}{7}(A - 3I) = \\frac{1}{7}\\begin{bmatrix} 2 & 3 \\\\ -1 & -5 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Cayley-Hamilton equation se $A^{-1}$ nikalne ke liye poori equation ko $A^{-1}$ se multiply karo.",
+    "shortcutTrick": "Direct check: $\\det(A) = -7$, so $A^{-1} = -\\frac{1}{7}\\begin{bmatrix} -2 & -3 \\\\ 1 & 5 \\end{bmatrix}$."
+  },
+  {
+    "id": "exemplar-12-math-03-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the matrix $A$ satisfying the matrix equation: $\\begin{bmatrix} 2 & 1 \\\\ 3 & 2 \\end{bmatrix} A \\begin{bmatrix} -3 & 2 \\\\ 5 & -3 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$.",
+    "numericalAnswer": "$A = \\begin{bmatrix} 1 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+    "solutionSteps": [
+      "Let $P = \\begin{bmatrix} 2 & 1 \\\\ 3 & 2 \\end{bmatrix}$ and $Q = \\begin{bmatrix} -3 & 2 \\\\ 5 & -3 \\end{bmatrix}$, so $PAQ = I \\implies A = P^{-1} I Q^{-1} = P^{-1} Q^{-1}$.",
+      "$P^{-1} = \\begin{bmatrix} 2 & -1 \\\\ -3 & 2 \\end{bmatrix}$ (since $|P| = 1$) and $Q^{-1} = \\begin{bmatrix} 3 & 2 \\\\ 5 & 3 \\end{bmatrix}$ (since $|Q| = -1$).",
+      "Therefore $A = \\begin{bmatrix} 2 & -1 \\\\ -3 & 2 \\end{bmatrix}\\begin{bmatrix} 3 & 2 \\\\ 5 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & 1 \\\\ 1 & 0 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "$PAQ = I$ mein pre-multiply by $P^{-1}$ aur post-multiply by $Q^{-1}$ karo.",
+    "shortcutTrick": "$2 \\times 2$ inverse: swap diagonal, negate off-diagonal, divide by $\\det$."
+  },
+  {
+    "id": "exemplar-12-math-03-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $A$, if $\\begin{bmatrix} 4 \\\\ 1 \\\\ 3 \\end{bmatrix} A = \\begin{bmatrix} -4 & 8 & 4 \\\\ -1 & 2 & 1 \\\\ -3 & 6 & 3 \\end{bmatrix}$.",
+    "numericalAnswer": "$A = \\begin{bmatrix} -1 & 2 & 1 \\end{bmatrix}$",
+    "solutionSteps": [
+      "The left matrix is $3 \\times 1$ and the product is $3 \\times 3$, so $A$ must be a $1 \\times 3$ matrix: $A = \\begin{bmatrix} x & y & z \\end{bmatrix}$.",
+      "Then $\\begin{bmatrix} 4 \\\\ 1 \\\\ 3 \\end{bmatrix}\\begin{bmatrix} x & y & z \\end{bmatrix} = \\begin{bmatrix} 4x & 4y & 4z \\\\ x & y & z \\\\ 3x & 3y & 3z \\end{bmatrix}$.",
+      "Comparing with the second row of the RHS gives $x = -1, y = 2, z = 1$.",
+      "Thus $A = \\begin{bmatrix} -1 & 2 & 1 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Sabse pehle $A$ ka order decide karo: $(3 \\times 1)(1 \\times 3) = 3 \\times 3$.",
+    "shortcutTrick": "Second row of LHS is $1 \\cdot [x, y, z]$, so $A$ equals the second row of RHS."
+  },
+  {
+    "id": "exemplar-12-math-03-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 3 & -4 \\\\ 1 & 1 \\\\ 2 & 0 \\end{bmatrix}$ and $B = \\begin{bmatrix} 2 & 1 & 2 \\\\ 1 & 2 & 4 \\end{bmatrix}$, then verify $(BA)^2 \\neq B^2 A^2$.",
+    "numericalAnswer": "Verified: $B^2$ and $A^2$ are not even defined (since $A, B$ are non-square), whereas $(BA)^2$ is defined.",
+    "solutionSteps": [
+      "Order of $A$ is $3 \\times 2$ and order of $B$ is $2 \\times 3$.",
+      "Hence $BA$ is a $2 \\times 2$ matrix: $BA = \\begin{bmatrix} 2 & 1 & 2 \\\\ 1 & 2 & 4 \\end{bmatrix}\\begin{bmatrix} 3 & -4 \\\\ 1 & 1 \\\\ 2 & 0 \\end{bmatrix} = \\begin{bmatrix} 11 & -7 \\\\ 13 & -2 \\end{bmatrix}$, so $(BA)^2 = \\begin{bmatrix} 30 & -63 \\\\ 117 & -87 \\end{bmatrix}$ exists.",
+      "However, $A^2 = A \\cdot A$ and $B^2 = B \\cdot B$ are not defined because $A$ ($3 \\times 2$) and $B$ ($2 \\times 3$) are not square matrices.",
+      "Therefore $(BA)^2 \\neq B^2 A^2$."
+    ],
+    "hinglishMentorNote": "Non-square matrices ke liye $A^2$ aur $B^2$ defined hi nahi hote!",
+    "shortcutTrick": "Check dimensions first: $(2 \\times 3)(2 \\times 3)$ is undefined."
+  },
+  {
+    "id": "exemplar-12-math-03-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If possible, find $BA$ and $AB$, where $A = \\begin{bmatrix} 2 & 1 & 2 \\\\ 1 & 2 & 4 \\end{bmatrix}$ and $B = \\begin{bmatrix} 4 & 1 \\\\ 2 & 3 \\\\ 1 & 2 \\end{bmatrix}$.",
+    "numericalAnswer": "$AB = \\begin{bmatrix} 12 & 9 \\\\ 12 & 15 \\end{bmatrix}$, $BA = \\begin{bmatrix} 9 & 6 & 12 \\\\ 7 & 8 & 16 \\\\ 4 & 5 & 10 \\end{bmatrix}$",
+    "solutionSteps": [
+      "Order of $A$ is $2 \\times 3$ and $B$ is $3 \\times 2$, so both $AB$ ($2 \\times 2$) and $BA$ ($3 \\times 3$) are defined.",
+      "$AB = \\begin{bmatrix} 2(4)+1(2)+2(1) & 2(1)+1(3)+2(2) \\\\ 1(4)+2(2)+4(1) & 1(1)+2(3)+4(2) \\end{bmatrix} = \\begin{bmatrix} 12 & 9 \\\\ 12 & 15 \\end{bmatrix}$.",
+      "$BA = \\begin{bmatrix} 4(2)+1(1) & 4(1)+1(2) & 4(2)+1(4) \\\\ 2(2)+3(1) & 2(1)+3(2) & 2(2)+3(4) \\\\ 1(2)+2(1) & 1(1)+2(2) & 1(2)+2(4) \\end{bmatrix} = \\begin{bmatrix} 9 & 6 & 12 \\\\ 7 & 8 & 16 \\\\ 4 & 5 & 10 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Dono products defined hain par unke orders alag-alag ($2 \\times 2$ aur $3 \\times 3$) hain.",
+    "shortcutTrick": "$(2 \\times 3)(3 \\times 2) \\to 2 \\times 2$, $(3 \\times 2)(2 \\times 3) \\to 3 \\times 3$."
+  },
+  {
+    "id": "exemplar-12-math-03-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show by an example that for $A \\neq O$ and $B \\neq O$, we can have $AB = O$.",
+    "numericalAnswer": "Example: $A = \\begin{bmatrix} 0 & 1 \\\\ 0 & 0 \\end{bmatrix} \\neq O$, $B = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix} \\neq O$, and $AB = O$.",
+    "solutionSteps": [
+      "Let $A = \\begin{bmatrix} 0 & 1 \\\\ 0 & 0 \\end{bmatrix} \\neq O$ and $B = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix} \\neq O$.",
+      "Compute $AB = \\begin{bmatrix} 0\\cdot 1 + 1\\cdot 0 & 0\\cdot 0 + 1\\cdot 0 \\\\ 0\\cdot 1 + 0\\cdot 0 & 0\\cdot 0 + 0\\cdot 0 \\end{bmatrix} = \\begin{bmatrix} 0 & 0 \\\\ 0 & 0 \\end{bmatrix} = O$."
+    ],
+    "hinglishMentorNote": "Matrices mein zero-divisor property hold nahi karti: $AB = O$ ka matlab yeh nahi ki $A=O$ ya $B=O$.",
+    "shortcutTrick": "Take upper-triangular and lower-triangular nilpotent/rank-1 matrices."
+  },
+  {
+    "id": "exemplar-12-math-03-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Given $A = \\begin{bmatrix} 2 & 4 & 0 \\\\ 3 & 9 & 6 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & 4 \\\\ 2 & 8 \\\\ 1 & 3 \\end{bmatrix}$. Is $(AB)' = B'A'$?",
+    "numericalAnswer": "Yes, $(AB)' = B'A' = \\begin{bmatrix} 10 & 21 \\\\ 40 & 102 \\end{bmatrix}$",
+    "solutionSteps": [
+      "$AB = \\begin{bmatrix} 2+8+0 & 8+32+0 \\\\ 3+18+6 & 12+72+18 \\end{bmatrix} = \\begin{bmatrix} 10 & 40 \\\\ 27 & 102 \\end{bmatrix}$, so $(AB)' = \\begin{bmatrix} 10 & 27 \\\\ 40 & 102 \\end{bmatrix}$.",
+      "$B' = \\begin{bmatrix} 1 & 2 & 1 \\\\ 4 & 8 & 3 \\end{bmatrix}$ and $A' = \\begin{bmatrix} 2 & 3 \\\\ 4 & 9 \\\\ 0 & 6 \\end{bmatrix}$.",
+      "$B'A' = \\begin{bmatrix} 2+8+0 & 3+18+6 \\\\ 8+32+0 & 12+72+18 \\end{bmatrix} = \\begin{bmatrix} 10 & 27 \\\\ 40 & 102 \\end{bmatrix} = (AB)'$."
+    ],
+    "hinglishMentorNote": "Reversal law $(AB)' = B'A'$ hamesha hold karta hai jab $AB$ defined ho.",
+    "shortcutTrick": "Transpose of a product reverses the order of multiplication."
+  },
+  {
+    "id": "exemplar-12-math-03-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve for $x$ and $y$: $x\\begin{bmatrix} 2 \\\\ 1 \\end{bmatrix} + y\\begin{bmatrix} 3 \\\\ 5 \\end{bmatrix} + \\begin{bmatrix} -8 \\\\ -11 \\end{bmatrix} = O$.",
+    "numericalAnswer": "$x = 1, y = 2$",
+    "solutionSteps": [
+      "Writing component-wise equations: $2x + 3y - 8 = 0$ and $x + 5y - 11 = 0$.",
+      "From the second equation, $x = 11 - 5y$. Substitute into the first: $2(11 - 5y) + 3y = 8 \\implies 22 - 7y = 8 \\implies y = 2$.",
+      "Then $x = 11 - 5(2) = 1$."
+    ],
+    "hinglishMentorNote": "Do linear equations in two variables banakar solve karo.",
+    "shortcutTrick": "Check $x=1, y=2$: $2(1)+3(2)=8$ and $1+5(2)=11$."
+  },
+  {
+    "id": "exemplar-12-math-03-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $X$ and $Y$ are $2 \\times 2$ matrices, then solve the following matrix equations for $X$ and $Y$: $2X + 3Y = \\begin{bmatrix} 2 & 3 \\\\ 4 & 0 \\end{bmatrix}$, $3X + 2Y = \\begin{bmatrix} -2 & 2 \\\\ 1 & -5 \\end{bmatrix}$.",
+    "numericalAnswer": "$X = \\begin{bmatrix} -2 & 0 \\\\ -1 & -3 \\end{bmatrix}, Y = \\begin{bmatrix} 2 & 1 \\\\ 2 & 2 \\end{bmatrix}$",
+    "solutionSteps": [
+      "Multiply the first equation by $2$ and the second by $3$: $4X + 6Y = \\begin{bmatrix} 4 & 6 \\\\ 8 & 0 \\end{bmatrix}$ and $9X + 6Y = \\begin{bmatrix} -6 & 6 \\\\ 3 & -15 \\end{bmatrix}$.",
+      "Subtracting gives $5X = \\begin{bmatrix} -10 & 0 \\\\ -5 & -15 \\end{bmatrix} \\implies X = \\begin{bmatrix} -2 & 0 \\\\ -1 & -3 \\end{bmatrix}$.",
+      "Substitute $X$ into $2X + 3Y = \\begin{bmatrix} 2 & 3 \\\\ 4 & 0 \\end{bmatrix}$: $3Y = \\begin{bmatrix} 6 & 3 \\\\ 6 & 6 \\end{bmatrix} \\implies Y = \\begin{bmatrix} 2 & 1 \\\\ 2 & 2 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Bilkul simultaneous linear equations ki tarah elimination method lagao.",
+    "shortcutTrick": "Add and subtract the two equations to get $5(X+Y)$ and $X-Y$ quickly."
+  },
+  {
+    "id": "exemplar-12-math-03-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 3 & 5 \\end{bmatrix}$ and $B = \\begin{bmatrix} 7 & 3 \\end{bmatrix}$, then find a non-zero matrix $C$ such that $AC = BC$.",
+    "numericalAnswer": "$C = \\begin{bmatrix} k \\\\ 2k \\end{bmatrix}$ (or $\\begin{bmatrix} k & k \\\\ 2k & 2k \\end{bmatrix}$) for any non-zero real $k$",
+    "solutionSteps": [
+      "Let $C = \\begin{bmatrix} x \\\\ y \\end{bmatrix}$ be a $2 \\times 1$ matrix. Then $AC = BC \\implies (A - B)C = O$.",
+      "$A - B = \\begin{bmatrix} -4 & 2 \\end{bmatrix}$, so $-4x + 2y = 0 \\implies y = 2x$.",
+      "Taking $x = k \\neq 0$, we get $C = \\begin{bmatrix} k \\\\ 2k \\end{bmatrix}$ (e.g., $\\begin{bmatrix} 1 \\\\ 2 \\end{bmatrix}$)."
+    ],
+    "hinglishMentorNote": "$AC = BC \\implies (A - B)C = O$, par $A \\neq B$ ke bawajood $C \\neq O$ mil sakta hai!",
+    "shortcutTrick": "Solve $(-4)x + 2y = 0 \\implies y = 2x$."
+  },
+  {
+    "id": "exemplar-12-math-03-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Give an example of matrices $A, B$ and $C$ such that $AB = AC$, where $A$ is a non-zero matrix, but $B \\neq C$.",
+    "numericalAnswer": "$A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix}, B = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix}, C = \\begin{bmatrix} 2 & 3 \\\\ 5 & 6 \\end{bmatrix}$",
+    "solutionSteps": [
+      "Take $A = \\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix} \\neq O$, $B = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix}$, and $C = \\begin{bmatrix} 2 & 3 \\\\ 5 & 6 \\end{bmatrix}$.",
+      "Then $AB = \\begin{bmatrix} 2 & 3 \\\\ 0 & 0 \\end{bmatrix}$ and $AC = \\begin{bmatrix} 2 & 3 \\\\ 0 & 0 \\end{bmatrix}$, so $AB = AC$ even though $B \\neq C$."
+    ],
+    "hinglishMentorNote": "Matrix multiplication mein cancellation law tabhi hold karta hai jab $A$ invertible ho.",
+    "shortcutTrick": "Make $A$ singular (zero second row) and change only the second row of $B$ to get $C$."
+  },
+  {
+    "id": "exemplar-12-math-03-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 1 & 2 \\\\ -2 & 1 \\end{bmatrix}$, $B = \\begin{bmatrix} 2 & 3 \\\\ 3 & -4 \\end{bmatrix}$ and $C = \\begin{bmatrix} 1 & 0 \\\\ -1 & 0 \\end{bmatrix}$, verify: (i) $(AB)C = A(BC)$, (ii) $A(B + C) = AB + AC$.",
+    "numericalAnswer": "Verified: $(AB)C = A(BC) = \\begin{bmatrix} 3 & 0 \\\\ -11 & 0 \\end{bmatrix}$ and $A(B+C) = AB + AC = \\begin{bmatrix} 7 & -5 \\\\ -4 & -10 \\end{bmatrix}$",
+    "solutionSteps": [
+      "$AB = \\begin{bmatrix} 8 & -5 \\\\ -1 & -10 \\end{bmatrix}$, so $(AB)C = \\begin{bmatrix} 8 & -5 \\\\ -1 & -10 \\end{bmatrix}\\begin{bmatrix} 1 & 0 \\\\ -1 & 0 \\end{bmatrix} = \\begin{bmatrix} 13 & 0 \\\\ 9 & 0 \\end{bmatrix}$.",
+      "$BC = \\begin{bmatrix} -1 & 0 \\\\ 7 & 0 \\end{bmatrix}$, so $A(BC) = \\begin{bmatrix} 1 & 2 \\\\ -2 & 1 \\end{bmatrix}\\begin{bmatrix} -1 & 0 \\\\ 7 & 0 \\end{bmatrix} = \\begin{bmatrix} 13 & 0 \\\\ 9 & 0 \\end{bmatrix}$. Thus $(AB)C = A(BC)$.",
+      "$B + C = \\begin{bmatrix} 3 & 3 \\\\ 2 & -4 \\end{bmatrix}$, so $A(B+C) = \\begin{bmatrix} 7 & -5 \\\\ -4 & -10 \\end{bmatrix}$.",
+      "Also $AC = \\begin{bmatrix} -1 & 0 \\\\ -3 & 0 \\end{bmatrix}$, so $AB + AC = \\begin{bmatrix} 7 & -5 \\\\ -4 & -10 \\end{bmatrix} = A(B+C)$."
+    ],
+    "hinglishMentorNote": "Associativity aur distributivity dono ko LHS aur RHS alag-alag compute karke verify karo.",
+    "shortcutTrick": "Second column of $C$ is zero, so second column of $(AB)C$ and $A(BC)$ is immediately zero."
+  },
+  {
+    "id": "exemplar-12-math-03-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $P = \\begin{bmatrix} x & 0 & 0 \\\\ 0 & y & 0 \\\\ 0 & 0 & z \\end{bmatrix}$ and $Q = \\begin{bmatrix} a & 0 & 0 \\\\ 0 & b & 0 \\\\ 0 & 0 & c \\end{bmatrix}$, prove that $PQ = \\begin{bmatrix} xa & 0 & 0 \\\\ 0 & yb & 0 \\\\ 0 & 0 & zc \\end{bmatrix} = QP$.",
+    "numericalAnswer": "Proven: diagonal matrices of the same order commute and multiply entry-wise.",
+    "solutionSteps": [
+      "$PQ = \\begin{bmatrix} x & 0 & 0 \\\\ 0 & y & 0 \\\\ 0 & 0 & z \\end{bmatrix}\\begin{bmatrix} a & 0 & 0 \\\\ 0 & b & 0 \\\\ 0 & 0 & c \\end{bmatrix} = \\begin{bmatrix} xa & 0 & 0 \\\\ 0 & yb & 0 \\\\ 0 & 0 & zc \\end{bmatrix}$.",
+      "$QP = \\begin{bmatrix} ax & 0 & 0 \\\\ 0 & by & 0 \\\\ 0 & 0 & cz \\end{bmatrix} = \\begin{bmatrix} xa & 0 & 0 \\\\ 0 & yb & 0 \\\\ 0 & 0 & zc \\end{bmatrix}$.",
+      "Hence $PQ = QP$."
+    ],
+    "hinglishMentorNote": "Same order ke diagonal matrices hamesha commute karte hain.",
+    "shortcutTrick": "Multiply diagonal entries directly; off-diagonals stay $0$."
+  },
+  {
+    "id": "exemplar-12-math-03-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\begin{bmatrix} 2 & 1 & 3 \\end{bmatrix} \\begin{bmatrix} -1 & 0 & -1 \\\\ -1 & 1 & 0 \\\\ 0 & 1 & 1 \\end{bmatrix} \\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix} = A$, find $A$.",
+    "numericalAnswer": "$A = [-4]$",
+    "solutionSteps": [
+      "Multiply the first two matrices: $\\begin{bmatrix} 2(-1)+1(-1)+3(0) & 2(0)+1(1)+3(1) & 2(-1)+1(0)+3(1) \\end{bmatrix} = \\begin{bmatrix} -3 & 4 & 1 \\end{bmatrix}$.",
+      "Now multiply by $\\begin{bmatrix} 1 \\\\ 0 \\\\ -1 \\end{bmatrix}$: $[-3(1) + 4(0) + 1(-1)] = [-4]$.",
+      "Thus $A = [-4]$."
+    ],
+    "hinglishMentorNote": "$A$ ek $1 \\times 1$ matrix hai, isliye brackets mein $[-4]$ likhna better hai.",
+    "shortcutTrick": "Row $\\times$ Matrix $\\to$ $1 \\times 3$ row, then dot with column."
+  },
+  {
+    "id": "exemplar-12-math-03-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 2 & 1 \\end{bmatrix}$, $B = \\begin{bmatrix} 5 & 3 & 4 \\\\ 8 & 7 & 6 \\end{bmatrix}$ and $C = \\begin{bmatrix} -1 & 2 & 1 \\\\ 1 & 0 & 2 \\end{bmatrix}$, verify that $A(B + C) = AB + AC$.",
+    "numericalAnswer": "Verified: $A(B+C) = AB + AC = \\begin{bmatrix} 17 & 17 & 18 \\end{bmatrix}$",
+    "solutionSteps": [
+      "$B + C = \\begin{bmatrix} 4 & 5 & 5 \\\\ 9 & 7 & 8 \\end{bmatrix}$, so $A(B+C) = \\begin{bmatrix} 2 & 1 \\end{bmatrix}\\begin{bmatrix} 4 & 5 & 5 \\\\ 9 & 7 & 8 \\end{bmatrix} = \\begin{bmatrix} 17 & 17 & 18 \\end{bmatrix}$.",
+      "$AB = \\begin{bmatrix} 18 & 13 & 14 \\end{bmatrix}$ and $AC = \\begin{bmatrix} -1 & 4 & 4 \\end{bmatrix}$.",
+      "$AB + AC = \\begin{bmatrix} 17 & 17 & 18 \\end{bmatrix} = A(B+C)$."
+    ],
+    "hinglishMentorNote": "Dono sides $1 \\times 3$ row matrices aayenge.",
+    "shortcutTrick": "Check $2(4)+1(9) = 17$ for the first entry."
+  },
+  {
+    "id": "exemplar-12-math-03-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 1 & 0 & -1 \\\\ 2 & 1 & 3 \\\\ 0 & 1 & 1 \\end{bmatrix}$, then verify that $A^2 + A = A(A + I)$, where $I$ is the $3 \\times 3$ unit matrix.",
+    "numericalAnswer": "Verified: $A^2 + A = A(A + I) = \\begin{bmatrix} 2 & -1 & -3 \\\\ 6 & 5 & 7 \\\\ 2 & 3 & 5 \\end{bmatrix}$",
+    "solutionSteps": [
+      "$A^2 = \\begin{bmatrix} 1 & -1 & -2 \\\\ 4 & 4 & 4 \\\\ 2 & 2 & 4 \\end{bmatrix}$, so $A^2 + A = \\begin{bmatrix} 2 & -1 & -3 \\\\ 6 & 5 & 7 \\\\ 2 & 3 & 5 \\end{bmatrix}$.",
+      "$A + I = \\begin{bmatrix} 2 & 0 & -1 \\\\ 2 & 2 & 3 \\\\ 0 & 1 & 2 \\end{bmatrix}$.",
+      "$A(A+I) = \\begin{bmatrix} 2 & -1 & -3 \\\\ 6 & 5 & 7 \\\\ 2 & 3 & 5 \\end{bmatrix} = A^2 + A$."
+    ],
+    "hinglishMentorNote": "Distributive law with identity matrix $I$ verify karna hai.",
+    "shortcutTrick": "LHS aur RHS dono same $3 \\times 3$ matrix dete hain."
+  },
+  {
+    "id": "exemplar-12-math-03-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 0 & -1 & 2 \\\\ 4 & 3 & -4 \\end{bmatrix}$ and $B = \\begin{bmatrix} 4 & 0 \\\\ 1 & 3 \\\\ 2 & 6 \\end{bmatrix}$, then verify that: (i) $(A')' = A$, (ii) $(AB)' = B'A'$, (iii) $(kA)' = kA'$.",
+    "numericalAnswer": "Verified all three transpose properties.",
+    "solutionSteps": [
+      "(i) $A' = \\begin{bmatrix} 0 & 4 \\\\ -1 & 3 \\\\ 2 & -4 \\end{bmatrix}$, and taking transpose again gives $(A')' = A$.",
+      "(ii) $AB = \\begin{bmatrix} 3 & 9 \\\\ 11 & -15 \\end{bmatrix} \\implies (AB)' = \\begin{bmatrix} 3 & 11 \\\\ 9 & -15 \\end{bmatrix}$. Also $B'A' = \\begin{bmatrix} 4 & 1 & 2 \\\\ 0 & 3 & 6 \\end{bmatrix}\\begin{bmatrix} 0 & 4 \\\\ -1 & 3 \\\\ 2 & -4 \\end{bmatrix} = \\begin{bmatrix} 3 & 11 \\\\ 9 & -15 \\end{bmatrix}$.",
+      "(iii) $(kA)' = \\begin{bmatrix} 0 & 4k \\\\ -k & 3k \\\\ 2k & -4k \\end{bmatrix} = k\\begin{bmatrix} 0 & 4 \\\\ -1 & 3 \\\\ 2 & -4 \\end{bmatrix} = kA'$."
+    ],
+    "hinglishMentorNote": "Transpose ke teen basic properties ek hi question mein verify hote hain.",
+    "shortcutTrick": "Notice $B'A'$ is $2 \\times 2$, matching $(AB)'$."
+  },
+  {
+    "id": "exemplar-12-math-03-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 1 & 2 \\\\ 4 & 1 \\\\ 5 & 6 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & 2 \\\\ 6 & 4 \\\\ 7 & 3 \\end{bmatrix}$, then verify that: (i) $(2A + B)' = 2A' + B'$, (ii) $(A - B)' = A' - B'$.",
+    "numericalAnswer": "Verified: $(2A+B)' = 2A'+B' = \\begin{bmatrix} 3 & 14 & 17 \\\\ 6 & 6 & 15 \\end{bmatrix}$ and $(A-B)' = A'-B' = \\begin{bmatrix} 0 & -2 & -2 \\\\ 0 & -3 & 3 \\end{bmatrix}$",
+    "solutionSteps": [
+      "(i) $2A + B = \\begin{bmatrix} 3 & 6 \\\\ 14 & 6 \\\\ 17 & 15 \\end{bmatrix} \\implies (2A+B)' = \\begin{bmatrix} 3 & 14 & 17 \\\\ 6 & 6 & 15 \\end{bmatrix}$.",
+      "And $2A' + B' = \\begin{bmatrix} 2 & 8 & 10 \\\\ 4 & 2 & 12 \\end{bmatrix} + \\begin{bmatrix} 1 & 6 & 7 \\\\ 2 & 4 & 3 \\end{bmatrix} = \\begin{bmatrix} 3 & 14 & 17 \\\\ 6 & 6 & 15 \\end{bmatrix}$.",
+      "(ii) $A - B = \\begin{bmatrix} 0 & 0 \\\\ -2 & -3 \\\\ -2 & 3 \\end{bmatrix} \\implies (A-B)' = \\begin{bmatrix} 0 & -2 & -2 \\\\ 0 & -3 & 3 \\end{bmatrix} = A' - B'$."
+    ],
+    "hinglishMentorNote": "Linearity of transpose: $(cA + dB)' = cA' + dB'$.",
+    "shortcutTrick": "Rows of $A, B$ become columns of $A', B'$."
+  },
+  {
+    "id": "exemplar-12-math-03-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $A'A$ and $AA'$ are both symmetric matrices for any matrix $A$.",
+    "numericalAnswer": "Proven: $(A'A)' = A'(A')' = A'A$ and $(AA')' = (A')'A' = AA'$.",
+    "solutionSteps": [
+      "Let $P = A'A$. Taking transpose: $P' = (A'A)' = A'(A')' = A'A = P$. Thus $A'A$ is symmetric.",
+      "Let $Q = AA'$. Taking transpose: $Q' = (AA')' = (A')'A' = AA' = Q$. Thus $AA'$ is symmetric."
+    ],
+    "hinglishMentorNote": "Reversal law $(XY)' = Y'X'$ aur $(A')' = A$ use karo.",
+    "shortcutTrick": "Even for rectangular $A$ ($m \\times n$), $A'A$ ($n \\times n$) and $AA'$ ($m \\times m$) are square and symmetric."
+  },
+  {
+    "id": "exemplar-12-math-03-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A$ and $B$ be square matrices of the order $3 \\times 3$. Is $(AB)^2 = A^2 B^2$? Give reasons.",
+    "numericalAnswer": "Not necessarily; true only when $AB = BA$.",
+    "solutionSteps": [
+      "$(AB)^2 = (AB)(AB) = A(BA)B$.",
+      "In general, matrix multiplication is not commutative ($AB \\neq BA$), so $A(BA)B \\neq A(AB)B = A^2 B^2$.",
+      "Thus $(AB)^2 = A^2 B^2$ holds only when $A$ and $B$ commute ($AB = BA$)."
+    ],
+    "hinglishMentorNote": "General matrices commute nahi karte, isliye $(AB)^2 \\neq A^2 B^2$ in general.",
+    "shortcutTrick": "$(AB)^2 = A(BA)B$, which needs $BA = AB$ to become $A^2B^2$."
+  },
+  {
+    "id": "exemplar-12-math-03-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that if $A$ and $B$ are square matrices such that $AB = BA$, then $(A + B)^2 = A^2 + 2AB + B^2$.",
+    "numericalAnswer": "Proven using $AB = BA$.",
+    "solutionSteps": [
+      "$(A + B)^2 = (A + B)(A + B) = A^2 + AB + BA + B^2$.",
+      "Since $AB = BA$, substitute $BA = AB$ to get $A^2 + AB + AB + B^2 = A^2 + 2AB + B^2$."
+    ],
+    "hinglishMentorNote": "Distributive law se expand karke $BA = AB$ put karo.",
+    "shortcutTrick": "Commuting matrices obey all standard binomial identities."
+  },
+  {
+    "id": "exemplar-12-math-03-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A = \\begin{bmatrix} 1 & 2 \\\\ -1 & 3 \\end{bmatrix}$, $B = \\begin{bmatrix} 4 & 0 \\\\ 1 & 5 \\end{bmatrix}$, $C = \\begin{bmatrix} 2 & 0 \\\\ 1 & -2 \\end{bmatrix}$ and $a = 4, b = -2$. Show that: (a) $A + (B + C) = (A + B) + C$, (b) $A(BC) = (AB)C$, (c) $(a + b)B = aB + bB$, (d) $a(C - A) = aC - aA$, (e) $(A^T)^T = A$, (f) $(bA)^T = bA^T$, (g) $(AB)^T = B^T A^T$, (h) $(A - B)C = AC - BC$, (i) $(A - B)^T = A^T - B^T$.",
+    "numericalAnswer": "All 9 matrix algebra properties verified.",
+    "solutionSteps": [
+      "(a) Both $A+(B+C)$ and $(A+B)+C$ equal $\\begin{bmatrix} 7 & 2 \\\\ 1 & 6 \\end{bmatrix}$.",
+      "(b) $BC = \\begin{bmatrix} 8 & 0 \\\\ 7 & -10 \\end{bmatrix} \\implies A(BC) = \\begin{bmatrix} 22 & -20 \\\\ 13 & -30 \\end{bmatrix}$; $AB = \\begin{bmatrix} 6 & 10 \\\\ -1 & 15 \\end{bmatrix} \\implies (AB)C = \\begin{bmatrix} 22 & -20 \\\\ 13 & -30 \\end{bmatrix}$.",
+      "(c) $(a+b)B = 2B = \\begin{bmatrix} 8 & 0 \\\\ 2 & 10 \\end{bmatrix} = 4B - 2B = aB + bB$.",
+      "(d) $a(C-A) = 4\\begin{bmatrix} 1 & -2 \\\\ 2 & -5 \\end{bmatrix} = \\begin{bmatrix} 4 & -8 \\\\ 8 & -20 \\end{bmatrix} = 4C - 4A$.",
+      "(e)-(f) $(A^T)^T = A$ and $(bA)^T = -2\\begin{bmatrix} 1 & -1 \\\\ 2 & 3 \\end{bmatrix} = bA^T$.",
+      "(g)-(i) $(AB)^T = \\begin{bmatrix} 6 & -1 \\\\ 10 & 15 \\end{bmatrix} = B^T A^T$; $(A-B)C = \\begin{bmatrix} -4 & -4 \\\\ -6 & 4 \\end{bmatrix} = AC - BC$; $(A-B)^T = \\begin{bmatrix} -3 & -2 \\\\ 2 & -2 \\end{bmatrix} = A^T - B^T$."
+    ],
+    "hinglishMentorNote": "Yeh 9 standard matrix properties hain — exam mein inme se koi ek ya do parts aate hain.",
+    "shortcutTrick": "Compute $AB, BC, AC, A^T, B^T$ once and reuse them across parts."
+  },
+  {
+    "id": "exemplar-12-math-03-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix}$, then show that $A^2 = \\begin{bmatrix} \\cos 2\\theta & \\sin 2\\theta \\\\ -\\sin 2\\theta & \\cos 2\\theta \\end{bmatrix}$.",
+    "numericalAnswer": "Proven using double-angle identities.",
+    "solutionSteps": [
+      "$A^2 = \\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix}\\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix} = \\begin{bmatrix} \\cos^2\\theta - \\sin^2\\theta & 2\\sin\\theta\\cos\\theta \\\\ -2\\sin\\theta\\cos\\theta & \\cos^2\\theta - \\sin^2\\theta \\end{bmatrix}$.",
+      "Using $\\cos^2\\theta - \\sin^2\\theta = \\cos 2\\theta$ and $2\\sin\\theta\\cos\\theta = \\sin 2\\theta$, we get $A^2 = \\begin{bmatrix} \\cos 2\\theta & \\sin 2\\theta \\\\ -\\sin 2\\theta & \\cos 2\\theta \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Yeh 2D rotation matrix hai: angle $\\theta$ se do baar rotate karne par angle $2\\theta$ ho jaata hai.",
+    "shortcutTrick": "$R(\\theta)^n = R(n\\theta)$ for rotation matrices."
+  },
+  {
+    "id": "exemplar-12-math-03-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 0 & -x \\\\ x & 0 \\end{bmatrix}$, $B = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$ and $x^2 = -1$, then show that $(A + B)^2 = A^2 + B^2$.",
+    "numericalAnswer": "Proven: $AB + BA = O$ when $x^2 = -1$? Wait: $(A+B)^2 = O = A^2 + B^2$.",
+    "solutionSteps": [
+      "$A + B = \\begin{bmatrix} 0 & 1-x \\\\ 1+x & 0 \\end{bmatrix}$, so $(A+B)^2 = \\begin{bmatrix} 1-x^2 & 0 \\\\ 0 & 1-x^2 \\end{bmatrix}$.",
+      "Since $x^2 = -1$, $1 - x^2 = 2$, so $(A+B)^2 = \\begin{bmatrix} 2 & 0 \\\\ 0 & 2 \\end{bmatrix} = 2I$.",
+      "Also $A^2 = \\begin{bmatrix} -x^2 & 0 \\\\ 0 & -x^2 \\end{bmatrix} = I$ and $B^2 = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = I$.",
+      "Hence $A^2 + B^2 = I + I = 2I = (A + B)^2$."
+    ],
+    "hinglishMentorNote": "$x^2 = -1$ (i.e. $x = i$) ke karan $AB + BA = O$ ho jaata hai (anticommuting matrices).",
+    "shortcutTrick": "Check $A^2 = I, B^2 = I$ and $(A+B)^2 = (1-x^2)I = 2I$."
+  },
+  {
+    "id": "exemplar-12-math-03-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify that $A^2 = I$ when $A = \\begin{bmatrix} 0 & 1 & -1 \\\\ 4 & -3 & 4 \\\\ 3 & -3 & 4 \\end{bmatrix}$.",
+    "numericalAnswer": "Verified: $A^2 = I_3$.",
+    "solutionSteps": [
+      "Multiply $A$ by itself:",
+      "Row 1 of $A^2$: $[0+4-3, 0-3+3, 0+4-4] = [1, 0, 0]$.",
+      "Row 2 of $A^2$: $[0-12+12, 4+9-12, -4-12+16] = [0, 1, 0]$.",
+      "Row 3 of $A^2$: $[0-12+12, 3+9-12, -3-12+16] = [0, 0, 1]$.",
+      "Thus $A^2 = I$."
+    ],
+    "hinglishMentorNote": "Aisi matrix jiske liye $A^2 = I$ ho, involutory matrix kehlaati hai.",
+    "shortcutTrick": "$A^2 = I \\implies A^{-1} = A$."
+  },
+  {
+    "id": "exemplar-12-math-03-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by Mathematical Induction that $(A')^n = (A^n)'$, where $n \\in \\mathbb{N}$ for any square matrix $A$.",
+    "numericalAnswer": "Proven by Mathematical Induction for all $n \\in \\mathbb{N}$.",
+    "solutionSteps": [
+      "Base case $n = 1$: LHS $= (A')^1 = A'$, RHS $= (A^1)' = A'$. True for $n = 1$.",
+      "Inductive hypothesis: Assume $(A')^k = (A^k)'$ holds for some $k \\in \\mathbb{N}$.",
+      "Inductive step for $n = k + 1$: $(A^{k+1})' = (A^k \\cdot A)' = A' \\cdot (A^k)' = A' \\cdot (A')^k = (A')^{k+1}$.",
+      "By mathematical induction, $(A')^n = (A^n)'$ for all $n \\in \\mathbb{N}$."
+    ],
+    "hinglishMentorNote": "Inductive step mein reversal law $(XY)' = Y'X'$ lagta hai.",
+    "shortcutTrick": "$(A^k A)' = A' (A^k)' = A' (A')^k = (A')^{k+1}$."
+  },
+  {
+    "id": "exemplar-12-math-03-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find inverse, by elementary row operations (if possible), of the following matrices: (i) $\\begin{bmatrix} 1 & 3 \\\\ -5 & 7 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 1 & -3 \\\\ -2 & 6 \\end{bmatrix}$.",
+    "numericalAnswer": "(i) $\\frac{1}{22}\\begin{bmatrix} 7 & -3 \\\\ 5 & 1 \\end{bmatrix}$, (ii) Inverse does not exist",
+    "solutionSteps": [
+      "For (i): Write $A = IA$: $\\begin{bmatrix} 1 & 3 \\\\ -5 & 7 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} A$.",
+      "Apply $R_2 \\to R_2 + 5R_1$: $\\begin{bmatrix} 1 & 3 \\\\ 0 & 22 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 5 & 1 \\end{bmatrix} A$.",
+      "Apply $R_2 \\to \\frac{1}{22}R_2$, then $R_1 \\to R_1 - 3R_2$: $I = \\frac{1}{22}\\begin{bmatrix} 7 & -3 \\\\ 5 & 1 \\end{bmatrix} A \\implies A^{-1} = \\frac{1}{22}\\begin{bmatrix} 7 & -3 \\\\ 5 & 1 \\end{bmatrix}$.",
+      "For (ii): Apply $R_2 \\to R_2 + 2R_1$ to get $\\begin{bmatrix} 1 & -3 \\\\ 0 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 2 & 1 \\end{bmatrix} A$. Since row 2 is all zeros, inverse does not exist."
+    ],
+    "hinglishMentorNote": "Agar row operations ke dauraan poori ek row zero ho jaaye, toh matrix singular hoti hai aur inverse exist nahi karta.",
+    "shortcutTrick": "Quick check: $\\det(ii) = 6 - 6 = 0 \\implies$ no inverse."
+  },
+  {
+    "id": "exemplar-12-math-03-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\begin{bmatrix} xy & 4 \\\\ z+6 & x+y \\end{bmatrix} = \\begin{bmatrix} 8 & w \\\\ 0 & 6 \\end{bmatrix}$, then find values of $x, y, z$ and $w$.",
+    "numericalAnswer": "$x = 2, y = 4$ (or $x = 4, y = 2$), $z = -6, w = 4$",
+    "solutionSteps": [
+      "Equating corresponding entries: $w = 4$, $z + 6 = 0 \\implies z = -6$.",
+      "Also $xy = 8$ and $x + y = 6$.",
+      "Solving $x(6 - x) = 8 \\implies x^2 - 6x + 8 = 0 \\implies x = 2, 4$.",
+      "Hence $(x, y) = (2, 4)$ or $(4, 2)$, $z = -6$, $w = 4$."
+    ],
+    "hinglishMentorNote": "$x+y=6$ aur $xy=8$ se $x, y$ ke do pairs $(2,4)$ aur $(4,2)$ milenge.",
+    "shortcutTrick": "Roots of $t^2 - 6t + 8 = 0$ are $2$ and $4$."
+  },
+  {
+    "id": "exemplar-12-math-03-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 1 & 5 \\\\ 7 & 12 \\end{bmatrix}$ and $B = \\begin{bmatrix} 9 & 1 \\\\ 7 & 8 \\end{bmatrix}$, find a matrix $C$ such that $3A + 5B + 2C$ is a null matrix.",
+    "numericalAnswer": "$C = \\begin{bmatrix} -24 & -10 \\\\ -28 & -38 \\end{bmatrix}$",
+    "solutionSteps": [
+      "$3A + 5B + 2C = O \\implies C = -\\frac{1}{2}(3A + 5B)$.",
+      "$3A + 5B = \\begin{bmatrix} 3 & 15 \\\\ 21 & 36 \\end{bmatrix} + \\begin{bmatrix} 45 & 5 \\\\ 35 & 40 \\end{bmatrix} = \\begin{bmatrix} 48 & 20 \\\\ 56 & 76 \\end{bmatrix}$.",
+      "Therefore $C = -\\frac{1}{2}\\begin{bmatrix} 48 & 20 \\\\ 56 & 76 \\end{bmatrix} = \\begin{bmatrix} -24 & -10 \\\\ -28 & -38 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Har element ko $2$ se divide karke negative sign lagao.",
+    "shortcutTrick": "$C = -\\frac{1}{2}(3A + 5B)$."
+  },
+  {
+    "id": "exemplar-12-math-03-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 3 & -5 \\\\ -4 & 2 \\end{bmatrix}$, then find $A^2 - 5A - 14I$. Hence, obtain $A^3$.",
+    "numericalAnswer": "$A^2 - 5A - 14I = O$, $A^3 = \\begin{bmatrix} 187 & -195 \\\\ -156 & 148 \\end{bmatrix}$",
+    "solutionSteps": [
+      "$A^2 = \\begin{bmatrix} 29 & -25 \\\\ -20 & 24 \\end{bmatrix}$.",
+      "$A^2 - 5A - 14I = \\begin{bmatrix} 29 & -25 \\\\ -20 & 24 \\end{bmatrix} - \\begin{bmatrix} 15 & -25 \\\\ -20 & 10 \\end{bmatrix} - \\begin{bmatrix} 14 & 0 \\\\ 0 & 14 \\end{bmatrix} = O$.",
+      "So $A^2 = 5A + 14I \\implies A^3 = 5A^2 + 14A = 5(5A + 14I) + 14A = 39A + 70I$.",
+      "Thus $A^3 = 39\\begin{bmatrix} 3 & -5 \\\\ -4 & 2 \\end{bmatrix} + \\begin{bmatrix} 70 & 0 \\\\ 0 & 70 \\end{bmatrix} = \\begin{bmatrix} 187 & -195 \\\\ -156 & 148 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "$A^3$ direct multiply karke nahi, balki $A^2 = 5A + 14I$ use karke $39A + 70I$ se nikalna hai.",
+    "shortcutTrick": "$A^3 = 5A^2 + 14A = 39A + 70I$."
+  },
+  {
+    "id": "exemplar-12-math-03-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the values of $a, b, c$ and $d$, if $3\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix} = \\begin{bmatrix} a & 6 \\\\ -1 & 2d \\end{bmatrix} + \\begin{bmatrix} 4 & a+b \\\\ c+d & 3 \\end{bmatrix}$.",
+    "numericalAnswer": "$a = 2, b = 4, c = 1, d = 3$",
+    "solutionSteps": [
+      "Equating corresponding entries:",
+      "$3a = a + 4 \\implies 2a = 4 \\implies a = 2$.",
+      "$3b = 6 + a + b \\implies 2b = 6 + 2 = 8 \\implies b = 4$.",
+      "$3d = 2d + 3 \\implies d = 3$.",
+      "$3c = -1 + c + d \\implies 2c = -1 + 3 = 2 \\implies c = 1$."
+    ],
+    "hinglishMentorNote": "Pehle $a$ aur $d$ nikalo, phir unki help se $b$ aur $c$ mil jayenge.",
+    "shortcutTrick": "Solve diagonal entries first ($a=2, d=3$), then off-diagonal ($b=4, c=1$)."
+  },
+  {
+    "id": "exemplar-12-math-03-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the matrix $A$ such that $\\begin{bmatrix} 2 & -1 \\\\ 1 & 0 \\\\ -3 & 4 \\end{bmatrix} A = \\begin{bmatrix} -1 & -8 & -10 \\\\ 1 & -2 & -5 \\\\ 9 & 22 & 15 \\end{bmatrix}$.",
+    "numericalAnswer": "$A = \\begin{bmatrix} 1 & -2 & -5 \\\\ 3 & 4 & 0 \\end{bmatrix}$",
+    "solutionSteps": [
+      "Since $(3 \\times 2) \\cdot A = 3 \\times 3$, matrix $A$ has order $2 \\times 3$: $A = \\begin{bmatrix} a & b & c \\\\ d & e & f \\end{bmatrix}$.",
+      "From the second row of the product: $[1, 0] A = [a, b, c] = [1, -2, -5]$, so $a = 1, b = -2, c = -5$.",
+      "From the first row: $2a - d = -1 \\implies d = 3$; $2b - e = -8 \\implies e = 4$; $2c - f = -10 \\implies f = 0$.",
+      "Check row 3: $-3(1)+4(3)=9$, $-3(-2)+4(4)=22$, $-3(-5)+4(0)=15$. Hence $A = \\begin{bmatrix} 1 & -2 & -5 \\\\ 3 & 4 & 0 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Second row $[1, 0]$ hone se $A$ ki pehli row directly mil jaati hai!",
+    "shortcutTrick": "Row 2 of LHS matrix is $[1, 0]$, giving Row 1 of $A$ immediately."
+  },
+  {
+    "id": "exemplar-12-math-03-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 1 & 2 \\\\ 4 & 1 \\end{bmatrix}$, find $A^2 + 2A + 7I$.",
+    "numericalAnswer": "$\\begin{bmatrix} 18 & 8 \\\\ 16 & 18 \\end{bmatrix}$",
+    "solutionSteps": [
+      "$A^2 = \\begin{bmatrix} 1 & 2 \\\\ 4 & 1 \\end{bmatrix}\\begin{bmatrix} 1 & 2 \\\\ 4 & 1 \\end{bmatrix} = \\begin{bmatrix} 9 & 4 \\\\ 8 & 9 \\end{bmatrix}$.",
+      "$2A = \\begin{bmatrix} 2 & 4 \\\\ 8 & 2 \\end{bmatrix}$ and $7I = \\begin{bmatrix} 7 & 0 \\\\ 0 & 7 \\end{bmatrix}$.",
+      "$A^2 + 2A + 7I = \\begin{bmatrix} 9+2+7 & 4+4+0 \\\\ 8+8+0 & 9+2+7 \\end{bmatrix} = \\begin{bmatrix} 18 & 8 \\\\ 16 & 18 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Step-by-step $A^2$, $2A$ aur $7I$ add karo.",
+    "shortcutTrick": "Note $A^2 - 2A - 7I = O$, so $A^2 + 2A + 7I = 2A^2 = \\begin{bmatrix} 18 & 8 \\\\ 16 & 18 \\end{bmatrix}$."
+  },
+  {
+    "id": "exemplar-12-math-03-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} \\cos\\alpha & \\sin\\alpha \\\\ -\\sin\\alpha & \\cos\\alpha \\end{bmatrix}$, and $A^{-1} = A'$, find value of $\\alpha$.",
+    "numericalAnswer": "True for all real values of $\\alpha$",
+    "solutionSteps": [
+      "$AA' = \\begin{bmatrix} \\cos\\alpha & \\sin\\alpha \\\\ -\\sin\\alpha & \\cos\\alpha \\end{bmatrix}\\begin{bmatrix} \\cos\\alpha & -\\sin\\alpha \\\\ \\sin\\alpha & \\cos\\alpha \\end{bmatrix} = \\begin{bmatrix} \\cos^2\\alpha+\\sin^2\\alpha & 0 \\\\ 0 & \\sin^2\\alpha+\\cos^2\\alpha \\end{bmatrix} = I$.",
+      "Since $AA' = I$ for every $\\alpha \\in \\mathbb{R}$, $A^{-1} = A'$ holds for all real values of $\\alpha$."
+    ],
+    "hinglishMentorNote": "Yeh ek orthogonal matrix hai; har angle $\\alpha$ ke liye $A^{-1} = A'$ hota hai.",
+    "shortcutTrick": "Rotation matrices are always orthogonal ($A^T = A^{-1}$ for all $\\alpha \\in \\mathbb{R}$)."
+  },
+  {
+    "id": "exemplar-12-math-03-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the matrix $\\begin{bmatrix} 0 & a & 3 \\\\ 2 & b & -1 \\\\ c & 1 & 0 \\end{bmatrix}$ is a skew-symmetric matrix, find the values of $a, b$ and $c$.",
+    "numericalAnswer": "$a = -2, b = 0, c = -3$",
+    "solutionSteps": [
+      "For a skew-symmetric matrix, $A' = -A$, i.e., $a_{ij} = -a_{ji}$ and all diagonal entries are $0$.",
+      "Thus $b = 0$, $a = -2$, and $c = -3$."
+    ],
+    "hinglishMentorNote": "Skew-symmetric matrix mein diagonal entries $0$ hoti hain aur opposite entries ek doosre ke negative hote hain.",
+    "shortcutTrick": "$a_{ii} = 0 \\implies b=0$, $a_{12} = -a_{21} \\implies a=-2$, $a_{31} = -a_{13} \\implies c=-3$."
+  },
+  {
+    "id": "exemplar-12-math-03-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $P(x) = \\begin{bmatrix} \\cos x & \\sin x \\\\ -\\sin x & \\cos x \\end{bmatrix}$, then show that $P(x) \\cdot P(y) = P(x + y) = P(y) \\cdot P(x)$.",
+    "numericalAnswer": "Proven using angle-addition identities.",
+    "solutionSteps": [
+      "$P(x)P(y) = \\begin{bmatrix} \\cos x\\cos y - \\sin x\\sin y & \\cos x\\sin y + \\sin x\\cos y \\\\ -(\\sin x\\cos y + \\cos x\\sin y) & \\cos x\\cos y - \\sin x\\sin y \\end{bmatrix}$.",
+      "By trigonometric addition formulas, this equals $\\begin{bmatrix} \\cos(x+y) & \\sin(x+y) \\\\ -\\sin(x+y) & \\cos(x+y) \\end{bmatrix} = P(x+y)$.",
+      "Since $x + y = y + x$, interchanging $x$ and $y$ gives $P(y)P(x) = P(y+x) = P(x+y)$."
+    ],
+    "hinglishMentorNote": "Two rotations $x$ aur $y$ ka composition $x+y$ angle ka rotation deta hai.",
+    "shortcutTrick": "$P(x)P(y) = P(x+y)$ because rotation angles add."
+  },
+  {
+    "id": "exemplar-12-math-03-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is a square matrix such that $A^2 = A$, show that $(I + A)^3 = 7A + I$.",
+    "numericalAnswer": "Proven: $(I+A)^3 = I + 3A + 3A^2 + A^3 = I + 7A$.",
+    "solutionSteps": [
+      "Since $I$ and $A$ commute ($IA = AI = A$), we can expand $(I + A)^3 = I^3 + 3I^2 A + 3IA^2 + A^3$.",
+      "Using $A^2 = A$, we also have $A^3 = A^2 \\cdot A = A \\cdot A = A^2 = A$.",
+      "Hence $(I + A)^3 = I + 3A + 3A + A = 7A + I$."
+    ],
+    "hinglishMentorNote": "Idempotent matrix ($A^2 = A$) ke liye har higher power $A^n = A$ ho jaati hai.",
+    "shortcutTrick": "Replace every $A^2, A^3$ by $A$ after binomial expansion."
+  },
+  {
+    "id": "exemplar-12-math-03-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A, B$ are square matrices of the same order and $B$ is a skew-symmetric matrix, show that $A'BA$ is skew-symmetric.",
+    "numericalAnswer": "Proven: $(A'BA)' = A'B'(A')' = -A'BA$.",
+    "solutionSteps": [
+      "Since $B$ is skew-symmetric, $B' = -B$.",
+      "Taking transpose of $A'BA$: $(A'BA)' = A' B' (A')' = A'(-B)A = -(A'BA)$.",
+      "Hence $A'BA$ is skew-symmetric."
+    ],
+    "hinglishMentorNote": "Reversal law $(XYZ)' = Z'Y'X'$ lagakar $B' = -B$ put karo.",
+    "shortcutTrick": "Congruence $A'BA$ preserves symmetry and skew-symmetry of $B$."
+  },
+  {
+    "id": "exemplar-12-math-03-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $AB = BA$ for any two square matrices, prove by mathematical induction that $(AB)^n = A^n B^n$.",
+    "numericalAnswer": "Proven by Mathematical Induction.",
+    "solutionSteps": [
+      "First prove $AB^n = B^n A$ by induction (or use $AB = BA$ directly): for $n=1$, $AB = BA$; if $AB^k = B^k A$, then $AB^{k+1} = (AB^k)B = (B^k A)B = B^k(AB) = B^{k+1}A$.",
+      "Now for $(AB)^n = A^n B^n$: Base case $n=1$ holds trivially.",
+      "Assume $(AB)^k = A^k B^k$. Then $(AB)^{k+1} = (AB)^k (AB) = A^k B^k A B = A^k (A B^k) B = A^{k+1} B^{k+1}$.",
+      "By mathematical induction, $(AB)^n = A^n B^n$ for all $n \\in \\mathbb{N}$."
+    ],
+    "hinglishMentorNote": "Pehle $B^k A = A B^k$ dikhana zaroori hai taaki $A$ ko $B^k$ ke aage shift kiya ja sake.",
+    "shortcutTrick": "Commutativity $AB = BA$ lets you slide $A$ past $B^k$."
+  },
+  {
+    "id": "exemplar-12-math-03-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q50",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $x, y, z$ if $A = \\begin{bmatrix} 0 & 2y & z \\\\ x & y & -z \\\\ x & -y & z \\end{bmatrix}$ satisfies $A' = A^{-1}$.",
+    "numericalAnswer": "$x = \\pm\\frac{1}{\\sqrt{2}}, y = \\pm\\frac{1}{\\sqrt{6}}, z = \\pm\\frac{1}{\\sqrt{3}}$",
+    "solutionSteps": [
+      "$A' = A^{-1} \\iff A'A = I$.",
+      "$A'A = \\begin{bmatrix} 2x^2 & 0 & 0 \\\\ 0 & 6y^2 & 0 \\\\ 0 & 0 & 3z^2 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$.",
+      "Equating diagonal entries: $2x^2 = 1 \\implies x = \\pm\\frac{1}{\\sqrt{2}}$, $6y^2 = 1 \\implies y = \\pm\\frac{1}{\\sqrt{6}}$, $3z^2 = 1 \\implies z = \\pm\\frac{1}{\\sqrt{3}}$."
+    ],
+    "hinglishMentorNote": "Orthogonal matrix ke har column ka dot product khud ke saath $1$ hota hai.",
+    "shortcutTrick": "Column lengths squared = $1$: $2x^2=1, 6y^2=1, 3z^2=1$."
+  },
+  {
+    "id": "exemplar-12-math-03-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q51",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If possible, using elementary row transformations, find the inverse of the following matrices: (i) $\\begin{bmatrix} 2 & -1 & 3 \\\\ -5 & 3 & 1 \\\\ -3 & 2 & 3 \\end{bmatrix}$, (ii) $\\begin{bmatrix} 2 & 3 & -3 \\\\ -1 & -2 & 2 \\\\ 1 & 1 & -1 \\end{bmatrix}$, (iii) $\\begin{bmatrix} 2 & 0 & -1 \\\\ 5 & 1 & 0 \\\\ 0 & 1 & 3 \\end{bmatrix}$.",
+    "numericalAnswer": "(i) $\\begin{bmatrix} -7 & -9 & 10 \\\\ -12 & -15 & 17 \\\\ 1 & 1 & -1 \\end{bmatrix}$, (ii) Inverse does not exist, (iii) $\\begin{bmatrix} 3 & -1 & 1 \\\\ -15 & 6 & -5 \\\\ 5 & -2 & 2 \\end{bmatrix}$",
+    "solutionSteps": [
+      "For (i): Using row operations on $A = IA$, $|A| = -1 \\neq 0$, giving $A^{-1} = \\begin{bmatrix} -7 & -9 & 10 \\\\ -12 & -15 & 17 \\\\ 1 & 1 & -1 \\end{bmatrix}$.",
+      "For (ii): Notice $R_2 + R_3 = [0, -1, 1]$ and $R_1 + 2R_2 + R_3$? Actually $R_1 + 3R_2 + R_3$: $2-3+1=0, 3-6+1=-2$, wait: $C_2 + C_3 = [0, 0, 0]^T$, so $|A| = 0$; row reduction produces a zero row, hence inverse does not exist.",
+      "For (iii): Reducing $A = IA$ via $R_1 \\leftrightarrow R_2$ or $R_1 \\to \\frac{1}{2}R_1$, etc., yields $A^{-1} = \\begin{bmatrix} 3 & -1 & 1 \\\\ -15 & 6 & -5 \\\\ 5 & -2 & 2 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Multiply karke $AA^{-1} = I$ check karna hamesha safe rehta hai.",
+    "shortcutTrick": "For (ii), Col 2 + Col 3 = 0 immediately shows $\\det = 0$, so no inverse."
+  },
+  {
+    "id": "exemplar-12-math-03-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q52",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Express the matrix $A = \\begin{bmatrix} 2 & 3 & 1 \\\\ 1 & -1 & 2 \\\\ 4 & 1 & 2 \\end{bmatrix}$ as the sum of a symmetric and a skew-symmetric matrix.",
+    "numericalAnswer": "$\\begin{bmatrix} 2 & 2 & 5/2 \\\\ 2 & -1 & 3/2 \\\\ 5/2 & 3/2 & 2 \\end{bmatrix} + \\begin{bmatrix} 0 & 1 & -3/2 \\\\ -1 & 0 & 1/2 \\\\ 3/2 & -1/2 & 0 \\end{bmatrix}$",
+    "solutionSteps": [
+      "Write $A = P + Q$, where $P = \\frac{1}{2}(A + A')$ is symmetric and $Q = \\frac{1}{2}(A - A')$ is skew-symmetric.",
+      "$A' = \\begin{bmatrix} 2 & 1 & 4 \\\\ 3 & -1 & 1 \\\\ 1 & 2 & 2 \\end{bmatrix}$.",
+      "$P = \\frac{1}{2}(A + A') = \\begin{bmatrix} 2 & 2 & 5/2 \\\\ 2 & -1 & 3/2 \\\\ 5/2 & 3/2 & 2 \\end{bmatrix}$ and $Q = \\frac{1}{2}(A - A') = \\begin{bmatrix} 0 & 1 & -3/2 \\\\ -1 & 0 & 1/2 \\\\ 3/2 & -1/2 & 0 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Har square matrix ko uniquely $P + Q$ mein tod sakte hain jahan $P = \\frac{1}{2}(A+A')$ aur $Q = \\frac{1}{2}(A-A')$.",
+    "shortcutTrick": "Diagonal of $Q$ is always $0$, and $P + Q = A$."
+  },
+  {
+    "id": "exemplar-12-math-03-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q53",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The matrix $P = \\begin{bmatrix} 0 & 0 & 4 \\\\ 0 & 4 & 0 \\\\ 4 & 0 & 0 \\end{bmatrix}$ is a",
+    "options": [
+      "square matrix",
+      "diagonal matrix",
+      "unit matrix",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$P$ has $3$ rows and $3$ columns, so it is a square matrix.",
+      "It is not a diagonal matrix because non-diagonal entries $p_{13} = 4$ and $p_{31} = 4$ are non-zero."
+    ],
+    "hinglishMentorNote": "Anti-diagonal entries non-zero hone se yeh diagonal matrix nahi hai, sirf square matrix hai.",
+    "shortcutTrick": "Non-zero off-diagonal entries rule out diagonal and unit matrix."
+  },
+  {
+    "id": "exemplar-12-math-03-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q54",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Total number of possible matrices of order $3 \\times 3$ with each entry $2$ or $0$ is",
+    "options": [
+      "$9$",
+      "$27$",
+      "$81$",
+      "$512$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "A $3 \\times 3$ matrix has $9$ entries.",
+      "Each entry has $2$ choices ($2$ or $0$), so total matrices $= 2^9 = 512$."
+    ],
+    "hinglishMentorNote": "Har position ke liye 2 independent choices hain, isliye $2^9$.",
+    "shortcutTrick": "$2^{3 \\times 3} = 2^9 = 512$."
+  },
+  {
+    "id": "exemplar-12-math-03-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q55",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\begin{bmatrix} 2x+y & 4x \\\\ 5x-7 & 4x \\end{bmatrix} = \\begin{bmatrix} 7 & 7y-13 \\\\ y & x+6 \\end{bmatrix}$, then the values of $x$ and $y$ are",
+    "options": [
+      "$x = 3, y = 1$",
+      "$x = 2, y = 3$",
+      "$x = 2, y = 4$",
+      "$x = 3, y = 3$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Equating $(2,2)$ entries: $4x = x + 6 \\implies 3x = 6 \\implies x = 2$.",
+      "Equating $(2,1)$ entries: $y = 5x - 7 = 5(2) - 7 = 3$.",
+      "Check $(1,1)$: $2(2)+3 = 7$, and $(1,2)$: $4(2) = 8 = 7(3)-13$. So $x = 2, y = 3$."
+    ],
+    "hinglishMentorNote": "Entry $(2,2)$ mein sirf $x$ hai, wahan se seedha $x=2$ mil jaata hai.",
+    "shortcutTrick": "$4x = x+6 \\implies x=2$, then $y = 5(2)-7 = 3$."
+  },
+  {
+    "id": "exemplar-12-math-03-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q56",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\frac{1}{\\pi}\\begin{bmatrix} \\sin^{-1}(\\pi x) & \\tan^{-1}(x/\\pi) \\\\ \\sin^{-1}(x/\\pi) & \\cot^{-1}(\\pi x) \\end{bmatrix}$ and $B = \\frac{1}{\\pi}\\begin{bmatrix} -\\cos^{-1}(\\pi x) & \\tan^{-1}(x/\\pi) \\\\ \\sin^{-1}(x/\\pi) & -\\tan^{-1}(\\pi x) \\end{bmatrix}$, then $A - B$ is equal to",
+    "options": [
+      "$I$",
+      "$O$",
+      "$2I$",
+      "$\\frac{1}{2}I$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Subtracting corresponding entries: $(1,1)$ is $\\frac{1}{\\pi}[\\sin^{-1}(\\pi x) + \\cos^{-1}(\\pi x)] = \\frac{1}{\\pi}\\cdot\\frac{\\pi}{2} = \\frac{1}{2}$.",
+      "$(1,2)$ and $(2,1)$ entries cancel to $0$.",
+      "$(2,2)$ is $\\frac{1}{\\pi}[\\cot^{-1}(\\pi x) + \\tan^{-1}(\\pi x)] = \\frac{1}{\\pi}\\cdot\\frac{\\pi}{2} = \\frac{1}{2}$.",
+      "Hence $A - B = \\begin{bmatrix} 1/2 & 0 \\\\ 0 & 1/2 \\end{bmatrix} = \\frac{1}{2}I$."
+    ],
+    "hinglishMentorNote": "$\\sin^{-1}\\theta + \\cos^{-1}\\theta = \\frac{\\pi}{2}$ aur $\\tan^{-1}\\theta + \\cot^{-1}\\theta = \\frac{\\pi}{2}$ use hota hai.",
+    "shortcutTrick": "$\frac{1}{\\pi} \\cdot \\frac{\\pi}{2} = \\frac{1}{2}$ on the diagonal."
+  },
+  {
+    "id": "exemplar-12-math-03-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q57",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are two matrices of the order $3 \\times m$ and $3 \\times n$, respectively, and $m = n$, then the order of matrix $(5A - 2B)$ is",
+    "options": [
+      "$m \\times 3$",
+      "$3 \\times 3$",
+      "$m \\times n$",
+      "$3 \\times n$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Since $m = n$, both $A$ and $B$ have order $3 \\times n$ (or $3 \\times m$).",
+      "Linear combination $5A - 2B$ preserves the order, so its order is $3 \\times n$."
+    ],
+    "hinglishMentorNote": "Scalar multiplication aur subtraction se matrix ka order change nahi hota.",
+    "shortcutTrick": "Order of $5A - 2B$ = order of $A$ and $B$ = $3 \\times n$."
+  },
+  {
+    "id": "exemplar-12-math-03-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q58",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$, then $A^2$ is equal to",
+    "options": [
+      "$\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 0 \\\\ 1 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 0 & 1 \\\\ 0 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$A^2 = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = I$."
+    ],
+    "hinglishMentorNote": "Row-swap permutation matrix ko do baar apply karne par identity milti hai.",
+    "shortcutTrick": "$A$ swaps rows; swapping twice gives $I$."
+  },
+  {
+    "id": "exemplar-12-math-03-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q59",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If matrix $A = [a_{ij}]_{2 \\times 2}$, where $a_{ij} = 1$ if $i \\neq j$ and $0$ if $i = j$, then $A^2$ is equal to",
+    "options": [
+      "$I$",
+      "$A$",
+      "$O$",
+      "None of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Here $A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}$.",
+      "Therefore $A^2 = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix}\\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} = I$."
+    ],
+    "hinglishMentorNote": "Yeh pichhle question jaisi hi matrix hai, bas element formula se di gayi hai.",
+    "shortcutTrick": "$A = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\end{bmatrix} \\implies A^2 = I$."
+  },
+  {
+    "id": "exemplar-12-math-03-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q60",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The matrix $\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 4 \\end{bmatrix}$ is a",
+    "options": [
+      "identity matrix",
+      "symmetric matrix",
+      "skew-symmetric matrix",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Here $A' = A$, so it is a symmetric matrix (and also a diagonal matrix, though not scalar/identity).",
+      "Among the given choices, \"symmetric matrix\" is correct."
+    ],
+    "hinglishMentorNote": "Har diagonal matrix symmetric hoti hai kyunki $A' = A$.",
+    "shortcutTrick": "Diagonal matrix $\\implies A' = A \\implies$ symmetric."
+  },
+  {
+    "id": "exemplar-12-math-03-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q61",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The matrix $\\begin{bmatrix} 0 & -5 & 8 \\\\ 5 & 0 & 12 \\\\ -8 & -12 & 0 \\end{bmatrix}$ is a",
+    "options": [
+      "diagonal matrix",
+      "symmetric matrix",
+      "skew-symmetric matrix",
+      "scalar matrix"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Diagonal entries are $0$ and $a_{ij} = -a_{ji}$ for all $i, j$ (i.e., $A' = -A$).",
+      "Hence it is a skew-symmetric matrix."
+    ],
+    "hinglishMentorNote": "Diagonal zeros aur $a_{ij} = -a_{ji}$ dekhte hi skew-symmetric tick karo.",
+    "shortcutTrick": "$A' = -A \\implies$ skew-symmetric."
+  },
+  {
+    "id": "exemplar-12-math-03-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q62",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is a matrix of order $m \\times n$ and $B$ is a matrix such that $AB'$ and $B'A$ are both defined, then order of matrix $B$ is",
+    "options": [
+      "$m \\times m$",
+      "$n \\times n$",
+      "$n \\times m$",
+      "$m \\times n$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let order of $B$ be $p \\times q$, so $B'$ has order $q \\times p$.",
+      "$AB'$ is defined $\\implies n = q$; $B'A$ is defined $\\implies p = m$.",
+      "Hence $B$ has order $p \\times q = m \\times n$."
+    ],
+    "hinglishMentorNote": "$B'$ ka order $n \\times m$ hona chahiye, toh $B$ ka order $m \\times n$ hoga.",
+    "shortcutTrick": "$AB'$ and $B'A$ both defined $\\iff$ order($B$) = order($A$) $= m \\times n$."
+  },
+  {
+    "id": "exemplar-12-math-03-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q63",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are matrices of same order, then $(AB' - BA')$ is a",
+    "options": [
+      "skew-symmetric matrix",
+      "null matrix",
+      "symmetric matrix",
+      "unit matrix"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "For $AB'$ and $BA'$ to be of the same order so subtraction is defined, $A$ and $B$ must be square matrices of the same order.",
+      "$(AB' - BA')' = (AB')' - (BA')' = BA' - AB' = -(AB' - BA')$.",
+      "Hence, $AB' - BA'$ is a skew-symmetric matrix."
+    ],
+    "hinglishMentorNote": "Transpose lene par minus sign bahar aata hai.",
+    "shortcutTrick": "$(AB' - BA')' = BA' - AB' = -(AB' - BA')$."
+  },
+  {
+    "id": "exemplar-12-math-03-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q64",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is a square matrix such that $A^2 = I$, then $(A - I)^3 + (A + I)^3 - 7A$ is equal to",
+    "options": [
+      "$A$",
+      "$I - A$",
+      "$I + A$",
+      "$3A$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$(A - I)^3 + (A + I)^3 = (A^3 - 3A^2 + 3A - I) + (A^3 + 3A^2 + 3A + I) = 2A^3 + 6A$.",
+      "Since $A^2 = I$, we have $A^3 = A^2 \\cdot A = IA = A$.",
+      "So $(A - I)^3 + (A + I)^3 - 7A = 2A + 6A - 7A = A$."
+    ],
+    "hinglishMentorNote": "$A^2$ wale terms aapas mein cancel ho jaate hain aur $A^3 = A$ ho jaata hai.",
+    "shortcutTrick": "Test with $A = I$: $(0)^3 + (2I)^3 - 7I = 8I - 7I = I = A$."
+  },
+  {
+    "id": "exemplar-12-math-03-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q65",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For any two matrices $A$ and $B$, we have",
+    "options": [
+      "$AB = BA$",
+      "$AB \\neq BA$",
+      "$AB = O$",
+      "None of the above"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For arbitrary matrices $A$ and $B$, $AB$ and $BA$ may not even be defined, or may be equal (e.g. $A=B$ or diagonal matrices) or unequal.",
+      "Thus none of the universal statements (A), (B), (C) holds for all $A, B$; the answer is \"None of the above\"."
+    ],
+    "hinglishMentorNote": "Caution: \"always $AB \\neq BA$\" bhi galat hai kyunki kuch matrices commute karte hain!",
+    "shortcutTrick": "None of $AB=BA$, $AB\\neq BA$, $AB=O$ holds for *all* matrices $A, B$."
+  },
+  {
+    "id": "exemplar-12-math-03-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q66",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "On using elementary column operation $C_2 \\to C_2 - 2C_1$ in the following matrix equation $\\begin{bmatrix} 1 & -3 \\\\ 2 & 4 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 3 & 1 \\\\ 2 & 4 \\end{bmatrix}$, we have:",
+    "options": [
+      "$\\begin{bmatrix} 1 & -5 \\\\ 0 & 4 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 \\\\ -2 & 2 \\end{bmatrix} \\begin{bmatrix} 3 & -5 \\\\ 2 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & -5 \\\\ 0 & 4 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 3 & -5 \\\\ 2 & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & -5 \\\\ 2 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & -3 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 3 & 1 \\\\ -2 & 4 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & -5 \\\\ 2 & 0 \\end{bmatrix} = \\begin{bmatrix} 1 & -1 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 3 & -5 \\\\ 2 & 0 \\end{bmatrix}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In a matrix product equation $X = YZ$, an elementary column operation applies to $X$ on the LHS and to the **post-factor** $Z$ on the RHS (leaving $Y$ unchanged).",
+      "Applying $C_2 \\to C_2 - 2C_1$ to $\\begin{bmatrix} 1 & -3 \\\\ 2 & 4 \\end{bmatrix}$ gives $\\begin{bmatrix} 1 & -5 \\\\ 2 & 0 \\end{bmatrix}$.",
+      "Applying $C_2 \\to C_2 - 2C_1$ to $\\begin{bmatrix} 3 & 1 \\\\ 2 & 4 \\end{bmatrix}$ gives $\\begin{bmatrix} 3 & -5 \\\\ 2 & 0 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Column operation RHS ke second (post-factor) matrix par lagta hai, row operation first (pre-factor) par.",
+    "shortcutTrick": "Column $\\to$ Post-factor; Row $\\to$ Pre-factor."
+  },
+  {
+    "id": "exemplar-12-math-03-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q67",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "On using elementary row operation $R_1 \\to R_1 - 3R_2$ in the following matrix equation $\\begin{bmatrix} 4 & 2 \\\\ 3 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix} \\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$, we have:",
+    "options": [
+      "$\\begin{bmatrix} -5 & -7 \\\\ 3 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & -7 \\\\ 0 & 3 \\end{bmatrix} \\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} -5 & -7 \\\\ 3 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix} \\begin{bmatrix} -1 & -3 \\\\ 1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} -5 & -7 \\\\ 3 & 3 \\end{bmatrix} = \\begin{bmatrix} 1 & 2 \\\\ 1 & -7 \\end{bmatrix} \\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 4 & 2 \\\\ -5 & -7 \\end{bmatrix} = \\begin{bmatrix} 1 & 2 \\\\ -3 & -3 \\end{bmatrix} \\begin{bmatrix} 2 & 0 \\\\ 1 & 1 \\end{bmatrix}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "An elementary row operation on $X = YZ$ applies to $X$ on the LHS and to the **pre-factor** $Y$ on the RHS.",
+      "Applying $R_1 \\to R_1 - 3R_2$ to $\\begin{bmatrix} 4 & 2 \\\\ 3 & 3 \\end{bmatrix}$ gives $\\begin{bmatrix} -5 & -7 \\\\ 3 & 3 \\end{bmatrix}$.",
+      "Applying $R_1 \\to R_1 - 3R_2$ to $\\begin{bmatrix} 1 & 2 \\\\ 0 & 3 \\end{bmatrix}$ gives $\\begin{bmatrix} 1 & -7 \\\\ 0 & 3 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Row operation LHS aur RHS ke pehle matrix par lagta hai.",
+    "shortcutTrick": "Row $\\to$ Pre-factor; $1 - 3(0) = 1$ and $2 - 3(3) = -7$."
+  },
+  {
+    "id": "exemplar-12-math-03-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q68",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "_________ matrix is both symmetric and skew-symmetric matrix.",
+    "numericalAnswer": "Null (or Zero) matrix",
+    "solutionSteps": [
+      "If $A$ is both symmetric ($A' = A$) and skew-symmetric ($A' = -A$), then $A = -A \\implies 2A = O \\implies A = O$."
+    ],
+    "hinglishMentorNote": "Sirf zero (null) matrix hi dono symmetric aur skew-symmetric ho sakti hai.",
+    "shortcutTrick": "$A = A' = -A \\implies A = O$."
+  },
+  {
+    "id": "exemplar-12-math-03-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q69",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Sum of two skew-symmetric matrices is always _________ matrix.",
+    "numericalAnswer": "Skew-symmetric",
+    "solutionSteps": [
+      "If $A' = -A$ and $B' = -B$, then $(A + B)' = A' + B' = -A - B = -(A + B)$."
+    ],
+    "hinglishMentorNote": "Skew-symmetric matrices addition ke under closed hoti hain.",
+    "shortcutTrick": "$(A+B)' = -(A+B)$."
+  },
+  {
+    "id": "exemplar-12-math-03-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q70",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The negative of a matrix is obtained by multiplying it by _________.",
+    "numericalAnswer": "$-1$",
+    "solutionSteps": [
+      "By definition, $-A = (-1)A$."
+    ],
+    "hinglishMentorNote": "Additive inverse $-A$ matlab scalar $-1$ se multiply.",
+    "shortcutTrick": "Scalar $-1$."
+  },
+  {
+    "id": "exemplar-12-math-03-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q71",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The product of any matrix by the scalar _________ is the null matrix.",
+    "numericalAnswer": "$0$",
+    "solutionSteps": [
+      "$0 \\cdot A = O$ for every matrix $A$."
+    ],
+    "hinglishMentorNote": "Zero scalar se kisi bhi matrix ko multiply karne par null matrix milta hai.",
+    "shortcutTrick": "$0 \\cdot A = O$."
+  },
+  {
+    "id": "exemplar-12-math-03-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q72",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A matrix which is not a square matrix is called a _________ matrix.",
+    "numericalAnswer": "Rectangular",
+    "solutionSteps": [
+      "An $m \\times n$ matrix with $m \\neq n$ is called a rectangular matrix."
+    ],
+    "hinglishMentorNote": "Jab rows $\\neq$ columns, tab matrix rectangular kehlaati hai.",
+    "shortcutTrick": "$m \\neq n \\implies$ Rectangular matrix."
+  },
+  {
+    "id": "exemplar-12-math-03-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q73",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Matrix multiplication is _________ over addition.",
+    "numericalAnswer": "Distributive",
+    "solutionSteps": [
+      "$A(B + C) = AB + AC$ and $(A + B)C = AC + BC$, which is the distributive property."
+    ],
+    "hinglishMentorNote": "Matrix multiplication commutative nahi hai, par addition par distributive hai.",
+    "shortcutTrick": "$A(B+C) = AB+AC$ = Distributivity."
+  },
+  {
+    "id": "exemplar-12-math-03-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q74",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is a symmetric matrix, then $A^3$ is a _________ matrix.",
+    "numericalAnswer": "Symmetric",
+    "solutionSteps": [
+      "$(A^3)' = (A')^3 = A^3$, since $A' = A$."
+    ],
+    "hinglishMentorNote": "Symmetric matrix ki koi bhi positive integer power symmetric hi hoti hai.",
+    "shortcutTrick": "$(A^3)' = (A')^3 = A^3$."
+  },
+  {
+    "id": "exemplar-12-math-03-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q75",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is a skew-symmetric matrix, then $A^2$ is a _________ matrix.",
+    "numericalAnswer": "Symmetric",
+    "solutionSteps": [
+      "$(A^2)' = (A')^2 = (-A)^2 = A^2$, so $A^2$ is symmetric."
+    ],
+    "hinglishMentorNote": "Skew-symmetric matrix ki even power symmetric aur odd power skew-symmetric hoti hai.",
+    "shortcutTrick": "$(-A)^2 = +A^2 \\implies$ Symmetric."
+  },
+  {
+    "id": "exemplar-12-math-03-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q76",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are square matrices of the same order, then (i) $(AB)' =$ _________, (ii) $(kA)' =$ _________ ($k$ is any scalar), (iii) $[k(A - B)]' =$ _________.",
+    "numericalAnswer": "(i) $B'A'$, (ii) $kA'$, (iii) $k(A' - B')$",
+    "solutionSteps": [
+      "(i) Reversal law of transpose: $(AB)' = B'A'$.",
+      "(ii) Scalar multiple property: $(kA)' = kA'$.",
+      "(iii) Linearity of transpose: $[k(A - B)]' = k(A' - B')$."
+    ],
+    "hinglishMentorNote": "Product mein order reverse hota hai, addition/subtraction mein nahi.",
+    "shortcutTrick": "$(AB)' = B'A'$, $(kA)' = kA'$, $[k(A-B)]' = k(A'-B')$."
+  },
+  {
+    "id": "exemplar-12-math-03-q77",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q77",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is skew-symmetric, then $kA$ is a _________ matrix ($k$ is any scalar).",
+    "numericalAnswer": "Skew-symmetric",
+    "solutionSteps": [
+      "$(kA)' = kA' = k(-A) = -(kA)$."
+    ],
+    "hinglishMentorNote": "Scalar multiple of a skew-symmetric matrix is also skew-symmetric.",
+    "shortcutTrick": "$(kA)' = -(kA)$."
+  },
+  {
+    "id": "exemplar-12-math-03-q78",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q78",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are symmetric matrices, then (i) $AB - BA$ is a _________ matrix, (ii) $BA - 2AB$ is a _________ matrix.",
+    "numericalAnswer": "(i) Skew-symmetric, (ii) Neither symmetric nor skew-symmetric",
+    "solutionSteps": [
+      "Since $A' = A$ and $B' = B$:",
+      "(i) $(AB - BA)' = B'A' - A'B' = BA - AB = -(AB - BA)$, so it is skew-symmetric.",
+      "(ii) $(BA - 2AB)' = AB - 2BA$, which in general equals neither $BA - 2AB$ nor $-(BA - 2AB)$."
+    ],
+    "hinglishMentorNote": "$AB - BA$ hamesha skew-symmetric aur $AB + BA$ hamesha symmetric hota hai jab $A, B$ symmetric hon.",
+    "shortcutTrick": "Symmetry check by taking transpose directly."
+  },
+  {
+    "id": "exemplar-12-math-03-q79",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q79",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is a symmetric matrix, then $B'AB$ is a _________ matrix.",
+    "numericalAnswer": "Symmetric",
+    "solutionSteps": [
+      "$(B'AB)' = B' A' (B')' = B'AB$, since $A' = A$."
+    ],
+    "hinglishMentorNote": "$B'AB$ wahi symmetry property rakhta hai jo $A$ ki hoti hai.",
+    "shortcutTrick": "$(B'AB)' = B'A'B = B'AB$."
+  },
+  {
+    "id": "exemplar-12-math-03-q80",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q80",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are symmetric matrices of the same order, then $AB$ is symmetric if and only if _________.",
+    "numericalAnswer": "$AB = BA$",
+    "solutionSteps": [
+      "$(AB)' = B'A' = BA$. Thus $(AB)' = AB \\iff BA = AB$."
+    ],
+    "hinglishMentorNote": "Do symmetric matrices ka product tabhi symmetric hota hai jab woh commute karte hon.",
+    "shortcutTrick": "$(AB)' = BA = AB \\iff AB = BA$."
+  },
+  {
+    "id": "exemplar-12-math-03-q81",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q81",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In applying one or more row operations while finding $A^{-1}$ by elementary row operations, we obtain all zeros in one or more rows, then $A^{-1}$ _________.",
+    "numericalAnswer": "does not exist",
+    "solutionSteps": [
+      "If a row becomes all zeros during elementary row operations, $|A| = 0$, so $A$ is singular and $A^{-1}$ does not exist."
+    ],
+    "hinglishMentorNote": "Zero row matlab determinant zero, yaani matrix non-invertible hai.",
+    "shortcutTrick": "All-zero row $\\implies A$ is singular $\\implies A^{-1}$ does not exist."
+  },
+  {
+    "id": "exemplar-12-math-03-q82",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q82",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: A matrix denotes a number.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "A matrix is a rectangular array of numbers/functions, not a single numerical value (unlike a determinant)."
+    ],
+    "hinglishMentorNote": "Determinant ek number hota hai, matrix ek rectangular array hota hai.",
+    "shortcutTrick": "Matrix = array, Determinant = number."
+  },
+  {
+    "id": "exemplar-12-math-03-q83",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q83",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Matrices of any order can be added.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Two matrices can be added only if they have the same order."
+    ],
+    "hinglishMentorNote": "Addition ke liye same order zaroori hai.",
+    "shortcutTrick": "Same order required for addition."
+  },
+  {
+    "id": "exemplar-12-math-03-q84",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q84",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Two matrices are equal if they have the same number of rows and same number of columns.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Having the same order is necessary but not sufficient; corresponding elements must also be equal."
+    ],
+    "hinglishMentorNote": "Equal order ke saath-saath har corresponding element bhi equal hona chahiye.",
+    "shortcutTrick": "Same order + same corresponding entries = equal matrices."
+  },
+  {
+    "id": "exemplar-12-math-03-q85",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q85",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Matrices of different order cannot be subtracted.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Like addition, matrix subtraction $A - B$ is defined only when $A$ and $B$ have the same order."
+    ],
+    "hinglishMentorNote": "Different order matrices ko subtract nahi kar sakte — True statement.",
+    "shortcutTrick": "Subtraction requires identical order."
+  },
+  {
+    "id": "exemplar-12-math-03-q86",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q86",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Matrix addition is associative as well as commutative.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "For matrices of the same order, $A + B = B + A$ and $(A + B) + C = A + (B + C)$."
+    ],
+    "hinglishMentorNote": "Matrix addition commutative aur associative dono hota hai.",
+    "shortcutTrick": "Entry-wise real addition is both associative and commutative."
+  },
+  {
+    "id": "exemplar-12-math-03-q87",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q87",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Matrix multiplication is commutative.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "In general, $AB \\neq BA$ (and $BA$ may not even be defined when $AB$ is)."
+    ],
+    "hinglishMentorNote": "Matrix multiplication in general commutative nahi hota.",
+    "shortcutTrick": "$AB \\neq BA$ in general."
+  },
+  {
+    "id": "exemplar-12-math-03-q88",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q88",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: A square matrix where every element is unity is called an identity matrix.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "An identity matrix has $1$ on the main diagonal and $0$ everywhere else, not $1$ in every position."
+    ],
+    "hinglishMentorNote": "Identity matrix mein sirf diagonal elements $1$ hote hain, baaki sab $0$.",
+    "shortcutTrick": "All-ones matrix $\\neq$ Identity matrix (for $n \\ge 2$)."
+  },
+  {
+    "id": "exemplar-12-math-03-q89",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q89",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are two square matrices of the same order, then $A + B = B + A$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Matrix addition is commutative for any two matrices of the same order."
+    ],
+    "hinglishMentorNote": "Same order hai toh $A + B = B + A$ hamesha true hai.",
+    "shortcutTrick": "Commutativity of matrix addition."
+  },
+  {
+    "id": "exemplar-12-math-03-q90",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q90",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are two matrices of the same order, then $A - B = B - A$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "$A - B = -(B - A)$, which equals $B - A$ only when $A = B$."
+    ],
+    "hinglishMentorNote": "Subtraction commutative nahi hota.",
+    "shortcutTrick": "$A - B \\neq B - A$ when $A \\neq B$."
+  },
+  {
+    "id": "exemplar-12-math-03-q91",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q91",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If matrix $AB = O$, then $A = O$ or $B = O$ or both $A$ and $B$ are null matrices.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Two non-zero matrices can have a zero product, e.g., $\\begin{bmatrix} 0 & 1 \\\\ 0 & 0 \\end{bmatrix}\\begin{bmatrix} 1 & 0 \\\\ 0 & 0 \\end{bmatrix} = O$."
+    ],
+    "hinglishMentorNote": "Non-zero matrices ka product bhi zero ho sakta hai.",
+    "shortcutTrick": "Zero divisors exist in matrix algebra."
+  },
+  {
+    "id": "exemplar-12-math-03-q92",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q92",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Transpose of a column matrix is a column matrix.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Transpose of an $m \\times 1$ column matrix is a $1 \\times m$ row matrix."
+    ],
+    "hinglishMentorNote": "Column matrix ka transpose row matrix hota hai.",
+    "shortcutTrick": "$(m \\times 1)' = 1 \\times m$ (row matrix)."
+  },
+  {
+    "id": "exemplar-12-math-03-q93",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q93",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are two square matrices of the same order, then $AB = BA$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Matrix multiplication is not commutative in general, even for square matrices of the same order."
+    ],
+    "hinglishMentorNote": "Same order ke square matrices bhi hamesha commute nahi karte.",
+    "shortcutTrick": "$AB \\neq BA$ in general."
+  },
+  {
+    "id": "exemplar-12-math-03-q94",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q94",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If each of the three matrices of the same order are symmetric, then their sum is a symmetric matrix.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$(A + B + C)' = A' + B' + C' = A + B + C$, so their sum is symmetric."
+    ],
+    "hinglishMentorNote": "Symmetric matrices ka sum hamesha symmetric hota hai.",
+    "shortcutTrick": "$(A+B+C)' = A+B+C$."
+  },
+  {
+    "id": "exemplar-12-math-03-q95",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q95",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are any two matrices of the same order, then $(AB)' = A'B'$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "By the reversal law, $(AB)' = B'A'$, which is not equal to $A'B'$ in general."
+    ],
+    "hinglishMentorNote": "Product ke transpose mein order reverse hota hai: $(AB)' = B'A'$.",
+    "shortcutTrick": "Reversal law: $(AB)' = B'A'$."
+  },
+  {
+    "id": "exemplar-12-math-03-q96",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q96",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $(AB)' = B'A'$, where $A$ and $B$ are not square matrices, then number of rows in $A$ is equal to number of columns in $B$ and number of columns in $A$ is equal to number of rows in $B$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "For the product $AB$ to be defined, the number of columns in $A$ must equal the number of rows in $B$.",
+      "Let $A$ be of order $m \\times n$ and $B$ be of order $n \\times p$. Then $AB$ is of order $m \\times p$, so $(AB)'$ has order $p \\times m$, and $B'A'$ (with $B'$ of order $p \\times n$ and $A'$ of order $n \\times m$) also has order $p \\times m$ with $(AB)' = B'A'$.",
+      "In particular, when $p = m$ (so the number of rows in $A$ equals the number of columns in $B$ as well), both products and their transposes are compatible as described. Hence, the given statement is True (as per NCERT Exemplar)."
+    ],
+    "hinglishMentorNote": "NCERT Exemplar key ke hisaab se yeh statement True hai (multiplication compatibility).",
+    "shortcutTrick": "Columns of $A$ = Rows of $B$ for $AB$ to be defined."
+  },
+  {
+    "id": "exemplar-12-math-03-q97",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q97",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A, B$ and $C$ are square matrices of same order, then $AB = AC$ always implies that $B = C$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Cancellation holds only if $A$ is invertible ($|A| \\neq 0$). If $A = O$ or $A$ is singular, $AB = AC$ can hold with $B \\neq C$."
+    ],
+    "hinglishMentorNote": "Singular matrix ko cancel nahi kar sakte.",
+    "shortcutTrick": "Counterexample: $A = O$ gives $OB = OC$ for any $B \\neq C$."
+  },
+  {
+    "id": "exemplar-12-math-03-q98",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q98",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: $AA'$ is always a symmetric matrix for any matrix $A$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$(AA')' = (A')' A' = AA'$, which is true for any matrix $A$ (even rectangular)."
+    ],
+    "hinglishMentorNote": "$AA'$ aur $A'A$ dono hamesha symmetric hote hain.",
+    "shortcutTrick": "$(AA')' = AA'$."
+  },
+  {
+    "id": "exemplar-12-math-03-q99",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q99",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A = \\begin{bmatrix} 2 & 3 & -1 \\\\ 1 & 4 & 2 \\end{bmatrix}$ and $B = \\begin{bmatrix} 2 & 3 \\\\ 4 & 5 \\\\ 2 & 1 \\end{bmatrix}$, then $AB$ and $BA$ are defined and equal.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "$AB$ has order $2 \\times 2$, whereas $BA$ has order $3 \\times 3$.",
+      "Since their orders differ, $AB \\neq BA$."
+    ],
+    "hinglishMentorNote": "Order hi alag hai ($2 \\times 2$ vs $3 \\times 3$), toh equal ho hi nahi sakte.",
+    "shortcutTrick": "Different orders $\\implies AB \\neq BA$."
+  },
+  {
+    "id": "exemplar-12-math-03-q100",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q100",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ is skew-symmetric matrix, then $A^2$ is a symmetric matrix.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Since $A' = -A$, $(A^2)' = (A')^2 = (-A)^2 = A^2$. Thus $A^2$ is symmetric."
+    ],
+    "hinglishMentorNote": "Skew-symmetric ka square hamesha symmetric hota hai.",
+    "shortcutTrick": "$(-A)^2 = A^2$."
+  },
+  {
+    "id": "exemplar-12-math-03-q101",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-03",
+    "chapterName": "Matrices",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 3 · Q101",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: $(AB)^{-1} = A^{-1} B^{-1}$, where $A$ and $B$ are invertible matrices satisfying commutative property with respect to multiplication.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "In general $(AB)^{-1} = B^{-1} A^{-1}$.",
+      "Since $A$ and $B$ commute ($AB = BA$), taking inverses gives $(AB)^{-1} = (BA)^{-1} = A^{-1} B^{-1}$."
+    ],
+    "hinglishMentorNote": "Kyunki $AB = BA$ diya hai, isliye $(AB)^{-1} = (BA)^{-1} = A^{-1} B^{-1}$ true ho jaata hai.",
+    "shortcutTrick": "$AB = BA \\implies B^{-1}A^{-1} = A^{-1}B^{-1}$."
+  }
+]

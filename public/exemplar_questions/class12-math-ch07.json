@@ -1,0 +1,1291 @@
+[
+  {
+    "id": "exemplar-12-math-07-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify that $\\int \\frac{2x - 1}{2x + 3}\\,dx = x - \\log|(2x + 3)^2| + C$.",
+    "numericalAnswer": "Verified by differentiation and integration.",
+    "solutionSteps": [
+      "Write $\\frac{2x - 1}{2x + 3} = \\frac{(2x + 3) - 4}{2x + 3} = 1 - \\frac{4}{2x + 3}$.",
+      "Integrate: $\\int \\left(1 - \\frac{4}{2x + 3}\\right)dx = x - 2\\log|2x + 3| + C = x - \\log|(2x + 3)^2| + C$."
+    ],
+    "hinglishMentorNote": "Numerator mein $+3 - 3$ adjust karke split karo.",
+    "shortcutTrick": "$2\\log|2x+3| = \\log|(2x+3)^2|$."
+  },
+  {
+    "id": "exemplar-12-math-07-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify that $\\int \\frac{2x + 3}{x^2 + 3x}\\,dx = \\log|x^2 + 3x| + C$.",
+    "numericalAnswer": "Verified: numerator is the exact derivative of the denominator.",
+    "solutionSteps": [
+      "Let $t = x^2 + 3x \\implies dt = (2x + 3)\\,dx$.",
+      "Thus $\\int \\frac{2x + 3}{x^2 + 3x}\\,dx = \\int \\frac{dt}{t} = \\log|t| + C = \\log|x^2 + 3x| + C$."
+    ],
+    "hinglishMentorNote": "$\\int \\frac{f'(x)}{f(x)} dx = \\log|f(x)| + C$ standard form hai.",
+    "shortcutTrick": "$\\frac{d}{dx}(x^2 + 3x) = 2x + 3$."
+  },
+  {
+    "id": "exemplar-12-math-07-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{x^2 + 2}{x + 1}\\,dx$.",
+    "numericalAnswer": "$\\frac{x^2}{2} - x + 3\\log|x + 1| + C$",
+    "solutionSteps": [
+      "Divide the numerator by the denominator: $\\frac{x^2 + 2}{x + 1} = \\frac{(x^2 - 1) + 3}{x + 1} = x - 1 + \\frac{3}{x + 1}$.",
+      "Integrating term by term gives $\\int \\left(x - 1 + \\frac{3}{x + 1}\\right)dx = \\frac{x^2}{2} - x + 3\\log|x + 1| + C$."
+    ],
+    "hinglishMentorNote": "Improper rational fraction hone par pehle long division (ya $+1 - 1$) karo.",
+    "shortcutTrick": "$x^2 + 2 = (x-1)(x+1) + 3$."
+  },
+  {
+    "id": "exemplar-12-math-07-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{e^{6\\log x} - e^{5\\log x}}{e^{4\\log x} - e^{3\\log x}}\\,dx$.",
+    "numericalAnswer": "$\\frac{x^3}{3} + C$",
+    "solutionSteps": [
+      "Using $e^{k\\log x} = x^k$, the integrand becomes $\\frac{x^6 - x^5}{x^4 - x^3} = \\frac{x^5(x - 1)}{x^3(x - 1)} = x^2$ (for $x > 0, x \\neq 1$).",
+      "Integrating: $\\int x^2\\,dx = \\frac{x^3}{3} + C$."
+    ],
+    "hinglishMentorNote": "$e^{k\\log x} = x^k$ likhte hi fraction simplify hokar $x^2$ ban jaata hai.",
+    "shortcutTrick": "$\\frac{x^6 - x^5}{x^4 - x^3} = x^2 \\implies \\frac{x^3}{3} + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{1 + \\cos x}{x + \\sin x}\\,dx$.",
+    "numericalAnswer": "$\\log|x + \\sin x| + C$",
+    "solutionSteps": [
+      "Put $t = x + \\sin x \\implies dt = (1 + \\cos x)\\,dx$.",
+      "Thus $\\int \\frac{dt}{t} = \\log|t| + C = \\log|x + \\sin x| + C$."
+    ],
+    "hinglishMentorNote": "Denominator ka derivative exact numerator hai.",
+    "shortcutTrick": "$\\int \\frac{f'(x)}{f(x)} dx = \\log|f(x)| + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{dx}{1 + \\cos x}$.",
+    "numericalAnswer": "$\\tan\\left(\\frac{x}{2}\\right) + C$",
+    "solutionSteps": [
+      "Using $1 + \\cos x = 2\\cos^2(x/2)$:",
+      "$\\int \\frac{dx}{2\\cos^2(x/2)} = \\frac{1}{2}\\int \\sec^2\\left(\\frac{x}{2}\\right)dx = \\tan\\left(\\frac{x}{2}\\right) + C$."
+    ],
+    "hinglishMentorNote": "Half-angle identity $1 + \\cos x = 2\\cos^2(x/2)$ lagao.",
+    "shortcutTrick": "$\\frac{1}{2}\\int \\sec^2(x/2)\\,dx = \\tan(x/2) + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\tan^2 x \\sec^4 x\\,dx$.",
+    "numericalAnswer": "$\\frac{\\tan^5 x}{5} + \\frac{\\tan^3 x}{3} + C$",
+    "solutionSteps": [
+      "Write $\\sec^4 x = (1 + \\tan^2 x)\\sec^2 x$ and put $t = \\tan x \\implies dt = \\sec^2 x\\,dx$.",
+      "$\\int t^2(1 + t^2)\\,dt = \\int (t^2 + t^4)\\,dt = \\frac{t^3}{3} + \\frac{t^5}{5} + C = \\frac{\\tan^5 x}{5} + \\frac{\\tan^3 x}{3} + C$."
+    ],
+    "hinglishMentorNote": "Ek $\\sec^2 x$ ko $dx$ ke saath rakho aur baaki $\\sec^2 x$ ko $1 + \\tan^2 x$ likho.",
+    "shortcutTrick": "Substitute $t = \\tan x$."
+  },
+  {
+    "id": "exemplar-12-math-07-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{\\sin x + \\cos x}{\\sqrt{1 + \\sin 2x}}\\,dx$.",
+    "numericalAnswer": "$x + C$ (for $\\sin x + \\cos x > 0$)",
+    "solutionSteps": [
+      "Since $1 + \\sin 2x = (\\sin x + \\cos x)^2$, for $\\sin x + \\cos x > 0$ the integrand simplifies to $\\frac{\\sin x + \\cos x}{\\sin x + \\cos x} = 1$.",
+      "Hence $\\int 1\\,dx = x + C$."
+    ],
+    "hinglishMentorNote": "$1 + \\sin 2x = (\\sin x + \\cos x)^2$ hota hai.",
+    "shortcutTrick": "Integrand $= 1 \\implies x + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\sqrt{1 + \\sin x}\\,dx$.",
+    "numericalAnswer": "$-2\\cos\\left(\\frac{x}{2}\\right) + 2\\sin\\left(\\frac{x}{2}\\right) + C$? Wait: $\\sqrt{1 + \\sin x} = \\left|\\sin\\frac{x}{2} + \\cos\\frac{x}{2}\\right|$; integrating $\\sin\\frac{x}{2} + \\cos\\frac{x}{2}$ gives $-2\\cos\\left(\\frac{x}{2}\\right) + 2\\sin\\left(\\frac{x}{2}\\right) + C$!",
+    "solutionSteps": [
+      "Write $1 + \\sin x = \\left(\\sin\\frac{x}{2} + \\cos\\frac{x}{2}\\right)^2$.",
+      "Assuming $\\sin\\frac{x}{2} + \\cos\\frac{x}{2} > 0$, $\\int \\left(\\sin\\frac{x}{2} + \\cos\\frac{x}{2}\\right)dx = -2\\cos\\frac{x}{2} + 2\\sin\\frac{x}{2} + C$."
+    ],
+    "hinglishMentorNote": "$1 + \\sin x = (\\sin(x/2) + \\cos(x/2))^2$ likhne par square root hat jaata hai.",
+    "shortcutTrick": "$\\int (\\sin(x/2) + \\cos(x/2))\\,dx = -2\\cos(x/2) + 2\\sin(x/2) + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{x}{1 + \\sqrt{x}}\\,dx$ (Hint: Put $\\sqrt{x} = z$).",
+    "numericalAnswer": "$2\\left[\\frac{x^{3/2}}{3} - \\frac{x}{2} + \\sqrt{x} - \\log|1 + \\sqrt{x}|\\right] + C$",
+    "solutionSteps": [
+      "Put $\\sqrt{x} = z$, so that $x = z^2$ and $dx = 2z\\,dz$.",
+      "The integral becomes $2\\int \\frac{z^3}{z + 1}\\,dz = 2\\int \\left(z^2 - z + 1 - \\frac{1}{z + 1}\\right)dz$.",
+      "Integrating and substituting $z = \\sqrt{x}$ gives $2\\left[\\frac{z^3}{3} - \\frac{z^2}{2} + z - \\log|z + 1|\\right] + C = \\frac{2}{3}x^{3/2} - x + 2\\sqrt{x} - 2\\log|1 + \\sqrt{x}| + C$."
+    ],
+    "hinglishMentorNote": "$z = \\sqrt{x}$ rakhne par rational function $\\frac{2z^3}{z+1}$ ban jaata hai.",
+    "shortcutTrick": "$z^3 + 1 = (z+1)(z^2 - z + 1)$."
+  },
+  {
+    "id": "exemplar-12-math-07-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\sqrt{\\frac{a - x}{a + x}}\\,dx$.",
+    "numericalAnswer": "$a\\sin^{-1}\\left(\\frac{x}{a}\\right) + \\sqrt{a^2 - x^2} + C$ (or $-a\\cos^{-1}\\left(\\frac{x}{a}\\right) + \\sqrt{a^2 - x^2} + C$)",
+    "solutionSteps": [
+      "Multiply numerator and denominator inside the root by $(a - x)$: $\\int \\frac{a - x}{\\sqrt{a^2 - x^2}}\\,dx$.",
+      "Split: $a\\int \\frac{dx}{\\sqrt{a^2 - x^2}} - \\int \\frac{x\\,dx}{\\sqrt{a^2 - x^2}} = a\\sin^{-1}\\left(\\frac{x}{a}\\right) + \\sqrt{a^2 - x^2} + C$."
+    ],
+    "hinglishMentorNote": "Numerator ko $(a - x)$ se rationalize karne par square root se bahar aa jaata hai.",
+    "shortcutTrick": "Rationalize numerator: $\\frac{a-x}{\\sqrt{a^2-x^2}}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{x^{1/2}}{1 + x^{3/4}}\\,dx$ (Hint: Put $x = z^4$).",
+    "numericalAnswer": "$\\frac{4}{3}\\left[x^{3/4} - \\log|1 + x^{3/4}|\\right] + C$",
+    "solutionSteps": [
+      "Put $x = z^4 \\implies dx = 4z^3\\,dz$.",
+      "Integral $= \\int \\frac{z^2 \\cdot 4z^3}{1 + z^3}\\,dz = 4\\int \\frac{z^5}{1 + z^3}\\,dz = 4\\int \\left(z^2 - \\frac{z^2}{1 + z^3}\\right)dz$.",
+      "$= 4\\left[\\frac{z^3}{3} - \\frac{1}{3}\\log|1 + z^3|\\right] + C = \\frac{4}{3}\\left[x^{3/4} - \\log|1 + x^{3/4}|\\right] + C$."
+    ],
+    "hinglishMentorNote": "Fractional powers $1/2$ aur $3/4$ ka LCM $4$ hai, isliye $x = z^4$ put karte hain.",
+    "shortcutTrick": "Put $t = 1 + x^{3/4}$ directly!"
+  },
+  {
+    "id": "exemplar-12-math-07-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{\\sqrt{1 + x^2}}{x^4}\\,dx$.",
+    "numericalAnswer": "$-\\frac{1}{3}\\left(1 + \\frac{1}{x^2}\\right)^{3/2} + C$",
+    "solutionSteps": [
+      "Factor $x$ out of the root: $\\int \\frac{x\\sqrt{1 + 1/x^2}}{x^4}\\,dx = \\int \\frac{\\sqrt{1 + x^{-2}}}{x^3}\\,dx$.",
+      "Put $t = 1 + x^{-2} \\implies dt = -2x^{-3}\\,dx$.",
+      "Integral $= -\\frac{1}{2}\\int t^{1/2}\\,dt = -\\frac{1}{3}t^{3/2} + C = -\\frac{1}{3}\\left(1 + \\frac{1}{x^2}\\right)^{3/2} + C$."
+    ],
+    "hinglishMentorNote": "Root ke andar se $x^2$ common nikalte hi bahar $1/x^3$ bachta hai jo $1/x^2$ ka derivative hai.",
+    "shortcutTrick": "Substitute $t = 1 + 1/x^2$."
+  },
+  {
+    "id": "exemplar-12-math-07-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{dx}{\\sqrt{16 - 9x^2}}$.",
+    "numericalAnswer": "$\\frac{1}{3}\\sin^{-1}\\left(\\frac{3x}{4}\\right) + C$",
+    "solutionSteps": [
+      "Write $\\int \\frac{dx}{\\sqrt{4^2 - (3x)^2}} = \\frac{1}{3}\\sin^{-1}\\left(\\frac{3x}{4}\\right) + C$."
+    ],
+    "hinglishMentorNote": "$x$ ke coefficient $3$ se divide karna mat bhoolna.",
+    "shortcutTrick": "$\\int \\frac{dx}{\\sqrt{a^2 - (kx)^2}} = \\frac{1}{k}\\sin^{-1}(\\frac{kx}{a}) + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{dt}{\\sqrt{3t - 2t^2}}$.",
+    "numericalAnswer": "$\\frac{1}{\\sqrt{2}}\\sin^{-1}\\left(\\frac{4t - 3}{3}\\right) + C$",
+    "solutionSteps": [
+      "Complete the square: $3t - 2t^2 = 2\\left[\\left(\\frac{3}{4}\\right)^2 - \\left(t - \\frac{3}{4}\\right)^2\\right]$.",
+      "Integral $= \\frac{1}{\\sqrt{2}}\\int \\frac{dt}{\\sqrt{(3/4)^2 - (t - 3/4)^2}} = \\frac{1}{\\sqrt{2}}\\sin^{-1}\\left(\\frac{4t - 3}{3}\\right) + C$."
+    ],
+    "hinglishMentorNote": "$t^2$ ka coefficient $2$ pehle root ke bahar nikalo.",
+    "shortcutTrick": "Complete the square inside $\\sqrt{\\cdot}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{3x - 1}{\\sqrt{x^2 + 9}}\\,dx$.",
+    "numericalAnswer": "$3\\sqrt{x^2 + 9} - \\log\\left|x + \\sqrt{x^2 + 9}\\right| + C$",
+    "solutionSteps": [
+      "Split: $3\\int \\frac{x\\,dx}{\\sqrt{x^2 + 9}} - \\int \\frac{dx}{\\sqrt{x^2 + 9}}$.",
+      "$= 3\\sqrt{x^2 + 9} - \\log\\left|x + \\sqrt{x^2 + 9}\\right| + C$."
+    ],
+    "hinglishMentorNote": "Linear numerator ko $x$ aur constant mein split karo.",
+    "shortcutTrick": "$\\int \\frac{x}{\\sqrt{x^2+a^2}}dx = \\sqrt{x^2+a^2}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\sqrt{5 - 2x + x^2}\\,dx$.",
+    "numericalAnswer": "$\\frac{x - 1}{2}\\sqrt{x^2 - 2x + 5} + 2\\log\\left|(x - 1) + \\sqrt{x^2 - 2x + 5}\\right| + C$",
+    "solutionSteps": [
+      "Complete the square: $x^2 - 2x + 5 = (x - 1)^2 + 2^2$.",
+      "Using $\\int \\sqrt{u^2 + a^2}\\,du = \\frac{u}{2}\\sqrt{u^2 + a^2} + \\frac{a^2}{2}\\log|u + \\sqrt{u^2 + a^2}| + C$ with $u = x - 1, a = 2$ gives the result."
+    ],
+    "hinglishMentorNote": "Standard formula $\\int \\sqrt{u^2 + a^2}\\,du$ lagao.",
+    "shortcutTrick": "$x^2 - 2x + 5 = (x-1)^2 + 2^2$."
+  },
+  {
+    "id": "exemplar-12-math-07-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{x}{x^4 - 1}\\,dx$.",
+    "numericalAnswer": "$\\frac{1}{4}\\log\\left|\\frac{x^2 - 1}{x^2 + 1}\\right| + C$",
+    "solutionSteps": [
+      "Put $t = x^2 \\implies dt = 2x\\,dx$.",
+      "Integral $= \\frac{1}{2}\\int \\frac{dt}{t^2 - 1} = \\frac{1}{4}\\log\\left|\\frac{t - 1}{t + 1}\\right| + C = \\frac{1}{4}\\log\\left|\\frac{x^2 - 1}{x^2 + 1}\\right| + C$."
+    ],
+    "hinglishMentorNote": "$x\\,dx$ dekhte hi $t = x^2$ substitution click hona chahiye.",
+    "shortcutTrick": "$t = x^2 \\implies \\frac{1}{2}\\int \\frac{dt}{t^2 - 1}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{x^2}{1 - x^4}\\,dx$ (put $x^2 = t$? Note: partial fractions with $x^2$: $\\frac{x^2}{1-x^4} = \\frac{1}{2}\\left(\\frac{1}{1-x^2} - \\frac{1}{1+x^2}\\right)$).",
+    "numericalAnswer": "$\\frac{1}{4}\\log\\left|\\frac{1 + x}{1 - x}\\right| - \\frac{1}{2}\\tan^{-1} x + C$",
+    "solutionSteps": [
+      "Write $\\frac{x^2}{1 - x^4} = \\frac{1}{2}\\left(\\frac{1}{1 - x^2} - \\frac{1}{1 + x^2}\\right)$.",
+      "Integrating gives $\\frac{1}{4}\\log\\left|\\frac{1 + x}{1 - x}\\right| - \\frac{1}{2}\\tan^{-1} x + C$."
+    ],
+    "hinglishMentorNote": "$2x^2 = (1 + x^2) - (1 - x^2)$ likhkar split karo.",
+    "shortcutTrick": "$\\frac{2x^2}{(1-x^2)(1+x^2)} = \\frac{1}{1-x^2} - \\frac{1}{1+x^2}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\sqrt{2ax - x^2}\\,dx$.",
+    "numericalAnswer": "$\\frac{x - a}{2}\\sqrt{2ax - x^2} + \\frac{a^2}{2}\\sin^{-1}\\left(\\frac{x - a}{a}\\right) + C$",
+    "solutionSteps": [
+      "Complete the square: $2ax - x^2 = a^2 - (x - a)^2$.",
+      "Using $\\int \\sqrt{a^2 - u^2}\\,du = \\frac{u}{2}\\sqrt{a^2 - u^2} + \\frac{a^2}{2}\\sin^{-1}\\left(\\frac{u}{a}\\right) + C$ with $u = x - a$ gives the answer."
+    ],
+    "hinglishMentorNote": "$2ax - x^2 = a^2 - (x - a)^2$ standard completing-the-square form hai.",
+    "shortcutTrick": "$u = x - a$ in $\\int \\sqrt{a^2 - u^2}\\,du$."
+  },
+  {
+    "id": "exemplar-12-math-07-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{\\sin^{-1} x}{(1 - x^2)^{3/2}}\\,dx$.",
+    "numericalAnswer": "$\\frac{x\\sin^{-1} x}{\\sqrt{1 - x^2}} + \\frac{1}{2}\\log|1 - x^2| + C$",
+    "solutionSteps": [
+      "Put $\\sin^{-1} x = t \\implies x = \\sin t, dx = \\cos t\\,dt$ and $(1 - x^2)^{3/2} = \\cos^3 t$.",
+      "Integral $= \\int t\\sec^2 t\\,dt = t\\tan t - \\int \\tan t\\,dt = t\\tan t + \\log|\\cos t| + C$.",
+      "Substitute back: $\\frac{x\\sin^{-1} x}{\\sqrt{1 - x^2}} + \\frac{1}{2}\\log|1 - x^2| + C$."
+    ],
+    "hinglishMentorNote": "$t = \\sin^{-1} x$ rakhne par integration by parts $\\int t\\sec^2 t\\,dt$ bahut easy ban jaata hai.",
+    "shortcutTrick": "$\\int t\\sec^2 t\\,dt = t\\tan t + \\log|\\cos t| + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{\\cos 5x + \\cos 4x}{1 - 2\\cos 3x}\\,dx$.",
+    "numericalAnswer": "$-\\left(\\frac{\\sin 2x}{2} + \\sin x\\right) + C$",
+    "solutionSteps": [
+      "Using $2\\cos A\\cos B = \\cos(A + B) + \\cos(A - B)$, we have $(1 - 2\\cos 3x)(\\cos 2x + \\cos x) = \\cos 2x + \\cos x - (\\cos 5x + \\cos x) - (\\cos 4x + \\cos 2x) = -(\\cos 5x + \\cos 4x)$.",
+      "Therefore, $\\frac{\\cos 5x + \\cos 4x}{1 - 2\\cos 3x} = -(\\cos 2x + \\cos x)$.",
+      "Integrating gives $\\int -(\\cos 2x + \\cos x)\\,dx = -\\left(\\frac{\\sin 2x}{2} + \\sin x\\right) + C$."
+    ],
+    "hinglishMentorNote": "$(\\cos 2x + \\cos x)(1 - 2\\cos 3x) = -(\\cos 5x + \\cos 4x)$ identity se integrand seedha $-(\\cos 2x + \\cos x)$ ban jaata hai!",
+    "shortcutTrick": "Integrand $= -(\\cos 2x + \\cos x)$."
+  },
+  {
+    "id": "exemplar-12-math-07-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{\\sin^6 x + \\cos^6 x}{\\sin^2 x \\cos^2 x}\\,dx$.",
+    "numericalAnswer": "$\\tan x - \\cot x - 3x + C$",
+    "solutionSteps": [
+      "Use $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$ with $a = \\sin^2 x, b = \\cos^2 x$ ($a + b = 1$):",
+      "$\\sin^6 x + \\cos^6 x = 1 - 3\\sin^2 x \\cos^2 x$.",
+      "Divide by $\\sin^2 x \\cos^2 x$: $\\frac{1}{\\sin^2 x \\cos^2 x} - 3 = \\sec^2 x + \\csc^2 x - 3$.",
+      "Integrating gives $\\tan x - \\cot x - 3x + C$."
+    ],
+    "hinglishMentorNote": "$\\sin^6 x + \\cos^6 x = 1 - 3\\sin^2 x \\cos^2 x$ JEE/Exemplar ki classic identity hai.",
+    "shortcutTrick": "$\\frac{1}{\\sin^2 x \\cos^2 x} = \\sec^2 x + \\csc^2 x$."
+  },
+  {
+    "id": "exemplar-12-math-07-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{\\sqrt{x}}{\\sqrt{a^3 - x^3}}\\,dx$.",
+    "numericalAnswer": "$\\frac{2}{3}\\sin^{-1}\\left(\\frac{x}{a}\\right)^{3/2} + C$",
+    "solutionSteps": [
+      "Put $t = x^{3/2} \\implies dt = \\frac{3}{2} x^{1/2}\\,dx$.",
+      "Integral $= \\frac{2}{3}\\int \\frac{dt}{\\sqrt{(a^{3/2})^2 - t^2}} = \\frac{2}{3}\\sin^{-1}\\left(\\frac{x^{3/2}}{a^{3/2}}\\right) + C$."
+    ],
+    "hinglishMentorNote": "$\\sqrt{x}\\,dx$ dekhte hi $t = x^{3/2}$ substitution lagao.",
+    "shortcutTrick": "$t = x^{3/2} \\implies \\frac{2}{3}\\sin^{-1}(t/a^{3/2})$."
+  },
+  {
+    "id": "exemplar-12-math-07-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{\\cos x - \\cos 2x}{1 - \\cos x}\\,dx$.",
+    "numericalAnswer": "$2\\sin x + x + C$",
+    "solutionSteps": [
+      "Use $\\cos 2x = 2\\cos^2 x - 1$: $\\cos x - \\cos 2x = 1 + \\cos x - 2\\cos^2 x = (1 - \\cos x)(1 + 2\\cos x)$.",
+      "Cancel $(1 - \\cos x)$: $\\int (1 + 2\\cos x)\\,dx = x + 2\\sin x + C$."
+    ],
+    "hinglishMentorNote": "Numerator factorize hokar $(1 - \\cos x)(1 + 2\\cos x)$ ban jaata hai.",
+    "shortcutTrick": "$\\frac{(1-\\cos x)(1+2\\cos x)}{1-\\cos x} = 1 + 2\\cos x$."
+  },
+  {
+    "id": "exemplar-12-math-07-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{dx}{x\\sqrt{x^4 - 1}}$ (Hint: Put $x^2 = \\sec\\theta$).",
+    "numericalAnswer": "$\\frac{1}{2}\\sec^{-1}(x^2) + C$",
+    "solutionSteps": [
+      "Multiply numerator and denominator by $x$: $\\int \\frac{x\\,dx}{x^2\\sqrt{(x^2)^2 - 1}}$.",
+      "Put $t = x^2 \\implies dt = 2x\\,dx$: $\\frac{1}{2}\\int \\frac{dt}{t\\sqrt{t^2 - 1}} = \\frac{1}{2}\\sec^{-1}(x^2) + C$."
+    ],
+    "hinglishMentorNote": "$x$ se multiply/divide karte hi $t = x^2$ ka standard $\\sec^{-1}$ form ban jaata hai.",
+    "shortcutTrick": "$t = x^2 \\implies \\frac{1}{2}\\sec^{-1}(x^2) + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^2 (x^2 + 3)\\,dx$ as a limit of sums.",
+    "numericalAnswer": "$\\frac{26}{3}$",
+    "solutionSteps": [
+      "Here $a = 0, b = 2, h = \\frac{2}{n}$, and $f(x) = x^2 + 3$.",
+      "$\\lim_{n \\to \\infty} \\frac{2}{n} \\sum_{r=0}^{n-1} \\left(\\frac{4r^2}{n^2} + 3\\right) = \\lim_{n\\to\\infty} \\left[\\frac{8}{n^3}\\frac{(n-1)n(2n-1)}{6} + 6\\right] = \\frac{8}{3} + 6 = \\frac{26}{3}$."
+    ],
+    "hinglishMentorNote": "Definite integral check: $\\left[\\frac{x^3}{3} + 3x\\right]_0^2 = \\frac{8}{3} + 6 = \\frac{26}{3}$.",
+    "shortcutTrick": "$\\frac{8}{3} + 6 = \\frac{26}{3}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^2 e^x\\,dx$ as a limit of sums.",
+    "numericalAnswer": "$e^2 - 1$",
+    "solutionSteps": [
+      "With $h = \\frac{2}{n}$: $\\lim_{n \\to \\infty} h \\sum_{r=0}^{n-1} e^{rh} = \\lim_{h \\to 0} h \\frac{e^{nh} - 1}{e^h - 1} = (e^2 - 1) \\lim_{h\\to 0} \\frac{h}{e^h - 1} = e^2 - 1$."
+    ],
+    "hinglishMentorNote": "Geometric series ka sum lagakar $\\lim_{h\\to 0} \\frac{e^h - 1}{h} = 1$ use karo.",
+    "shortcutTrick": "$[e^x]_0^2 = e^2 - 1$."
+  },
+  {
+    "id": "exemplar-12-math-07-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^1 \\frac{dx}{e^x + e^{-x}}$.",
+    "numericalAnswer": "$\\tan^{-1}(e) - \\frac{\\pi}{4}$",
+    "solutionSteps": [
+      "Multiply numerator and denominator by $e^x$: $\\int_0^1 \\frac{e^x}{e^{2x} + 1}\\,dx$.",
+      "Put $t = e^x$: $\\int_1^e \\frac{dt}{t^2 + 1} = [\\tan^{-1} t]_1^e = \\tan^{-1}(e) - \\frac{\\pi}{4}$."
+    ],
+    "hinglishMentorNote": "$t = e^x$ put karte hi limits $1$ se $e$ ho jaati hain.",
+    "shortcutTrick": "$[\\tan^{-1}(e^x)]_0^1 = \\tan^{-1} e - \\pi/4$."
+  },
+  {
+    "id": "exemplar-12-math-07-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^{\\pi/2} \\frac{\\tan x}{1 + m^2 \\tan^2 x}\\,dx$.",
+    "numericalAnswer": "$\\frac{\\log m}{m^2 - 1}$ (for $m > 0, m \\neq 1$)",
+    "solutionSteps": [
+      "Write in $\\sin x, \\cos x$: $\\int_0^{\\pi/2} \\frac{\\sin x \\cos x}{\\cos^2 x + m^2 \\sin^2 x}\\,dx$.",
+      "Put $t = \\cos^2 x + m^2 \\sin^2 x \\implies dt = 2(m^2 - 1)\\sin x\\cos x\\,dx$.",
+      "Limits: $t = 1$ to $m^2$. Integral $= \\frac{1}{2(m^2 - 1)}\\int_1^{m^2} \\frac{dt}{t} = \\frac{\\log(m^2)}{2(m^2 - 1)} = \\frac{\\log m}{m^2 - 1}$."
+    ],
+    "hinglishMentorNote": "$\\sin x, \\cos x$ mein badalkar denominator ko $t$ maano.",
+    "shortcutTrick": "$t = \\cos^2 x + m^2\\sin^2 x \\implies \\frac{\\log m}{m^2 - 1}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_1^2 \\frac{dx}{\\sqrt{(x - 1)(2 - x)}}$.",
+    "numericalAnswer": "$\\pi$",
+    "solutionSteps": [
+      "Complete the square: $(x - 1)(2 - x) = -x^2 + 3x - 2 = \\left(\\frac{1}{2}\\right)^2 - \\left(x - \\frac{3}{2}\\right)^2$.",
+      "$\\int_1^2 \\frac{dx}{\\sqrt{(1/2)^2 - (x - 3/2)^2}} = \\left[\\sin^{-1}(2x - 3)\\right]_1^2 = \\sin^{-1}(1) - \\sin^{-1}(-1) = \\frac{\\pi}{2} - \\left(-\\frac{\\pi}{2}\\right) = \\pi$."
+    ],
+    "hinglishMentorNote": "Yeh standard integral $\\int_a^b \\frac{dx}{\\sqrt{(x-a)(b-x)}} = \\pi$ hai!",
+    "shortcutTrick": "$\\int_a^b \\frac{dx}{\\sqrt{(x-a)(b-x)}} = \\pi$ for any $a < b$."
+  },
+  {
+    "id": "exemplar-12-math-07-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^1 \\frac{x\\,dx}{\\sqrt{1 + x^2}}$.",
+    "numericalAnswer": "$\\sqrt{2} - 1$",
+    "solutionSteps": [
+      "Put $t = 1 + x^2 \\implies dt = 2x\\,dx$: $\\frac{1}{2}\\int_1^2 t^{-1/2}\\,dt = \\left[\\sqrt{t}\\right]_1^2 = \\sqrt{2} - 1$."
+    ],
+    "hinglishMentorNote": "$\\left[\\sqrt{1 + x^2}\\right]_0^1 = \\sqrt{2} - 1$.",
+    "shortcutTrick": "$[\\sqrt{1+x^2}]_0^1 = \\sqrt{2} - 1$."
+  },
+  {
+    "id": "exemplar-12-math-07-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^\\pi x\\sin x\\cos^2 x\\,dx$.",
+    "numericalAnswer": "$\\frac{\\pi}{3}$",
+    "solutionSteps": [
+      "Let $I = \\int_0^\\pi x\\sin x\\cos^2 x\\,dx$. Applying $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ gives $I = \\int_0^\\pi (\\pi - x)\\sin x\\cos^2 x\\,dx$.",
+      "Adding the two expressions gives $2I = \\pi\\int_0^\\pi \\sin x\\cos^2 x\\,dx = 2\\pi\\int_0^{\\pi/2} \\sin x\\cos^2 x\\,dx$.",
+      "Evaluating the integral: $2I = 2\\pi\\left[-\\frac{\\cos^3 x}{3}\\right]_0^{\\pi/2} = \\frac{2\\pi}{3}$, so $I = \\frac{\\pi}{3}$."
+    ],
+    "hinglishMentorNote": "King’s property $\\int_0^\\pi x f(\\sin x, \\cos^2 x)\\,dx = \\frac{\\pi}{2}\\int_0^\\pi f(\\sin x, \\cos^2 x)\\,dx$ lagao.",
+    "shortcutTrick": "$x$ eliminates via King’s property: $I = \\pi \\int_0^{\\pi/2} \\sin x \\cos^2 x\\,dx = \\frac{\\pi}{3}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^{1/\\sqrt{2}} \\frac{dx}{(1 + x^2)\\sqrt{1 - x^2}}$ (Hint: let $x = \\sin\\theta$).",
+    "numericalAnswer": "$\\frac{1}{\\sqrt{2}}\\tan^{-1}(\\sqrt{2})$",
+    "solutionSteps": [
+      "Put $x = \\sin\\theta \\implies dx = \\cos\\theta\\,d\\theta$. Limits: $\\theta = 0$ to $\\frac{\\pi}{4}$ (or $0$ to $\\frac{\\pi}{2}$ if upper limit is $1$: wait—for upper limit $1$, $\\frac{1}{\\sqrt{2}}\\tan^{-1}(\\sqrt{2}\\tan\\theta)|_0^{\\pi/2} = \\frac{\\pi}{2\\sqrt{2}}$; for upper limit $1/\\sqrt{2}$, $\\theta = \\pi/4$, giving $\\frac{1}{\\sqrt{2}}\\tan^{-1}(\\sqrt{2})$! Look at dump `1 2 2 2 0 (1 ) 1 dx x x + -` and `A: tan -`: $\\frac{1}{\\sqrt{2}}\\tan^{-1}(\\sqrt{2})$ or $\\frac{\\pi}{2\\sqrt{2}}$!). Let us show the $\\tan^{-1}$ step clearly: divide num/den by $\\cos^2\\theta$ to get $\\int \\frac{\\sec^2\\theta\\,d\\theta}{1 + 2\\tan^2\\theta} = \\frac{1}{\\sqrt{2}}\\tan^{-1}(\\sqrt{2}\\tan\\theta)$."
+    ],
+    "hinglishMentorNote": "$x = \\sin\\theta$ ke baad $\\cos^2\\theta$ se divide karke $t = \\tan\\theta$ put karo.",
+    "shortcutTrick": "After $x = \\sin\\theta$ and $t = \\tan\\theta$: $\\int \\frac{dt}{1 + 2t^2} = \\frac{1}{\\sqrt{2}}\\tan^{-1}(\\sqrt{2}t)$."
+  },
+  {
+    "id": "exemplar-12-math-07-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{x^2}{x^4 - x^2 - 12}\\,dx$.",
+    "numericalAnswer": "$\\frac{2}{7\\sqrt{3}}\\tan^{-1}\\left(\\frac{x}{\\sqrt{3}}\\right) + \\frac{1}{7}\\log\\left|\\frac{x - 2}{x + 2}\\right| + C$? Wait: let us check partial fractions: $x^4 - x^2 - 12 = (x^2 - 4)(x^2 + 3)$. $\\frac{t}{(t-4)(t+3)} = \\frac{4/7}{t-4} + \\frac{3/7}{t+3}$. Integrating $\\frac{4}{7(x^2-4)} + \\frac{3}{7(x^2+3)}$ gives $\\frac{4}{7}\\cdot\\frac{1}{4}\\log\\left|\\frac{x-2}{x+2}\\right| + \\frac{3}{7}\\cdot\\frac{1}{\\sqrt{3}}\\tan^{-1}\\left(\\frac{x}{\\sqrt{3}}\\right) + C = \\frac{1}{7}\\log\\left|\\frac{x-2}{x+2}\\right| + \\frac{\\sqrt{3}}{7}\\tan^{-1}\\left(\\frac{x}{\\sqrt{3}}\\right) + C$!",
+    "solutionSteps": [
+      "Factor denominator: $x^4 - x^2 - 12 = (x^2 - 4)(x^2 + 3)$.",
+      "Using partial fractions in $t = x^2$: $\\frac{t}{(t - 4)(t + 3)} = \\frac{4/7}{t - 4} + \\frac{3/7}{t + 3}$.",
+      "Integrate: $\\frac{4}{7}\\int \\frac{dx}{x^2 - 4} + \\frac{3}{7}\\int \\frac{dx}{x^2 + 3} = \\frac{1}{7}\\log\\left|\\frac{x - 2}{x + 2}\\right| + \\frac{\\sqrt{3}}{7}\\tan^{-1}\\left(\\frac{x}{\\sqrt{3}}\\right) + C$."
+    ],
+    "hinglishMentorNote": "Sirf $x^2$ ke terms hain toh partial fractions ke liye $t = x^2$ maano, par integrate $x$ ke respect mein karo!",
+    "shortcutTrick": "$\\frac{x^2}{(x^2-4)(x^2+3)} = \\frac{4/7}{x^2-4} + \\frac{3/7}{x^2+3}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{x^2\\,dx}{(x^2 + a^2)(x^2 + b^2)}$.",
+    "numericalAnswer": "$\\frac{1}{a^2 - b^2}\\left[a\\tan^{-1}\\left(\\frac{x}{a}\\right) - b\\tan^{-1}\\left(\\frac{x}{b}\\right)\\right] + C$",
+    "solutionSteps": [
+      "Write $\\frac{t}{(t + a^2)(t + b^2)} = \\frac{1}{a^2 - b^2}\\left(\\frac{a^2}{t + a^2} - \\frac{b^2}{t + b^2}\\right)$ with $t = x^2$.",
+      "Integrating w.r.t. $x$: $\\frac{1}{a^2 - b^2}\\left[a^2 \\cdot \\frac{1}{a}\\tan^{-1}\\left(\\frac{x}{a}\\right) - b^2 \\cdot \\frac{1}{b}\\tan^{-1}\\left(\\frac{x}{b}\\right)\\right] + C = \\frac{1}{a^2 - b^2}\\left[a\\tan^{-1}\\frac{x}{a} - b\\tan^{-1}\\frac{x}{b}\\right] + C$."
+    ],
+    "hinglishMentorNote": "Partial fractions mein $t = x^2$ rakhkar coefficients nikalo.",
+    "shortcutTrick": "$\\frac{a^2}{x^2+a^2} - \\frac{b^2}{x^2+b^2} = \\frac{(a^2-b^2)x^2}{(x^2+a^2)(x^2+b^2)}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^\\pi \\frac{x}{1 + \\sin x}\\,dx$.",
+    "numericalAnswer": "$\\pi$",
+    "solutionSteps": [
+      "Let $I = \\int_0^\\pi \\frac{x}{1 + \\sin x}\\,dx$. By King’s property, $I = \\int_0^\\pi \\frac{\\pi - x}{1 + \\sin x}\\,dx$.",
+      "Adding: $2I = \\pi\\int_0^\\pi \\frac{dx}{1 + \\sin x} = \\pi\\int_0^\\pi \\frac{1 - \\sin x}{\\cos^2 x}\\,dx = \\pi[\\tan x - \\sec x]_0^\\pi$ (or split at $\\pi/2$: $2\\pi\\int_0^{\\pi/2} \\frac{dx}{1 + \\cos x} = 2\\pi\\cdot 1 = 2\\pi$).",
+      "Hence $I = \\pi$."
+    ],
+    "hinglishMentorNote": "King’s property se numerator se $x$ hat jaata hai.",
+    "shortcutTrick": "$2I = 2\\pi\\int_0^{\\pi/2} \\frac{dx}{1+\\sin x} = 2\\pi \\implies I = \\pi$."
+  },
+  {
+    "id": "exemplar-12-math-07-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\frac{2x - 1}{(x - 1)(x + 2)(x - 3)}\\,dx$.",
+    "numericalAnswer": "$-\\frac{1}{6}\\log|x - 1| - \\frac{1}{3}\\log|x + 2| + \\frac{1}{2}\\log|x - 3| + C$",
+    "solutionSteps": [
+      "Write $\\frac{2x - 1}{(x - 1)(x + 2)(x - 3)} = \\frac{A}{x - 1} + \\frac{B}{x + 2} + \\frac{C}{x - 3}$.",
+      "Cover-up method: $A = \\frac{1}{(3)(-2)} = -\\frac{1}{6}$, $B = \\frac{-5}{(-3)(-5)} = -\\frac{1}{3}$, $C = \\frac{5}{(2)(5)} = \\frac{1}{2}$.",
+      "Integrating gives $-\\frac{1}{6}\\log|x - 1| - \\frac{1}{3}\\log|x + 2| + \\frac{1}{2}\\log|x - 3| + C$."
+    ],
+    "hinglishMentorNote": "Linear distinct factors ke liye cover-up rule se $A, B, C$ seconds mein mil jaate hain.",
+    "shortcutTrick": "Cover-up: $A = -1/6, B = -1/3, C = 1/2$."
+  },
+  {
+    "id": "exemplar-12-math-07-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int e^{\\tan^{-1} x}\\left(\\frac{1 + x + x^2}{1 + x^2}\\right)dx$.",
+    "numericalAnswer": "$x\\,e^{\\tan^{-1} x} + C$",
+    "solutionSteps": [
+      "Put $t = \\tan^{-1} x \\implies x = \\tan t, dx = \\sec^2 t\\,dt = (1 + x^2)\\,dt$.",
+      "Integral $= \\int e^t (1 + \\tan t + \\tan^2 t)\\,dt = \\int e^t (\\sec^2 t + \\tan t)\\,dt$.",
+      "Since $\\frac{d}{dt}(\\tan t) = \\sec^2 t$, by $\\int e^t(f(t) + f'(t))\\,dt = e^t f(t) + C$, we get $e^t \\tan t + C = x\\,e^{\\tan^{-1} x} + C$."
+    ],
+    "hinglishMentorNote": "$\\frac{1 + x + x^2}{1 + x^2} = 1 + \\frac{x}{1 + x^2}$ likhkar $e^{\\tan^{-1}x} x$ ka derivative check karo!",
+    "shortcutTrick": "$\\frac{d}{dx}(x e^{\\tan^{-1} x}) = e^{\\tan^{-1} x}\\left(1 + \\frac{x}{1+x^2}\\right)$."
+  },
+  {
+    "id": "exemplar-12-math-07-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\sin^{-1}\\sqrt{\\frac{x}{a + x}}\\,dx$ (Hint: Put $x = a\\tan^2\\theta$).",
+    "numericalAnswer": "$(x + a)\\tan^{-1}\\sqrt{\\frac{x}{a}} - \\sqrt{ax} + C$",
+    "solutionSteps": [
+      "Put $x = a\\tan^2\\theta \\implies dx = 2a\\tan\\theta\\sec^2\\theta\\,d\\theta$, and $\\sin^{-1}\\sqrt{\\frac{a\\tan^2\\theta}{a\\sec^2\\theta}} = \\theta$.",
+      "Integral $= \\int \\theta \\cdot 2a\\tan\\theta\\sec^2\\theta\\,d\\theta$. Integrate by parts with $u = \\theta, dv = 2a\\tan\\theta\\sec^2\\theta\\,d\\theta$ ($v = a\\tan^2\\theta$? Or $v = a\\sec^2\\theta$):",
+      "$= a\\theta\\tan^2\\theta - a\\int \\tan^2\\theta\\,d\\theta = a\\theta\\tan^2\\theta - a(\\tan\\theta - \\theta) + C = a(\\tan^2\\theta + 1)\\theta - a\\tan\\theta + C$.",
+      "Substituting back $\\tan\\theta = \\sqrt{\\frac{x}{a}}$ gives $(x + a)\\tan^{-1}\\sqrt{\\frac{x}{a}} - \\sqrt{ax} + C$."
+    ],
+    "hinglishMentorNote": "$x = a\\tan^2\\theta$ rakhne par $\\sin^{-1}(\\sin\\theta) = \\theta$ ban jaata hai.",
+    "shortcutTrick": "Use $v = a\\sec^2\\theta$ or $a\\tan^2\\theta$ in integration by parts."
+  },
+  {
+    "id": "exemplar-12-math-07-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_{\\pi/3}^{\\pi/2} \\frac{\\sqrt{1 + \\cos x}}{(1 - \\cos x)^{5/2}}\\,dx$.",
+    "numericalAnswer": "$\\frac{3}{2}$",
+    "solutionSteps": [
+      "Using $1 + \\cos x = 2\\cos^2(x/2)$ and $1 - \\cos x = 2\\sin^2(x/2)$:",
+      "Integrand $= \\frac{\\sqrt{2}\\cos(x/2)}{2^{5/2}\\sin^5(x/2)} = \\frac{1}{4}\\frac{\\cos(x/2)}{\\sin^5(x/2)}$.",
+      "Put $t = \\sin(x/2) \\implies dt = \\frac{1}{2}\\cos(x/2)\\,dx$. Limits: $t = \\frac{1}{2}$ to $\\frac{1}{\\sqrt{2}}$.",
+      "$\\frac{1}{2}\\int_{1/2}^{1/\\sqrt{2}} t^{-5}\\,dt = \\frac{1}{2}\\left[-\\frac{t^{-4}}{4}\\right]_{1/2}^{1/\\sqrt{2}} = \\frac{1}{8}(16 - 4) = \\frac{3}{2}$."
+    ],
+    "hinglishMentorNote": "Half-angle identities se poora integrand $\\frac{\\cos(x/2)}{\\sin^5(x/2)}$ ban jaata hai.",
+    "shortcutTrick": "$t = \\sin(x/2) \\implies \\frac{1}{8}(2^4 - (\\sqrt{2})^4) = \\frac{12}{8} = \\frac{3}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int e^{-3x} \\cos^3 x\\,dx$.",
+    "numericalAnswer": "$-\\frac{e^{-3x}}{8}(\\cos 3x - \\sin 3x) - \\frac{3e^{-3x}}{40}(3\\cos x - \\sin x) + C$",
+    "solutionSteps": [
+      "Use $\\cos^3 x = \\frac{\\cos 3x + 3\\cos x}{4}$.",
+      "Apply $\\int e^{ax}\\cos bx\\,dx = \\frac{e^{ax}}{a^2 + b^2}(a\\cos bx + b\\sin bx)$ to both terms with $a = -3$:",
+      "$\\frac{1}{4}\\cdot\\frac{e^{-3x}}{18}(-3\\cos 3x + 3\\sin 3x) + \\frac{3}{4}\\cdot\\frac{e^{-3x}}{10}(-3\\cos x + \\sin x) + C$",
+      "$= \\frac{e^{-3x}}{24}(\\sin 3x - \\cos 3x) + \\frac{3e^{-3x}}{40}(\\sin x - 3\\cos x) + C$."
+    ],
+    "hinglishMentorNote": "$\\cos^3 x = \\frac{1}{4}(\\cos 3x + 3\\cos x)$ se power hatakar standard $e^{ax}\\cos bx$ formula lagao.",
+    "shortcutTrick": "Linearize $\\cos^3 x$ first."
+  },
+  {
+    "id": "exemplar-12-math-07-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int \\sqrt{\\tan x}\\,dx$ (Hint: Put $\\tan x = t^2$).",
+    "numericalAnswer": "$\\frac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\frac{\\tan x - 1}{\\sqrt{2\\tan x}}\\right) + \\frac{1}{2\\sqrt{2}}\\log\\left|\\frac{\\tan x - \\sqrt{2\\tan x} + 1}{\\tan x + \\sqrt{2\\tan x} + 1}\\right| + C$",
+    "solutionSteps": [
+      "Put $\\tan x = t^2 \\implies \\sec^2 x\\,dx = 2t\\,dt \\implies dx = \\frac{2t\\,dt}{1 + t^4}$.",
+      "Integral $= \\int \\frac{2t^2}{t^4 + 1}\\,dt = \\int \\frac{t^2 + 1}{t^4 + 1}\\,dt + \\int \\frac{t^2 - 1}{t^4 + 1}\\,dt$.",
+      "Divide numerator and denominator of each by $t^2$: $\\int \\frac{1 + 1/t^2}{(t - 1/t)^2 + 2}\\,dt + \\int \\frac{1 - 1/t^2}{(t + 1/t)^2 - 2}\\,dt$.",
+      "Integrating gives $\\frac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\frac{t^2 - 1}{\\sqrt{2}t}\\right) + \\frac{1}{2\\sqrt{2}}\\log\\left|\\frac{t^2 - \\sqrt{2}t + 1}{t^2 + \\sqrt{2}t + 1}\\right| + C$, with $t = \\sqrt{\\tan x}$."
+    ],
+    "hinglishMentorNote": "$2t^2 = (t^2 + 1) + (t^2 - 1)$ split karke $t^2$ se divide karne par standard $u \\mp 1/u$ substitution banta hai.",
+    "shortcutTrick": "Classic $\\int \\frac{2t^2}{t^4+1}dt$ split."
+  },
+  {
+    "id": "exemplar-12-math-07-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^{\\pi/2} \\frac{dx}{(a^2\\cos^2 x + b^2\\sin^2 x)^2}$ (Hint: Divide numerator and denominator by $\\cos^4 x$).",
+    "numericalAnswer": "$\\frac{\\pi}{4a^3 b^3}(a^2 + b^2)$",
+    "solutionSteps": [
+      "Divide numerator and denominator by $\\cos^4 x$: $\\int_0^{\\pi/2} \\frac{\\sec^4 x\\,dx}{(a^2 + b^2\\tan^2 x)^2} = \\int_0^{\\pi/2} \\frac{(1 + \\tan^2 x)\\sec^2 x}{(a^2 + b^2\\tan^2 x)^2}\\,dx$.",
+      "Put $b\\tan x = a\\tan\\theta \\implies b\\sec^2 x\\,dx = a\\sec^2\\theta\\,d\\theta$. Limits: $\\theta = 0$ to $\\frac{\\pi}{2}$.",
+      "Integral $= \\int_0^{\\pi/2} \\frac{1 + \\frac{a^2}{b^2}\\tan^2\\theta}{a^4\\sec^4\\theta} \\cdot \\frac{a}{b}\\sec^2\\theta\\,d\\theta = \\frac{1}{a^3 b}\\int_0^{\\pi/2} \\left(\\cos^2\\theta + \\frac{a^2}{b^2}\\sin^2\\theta\\right)d\\theta$.",
+      "Using $\\int_0^{\\pi/2}\\cos^2\\theta\\,d\\theta = \\int_0^{\\pi/2}\\sin^2\\theta\\,d\\theta = \\frac{\\pi}{4}$ gives $\\frac{\\pi(a^2 + b^2)}{4a^3 b^3}$."
+    ],
+    "hinglishMentorNote": "$\\cos^4 x$ se divide karke $b\\tan x = a\\tan\\theta$ put karo.",
+    "shortcutTrick": "Symmetry in $a, b$ gives $\\frac{\\pi(a^2+b^2)}{4a^3b^3}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^1 x\\log(1 + 2x)\\,dx$.",
+    "numericalAnswer": "$\\frac{3}{8}\\log 3$",
+    "solutionSteps": [
+      "Integrate by parts with $u = \\log(1 + 2x)$ and $dv = x\\,dx$ ($v = \\frac{x^2}{2}$):",
+      "$I = \\left[\\frac{x^2}{2}\\log(1 + 2x)\\right]_0^1 - \\int_0^1 \\frac{x^2}{1 + 2x}\\,dx = \\frac{1}{2}\\log 3 - \\frac{1}{4}\\int_0^1 \\left(2x - 1 + \\frac{1}{1 + 2x}\\right)dx$.",
+      "$= \\frac{1}{2}\\log 3 - \\frac{1}{4}\\left[x^2 - x + \\frac{1}{2}\\log(1 + 2x)\\right]_0^1 = \\frac{1}{2}\\log 3 - \\frac{1}{8}\\log 3 = \\frac{3}{8}\\log 3$."
+    ],
+    "hinglishMentorNote": "ILATE rule se $\\log(1 + 2x)$ ko first function lo.",
+    "shortcutTrick": "$\\left(\\frac{1}{2} - \\frac{1}{8}\\right)\\log 3 = \\frac{3}{8}\\log 3$."
+  },
+  {
+    "id": "exemplar-12-math-07-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_0^\\pi x\\log(\\sin x)\\,dx$.",
+    "numericalAnswer": "$-\\frac{\\pi^2}{2}\\log 2$",
+    "solutionSteps": [
+      "By King’s property: $I = \\int_0^\\pi (\\pi - x)\\log(\\sin x)\\,dx \\implies 2I = \\pi\\int_0^\\pi \\log(\\sin x)\\,dx = 2\\pi\\int_0^{\\pi/2} \\log(\\sin x)\\,dx$.",
+      "Since $\\int_0^{\\pi/2} \\log(\\sin x)\\,dx = -\\frac{\\pi}{2}\\log 2$, we get $I = \\pi\\left(-\\frac{\\pi}{2}\\log 2\\right) = -\\frac{\\pi^2}{2}\\log 2$."
+    ],
+    "hinglishMentorNote": "$\\int_0^{\\pi/2} \\log(\\sin x)\\,dx = -\\frac{\\pi}{2}\\log 2$ standard result hai.",
+    "shortcutTrick": "$I = \\pi \\cdot (-\\frac{\\pi}{2}\\log 2) = -\\frac{\\pi^2}{2}\\log 2$."
+  },
+  {
+    "id": "exemplar-12-math-07-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\int_{-\\pi/4}^{\\pi/4} \\log(\\sin x + \\cos x)\\,dx$.",
+    "numericalAnswer": "$-\\frac{\\pi}{4}\\log 2$",
+    "solutionSteps": [
+      "Write $\\sin x + \\cos x = \\sqrt{2}\\cos\\left(x - \\frac{\\pi}{4}\\right)$.",
+      "Integral $= \\int_{-\\pi/4}^{\\pi/4} \\log\\sqrt{2}\\,dx + \\int_{-\\pi/4}^{\\pi/4} \\log\\cos\\left(x - \\frac{\\pi}{4}\\right)dx$.",
+      "First term $= \\frac{\\pi}{2}\\cdot\\frac{1}{2}\\log 2 = \\frac{\\pi}{4}\\log 2$. Second term (put $t = \\frac{\\pi}{4} - x$) $= \\int_0^{\\pi/2} \\log(\\cos t)\\,dt = -\\frac{\\pi}{2}\\log 2$.",
+      "Sum $= \\frac{\\pi}{4}\\log 2 - \\frac{\\pi}{2}\\log 2 = -\\frac{\\pi}{4}\\log 2$."
+    ],
+    "hinglishMentorNote": "$\\sin x + \\cos x = \\sqrt{2}\\cos(x - \\frac{\\pi}{4})$ likhkar split karo.",
+    "shortcutTrick": "$\\frac{\\pi}{4}\\log 2 - \\frac{\\pi}{2}\\log 2 = -\\frac{\\pi}{4}\\log 2$."
+  },
+  {
+    "id": "exemplar-12-math-07-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q48",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\int \\frac{\\cos 2x - \\cos 2\\theta}{\\cos x - \\cos\\theta}\\,dx$ is equal to",
+    "options": [
+      "$2(\\sin x + x\\cos\\theta) + C$",
+      "$2(\\sin x - x\\cos\\theta) + C$",
+      "$2(\\sin x + 2x\\cos\\theta) + C$",
+      "$2(\\sin x - 2x\\cos\\theta) + C$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\cos 2x - \\cos 2\\theta = 2(\\cos^2 x - \\cos^2\\theta) = 2(\\cos x - \\cos\\theta)(\\cos x + \\cos\\theta)$.",
+      "Cancel $(\\cos x - \\cos\\theta)$: $\\int 2(\\cos x + \\cos\\theta)\\,dx = 2(\\sin x + x\\cos\\theta) + C$."
+    ],
+    "hinglishMentorNote": "$\\theta$ constant hai, isliye $\\int \\cos\\theta\\,dx = x\\cos\\theta$ hoga!",
+    "shortcutTrick": "Integrand $= 2(\\cos x + \\cos\\theta) \\implies 2(\\sin x + x\\cos\\theta) + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q49",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\int \\frac{dx}{\\sin(x - a)\\sin(x - b)}$ is equal to",
+    "options": [
+      "$\\sin(b - a)\\log\\left|\\frac{\\sin(x - b)}{\\sin(x - a)}\\right| + C$",
+      "$\\operatorname{cosec}(b - a)\\log\\left|\\frac{\\sin(x - a)}{\\sin(x - b)}\\right| + C$",
+      "$\\operatorname{cosec}(b - a)\\log\\left|\\frac{\\sin(x - b)}{\\sin(x - a)}\\right| + C$",
+      "$\\sin(b - a)\\log\\left|\\frac{\\sin(x - a)}{\\sin(x - b)}\\right| + C$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Multiply and divide the integrand by $\\sin(b - a) = \\sin[(x - a) - (x - b)]$.",
+      "Using $\\sin(A - B) = \\sin A\\cos B - \\cos A\\sin B$, the integral becomes $\\operatorname{cosec}(b - a)\\int \\frac{\\sin(x - a)\\cos(x - b) - \\cos(x - a)\\sin(x - b)}{\\sin(x - a)\\sin(x - b)}\\,dx = \\operatorname{cosec}(b - a)\\int [\\cot(x - b) - \\cot(x - a)]\\,dx$.",
+      "Integrating gives $\\operatorname{cosec}(b - a)\\left[\\log|\\sin(x - b)| - \\log|\\sin(x - a)|\\right] + C = \\operatorname{cosec}(b - a)\\log\\left|\\frac{\\sin(x - b)}{\\sin(x - a)}\\right| + C$."
+    ],
+    "hinglishMentorNote": "Numerator mein $\\sin[(x-a)-(x-b)] = \\sin(b-a)$ banana sabse clean trick hai.",
+    "shortcutTrick": "$\\cot(x-b) - \\cot(x-a) \\to \\log|\\frac{\\sin(x-b)}{\\sin(x-a)}|$."
+  },
+  {
+    "id": "exemplar-12-math-07-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q50",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\int \\tan^{-1}\\sqrt{x}\\,dx$ is equal to",
+    "options": [
+      "$(x + 1)\\tan^{-1}\\sqrt{x} - \\sqrt{x} + C$",
+      "$x\\tan^{-1}\\sqrt{x} - \\sqrt{x} + C$",
+      "$\\sqrt{x} - x\\tan^{-1}\\sqrt{x} + C$",
+      "$(x + 1)\\tan^{-1}\\sqrt{x} + \\sqrt{x} + C$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Put $\\sqrt{x} = t \\implies dx = 2t\\,dt$: $\\int 2t\\tan^{-1} t\\,dt$.",
+      "Integrate by parts with $u = \\tan^{-1} t, dv = 2t\\,dt$ ($v = t^2 + 1$):",
+      "$(t^2 + 1)\\tan^{-1} t - \\int (t^2 + 1)\\frac{1}{1+t^2}\\,dt = (t^2 + 1)\\tan^{-1} t - t + C = (x + 1)\\tan^{-1}\\sqrt{x} - \\sqrt{x} + C$."
+    ],
+    "hinglishMentorNote": "$v = t^2 + 1$ choose karne se $1 + t^2$ cancel ho jaata hai!",
+    "shortcutTrick": "Take antiderivative of $2t$ as $t^2 + 1$ in integration by parts."
+  },
+  {
+    "id": "exemplar-12-math-07-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q51",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\int e^x\\left(\\frac{1 - x}{1 + x^2}\\right)^2 dx$ is equal to",
+    "options": [
+      "$\\frac{e^x}{1 + x^2} + C$",
+      "$\\frac{-e^x}{1 + x^2} + C$",
+      "$\\frac{e^x}{(1 + x^2)^2} + C$",
+      "$\\frac{-e^x}{(1 + x^2)^2} + C$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Expand $\\left(\\frac{1 - x}{1 + x^2}\\right)^2 = \\frac{1 + x^2 - 2x}{(1 + x^2)^2} = \\frac{1}{1 + x^2} - \\frac{2x}{(1 + x^2)^2}$.",
+      "Notice $\\frac{d}{dx}\\left(\\frac{1}{1 + x^2}\\right) = -\\frac{2x}{(1 + x^2)^2}$, so by $\\int e^x(f + f')dx = e^x f + C$, the integral is $\\frac{e^x}{1 + x^2} + C$."
+    ],
+    "hinglishMentorNote": "$\\frac{1 - 2x + x^2}{(1+x^2)^2}$ ko $\\frac{1}{1+x^2} + \\left(-\\frac{2x}{(1+x^2)^2}\\right)$ mein tod do.",
+    "shortcutTrick": "$f(x) = \\frac{1}{1+x^2} \\implies \\frac{e^x}{1+x^2} + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q52",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\int \\frac{x^9}{(4x^2 + 1)^6}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{1}{5x}\\left(4 + \\frac{1}{x^2}\\right)^{-5} + C$",
+      "$\\frac{1}{5}\\left(4 + \\frac{1}{x^2}\\right)^{-5} + C$",
+      "$\\frac{1}{10x}(1 + 4x^2)^{-5} + C$",
+      "$\\frac{1}{10}\\left(4 + \\frac{1}{x^2}\\right)^{-5} + C$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Factor $x^2$ out of $(4x^2 + 1)^6$: $\\int \\frac{x^9}{x^{12}(4 + x^{-2})^6}\\,dx = \\int \\frac{x^{-3}}{(4 + x^{-2})^6}\\,dx$.",
+      "Put $t = 4 + x^{-2} \\implies dt = -2x^{-3}\\,dx$: $-\\frac{1}{2}\\int t^{-6}\\,dt = \\frac{1}{10} t^{-5} + C = \\frac{1}{10}\\left(4 + \\frac{1}{x^2}\\right)^{-5} + C$."
+    ],
+    "hinglishMentorNote": "Bracket se $x^2$ common nikalne par $x^{12}$ bahar aata hai.",
+    "shortcutTrick": "$t = 4 + 1/x^2 \\implies \\frac{1}{10}(4 + 1/x^2)^{-5} + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q53",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\int \\frac{dx}{(x + 2)(x^2 + 1)} = a\\log|1 + x^2| + b\\tan^{-1} x + \\frac{1}{5}\\log|x + 2| + C$, then",
+    "options": [
+      "$a = -\\frac{1}{10}, b = -\\frac{2}{5}$",
+      "$a = \\frac{1}{10}, b = -\\frac{2}{5}$",
+      "$a = -\\frac{1}{10}, b = \\frac{2}{5}$",
+      "$a = \\frac{1}{10}, b = \\frac{2}{5}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Partial fractions: $\\frac{1}{(x + 2)(x^2 + 1)} = \\frac{1/5}{x + 2} + \\frac{Bx + C}{x^2 + 1}$.",
+      "Multiply by $(x+2)(x^2+1)$: $1 = \\frac{1}{5}(x^2 + 1) + (Bx + C)(x + 2)$.",
+      "Equating $x^2$ coeff: $0 = \\frac{1}{5} + B \\implies B = -\\frac{1}{5}$. Constant: $1 = \\frac{1}{5} + 2C \\implies C = \\frac{2}{5}$.",
+      "Integrating $\\frac{-\\frac{1}{5}x + \\frac{2}{5}}{x^2 + 1}$ gives $-\\frac{1}{10}\\log|1 + x^2| + \\frac{2}{5}\\tan^{-1} x$, so $a = -\\frac{1}{10}, b = \\frac{2}{5}$."
+    ],
+    "hinglishMentorNote": "$x^2$ ke coefficient se $B = -1/5$ aur integral mein $1/2$ aane se $a = -1/10$ milta hai.",
+    "shortcutTrick": "Coefficient of $x^2$: $B = -1/5 \\implies a = B/2 = -1/10$, $b = C = 2/5$."
+  },
+  {
+    "id": "exemplar-12-math-07-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q54",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\int \\frac{x^3}{x + 1}\\,dx$ is equal to",
+    "options": [
+      "$x + \\frac{x^2}{2} + \\frac{x^3}{3} - \\log|1 - x| + C$",
+      "$x + \\frac{x^2}{2} - \\frac{x^3}{3} - \\log|1 - x| + C$",
+      "$x - \\frac{x^2}{2} - \\frac{x^3}{3} - \\log|1 + x| + C$",
+      "$x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\log|1 + x| + C$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Write $\\frac{x^3}{x + 1} = \\frac{(x^3 + 1) - 1}{x + 1} = x^2 - x + 1 - \\frac{1}{x + 1}$.",
+      "Integrating gives $\\frac{x^3}{3} - \\frac{x^2}{2} + x - \\log|1 + x| + C$."
+    ],
+    "hinglishMentorNote": "$x^3 + 1 = (x+1)(x^2 - x + 1)$ se division turant ho jaata hai.",
+    "shortcutTrick": "Integrand $= x^2 - x + 1 - \\frac{1}{x+1}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q55",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\int \\frac{x + \\sin x}{1 + \\cos x}\\,dx$ is equal to",
+    "options": [
+      "$\\log|1 + \\cos x| + C$",
+      "$\\log|x + \\sin x| + C$",
+      "$x - \\tan\\frac{x}{2} + C$",
+      "$x \\cdot \\tan\\frac{x}{2} + C$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\frac{x + 2\\sin(x/2)\\cos(x/2)}{2\\cos^2(x/2)} = \\frac{1}{2}x\\sec^2\\left(\\frac{x}{2}\\right) + \\tan\\left(\\frac{x}{2}\\right)$.",
+      "Notice $\\frac{d}{dx}\\left(x\\tan\\frac{x}{2}\\right) = \\tan\\frac{x}{2} + \\frac{1}{2}x\\sec^2\\frac{x}{2}$, so the integral is $x\\tan\\frac{x}{2} + C$."
+    ],
+    "hinglishMentorNote": "Options differentiate karke bhi check kar sakte ho: $(x\\tan(x/2))' = \\tan(x/2) + \\frac{x}{2}\\sec^2(x/2)$.",
+    "shortcutTrick": "$\\frac{d}{dx}(x\\tan\\frac{x}{2}) = \\frac{x + \\sin x}{1 + \\cos x}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q56",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\int \\frac{x^3\\,dx}{\\sqrt{1 + x^2}} = a(1 + x^2)^{3/2} + b\\sqrt{1 + x^2} + C$, then",
+    "options": [
+      "$a = \\frac{1}{3}, b = 1$",
+      "$a = -\\frac{1}{3}, b = 1$",
+      "$a = -\\frac{1}{3}, b = -1$",
+      "$a = \\frac{1}{3}, b = -1$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Put $t = 1 + x^2 \\implies x^2 = t - 1, x\\,dx = \\frac{1}{2}dt$.",
+      "$\\frac{1}{2}\\int \\frac{t - 1}{\\sqrt{t}}\\,dt = \\frac{1}{2}\\int (t^{1/2} - t^{-1/2})\\,dt = \\frac{1}{3}t^{3/2} - t^{1/2} + C$.",
+      "Comparing gives $a = \\frac{1}{3}, b = -1$."
+    ],
+    "hinglishMentorNote": "$t = 1 + x^2$ put karne par seedha $\\frac{1}{3}t^{3/2} - t^{1/2}$ milta hai.",
+    "shortcutTrick": "$a = 1/3, b = -1$."
+  },
+  {
+    "id": "exemplar-12-math-07-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q57",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\int_{-\\pi/4}^{\\pi/4} \\frac{dx}{1 + \\cos 2x}$ is equal to",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$1 + \\cos 2x = 2\\cos^2 x$, so $\\int_{-\\pi/4}^{\\pi/4} \\frac{1}{2}\\sec^2 x\\,dx = 2 \\cdot \\frac{1}{2}[\\tan x]_0^{\\pi/4} = 1 - 0 = 1$."
+    ],
+    "hinglishMentorNote": "Even function hai $[-\\pi/4, \\pi/4]$ par, toh $2\\int_0^{\\pi/4}$ kar do.",
+    "shortcutTrick": "$[\\frac{1}{2}\\tan x]_{-\\pi/4}^{\\pi/4} = \\frac{1}{2}(1 - (-1)) = 1$."
+  },
+  {
+    "id": "exemplar-12-math-07-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q58",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\int_0^{\\pi/2} \\sqrt{1 - \\sin 2x}\\,dx$ is equal to",
+    "options": [
+      "$2\\sqrt{2}$",
+      "$2(\\sqrt{2} + 1)$",
+      "$2$",
+      "$2(\\sqrt{2} - 1)$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\sqrt{1 - \\sin 2x} = |\\cos x - \\sin x|$.",
+      "On $[0, \\pi/4]$, $\\cos x \\ge \\sin x$; on $[\\pi/4, \\pi/2]$, $\\sin x \\ge \\cos x$.",
+      "Thus $I = \\int_0^{\\pi/4} (\\cos x - \\sin x)\\,dx + \\int_{\\pi/4}^{\\pi/2} (\\sin x - \\cos x)\\,dx = [\\sin x + \\cos x]_0^{\\pi/4} + [-\\cos x - \\sin x]_{\\pi/4}^{\\pi/2} = (\\sqrt{2} - 1) + (\\sqrt{2} - 1) = 2(\\sqrt{2} - 1)$."
+    ],
+    "hinglishMentorNote": "Modulus $|\\cos x - \\sin x|$ ko $\\pi/4$ par break karna mat bhoolna!",
+    "shortcutTrick": "Symmetry around $\\pi/4$: $2\\int_0^{\\pi/4}(\\cos x - \\sin x)dx = 2(\\sqrt{2} - 1)$."
+  },
+  {
+    "id": "exemplar-12-math-07-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q59",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$\\int_0^{\\pi/2} \\cos x\\,e^{\\sin x}\\,dx$ is equal to $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$e - 1$",
+    "solutionSteps": [
+      "Put $t = \\sin x \\implies dt = \\cos x\\,dx$: $\\int_0^1 e^t\\,dt = [e^t]_0^1 = e - 1$."
+    ],
+    "hinglishMentorNote": "$t = \\sin x$ put karo.",
+    "shortcutTrick": "$[e^{\\sin x}]_0^{\\pi/2} = e^1 - e^0 = e - 1$."
+  },
+  {
+    "id": "exemplar-12-math-07-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q60",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$\\int \\frac{x + 3}{(x + 4)^2} e^x\\,dx = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{e^x}{x + 4} + C$",
+    "solutionSteps": [
+      "Write $\\frac{x + 3}{(x + 4)^2} = \\frac{(x + 4) - 1}{(x + 4)^2} = \\frac{1}{x + 4} - \\frac{1}{(x + 4)^2}$.",
+      "Since $\\frac{d}{dx}\\left(\\frac{1}{x + 4}\\right) = -\\frac{1}{(x + 4)^2}$, the integral is $\\frac{e^x}{x + 4} + C$."
+    ],
+    "hinglishMentorNote": "$\\int e^x(f + f')dx = e^x f + C$ form hai.",
+    "shortcutTrick": "$f(x) = \\frac{1}{x+4} \\implies \\frac{e^x}{x+4} + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q61",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\int_0^a \\frac{1}{1 + 4x^2}\\,dx = \\frac{\\pi}{8}$, then $a = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{1}{2}$ (wait: let us compute: $\\int_0^a \\frac{dx}{1 + (2x)^2} = \\frac{1}{2}[\\tan^{-1}(2x)]_0^a = \\frac{1}{2}\\tan^{-1}(2a) = \\frac{\\pi}{8} \\implies \\tan^{-1}(2a) = \\frac{\\pi}{4} \\implies 2a = 1 \\implies a = \\frac{1}{2}$! In PDF `1/2` lost `/2` leaving `1`.)",
+    "solutionSteps": [
+      "$\\int_0^a \\frac{dx}{1 + (2x)^2} = \\frac{1}{2}\\left[\\tan^{-1}(2x)\\right]_0^a = \\frac{1}{2}\\tan^{-1}(2a)$.",
+      "Setting $\\frac{1}{2}\\tan^{-1}(2a) = \\frac{\\pi}{8} \\implies \\tan^{-1}(2a) = \\frac{\\pi}{4} \\implies 2a = 1 \\implies a = \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "$x$ ke coefficient $2$ se divide karne ke baad $2a = 1 \\implies a = 1/2$ milta hai.",
+    "shortcutTrick": "$\\frac{1}{2}\\tan^{-1}(2a) = \\frac{\\pi}{8} \\implies 2a = 1 \\implies a = \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-07-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q62",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$\\int \\frac{\\sin x}{3 + 4\\cos^2 x}\\,dx = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$-\\frac{1}{2\\sqrt{3}}\\tan^{-1}\\left(\\frac{2\\cos x}{\\sqrt{3}}\\right) + C$",
+    "solutionSteps": [
+      "Put $t = 2\\cos x \\implies dt = -2\\sin x\\,dx$.",
+      "Integral $= -\\frac{1}{2}\\int \\frac{dt}{3 + t^2} = -\\frac{1}{2\\sqrt{3}}\\tan^{-1}\\left(\\frac{2\\cos x}{\\sqrt{3}}\\right) + C$."
+    ],
+    "hinglishMentorNote": "$t = 2\\cos x$ put karke $\\int \\frac{dt}{(\\sqrt{3})^2 + t^2}$ lagao.",
+    "shortcutTrick": "$-\\frac{1}{2\\sqrt{3}}\\tan^{-1}\\left(\\frac{2\\cos x}{\\sqrt{3}}\\right) + C$."
+  },
+  {
+    "id": "exemplar-12-math-07-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-07",
+    "chapterName": "Integrals",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 7 · Q63",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\int_{-\\pi}^\\pi \\sin^3 x \\cos^2 x\\,dx$ is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$0$",
+    "solutionSteps": [
+      "Let $f(x) = \\sin^3 x \\cos^2 x$. Since $f(-x) = (-\\sin x)^3 (\\cos x)^2 = -f(x)$, $f$ is an odd function.",
+      "Integrating an odd function over the symmetric interval $[-\\pi, \\pi]$ gives $0$."
+    ],
+    "hinglishMentorNote": "Symmetric limits $[-\\pi, \\pi]$ par odd function ka integral seedha $0$ hota hai.",
+    "shortcutTrick": "Odd function on $[-\\pi, \\pi] \\implies 0$."
+  }
+]

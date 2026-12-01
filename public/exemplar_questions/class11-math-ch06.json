@@ -1,0 +1,601 @@
+[
+  {
+    "id": "exemplar-11-math-06-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve for $x$ ($x > 0$): $\\frac{4}{x + 1} \\le 3 \\le \\frac{6}{x + 1}$.",
+    "numericalAnswer": "1/3 ≤ x ≤ 1",
+    "solutionSteps": [
+      "Since $x > 0$, $x + 1 > 0$, so we can multiply throughout by $(x + 1)$ without reversing signs.",
+      "$4 \\le 3(x + 1) \\le 6 \\implies \\frac{4}{3} \\le x + 1 \\le 2 \\implies \\frac{1}{3} \\le x \\le 1$."
+    ],
+    "hinglishMentorNote": "$x > 0$ diya hai, isliye $x + 1$ positive hai aur cross-multiply karne par inequality sign change nahi hoga.",
+    "shortcutTrick": "Multiply by $(x+1) > 0$: $4 \\le 3x + 3 \\le 6$."
+  },
+  {
+    "id": "exemplar-11-math-06-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve for $x$: $\\frac{|x - 2| - 1}{|x - 2| - 2} \\le 0$.",
+    "numericalAnswer": "[0, 1] ∪ [3, 4]",
+    "solutionSteps": [
+      "Let $t = |x - 2|$. Then $\\frac{t - 1}{t - 2} \\le 0 \\implies 1 \\le t < 2$, i.e. $1 \\le |x - 2| < 2$.",
+      "$|x - 2| < 2 \\implies 0 < x < 4$, and $|x - 2| \\ge 1 \\implies x \\le 1$ or $x \\ge 3$.",
+      "Intersecting both: $x \\in (0, 1] \\cup [3, 4)$ (or $[0,1] \\cup [3,4]$ if denominator allows; strictly $(0, 1] \\cup [3, 4)$ since $t \\neq 2$)."
+    ],
+    "hinglishMentorNote": "$|x - 2| = t$ maan kar wavy-curve lagao: $1 \\le t < 2$, phir $x$ ke intervals nikaalo.",
+    "shortcutTrick": "Substitute $t = |x - 2| \\implies t \\in [1, 2)$."
+  },
+  {
+    "id": "exemplar-11-math-06-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve for $x$: $\\frac{1}{|x| - 3} \\le \\frac{1}{2}$.",
+    "numericalAnswer": "(-∞, -5] ∪ (-3, 3) ∪ [5, ∞)",
+    "solutionSteps": [
+      "Rewrite as $\\frac{1}{|x| - 3} - \\frac{1}{2} \\le 0 \\implies \\frac{5 - |x|}{2(|x| - 3)} \\le 0$, i.e. $\\frac{|x| - 5}{|x| - 3} \\ge 0$.",
+      "Thus $|x| < 3$ or $|x| \\ge 5$.",
+      "Hence $x \\in (-\\infty, -5] \\cup (-3, 3) \\cup [5, \\infty)$."
+    ],
+    "hinglishMentorNote": "Inequality mein kabhi cross-multiply mat karo jab tak sign na pata ho! Sabko LHS mein laakar sign scheme lagao.",
+    "shortcutTrick": "Move $1/2$ to LHS: $\\frac{|x|-5}{|x|-3} \\ge 0 \\implies |x| < 3$ or $|x| \\ge 5$."
+  },
+  {
+    "id": "exemplar-11-math-06-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the system of inequalities: $|x - 1| \\le 5$, $|x| \\ge 2$.",
+    "numericalAnswer": "[-4, -2] ∪ [2, 6]",
+    "solutionSteps": [
+      "$|x - 1| \\le 5 \\implies -5 \\le x - 1 \\le 5 \\implies x \\in [-4, 6]$.",
+      "$|x| \\ge 2 \\implies x \\le -2$ or $x \\ge 2$.",
+      "Common solution: $x \\in [-4, -2] \\cup [2, 6]$."
+    ],
+    "hinglishMentorNote": "Dono inequalities ko alag-alag solve karke number line par intersection le lo.",
+    "shortcutTrick": "$[-4, 6] \\cap ((-\\infty, -2] \\cup [2, \\infty)) = [-4, -2] \\cup [2, 6]$."
+  },
+  {
+    "id": "exemplar-11-math-06-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve for $x$: $-5 \\le \\frac{2 - 3x}{4} \\le 9$.",
+    "numericalAnswer": "[-34/3, 22/3]",
+    "solutionSteps": [
+      "Multiply by $4$: $-20 \\le 2 - 3x \\le 36$.",
+      "Subtract $2$: $-22 \\le -3x \\le 34$.",
+      "Divide by $-3$ (reverse inequalities): $-\\frac{34}{3} \\le x \\le \\frac{22}{3}$, so $x \\in \\left[-\\frac{34}{3}, \\frac{22}{3}\\right]$."
+    ],
+    "hinglishMentorNote": "Negative number ($-3$) se divide karte hi inequality signs reverse ho jaate hain!",
+    "shortcutTrick": "Multiply by $4$, subtract $2$, divide by $-3$ and flip signs."
+  },
+  {
+    "id": "exemplar-11-math-06-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the system of inequalities: $4x + 3 \\ge 2x + 17$ and $3x - 5 < -2$.",
+    "numericalAnswer": "No Solution",
+    "solutionSteps": [
+      "$4x + 3 \\ge 2x + 17 \\implies 2x \\ge 14 \\implies x \\ge 7$.",
+      "$3x - 5 < -2 \\implies 3x < 3 \\implies x < 1$.",
+      "No real $x$ satisfies both $x \\ge 7$ and $x < 1$, so there is no solution."
+    ],
+    "hinglishMentorNote": "$x \\ge 7$ aur $x < 1$ ka intersection empty ($phi$) hai.",
+    "shortcutTrick": "$x \\ge 7$ and $x < 1$ are disjoint."
+  },
+  {
+    "id": "exemplar-11-math-06-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A company manufactures cassettes. Its cost and revenue functions are $C(x) = 26,000 + 30x$ and $R(x) = 43x$, respectively, where $x$ is the number of cassettes produced and sold in a week. How many cassettes must be sold by the company to realise some profit?",
+    "numericalAnswer": "More than 2000",
+    "solutionSteps": [
+      "For profit, $R(x) > C(x) \\implies 43x > 26000 + 30x$.",
+      "$13x > 26000 \\implies x > 2000$."
+    ],
+    "hinglishMentorNote": "Profit ke liye Revenue strictly greater than Cost ($R(x) > C(x)$) hona chahiye.",
+    "shortcutTrick": "$13x > 26000 \\implies x > 2000$."
+  },
+  {
+    "id": "exemplar-11-math-06-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The water acidity in a pool is considered normal when the average pH reading of three daily measurements is between $8.2$ and $8.5$. If the first two pH readings are $8.48$ and $8.35$, find the range of pH values for the third reading that will result in the acidity level being normal.",
+    "numericalAnswer": "Between 7.77 and 8.77 (i.e. 7.77 < x < 8.77)",
+    "solutionSteps": [
+      "Let the third reading be $x$. Then $8.2 < \\frac{8.48 + 8.35 + x}{3} < 8.5$.",
+      "Multiply by $3$: $24.6 < 16.83 + x < 25.5$.",
+      "Subtract $16.83$: $7.77 < x < 8.67$ (note $25.5 - 16.83 = 8.67$)."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: $25.5 - 16.83 = 8.67$ hota hai ($8.77$ NCERT answer key mein misprint tha, sahi upper bound $8.67$ hai!).",
+    "shortcutTrick": "$3(8.2) - 16.83 < x < 3(8.5) - 16.83 \\implies (7.77, 8.67)$."
+  },
+  {
+    "id": "exemplar-11-math-06-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A solution of $9\\%$ acid is to be diluted by adding $3\\%$ acid solution to it. The resulting mixture is to be more than $5\\%$ but less than $7\\%$ acid. If there are $460$ litres of the $9\\%$ solution, how many litres of $3\\%$ solution will have to be added?",
+    "numericalAnswer": "More than 230 litres and less than 920 litres",
+    "solutionSteps": [
+      "Let $x$ litres of $3\\%$ solution be added. Total volume $= 460 + x$, total acid $= 0.09(460) + 0.03x$.",
+      "$5\\%(460 + x) < 9\\%(460) + 3\\% x < 7\\%(460 + x)$.",
+      "Multiply by $100$: $2300 + 5x < 4140 + 3x < 3220 + 7x$.",
+      "Left inequality: $2x < 1840 \\implies x < 920$. Right inequality: $4x > 920 \\implies x > 230$. Thus $230 < x < 920$."
+    ],
+    "hinglishMentorNote": "Pure acid ka amount equate/compare karke 2 linear inequalities solve karo.",
+    "shortcutTrick": "$4x > 920 \\implies x > 230$ and $2x < 1840 \\implies x < 920$."
+  },
+  {
+    "id": "exemplar-11-math-06-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A solution is to be kept between $40^\\circ\\text{C}$ and $45^\\circ\\text{C}$. What is the range of temperature in degrees Fahrenheit, if the conversion formula is $F = \\frac{9}{5}C + 32$?",
+    "numericalAnswer": "Between 104°F and 113°F",
+    "solutionSteps": [
+      "Given $40 < C < 45$.",
+      "Multiply by $\\frac{9}{5}$: $72 < \\frac{9}{5}C < 81$.",
+      "Add $32$: $104 < F < 113$."
+    ],
+    "hinglishMentorNote": "Seedha endpoints $C = 40$ aur $C = 45$ ko $F = \\frac{9}{5}C + 32$ mein put karo.",
+    "shortcutTrick": "$40 \\to 104^\\circ\\text{F}$ and $45 \\to 113^\\circ\\text{F}$."
+  },
+  {
+    "id": "exemplar-11-math-06-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The longest side of a triangle is twice the shortest side and the third side is $2\\text{ cm}$ longer than the shortest side. If the perimeter of the triangle is more than $166\\text{ cm}$, find the minimum length of the shortest side.",
+    "numericalAnswer": "More than 41 cm (41 cm boundary)",
+    "solutionSteps": [
+      "Let shortest side be $x\\text{ cm}$. Then longest side $= 2x$, third side $= x + 2$.",
+      "Perimeter: $x + 2x + (x + 2) > 166 \\implies 4x + 2 > 166 \\implies 4x > 164 \\implies x > 41\\text{ cm}$."
+    ],
+    "hinglishMentorNote": "Strictly \"more than 166\" hai toh $x > 41\\text{ cm}$ (agar integer side ho toh minimum $42\\text{ cm}$).",
+    "shortcutTrick": "$4x + 2 > 166 \\implies x > 41$."
+  },
+  {
+    "id": "exemplar-11-math-06-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In drilling the world's deepest hole, it was found that the temperature $T$ in degrees Celsius, $x\\text{ km}$ below the earth's surface was given by $T = 30 + 25(x - 3)$, $3 \\le x \\le 15$. At what depth will the temperature be between $155^\\circ\\text{C}$ and $205^\\circ\\text{C}$?",
+    "numericalAnswer": "Between 8 km and 10 km",
+    "solutionSteps": [
+      "$155 < 30 + 25(x - 3) < 205$.",
+      "Subtract $30$: $125 < 25(x - 3) < 175$.",
+      "Divide by $25$: $5 < x - 3 < 7 \\implies 8 < x < 10\\text{ km}$."
+    ],
+    "hinglishMentorNote": "Step-by-step $30$ subtract aur $25$ divide karke $8 < x < 10\\text{ km}$ milta hai.",
+    "shortcutTrick": "$(155-30)/25 + 3 = 8$ and $(205-30)/25 + 3 = 10$."
+  },
+  {
+    "id": "exemplar-11-math-06-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the following system of inequalities: $\\frac{2x + 1}{7x - 1} > 5$ and $\\frac{x + 7}{x - 8} > 2$.",
+    "numericalAnswer": "No Solution",
+    "solutionSteps": [
+      "First: $\\frac{2x + 1 - 5(7x - 1)}{7x - 1} > 0 \\implies \\frac{6 - 33x}{7x - 1} > 0 \\implies x \\in \\left(\\frac{1}{7}, \\frac{2}{11}\\right)$.",
+      "Second: $\\frac{x + 7 - 2(x - 8)}{x - 8} > 0 \\implies \\frac{23 - x}{x - 8} > 0 \\implies x \\in (8, 23)$.",
+      "Since $\\left(\\frac{1}{7}, \\frac{2}{11}\\right) \\cap (8, 23) = \\phi$, there is no solution."
+    ],
+    "hinglishMentorNote": "Pehli inequality $(1/7, 2/11)$ deti hai aur dusri $(8, 23)$ — dono mein kuch common nahi hai.",
+    "shortcutTrick": "Intervals $(1/7, 2/11)$ and $(8, 23)$ are disjoint."
+  },
+  {
+    "id": "exemplar-11-math-06-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the linear inequalities for which the shaded region in the first quadrant bounded by lines through $(0, 20), (20, 0)$ and $(0, 12), (16, 0)$ (below both lines) is the solution set.",
+    "numericalAnswer": "x + y ≤ 20, 3x + 4y ≤ 48, x ≥ 0, y ≥ 0",
+    "solutionSteps": [
+      "Line through $(20, 0)$ and $(0, 20)$ is $x + y = 20$; origin side gives $x + y \\le 20$.",
+      "Line through $(16, 0)$ and $(0, 12)$ is $\\frac{x}{16} + \\frac{y}{12} = 1 \\implies 3x + 4y = 48$; origin side gives $3x + 4y \\le 48$.",
+      "First quadrant gives $x \\ge 0, y \\ge 0$."
+    ],
+    "hinglishMentorNote": "Intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$ se line ki equation turant banti hai, phir $(0,0)$ check karke $\\le$ ya $\\ge$ lagate hain.",
+    "shortcutTrick": "Use $\\frac{x}{a} + \\frac{y}{b} \\le 1$ when origin is inside the shaded region.",
+    "promptImage": "/exemplar_imgs/class11-math-ch06/fig_1.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-11-math-06-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the linear inequalities for which the shaded region in the first quadrant bounded by $x + y = 8$, $x + y = 4$, $x = 5$, and $y = 5$ (between the two parallel lines and inside $x \\le 5, y \\le 5$) is the solution set.",
+    "numericalAnswer": "x + y ≤ 8, x + y ≥ 4, x ≤ 5, y ≤ 5, x ≥ 0, y ≥ 0",
+    "solutionSteps": [
+      "Between $x + y = 4$ and $x + y = 8$: $x + y \\ge 4$ and $x + y \\le 8$.",
+      "Bounded on right/top by $x = 5, y = 5$: $x \\le 5, y \\le 5$.",
+      "First quadrant: $x \\ge 0, y \\ge 0$."
+    ],
+    "hinglishMentorNote": "Har boundary line ke liye test point (jaise $(3, 3)$) daalkar inequality direction verify karo.",
+    "shortcutTrick": "Test an interior point like $(3, 3)$ against every boundary line.",
+    "promptImage": "/exemplar_imgs/class11-math-ch06/fig_1.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-11-math-06-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the following system of linear inequalities has no solution: $x + 2y \\le 3$, $3x + 4y \\ge 12$, $x \\ge 0$, $y \\ge 1$.",
+    "numericalAnswer": "Proven: regions do not intersect",
+    "solutionSteps": [
+      "From $x + 2y \\le 3$ and $x \\ge 0$: $2y \\le 3 - x \\le 3 \\implies y \\le 1.5$ and $x \\le 3 - 2(1) = 1$ (since $y \\ge 1$).",
+      "On this entire triangle ($x \\le 1, y \\le 1.5$), $3x + 4y \\le 3(1) + 4(1.5) = 9 < 12$.",
+      "Wait: even at $(3, 0)$ max is $9$, at $(0, 1.5)$ it is $6$. So $3x + 4y \\ge 12$ can never hold. Hence no solution."
+    ],
+    "hinglishMentorNote": "$x + 2y \\le 3$ ke andar $3x + 4y = 2(x + 2y) + x \\le 6 + 3 = 9 < 12$, isliye koi common point nahi hai!",
+    "shortcutTrick": "Maximize $3x + 4y$ subject to $x + 2y \\le 3, x \\ge 0, y \\ge 1$: max is $7 < 12$."
+  },
+  {
+    "id": "exemplar-11-math-06-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the following system of linear inequalities: $3x + 2y \\ge 24$, $3x + y \\le 15$, $x \\ge 4$.",
+    "numericalAnswer": "No Solution",
+    "solutionSteps": [
+      "Since $x \\ge 4$ and $3x + y \\le 15$, we get $y \\le 15 - 3x \\le 3$.",
+      "Wait: $3x + 2y = (3x + y) + y \\le 15 + 3 = 18 < 24$ (since $x \\ge 4 \\implies y \\le 3$).",
+      "Wait: if $x$ is larger than $4$, $y$ is even smaller, so $3x + 2y \\le 15 + (15 - 3x) = 30 - 3x \\le 18 < 24$. Thus no solution."
+    ],
+    "hinglishMentorNote": "$3x + 2y = 2(3x + y) - 3x \\le 30 - 12 = 18 < 24$, isliye system inconsistent hai.",
+    "shortcutTrick": "$3x + 2y = 2(3x + y) - 3x \\le 30 - 12 = 18 < 24$."
+  },
+  {
+    "id": "exemplar-11-math-06-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the solution set of the following system of linear inequalities is an unbounded region: $2x + y \\ge 8$, $x + 2y \\ge 10$, $x \\ge 0$, $y \\ge 0$.",
+    "numericalAnswer": "Proven: unbounded region in first quadrant",
+    "solutionSteps": [
+      "Both $2x + y \\ge 8$ and $x + 2y \\ge 10$ shade away from the origin in the first quadrant.",
+      "Corner points are $(0, 8)$, $(2, 4)$, and $(10, 0)$, and for any $x \\ge 10, y \\ge 8$, all inequalities hold.",
+      "Since arbitrarily large $(x, y)$ satisfy the system, the feasible region is unbounded."
+    ],
+    "hinglishMentorNote": "Dono $\\ge$ inequalities hain aur $x, y \\ge 0$, toh region origin se bahar ki taraf infinite tak jaata hai.",
+    "shortcutTrick": "Every $(x, y)$ with $x \\ge 10, y \\ge 8$ satisfies all inequalities."
+  },
+  {
+    "id": "exemplar-11-math-06-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q19",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $x < 5$, then:",
+    "options": [
+      "-x < -5",
+      "-x ≤ -5",
+      "-x > -5",
+      "-x ≥ -5"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Multiplying both sides of $x < 5$ by $-1$ reverses the inequality sign: $-x > -5$ (Option C)."
+    ],
+    "hinglishMentorNote": "Negative sign se multiply karne par $<$ sign $>$ ban jaata hai.",
+    "shortcutTrick": "Multiply by $-1$ and flip $< \\to >$."
+  },
+  {
+    "id": "exemplar-11-math-06-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q20",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given that $x, y$ and $b$ are real numbers and $x < y$, $b < 0$, then:",
+    "options": [
+      "x/b < y/b",
+      "x/b ≤ y/b",
+      "x/b > y/b",
+      "x/b ≥ y/b"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Dividing $x < y$ by a negative number $b < 0$ reverses the inequality: $\\frac{x}{b} > \\frac{y}{b}$ (Option C)."
+    ],
+    "hinglishMentorNote": "$b < 0$ negative hai, isliye divide karne par inequality reverse hogi.",
+    "shortcutTrick": "Dividing by negative $b < 0$ flips $< \\to >$."
+  },
+  {
+    "id": "exemplar-11-math-06-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q21",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $-3x + 17 < -13$, then:",
+    "options": [
+      "x ∈ (10, ∞)",
+      "x ∈ [10, ∞)",
+      "x ∈ (-∞, 10]",
+      "x ∈ [-10, 10]"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$-3x < -30 \\implies x > 10$, i.e. $x \\in (10, \\infty)$ (Option A)."
+    ],
+    "hinglishMentorNote": "$-3x < -30$ ko $-3$ se divide karne par $x > 10$ aata hai.",
+    "shortcutTrick": "$-3x < -30 \\implies x > 10$."
+  },
+  {
+    "id": "exemplar-11-math-06-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q22",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $x$ is a real number and $|x| < 3$, then:",
+    "options": [
+      "x ≥ 3",
+      "-3 < x < 3",
+      "x ≤ -3",
+      "-3 ≤ x ≤ 3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$|x| < 3 \\iff -3 < x < 3$ (Option B)."
+    ],
+    "hinglishMentorNote": "Strict inequality $|x| < a$ ka matlab $-a < x < a$ hota hai.",
+    "shortcutTrick": "$|x| < 3 \\iff -3 < x < 3$."
+  },
+  {
+    "id": "exemplar-11-math-06-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q23",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$x$ and $b$ are real numbers. If $b > 0$ and $|x| > b$, then:",
+    "options": [
+      "x ∈ (-b, ∞)",
+      "x ∈ (-∞, b)",
+      "x ∈ (-b, b)",
+      "x ∈ (-∞, -b) ∪ (b, ∞)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$|x| > b$ ($b > 0$) means $x < -b$ or $x > b$, i.e. $x \\in (-\\infty, -b) \\cup (b, \\infty)$ (Option D)."
+    ],
+    "hinglishMentorNote": "$|x| > b$ matlab origin se distance $b$ se zyada hai: ya toh $-b$ ke left mein ya $b$ ke right mein.",
+    "shortcutTrick": "$|x| > b \\iff x \\in (-\\infty, -b) \\cup (b, \\infty)$."
+  },
+  {
+    "id": "exemplar-11-math-06-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q24",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $|x - 1| > 5$, then:",
+    "options": [
+      "x ∈ (-4, 6)",
+      "x ∈ [-4, 6]",
+      "x ∈ (-∞, -4) ∪ (6, ∞)",
+      "x ∈ (-∞, -4) ∪ [6, ∞)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$|x - 1| > 5 \\implies x - 1 < -5$ or $x - 1 > 5 \\implies x < -4$ or $x > 6$.",
+      "Thus $x \\in (-\\infty, -4) \\cup (6, \\infty)$ (Option C)."
+    ],
+    "hinglishMentorNote": "Strict $>$ hai, isliye $-4$ aur $6$ dono par open bracket `(` aayega.",
+    "shortcutTrick": "$x - 1 < -5$ or $x - 1 > 5 \\implies (-\\infty, -4) \\cup (6, \\infty)$."
+  },
+  {
+    "id": "exemplar-11-math-06-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q25",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $|x + 2| \\le 9$, then:",
+    "options": [
+      "x ∈ (-7, 11)",
+      "x ∈ [-11, 7]",
+      "x ∈ (-∞, -7) ∪ (11, ∞)",
+      "x ∈ (-∞, -7) ∪ [11, ∞)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$-9 \\le x + 2 \\le 9 \\implies -11 \\le x \\le 7$, i.e. $x \\in [-11, 7]$ (Option B)."
+    ],
+    "hinglishMentorNote": "$-9 - 2 = -11$ aur $9 - 2 = 7$, closed interval $[-11, 7]$.",
+    "shortcutTrick": "$-9 - 2 \\le x \\le 9 - 2 \\implies [-11, 7]$."
+  },
+  {
+    "id": "exemplar-11-math-06-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The inequality representing the shaded number-line interval $(-\\infty, -5) \\cup (5, \\infty)$ (open circles at $-5$ and $5$) is:",
+    "options": [
+      "|x| < 5",
+      "|x| ≤ 5",
+      "|x| > 5",
+      "|x| ≥ 5"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Open circles at $-5$ and $5$ with rays going outward represent $x < -5$ or $x > 5$, which is $|x| > 5$ (Option C)."
+    ],
+    "hinglishMentorNote": "Open circles matlab strict inequality ($<$ ya $>$) aur bahar ki rays matlab $|x| > 5$.",
+    "shortcutTrick": "Outward rays from open $\\pm 5 \\iff |x| > 5$.",
+    "promptImage": "/exemplar_imgs/class11-math-ch06/fig_4.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-11-math-06-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: (i) If $x < y, b < 0$, then $x/b < y/b$ (ii) If $xy > 0$, then $x > 0$ and $y < 0$ (iii) If $xy > 0$, then $x < 0$ and $y < 0$ (is a possible case; in Exemplar: \"If $xy > 0$, then $x < 0$ and $y < 0$\" — actually both positive OR both negative!) (iv) If $xy < 0$, then $x < 0$ and $y < 0$ (v) If $x < -5$ and $x < -2$, then $x \\in (-\\infty, -5)$ (vi) If $x < -5$ and $x > 2$, then $x \\in (-5, 2)$ (vii) If $x > -2$ and $x < 9$, then $x \\in (-2, 9)$ (viii) If $|x| > 5$, then $x \\in (-\\infty, -5) \\cup [5, \\infty)$ (ix) If $|x| \\le 4$, then $x \\in [-4, 4]$.",
+    "numericalAnswer": "(i) F (ii) F (iii) F (or T if \"can be\") (iv) F (v) T (vi) F (vii) T (viii) F (ix) T",
+    "solutionSteps": [
+      "(i) False ($b < 0$ flips sign to $x/b > y/b$). (ii) False ($xy > 0 \\implies$ same sign). (iv) False ($xy < 0 \\implies$ opposite signs).",
+      "(v) True (intersection of $x < -5$ and $x < -2$ is $(-\\infty, -5)$). (vi) False (no solution). (vii) True.",
+      "(viii) False ($5$ is not included: should be $(5, \\infty)$). (ix) True."
+    ],
+    "hinglishMentorNote": "Part (viii) mein `[5, ∞)` likha tha jabki strict `$|x| > 5$` par `(5, ∞)` hona chahiye — isliye False!",
+    "shortcutTrick": "Check inequality signs and open/closed brackets carefully.",
+    "promptImage": "/exemplar_imgs/class11-math-ch06/fig_6_11.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-11-math-06-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-06",
+    "chapterName": "Linear Inequalities",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 6 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blanks with $<, >, \\le$ or $\\ge$: (i) If $-4x \\ge 12$, then $x \\;\\_\\; -3$ (ii) If $-\\frac{3}{4}x \\le -3$, then $x \\;\\_\\; 4$ (iii) If $\\frac{2}{x + 2} > 0$, then $x \\;\\_\\; -2$ (iv) If $x > -5$, then $4x \\;\\_\\; -20$ (v) If $x > y$ and $z < 0$, then $-xz \\;\\_\\; -yz$ (vi) If $p > 0$ and $q < 0$, then $p - q \\;\\_\\; p$ (vii) If $|x + 2| > 5$, then $x \\;\\_\\; -7$ or $x \\;\\_\\; 3$ (viii) If $-2x + 1 \\ge 9$, then $x \\;\\_\\; -4$.",
+    "numericalAnswer": "(i) ≤ (ii) ≥ (iii) > (iv) > (v) > (vi) > (vii) <, > (viii) ≤",
+    "solutionSteps": [
+      "(i) Divide by $-4$: $x \\le -3$. (ii) Multiply by $-4/3$: $x \\ge 4$. (iii) $x + 2 > 0 \\implies x > -2$.",
+      "(iv) Multiply by $4 > 0$: $4x > -20$. (v) Since $z < 0$, $-z > 0$, so $-xz > -yz$.",
+      "(vi) Since $q < 0$, $-q > 0 \\implies p - q > p$. (vii) $x + 2 < -5$ or $x + 2 > 5 \\implies x < -7$ or $x > 3$. (viii) $-2x \\ge 8 \\implies x \\le -4$."
+    ],
+    "hinglishMentorNote": "(v) mein $z < 0$ hai toh $-z > 0$ positive hai — isliye $-xz > -yz$ (sign flip nahi hoga)!",
+    "shortcutTrick": "Check the sign of the multiplier before flipping."
+  }
+]

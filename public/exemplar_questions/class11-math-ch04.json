@@ -1,0 +1,620 @@
+[
+  {
+    "id": "exemplar-11-math-04-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Give an example of a statement $P(n)$ which is true for all $n \\ge 4$, but $P(1), P(2)$ and $P(3)$ are not true. Justify your answer.",
+    "numericalAnswer": "P(n) : 2^n < n!",
+    "solutionSteps": [
+      "Consider $P(n) : 2^n < n!$.",
+      "For $n = 1$: $2 < 1$ (False); $n = 2$: $4 < 2$ (False); $n = 3$: $8 < 6$ (False).",
+      "For $n = 4$: $2^4 = 16 < 24 = 4!$ (True), and by induction for $k \\ge 4$, $2^{k+1} = 2 \\cdot 2^k < 2 \\cdot k! < (k+1)k! = (k+1)!$."
+    ],
+    "hinglishMentorNote": "$2^n < n!$ ya $n^2 < 2^n$ (for $n \\ge 5$) is type ke classic examples hain.",
+    "shortcutTrick": "Compare exponential $2^n$ with factorial $n!$ starting at $n = 4$."
+  },
+  {
+    "id": "exemplar-11-math-04-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Give an example of a statement $P(n)$ which is true for all $n \\in \\mathbb{N}$. Justify your answer.",
+    "numericalAnswer": "P(n) : 1 + 2 + 3 + ... + n = n(n + 1)/2",
+    "solutionSteps": [
+      "Consider $P(n) : 1 + 2 + \\dots + n = \\frac{n(n + 1)}{2}$.",
+      "Base case $n = 1$: LHS $= 1$, RHS $= \\frac{1(2)}{2} = 1$ (True).",
+      "Inductive step: Assuming $P(k)$ holds, $1 + \\dots + k + (k + 1) = \\frac{k(k+1)}{2} + (k + 1) = \\frac{(k+1)(k+2)}{2}$, so $P(k+1)$ is true."
+    ],
+    "hinglishMentorNote": "Standard AP sum formula $n(n+1)/2$ sabhi natural numbers $n \\ge 1$ ke liye true hota hai.",
+    "shortcutTrick": "Any valid closed-form summation identity works; $n(n+1)/2$ is simplest."
+  },
+  {
+    "id": "exemplar-11-math-04-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $4^n - 1$ is divisible by $3$, for each natural number $n$.",
+    "numericalAnswer": "Proven by PMI (base n=1 gives 3; step uses 4^(k+1) - 1 = 4(4^k - 1) + 3)",
+    "solutionSteps": [
+      "For $n = 1$: $4^1 - 1 = 3$, which is divisible by $3$.",
+      "Assume $4^k - 1 = 3m$ ($m \\in \\mathbb{Z}$).",
+      "For $n = k + 1$: $4^{k+1} - 1 = 4(4^k) - 1 = 4(3m + 1) - 1 = 12m + 3 = 3(4m + 1)$, divisible by $3$."
+    ],
+    "hinglishMentorNote": "$4^{k+1} - 1$ ko $4(4^k - 1) + 3$ likhte hi induction step ek line mein ho jaata hai.",
+    "shortcutTrick": "Write $4^{k+1} - 1 = 4(4^k - 1) + 3$."
+  },
+  {
+    "id": "exemplar-11-math-04-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $2^{3n} - 1$ is divisible by $7$, for all natural numbers $n$.",
+    "numericalAnswer": "Proven by PMI (2^3(k+1) - 1 = 8(2^3k - 1) + 7)",
+    "solutionSteps": [
+      "For $n = 1$: $2^3 - 1 = 7$, divisible by $7$.",
+      "Assume $2^{3k} - 1 = 7m$.",
+      "For $n = k + 1$: $2^{3(k+1)} - 1 = 8(2^{3k}) - 1 = 8(7m + 1) - 1 = 56m + 7 = 7(8m + 1)$, divisible by $7$."
+    ],
+    "hinglishMentorNote": "$2^{3n} = 8^n$, toh bilkul pichle question ki tarah $8(8^k - 1) + 7$ ban jaata hai.",
+    "shortcutTrick": "$2^{3n} - 1 = 8^n - 1$; factor out $8 - 1 = 7$."
+  },
+  {
+    "id": "exemplar-11-math-04-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $n^3 - 7n + 3$ is divisible by $3$, for all natural numbers $n$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "For $n = 1$: $1 - 7 + 3 = -3$, divisible by $3$.",
+      "Assume $k^3 - 7k + 3 = 3m$.",
+      "For $n = k + 1$: $(k+1)^3 - 7(k+1) + 3 = (k^3 - 7k + 3) + 3k^2 + 3k - 6 = 3m + 3(k^2 + k - 2)$, divisible by $3$."
+    ],
+    "hinglishMentorNote": "$(k+1)^3 - 7(k+1) + 3$ expand karne par $k^3 - 7k + 3$ alag karo, baaki sab $3$ ke multiples bachte hain.",
+    "shortcutTrick": "Separate $(k^3 - 7k + 3)$ and factor $3$ from the remaining terms."
+  },
+  {
+    "id": "exemplar-11-math-04-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $3^{2n} - 1$ is divisible by $8$, for all natural numbers $n$.",
+    "numericalAnswer": "Proven by PMI (9^(k+1) - 1 = 9(9^k - 1) + 8)",
+    "solutionSteps": [
+      "For $n = 1$: $3^2 - 1 = 8$, divisible by $8$.",
+      "Assume $3^{2k} - 1 = 8m$.",
+      "For $n = k + 1$: $3^{2(k+1)} - 1 = 9(3^{2k}) - 1 = 9(8m + 1) - 1 = 72m + 8 = 8(9m + 1)$, divisible by $8$."
+    ],
+    "hinglishMentorNote": "$3^{2n} = 9^n$, toh $9^{k+1} - 1 = 9(9^k - 1) + 8$ se turant $8$ common aata hai.",
+    "shortcutTrick": "Write $3^{2n} - 1 = 9^n - 1$."
+  },
+  {
+    "id": "exemplar-11-math-04-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that for any natural number $n$, $7^n - 2^n$ is divisible by $5$.",
+    "numericalAnswer": "Proven by PMI (7^(k+1) - 2^(k+1) = 7(7^k - 2^k) + 5·2^k)",
+    "solutionSteps": [
+      "For $n = 1$: $7 - 2 = 5$, divisible by $5$.",
+      "Assume $7^k - 2^k = 5m$.",
+      "For $n = k + 1$: $7^{k+1} - 2^{k+1} = 7(7^k - 2^k) + 7 \\cdot 2^k - 2 \\cdot 2^k = 7(5m) + 5 \\cdot 2^k = 5(7m + 2^k)$, divisible by $5$."
+    ],
+    "hinglishMentorNote": "$7 \\cdot 2^k$ ko add aur subtract karne se $7(7^k - 2^k) + 5 \\cdot 2^k$ ban jaata hai.",
+    "shortcutTrick": "Add and subtract $7 \\cdot 2^k$."
+  },
+  {
+    "id": "exemplar-11-math-04-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that for any natural number $n$, $x^n - y^n$ is divisible by $x - y$, where $x$ and $y$ are any integers with $x \\neq y$.",
+    "numericalAnswer": "Proven by PMI (x^(k+1) - y^(k+1) = x(x^k - y^k) + y^k(x - y))",
+    "solutionSteps": [
+      "For $n = 1$: $x - y$ is divisible by $x - y$.",
+      "Assume $x^k - y^k = m(x - y)$.",
+      "For $n = k + 1$: $x^{k+1} - y^{k+1} = x(x^k - y^k) + y^k(x - y) = (xm + y^k)(x - y)$, divisible by $x - y$."
+    ],
+    "hinglishMentorNote": "Bilkul Q7 ka general form hai: $x y^k$ add aur subtract karo.",
+    "shortcutTrick": "Split $x^{k+1} - y^{k+1} = x(x^k - y^k) + y^k(x - y)$."
+  },
+  {
+    "id": "exemplar-11-math-04-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $n^3 - n$ is divisible by $6$, for each natural number $n \\ge 2$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "For $n = 2$: $2^3 - 2 = 6$, divisible by $6$.",
+      "Assume $k^3 - k = 6m$.",
+      "For $n = k + 1$: $(k+1)^3 - (k+1) = (k^3 - k) + 3k(k + 1)$. Since $k(k + 1)$ is product of two consecutive integers, it is even ($2p$), so $3k(k + 1) = 6p$. Total $= 6(m + p)$, divisible by $6$."
+    ],
+    "hinglishMentorNote": "$k(k+1)$ hamesha even hota hai, isliye $3k(k+1)$ hamesha $6$ se divisible hota hai!",
+    "shortcutTrick": "Also $n^3 - n = (n-1)n(n+1)$ is a product of 3 consecutive integers, always divisible by $3! = 6$."
+  },
+  {
+    "id": "exemplar-11-math-04-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $n(n^2 + 5)$ is divisible by $6$, for each natural number $n$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "For $n = 1$: $1(1 + 5) = 6$, divisible by $6$.",
+      "Assume $k(k^2 + 5) = 6m$.",
+      "For $n = k + 1$: $(k + 1)((k+1)^2 + 5) = k(k^2 + 5) + 3k(k + 1) + 6 = 6m + 3k(k + 1) + 6$. Since $k(k+1)$ is even, this is divisible by $6$."
+    ],
+    "hinglishMentorNote": "$n(n^2 + 5) = (n^3 - n) + 6n$, isliye yeh bilkul Q9 ki tarah 6 se divisible hota hai.",
+    "shortcutTrick": "Notice $n(n^2 + 5) = n(n^2 - 1) + 6n$."
+  },
+  {
+    "id": "exemplar-11-math-04-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $n^2 < 2^n$ for all natural numbers $n \\ge 5$.",
+    "numericalAnswer": "Proven by PMI for n ≥ 5",
+    "solutionSteps": [
+      "For $n = 5$: $5^2 = 25 < 32 = 2^5$ (True).",
+      "Assume $k^2 < 2^k$ for some $k \\ge 5$.",
+      "For $n = k + 1$: $(k + 1)^2 = k^2 + 2k + 1 < k^2 + k^2 = 2k^2$ (since $2k + 1 < k^2$ for $k \\ge 5$). By induction hypothesis, $2k^2 < 2 \\cdot 2^k = 2^{k+1}$."
+    ],
+    "hinglishMentorNote": "$k \\ge 5$ ke liye $2k + 1 < k^2$ hota hai, isliye $(k+1)^2 < 2k^2 < 2^{k+1}$ aata hai.",
+    "shortcutTrick": "Use $2k + 1 < k^2$ for $k \\ge 5$."
+  },
+  {
+    "id": "exemplar-11-math-04-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $2^n < (n + 2)!$ for all natural numbers $n$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "For $n = 1$: $2^1 = 2 < 6 = 3!$ (True).",
+      "Assume $2^k < (k + 2)!$.",
+      "Multiply by $2$: $2^{k+1} < 2(k + 2)! < (k + 3)(k + 2)! = (k + 3)!$ (since $2 < k + 3$ for $k \\ge 1$)."
+    ],
+    "hinglishMentorNote": "Factorial $(k+3)! = (k+3)(k+2)!$ aur $2 < k+3$ use karke 2 line mein proof ho jaata hai.",
+    "shortcutTrick": "Multiply hypothesis by $2 < k + 3$."
+  },
+  {
+    "id": "exemplar-11-math-04-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $\\sqrt{n} < \\frac{1}{\\sqrt{1}} + \\frac{1}{\\sqrt{2}} + \\dots + \\frac{1}{\\sqrt{n}}$, for all natural numbers $n \\ge 2$.",
+    "numericalAnswer": "Proven by PMI for n ≥ 2",
+    "solutionSteps": [
+      "For $n = 2$: $\\text{LHS} = \\sqrt{2} \\approx 1.414 < 1 + \\frac{1}{\\sqrt{2}} \\approx 1.707 = \\text{RHS}$ (True).",
+      "Assume $\\sqrt{k} < \\sum_{i=1}^k \\frac{1}{\\sqrt{i}}$.",
+      "Add $\\frac{1}{\\sqrt{k+1}}$: $\\sum_{i=1}^{k+1} \\frac{1}{\\sqrt{i}} > \\sqrt{k} + \\frac{1}{\\sqrt{k+1}} = \\frac{\\sqrt{k(k+1)} + 1}{\\sqrt{k+1}} > \\frac{\\sqrt{k^2} + 1}{\\sqrt{k+1}} = \\frac{k + 1}{\\sqrt{k+1}} = \\sqrt{k+1}$."
+    ],
+    "hinglishMentorNote": "$\\sqrt{k(k+1)} > \\sqrt{k^2} = k$ step is inequality proof ki jaan hai!",
+    "shortcutTrick": "Use $\\sqrt{k(k+1)} + 1 > k + 1$."
+  },
+  {
+    "id": "exemplar-11-math-04-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $2 + 4 + 6 + \\dots + 2n = n^2 + n$ for all natural numbers $n$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "For $n = 1$: LHS $= 2$, RHS $= 1^2 + 1 = 2$.",
+      "Assume $2 + 4 + \\dots + 2k = k^2 + k$.",
+      "Add $2(k + 1)$: $(k^2 + k) + 2k + 2 = (k + 1)^2 + (k + 1)$."
+    ],
+    "hinglishMentorNote": "Yeh first $n$ even natural numbers ka sum hai: $n(n + 1) = n^2 + n$.",
+    "shortcutTrick": "$(k^2 + k) + 2(k + 1) = (k+1)(k+2)$."
+  },
+  {
+    "id": "exemplar-11-math-04-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $1 + 2 + 2^2 + \\dots + 2^n = 2^{n+1} - 1$ for all natural numbers $n$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "For $n = 1$: $1 + 2 = 3 = 2^2 - 1$ (True).",
+      "Assume $1 + 2 + \\dots + 2^k = 2^{k+1} - 1$.",
+      "Add $2^{k+1}$: $(2^{k+1} - 1) + 2^{k+1} = 2 \\cdot 2^{k+1} - 1 = 2^{k+2} - 1$."
+    ],
+    "hinglishMentorNote": "GP sum $2^{k+1} + 2^{k+1} = 2^{k+2}$ banta hai.",
+    "shortcutTrick": "$2^{k+1} + 2^{k+1} = 2^{k+2}$."
+  },
+  {
+    "id": "exemplar-11-math-04-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by the Principle of Mathematical Induction that $1 + 5 + 9 + \\dots + (4n - 3) = n(2n - 1)$ for all natural numbers $n$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "For $n = 1$: LHS $= 1$, RHS $= 1(2 - 1) = 1$.",
+      "Assume sum to $k$ terms $= k(2k - 1)$.",
+      "Add $(k + 1)$-th term $(4k + 1)$: $2k^2 - k + 4k + 1 = 2k^2 + 3k + 1 = (k + 1)(2k + 1) = (k + 1)[2(k + 1) - 1]$."
+    ],
+    "hinglishMentorNote": "Quadratic $2k^2 + 3k + 1$ ko factor karke $(k+1)(2k+1)$ banao.",
+    "shortcutTrick": "Factor $2k^2 + 3k + 1 = (k+1)(2k+1)$."
+  },
+  {
+    "id": "exemplar-11-math-04-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A sequence $a_1, a_2, a_3, \\dots$ is defined by letting $a_1 = 3$ and $a_k = 7a_{k-1}$ for all natural numbers $k \\ge 2$. Show that $a_n = 3 \\cdot 7^{n-1}$ for all natural numbers $n$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "Base case $n = 1$: $a_1 = 3 \\cdot 7^0 = 3$ (True).",
+      "Assume $a_m = 3 \\cdot 7^{m-1}$.",
+      "For $m + 1$: $a_{m+1} = 7a_m = 7(3 \\cdot 7^{m-1}) = 3 \\cdot 7^m$."
+    ],
+    "hinglishMentorNote": "Recursive GP definition hai jisme common ratio $r = 7$ aur first term $a_1 = 3$ hai.",
+    "shortcutTrick": "Substitute $a_m$ into $a_{m+1} = 7a_m$."
+  },
+  {
+    "id": "exemplar-11-math-04-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A sequence $b_0, b_1, b_2, \\dots$ is defined by letting $b_0 = 5$ and $b_k = 4 + b_{k-1}$ for all natural numbers $k$. Show that $b_n = 5 + 4n$ for all whole numbers $n$ using mathematical induction.",
+    "numericalAnswer": "Proven by PMI starting at n = 0",
+    "solutionSteps": [
+      "Base case $n = 0$: $b_0 = 5 + 4(0) = 5$ (True).",
+      "Assume $b_m = 5 + 4m$.",
+      "For $m + 1$: $b_{m+1} = 4 + b_m = 4 + (5 + 4m) = 5 + 4(m + 1)$."
+    ],
+    "hinglishMentorNote": "Yahaan sequence $b_0$ se start hai, isliye base case $n = 0$ check karte hain.",
+    "shortcutTrick": "AP with $b_0 = 5, d = 4$."
+  },
+  {
+    "id": "exemplar-11-math-04-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A sequence $d_1, d_2, d_3, \\dots$ is defined by letting $d_1 = 2$ and $d_k = \\frac{d_{k-1}}{k}$ for all natural numbers $k \\ge 2$. Show that $d_n = \\frac{2}{n!}$ for all $n \\in \\mathbb{N}$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "Base case $n = 1$: $d_1 = \\frac{2}{1!} = 2$ (True).",
+      "Assume $d_m = \\frac{2}{m!}$.",
+      "For $m + 1$: $d_{m+1} = \\frac{d_m}{m + 1} = \\frac{2}{m!(m + 1)} = \\frac{2}{(m + 1)!}$."
+    ],
+    "hinglishMentorNote": "Factorial property $(m+1) \\cdot m! = (m+1)!$ directly lagti hai.",
+    "shortcutTrick": "$d_{m+1} = \\frac{2/m!}{m+1} = \\frac{2}{(m+1)!}$."
+  },
+  {
+    "id": "exemplar-11-math-04-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by mathematical induction that for all $n \\in \\mathbb{N}$, $\\cos\\alpha + \\cos(\\alpha + \\beta) + \\cos(\\alpha + 2\\beta) + \\dots + \\cos(\\alpha + (n - 1)\\beta) = \\frac{\\cos\\left(\\alpha + \\frac{n - 1}{2}\\beta\\right)\\sin\\left(\\frac{n\\beta}{2}\\right)}{\\sin\\left(\\frac{\\beta}{2}\\right)}$ (for $\\sin(\\beta/2) \\neq 0$).",
+    "numericalAnswer": "Proven by PMI using 2 cos A sin B = sin(A+B) - sin(A-B)",
+    "solutionSteps": [
+      "Base case $n = 1$: RHS $= \\frac{\\cos\\alpha \\sin(\\beta/2)}{\\sin(\\beta/2)} = \\cos\\alpha = \\text{LHS}$.",
+      "Assume true for $n = k$. For $n = k + 1$, add $\\cos(\\alpha + k\\beta)$ to RHS:",
+      "$\\frac{\\cos\\left(\\alpha + \\frac{k-1}{2}\\beta\\right)\\sin\\frac{k\\beta}{2} + \\cos(\\alpha + k\\beta)\\sin\\frac{\\beta}{2}}{\\sin(\\beta/2)}$.",
+      "Using $2\\cos A\\sin B = \\sin(A+B) - \\sin(A-B)$ collapses to $\\frac{\\cos\\left(\\alpha + \\frac{k}{2}\\beta\\right)\\sin\\left(\\frac{k+1}{2}\\beta\\right)}{\\sin(\\beta/2)}$."
+    ],
+    "hinglishMentorNote": "Yeh AP angles wale cosine series ka standard sum formula hai — JEE ke liye bhi important hai!",
+    "shortcutTrick": "Telescope with $2\\cos A\\sin B = \\sin(A+B) - \\sin(A-B)$."
+  },
+  {
+    "id": "exemplar-11-math-04-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by mathematical induction that $\\cos\\theta\\cos 2\\theta\\cos 2^2\\theta \\dots \\cos 2^{n-1}\\theta = \\frac{\\sin(2^n\\theta)}{2^n\\sin\\theta}$, for all $n \\in \\mathbb{N}$ ($\\sin\\theta \\neq 0$).",
+    "numericalAnswer": "Proven by PMI using sin 2A = 2 sin A cos A",
+    "solutionSteps": [
+      "Base case $n = 1$: RHS $= \\frac{\\sin 2\\theta}{2\\sin\\theta} = \\cos\\theta = \\text{LHS}$.",
+      "Assume true for $n = k$. Multiply both sides by $\\cos 2^k\\theta$:",
+      "$\\text{LHS} = \\frac{\\sin(2^k\\theta)\\cos(2^k\\theta)}{2^k\\sin\\theta} = \\frac{\\sin(2^{k+1}\\theta)}{2^{k+1}\\sin\\theta}$."
+    ],
+    "hinglishMentorNote": "$\\sin(2^k\\theta)\\cos(2^k\\theta) = \\frac{1}{2}\\sin(2^{k+1}\\theta)$ lagte hi ek step mein proof ho jaata hai.",
+    "shortcutTrick": "Apply $\\sin A\\cos A = \\frac{1}{2}\\sin 2A$ with $A = 2^k\\theta$."
+  },
+  {
+    "id": "exemplar-11-math-04-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by mathematical induction that $\\sin\\theta + \\sin 2\\theta + \\sin 3\\theta + \\dots + \\sin n\\theta = \\frac{\\sin\\left(\\frac{n\\theta}{2}\\right)\\sin\\left(\\frac{n + 1}{2}\\theta\\right)}{\\sin\\left(\\frac{\\theta}{2}\\right)}$, for all $n \\in \\mathbb{N}$ ($\\sin(\\theta/2) \\neq 0$).",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "Base case $n = 1$: RHS $= \\frac{\\sin(\\theta/2)\\sin\\theta}{\\sin(\\theta/2)} = \\sin\\theta = \\text{LHS}$.",
+      "Assume true for $n = k$. Add $\\sin(k+1)\\theta$:",
+      "$\\frac{\\sin\\frac{k\\theta}{2}\\sin\\frac{(k+1)\\theta}{2} + \\sin(k+1)\\theta\\sin\\frac{\\theta}{2}}{\\sin(\\theta/2)} = \\frac{\\sin\\frac{(k+1)\\theta}{2}\\left[\\sin\\frac{k\\theta}{2} + 2\\cos\\frac{(k+1)\\theta}{2}\\sin\\frac{\\theta}{2}\\right]}{\\sin(\\theta/2)}$.",
+      "Using $2\\cos A\\sin B = \\sin(A+B) - \\sin(A-B)$, bracket becomes $\\sin\\frac{(k+2)\\theta}{2}$, completing the step."
+    ],
+    "hinglishMentorNote": "$\\sin(k+1)\\theta = 2\\sin\\frac{(k+1)\\theta}{2}\\cos\\frac{(k+1)\\theta}{2}$ likhkar $\\sin\\frac{(k+1)\\theta}{2}$ common le lo!",
+    "shortcutTrick": "Factor out $\\sin\\frac{(k+1)\\theta}{2}$ after expanding $\\sin(k+1)\\theta$."
+  },
+  {
+    "id": "exemplar-11-math-04-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $\\frac{n^5}{5} + \\frac{n^3}{3} + \\frac{7n}{15}$ is a natural number for all $n \\in \\mathbb{N}$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "For $n = 1$: $\\frac{1}{5} + \\frac{1}{3} + \\frac{7}{15} = \\frac{3 + 5 + 7}{15} = 1 \\in \\mathbb{N}$.",
+      "Assume $P(k) = \\frac{k^5}{5} + \\frac{k^3}{3} + \\frac{7k}{15} \\in \\mathbb{N}$.",
+      "Compute $P(k + 1) - P(k) = \\frac{(k+1)^5 - k^5}{5} + \\frac{(k+1)^3 - k^3}{3} + \\frac{7}{15} = (k^4 + 2k^3 + 2k^2 + k + \\frac{1}{5}) + (k^2 + k + \\frac{1}{3}) + \\frac{7}{15} = k^4 + 2k^3 + 3k^2 + 2k + 1 \\in \\mathbb{N}$.",
+      "Thus $P(k + 1) = P(k) + \\text{integer} \\in \\mathbb{N}$."
+    ],
+    "hinglishMentorNote": "Fractions $\\frac{1}{5} + \\frac{1}{3} + \\frac{7}{15} = 1$ milkar integer ban jaate hain aur baaki sab polynomial terms integers hain!",
+    "shortcutTrick": "Check $P(k+1) - P(k)$ is a positive integer."
+  },
+  {
+    "id": "exemplar-11-math-04-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $\\frac{1}{n + 1} + \\frac{1}{n + 2} + \\dots + \\frac{1}{2n} > \\frac{13}{24}$, for all natural numbers $n > 1$.",
+    "numericalAnswer": "Proven by PMI for n ≥ 2",
+    "solutionSteps": [
+      "Base case $n = 2$: $\\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12} = \\frac{14}{24} > \\frac{13}{24}$ (True).",
+      "Let $S_k = \\frac{1}{k+1} + \\dots + \\frac{1}{2k} > \\frac{13}{24}$.",
+      "$S_{k+1} - S_k = \\frac{1}{2k+1} + \\frac{1}{2k+2} - \\frac{1}{k+1} = \\frac{1}{2k+1} - \\frac{1}{2k+2} = \\frac{1}{(2k+1)(2k+2)} > 0$.",
+      "Since $S_{k+1} > S_k > \\frac{13}{24}$, the inequality holds for all $n > 1$."
+    ],
+    "hinglishMentorNote": "$S_k$ strictly increasing sequence hai ($S_{k+1} - S_k > 0$), toh base case $n=2$ par $\\frac{14}{24} > \\frac{13}{24}$ hone se aage sabke liye true ho jaata hai.",
+    "shortcutTrick": "Show $S_{k+1} - S_k = \\frac{1}{(2k+1)(2k+2)} > 0$."
+  },
+  {
+    "id": "exemplar-11-math-04-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove by mathematical induction that the number of subsets of a set containing $n$ distinct elements is $2^n$, for all $n \\in \\mathbb{N}$.",
+    "numericalAnswer": "Proven by PMI",
+    "solutionSteps": [
+      "Base case $n = 1$: A singleton $\\{a_1\\}$ has $2$ subsets ($\\phi, \\{a_1\\}$), and $2^1 = 2$.",
+      "Assume any set of $k$ elements has $2^k$ subsets.",
+      "For $k + 1$ elements $\\{a_1, \\dots, a_k, a_{k+1}\\}$: subsets either exclude $a_{k+1}$ ($2^k$ subsets) or include $a_{k+1}$ ($2^k$ subsets). Total $= 2^k + 2^k = 2^{k+1}$."
+    ],
+    "hinglishMentorNote": "Naye element $a_{k+1}$ ke paas 2 choices hain: ya toh subset mein aaye ya na aaye, isliye subsets double ho jaate hain.",
+    "shortcutTrick": "Subsets without $a_{k+1}$ ($2^k$) + subsets with $a_{k+1}$ ($2^k$) $= 2^{k+1}$."
+  },
+  {
+    "id": "exemplar-11-math-04-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $10^n + 3 \\cdot 4^{n+2} + k$ is divisible by $9$ for all $n \\in \\mathbb{N}$, then the least positive integral value of $k$ is:",
+    "options": [
+      "5",
+      "3",
+      "7",
+      "1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Put $n = 1$: $10^1 + 3 \\cdot 4^3 + k = 10 + 192 + k = 202 + k$.",
+      "Since $202 = 9 \\times 22 + 4$, $202 + k \\equiv 4 + k \\pmod 9$.",
+      "For divisibility by $9$, the least positive integer is $k = 5$ (Option A)."
+    ],
+    "hinglishMentorNote": "MCQ mein seedha $n = 1$ daalkar $202 + k$ ko $9$ se divide hone wala least $k$ check karo ($202 + 5 = 207 = 9 \\times 23$).",
+    "shortcutTrick": "Test $n = 1$: $10 + 192 = 202 \\equiv 4 \\pmod 9 \\implies k = 5$."
+  },
+  {
+    "id": "exemplar-11-math-04-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q27",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For all $n \\in \\mathbb{N}$, $3 \\cdot 5^{2n+1} + 2^{3n+1}$ is divisible by:",
+    "options": [
+      "19",
+      "17",
+      "23",
+      "25"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Put $n = 1$: $3 \\cdot 5^3 + 2^4 = 375 + 16 = 391 = 17 \\times 23$.",
+      "Put $n = 2$: $3 \\cdot 5^5 + 2^7 = 9375 + 128 = 9503 = 17 \\times 559$ (not divisible by $23$).",
+      "Hence it is divisible by $17$ for all $n \\in \\mathbb{N}$ (Option B)."
+    ],
+    "hinglishMentorNote": "Sirf $n = 1$ par $391 = 17 \\times 23$ aata hai, isliye $n = 2$ check karna zaroori hai — $n=2$ par $23$ eliminate ho jaata hai aur $17$ confirm hota hai!",
+    "shortcutTrick": "Check $n=1$ ($17 \\times 23$) and $n=2$ ($9503 = 17 \\times 559$)."
+  },
+  {
+    "id": "exemplar-11-math-04-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $x^n - 1$ is divisible by $x - k$, then the least positive integral value of $k$ is:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "By Remainder Theorem, $x - k$ divides $x^n - 1$ for all $n$ iff $k^n - 1 = 0$, giving $k = 1$ (Option A)."
+    ],
+    "hinglishMentorNote": "Remainder theorem se $x = k$ rakhne par $k^n - 1 = 0 \\implies k = 1$.",
+    "shortcutTrick": "Put $x = k$: $k^n - 1 = 0 \\implies k = 1$."
+  },
+  {
+    "id": "exemplar-11-math-04-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $P(n) : 2^n < n!$, $n \\in \\mathbb{N}$, then $P(n)$ is true for all $n \\ge$ ______________.",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Check small values: $n=1$ ($2 < 1$, F); $n=2$ ($4 < 2$, F); $n=3$ ($8 < 6$, F); $n=4$ ($16 < 24$, T).",
+      "Hence $P(n)$ holds for all $n \\ge 4$."
+    ],
+    "hinglishMentorNote": "$n = 3$ par $8 < 6$ false hai, $n = 4$ par $16 < 24$ se true start hota hai.",
+    "shortcutTrick": "First $n$ with $2^n < n!$ is $n = 4$."
+  },
+  {
+    "id": "exemplar-11-math-04-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-04",
+    "chapterName": "Principle of Mathematical Induction",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 4 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether the following statement is true or false. Justify: Let $P(n)$ be a statement and let $P(k) \\Rightarrow P(k + 1)$ for some natural number $k$, then $P(n)$ is true for all $n \\in \\mathbb{N}$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Two things are missing: (1) Base case $P(1)$ is not verified, and (2) $P(k) \\Rightarrow P(k + 1)$ must hold for ALL $k \\in \\mathbb{N}$, not just \"some\" $k$.",
+      "For example, $P(n): n = n + 1$ satisfies $P(k) \\Rightarrow P(k + 1)$ vacuously, yet $P(n)$ is false for all $n$. Hence False."
+    ],
+    "hinglishMentorNote": "PMI ke liye dono zaroori hain: Base case $P(1)$ true hona chahiye AND $P(k) \\Rightarrow P(k+1)$ sabhi $k$ ke liye hold karna chahiye.",
+    "shortcutTrick": "Missing base case $P(1)$ and universal quantifier $\\forall k$."
+  }
+]

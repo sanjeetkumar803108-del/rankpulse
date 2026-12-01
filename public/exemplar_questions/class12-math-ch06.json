@@ -1,0 +1,1423 @@
+[
+  {
+    "id": "exemplar-12-math-06-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A spherical ball of salt is dissolving in water in such a manner that the rate of decrease of the volume at any instant is proportional to the surface area. Prove that the radius is decreasing at a constant rate.",
+    "numericalAnswer": "Proven: $\\frac{dr}{dt} = -k$ (constant).",
+    "solutionSteps": [
+      "Let $r$ be the radius at time $t$. Volume $V = \\frac{4}{3}\\pi r^3$ and surface area $S = 4\\pi r^2$.",
+      "Given $\\frac{dV}{dt} = -kS$ (for a positive constant $k$).",
+      "Differentiating $V$ w.r.t. $t$: $4\\pi r^2 \\frac{dr}{dt} = -k(4\\pi r^2) \\implies \\frac{dr}{dt} = -k$ (constant)."
+    ],
+    "hinglishMentorNote": "$\\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt}$ mein surface area $4\\pi r^2$ directly cancel ho jaata hai.",
+    "shortcutTrick": "$\\frac{dV}{dr} = S \\implies \\frac{dV}{dt} = S\\frac{dr}{dt} = -kS \\implies \\frac{dr}{dt} = -k$."
+  },
+  {
+    "id": "exemplar-12-math-06-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the area of a circle increases at a uniform rate, then prove that perimeter varies inversely as the radius.",
+    "numericalAnswer": "Proven: $\\frac{dP}{dt} = \\frac{k}{r}$.",
+    "solutionSteps": [
+      "Let $A = \\pi r^2$ and $P = 2\\pi r$. Given $\\frac{dA}{dt} = k$ (constant).",
+      "$2\\pi r \\frac{dr}{dt} = k \\implies \\frac{dr}{dt} = \\frac{k}{2\\pi r}$.",
+      "Now $\\frac{dP}{dt} = 2\\pi \\frac{dr}{dt} = 2\\pi \\left(\\frac{k}{2\\pi r}\\right) = \\frac{k}{r}$, so $\\frac{dP}{dt} \\propto \\frac{1}{r}$."
+    ],
+    "hinglishMentorNote": "Rate of change of perimeter $\\frac{dP}{dt} = \\frac{k}{r}$ aata hai, yaani inversely proportional to $r$.",
+    "shortcutTrick": "$\\frac{dA}{dt} = P\\frac{dr}{dt} = k \\implies \\frac{dP}{dt} = \\frac{2\\pi k}{P} = \\frac{k}{r}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A kite is moving horizontally at a height of $151.5$ metres. If the speed of the kite is $10\\text{ m/s}$, how fast is the string being let out when the kite is $250\\text{ m}$ away from the boy who is flying the kite? The height of the boy is $1.5\\text{ m}$.",
+    "numericalAnswer": "$8\\text{ m/s}$",
+    "solutionSteps": [
+      "Effective vertical height of the kite above the boy’s hands $= 151.5 - 1.5 = 150\\text{ m}$.",
+      "Let $x$ be horizontal distance and $l$ be string length: $l^2 = x^2 + 150^2$.",
+      "When $l = 250\\text{ m}$, $x = \\sqrt{250^2 - 150^2} = 200\\text{ m}$.",
+      "Differentiating w.r.t. $t$: $2l\\frac{dl}{dt} = 2x\\frac{dx}{dt} \\implies 250\\frac{dl}{dt} = 200(10) \\implies \\frac{dl}{dt} = 8\\text{ m/s}$."
+    ],
+    "hinglishMentorNote": "Boy ki height $1.5\\text{ m}$ subtract karke vertical height $150\\text{ m}$ lena mat bhoolna!",
+    "shortcutTrick": "3-4-5 triangle ($150$-$200$-$250$): $\\frac{dl}{dt} = \\frac{x}{l}\\frac{dx}{dt} = \\frac{4}{5}(10) = 8\\text{ m/s}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two men $A$ and $B$ start with velocities $v$ at the same time from the junction of two roads inclined at $45^\\circ$ to each other. If they travel by different roads, find the rate at which they are being separated.",
+    "numericalAnswer": "$v\\sqrt{2 - \\sqrt{2}}\\text{ unit/sec}$",
+    "solutionSteps": [
+      "At time $t$, each man is at distance $x = vt$ from the junction, with $\\frac{dx}{dt} = v$.",
+      "By the cosine rule, their separation $s$ satisfies $s^2 = x^2 + x^2 - 2x^2\\cos 45^\\circ = (2 - \\sqrt{2})x^2$.",
+      "Thus $s = x\\sqrt{2 - \\sqrt{2}} \\implies \\frac{ds}{dt} = \\sqrt{2 - \\sqrt{2}}\\frac{dx}{dt} = v\\sqrt{2 - \\sqrt{2}}$."
+    ],
+    "hinglishMentorNote": "Cosine rule $s^2 = a^2 + b^2 - 2ab\\cos 45^\\circ$ mein $a = b = vt$ put karo.",
+    "shortcutTrick": "$s = 2vt\\sin(45^\\circ/2) \\implies \\frac{ds}{dt} = 2v\\sin 22.5^\\circ = v\\sqrt{2 - \\sqrt{2}}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find an angle $\\theta$, $0 < \\theta < \\frac{\\pi}{2}$, which increases twice as fast as its sine.",
+    "numericalAnswer": "$\\theta = \\frac{\\pi}{3}$",
+    "solutionSteps": [
+      "Given $\\frac{d\\theta}{dt} = 2\\frac{d(\\sin\\theta)}{dt} = 2\\cos\\theta \\frac{d\\theta}{dt}$.",
+      "Since $\\frac{d\\theta}{dt} \\neq 0$, we get $2\\cos\\theta = 1 \\implies \\cos\\theta = \\frac{1}{2}$.",
+      "For $0 < \\theta < \\frac{\\pi}{2}$, $\\theta = \\frac{\\pi}{3}$."
+    ],
+    "hinglishMentorNote": "$\\frac{d\\theta}{dt}$ dono taraf se cancel karne par $\\cos\\theta = \\frac{1}{2}$ milta hai.",
+    "shortcutTrick": "$1 = 2\\cos\\theta \\implies \\theta = \\pi/3$."
+  },
+  {
+    "id": "exemplar-12-math-06-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the approximate value of $(1.999)^5$.",
+    "numericalAnswer": "$31.92$",
+    "solutionSteps": [
+      "Let $f(x) = x^5$, $x = 2$, and $\\Delta x = -0.001$.",
+      "$f(2) = 32$ and $f'(2) = 5(2)^4 = 80$.",
+      "$(1.999)^5 \\approx f(2) + f'(2)\\Delta x = 32 + 80(-0.001) = 32 - 0.08 = 31.92$."
+    ],
+    "hinglishMentorNote": "Linear approximation $f(x + \\Delta x) \\approx f(x) + f'(x)\\Delta x$ use karo.",
+    "shortcutTrick": "$32 - 80(0.001) = 31.92$."
+  },
+  {
+    "id": "exemplar-12-math-06-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the approximate volume of metal in a hollow spherical shell whose internal and external radii are $3\\text{ cm}$ and $3.0005\\text{ cm}$, respectively.",
+    "numericalAnswer": "$0.018\\pi\\text{ cm}^3$ (approx. $0.0565\\text{ cm}^3$)",
+    "solutionSteps": [
+      "$V = \\frac{4}{3}\\pi r^3$, with $r = 3\\text{ cm}$ and $\\Delta r = 0.0005\\text{ cm}$.",
+      "$\\Delta V \\approx \\frac{dV}{dr}\\Delta r = 4\\pi r^2 \\Delta r = 4\\pi (3)^2 (0.0005) = 36\\pi (0.0005) = 0.018\\pi\\text{ cm}^3$."
+    ],
+    "hinglishMentorNote": "Hollow shell ka volume $dV = 4\\pi r^2 dr$ se approximate hota hai.",
+    "shortcutTrick": "$\\Delta V \\approx 4\\pi (9)(0.0005) = 0.018\\pi$."
+  },
+  {
+    "id": "exemplar-12-math-06-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A man, $2\\text{ m}$ tall, walks at the rate of $1\\frac{2}{3}\\text{ m/s}$ towards a street light which is $5\\frac{1}{3}\\text{ m}$ above the ground. At what rate is the tip of his shadow moving? At what rate is the length of the shadow changing when he is $3\\frac{1}{3}\\text{ m}$ from the base of the light?",
+    "numericalAnswer": "Tip moves at $2\\frac{2}{3}\\text{ m/s}$ towards light; shadow length changes at $-1\\text{ m/s}$",
+    "solutionSteps": [
+      "Let $x$ be the man’s distance from the pole and $s$ be his shadow length. By similar triangles: $\\frac{x + s}{16/3} = \\frac{s}{2} \\implies 6x + 6s = 16s \\implies s = \\frac{3}{5}x$.",
+      "Given $\\frac{dx}{dt} = -\\frac{5}{3}\\text{ m/s}$.",
+      "Rate of change of shadow length: $\\frac{ds}{dt} = \\frac{3}{5}\\left(-\\frac{5}{3}\\right) = -1\\text{ m/s}$ (decreasing at $1\\text{ m/s}$).",
+      "Position of tip $= x + s = \\frac{8}{5}x$, so $\\frac{d(x+s)}{dt} = \\frac{8}{5}\\left(-\\frac{5}{3}\\right) = -\\frac{8}{3} = -2\\frac{2}{3}\\text{ m/s}$ ($2\\frac{2}{3}\\text{ m/s}$ towards the light)."
+    ],
+    "hinglishMentorNote": "Dono rates $x$ par depend nahi karte — constant aate hain!",
+    "shortcutTrick": "Similar triangles give $s = \\frac{3}{5}x$ and $x+s = \\frac{8}{5}x$."
+  },
+  {
+    "id": "exemplar-12-math-06-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A swimming pool is to be drained for cleaning. If $L$ represents the number of litres of water in the pool $t$ seconds after the pool has been plugged off to drain and $L = 200(10 - t)^2$. How fast is the water running out at the end of $5$ seconds? What is the average rate at which the water flows out during the first $5$ seconds?",
+    "numericalAnswer": "$2000\\text{ litres/s}$ (instantaneous), $3000\\text{ litres/s}$ (average)",
+    "solutionSteps": [
+      "$\\frac{dL}{dt} = -400(10 - t)$. At $t = 5$, $\\frac{dL}{dt} = -400(5) = -2000\\text{ litres/s}$, so water runs out at $2000\\text{ litres/s}$.",
+      "Average rate over $[0, 5]$: $\\frac{L(0) - L(5)}{5 - 0} = \\frac{200(100) - 200(25)}{5} = \\frac{15000}{5} = 3000\\text{ litres/s}$."
+    ],
+    "hinglishMentorNote": "Instantaneous rate derivative se aur average rate $\\frac{\\Delta L}{\\Delta t}$ se nikalti hai.",
+    "shortcutTrick": "Average of linear rate $-400(10-t)$ from $t=0$ ($4000$) to $t=5$ ($2000$) is $3000$."
+  },
+  {
+    "id": "exemplar-12-math-06-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The volume of a cube increases at a constant rate. Prove that the increase in its surface area varies inversely as the length of the side.",
+    "numericalAnswer": "Proven: $\\frac{dS}{dt} = \\frac{4k}{x}$.",
+    "solutionSteps": [
+      "Let side be $x$, $V = x^3$, $S = 6x^2$. Given $\\frac{dV}{dt} = k$ (constant).",
+      "$3x^2 \\frac{dx}{dt} = k \\implies \\frac{dx}{dt} = \\frac{k}{3x^2}$.",
+      "$\\frac{dS}{dt} = 12x \\frac{dx}{dt} = 12x \\left(\\frac{k}{3x^2}\\right) = \\frac{4k}{x}$, so $\\frac{dS}{dt} \\propto \\frac{1}{x}$."
+    ],
+    "hinglishMentorNote": "$\\frac{dV}{dt} = k$ se $\\frac{dx}{dt}$ nikal kar $\\frac{dS}{dt}$ mein put karo.",
+    "shortcutTrick": "$\\frac{dS}{dt} = \\frac{4k}{x} \\propto \\frac{1}{x}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$x$ and $y$ are the sides of two squares such that $y = x - x^2$. Find the rate of change of the area of second square with respect to the area of first square.",
+    "numericalAnswer": "$2x^2 - 3x + 1$",
+    "solutionSteps": [
+      "Area of first square $A_1 = x^2$ and second square $A_2 = y^2 = (x - x^2)^2$.",
+      "$\\frac{dA_2}{dA_1} = \\frac{dA_2/dx}{dA_1/dx} = \\frac{2(x - x^2)(1 - 2x)}{2x} = (1 - x)(1 - 2x) = 2x^2 - 3x + 1$."
+    ],
+    "hinglishMentorNote": "$\\frac{dA_2}{dA_1} = \\frac{dA_2/dx}{dA_1/dx}$ use karo ($2x$ cancel ho jaata hai).",
+    "shortcutTrick": "$(1 - x)(1 - 2x) = 2x^2 - 3x + 1$."
+  },
+  {
+    "id": "exemplar-12-math-06-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the condition that the curves $2x = y^2$ and $2xy = k$ intersect orthogonally.",
+    "numericalAnswer": "$k^2 = 8$",
+    "solutionSteps": [
+      "At intersection $(x_0, y_0)$: $2x_0 = y_0^2$ and $2x_0 y_0 = k \\implies y_0^3 = k$.",
+      "Slopes: from $2x = y^2$, $m_1 = \\frac{1}{y_0}$; from $2xy = k$, $m_2 = -\\frac{y_0}{x_0}$.",
+      "Orthogonality $m_1 m_2 = -1 \\implies \\frac{1}{y_0}\\left(-\\frac{y_0}{x_0}\\right) = -1 \\implies x_0 = 1$.",
+      "Then $y_0^2 = 2(1) = 2$ and $k^2 = (2x_0 y_0)^2 = 4(1)^2(2) = 8$."
+    ],
+    "hinglishMentorNote": "Orthogonal curves ke liye $m_1 m_2 = -1$ hota hai.",
+    "shortcutTrick": "$m_1 m_2 = -1/x_0 = -1 \\implies x_0 = 1 \\implies y_0^2 = 2 \\implies k^2 = 8$."
+  },
+  {
+    "id": "exemplar-12-math-06-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that the curves $xy = 4$ and $x^2 + y^2 = 8$ touch each other.",
+    "numericalAnswer": "Proven: both intersect at $(2, 2)$ and $(-2, -2)$ with equal tangent slopes $-1$.",
+    "solutionSteps": [
+      "Solve simultaneously: $x^2 + \\frac{16}{x^2} = 8 \\implies (x^2 - 4)^2 = 0 \\implies x = \\pm 2$, giving points $(2, 2)$ and $(-2, -2)$.",
+      "For $xy = 4$: $\\frac{dy}{dx} = -\\frac{y}{x} = -1$ at $(\\pm 2, \\pm 2)$.",
+      "For $x^2 + y^2 = 8$: $\\frac{dy}{dx} = -\\frac{x}{y} = -1$ at $(\\pm 2, \\pm 2)$.",
+      "Equal slopes at the common points prove the curves touch each other."
+    ],
+    "hinglishMentorNote": "Do curves touch tab karte hain jab common point par unke tangents ki slope same ho.",
+    "shortcutTrick": "At $(\\pm 2, \\pm 2)$, both slopes equal $-1$."
+  },
+  {
+    "id": "exemplar-12-math-06-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the coordinates of the point on the curve $\\sqrt{x} + \\sqrt{y} = 4$ at which tangent is equally inclined to the axes.",
+    "numericalAnswer": "$(4, 4)$",
+    "solutionSteps": [
+      "Equally inclined to the axes means $\\frac{dy}{dx} = \\pm 1$.",
+      "Differentiating $\\sqrt{x} + \\sqrt{y} = 4$: $\\frac{1}{2\\sqrt{x}} + \\frac{1}{2\\sqrt{y}}\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = -\\sqrt{\\frac{y}{x}}$.",
+      "Since $\\sqrt{y/x} > 0$, $\\frac{dy}{dx} = -1 \\implies x = y$.",
+      "Substituting into $\\sqrt{x} + \\sqrt{x} = 4$ gives $\\sqrt{x} = 2 \\implies x = 4, y = 4$, i.e., $(4, 4)$."
+    ],
+    "hinglishMentorNote": "Equally inclined to axes matlab slope $\\pm 1$; yahan negative slope $-1$ hi possible hai.",
+    "shortcutTrick": "$x = y$ and $2\\sqrt{x} = 4 \\implies (4, 4)$."
+  },
+  {
+    "id": "exemplar-12-math-06-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the angle of intersection of the curves $y = 4 - x^2$ and $y = x^2$.",
+    "numericalAnswer": "$\\tan^{-1}\\left(\\frac{4\\sqrt{2}}{7}\\right)$",
+    "solutionSteps": [
+      "Intersection: $4 - x^2 = x^2 \\implies x^2 = 2 \\implies x = \\pm\\sqrt{2}, y = 2$.",
+      "At $(\\sqrt{2}, 2)$: $m_1 = -2x = -2\\sqrt{2}$ and $m_2 = 2x = 2\\sqrt{2}$.",
+      "$\\tan\\theta = \\left|\\frac{m_2 - m_1}{1 + m_1 m_2}\\right| = \\left|\\frac{4\\sqrt{2}}{1 - 8}\\right| = \\frac{4\\sqrt{2}}{7} \\implies \\theta = \\tan^{-1}\\left(\\frac{4\\sqrt{2}}{7}\\right)$."
+    ],
+    "hinglishMentorNote": "Acute angle ke liye modulus $\\left|\\frac{m_1 - m_2}{1 + m_1 m_2}\\right|$ use karo.",
+    "shortcutTrick": "$m_1 = -2\\sqrt{2}, m_2 = 2\\sqrt{2} \\implies \\tan\\theta = \\frac{4\\sqrt{2}}{7}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that the curves $y^2 = 4x$ and $x^2 + y^2 - 6x + 1 = 0$ touch each other at the point $(1, 2)$.",
+    "numericalAnswer": "Proven: both pass through $(1, 2)$ and have slope $1$ there.",
+    "solutionSteps": [
+      "Both satisfy $(1, 2)$: $2^2 = 4(1)$ and $1 + 4 - 6 + 1 = 0$.",
+      "For $y^2 = 4x$: $2y\\frac{dy}{dx} = 4 \\implies m_1 = \\frac{2}{2} = 1$ at $(1, 2)$.",
+      "For $x^2 + y^2 - 6x + 1 = 0$: $2x + 2y\\frac{dy}{dx} - 6 = 0 \\implies m_2 = \\frac{6 - 2}{4} = 1$ at $(1, 2)$.",
+      "Since $m_1 = m_2 = 1$, they touch each other at $(1, 2)$."
+    ],
+    "hinglishMentorNote": "Common point $(1,2)$ par dono ke tangents ki slope $1$ aati hai.",
+    "shortcutTrick": "$m_1 = m_2 = 1$ at $(1, 2)$."
+  },
+  {
+    "id": "exemplar-12-math-06-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the normal lines to the curve $3x^2 - y^2 = 8$ which are parallel to the line $x + 3y = 4$.",
+    "numericalAnswer": "$x + 3y = \\pm 8$",
+    "solutionSteps": [
+      "Slope of normal $= -\\frac{1}{3}$, so slope of tangent $= 3$.",
+      "Differentiating $3x^2 - y^2 = 8$: $6x - 2y\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = \\frac{3x}{y} = 3 \\implies y = x$.",
+      "Substitute $y = x$ into $3x^2 - x^2 = 8 \\implies x^2 = 4 \\implies x = \\pm 2$, giving points $(2, 2)$ and $(-2, -2)$.",
+      "Normal lines: $y - 2 = -\\frac{1}{3}(x - 2) \\implies x + 3y = 8$, and $y + 2 = -\\frac{1}{3}(x + 2) \\implies x + 3y = -8$."
+    ],
+    "hinglishMentorNote": "Normal ki slope $-1/3$ toh tangent ki slope $3$ hogi; wahan se points $(\\pm 2, \\pm 2)$ milte hain.",
+    "shortcutTrick": "$x + 3y = c$ passing through $(\\pm 2, \\pm 2)$ gives $c = \\pm 8$."
+  },
+  {
+    "id": "exemplar-12-math-06-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "At what points on the curve $x^2 + y^2 - 2x - 4y + 1 = 0$, the tangents are parallel to the $y$-axis?",
+    "numericalAnswer": "$(3, 2)$ and $(-1, 2)$",
+    "solutionSteps": [
+      "Differentiating w.r.t. $x$: $2x + 2y\\frac{dy}{dx} - 2 - 4\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = \\frac{1 - x}{y - 2}$.",
+      "Tangent is parallel to $y$-axis when $\\frac{dx}{dy} = 0$, i.e., $y - 2 = 0 \\implies y = 2$.",
+      "Substitute $y = 2$ into the circle: $x^2 + 4 - 2x - 8 + 1 = 0 \\implies x^2 - 2x - 3 = 0 \\implies x = 3, -1$.",
+      "Hence the points are $(3, 2)$ and $(-1, 2)$."
+    ],
+    "hinglishMentorNote": "Circle $(x-1)^2 + (y-2)^2 = 4$ par vertical tangents center ke left aur right endpoints par hote hain!",
+    "shortcutTrick": "Center $(1, 2)$, radius $2 \\implies (1 \\pm 2, 2) = (3, 2), (-1, 2)$."
+  },
+  {
+    "id": "exemplar-12-math-06-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the line $\\frac{x}{a} + \\frac{y}{b} = 1$ touches the curve $y = b\\,e^{-x/a}$ at the point where the curve intersects the axis of $y$.",
+    "numericalAnswer": "Proven: touches at $(0, b)$.",
+    "solutionSteps": [
+      "The curve meets the $y$-axis ($x = 0$) at $y = b e^0 = b$, i.e., at $(0, b)$.",
+      "Slope of curve at $(0, b)$: $\\frac{dy}{dx} = -\\frac{b}{a} e^{-x/a} \\big|_{x=0} = -\\frac{b}{a}$.",
+      "Equation of tangent at $(0, b)$: $y - b = -\\frac{b}{a}(x - 0) \\implies \\frac{x}{a} + \\frac{y}{b} = 1$."
+    ],
+    "hinglishMentorNote": "$y$-axis par $x = 0$ put karke point $(0, b)$ aur slope $-b/a$ nikalo.",
+    "shortcutTrick": "Point $(0, b)$ and slope $-b/a$ directly give $\\frac{x}{a} + \\frac{y}{b} = 1$."
+  },
+  {
+    "id": "exemplar-12-math-06-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $f(x) = 2x + \\cot^{-1} x + \\log(\\sqrt{1 + x^2} - x)$ is increasing in $\\mathbb{R}$.",
+    "numericalAnswer": "Proven: $f'(x) \\ge 0$ for all $x \\in \\mathbb{R}$.",
+    "solutionSteps": [
+      "$f'(x) = 2 - \\frac{1}{1 + x^2} + \\frac{1}{\\sqrt{1+x^2} - x}\\left(\\frac{x}{\\sqrt{1+x^2}} - 1\\right) = 2 - \\frac{1}{1 + x^2} - \\frac{1}{\\sqrt{1 + x^2}}$.",
+      "Since $\\sqrt{1 + x^2} \\ge 1$, we have $\\frac{1}{1 + x^2} \\le 1$ and $\\frac{1}{\\sqrt{1 + x^2}} \\le 1$.",
+      "Thus $f'(x) \\ge 2 - 1 - 1 = 0$ for all $x \\in \\mathbb{R}$ (with equality only at $x = 0$), so $f$ is increasing on $\\mathbb{R}$."
+    ],
+    "hinglishMentorNote": "$\\log(\\sqrt{1+x^2} - x) = -\\sinh^{-1} x$ ka derivative $-\\frac{1}{\\sqrt{1+x^2}}$ hota hai.",
+    "shortcutTrick": "$f'(x) = 2 - \\frac{1}{1+x^2} - \\frac{1}{\\sqrt{1+x^2}} \\ge 0$."
+  },
+  {
+    "id": "exemplar-12-math-06-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that for $a \\ge 1$, $f(x) = \\sqrt{3}\\sin x - \\cos x - 2ax + b$ is decreasing in $\\mathbb{R}$.",
+    "numericalAnswer": "Proven: $f'(x) \\le 0$ for all $x \\in \\mathbb{R}$.",
+    "solutionSteps": [
+      "$f'(x) = \\sqrt{3}\\cos x + \\sin x - 2a = 2\\cos\\left(x - \\frac{\\pi}{6}\\right) - 2a$.",
+      "Since $\\cos\\left(x - \\frac{\\pi}{6}\\right) \\le 1 \\le a$, we have $f'(x) \\le 2(1) - 2a = 2(1 - a) \\le 0$ for all $x \\in \\mathbb{R}$.",
+      "Hence $f$ is decreasing on $\\mathbb{R}$."
+    ],
+    "hinglishMentorNote": "$\\sqrt{3}\\cos x + \\sin x$ ki maximum value $\\sqrt{3 + 1} = 2$ hoti hai.",
+    "shortcutTrick": "$\\max(\\sqrt{3}\\cos x + \\sin x) = 2 \\le 2a \\implies f'(x) \\le 0$."
+  },
+  {
+    "id": "exemplar-12-math-06-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $f(x) = \\tan^{-1}(\\sin x + \\cos x)$ is an increasing function in $\\left(0, \\frac{\\pi}{4}\\right)$.",
+    "numericalAnswer": "Proven: $f'(x) > 0$ on $(0, \\pi/4)$.",
+    "solutionSteps": [
+      "$f'(x) = \\frac{\\cos x - \\sin x}{1 + (\\sin x + \\cos x)^2}$.",
+      "On $\\left(0, \\frac{\\pi}{4}\\right)$, $\\cos x > \\sin x$, so $\\cos x - \\sin x > 0$, while the denominator is always positive.",
+      "Hence $f'(x) > 0$, so $f$ is strictly increasing on $\\left(0, \\frac{\\pi}{4}\\right)$."
+    ],
+    "hinglishMentorNote": "$(0, \\pi/4)$ mein $\\cos x > \\sin x$ hota hai, isliye numerator positive hai.",
+    "shortcutTrick": "Sign of $f'(x)$ = sign of $(\\cos x - \\sin x) > 0$ on $(0, \\pi/4)$."
+  },
+  {
+    "id": "exemplar-12-math-06-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "At what point is the slope of the curve $y = -x^3 + 3x^2 + 9x - 27$ maximum? Also find the maximum slope.",
+    "numericalAnswer": "$(1, -16)$, maximum slope $= 12$",
+    "solutionSteps": [
+      "Slope $m(x) = \\frac{dy}{dx} = -3x^2 + 6x + 9$.",
+      "$m'(x) = -6x + 6 = 0 \\implies x = 1$, and $m''(1) = -6 < 0$ (local/global maximum).",
+      "At $x = 1$: $y = -1 + 3 + 9 - 27 = -16$ and $m(1) = -3 + 6 + 9 = 12$."
+    ],
+    "hinglishMentorNote": "Slope ko maximize karne ke liye $\\frac{dy}{dx}$ ko differentiate karke zero ke equal rakho.",
+    "shortcutTrick": "Inflection point $y'' = 0 \\implies x = 1 \\implies m(1) = 12$."
+  },
+  {
+    "id": "exemplar-12-math-06-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $f(x) = \\sin x + \\sqrt{3}\\cos x$ has maximum value at $x = \\frac{\\pi}{6}$.",
+    "numericalAnswer": "Proven: $f'(\\pi/6) = 0$ and $f''(\\pi/6) = -2 < 0$.",
+    "solutionSteps": [
+      "$f'(x) = \\cos x - \\sqrt{3}\\sin x = 0 \\implies \\tan x = \\frac{1}{\\sqrt{3}} \\implies x = \\frac{\\pi}{6}$.",
+      "$f''(x) = -\\sin x - \\sqrt{3}\\cos x$; at $x = \\frac{\\pi}{6}$, $f''\\left(\\frac{\\pi}{6}\\right) = -\\frac{1}{2} - \\frac{3}{2} = -2 < 0$.",
+      "Hence $f(x)$ attains its maximum value at $x = \\frac{\\pi}{6}$."
+    ],
+    "hinglishMentorNote": "$\\sin x + \\sqrt{3}\\cos x = 2\\sin(x + \\frac{\\pi}{3})$, jo $x + \\frac{\\pi}{3} = \\frac{\\pi}{2} \\implies x = \\frac{\\pi}{6}$ par maximum hota hai.",
+    "shortcutTrick": "$f(x) = 2\\sin(x + \\pi/3) \\implies \\max$ at $x = \\pi/6$."
+  },
+  {
+    "id": "exemplar-12-math-06-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the sum of the lengths of the hypotenuse and a side of a right-angled triangle is given, show that the area of the triangle is maximum when the angle between them is $\\frac{\\pi}{3}$.",
+    "numericalAnswer": "Proven: maximum area at $\\theta = \\frac{\\pi}{3}$.",
+    "solutionSteps": [
+      "Let hypotenuse $= h$ and base $= x$ with $h + x = k$ (constant). Area $A = \\frac{1}{2} x \\sqrt{h^2 - x^2} = \\frac{1}{2} x \\sqrt{k^2 - 2kx}$.",
+      "Maximize $Z = A^2 = \\frac{1}{4}(k^2 x^2 - 2k x^3)$: $\\frac{dZ}{dx} = \\frac{1}{4}(2k^2 x - 6k x^2) = 0 \\implies x = \\frac{k}{3}$.",
+      "Then $h = k - \\frac{k}{3} = \\frac{2k}{3}$, so $\\cos\\theta = \\frac{x}{h} = \\frac{1}{2} \\implies \\theta = \\frac{\\pi}{3}$ (with $\\frac{d^2 Z}{dx^2} < 0$)."
+    ],
+    "hinglishMentorNote": "Square root hatane ke liye $A^2$ ko maximize karna sabse aasaan hota hai.",
+    "shortcutTrick": "$x = k/3, h = 2k/3 \\implies \\cos\\theta = x/h = 1/2 \\implies \\theta = \\pi/3$."
+  },
+  {
+    "id": "exemplar-12-math-06-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the points of local maxima, local minima and the points of inflection of the function $f(x) = x^5 - 5x^4 + 5x^3 - 1$. Also find the corresponding local maximum and local minimum values.",
+    "numericalAnswer": "Local max at $x = 1$ (val $0$); local min at $x = 3$ (val $-28$); point of inflection at $x = 0$",
+    "solutionSteps": [
+      "$f'(x) = 5x^4 - 20x^3 + 15x^2 = 5x^2(x - 1)(x - 3)$.",
+      "Critical points: $x = 0, 1, 3$. Sign of $f'(x)$: $(+)$ for $x < 0$, $(+)$ for $0 < x < 1$, $(-)$ for $1 < x < 3$, $(+)$ for $x > 3$.",
+      "At $x = 1$, $f'$ changes from $+$ to $-$: local maximum $= f(1) = 0$.",
+      "At $x = 3$, $f'$ changes from $-$ to $+$: local minimum $= f(3) = -28$.",
+      "At $x = 0$, $f'$ does not change sign ($+$ to $+$): $x = 0$ is a point of inflection."
+    ],
+    "hinglishMentorNote": "$x^2$ factor hone se $x = 0$ par sign change nahi hota, isliye woh point of inflection hai.",
+    "shortcutTrick": "Wavy curve of $5x^2(x-1)(x-3)$ immediately gives $+, +, -, +$."
+  },
+  {
+    "id": "exemplar-12-math-06-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A telephone company in a town has $500$ subscribers on its list and collects fixed charges of Rs $300$ per subscriber per year. The company proposes to increase the annual subscription and it is believed that for every increase of Re $1$ one subscriber will discontinue the service. Find what increase will bring maximum profit?",
+    "numericalAnswer": "Rs $100$",
+    "solutionSteps": [
+      "Let the increase be Rs $x$. Then subscribers $= 500 - x$ and charge $= 300 + x$.",
+      "Revenue $R(x) = (500 - x)(300 + x) = 150000 + 200x - x^2$.",
+      "$R'(x) = 200 - 2x = 0 \\implies x = 100$, and $R''(x) = -2 < 0$.",
+      "Thus an increase of Rs $100$ maximizes the profit/revenue."
+    ],
+    "hinglishMentorNote": "Quadratic $(500-x)(300+x)$ ke roots $500$ aur $-300$ ka midpoint $x = 100$ par max milta hai.",
+    "shortcutTrick": "Vertex at $x = \\frac{500 + (-300)}{2} = 100$."
+  },
+  {
+    "id": "exemplar-12-math-06-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the straight line $x\\cos\\alpha + y\\sin\\alpha = p$ touches the curve $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, then prove that $a^2\\cos^2\\alpha + b^2\\sin^2\\alpha = p^2$.",
+    "numericalAnswer": "Proven: $a^2\\cos^2\\alpha + b^2\\sin^2\\alpha = p^2$.",
+    "solutionSteps": [
+      "Let the point of contact be $(x_1, y_1)$. Tangent to the ellipse at $(x_1, y_1)$ is $\\frac{x x_1}{a^2} + \\frac{y y_1}{b^2} = 1$.",
+      "Comparing with $x\\cos\\alpha + y\\sin\\alpha = p$: $\\frac{x_1}{a^2\\cos\\alpha} = \\frac{y_1}{b^2\\sin\\alpha} = \\frac{1}{p}$.",
+      "Thus $x_1 = \\frac{a^2\\cos\\alpha}{p}$ and $y_1 = \\frac{b^2\\sin\\alpha}{p}$. Substituting into $\\frac{x_1^2}{a^2} + \\frac{y_1^2}{b^2} = 1$ gives $a^2\\cos^2\\alpha + b^2\\sin^2\\alpha = p^2$."
+    ],
+    "hinglishMentorNote": "Ellipse ke tangent equation $T = 0$ ko di gayi line se compare karo.",
+    "shortcutTrick": "Condition of tangency of $y = mx + c$ to ellipse: $c^2 = a^2 m^2 + b^2$."
+  },
+  {
+    "id": "exemplar-12-math-06-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "An open box with square base is to be made of a given quantity of cardboard of area $c^2$. Show that the maximum volume of the box is $\\frac{c^3}{6\\sqrt{3}}$ cubic units.",
+    "numericalAnswer": "Proven: maximum volume $= \\frac{c^3}{6\\sqrt{3}}$.",
+    "solutionSteps": [
+      "Let base side $= x$ and height $= h$. Surface area $= x^2 + 4xh = c^2 \\implies h = \\frac{c^2 - x^2}{4x}$.",
+      "Volume $V = x^2 h = \\frac{1}{4}(c^2 x - x^3)$.",
+      "$\\frac{dV}{dx} = \\frac{1}{4}(c^2 - 3x^2) = 0 \\implies x = \\frac{c}{\\sqrt{3}}$ (with $V'' < 0$).",
+      "Maximum volume $= \\frac{1}{4}\\left(c^2\\frac{c}{\\sqrt{3}} - \\frac{c^3}{3\\sqrt{3}}\\right) = \\frac{c^3}{6\\sqrt{3}}$."
+    ],
+    "hinglishMentorNote": "Open box mein 4 walls aur sirf 1 base hota hai ($x^2 + 4xh = c^2$).",
+    "shortcutTrick": "Max volume occurs at $x = c/\\sqrt{3}$, $h = x/2$."
+  },
+  {
+    "id": "exemplar-12-math-06-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the dimensions of the rectangle of perimeter $36\\text{ cm}$ which will sweep out a volume as large as possible, when revolved about one of its sides. Also find the maximum volume.",
+    "numericalAnswer": "$6\\text{ cm} \\times 12\\text{ cm}$, maximum volume $= 864\\pi\\text{ cm}^3$",
+    "solutionSteps": [
+      "Let sides be $x$ and $y$, with $2(x + y) = 36 \\implies x + y = 18 \\implies y = 18 - x$.",
+      "Revolving about the side of length $x$ creates a cylinder of radius $y$ and height $x$: $V = \\pi y^2 x = \\pi x(18 - x)^2$.",
+      "$\\frac{dV}{dx} = \\pi[(18-x)^2 - 2x(18-x)] = \\pi(18-x)(18 - 3x) = 0 \\implies x = 6\\text{ cm}$ (since $x < 18$).",
+      "Then $y = 12\\text{ cm}$, and $V_{\\max} = \\pi (12)^2 (6) = 864\\pi\\text{ cm}^3$."
+    ],
+    "hinglishMentorNote": "Jis side ke about revolve karte hain woh cylinder ki height banti hai aur doosri side radius.",
+    "shortcutTrick": "Radius $= 2 \\times$ height for max cylinder volume: $12\\text{ cm}$ and $6\\text{ cm}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the sum of the surface areas of a cube and a sphere is constant, what is the ratio of an edge of the cube to the diameter of the sphere, when the sum of their volumes is minimum?",
+    "numericalAnswer": "$1 : 1$",
+    "solutionSteps": [
+      "Let cube edge $= x$ and sphere radius $= r$. Given $6x^2 + 4\\pi r^2 = k \\implies \\frac{dr}{dx} = -\\frac{3x}{2\\pi r}$.",
+      "Total volume $V = x^3 + \\frac{4}{3}\\pi r^3$.",
+      "$\\frac{dV}{dx} = 3x^2 + 4\\pi r^2 \\frac{dr}{dx} = 3x^2 - 6xr = 0 \\implies x = 2r$.",
+      "Since diameter of sphere $d = 2r$, the ratio $x : d = 1 : 1$."
+    ],
+    "hinglishMentorNote": "Cube ka edge $x$ sphere ke diameter $2r$ ke barabar aata hai!",
+    "shortcutTrick": "$3x^2 = 6xr \\implies x = 2r \\implies x : (2r) = 1 : 1$."
+  },
+  {
+    "id": "exemplar-12-math-06-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$AB$ is a diameter of a circle and $C$ is any point on the circle. Show that the area of $\\triangle ABC$ is maximum when it is isosceles.",
+    "numericalAnswer": "Proven: maximum area when $AC = BC$ ($\\theta = \\pi/4$).",
+    "solutionSteps": [
+      "Since $AB$ is a diameter (length $2r$), $\\angle ACB = 90^\\circ$. Let $\\angle CAB = \\theta \\in (0, \\pi/2)$.",
+      "Then $AC = 2r\\cos\\theta$, $BC = 2r\\sin\\theta$, and Area $A = \\frac{1}{2}(2r\\cos\\theta)(2r\\sin\\theta) = r^2 \\sin 2\\theta$.",
+      "Area is maximum when $\\sin 2\\theta = 1 \\implies 2\\theta = \\frac{\\pi}{2} \\implies \\theta = \\frac{\\pi}{4}$, so $AC = BC$ (isosceles)."
+    ],
+    "hinglishMentorNote": "Diameter par bana triangle hamesha right-angled hota hai, jiska area $r^2\\sin 2\\theta$ hai.",
+    "shortcutTrick": "$A = r^2\\sin 2\\theta$ is maximum at $\\theta = \\pi/4 \\implies AC = BC$."
+  },
+  {
+    "id": "exemplar-12-math-06-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A metal box with a square base and vertical sides is to contain $1024\\text{ cm}^3$. The material for the top and bottom costs Rs $5/\\text{cm}^2$ and the material for the sides costs Rs $2.50/\\text{cm}^2$. Find the least cost of the box.",
+    "numericalAnswer": "Rs $1920$",
+    "solutionSteps": [
+      "Let base side $= x$ and height $= h$. Given $x^2 h = 1024 \\implies h = \\frac{1024}{x^2}$.",
+      "Cost $C = 5(2x^2) + 2.5(4xh) = 10x^2 + 10xh = 10x^2 + \\frac{10240}{x}$.",
+      "$\\frac{dC}{dx} = 20x - \\frac{10240}{x^2} = 0 \\implies x^3 = 512 \\implies x = 8\\text{ cm}$.",
+      "Minimum cost $C = 10(64) + \\frac{10240}{8} = 640 + 1280 = \\text{Rs } 1920$."
+    ],
+    "hinglishMentorNote": "Top + bottom dono ka area $2x^2$ lena hai.",
+    "shortcutTrick": "By AM-GM: $10x^2 + \\frac{5120}{x} + \\frac{5120}{x} \\ge 3(10 \\cdot 5120^2)^{1/3} = 1920$."
+  },
+  {
+    "id": "exemplar-12-math-06-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The sum of the surface areas of a rectangular parallelepiped with sides $x, 2x$ and $\\frac{x}{3}$ and a sphere is given to be constant. Prove that the sum of their volumes is minimum if $x$ is equal to three times the radius of the sphere. Also find the minimum value of the sum of their volumes.",
+    "numericalAnswer": "$\\frac{2}{3}x^3\\left(1 + \\frac{2\\pi}{27}\\right)$",
+    "solutionSteps": [
+      "Surface area $S = 2\\left(2x^2 + \\frac{2x^2}{3} + \\frac{x^2}{3}\\right) + 4\\pi r^2 = 6x^2 + 4\\pi r^2 = \\text{const} \\implies \\frac{dr}{dx} = -\\frac{3x}{2\\pi r}$.",
+      "Total volume $V = \\frac{2}{3}x^3 + \\frac{4}{3}\\pi r^3$.",
+      "$\\frac{dV}{dx} = 2x^2 + 4\\pi r^2 \\frac{dr}{dx} = 2x^2 - 6xr = 0 \\implies x = 3r$ (with $V'' > 0$).",
+      "Minimum volume $= \\frac{2}{3}x^3 + \\frac{4}{3}\\pi\\left(\\frac{x}{3}\\right)^3 = \\frac{2}{3}x^3\\left(1 + \\frac{2\\pi}{27}\\right)$."
+    ],
+    "hinglishMentorNote": "Cuboid ka surface area $6x^2$ aata hai, jisse $2x^2 - 6xr = 0 \\implies x = 3r$ milta hai.",
+    "shortcutTrick": "Substitute $r = x/3$ into $V = \\frac{2}{3}x^3 + \\frac{4}{3}\\pi r^3$."
+  },
+  {
+    "id": "exemplar-12-math-06-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sides of an equilateral triangle are increasing at the rate of $2\\text{ cm/sec}$. The rate at which the area increases, when side is $10\\text{ cm}$ is:",
+    "options": [
+      "$10\\text{ cm}^2/\\text{s}$",
+      "$\\sqrt{3}\\text{ cm}^2/\\text{s}$",
+      "$10\\sqrt{3}\\text{ cm}^2/\\text{s}$",
+      "$\\frac{10}{3}\\text{ cm}^2/\\text{s}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$A = \\frac{\\sqrt{3}}{4} a^2 \\implies \\frac{dA}{dt} = \\frac{\\sqrt{3}}{2} a \\frac{da}{dt}$.",
+      "At $a = 10, \\frac{da}{dt} = 2$: $\\frac{dA}{dt} = \\frac{\\sqrt{3}}{2}(10)(2) = 10\\sqrt{3}\\text{ cm}^2/\\text{s}$."
+    ],
+    "hinglishMentorNote": "$\\frac{\\sqrt{3}}{4} a^2$ ko differentiate karke $a=10, da/dt=2$ put karo.",
+    "shortcutTrick": "$\\frac{\\sqrt{3}}{2}(10)(2) = 10\\sqrt{3}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q36",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A ladder, $5$ metre long, standing on a horizontal floor, leans against a vertical wall. If the top of the ladder slides downwards at the rate of $10\\text{ cm/sec}$, then the rate at which the angle between the floor and the ladder is decreasing when lower end of ladder is $2$ metres from the wall is:",
+    "options": [
+      "$\\frac{1}{10}\\text{ radian/sec}$",
+      "$\\frac{1}{20}\\text{ radian/sec}$",
+      "$20\\text{ radian/sec}$",
+      "$10\\text{ radian/sec}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let $y$ be height on wall and $\\theta$ be angle with floor: $y = 5\\sin\\theta \\implies \\frac{dy}{dt} = 5\\cos\\theta \\frac{d\\theta}{dt}$.",
+      "Here $\\cos\\theta = \\frac{2}{5}$ and $\\frac{dy}{dt} = -10\\text{ cm/s} = -0.1\\text{ m/s}$.",
+      "Thus $-0.1 = 5\\left(\\frac{2}{5}\\right)\\frac{d\\theta}{dt} \\implies \\frac{d\\theta}{dt} = -\\frac{1}{20}\\text{ rad/s}$."
+    ],
+    "hinglishMentorNote": "Units match karna mat bhoolna: $10\\text{ cm/s} = 0.1\\text{ m/s}$!",
+    "shortcutTrick": "$-0.1 = 2\\frac{d\\theta}{dt} \\implies |\\frac{d\\theta}{dt}| = \\frac{1}{20}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q37",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The curve $y = x^{1/5}$ has at $(0, 0)$",
+    "options": [
+      "a vertical tangent (parallel to $y$-axis)",
+      "a horizontal tangent (parallel to $x$-axis)",
+      "an oblique tangent",
+      "no tangent"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\frac{dy}{dx} = \\frac{1}{5} x^{-4/5} \\to +\\infty$ as $x \\to 0$ (and $\\frac{dx}{dy} = 5y^4 = 0$ at $y = 0$).",
+      "Hence the curve has a vertical tangent (parallel to the $y$-axis) at $(0, 0)$."
+    ],
+    "hinglishMentorNote": "$\\frac{dx}{dy} = 0$ matlab tangent $y$-axis ke parallel (vertical) hai.",
+    "shortcutTrick": "$x = y^5 \\implies \\frac{dx}{dy} = 5y^4 = 0$ at $(0,0) \\implies$ vertical tangent."
+  },
+  {
+    "id": "exemplar-12-math-06-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q38",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The equation of normal to the curve $3x^2 - y^2 = 8$ which is parallel to the line $x + 3y = 8$ is",
+    "options": [
+      "$3x - y = 8$",
+      "$3x + y + 8 = 0$",
+      "$x + 3y \\pm 8 = 0$",
+      "$x + 3y = 0$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "As in Q17, tangent slope $= 3 = \\frac{3x}{y} \\implies y = x$, giving points $(2, 2)$ and $(-2, -2)$.",
+      "Normals through $(\\pm 2, \\pm 2)$ parallel to $x + 3y = 8$ are $x + 3y = \\pm 8$, i.e., $x + 3y \\pm 8 = 0$."
+    ],
+    "hinglishMentorNote": "Hyperbola par symmetric points $(\\pm 2, \\pm 2)$ se do parallel normals milte hain.",
+    "shortcutTrick": "Plug $(\\pm 2, \\pm 2)$ into $x + 3y = c \\implies c = \\pm 8$."
+  },
+  {
+    "id": "exemplar-12-math-06-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q39",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the curves $ay + x^2 = 7$ and $x^3 = y$ cut orthogonally at $(1, 1)$, then the value of $a$ is:",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-6$",
+      "$6$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "At $(1, 1)$: for $x^3 = y$, $m_1 = 3x^2 = 3$.",
+      "For $ay + x^2 = 7$: $a\\frac{dy}{dx} + 2x = 0 \\implies m_2 = -\\frac{2}{a}$.",
+      "Orthogonality $m_1 m_2 = -1 \\implies 3\\left(-\\frac{2}{a}\\right) = -1 \\implies a = 6$."
+    ],
+    "hinglishMentorNote": "$m_1 = 3$ aur $m_2 = -2/a$, toh $m_1 m_2 = -1$ se $a = 6$ aata hai.",
+    "shortcutTrick": "$3(-2/a) = -1 \\implies a = 6$."
+  },
+  {
+    "id": "exemplar-12-math-06-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q40",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $y = x^4 - 10$ and if $x$ changes from $2$ to $1.99$, what is the change in $y$?",
+    "options": [
+      "$0.32$",
+      "$0.032$",
+      "$5.68$",
+      "$5.968$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Here $x = 2$, $\\Delta x = -0.01$, and $\\frac{dy}{dx} = 4x^3 = 32$ at $x = 2$.",
+      "Approximate magnitude of change $|\\Delta y| \\approx |\\frac{dy}{dx} \\Delta x| = |32(-0.01)| = 0.32$."
+    ],
+    "hinglishMentorNote": "$4x^3|_{x=2} = 32$, aur $32 \\times 0.01 = 0.32$.",
+    "shortcutTrick": "$|\\Delta y| \\approx 4(2)^3 (0.01) = 0.32$."
+  },
+  {
+    "id": "exemplar-12-math-06-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q41",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The equation of tangent to the curve $y(1 + x^2) = 2 - x$, where it crosses $x$-axis is:",
+    "options": [
+      "$x + 5y = 2$",
+      "$x - 5y = 2$",
+      "$5x - y = 2$",
+      "$5x + y = 2$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Where it crosses $x$-axis, $y = 0 \\implies 0 = 2 - x \\implies x = 2$, so point is $(2, 0)$.",
+      "Differentiating: $y'(1 + x^2) + 2xy = -1$. At $(2, 0)$: $y'(5) + 0 = -1 \\implies y' = -\\frac{1}{5}$.",
+      "Tangent: $y - 0 = -\\frac{1}{5}(x - 2) \\implies x + 5y = 2$."
+    ],
+    "hinglishMentorNote": "$x$-axis par $y = 0$ put karke point $(2, 0)$ nikalo.",
+    "shortcutTrick": "Point $(2, 0)$ and slope $-1/5 \\implies x + 5y = 2$."
+  },
+  {
+    "id": "exemplar-12-math-06-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q42",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The points at which the tangents to the curve $y = x^3 - 12x + 18$ are parallel to $x$-axis are:",
+    "options": [
+      "$(2, -2), (-2, -34)$",
+      "$(2, 34), (-2, 0)$",
+      "$(0, 34), (-2, 0)$",
+      "$(2, 2), (-2, 34)$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\frac{dy}{dx} = 3x^2 - 12 = 0 \\implies x = \\pm 2$.",
+      "At $x = 2$: $y = 8 - 24 + 18 = 2 \\to (2, 2)$. At $x = -2$: $y = -8 + 24 + 18 = 34 \\to (-2, 34)$."
+    ],
+    "hinglishMentorNote": "Tangent parallel to $x$-axis matlab $\\frac{dy}{dx} = 0$.",
+    "shortcutTrick": "$3x^2 - 12 = 0 \\implies x = \\pm 2 \\implies (2, 2), (-2, 34)$."
+  },
+  {
+    "id": "exemplar-12-math-06-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q43",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The tangent to the curve $y = e^{2x}$ at the point $(0, 1)$ meets $x$-axis at:",
+    "options": [
+      "$(0, 1)$",
+      "$\\left(-\\frac{1}{2}, 0\\right)$",
+      "$(2, 0)$",
+      "$(0, 2)$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Slope at $(0, 1)$: $\\frac{dy}{dx} = 2e^{2x}|_{x=0} = 2$.",
+      "Tangent: $y - 1 = 2(x - 0) \\implies y = 2x + 1$.",
+      "Meets $x$-axis ($y = 0$) at $x = -\\frac{1}{2}$, i.e., $\\left(-\\frac{1}{2}, 0\\right)$."
+    ],
+    "hinglishMentorNote": "Tangent $y = 2x + 1$ mein $y = 0$ rakho.",
+    "shortcutTrick": "$0 - 1 = 2(x - 0) \\implies x = -1/2$."
+  },
+  {
+    "id": "exemplar-12-math-06-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q44",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The slope of tangent to the curve $x = t^2 + 3t - 8$, $y = 2t^2 - 2t - 5$ at the point $(2, -1)$ is:",
+    "options": [
+      "$\\frac{22}{7}$",
+      "$\\frac{6}{7}$",
+      "$-\\frac{6}{7}$",
+      "$-6$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$t^2 + 3t - 8 = 2 \\implies t^2 + 3t - 10 = 0 \\implies t = 2, -5$; $2t^2 - 2t - 5 = -1 \\implies t^2 - t - 2 = 0 \\implies t = 2, -1$. Common value is $t = 2$.",
+      "$\\frac{dy}{dx} = \\frac{4t - 2}{2t + 3} \\big|_{t=2} = \\frac{6}{7}$."
+    ],
+    "hinglishMentorNote": "Dono equations se common $t = 2$ nikalna zaroori hai.",
+    "shortcutTrick": "$t = 2 \\implies \\frac{4(2)-2}{2(2)+3} = \\frac{6}{7}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q45",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The two curves $x^3 - 3xy^2 + 2 = 0$ and $3x^2 y - y^3 - 2 = 0$ intersect at an angle of",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{6}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Differentiate first curve: $3(x^2 - y^2) - 6xy\\frac{dy}{dx} = 0 \\implies m_1 = \\frac{x^2 - y^2}{2xy}$.",
+      "Differentiate second curve: $6xy + 3(x^2 - y^2)\\frac{dy}{dx} = 0 \\implies m_2 = -\\frac{2xy}{x^2 - y^2}$.",
+      "Clearly $m_1 m_2 = -1$, so they intersect orthogonally at $\\frac{\\pi}{2}$."
+    ],
+    "hinglishMentorNote": "Yeh $(x + iy)^3$ ke real aur imaginary parts hain, jo har intersection par orthogonal hote hain!",
+    "shortcutTrick": "$m_1 m_2 = -1 \\implies \\theta = \\pi/2$."
+  },
+  {
+    "id": "exemplar-12-math-06-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q46",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The interval on which the function $f(x) = 2x^3 + 9x^2 + 12x - 1$ is decreasing is:",
+    "options": [
+      "$[-1, \\infty)$",
+      "$[-2, -1]$",
+      "$(-\\infty, -2]$",
+      "$[-1, 1]$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$f'(x) = 6x^2 + 18x + 12 = 6(x + 1)(x + 2)$.",
+      "$f'(x) \\le 0$ for $x \\in [-2, -1]$."
+    ],
+    "hinglishMentorNote": "Positive leading coefficient wali quadratic roots ke beech negative hoti hai.",
+    "shortcutTrick": "$6(x+1)(x+2) \\le 0 \\implies x \\in [-2, -1]$."
+  },
+  {
+    "id": "exemplar-12-math-06-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q47",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = 2x + \\cos x$, then $f$:",
+    "options": [
+      "has a minimum at $x = \\pi$",
+      "has a maximum at $x = 0$",
+      "is a decreasing function",
+      "is an increasing function"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$f'(x) = 2 - \\sin x \\ge 2 - 1 = 1 > 0$ for all $x \\in \\mathbb{R}$.",
+      "Hence $f$ is strictly increasing on $\\mathbb{R}$."
+    ],
+    "hinglishMentorNote": "$\\sin x \\le 1 \\implies 2 - \\sin x \\ge 1 > 0$ hamesha.",
+    "shortcutTrick": "$f'(x) = 2 - \\sin x > 0 \\implies$ increasing."
+  },
+  {
+    "id": "exemplar-12-math-06-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q48",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$y = x(x - 3)^2$ decreases for the values of $x$ given by:",
+    "options": [
+      "$1 < x < 3$",
+      "$x < 0$",
+      "$x > 0$",
+      "$0 < x < \\frac{3}{2}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\frac{dy}{dx} = (x - 3)^2 + 2x(x - 3) = (x - 3)(3x - 3) = 3(x - 1)(x - 3)$.",
+      "$\\frac{dy}{dx} < 0$ for $1 < x < 3$."
+    ],
+    "hinglishMentorNote": "Critical points $1$ aur $3$ ke beech derivative negative hai.",
+    "shortcutTrick": "$3(x-1)(x-3) < 0 \\implies 1 < x < 3$."
+  },
+  {
+    "id": "exemplar-12-math-06-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q49",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The function $f(x) = 4\\sin^3 x - 6\\sin^2 x + 12\\sin x + 100$ is strictly",
+    "options": [
+      "increasing in $\\left(\\pi, \\frac{3\\pi}{2}\\right)$",
+      "decreasing in $\\left(\\frac{\\pi}{2}, \\pi\\right)$",
+      "decreasing in $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
+      "decreasing in $\\left[0, \\frac{\\pi}{2}\\right]$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$f'(x) = 12\\cos x (\\sin^2 x - \\sin x + 1)$.",
+      "Since $\\sin^2 x - \\sin x + 1 = \\left(\\sin x - \\frac{1}{2}\\right)^2 + \\frac{3}{4} > 0$ always, the sign of $f'(x)$ equals the sign of $\\cos x$.",
+      "On $\\left(\\frac{\\pi}{2}, \\pi\\right)$, $\\cos x < 0$, so $f$ is strictly decreasing there."
+    ],
+    "hinglishMentorNote": "$\\sin^2 x - \\sin x + 1$ hamesha positive hota hai ($D < 0$), toh sirf $\\cos x$ ka sign check karna hai.",
+    "shortcutTrick": "$\\text{sgn}(f'(x)) = \\text{sgn}(\\cos x) < 0$ on $(\\pi/2, \\pi)$."
+  },
+  {
+    "id": "exemplar-12-math-06-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q50",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following functions is decreasing on $\\left(0, \\frac{\\pi}{2}\\right)$?",
+    "options": [
+      "$\\sin 2x$",
+      "$\\tan x$",
+      "$\\cos x$",
+      "$\\cos 3x$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "For $f(x) = \\cos x$, $f'(x) = -\\sin x < 0$ on $\\left(0, \\frac{\\pi}{2}\\right)$, so $\\cos x$ is strictly decreasing on the entire interval $\\left(0, \\frac{\\pi}{2}\\right)$."
+    ],
+    "hinglishMentorNote": "First quadrant $(0, \\pi/2)$ mein $\\cos x$ lagataar decrease karta hai ($1$ se $0$ tak).",
+    "shortcutTrick": "$(\\cos x)' = -\\sin x < 0$ on $(0, \\pi/2)$."
+  },
+  {
+    "id": "exemplar-12-math-06-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q51",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The function $f(x) = \\tan x - x$",
+    "options": [
+      "always increases",
+      "always decreases",
+      "never increases",
+      "sometimes increases and sometimes decreases"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$f'(x) = \\sec^2 x - 1 = \\tan^2 x \\ge 0$ for all $x$ in its domain.",
+      "Hence $f(x)$ always increases (on every interval of its domain)."
+    ],
+    "hinglishMentorNote": "$\\tan^2 x \\ge 0$ hamesha non-negative hota hai.",
+    "shortcutTrick": "$f'(x) = \\tan^2 x \\ge 0$."
+  },
+  {
+    "id": "exemplar-12-math-06-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q52",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $x$ is real, the minimum value of $x^2 - 8x + 17$ is",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$x^2 - 8x + 17 = (x - 4)^2 + 1 \\ge 1$, with minimum value $1$ at $x = 4$."
+    ],
+    "hinglishMentorNote": "Completing the square se $(x-4)^2 + 1$ banta hai.",
+    "shortcutTrick": "Min at $x = 4$: $16 - 32 + 17 = 1$."
+  },
+  {
+    "id": "exemplar-12-math-06-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q53",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The smallest value of the polynomial $x^3 - 18x^2 + 96x$ in $[0, 9]$ is",
+    "options": [
+      "$126$",
+      "$0$",
+      "$135$",
+      "$160$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$f'(x) = 3x^2 - 36x + 96 = 3(x - 4)(x - 8) = 0 \\implies x = 4, 8 \\in [0, 9]$.",
+      "Evaluate at endpoints and critical points: $f(0) = 0$, $f(4) = 160$, $f(8) = 128$, $f(9) = 135$.",
+      "The smallest value is $0$."
+    ],
+    "hinglishMentorNote": "Closed interval $[0, 9]$ mein endpoints bhi check karna zaroori hai!",
+    "shortcutTrick": "$f(0) = 0$ and $f(x) > 0$ for $x \\in (0, 9]$."
+  },
+  {
+    "id": "exemplar-12-math-06-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q54",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The function $f(x) = 2x^3 - 3x^2 - 12x + 4$ has",
+    "options": [
+      "two points of local maximum",
+      "two points of local minimum",
+      "one maxima and one minima",
+      "no maxima or minima"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$f'(x) = 6x^2 - 6x - 12 = 6(x - 2)(x + 1) = 0 \\implies x = -1, 2$.",
+      "$f''(x) = 12x - 6$: $f''(-1) = -18 < 0$ (local maxima) and $f''(2) = 18 > 0$ (local minima)."
+    ],
+    "hinglishMentorNote": "Cubic polynomial jiske derivative ke 2 distinct real roots hon, uska 1 local max aur 1 local min hota hai.",
+    "shortcutTrick": "Two distinct roots of $f'(x)=0 \\implies$ one max, one min."
+  },
+  {
+    "id": "exemplar-12-math-06-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q55",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The maximum value of $\\sin x \\cdot \\cos x$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\sqrt{2}$",
+      "$2\\sqrt{2}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\sin x \\cos x = \\frac{1}{2}\\sin 2x \\le \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "$\\sin 2x$ ki max value $1$ hoti hai.",
+    "shortcutTrick": "$\\frac{1}{2}\\sin 2x \\le \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q56",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "At $x = \\frac{5\\pi}{6}$, $f(x) = 2\\sin 3x + 3\\cos 3x$ is:",
+    "options": [
+      "maximum",
+      "minimum",
+      "zero",
+      "neither maximum nor minimum"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$f'(x) = 6\\cos 3x - 9\\sin 3x$.",
+      "At $x = \\frac{5\\pi}{6}$, $3x = \\frac{5\\pi}{2}$, so $\\cos\\frac{5\\pi}{2} = 0$ and $\\sin\\frac{5\\pi}{2} = 1$.",
+      "Thus $f'\\left(\\frac{5\\pi}{6}\\right) = -9 \\neq 0$, so it is neither maximum nor minimum."
+    ],
+    "hinglishMentorNote": "$f'(x) \\neq 0$ hone par stationary point hi nahi hai, isliye neither max nor min.",
+    "shortcutTrick": "$f'(5\\pi/6) = -9 \\neq 0$."
+  },
+  {
+    "id": "exemplar-12-math-06-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q57",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Maximum slope of the curve $y = -x^3 + 3x^2 + 9x - 27$ is:",
+    "options": [
+      "$0$",
+      "$12$",
+      "$16$",
+      "$32$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Slope $m(x) = -3x^2 + 6x + 9 = -3(x - 1)^2 + 12 \\le 12$.",
+      "Maximum slope is $12$ (at $x = 1$)."
+    ],
+    "hinglishMentorNote": "Completing the square se $-3(x-1)^2 + 12$ milta hai.",
+    "shortcutTrick": "$m(1) = -3 + 6 + 9 = 12$."
+  },
+  {
+    "id": "exemplar-12-math-06-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q58",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$f(x) = x^x$ has a stationary point at",
+    "options": [
+      "$x = e$",
+      "$x = \\frac{1}{e}$",
+      "$x = 1$",
+      "$x = \\sqrt{e}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$f'(x) = x^x(1 + \\log x) = 0 \\implies \\log x = -1 \\implies x = \\frac{1}{e}$."
+    ],
+    "hinglishMentorNote": "$1 + \\log x = 0 \\implies x = e^{-1} = 1/e$.",
+    "shortcutTrick": "$(x^x)' = x^x(1 + \\ln x) = 0 \\implies x = 1/e$."
+  },
+  {
+    "id": "exemplar-12-math-06-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q59",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The maximum value of $\\left(\\frac{1}{x}\\right)^x$ is:",
+    "options": [
+      "$e$",
+      "$e^e$",
+      "$e^{1/e}$",
+      "$\\left(\\frac{1}{e}\\right)^{1/e}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Let $y = x^{-x}$. Then $\\log y = -x\\log x \\implies \\frac{y'}{y} = -(1 + \\log x) = 0 \\implies x = \\frac{1}{e}$.",
+      "Maximum value at $x = \\frac{1}{e}$ is $\\left(\\frac{1}{1/e}\\right)^{1/e} = e^{1/e}$."
+    ],
+    "hinglishMentorNote": "$x = 1/e$ par $(1/x)^x = e^{1/e}$ maximum hota hai.",
+    "shortcutTrick": "Put $x = 1/e$: $(e)^{1/e} = e^{1/e}$."
+  },
+  {
+    "id": "exemplar-12-math-06-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q60",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The curves $y = 4x^2 + 2x - 8$ and $y = x^3 - x + 10$ touch each other at the point $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$(3, 34)$",
+    "solutionSteps": [
+      "For two curves to touch each other, their slopes must be equal at the point of contact: $\\frac{dy}{dx} = 8x + 2 = 3x^2 - 1$.",
+      "Solving $3x^2 - 8x - 3 = 0$ gives $(3x + 1)(x - 3) = 0$, so $x = 3$ or $x = -\\frac{1}{3}$.",
+      "At $x = 3$, both curves have the same $y$-coordinate: $y = 4(3)^2 + 2(3) - 8 = 34$ and $y = 3^3 - 3 + 10 = 34$ (whereas at $x = -\\frac{1}{3}$, the $y$-values differ).",
+      "Therefore, the curves touch each other at the point $(3, 34)$."
+    ],
+    "hinglishMentorNote": "Dono slopes equate karne par $x = 3$ common point milta hai.",
+    "shortcutTrick": "$8x + 2 = 3x^2 - 1 \\implies x = 3 \\implies (3, 34)$."
+  },
+  {
+    "id": "exemplar-12-math-06-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q61",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The equation of normal to the curve $y = \\tan x$ at $(0, 0)$ is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$x + y = 0$",
+    "solutionSteps": [
+      "$\\frac{dy}{dx} = \\sec^2 x \\big|_{x=0} = 1$, so slope of normal $= -1$.",
+      "Equation of normal at $(0, 0)$: $y - 0 = -1(x - 0) \\implies x + y = 0$."
+    ],
+    "hinglishMentorNote": "Tangent $y = x$ hai toh normal $y = -x$ yaani $x + y = 0$ hoga.",
+    "shortcutTrick": "$m_T = 1 \\implies m_N = -1 \\implies x + y = 0$."
+  },
+  {
+    "id": "exemplar-12-math-06-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q62",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The values of $a$ for which the function $f(x) = \\sin x - ax + b$ increases on $\\mathbb{R}$ are $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$(-\\infty, -1]$",
+    "solutionSteps": [
+      "$f'(x) = \\cos x - a \\ge 0$ for all $x \\in \\mathbb{R} \\iff a \\le \\min(\\cos x) = -1$.",
+      "Thus $a \\in (-\\infty, -1]$ (NCERT Exemplar prints $(-\\infty, -1)$ for strictly increasing)."
+    ],
+    "hinglishMentorNote": "$\\cos x \\ge -1$ hota hai, isliye $\\cos x - a \\ge 0$ ke liye $a \\le -1$ chahiye.",
+    "shortcutTrick": "$a \\le \\min(\\cos x) = -1$."
+  },
+  {
+    "id": "exemplar-12-math-06-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q63",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The function $f(x) = \\frac{2x^2 - 1}{x^4}$, $x > 0$, decreases in the interval $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$(1, \\infty)$",
+    "solutionSteps": [
+      "Rewrite the function as $f(x) = 2x^{-2} - x^{-4}$ for $x > 0$.",
+      "Differentiating with respect to $x$, we get $f'(x) = -4x^{-3} + 4x^{-5} = \\frac{4(1 - x^2)}{x^5}$.",
+      "For $f(x)$ to be decreasing, $f'(x) < 0$. Since $x > 0$, $x^5 > 0$, so $1 - x^2 < 0 \\implies x^2 > 1 \\implies x > 1$.",
+      "Hence, the function $f(x)$ decreases in the interval $(1, \\infty)$."
+    ],
+    "hinglishMentorNote": "$f'(x) = \\frac{4(1-x^2)}{x^5}$ mein $x > 1$ ke liye numerator negative hota hai.",
+    "shortcutTrick": "$1 - x^2 < 0$ for $x > 0 \\implies (1, \\infty)$."
+  },
+  {
+    "id": "exemplar-12-math-06-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-06",
+    "chapterName": "Application of Derivatives",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 6 · Q64",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The least value of the function $f(x) = ax + \\frac{b}{x}$ ($a > 0, b > 0, x > 0$) is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$2\\sqrt{ab}$",
+    "solutionSteps": [
+      "$f'(x) = a - \\frac{b}{x^2} = 0 \\implies x = \\sqrt{\\frac{b}{a}}$ (with $f''(x) = \\frac{2b}{x^3} > 0$).",
+      "Minimum value $= a\\sqrt{\\frac{b}{a}} + b\\sqrt{\\frac{a}{b}} = 2\\sqrt{ab}$."
+    ],
+    "hinglishMentorNote": "AM $\\ge$ GM se bhi seedha $ax + \\frac{b}{x} \\ge 2\\sqrt{ab}$ aata hai!",
+    "shortcutTrick": "By AM-GM: $ax + \\frac{b}{x} \\ge 2\\sqrt{ax \\cdot \\frac{b}{x}} = 2\\sqrt{ab}$."
+  }
+]

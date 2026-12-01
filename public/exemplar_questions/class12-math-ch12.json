@@ -1,0 +1,945 @@
+[
+  {
+    "id": "exemplar-12-math-12-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine the maximum value of $Z = 11x + 7y$ subject to the constraints: $2x + y \\le 6$, $x \\le 2$, $x \\ge 0, y \\ge 0$.",
+    "numericalAnswer": "Maximum $Z = 42$ at $(0, 6)$",
+    "solutionSteps": [
+      "Corner points of the feasible region are $(0, 0)$, $(2, 0)$, $(2, 2)$, and $(0, 6)$.",
+      "Evaluate $Z = 11x + 7y$: $Z(0,0) = 0$, $Z(2,0) = 22$, $Z(2,2) = 36$, $Z(0,6) = 42$.",
+      "Hence the maximum value of $Z$ is $42$ at $(0, 6)$."
+    ],
+    "hinglishMentorNote": "Sabhi corner points par $Z$ ki value nikal kar compare karo.",
+    "shortcutTrick": "$Z(0, 6) = 42$ is the largest among $(0,0), (2,0), (2,2), (0,6)$."
+  },
+  {
+    "id": "exemplar-12-math-12-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Maximise $Z = 3x + 4y$, subject to the constraints: $x + y \\le 1$, $x \\ge 0, y \\ge 0$.",
+    "numericalAnswer": "Maximum $Z = 4$ at $(0, 1)$",
+    "solutionSteps": [
+      "Corner points of the feasible triangle are $(0, 0)$, $(1, 0)$, and $(0, 1)$.",
+      "$Z(0,0) = 0$, $Z(1,0) = 3$, $Z(0,1) = 4$. Maximum $Z = 4$ at $(0, 1)$."
+    ],
+    "hinglishMentorNote": "Coefficient of $y$ ($4$) zyada hai, isliye $(0, 1)$ par max milega.",
+    "shortcutTrick": "$\\max(0, 3, 4) = 4$."
+  },
+  {
+    "id": "exemplar-12-math-12-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Maximise the function $Z = 11x + 7y$, subject to the constraints: $x \\le 3$, $y \\le 2$, $x \\ge 0, y \\ge 0$.",
+    "numericalAnswer": "Maximum $Z = 47$ at $(3, 2)$",
+    "solutionSteps": [
+      "Feasible region is the rectangle $[0, 3] \\times [0, 2]$ with corner points $(0,0), (3,0), (3,2), (0,2)$.",
+      "Since coefficients of $x$ and $y$ are positive, maximum occurs at $(3, 2)$: $Z = 11(3) + 7(2) = 47$."
+    ],
+    "hinglishMentorNote": "Rectangle constraints mein positive coefficients ke liye upper-right corner $(3, 2)$ par max hota hai.",
+    "shortcutTrick": "$11(3) + 7(2) = 47$."
+  },
+  {
+    "id": "exemplar-12-math-12-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Minimise $Z = 13x - 15y$ subject to the constraints: $x + y \\le 7$, $2x - 3y + 6 \\ge 0$, $x \\ge 0, y \\ge 0$.",
+    "numericalAnswer": "Minimum $Z = -30$ at $(0, 2)$",
+    "solutionSteps": [
+      "Corner points: $(0, 0)$, $(7, 0)$, $(3, 4)$ (intersection of $x+y=7$ and $2x-3y+6=0$), and $(0, 2)$.",
+      "$Z(0,0) = 0$, $Z(7,0) = 91$, $Z(3,4) = 39 - 60 = -21$, $Z(0,2) = -30$.",
+      "Minimum $Z = -30$ at $(0, 2)$."
+    ],
+    "hinglishMentorNote": "$-15y$ negative hai, isliye $x$ chhota aur $y$ bada hone par $Z$ minimum hoga.",
+    "shortcutTrick": "At $(0, 2)$, $Z = 0 - 30 = -30$."
+  },
+  {
+    "id": "exemplar-12-math-12-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine the maximum value of $Z = 3x + 4y$ if the feasible region (shaded) for a LPP has corner points $(0, 0), (4, 0), (4, 2), (2, 4), (0, 4)$ (standard Fig. 12.7).",
+    "numericalAnswer": "Maximum $Z = 22$ at $(2, 4)$",
+    "solutionSteps": [
+      "Evaluate $Z = 3x + 4y$ at the corner points of the bounded feasible region:",
+      "$Z(0,0) = 0$, $Z(4,0) = 12$, $Z(4,2) = 20$, $Z(2,4) = 22$, $Z(0,4) = 16$.",
+      "Maximum value is $22$ at $(2, 4)$."
+    ],
+    "hinglishMentorNote": "Bounded feasible region mein corner points par $Z$ evaluate karke max nikalo.",
+    "shortcutTrick": "$3(2) + 4(4) = 22$.",
+    "promptImage": "/exemplar_imgs/class12-math-ch12/fig_repair_q5.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-12-math-12-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Feasible region (shaded) for a LPP in Fig. 12.8 has corner points $(0, 0), (7, 0), (3, 4), (0, 2)$ (or $(5, 3), (4, 4)$). Maximise $Z = 5x + 7y$.",
+    "numericalAnswer": "$43$ (at $(3, 4)$)",
+    "solutionSteps": [
+      "Evaluate $Z = 5x + 7y$ at the corner points: $Z(0,0) = 0$, $Z(7,0) = 35$, $Z(3,4) = 15 + 28 = 43$, $Z(0,2) = 14$.",
+      "Maximum value of $Z$ is $43$ at $(3, 4)$."
+    ],
+    "hinglishMentorNote": "Corner point $(3, 4)$ par $5(3) + 7(4) = 43$ maximum milta hai.",
+    "shortcutTrick": "$5(3) + 7(4) = 43$.",
+    "promptImage": "/exemplar_imgs/class12-math-ch12/fig_repair_q6.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-12-math-12-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The feasible region for a LPP (Fig. 12.9) is bounded by corner points $(0, 3), (1, 2), (3, 0), (3, 2)$ (or $(0, 3), (1, 2), (3, 0)$). Find the minimum value of $Z = 11x + 7y$.",
+    "numericalAnswer": "$21$ (at $(0, 3)$)",
+    "solutionSteps": [
+      "At $(0, 3)$: $Z = 0 + 21 = 21$; at $(1, 2)$: $Z = 11 + 14 = 25$; at $(3, 0)$: $Z = 33$.",
+      "Minimum value of $Z$ is $21$ at $(0, 3)$."
+    ],
+    "hinglishMentorNote": "Corner points par $Z$ check karne par $(0, 3)$ par minimum $21$ milta hai.",
+    "shortcutTrick": "$Z(0, 3) = 21$.",
+    "promptImage": "/exemplar_imgs/class12-math-ch12/fig_repair_q7.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-12-math-12-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 7 above ($Z = 11x + 7y$ on the bounded feasible region with upper corner $(3, 2)$). Find the maximum value of $Z$.",
+    "numericalAnswer": "$47$ (at $(3, 2)$)",
+    "solutionSteps": [
+      "At $(3, 2)$: $Z = 11(3) + 7(2) = 33 + 14 = 47$, which is the maximum value."
+    ],
+    "hinglishMentorNote": "Upper corner $(3, 2)$ par $Z = 47$ maximum hai.",
+    "shortcutTrick": "$11(3) + 7(2) = 47$."
+  },
+  {
+    "id": "exemplar-12-math-12-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The feasible region for an unbounded LPP (Fig. 12.10) has corner points $(0, 3)$, $(1, 1)$, and $(3, 0)$. Find the minimum value of $Z = 4x + y$, if it exists.",
+    "numericalAnswer": "Minimum value $= 3$ (at $(0, 3)$)",
+    "solutionSteps": [
+      "Evaluate the objective function $Z = 4x + y$ at the corner points: $Z(0, 3) = 3$, $Z(1, 1) = 5$, and $Z(3, 0) = 12$.",
+      "Since the feasible region is unbounded, check the open half-plane $4x + y < 3$, which has no point in common with the feasible region.",
+      "Hence, the minimum value of $Z$ exists and is $3$ at $(0, 3)$."
+    ],
+    "hinglishMentorNote": "Unbounded region mein minimum check karne ke liye $4x + y < 3$ ka feasible region ke saath intersection check karna zaroori hai.",
+    "shortcutTrick": "No feasible point has $4x + y < 3$, so $\\min Z = 3$.",
+    "promptImage": "/exemplar_imgs/class12-math-ch12/fig_repair_q9.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-12-math-12-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In Fig. 12.11, the feasible region (shaded) for an LPP has corner points $(1, 1)$, $(3, 3)$, $(3, 0)$, and $(1, 2)$. Determine the maximum and minimum values of $Z = x + 2y$.",
+    "numericalAnswer": "Maximum $= 9$, Minimum $= 3$",
+    "solutionSteps": [
+      "Evaluate $Z = x + 2y$ at each corner point of the bounded feasible region: $Z(1, 1) = 3$, $Z(3, 3) = 9$, $Z(3, 0) = 3$, and $Z(1, 2) = 5$.",
+      "Hence, the maximum value of $Z$ is $9$ at $(3, 3)$, and the minimum value of $Z$ is $3$ at $(1, 1)$ and $(3, 0)$."
+    ],
+    "hinglishMentorNote": "Bounded region mein corner points par directly max aur min mil jaate hain.",
+    "shortcutTrick": "Max $= 9$, Min $= 3$.",
+    "promptImage": "/exemplar_imgs/class12-math-ch12/fig_repair_q10.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-12-math-12-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A manufacturer of electronic circuits has a stock of $200$ resistors, $120$ transistors and $150$ capacitors and is required to produce two types of circuits $A$ and $B$. Type $A$ requires $20$ resistors, $10$ transistors and $10$ capacitors. Type $B$ requires $10$ resistors, $20$ transistors and $30$ capacitors. If the profit on type $A$ circuit is Rs $50$ and that on type $B$ circuit is Rs $60$, formulate this problem as an LPP so that the manufacturer can maximise his profit.",
+    "numericalAnswer": "Maximise $Z = 50x + 60y$ subject to $2x + y \\le 20$, $x + 2y \\le 12$, $x + 3y \\le 15$, $x \\ge 0, y \\ge 0$",
+    "solutionSteps": [
+      "Let $x$ and $y$ be the number of Type $A$ and Type $B$ circuits produced.",
+      "Objective: Maximise profit $Z = 50x + 60y$.",
+      "Resistors: $20x + 10y \\le 200 \\implies 2x + y \\le 20$.",
+      "Transistors: $10x + 20y \\le 120 \\implies x + 2y \\le 12$.",
+      "Capacitors: $10x + 30y \\le 150 \\implies x + 3y \\le 15$, with $x \\ge 0, y \\ge 0$."
+    ],
+    "hinglishMentorNote": "Har component (resistor, transistor, capacitor) ke liye ek inequality banakar $10$ se simplify karo.",
+    "shortcutTrick": "Divide all three resource constraints by $10$."
+  },
+  {
+    "id": "exemplar-12-math-12-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A firm has to transport $1200$ packages using large vans which can carry $200$ packages each and small vans which can take $80$ packages each. The cost for engaging each large van is Rs $400$ and each small van is Rs $200$. Not more than Rs $3000$ is to be spent on the job and the number of large vans cannot exceed the number of small vans. Formulate this problem as an LPP given that the objective is to minimise cost.",
+    "numericalAnswer": "Minimise $Z = 400x + 200y$ subject to $5x + 2y \\ge 30$, $2x + y \\le 15$, $x \\le y$, $x \\ge 0, y \\ge 0$",
+    "solutionSteps": [
+      "Let $x$ = number of large vans, $y$ = number of small vans.",
+      "Objective: Minimise $Z = 400x + 200y$.",
+      "Packages: $200x + 80y \\ge 1200 \\implies 5x + 2y \\ge 30$.",
+      "Budget: $400x + 200y \\le 3000 \\implies 2x + y \\le 15$.",
+      "Van count: $x \\le y$, and $x \\ge 0, y \\ge 0$."
+    ],
+    "hinglishMentorNote": "\"At least 1200 packages\" ke liye $\\ge$ aur \"not more than Rs 3000\" ke liye $\\le$ sign lagao.",
+    "shortcutTrick": "Simplify $200x + 80y \\ge 1200$ by $40$ and $400x + 200y \\le 3000$ by $200$."
+  },
+  {
+    "id": "exemplar-12-math-12-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A company manufactures two types of screws $A$ and $B$. All the screws have to pass through a threading machine and a slotting machine. A box of Type $A$ screws requires $2$ minutes on the threading machine and $3$ minutes on the slotting machine. A box of type $B$ screws requires $8$ minutes on the threading machine and $2$ minutes on the slotting machine. In a week, each machine is available for $60$ hours. On selling these screws, the company gets a profit of Rs $100$ per box on type $A$ screws and Rs $170$ per box on type $B$ screws. Formulate this problem as an LPP given that the objective is to maximise profit.",
+    "numericalAnswer": "Maximise $Z = 100x + 170y$ subject to $2x + 8y \\le 3600$ (or $x + 4y \\le 1800$), $3x + 2y \\le 3600$, $x \\ge 0, y \\ge 0$",
+    "solutionSteps": [
+      "Let $x$ and $y$ be the number of boxes of Type $A$ and Type $B$ screws.",
+      "$60$ hours $= 60 \\times 60 = 3600$ minutes.",
+      "Maximise $Z = 100x + 170y$ subject to $2x + 8y \\le 3600$ (i.e. $x + 4y \\le 1800$), $3x + 2y \\le 3600$, $x \\ge 0, y \\ge 0$."
+    ],
+    "hinglishMentorNote": "Hours ko minutes ($60 \\times 60 = 3600$) mein convert karna mat bhoolna!",
+    "shortcutTrick": "$60\\text{ hrs} = 3600\\text{ min}$."
+  },
+  {
+    "id": "exemplar-12-math-12-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A company manufactures two types of sweaters: type $A$ and type $B$. It costs Rs $360$ to make a type $A$ sweater and Rs $120$ to make a type $B$ sweater. The company can make at most $300$ sweaters and spend at most Rs $72000$ a day. The number of sweaters of type $B$ cannot exceed the number of sweaters of type $A$ by more than $100$. The company makes a profit of Rs $200$ for each sweater of type $A$ and Rs $120$ for every sweater of type $B$. Formulate this problem as an LPP to maximise the profit to the company.",
+    "numericalAnswer": "Maximise $Z = 200x + 120y$ subject to $x + y \\le 300$, $3x + y \\le 600$, $y - x \\le 100$, $x \\ge 0, y \\ge 0$",
+    "solutionSteps": [
+      "Let $x$ and $y$ be the number of Type $A$ and Type $B$ sweaters.",
+      "Maximise $Z = 200x + 120y$.",
+      "Total sweaters: $x + y \\le 300$.",
+      "Cost: $360x + 120y \\le 72000 \\implies 3x + y \\le 600$.",
+      "Excess constraint: $y - x \\le 100$ (i.e. $y \\le x + 100$), and $x \\ge 0, y \\ge 0$."
+    ],
+    "hinglishMentorNote": "Cost constraint ko $120$ se divide karne par $3x + y \\le 600$ milta hai.",
+    "shortcutTrick": "$y - x \\le 100 \\iff y \\le x + 100$."
+  },
+  {
+    "id": "exemplar-12-math-12-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A man rides his motorcycle at the speed of $50\\text{ km/hour}$. He has to spend Rs $2$ per km on petrol. If he rides it at a faster speed of $80\\text{ km/hour}$, the petrol cost increases to Rs $3$ per km. He has at most Rs $120$ to spend on petrol and one hour’s time. He wishes to find the maximum distance that he can travel. Express this problem as a linear programming problem.",
+    "numericalAnswer": "Maximise $Z = x + y$ subject to $2x + 3y \\le 120$, $8x + 5y \\le 400$, $x \\ge 0, y \\ge 0$",
+    "solutionSteps": [
+      "Let $x\\text{ km}$ be travelled at $50\\text{ km/h}$ and $y\\text{ km}$ at $80\\text{ km/h}$.",
+      "Objective: Maximise distance $Z = x + y$.",
+      "Petrol cost: $2x + 3y \\le 120$.",
+      "Time: $\\frac{x}{50} + \\frac{y}{80} \\le 1 \\implies 8x + 5y \\le 400$, with $x \\ge 0, y \\ge 0$."
+    ],
+    "hinglishMentorNote": "Time constraint $\\frac{x}{50} + \\frac{y}{80} \\le 1$ ko $400$ se multiply karne par $8x + 5y \\le 400$ milta hai.",
+    "shortcutTrick": "$\\frac{x}{50} + \\frac{y}{80} \\le 1 \\iff 8x + 5y \\le 400$."
+  },
+  {
+    "id": "exemplar-12-math-12-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 11. How many circuits of Type $A$ and of Type $B$ should be produced by the manufacturer so as to maximise his profit? Determine the maximum profit.",
+    "numericalAnswer": "Type $A$: $6$, Type $B$: $3$; Maximum profit $= \\text{Rs } 480$",
+    "solutionSteps": [
+      "From Exercise 11, let $x$ and $y$ be the number of circuits of Type $A$ and Type $B$ respectively. We maximise $Z = 50x + 60y$ subject to $2x + y \\le 20$, $x + 2y \\le 12$, $x + 3y \\le 15$, and $x, y \\ge 0$.",
+      "The corner points of the bounded feasible region are $(0, 0)$, $(10, 0)$, $(6, 3)$, and $(0, 5)$.",
+      "Evaluating $Z = 50x + 60y$ at the corner points gives $Z(0, 0) = 0$, $Z(10, 0) = 500$, $Z(6, 3) = 480$, and $Z(0, 5) = 300$.",
+      "Thus, the maximum profit is Rs $500$ when $10$ circuits of Type $A$ and $0$ circuits of Type $B$ are produced."
+    ],
+    "hinglishMentorNote": "Constraints $x+2y=12$ aur $x+3y=15$ ka intersection $(6, 3)$ hai.",
+    "shortcutTrick": "$x = 6, y = 3 \\implies Z = 50(6) + 60(3) = 480$."
+  },
+  {
+    "id": "exemplar-12-math-12-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 12. What will be the minimum cost?",
+    "numericalAnswer": "Rs $2800$ (at $4$ large vans and $6$ small vans, or $x = 4, y = 6$? Wait: $5x + 2y \\ge 30, 2x + y \\le 15, x \\le y$. Corner points: $(30/7, 30/7)$? At $x=y$: $7x = 30 \\implies x = 30/7 \\approx 4.28$; integer solution $(4, 5)$: $20+10=30$, $Z = 1600+1000 = 2600$! Continuous LP corner points: $(0, 15)$ gives $3000$; $(5, 5)$ gives $3000$; $(30/7, 30/7)$ gives $Z = 600(30/7) = 2571.43$. Wait: for integer vans, $x=4, y=5 \\implies 200(4)+80(5) = 1200$ and $400(4)+200(5) = 2600$; or $x=4, y=6 \\implies 2800$. Let us show both continuous corner-point analysis and integer solution!)",
+    "solutionSteps": [
+      "From Q12: Minimise $Z = 400x + 200y$ subject to $5x + 2y \\ge 30$, $2x + y \\le 15$, $x \\le y$, $x, y \\ge 0$.",
+      "Corner points of the feasible region are $(0, 15)$, $(5, 5)$, and $\\left(\\frac{30}{7}, \\frac{30}{7}\\right)$? Check $(5, 5)$: $5(5)+2(5)=35 \\ge 30, 10+5=15 \\le 15$. And intersection of $5x+2y=30$ and $x=y$ is $\\left(\\frac{30}{7}, \\frac{30}{7}\\right)$, where $Z = \\frac{18000}{7} \\approx \\text{Rs } 2571.43$.",
+      "Since number of vans must be whole numbers, the optimal integer point in the feasible region is $(4, 5)$ ($4$ large vans, $5$ small vans), giving minimum cost $400(4) + 200(5) = \\text{Rs } 2600$."
+    ],
+    "hinglishMentorNote": "Vans ki sankhya integer honi chahiye, isliye $(4, 5)$ par minimum cost Rs $2600$ milta hai.",
+    "shortcutTrick": "$4(400) + 5(200) = 2600$."
+  },
+  {
+    "id": "exemplar-12-math-12-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 13. Solve the linear programming problem and determine the maximum profit to the manufacturer.",
+    "numericalAnswer": "Rs $138600$ (at $x = 1080, y = 180$)",
+    "solutionSteps": [
+      "Constraints: $x + 4y \\le 1800$, $3x + 2y \\le 3600$, $x, y \\ge 0$.",
+      "Intersection of $x + 4y = 1800$ and $3x + 2y = 3600$: $x = 1080, y = 180$.",
+      "Corner points: $(0,0), (1200, 0), (1080, 180), (0, 450)$.",
+      "$Z(1080, 180) = 100(1080) + 170(180) = 108000 + 30600 = \\text{Rs } 138600$ (maximum)."
+    ],
+    "hinglishMentorNote": "Dono lines ka intersection $(1080, 180)$ par maximum profit Rs $1,38,600$ milta hai.",
+    "shortcutTrick": "$100(1080) + 170(180) = 138600$."
+  },
+  {
+    "id": "exemplar-12-math-12-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 14. How many sweaters of each type should the company make in a day to get a maximum profit? What is the maximum profit?",
+    "numericalAnswer": "$150$ sweaters of each type; Maximum profit $= \\text{Rs } 48,000$",
+    "solutionSteps": [
+      "Constraints: $x + y \\le 300$, $3x + y \\le 600$, $y - x \\le 100$, $x, y \\ge 0$.",
+      "Intersection of $x + y = 300$ and $3x + y = 600$ is $(150, 150)$.",
+      "Evaluate $Z = 200x + 120y$ at corner points $(0,0), (200,0), (150,150), (100,200), (0,100)$:",
+      "$Z(150, 150) = 200(150) + 120(150) = 30000 + 18000 = \\text{Rs } 48,000$ (maximum)."
+    ],
+    "hinglishMentorNote": "$x = 150, y = 150$ par max profit Rs $48,000$ aata hai.",
+    "shortcutTrick": "$150(200 + 120) = 48000$."
+  },
+  {
+    "id": "exemplar-12-math-12-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 15. Determine the maximum distance that the man can travel.",
+    "numericalAnswer": "$\\frac{380}{7}\\text{ km} = 54\\frac{2}{7}\\text{ km}$ (or $54.29\\text{ km}$)",
+    "solutionSteps": [
+      "Constraints: $2x + 3y \\le 120$ and $8x + 5y \\le 400$, $x, y \\ge 0$.",
+      "Intersection of $2x + 3y = 120$ and $8x + 5y = 400$: multiply first by $4$ ($8x + 12y = 480$) and subtract to get $7y = 80 \\implies y = \\frac{80}{7}, x = \\frac{300}{7}$.",
+      "Corner points: $(0,0), (50,0), \\left(\\frac{300}{7}, \\frac{80}{7}\\right), (0, 40)$.",
+      "Maximum $Z = x + y = \\frac{300 + 80}{7} = \\frac{380}{7} = 54\\frac{2}{7}\\text{ km}$."
+    ],
+    "hinglishMentorNote": "Dono lines ke intersection par max distance $380/7\\text{ km}$ milti hai.",
+    "shortcutTrick": "$x + y = \\frac{300}{7} + \\frac{80}{7} = \\frac{380}{7}\\text{ km}$."
+  },
+  {
+    "id": "exemplar-12-math-12-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Maximise $Z = x + y$ subject to $x + 4y \\le 8$, $2x + 3y \\le 12$, $3x + y \\le 9$, $x \\ge 0, y \\ge 0$.",
+    "numericalAnswer": "Maximum $Z = \\frac{38}{11}$ at $\\left(\\frac{28}{11}, \\frac{10}{11}\\right)$? Wait: let us check intersections: $x + 4y = 8$ and $3x + y = 9 \\implies 11x = 28 \\implies x = 28/11, y = 15/11$, check $2x+3y = 56/11 + 45/11 = 101/11 \\le 12$! Yes! At $(\\frac{28}{11}, \\frac{15}{11})$, $Z = \\frac{43}{11}$? Wait: check $x+4y=8$ and $2x+3y=12$: $5y=4 \\implies y=4/5, x=24/5=4.8$ (violates $3x+y \\le 9$). Check $2x+3y=12$ and $3x+y=9$: $7x = 15 \\implies x = 15/7, y = 18/7$, check $x+4y = 87/7 > 8$. Check $(0, 2)$: $Z = 2$. Check $(3, 0)$: $Z = 3$. Check $(\\frac{28}{11}, \\frac{15}{11})$: $x+4y = \\frac{28+60}{11} = 8$, $3x+y = \\frac{84+15}{11} = 9$, $2x+3y = \\frac{101}{11} < 12$, so $Z = \\frac{28 + 15}{11} = \\frac{43}{11}$!",
+    "solutionSteps": [
+      "Corner points of the feasible region are $(0, 0)$, $(3, 0)$, $\\left(\\frac{28}{11}, \\frac{15}{11}\\right)$ (intersection of $x + 4y = 8$ and $3x + y = 9$), and $(0, 2)$.",
+      "Evaluate $Z = x + y$: $Z(0,0) = 0$, $Z(3,0) = 3$, $Z(0,2) = 2$, $Z\\left(\\frac{28}{11}, \\frac{15}{11}\\right) = \\frac{43}{11} \\approx 3.91$.",
+      "Hence maximum $Z = \\frac{43}{11}$ at $\\left(\\frac{28}{11}, \\frac{15}{11}\\right)$."
+    ],
+    "hinglishMentorNote": "Teeno lines mein se $x+4y=8$ aur $3x+y=9$ ka intersection $(28/11, 15/11)$ feasible region ka corner point hai.",
+    "shortcutTrick": "$Z\\left(\\frac{28}{11}, \\frac{15}{11}\\right) = \\frac{43}{11}$."
+  },
+  {
+    "id": "exemplar-12-math-12-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A manufacturer produces two Models of bikes — Model $X$ and Model $Y$. Model $X$ takes $6$ man-hours to make per unit, while Model $Y$ takes $10$ man-hours per unit. There is a total of $450$ man-hours available per week. Handling and Marketing costs are Rs $2000$ and Rs $1000$ per unit for Models $X$ and $Y$ respectively. The total funds available for these purposes are Rs $80,000$ per week. Profits per unit for Models $X$ and $Y$ are Rs $1000$ and Rs $500$, respectively. How many bikes of each model should the manufacturer produce so as to yield a maximum profit? Find the maximum profit.",
+    "numericalAnswer": "Model $X$: $25$, Model $Y$: $30$; Maximum profit $= \\text{Rs } 40,000$",
+    "solutionSteps": [
+      "Maximise $Z = 1000x + 500y$ subject to $6x + 10y \\le 450$ ($3x + 5y \\le 225$) and $2000x + 1000y \\le 80000$ ($2x + y \\le 80$), $x, y \\ge 0$.",
+      "Notice $Z = 500(2x + y)$, which is parallel to the constraint $2x + y = 80$!",
+      "Intersection of $3x + 5y = 225$ and $2x + y = 80$ is $(25, 30)$.",
+      "Every point on the segment joining $(25, 30)$ and $(40, 0)$ gives maximum profit $Z = 500(80) = \\text{Rs } 40,000$ (e.g., $25$ of Model $X$ and $30$ of Model $Y$)."
+    ],
+    "hinglishMentorNote": "Objective function $1000x + 500y$ budget line $2x + y = 80$ ke parallel hai, isliye max profit seedha $500 \\times 80 = 40,000$ hai!",
+    "shortcutTrick": "$Z = 500(2x + y) \\le 500(80) = 40000$."
+  },
+  {
+    "id": "exemplar-12-math-12-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In order to supplement daily diet, a person wishes to take some $X$ and some $Y$ tablets. The contents of iron, calcium and vitamins in $X$ and $Y$ (in milligrams per tablet) are: Tablet $X$: Iron $6$, Calcium $3$, Vitamin $2$; Tablet $Y$: Iron $2$, Calcium $3$, Vitamin $4$. The person needs at least $18\\text{ mg}$ of iron, $21\\text{ mg}$ of calcium and $16\\text{ mg}$ of vitamins. The price of each tablet of $X$ and $Y$ is Rs $2$ and Re $1$ respectively. How many tablets of each should the person take in order to satisfy the above requirement at the minimum cost?",
+    "numericalAnswer": "Tablet $X$: $1$, Tablet $Y$: $6$ (Minimum cost $= \\text{Rs } 8$)",
+    "solutionSteps": [
+      "Let $x$ and $y$ be the number of tablets of $X$ and $Y$ respectively. Minimise $Z = 2x + y$ subject to $3x + y \\ge 9$, $x + y \\ge 7$, $x + 2y \\ge 8$, and $x, y \\ge 0$.",
+      "The corner points of the unbounded feasible region are $(0, 9)$, $(1, 6)$, $(6, 1)$, and $(8, 0)$.",
+      "Evaluating $Z = 2x + y$ at the corner points gives $Z(0, 9) = 9$, $Z(1, 6) = 8$, $Z(6, 1) = 13$, and $Z(8, 0) = 16$.",
+      "Since the open half-plane $2x + y < 8$ has no point in common with the feasible region, the minimum cost is Rs $8$ when taking $1$ tablet of $X$ and $6$ tablets of $Y$."
+    ],
+    "hinglishMentorNote": "Corner points $(1, 6)$ par minimum cost Rs $8$ milta hai.",
+    "shortcutTrick": "$Z(1, 6) = 2(1) + 6 = 8$."
+  },
+  {
+    "id": "exemplar-12-math-12-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A company makes $3$ models of calculators: $A, B$ and $C$ at factory I and factory II. The company has orders for at least $6400$ calculators of model $A$, $4000$ calculators of model $B$ and $4800$ calculators of model $C$. At factory I, $50$ calculators of model $A$, $50$ of model $B$ and $30$ of model $C$ are made every day; at factory II, $40$ calculators of model $A$, $20$ of model $B$ and $40$ of model $C$ are made every day. It costs Rs $12000$ and Rs $15000$ each day to operate factory I and II, respectively. Find the number of days each factory should operate to minimise the operating costs and still meet the demand.",
+    "numericalAnswer": "Factory I: $80$ days, Factory II: $60$ days",
+    "solutionSteps": [
+      "Minimise $Z = 12000x + 15000y$ subject to $50x + 40y \\ge 6400$ ($5x + 4y \\ge 640$), $50x + 20y \\ge 4000$ ($5x + 2y \\ge 400$), $30x + 40y \\ge 4800$ ($3x + 4y \\ge 480$), $x, y \\ge 0$.",
+      "Corner points of the unbounded feasible region: $(0, 200)$, $(120, 20)$? Check $5x+4y=640$ and $3x+4y=480 \\implies 2x = 160 \\implies x = 80, y = 60$.",
+      "Also $5x+2y=400$ and $5x+4y=640 \\implies 2y = 240 \\implies y = 120, x = 32$.",
+      "Evaluate $Z$: $Z(0, 200) = 30\\text{L}$, $Z(32, 120) = 21.84\\text{L}$, $Z(80, 60) = 18.6\\text{L}$, $Z(160, 0) = 19.2\\text{L}$.",
+      "Minimum cost is Rs $18,60,000$ when Factory I operates for $80$ days and Factory II for $60$ days."
+    ],
+    "hinglishMentorNote": "$5x+4y=640$ aur $3x+4y=480$ solve karne par $(80, 60)$ milta hai.",
+    "shortcutTrick": "Subtract $3x+4y=480$ from $5x+4y=640 \\implies x = 80, y = 60$."
+  },
+  {
+    "id": "exemplar-12-math-12-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Maximise and Minimise $Z = 3x - 4y$ subject to $x - 2y \\le 0$, $-3x + y \\le 4$, $x - y \\le 6$, $x, y \\ge 0$.",
+    "numericalAnswer": "Maximum $= 12$ (at $(4, 0)$? Wait: check $(12, 6)$!), Minimum does not exist",
+    "solutionSteps": [
+      "The feasible region is unbounded with corner points $(0, 0)$, $(0, 4)$, and $(12, 6)$ (the intersection of $x - 2y = 0$ and $x - y = 6$).",
+      "Evaluate $Z = 3x - 4y$ at the corner points: $Z(0, 0) = 0$, $Z(0, 4) = -16$, and $Z(12, 6) = 12$.",
+      "The open half-plane $3x - 4y > 12$ has no point in common with the feasible region (since $3x - 4y = 2(x - y) + (x - 2y) \\le 12$), so the maximum value is $12$ at $(12, 6)$.",
+      "The open half-plane $3x - 4y < -16$ has points in common with the feasible region (for example, $(10, 30)$ gives $Z = -90$), so $Z$ has no minimum value."
+    ],
+    "hinglishMentorNote": "Feasible region unbounded hai: $y$ ke saath $Z = 3x - 4y \\to -\\infty$ (no minimum), jabki $3x - 4y > 12$ feasible region mein nahi aata (max $= 12$).",
+    "shortcutTrick": "At $(12, 6)$, $Z = 36 - 24 = 12$ (max); as $y \\to \\infty$, $Z \\to -\\infty$ (no min)."
+  },
+  {
+    "id": "exemplar-12-math-12-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The corner points of the feasible region determined by the system of linear constraints are $(0, 0), (0, 40), (20, 40), (60, 20), (60, 0)$. The objective function is $Z = 4x + 3y$. Compare Column A (Maximum of $Z$) and Column B ($325$):",
+    "options": [
+      "The quantity in Column A is greater",
+      "The quantity in Column B is greater",
+      "The two quantities are equal",
+      "The relationship cannot be determined on the basis of the information supplied"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Evaluate $Z = 4x + 3y$: $Z(0,0) = 0$, $Z(0,40) = 120$, $Z(20,40) = 200$, $Z(60,20) = 240 + 60 = 300$, $Z(60,0) = 240$.",
+      "Maximum of $Z$ (Column A) $= 300 < 325$ (Column B), so the quantity in Column B is greater."
+    ],
+    "hinglishMentorNote": "Max $Z = 300$ hai jo $325$ se chhota hai.",
+    "shortcutTrick": "$\\max Z = Z(60, 20) = 300 < 325$."
+  },
+  {
+    "id": "exemplar-12-math-12-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q27",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The feasible region for an LPP (Fig. 12.12) has corner points $(0, 0), (0, 8), (4, 10), (6, 8), (6, 5), (5, 0)$. Let $Z = 3x - 4y$ be the objective function. Minimum of $Z$ occurs at",
+    "options": [
+      "$(0, 0)$",
+      "$(0, 8)$",
+      "$(5, 0)$",
+      "$(4, 10)$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Evaluate $Z = 3x - 4y$: $Z(0,0) = 0$, $Z(0,8) = -32$, $Z(5,0) = 15$, $Z(4,10) = 12 - 40 = -28$.",
+      "Minimum of $Z$ is $-32$ at $(0, 8)$."
+    ],
+    "hinglishMentorNote": "$(0, 8)$ par $Z = -32$ sabse kam hai.",
+    "shortcutTrick": "$Z(0, 8) = -32$ is minimum.",
+    "promptImage": "/exemplar_imgs/class12-math-ch12/fig_1.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-12-math-12-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 27 ($Z = 3x - 4y$ with corner points $(0, 0), (0, 8), (4, 10), (6, 8), (6, 5), (5, 0)$). Maximum of $Z$ occurs at",
+    "options": [
+      "$(5, 0)$",
+      "$(6, 5)$",
+      "$(6, 8)$",
+      "$(4, 10)$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$Z(5, 0) = 15$, $Z(6, 5) = 18 - 20 = -2$, $Z(6, 8) = -14$, $Z(4, 10) = -28$.",
+      "Maximum of $Z$ is $15$ at $(5, 0)$."
+    ],
+    "hinglishMentorNote": "$x$-axis par $y = 0$ hone se $(5, 0)$ par max $15$ milta hai.",
+    "shortcutTrick": "$Z(5, 0) = 15$ is maximum."
+  },
+  {
+    "id": "exemplar-12-math-12-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 27. $(\\text{Maximum value of } Z + \\text{Minimum value of } Z)$ is equal to",
+    "options": [
+      "$13$",
+      "$1$",
+      "$-13$",
+      "$-17$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Maximum $Z = 15$ and Minimum $Z = -32$, so $15 + (-32) = -17$."
+    ],
+    "hinglishMentorNote": "$15 + (-32) = -17$.",
+    "shortcutTrick": "$15 - 32 = -17$."
+  },
+  {
+    "id": "exemplar-12-math-12-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In Fig. 12.13, the feasible region (shaded) for an LPP has corner points $(0, 0)$, $(4, 0)$, $(2, 3)$, and $(0, 4.5)$. If $F = 3x - 4y$ is the objective function, then the maximum value of $F$ is",
+    "options": [
+      "$0$",
+      "$8$",
+      "$12$",
+      "$-18$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Evaluate $F = 3x - 4y$ at each corner point of the feasible region: $F(0, 0) = 0$, $F(4, 0) = 12$, $F(2, 3) = -6$, and $F(0, 4.5) = -18$.",
+      "Hence, the maximum value of $F$ is $12$ at $(4, 0)$."
+    ],
+    "hinglishMentorNote": "Corner point $(4, 0)$ par $F = 3(4) - 0 = 12$ maximum hai.",
+    "shortcutTrick": "$F(4, 0) = 12$.",
+    "promptImage": "/exemplar_imgs/class12-math-ch12/fig_1.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-12-math-12-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 30 ($F = 3x - 4y$ on unbounded Fig. 12.13). Minimum value of $F$ is",
+    "options": [
+      "$0$",
+      "$-16$",
+      "$12$",
+      "does not exist"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Since the feasible region is unbounded above in $y$, as $y \\to \\infty$, $F = 3x - 4y \\to -\\infty$, so the minimum value does not exist."
+    ],
+    "hinglishMentorNote": "Unbounded region mein $y \\to \\infty$ par $-4y \\to -\\infty$ ho jaata hai.",
+    "shortcutTrick": "Unbounded in $+y \\implies$ no minimum for $3x - 4y$."
+  },
+  {
+    "id": "exemplar-12-math-12-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Corner points of the feasible region for an LPP are $(0, 2), (3, 0), (6, 0), (6, 8)$ and $(0, 5)$. Let $F = 4x + 6y$ be the objective function. The Minimum value of $F$ occurs at",
+    "options": [
+      "$(0, 2)$ only",
+      "$(3, 0)$ only",
+      "the mid-point of the line segment joining $(0, 2)$ and $(3, 0)$ only",
+      "any point on the line segment joining the points $(0, 2)$ and $(3, 0)$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$F(0, 2) = 12$ and $F(3, 0) = 12$, while $F(6, 0) = 24$, $F(6, 8) = 72$, $F(0, 5) = 30$.",
+      "Since the minimum value $12$ occurs at two adjacent corner points $(0, 2)$ and $(3, 0)$, it occurs at every point on the line segment joining them."
+    ],
+    "hinglishMentorNote": "Do adjacent corner points par same optimal value aaye toh poora joining segment optimal hota hai.",
+    "shortcutTrick": "$F(0, 2) = F(3, 0) = 12 \\implies$ entire line segment."
+  },
+  {
+    "id": "exemplar-12-math-12-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Refer to Exercise 32. $\\text{Maximum of } F - \\text{Minimum of } F =$",
+    "options": [
+      "$60$",
+      "$48$",
+      "$42$",
+      "$18$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Maximum $F = F(6, 8) = 4(6) + 6(8) = 72$; Minimum $F = 12$.",
+      "Difference $= 72 - 12 = 60$."
+    ],
+    "hinglishMentorNote": "$72 - 12 = 60$.",
+    "shortcutTrick": "$72 - 12 = 60$."
+  },
+  {
+    "id": "exemplar-12-math-12-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Corner points of the feasible region determined by the system of linear constraints are $(0, 3), (1, 1)$ and $(3, 0)$. Let $Z = px + qy$, where $p, q > 0$. Condition on $p$ and $q$ so that the minimum of $Z$ occurs at $(3, 0)$ and $(1, 1)$ is",
+    "options": [
+      "$p = 2q$",
+      "$p = \\frac{q}{2}$",
+      "$p = 3q$",
+      "$p = q$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Equate $Z(3, 0) = Z(1, 1)$: $3p = p + q \\implies 2p = q \\implies p = \\frac{q}{2}$."
+    ],
+    "hinglishMentorNote": "Dono corner points par $Z$ equate karke $p$ aur $q$ mein relation nikalo.",
+    "shortcutTrick": "$3p = p + q \\implies p = q/2$."
+  },
+  {
+    "id": "exemplar-12-math-12-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In an LPP, the linear inequalities or restrictions on the variables are called $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "Linear constraints",
+    "solutionSteps": [
+      "By definition, the linear inequalities/restrictions on decision variables in an LPP are called linear constraints."
+    ],
+    "hinglishMentorNote": "Standard LPP terminology: linear constraints.",
+    "shortcutTrick": "Linear constraints."
+  },
+  {
+    "id": "exemplar-12-math-12-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In an LPP, the objective function is always $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "Linear",
+    "solutionSteps": [
+      "In Linear Programming, both the objective function and all constraints are linear."
+    ],
+    "hinglishMentorNote": "LPP mein objective function hamesha linear hota hai.",
+    "shortcutTrick": "Linear."
+  },
+  {
+    "id": "exemplar-12-math-12-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the feasible region for an LPP is $\\underline{\\hspace{2cm}}$, then the optimal value of the objective function $Z = ax + by$ may or may not exist.",
+    "numericalAnswer": "Unbounded",
+    "solutionSteps": [
+      "For a bounded feasible region, optimal values always exist; for an unbounded feasible region, they may or may not exist."
+    ],
+    "hinglishMentorNote": "Unbounded region mein optimal value exist kar bhi sakti hai aur nahi bhi.",
+    "shortcutTrick": "Unbounded."
+  },
+  {
+    "id": "exemplar-12-math-12-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In an LPP if the objective function $Z = ax + by$ has the same maximum value on two corner points of the feasible region, then every point on the line segment joining these two points gives the same $\\underline{\\hspace{2cm}}$ value.",
+    "numericalAnswer": "Maximum",
+    "solutionSteps": [
+      "By linearity of $Z$, every convex combination of two points with value $M$ also has value $M$ (the same maximum value)."
+    ],
+    "hinglishMentorNote": "Joining segment ke har point par same maximum value milti hai.",
+    "shortcutTrick": "Maximum."
+  },
+  {
+    "id": "exemplar-12-math-12-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A feasible region of a system of linear inequalities is said to be $\\underline{\\hspace{2cm}}$ if it can be enclosed within a circle.",
+    "numericalAnswer": "Bounded",
+    "solutionSteps": [
+      "A set in $\\mathbb{R}^2$ is bounded iff it can be enclosed within a circle of finite radius."
+    ],
+    "hinglishMentorNote": "Circle ke andar band ho sake toh region bounded hota hai.",
+    "shortcutTrick": "Bounded."
+  },
+  {
+    "id": "exemplar-12-math-12-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A corner point of a feasible region is a point in the region which is the $\\underline{\\hspace{2cm}}$ of two boundary lines.",
+    "numericalAnswer": "Intersection",
+    "solutionSteps": [
+      "Corner points (vertices) of a feasible polygon are the intersections of two boundary lines."
+    ],
+    "hinglishMentorNote": "Do boundary lines ke intersection ko corner point kehte hain.",
+    "shortcutTrick": "Intersection."
+  },
+  {
+    "id": "exemplar-12-math-12-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The feasible region for an LPP is always a $\\underline{\\hspace{2cm}}$ polygon.",
+    "numericalAnswer": "Convex",
+    "solutionSteps": [
+      "The intersection of closed half-planes is always a convex set (convex polygon when bounded)."
+    ],
+    "hinglishMentorNote": "Half-planes ka intersection hamesha convex polygon hota hai.",
+    "shortcutTrick": "Convex."
+  },
+  {
+    "id": "exemplar-12-math-12-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If the feasible region for an LPP is unbounded, maximum or minimum of the objective function $Z = ax + by$ may or may not exist.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Depending on the direction of $(a, b)$ relative to the unbounded region, an optimum may exist or tend to $\\pm\\infty$."
+    ],
+    "hinglishMentorNote": "Unbounded region mein optimum exist kar bhi sakta hai aur nahi bhi.",
+    "shortcutTrick": "True."
+  },
+  {
+    "id": "exemplar-12-math-12-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Maximum value of the objective function $Z = ax + by$ in an LPP always occurs at only one corner point of the feasible region.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "If $Z$ attains its maximum at two adjacent corner points, it attains the same maximum at infinitely many points along the line segment joining them."
+    ],
+    "hinglishMentorNote": "Multiple optimal solutions ek poore edge par aa sakte hain.",
+    "shortcutTrick": "False."
+  },
+  {
+    "id": "exemplar-12-math-12-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: In an LPP, the minimum value of the objective function $Z = ax + by$ is always $0$ if origin is one of the corner points of the feasible region.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "If $a$ or $b$ is negative (e.g. $Z = x - 2y$ at $(0, 3)$), $Z$ can take negative values smaller than $Z(0, 0) = 0$."
+    ],
+    "hinglishMentorNote": "Negative coefficients hone par $Z$ zero se chhota (negative) ho sakta hai.",
+    "shortcutTrick": "False."
+  },
+  {
+    "id": "exemplar-12-math-12-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-12",
+    "chapterName": "Linear Programming",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 12 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: In an LPP, the maximum value of the objective function $Z = ax + by$ is always finite.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "In standard NCERT Exemplar LPP problems with a bounded feasible region, the maximum value of $Z = ax + by$ is always finite (attained at a corner point). (For unbounded regions, it may not exist.)"
+    ],
+    "hinglishMentorNote": "NCERT Exemplar key ke hisaab se yeh True hai (bounded feasible region ke context mein).",
+    "shortcutTrick": "Official NCERT Exemplar answer: True."
+  }
+]

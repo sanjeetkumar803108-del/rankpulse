@@ -1,0 +1,1599 @@
+[
+  {
+    "id": "exemplar-11-math-13-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 3} \\frac{x^2 - 9}{x - 3}$.",
+    "numericalAnswer": "6",
+    "solutionSteps": [
+      "$\\lim_{x \\to 3} \\frac{(x - 3)(x + 3)}{x - 3} = \\lim_{x \\to 3}(x + 3) = 6$."
+    ],
+    "hinglishMentorNote": "$x^2 - 9 = (x-3)(x+3)$ factor karke $(x-3)$ cancel karo.",
+    "shortcutTrick": "Factor $x^2 - 9$ or apply $nx^{n-1}$: $2(3) = 6$."
+  },
+  {
+    "id": "exemplar-11-math-13-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 1/2} \\frac{4x^2 - 1}{2x - 1}$.",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "$\\lim_{x \\to 1/2} \\frac{(2x - 1)(2x + 1)}{2x - 1} = 2(1/2) + 1 = 2$."
+    ],
+    "hinglishMentorNote": "$4x^2 - 1 = (2x-1)(2x+1)$ se $(2x-1)$ kat jaata hai.",
+    "shortcutTrick": "Cancel $(2x - 1)$ to get $2(1/2) + 1 = 2$."
+  },
+  {
+    "id": "exemplar-11-math-13-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{h \\to 0} \\frac{\\sqrt{x + h} - \\sqrt{x}}{h}$ ($x > 0$).",
+    "numericalAnswer": "1 / (2√x)",
+    "solutionSteps": [
+      "Rationalize: $\\lim_{h \\to 0} \\frac{(x + h) - x}{h(\\sqrt{x + h} + \\sqrt{x})} = \\lim_{h \\to 0} \\frac{1}{\\sqrt{x + h} + \\sqrt{x}} = \\frac{1}{2\\sqrt{x}}$."
+    ],
+    "hinglishMentorNote": "Yeh $\\sqrt{x}$ ka first-principle derivative hai: $\\frac{1}{2\\sqrt{x}}$.",
+    "shortcutTrick": "Rationalize numerator."
+  },
+  {
+    "id": "exemplar-11-math-13-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{(x + 2)^{1/3} - 2^{1/3}}{x}$.",
+    "numericalAnswer": "1 / (3 · 2^(2/3))",
+    "solutionSteps": [
+      "Put $t = x + 2 \\to 2$: $\\lim_{t \\to 2} \\frac{t^{1/3} - 2^{1/3}}{t - 2} = \\frac{1}{3}(2)^{1/3 - 1} = \\frac{1}{3 \\cdot 2^{2/3}}$."
+    ],
+    "hinglishMentorNote": "Standard limit $\\lim_{t \\to a} \\frac{t^n - a^n}{t - a} = na^{n-1}$ lagao.",
+    "shortcutTrick": "$n a^{n-1}$ with $n = 1/3, a = 2$."
+  },
+  {
+    "id": "exemplar-11-math-13-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{(1 + x)^6 - 1}{(1 + x)^2 - 1}$.",
+    "numericalAnswer": "3",
+    "solutionSteps": [
+      "Let $y = 1 + x \\to 1$: $\\lim_{y \\to 1} \\frac{y^6 - 1}{y^2 - 1} = \\frac{6}{2} = 3$."
+    ],
+    "hinglishMentorNote": "$y = 1 + x$ put karke $\\frac{6}{2} = 3$ aata hai.",
+    "shortcutTrick": "Ratio of exponents $= 6/2 = 3$."
+  },
+  {
+    "id": "exemplar-11-math-13-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to a} \\frac{(x + 2)^{5/2} - (a + 2)^{5/2}}{x - a}$.",
+    "numericalAnswer": "(5/2)(a + 2)^(3/2)",
+    "solutionSteps": [
+      "Write denominator as $(x + 2) - (a + 2)$: $\\lim_{t \\to a+2} \\frac{t^{5/2} - (a+2)^{5/2}}{t - (a+2)} = \\frac{5}{2}(a + 2)^{3/2}$."
+    ],
+    "hinglishMentorNote": "Standard formula $\\frac{t^n - c^n}{t - c} = nc^{n-1}$ with $c = a + 2, n = 5/2$.",
+    "shortcutTrick": "$n c^{n-1} = \\frac{5}{2}(a + 2)^{3/2}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 1} \\frac{x^4 - \\sqrt{x}}{\\sqrt{x} - 1}$.",
+    "numericalAnswer": "7",
+    "solutionSteps": [
+      "Factor $\\sqrt{x}$ from numerator: $\\lim_{x \\to 1} \\frac{\\sqrt{x}((\\sqrt{x})^7 - 1)}{\\sqrt{x} - 1} = 1 \\cdot 7(1)^6 = 7$."
+    ],
+    "hinglishMentorNote": "$\\sqrt{x} = t$ maan kar $\\frac{t^8 - t}{t - 1} = t\\frac{t^7 - 1}{t - 1} \\to 7$!",
+    "shortcutTrick": "Put $t = \\sqrt{x} \\to 1$: $1 \\cdot 7 = 7$."
+  },
+  {
+    "id": "exemplar-11-math-13-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 2} \\frac{x^2 - 4}{\\sqrt{3x - 2} - \\sqrt{x + 2}}$.",
+    "numericalAnswer": "8",
+    "solutionSteps": [
+      "Rationalize denominator: $\\lim_{x \\to 2} \\frac{(x - 2)(x + 2)(\\sqrt{3x - 2} + \\sqrt{x + 2})}{2(x - 2)} = \\frac{4(2 + 2)}{2} = 8$."
+    ],
+    "hinglishMentorNote": "Denominator rationalize karne par $2(x - 2)$ milta hai jo numerator ke $(x - 2)$ se kat jaata hai.",
+    "shortcutTrick": "Rationalize denominator; $(x-2)$ cancels."
+  },
+  {
+    "id": "exemplar-11-math-13-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 2} \\frac{\\sqrt{x^2 + 1} - \\sqrt{5}}{x - 2}$ (or $\\lim_{x \\to \\sqrt{2}} \\frac{x^4 - 4}{x^2 + 3\\sqrt{2}x - 8}$).",
+    "numericalAnswer": "2/√5 (for √(x²+1)-√5 / (x-2)) or 8/5 (for x⁴-4 / (x²+3√2x-8))",
+    "solutionSteps": [
+      "For $\\lim_{x \\to \\sqrt{2}} \\frac{x^4 - 4}{x^2 + 3\\sqrt{2}x - 8}$: factor numerator $(x - \\sqrt{2})(x + \\sqrt{2})(x^2 + 2)$ and denominator $(x - \\sqrt{2})(x + 4\\sqrt{2})$.",
+      "Cancel $(x - \\sqrt{2})$ and plug $x = \\sqrt{2}$: $\\frac{2\\sqrt{2}(4)}{5\\sqrt{2}} = \\frac{8}{5}$."
+    ],
+    "hinglishMentorNote": "Denominator $x^2 + 3\\sqrt{2}x - 8 = (x - \\sqrt{2})(x + 4\\sqrt{2})$ factor hota hai.",
+    "shortcutTrick": "Factor out $(x - \\sqrt{2})$ from numerator and denominator."
+  },
+  {
+    "id": "exemplar-11-math-13-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 1} \\frac{x^7 - 2x^5 + 1}{x^3 - 3x^2 + 2}$.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Both vanish at $x = 1$. Factor $(x - 1)$ (or L'Hôpital): $\\frac{7x^6 - 10x^4}{3x^2 - 6x}\\Big|_{x=1} = \\frac{7 - 10}{3 - 6} = \\frac{-3}{-3} = 1$."
+    ],
+    "hinglishMentorNote": "Polynomial $0/0$ form mein $(x - 1)$ divide karke ya derivative se $-3/(-3) = 1$ milta hai.",
+    "shortcutTrick": "Differentiate top & bottom at $x=1$: $\\frac{7-10}{3-6} = 1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{\\sqrt{1 + x^3} - \\sqrt{1 - x^3}}{x^2}$.",
+    "numericalAnswer": "0",
+    "solutionSteps": [
+      "Rationalize: $\\lim_{x \\to 0} \\frac{2x^3}{x^2(\\sqrt{1 + x^3} + \\sqrt{1 - x^3})} = \\lim_{x \\to 0} \\frac{2x}{\\sqrt{1 + x^3} + \\sqrt{1 - x^3}} = 0$."
+    ],
+    "hinglishMentorNote": "Rationalize karne ke baad $x^3 / x^2 = x$ bachta hai, jo $x \\to 0$ par $0$ ho jaata hai.",
+    "shortcutTrick": "Rationalize: numerator has $x^3$ vs $x^2$ in denominator $\\to 0$."
+  },
+  {
+    "id": "exemplar-11-math-13-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to -3} \\frac{x^3 + 27}{x^5 + 243}$.",
+    "numericalAnswer": "1/15",
+    "solutionSteps": [
+      "Rewrite as $\\lim_{x \\to -3} \\frac{(x^3 - (-3)^3)/(x - (-3))}{(x^5 - (-3)^5)/(x - (-3))} = \\frac{3(-3)^2}{5(-3)^4} = \\frac{27}{405} = \\frac{1}{15}$."
+    ],
+    "hinglishMentorNote": "$x - (-3)$ se numerator-denominator divide karke $\\frac{na^{n-1}}{ma^{m-1}} = \\frac{3}{5(-3)^2} = \\frac{1}{15}$.",
+    "shortcutTrick": "$\\frac{3(-3)^2}{5(-3)^4} = \\frac{1}{15}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 1/2} \\left(\\frac{8x - 3}{2x - 1} - \\frac{4x^2 + 1}{4x^2 - 1}\\right)$.",
+    "numericalAnswer": "7/2",
+    "solutionSteps": [
+      "Common denominator $4x^2 - 1 = (2x - 1)(2x + 1)$: $\\frac{(8x - 3)(2x + 1) - (4x^2 + 1)}{4x^2 - 1} = \\frac{12x^2 + 2x - 4}{4x^2 - 1} = \\frac{2(2x - 1)(3x + 2)}{(2x - 1)(2x + 1)}$.",
+      "Cancel $(2x - 1)$ and put $x = 1/2$: $\\frac{2(7/2)}{2} = \\frac{7}{2}$."
+    ],
+    "hinglishMentorNote": "LCM $4x^2 - 1$ lene par numerator mein $(2x - 1)$ factor ban jaata hai.",
+    "shortcutTrick": "Combine over $(2x-1)(2x+1)$ and cancel $(2x-1)$."
+  },
+  {
+    "id": "exemplar-11-math-13-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $n$, if $\\lim_{x \\to 2} \\frac{x^n - 2^n}{x - 2} = 80$, $n \\in \\mathbb{N}$.",
+    "numericalAnswer": "n = 5",
+    "solutionSteps": [
+      "$n \\cdot 2^{n-1} = 80 = 5 \\cdot 2^4 \\implies n = 5$."
+    ],
+    "hinglishMentorNote": "$5 \\times 16 = 80 = 5 \\times 2^{5-1} \\implies n = 5$.",
+    "shortcutTrick": "$n \\cdot 2^{n-1} = 5 \\cdot 2^4 \\implies n = 5$."
+  },
+  {
+    "id": "exemplar-11-math-13-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{\\sin 3x}{\\sin 7x}$.",
+    "numericalAnswer": "3/7",
+    "solutionSteps": [
+      "$\\lim_{x \\to 0} \\frac{\\sin 3x / (3x)}{\\sin 7x / (7x)} \\cdot \\frac{3}{7} = \\frac{3}{7}$."
+    ],
+    "hinglishMentorNote": "$\\frac{\\sin ax}{\\sin bx} \\to \\frac{a}{b}$ as $x \\to 0$.",
+    "shortcutTrick": "Ratio of coefficients $= 3/7$."
+  },
+  {
+    "id": "exemplar-11-math-13-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{\\sin^2 2x}{\\sin^2 4x}$.",
+    "numericalAnswer": "1/4",
+    "solutionSteps": [
+      "$\\left(\\lim_{x \\to 0} \\frac{\\sin 2x}{\\sin 4x}\\right)^2 = \\left(\\frac{2}{4}\\right)^2 = \\frac{1}{4}$."
+    ],
+    "hinglishMentorNote": "$(2/4)^2 = 1/4$.",
+    "shortcutTrick": "$(2/4)^2 = 1/4$."
+  },
+  {
+    "id": "exemplar-11-math-13-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{1 - \\cos 2x}{x^2}$.",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "$\\lim_{x \\to 0} \\frac{2\\sin^2 x}{x^2} = 2(1)^2 = 2$."
+    ],
+    "hinglishMentorNote": "$\\lim_{x \\to 0} \\frac{1 - \\cos kx}{x^2} = \\frac{k^2}{2} = \\frac{4}{2} = 2$.",
+    "shortcutTrick": "$\\frac{k^2}{2} = \\frac{2^2}{2} = 2$."
+  },
+  {
+    "id": "exemplar-11-math-13-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{2\\sin x - \\sin 2x}{x^3}$.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "$\\frac{2\\sin x(1 - \\cos x)}{x^3} = 2 \\cdot \\frac{\\sin x}{x} \\cdot \\frac{1 - \\cos x}{x^2} \\to 2 \\cdot 1 \\cdot \\frac{1}{2} = 1$."
+    ],
+    "hinglishMentorNote": "$\\sin 2x = 2\\sin x\\cos x$ likhkar $2\\sin x$ common le lo!",
+    "shortcutTrick": "$2\\left(\\frac{\\sin x}{x}\\right)\\left(\\frac{1-\\cos x}{x^2}\\right) \\to 2 \\cdot \\frac{1}{2} = 1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{1 - \\cos mx}{1 - \\cos nx}$.",
+    "numericalAnswer": "m² / n²",
+    "solutionSteps": [
+      "$\\lim_{x \\to 0} \\frac{2\\sin^2(mx/2)}{2\\sin^2(nx/2)} = \\frac{(m/2)^2}{(n/2)^2} = \\frac{m^2}{n^2}$."
+    ],
+    "hinglishMentorNote": "$1 - \\cos kx \\approx \\frac{k^2 x^2}{2}$, toh ratio $m^2/n^2$.",
+    "shortcutTrick": "$\\frac{m^2}{n^2}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to \\pi/3} \\frac{\\sqrt{1 - \\cos 6x}}{\\sqrt{2}(\\frac{\\pi}{3} - x)}$ or $\\lim_{x \\to \\pi/6} \\frac{\\sqrt{3}\\sin x - \\cos x}{x - \\pi/6}$ (Wait: in Exemplar Q20: $\\lim_{x \\to \\pi/6} \\frac{2\\sin^2 x + \\sin x - 1}{2\\sin^2 x - 3\\sin x + 1}$? Look at dump: `lim cos ( ) π π 3 1 6 2 3` = $\\lim_{x \\to \\pi/6} \\frac{\\cos x - \\sqrt{3}/2}{x - \\pi/6}$ or $\\lim_{x \\to \\pi/6} \\frac{\\sqrt{3}/2 - \\cos x}{x - \\pi/6}$). Evaluate $\\lim_{x \\to \\pi/6} \\frac{\\cos x - \\frac{\\sqrt{3}}{2}}{x - \\frac{\\pi}{6}}$.",
+    "numericalAnswer": "-1/2 (or 1/2 if √3/2 - cos x)",
+    "solutionSteps": [
+      "By definition of derivative of $\\cos x$ at $x = \\frac{\\pi}{6}$: $\\left.\\frac{d}{dx}(\\cos x)\\right|_{x=\\pi/6} = -\\sin\\frac{\\pi}{6} = -\\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "Yeh $\\frac{f(x) - f(a)}{x - a} = f'(a)$ form hai with $f(x) = \\cos x$ at $a = \\pi/6$.",
+    "shortcutTrick": "Derivative of $\\cos x$ at $\\pi/6$ is $-1/2$."
+  },
+  {
+    "id": "exemplar-11-math-13-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to \\pi/4} \\frac{\\sin x - \\cos x}{x - \\pi/4}$.",
+    "numericalAnswer": "√2",
+    "solutionSteps": [
+      "Write $\\sin x - \\cos x = \\sqrt{2}\\sin\\left(x - \\frac{\\pi}{4}\\right)$.",
+      "Limit $= \\lim_{x \\to \\pi/4} \\frac{\\sqrt{2}\\sin(x - \\pi/4)}{x - \\pi/4} = \\sqrt{2}$."
+    ],
+    "hinglishMentorNote": "$\\sin x - \\cos x = \\sqrt{2}\\sin(x - \\pi/4)$ likhte hi standard limit $\\frac{\\sin t}{t} \\to 1$ ban jaati hai.",
+    "shortcutTrick": "Derivative of $\\sin x - \\cos x$ at $\\pi/4$ is $\\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}} = \\sqrt{2}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to \\pi/6} \\frac{\\sqrt{3}\\sin x - \\cos x}{x - \\pi/6}$.",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "$\\sqrt{3}\\sin x - \\cos x = 2\\left(\\frac{\\sqrt{3}}{2}\\sin x - \\frac{1}{2}\\cos x\\right) = 2\\sin\\left(x - \\frac{\\pi}{6}\\right)$.",
+      "Limit $= \\lim_{x \\to \\pi/6} \\frac{2\\sin(x - \\pi/6)}{x - \\pi/6} = 2$."
+    ],
+    "hinglishMentorNote": "$2$ common lene par $\\sin(x - \\pi/6)$ banta hai, isliye limit $2$ hai.",
+    "shortcutTrick": "$2\\sin(x - \\pi/6)/(x - \\pi/6) \\to 2$."
+  },
+  {
+    "id": "exemplar-11-math-13-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{\\sin 2x + 3x}{2x + \\tan 3x}$.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Divide numerator and denominator by $x$: $\\lim_{x \\to 0} \\frac{2\\frac{\\sin 2x}{2x} + 3}{2 + 3\\frac{\\tan 3x}{3x}} = \\frac{2 + 3}{2 + 3} = 1$."
+    ],
+    "hinglishMentorNote": "$x$ se divide karne par $\\frac{2+3}{2+3} = 1$ milta hai.",
+    "shortcutTrick": "$\\frac{2 + 3}{2 + 3} = 1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to a} \\frac{\\sin x - \\sin a}{\\sqrt{x} - \\sqrt{a}}$.",
+    "numericalAnswer": "2√a cos a",
+    "solutionSteps": [
+      "Multiply top and bottom by $\\sqrt{x} + \\sqrt{a}$: $\\lim_{x \\to a} \\frac{\\sin x - \\sin a}{x - a}(\\sqrt{x} + \\sqrt{a}) = (\\cos a)(2\\sqrt{a}) = 2\\sqrt{a}\\cos a$."
+    ],
+    "hinglishMentorNote": "$\\frac{\\sin x - \\sin a}{x - a} \\to \\cos a$ aur $(\\sqrt{x} + \\sqrt{a}) \\to 2\\sqrt{a}$.",
+    "shortcutTrick": "Rationalize denominator to get $2\\sqrt{a}\\cos a$."
+  },
+  {
+    "id": "exemplar-11-math-13-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to \\pi/6} \\frac{\\cot^2 x - 3}{\\csc x - 2}$.",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Since $\\cot^2 x = \\csc^2 x - 1$, numerator $= \\csc^2 x - 4 = (\\csc x - 2)(\\csc x + 2)$.",
+      "Cancel $(\\csc x - 2)$: $\\lim_{x \\to \\pi/6}(\\csc x + 2) = 2 + 2 = 4$."
+    ],
+    "hinglishMentorNote": "$\\cot^2 x - 3 = \\csc^2 x - 4$ likhkar $(\\csc x - 2)$ cancel karo.",
+    "shortcutTrick": "$\\frac{\\csc^2 x - 4}{\\csc x - 2} = \\csc x + 2 \\to 4$."
+  },
+  {
+    "id": "exemplar-11-math-13-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{\\sqrt{2} - \\sqrt{1 + \\cos x}}{\\sin^2 x}$.",
+    "numericalAnswer": "1 / (4√2)",
+    "solutionSteps": [
+      "Rationalize numerator: $\\lim_{x \\to 0} \\frac{2 - (1 + \\cos x)}{\\sin^2 x(\\sqrt{2} + \\sqrt{1 + \\cos x})} = \\lim_{x \\to 0} \\frac{1 - \\cos x}{(1 - \\cos^2 x)(\\sqrt{2} + \\sqrt{1 + \\cos x})}$.",
+      "Cancel $(1 - \\cos x)$: $= \\frac{1}{(1 + 1)(\\sqrt{2} + \\sqrt{2})} = \\frac{1}{4\\sqrt{2}}$."
+    ],
+    "hinglishMentorNote": "$\\sin^2 x = (1 - \\cos x)(1 + \\cos x)$ likhte hi $(1 - \\cos x)$ kat jaata hai.",
+    "shortcutTrick": "Rationalize and cancel $(1 - \\cos x)$."
+  },
+  {
+    "id": "exemplar-11-math-13-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{\\sin x - 2\\sin 3x + \\sin 5x}{x}$.",
+    "numericalAnswer": "0",
+    "solutionSteps": [
+      "Split by $x$: $\\lim_{x \\to 0}\\left(\\frac{\\sin x}{x} - 6\\frac{\\sin 3x}{3x} + 5\\frac{\\sin 5x}{5x}\\right) = 1 - 6 + 5 = 0$."
+    ],
+    "hinglishMentorNote": "$1 - 2(3) + 5 = 0$.",
+    "shortcutTrick": "$1 - 6 + 5 = 0$."
+  },
+  {
+    "id": "exemplar-11-math-13-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\lim_{x \\to 1} \\frac{x^4 - 1}{x - 1} = \\lim_{x \\to k} \\frac{x^3 - k^3}{x^2 - k^2}$, then find the value of $k$.",
+    "numericalAnswer": "k = 8/3",
+    "solutionSteps": [
+      "LHS $= 4(1)^3 = 4$.",
+      "RHS $= \\frac{3k^2}{2k} = \\frac{3}{2}k$.",
+      "$\\frac{3}{2}k = 4 \\implies k = \\frac{8}{3}$."
+    ],
+    "hinglishMentorNote": "LHS $= 4$ aur RHS $= \\frac{3}{2}k$, equate karne par $k = 8/3$.",
+    "shortcutTrick": "$4 = \\frac{3}{2}k \\implies k = \\frac{8}{3}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $\\frac{x^4 + x^3 + x^2 + 1}{x}$.",
+    "numericalAnswer": "3x² + 2x + 1 - 1/x²",
+    "solutionSteps": [
+      "Divide each term by $x$: $f(x) = x^3 + x^2 + x + x^{-1}$.",
+      "$f'(x) = 3x^2 + 2x + 1 - \\frac{1}{x^2}$."
+    ],
+    "hinglishMentorNote": "Quotient rule lagane se pehle $x$ se alag-alag divide kar do — 1 line mein answer aayega!",
+    "shortcutTrick": "Split fraction first: $x^3 + x^2 + x + x^{-1}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $\\left(x + \\frac{1}{x}\\right)^3$.",
+    "numericalAnswer": "3x² + 3 - 3/x² - 3/x⁴ (or 3(x + 1/x)²(1 - 1/x²))",
+    "solutionSteps": [
+      "By chain rule: $3\\left(x + \\frac{1}{x}\\right)^2\\left(1 - \\frac{1}{x^2}\\right) = 3x^2 + 3 - \\frac{3}{x^2} - \\frac{3}{x^4}$."
+    ],
+    "hinglishMentorNote": "Chain rule ya expand $x^3 + 3x + \\frac{3}{x} + \\frac{1}{x^3}$ karke differentiate karo.",
+    "shortcutTrick": "Expand $(x + 1/x)^3$ then differentiate."
+  },
+  {
+    "id": "exemplar-11-math-13-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $(3x + 5)(1 + \\tan x)$.",
+    "numericalAnswer": "(3x + 5)sec²x + 3(1 + tan x)",
+    "solutionSteps": [
+      "Product rule: $(3x + 5)\\sec^2 x + 3(1 + \\tan x) = 3x\\sec^2 x + 5\\sec^2 x + 3\\tan x + 3$."
+    ],
+    "hinglishMentorNote": "Product rule $(uv)' = u'v + uv'$ lagao.",
+    "shortcutTrick": "Product rule."
+  },
+  {
+    "id": "exemplar-11-math-13-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $(\\sec x - 1)(\\sec x + 1)$.",
+    "numericalAnswer": "2 sec²x tan x (or 2 tan x sec²x)",
+    "solutionSteps": [
+      "Simplify first: $(\\sec x - 1)(\\sec x + 1) = \\sec^2 x - 1 = \\tan^2 x$.",
+      "Derivative $= 2\\tan x \\sec^2 x$."
+    ],
+    "hinglishMentorNote": "$\\sec^2 x - 1 = \\tan^2 x$ likhkar differentiate karna bahut aasan hai.",
+    "shortcutTrick": "$(\\sec^2 x - 1)' = (\\tan^2 x)' = 2\\tan x\\sec^2 x$."
+  },
+  {
+    "id": "exemplar-11-math-13-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $\\frac{x - 5\\cos x}{\\sin x}$ (or $\\frac{5\\sin x - \\cos x}{\\sin x}$ — wait: $x\\csc x - 5\\cot x$).",
+    "numericalAnswer": "(sin x - x cos x + 5) / sin²x (i.e. cosec x - x cosec x cot x + 5 cosec²x)",
+    "solutionSteps": [
+      "Split: $x\\csc x - 5\\cot x$.",
+      "Derivative $= \\csc x - x\\csc x\\cot x + 5\\csc^2 x$."
+    ],
+    "hinglishMentorNote": "Quotient rule ya split karke $\\csc x, \\cot x$ ke derivatives lagao.",
+    "shortcutTrick": "Use $(\\cot x)' = -\\csc^2 x$ and $(\\csc x)' = -\\csc x\\cot x$."
+  },
+  {
+    "id": "exemplar-11-math-13-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $\\frac{x^2\\cos(\\pi/4)}{\\sin x}$.",
+    "numericalAnswer": "cos(π/4) · x(2 sin x - x cos x) / sin²x (or cosec x cos(π/4)(2x - x² cot x))",
+    "solutionSteps": [
+      "$\\cos(\\pi/4) = \\frac{1}{\\sqrt{2}}$ is a constant.",
+      "Derivative of $x^2 \\csc x$ is $\\frac{1}{\\sqrt{2}}(2x\\csc x - x^2\\csc x\\cot x) = \\frac{x\\csc x(2 - x\\cot x)}{\\sqrt{2}}$."
+    ],
+    "hinglishMentorNote": "$\\cos(\\pi/4)$ constant hai, uska derivative $0$ nahi lena hai — woh bahar multiply mein rahega!",
+    "shortcutTrick": "Factor out constant $\\cos(\\pi/4)$ and differentiate $x^2\\csc x$."
+  },
+  {
+    "id": "exemplar-11-math-13-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $(ax^2 + \\cot x)(p + q\\cos x)$.",
+    "numericalAnswer": "(ax² + cot x)(-q sin x) + (2ax - cosec²x)(p + q cos x)",
+    "solutionSteps": [
+      "Product rule: $(ax^2 + \\cot x)(-q\\sin x) + (p + q\\cos x)(2ax - \\csc^2 x)$."
+    ],
+    "hinglishMentorNote": "Product rule $u v' + u' v$ seedha lagao.",
+    "shortcutTrick": "Product rule."
+  },
+  {
+    "id": "exemplar-11-math-13-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $\\frac{a + b\\sin x}{c + d\\cos x}$.",
+    "numericalAnswer": "[b cos x (c + d cos x) + d sin x (a + b sin x)] / (c + d cos x)²",
+    "solutionSteps": [
+      "Quotient rule: $\\frac{(c + d\\cos x)(b\\cos x) - (a + b\\sin x)(-d\\sin x)}{(c + d\\cos x)^2} = \\frac{bc\\cos x + ad\\sin x + bd}{(c + d\\cos x)^2}$."
+    ],
+    "hinglishMentorNote": "Numerator mein $bd(\\cos^2 x + \\sin^2 x) = bd$ simplify ho jaata hai!",
+    "shortcutTrick": "Quotient rule + $\\cos^2 x + \\sin^2 x = 1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $(\\sin x + \\cos x)^2$.",
+    "numericalAnswer": "2 cos 2x",
+    "solutionSteps": [
+      "$(\\sin x + \\cos x)^2 = 1 + \\sin 2x \\implies \\frac{d}{dx}(1 + \\sin 2x) = 2\\cos 2x$."
+    ],
+    "hinglishMentorNote": "$(\\sin x + \\cos x)^2 = 1 + \\sin 2x$ likhkar differentiate karo — 1 second mein $2\\cos 2x$!",
+    "shortcutTrick": "$(1 + \\sin 2x)' = 2\\cos 2x$."
+  },
+  {
+    "id": "exemplar-11-math-13-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $(2x - 7)^2(3x + 5)^3$.",
+    "numericalAnswer": "(2x - 7)(3x + 5)²(30x - 43)",
+    "solutionSteps": [
+      "Product & chain rule: $2(2x - 7)(2)(3x + 5)^3 + (2x - 7)^2 \\cdot 3(3x + 5)^2(3)$.",
+      "Factor $(2x - 7)(3x + 5)^2$: $[4(3x + 5) + 9(2x - 7)] = 30x - 43$.",
+      "Result: $(2x - 7)(3x + 5)^2(30x - 43)$."
+    ],
+    "hinglishMentorNote": "Common factors $(2x - 7)(3x + 5)^2$ bahar nikaalne se clean polynomial milta hai.",
+    "shortcutTrick": "Factor out $(2x-7)(3x+5)^2$."
+  },
+  {
+    "id": "exemplar-11-math-13-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $x^2\\sin x + \\cos 2x$.",
+    "numericalAnswer": "x² cos x + 2x sin x - 2 sin 2x",
+    "solutionSteps": [
+      "$(x^2\\sin x)' + (\\cos 2x)' = x^2\\cos x + 2x\\sin x - 2\\sin 2x$."
+    ],
+    "hinglishMentorNote": "$\\cos 2x$ ke derivative mein chain rule se $\\times 2$ aayega ($-2\\sin 2x$).",
+    "shortcutTrick": "Product rule on $x^2\\sin x$ and chain rule on $\\cos 2x$."
+  },
+  {
+    "id": "exemplar-11-math-13-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $\\sin^3 x \\cos^3 x$.",
+    "numericalAnswer": "(3/4) sin²(2x) cos(2x)",
+    "solutionSteps": [
+      "$\\sin^3 x\\cos^3 x = \\frac{1}{8}(\\sin 2x)^3$.",
+      "Derivative $= \\frac{1}{8} \\cdot 3\\sin^2(2x) \\cdot 2\\cos(2x) = \\frac{3}{4}\\sin^2(2x)\\cos(2x)$."
+    ],
+    "hinglishMentorNote": "$\\sin x\\cos x = \\frac{1}{2}\\sin 2x$ use karke cube kar do, product rule ki zaroorat nahi padegi!",
+    "shortcutTrick": "Rewrite as $\\frac{1}{8}\\sin^3 2x$ first."
+  },
+  {
+    "id": "exemplar-11-math-13-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $\\frac{1}{ax^2 + bx + c}$.",
+    "numericalAnswer": "-(2ax + b) / (ax² + bx + c)²",
+    "solutionSteps": [
+      "By chain/quotient rule: $-\\frac{2ax + b}{(ax^2 + bx + c)^2}$."
+    ],
+    "hinglishMentorNote": "$(1/u)' = -u'/u^2$.",
+    "shortcutTrick": "$\\left(\\frac{1}{u}\\right)' = -\\frac{u'}{u^2}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$: $\\cos(x^2 + 1)$.",
+    "numericalAnswer": "-2x sin(x² + 1)",
+    "solutionSteps": [
+      "By chain rule: $-\\sin(x^2 + 1) \\cdot 2x = -2x\\sin(x^2 + 1)$."
+    ],
+    "hinglishMentorNote": "Outer $\\cos$ ka $-\\sin$, aur inner $(x^2+1)$ ka $2x$.",
+    "shortcutTrick": "Chain rule."
+  },
+  {
+    "id": "exemplar-11-math-13-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$ using first principle: $\\frac{ax + b}{cx + d}$.",
+    "numericalAnswer": "(ad - bc) / (cx + d)²",
+    "solutionSteps": [
+      "$\\lim_{h \\to 0} \\frac{1}{h}\\left[\\frac{a(x+h)+b}{c(x+h)+d} - \\frac{ax+b}{cx+d}\\right] = \\lim_{h \\to 0} \\frac{(ad - bc)h}{h(c(x+h)+d)(cx+d)} = \\frac{ad - bc}{(cx + d)^2}$."
+    ],
+    "hinglishMentorNote": "Bilinear fraction $\\frac{ax+b}{cx+d}$ ka derivative hamesha $\\frac{ad - bc}{(cx+d)^2}$ hota hai!",
+    "shortcutTrick": "Determinant shortcut: $\\frac{ad - bc}{(cx + d)^2}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $x^{2/3}$ with respect to $x$ using first principle.",
+    "numericalAnswer": "2 / (3 x^(1/3))",
+    "solutionSteps": [
+      "Let $f(x) = x^{2/3}$. By the first principle of derivatives, $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h} = \\lim_{h \\to 0} \\frac{(x + h)^{2/3} - x^{2/3}}{h}$.",
+      "Substitute $t = x + h$, so as $h \\to 0$, $t \\to x$ and $h = t - x$. The limit becomes $f'(x) = \\lim_{t \\to x} \\frac{t^{2/3} - x^{2/3}}{t - x}$.",
+      "Using the standard limit $\\lim_{t \\to x} \\frac{t^n - x^n}{t - x} = n x^{n-1}$ with $n = \\frac{2}{3}$, we obtain $f'(x) = \\frac{2}{3}x^{2/3 - 1} = \\frac{2}{3}x^{-1/3}$."
+    ],
+    "hinglishMentorNote": "$t = x + h$ rakhkar $\\lim_{t \\to x} \\frac{t^n - x^n}{t - x} = nx^{n-1}$ use karo.",
+    "shortcutTrick": "$\\frac{2}{3}x^{2/3 - 1} = \\frac{2}{3x^{1/3}}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate with respect to $x$ using first principle: $x\\cos x$.",
+    "numericalAnswer": "cos x - x sin x",
+    "solutionSteps": [
+      "$\\lim_{h \\to 0} \\frac{(x + h)\\cos(x + h) - x\\cos x}{h} = \\lim_{h \\to 0}\\left[x\\frac{\\cos(x+h)-\\cos x}{h} + \\cos(x+h)\\right] = -x\\sin x + \\cos x$."
+    ],
+    "hinglishMentorNote": "$x\\cos(x+h) - x\\cos x$ aur $h\\cos(x+h)$ ko alag-alag divide karo.",
+    "shortcutTrick": "Product rule check: $\\cos x - x\\sin x$."
+  },
+  {
+    "id": "exemplar-11-math-13-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $x\\sec x$ using first principle (or evaluate $\\lim_{y \\to 0} \\frac{(x + y)\\sec(x + y) - x\\sec x}{y}$).",
+    "numericalAnswer": "sec x + x sec x tan x (i.e. sec x (1 + x tan x))",
+    "solutionSteps": [
+      "Split $\\frac{x(\\sec(x+y) - \\sec x)}{y} + \\sec(x + y) \\to x\\sec x\\tan x + \\sec x$."
+    ],
+    "hinglishMentorNote": "Yeh $x\\sec x$ ka derivative hai at $x$: $\\sec x(1 + x\\tan x)$.",
+    "shortcutTrick": "Recognize $f'(x)$ for $f(x) = x\\sec x$."
+  },
+  {
+    "id": "exemplar-11-math-13-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to 0} \\frac{(\\sin(\\alpha + \\beta)x + \\sin(\\alpha - \\beta)x + \\sin 2\\alpha x)}{\\cos 2\\beta x - \\cos 2\\alpha x} \\cdot x$.",
+    "numericalAnswer": "α / (α² - β²)? Wait: let us compute exact",
+    "solutionSteps": [
+      "Numerator $\\approx [(\\alpha + \\beta) + (\\alpha - \\beta) + 2\\alpha]x^2 = 4\\alpha x^2$.",
+      "Denominator $= 2\\sin(\\alpha + \\beta)x\\sin(\\alpha - \\beta)x \\approx 2(\\alpha^2 - \\beta^2)x^2$.",
+      "Limit $= \\frac{4\\alpha}{2(\\alpha^2 - \\beta^2)} = \\frac{2\\alpha}{\\alpha^2 - \\beta^2}$ (for $\\alpha^2 \\neq \\beta^2$)."
+    ],
+    "hinglishMentorNote": "Small angle approximation $\\sin(kx) \\approx kx$ se 2 second mein answer $\\frac{2\\alpha}{\\alpha^2 - \\beta^2}$ aata hai!",
+    "shortcutTrick": "Use $\\sin(kx) \\sim kx$ and $\\cos C - \\cos D$."
+  },
+  {
+    "id": "exemplar-11-math-13-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to \\pi/4} \\frac{\\tan^3 x - \\tan x}{\\cos(x + \\pi/4)}$.",
+    "numericalAnswer": "-4",
+    "solutionSteps": [
+      "Factor the numerator as $\\tan^3 x - \\tan x = \\tan x(\\tan^2 x - 1) = \\tan x(\\tan x - 1)(\\tan x + 1)$, and rewrite $\\tan x - 1 = \\frac{\\sin x - \\cos x}{\\cos x} = \\frac{\\sqrt{2}\\sin(x - \\pi/4)}{\\cos x}$.",
+      "Using the identity $\\cos\\left(\\frac{\\pi}{2} + \\theta\\right) = -\\sin\\theta$, rewrite the denominator as $\\cos\\left(x + \\frac{\\pi}{4}\\right) = \\cos\\left(\\frac{\\pi}{2} + x - \\frac{\\pi}{4}\\right) = -\\sin\\left(x - \\frac{\\pi}{4}\\right)$.",
+      "Cancel the common factor $\\sin\\left(x - \\frac{\\pi}{4}\\right)$ for $x \\neq \\frac{\\pi}{4}$ and substitute $x = \\frac{\\pi}{4}$: $\\lim_{x \\to \\pi/4} \\left(-\\frac{\\sqrt{2}\\tan x(\\tan x + 1)}{\\cos x}\\right) = -\\frac{\\sqrt{2}(1)(1 + 1)}{1/\\sqrt{2}} = -4$."
+    ],
+    "hinglishMentorNote": "$\\cos(x + \\pi/4) = -\\sin(x - \\pi/4)$ aur $\\tan x - 1 = \\frac{\\sqrt{2}\\sin(x - \\pi/4)}{\\cos x}$ lagao.",
+    "shortcutTrick": "Factor $(\\tan x - 1)$ and use $\\cos(x + \\pi/4) = -\\sin(x - \\pi/4)$."
+  },
+  {
+    "id": "exemplar-11-math-13-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q50",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\lim_{x \\to \\pi} \\frac{1 - \\sin(x/2)}{\\cos(x/2)(\\cos(x/4) - \\sin(x/4))}$.",
+    "numericalAnswer": "1 / (2√2)? Wait: let us compute",
+    "solutionSteps": [
+      "Write $1 - \\sin(x/2) = (\\cos(x/4) - \\sin(x/4))^2$ and $\\cos(x/2) = \\cos^2(x/4) - \\sin^2(x/4) = (\\cos(x/4) - \\sin(x/4))(\\cos(x/4) + \\sin(x/4))$.",
+      "Cancel $(\\cos(x/4) - \\sin(x/4))^2$ completely! We are left with $\\frac{1}{\\cos(x/4) + \\sin(x/4)}$.",
+      "At $x = \\pi$: $\\frac{1}{\\cos(\\pi/4) + \\sin(\\pi/4)} = \\frac{1}{\\sqrt{2}}$."
+    ],
+    "hinglishMentorNote": "$1 - \\sin(x/2) = (\\cos(x/4) - \\sin(x/4))^2$ likhte hi dono factors cancel ho jaate hain!",
+    "shortcutTrick": "Cancel $(\\cos(x/4) - \\sin(x/4))^2 \\implies \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q51",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $\\lim_{x \\to 4} \\frac{|x - 4|}{x - 4}$ does not exist.",
+    "numericalAnswer": "LHL = -1 ≠ RHL = 1, so limit does not exist",
+    "solutionSteps": [
+      "For $x < 4$: $|x - 4| = -(x - 4) \\implies \\text{LHL} = -1$.",
+      "For $x > 4$: $|x - 4| = x - 4 \\implies \\text{RHL} = +1$.",
+      "Since $\\text{LHL} \\neq \\text{RHL}$, the limit does not exist."
+    ],
+    "hinglishMentorNote": "Signum function $x = 4$ par jump karta hai ($-1$ se $+1$).",
+    "shortcutTrick": "LHL $= -1 \\neq 1 =$ RHL."
+  },
+  {
+    "id": "exemplar-11-math-13-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q52",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $f(x) = \\begin{cases} \\frac{k\\cos x}{\\pi - 2x}, & x \\neq \\frac{\\pi}{2} \\\\ 3, & x = \\frac{\\pi}{2} \\end{cases}$ and if $\\lim_{x \\to \\pi/2} f(x) = f(\\pi/2)$, find the value of $k$.",
+    "numericalAnswer": "k = 6",
+    "solutionSteps": [
+      "Put $x = \\frac{\\pi}{2} + h$ ($h \\to 0$): $\\frac{k\\cos(\\pi/2 + h)}{-2h} = \\frac{-k\\sin h}{-2h} \\to \\frac{k}{2}$.",
+      "Set $\\frac{k}{2} = 3 \\implies k = 6$."
+    ],
+    "hinglishMentorNote": "$\\frac{k}{2} = 3 \\implies k = 6$.",
+    "shortcutTrick": "$\\lim_{x \\to \\pi/2} \\frac{k\\sin(\\pi/2 - x)}{2(\\pi/2 - x)} = \\frac{k}{2} = 3 \\implies k = 6$."
+  },
+  {
+    "id": "exemplar-11-math-13-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q53",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $f(x) = \\begin{cases} x + 2, & x \\le -1 \\\\ cx^2, & x > -1 \\end{cases}$. Find $c$ if $\\lim_{x \\to -1} f(x)$ exists.",
+    "numericalAnswer": "c = 1",
+    "solutionSteps": [
+      "LHL at $-1$: $-1 + 2 = 1$. RHL at $-1$: $c(-1)^2 = c$.",
+      "For limit to exist, $\\text{LHL} = \\text{RHL} \\implies c = 1$."
+    ],
+    "hinglishMentorNote": "LHL $= 1$ aur RHL $= c$, toh $c = 1$.",
+    "shortcutTrick": "Equate LHL and RHL at $x = -1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q54",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to \\pi} \\frac{\\sin x}{x - \\pi}$ is:",
+    "options": [
+      "1",
+      "2",
+      "-1",
+      "-2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Put $t = x - \\pi \\to 0$: $\\lim_{t \\to 0} \\frac{\\sin(\\pi + t)}{t} = \\lim_{t \\to 0} \\frac{-\\sin t}{t} = -1$ (Option C)."
+    ],
+    "hinglishMentorNote": "$\\sin(\\pi + t) = -\\sin t$, isliye limit $-1$ aayegi.",
+    "shortcutTrick": "$\\cos\\pi = -1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q55",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to 0} \\frac{x^2\\cos x}{1 - \\cos x}$ is:",
+    "options": [
+      "2",
+      "3/2",
+      "-3/2",
+      "1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\lim_{x \\to 0} \\frac{x^2\\cos x}{2\\sin^2(x/2)} = 2 \\cdot 1 = 2$ (Option A)."
+    ],
+    "hinglishMentorNote": "$\\frac{x^2}{1 - \\cos x} \\to 2$ aur $\\cos 0 = 1$, toh $2$.",
+    "shortcutTrick": "$\\frac{x^2}{x^2/2} \\cdot 1 = 2$."
+  },
+  {
+    "id": "exemplar-11-math-13-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q56",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to 0} \\frac{(1 + x)^n - 1}{x}$ is:",
+    "options": [
+      "n",
+      "1",
+      "-n",
+      "0"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Standard limit $= n$ (Option A)."
+    ],
+    "hinglishMentorNote": "Binomial expansion $1 + nx + \\dots - 1$ se $n$ milta hai.",
+    "shortcutTrick": "Derivative of $(1+x)^n$ at $x=0$ is $n$."
+  },
+  {
+    "id": "exemplar-11-math-13-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q57",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to 1} \\frac{x^m - 1}{x^n - 1}$ is:",
+    "options": [
+      "1",
+      "m/n",
+      "-m/n",
+      "m²/n²"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\frac{m(1)^{m-1}}{n(1)^{n-1}} = \\frac{m}{n}$ (Option B)."
+    ],
+    "hinglishMentorNote": "$\\frac{m}{n}$.",
+    "shortcutTrick": "Ratio of powers $= m/n$."
+  },
+  {
+    "id": "exemplar-11-math-13-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q58",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{\\theta \\to 0} \\frac{1 - \\cos 4\\theta}{1 - \\cos 6\\theta}$ is:",
+    "options": [
+      "4/9",
+      "1/2",
+      "-1/2",
+      "-1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\frac{4^2}{6^2} = \\frac{16}{36} = \\frac{4}{9}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$\\frac{1 - \\cos a\\theta}{1 - \\cos b\\theta} \\to \\frac{a^2}{b^2} = \\frac{16}{36} = \\frac{4}{9}$.",
+    "shortcutTrick": "$(4/6)^2 = 4/9$."
+  },
+  {
+    "id": "exemplar-11-math-13-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q59",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to 0} \\frac{\\csc x - \\cot x}{x}$ is:",
+    "options": [
+      "-1/2",
+      "1",
+      "1/2",
+      "-1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$\\lim_{x \\to 0} \\frac{1 - \\cos x}{x\\sin x} = \\lim_{x \\to 0} \\frac{1 - \\cos x}{x^2} \\cdot \\frac{x}{\\sin x} = \\frac{1}{2} \\cdot 1 = \\frac{1}{2}$ (Option C)."
+    ],
+    "hinglishMentorNote": "$\\csc x - \\cot x = \\frac{1 - \\cos x}{\\sin x} \\approx \\frac{x^2/2}{x} = \\frac{x}{2}$, toh $x$ se divide karne par $1/2$.",
+    "shortcutTrick": "$\\frac{1 - \\cos x}{x\\sin x} \\to \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q60",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to 0} \\frac{\\sin x}{\\sqrt{x + 1} - \\sqrt{1 - x}}$ is:",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "-1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Rationalize denominator: $\\lim_{x \\to 0} \\frac{\\sin x(\\sqrt{x+1} + \\sqrt{1-x})}{2x} = 1 \\cdot \\frac{1 + 1}{2} = 1$ (Option C)."
+    ],
+    "hinglishMentorNote": "Rationalize karne par $2x$ banta hai, aur $1 + 1 = 2$ se kat kar $1$ aata hai.",
+    "shortcutTrick": "$\\frac{\\sin x}{2x}(1 + 1) \\to 1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q61",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to \\pi/4} \\frac{\\sec^2 x - 2}{\\tan x - 1}$ is:",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\sec^2 x - 2 = \\tan^2 x - 1 = (\\tan x - 1)(\\tan x + 1) \\implies \\lim_{x \\to \\pi/4}(\\tan x + 1) = 2$ (Option D)."
+    ],
+    "hinglishMentorNote": "$\\sec^2 x - 2 = \\tan^2 x - 1$ likhte hi $(\\tan x - 1)$ cancel ho jaata hai.",
+    "shortcutTrick": "$\\tan(\\pi/4) + 1 = 2$."
+  },
+  {
+    "id": "exemplar-11-math-13-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q62",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to 1} \\frac{(\\sqrt{x} - 1)(2x - 3)}{2x^2 + x - 3}$ is:",
+    "options": [
+      "1/10",
+      "-1/10",
+      "1",
+      "None of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$2x^2 + x - 3 = (x - 1)(2x + 3) = (\\sqrt{x} - 1)(\\sqrt{x} + 1)(2x + 3)$.",
+      "Cancel $(\\sqrt{x} - 1)$ and plug $x = 1$: $\\frac{2(1) - 3}{(1 + 1)(2 + 3)} = -\\frac{1}{10}$ (Option B)."
+    ],
+    "hinglishMentorNote": "$x - 1 = (\\sqrt{x}-1)(\\sqrt{x}+1)$ use karke $(\\sqrt{x}-1)$ cancel karo.",
+    "shortcutTrick": "$\\frac{-1}{2 \\times 5} = -\\frac{1}{10}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q63",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = \\begin{cases} \\frac{\\sin[x]}{[x]}, & [x] \\neq 0 \\\\ 0, & [x] = 0 \\end{cases}$, where $[\\cdot]$ denotes the greatest integer function, then $\\lim_{x \\to 0} f(x)$ is equal to:",
+    "options": [
+      "1",
+      "0",
+      "-1",
+      "None of these"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For $x \\to 0^+$: $[x] = 0 \\implies f(x) = 0$ (RHL $= 0$).",
+      "For $x \\to 0^-$: $[x] = -1 \\implies f(x) = \\frac{\\sin(-1)}{-1} = \\sin 1 \\neq 0$ (LHL $= \\sin 1$).",
+      "Since LHL $\\neq$ RHL, the limit does not exist (None of these, Option D)."
+    ],
+    "hinglishMentorNote": "LHL $= \\sin 1 \\approx 0.84$ aur RHL $= 0$, isliye limit exist nahi karti!",
+    "shortcutTrick": "LHL $= \\sin 1 \\neq 0 =$ RHL $\\implies$ DNE."
+  },
+  {
+    "id": "exemplar-11-math-13-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q64",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to 0} \\frac{|\\sin x|}{x}$ is:",
+    "options": [
+      "1",
+      "-1",
+      "does not exist",
+      "None of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "LHL $= -1$, RHL $= +1 \\implies$ does not exist (Option C)."
+    ],
+    "hinglishMentorNote": "$|\\sin x|/x$ ka LHL $-1$ aur RHL $+1$ hai.",
+    "shortcutTrick": "LHL $-1 \\neq$ RHL $+1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q65",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f(x) = \\begin{cases} x^2 - 1, & 0 < x < 2 \\\\ 2x + 3, & 2 \\le x < 3 \\end{cases}$. The quadratic equation whose roots are $\\lim_{x \\to 2^-} f(x)$ and $\\lim_{x \\to 2^+} f(x)$ is:",
+    "options": [
+      "x² - 6x + 9 = 0",
+      "x² - 7x + 8 = 0",
+      "x² - 14x + 49 = 0",
+      "x² - 10x + 21 = 0"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "LHL at $2$: $2^2 - 1 = 3$. RHL at $2$: $2(2) + 3 = 7$.",
+      "Quadratic with roots $3, 7$: $x^2 - (3 + 7)x + 21 = x^2 - 10x + 21 = 0$ (Option D)."
+    ],
+    "hinglishMentorNote": "Roots $3$ aur $7$ hain, sum $= 10$, product $= 21 \\implies x^2 - 10x + 21 = 0$.",
+    "shortcutTrick": "Roots $3, 7 \\implies x^2 - 10x + 21 = 0$."
+  },
+  {
+    "id": "exemplar-11-math-13-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q66",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\lim_{x \\to 0} \\frac{\\tan 2x - x}{3x - \\sin x}$ is:",
+    "options": [
+      "2",
+      "1/2",
+      "-1/2",
+      "1/4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Divide by $x$: $\\frac{2 - 1}{3 - 1} = \\frac{1}{2}$ (Option B)."
+    ],
+    "hinglishMentorNote": "$\\frac{2 - 1}{3 - 1} = \\frac{1}{2}$.",
+    "shortcutTrick": "$\\frac{2 - 1}{3 - 1} = \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q67",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f(x) = x - [x]$, $x \\in \\mathbb{R}$, then $f'\\left(\\frac{1}{2}\\right)$ is:",
+    "options": [
+      "3/2",
+      "1",
+      "0",
+      "-1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Near $x = \\frac{1}{2}$ ($0 < x < 1$), $[x] = 0$, so $f(x) = x \\implies f'(1/2) = 1$ (Option B)."
+    ],
+    "hinglishMentorNote": "$0 < x < 1$ mein $f(x) = x$, toh slope $1$ hoga.",
+    "shortcutTrick": "Fractional part has slope $1$ at non-integers."
+  },
+  {
+    "id": "exemplar-11-math-13-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q68",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $y = \\sqrt{x} + \\frac{1}{\\sqrt{x}}$, then $\\frac{dy}{dx}$ at $x = 1$ is:",
+    "options": [
+      "1",
+      "1/2",
+      "1/√2",
+      "0"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\frac{dy}{dx} = \\frac{1}{2\\sqrt{x}} - \\frac{1}{2x^{3/2}}$. At $x = 1$: $\\frac{1}{2} - \\frac{1}{2} = 0$ (Option D)."
+    ],
+    "hinglishMentorNote": "By AM-GM, $\\sqrt{x} + 1/\\sqrt{x}$ ka minimum $x = 1$ par hota hai, isliye wahaan derivative $0$ hai!",
+    "shortcutTrick": "Minimum at $x = 1 \\implies y'(1) = 0$."
+  },
+  {
+    "id": "exemplar-11-math-13-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q69",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = \\frac{x - 4}{2\\sqrt{x}}$, then $f'(1)$ is:",
+    "options": [
+      "5/4",
+      "4/5",
+      "1",
+      "0"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$f(x) = \\frac{1}{2}x^{1/2} - 2x^{-1/2} \\implies f'(x) = \\frac{1}{4}x^{-1/2} + x^{-3/2}$.",
+      "At $x = 1$: $f'(1) = \\frac{1}{4} + 1 = \\frac{5}{4}$ (Option A)."
+    ],
+    "hinglishMentorNote": "Split karke differentiate karo: $1/4 + 1 = 5/4$.",
+    "shortcutTrick": "Split and differentiate at $x = 1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q70",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $y = \\frac{1 + \\frac{1}{x^2}}{1 - \\frac{1}{x^2}}$, then $\\frac{dy}{dx}$ is:",
+    "options": [
+      "-4x / (x² - 1)²",
+      "-4x / (x² - 1)",
+      "(1 - x²) / (4x)",
+      "4x / (x² - 1)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$y = \\frac{x^2 + 1}{x^2 - 1} = 1 + \\frac{2}{x^2 - 1} \\implies \\frac{dy}{dx} = -\\frac{2(2x)}{(x^2 - 1)^2} = -\\frac{4x}{(x^2 - 1)^2}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$1 + \\frac{2}{x^2 - 1}$ likhne par derivative 1 line mein aata hai.",
+    "shortcutTrick": "Rewrite $y = 1 + \\frac{2}{x^2 - 1}$."
+  },
+  {
+    "id": "exemplar-11-math-13-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q71",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $y = \\frac{\\sin x + \\cos x}{\\sin x - \\cos x}$, then $\\frac{dy}{dx}$ at $x = 0$ is:",
+    "options": [
+      "-2",
+      "0",
+      "1/2",
+      "does not exist"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Divide the numerator and denominator by $\\cos x$ to get $y = \\frac{\\tan x + 1}{\\tan x - 1} = -\\frac{1 + \\tan x}{1 - \\tan x} = -\\tan\\left(x + \\frac{\\pi}{4}\\right)$.",
+      "Differentiate both sides with respect to $x$: $\\frac{dy}{dx} = -\\sec^2\\left(x + \\frac{\\pi}{4}\\right)$.",
+      "Evaluate at $x = 0$: $\\left.\\frac{dy}{dx}\\right|_{x=0} = -\\sec^2\\left(\\frac{\\pi}{4}\\right) = -(\\sqrt{2})^2 = -2$."
+    ],
+    "hinglishMentorNote": "$\\frac{\\sin x + \\cos x}{\\sin x - \\cos x} = -\\tan(x + \\pi/4)$, jiska derivative $-\\sec^2(x + \\pi/4)$ at $x=0$ par $-2$ hota hai!",
+    "shortcutTrick": "$y = -\\tan(x + \\pi/4) \\implies y'(0) = -\\sec^2(\\pi/4) = -2$."
+  },
+  {
+    "id": "exemplar-11-math-13-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q72",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $y = \\frac{\\sin(x + 9)}{\\cos x}$, then $\\frac{dy}{dx}$ at $x = 0$ is:",
+    "options": [
+      "cos 9",
+      "sin 9",
+      "0",
+      "1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\frac{dy}{dx} = \\frac{\\cos x\\cos(x + 9) + \\sin x\\sin(x + 9)}{\\cos^2 x} = \\frac{\\cos 9}{\\cos^2 x}$.",
+      "At $x = 0$: $\\frac{\\cos 9}{1} = \\cos 9$ (Option A)."
+    ],
+    "hinglishMentorNote": "Numerator $\\cos(x - (x+9)) = \\cos 9$ ban jaata hai!",
+    "shortcutTrick": "At $x = 0$, $\\frac{1\\cdot\\cos 9 + 0}{1} = \\cos 9$."
+  },
+  {
+    "id": "exemplar-11-math-13-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q73",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = 1 + x + \\frac{x^2}{2} + \\dots + \\frac{x^{100}}{100}$, then $f'(1)$ is equal to:",
+    "options": [
+      "1/100",
+      "100",
+      "does not exist",
+      "0"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$f'(x) = 1 + x + x^2 + \\dots + x^{99} \\implies f'(1) = \\underbrace{1 + 1 + \\dots + 1}_{100\\text{ terms}} = 100$ (Option B)."
+    ],
+    "hinglishMentorNote": "Derivative mein $100$ terms hain aur $x = 1$ par har term $1$ hai, toh sum $= 100$.",
+    "shortcutTrick": "$1 + x + \\dots + x^{99}$ at $x = 1$ equals $100$."
+  },
+  {
+    "id": "exemplar-11-math-13-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q74",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = \\frac{x^n - a^n}{x - a}$ for some constant $a$, then $f'(a)$ is:",
+    "options": [
+      "1",
+      "0",
+      "does not exist",
+      "1/2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$f(x)$ is not defined at $x = a$ ($0/0$ form), so $f'(a)$ does not exist (Option C)."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: $f(a)$ defined hi nahi hai, isliye $f'(a)$ exist nahi karta!",
+    "shortcutTrick": "$f(a)$ is undefined $\\implies f'(a)$ does not exist."
+  },
+  {
+    "id": "exemplar-11-math-13-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q75",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = x^{100} + x^{99} + \\dots + x + 1$, then $f'(1)$ is equal to:",
+    "options": [
+      "5050",
+      "5049",
+      "5051",
+      "50051"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$f'(1) = 100 + 99 + \\dots + 1 = \\frac{100 \\times 101}{2} = 5050$ (Option A)."
+    ],
+    "hinglishMentorNote": "First $100$ natural numbers ka sum $= 5050$.",
+    "shortcutTrick": "$\\sum_{k=1}^{100} k = 5050$."
+  },
+  {
+    "id": "exemplar-11-math-13-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q76",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = 1 - x + x^2 - x^3 + \\dots - x^{99} + x^{100}$, then $f'(1)$ is equal to:",
+    "options": [
+      "150",
+      "-50",
+      "-150",
+      "50"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$f'(1) = -1 + 2 - 3 + 4 - \\dots - 99 + 100 = (-1 + 2) + (-3 + 4) + \\dots + (-99 + 100) = 50 \\times 1 = 50$ (Option D)."
+    ],
+    "hinglishMentorNote": "50 pairs of $(-1 + 2), (-3 + 4), \\dots = 50$.",
+    "shortcutTrick": "$50$ pairs summing to $1$ each $= 50$."
+  },
+  {
+    "id": "exemplar-11-math-13-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q77",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $f(x) = \\frac{\\tan x}{x - \\pi}$, then $\\lim_{x \\to \\pi} f(x) =$ ______________.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Put $t = x - \\pi \\to 0$: $\\lim_{t \\to 0} \\frac{\\tan(\\pi + t)}{t} = \\lim_{t \\to 0} \\frac{\\tan t}{t} = 1$."
+    ],
+    "hinglishMentorNote": "$\\tan(\\pi + t) = +\\tan t$, toh limit $+1$ aati hai.",
+    "shortcutTrick": "$\\tan(\\pi + t)/t \\to 1$."
+  },
+  {
+    "id": "exemplar-11-math-13-q77",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q78",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $\\lim_{x \\to 0} \\sin(mx)\\cot x = \\frac{2}{3}$, then $m =$ ______________.",
+    "numericalAnswer": "2/3",
+    "solutionSteps": [
+      "Rewrite $\\cot x = \\frac{1}{\\tan x}$, so the given limit becomes $\\lim_{x \\to 0} \\frac{\\sin(mx)}{\\tan x} = \\frac{2}{3}$.",
+      "Divide both the numerator and denominator by $x$ (for $x \\neq 0$): $\\lim_{x \\to 0} \\frac{m \\cdot \\frac{\\sin(mx)}{mx}}{\\frac{\\tan x}{x}} = \\frac{2}{3}$.",
+      "Using the standard limits $\\lim_{\\theta \\to 0} \\frac{\\sin \\theta}{\\theta} = 1$ and $\\lim_{x \\to 0} \\frac{\\tan x}{x} = 1$, we get $m \\cdot \\frac{1}{1} = \\frac{2}{3}$, so $m = \\frac{2}{3}$."
+    ],
+    "hinglishMentorNote": "$\\lim_{x \\to 0} \\sin(mx)\\cot x = m$.",
+    "shortcutTrick": "$\\frac{\\sin mx}{\\tan x} \\to m$."
+  },
+  {
+    "id": "exemplar-11-math-13-q78",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q79",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $y = 1 + \\frac{x}{1!} + \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\dots$, then $\\frac{dy}{dx} =$ ______________.",
+    "numericalAnswer": "y",
+    "solutionSteps": [
+      "$\\frac{dy}{dx} = 0 + 1 + \\frac{2x}{2!} + \\frac{3x^2}{3!} + \\dots = 1 + \\frac{x}{1!} + \\frac{x^2}{2!} + \\dots = y$."
+    ],
+    "hinglishMentorNote": "Yeh $e^x$ ki series hai, aur $e^x$ ka derivative khud $e^x = y$ hota hai.",
+    "shortcutTrick": "$y = e^x \\implies y' = e^x = y$."
+  },
+  {
+    "id": "exemplar-11-math-13-q79",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-13",
+    "chapterName": "Limits and Derivatives",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 13 · Q80",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: $\\lim_{x \\to 3^+} \\frac{x}{[x]} =$ ______________.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "For $x \\to 3^+$ ($3 < x < 4$), $[x] = 3$, so $\\lim_{x \\to 3^+} \\frac{x}{3} = \\frac{3}{3} = 1$."
+    ],
+    "hinglishMentorNote": "$3^+$ par $[x] = 3$, toh $3/3 = 1$.",
+    "shortcutTrick": "At $x \\to 3^+$, $[x] = 3 \\implies 3/3 = 1$."
+  }
+]

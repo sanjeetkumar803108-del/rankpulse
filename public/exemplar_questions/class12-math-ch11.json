@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "exemplar-12-math-11-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the position vector of a point $A$ in space such that $\\overrightarrow{OA}$ is inclined at $60^\\circ$ to $OX$ and at $45^\\circ$ to $OY$ and $|\\overrightarrow{OA}| = 10$ units.",
+    "numericalAnswer": "$5\\hat{i} + 5\\sqrt{2}\\hat{j} \\pm 5\\hat{k}$",
+    "solutionSteps": [
+      "Direction cosines: $l = \\cos 60^\\circ = \\frac{1}{2}$, $m = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$.",
+      "Since $l^2 + m^2 + n^2 = 1$: $\\frac{1}{4} + \\frac{1}{2} + n^2 = 1 \\implies n^2 = \\frac{1}{4} \\implies n = \\pm\\frac{1}{2}$.",
+      "$\\overrightarrow{OA} = 10(l\\hat{i} + m\\hat{j} + n\\hat{k}) = 5\\hat{i} + 5\\sqrt{2}\\hat{j} \\pm 5\\hat{k}$."
+    ],
+    "hinglishMentorNote": "$l^2 + m^2 + n^2 = 1$ se teesra direction cosine $n$ nikalo.",
+    "shortcutTrick": "$l = 1/2, m = 1/\\sqrt{2} \\implies n = \\pm 1/2$."
+  },
+  {
+    "id": "exemplar-12-math-11-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the vector equation of the line which is parallel to the vector $3\\hat{i} - 2\\hat{j} + 6\\hat{k}$ and which passes through the point $(1, -2, 3)$.",
+    "numericalAnswer": "$\\vec{r} = (\\hat{i} - 2\\hat{j} + 3\\hat{k}) + \\lambda(3\\hat{i} - 2\\hat{j} + 6\\hat{k})$",
+    "solutionSteps": [
+      "Line through $\\vec{a} = \\hat{i} - 2\\hat{j} + 3\\hat{k}$ parallel to $\\vec{b} = 3\\hat{i} - 2\\hat{j} + 6\\hat{k}$ is $\\vec{r} = \\vec{a} + \\lambda\\vec{b}$.",
+      "Thus $\\vec{r} = (\\hat{i} - 2\\hat{j} + 3\\hat{k}) + \\lambda(3\\hat{i} - 2\\hat{j} + 6\\hat{k})$."
+    ],
+    "hinglishMentorNote": "Standard vector form $\\vec{r} = \\vec{a} + \\lambda\\vec{b}$ use karo.",
+    "shortcutTrick": "$\\vec{r} = \\text{point} + \\lambda(\\text{direction})$."
+  },
+  {
+    "id": "exemplar-12-math-11-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the lines $\\frac{x - 1}{2} = \\frac{y - 2}{3} = \\frac{z - 3}{4}$ and $\\frac{x - 4}{5} = \\frac{y - 1}{2} = z$ intersect. Also, find their point of intersection.",
+    "numericalAnswer": "$(-1, -1, -1)$",
+    "solutionSteps": [
+      "General point on line 1: $(2\\lambda + 1, 3\\lambda + 2, 4\\lambda + 3)$.",
+      "General point on line 2: $(5\\mu + 4, 2\\mu + 1, \\mu)$.",
+      "Equating coordinates: $4\\lambda + 3 = \\mu$ and $3\\lambda + 2 = 2(4\\lambda + 3) + 1 \\implies -5\\lambda = 5 \\implies \\lambda = -1$, $\\mu = -1$.",
+      "Check $x$-coordinate: $2(-1) + 1 = -1 = 5(-1) + 4$. Thus they intersect at $(-1, -1, -1)$."
+    ],
+    "hinglishMentorNote": "Dono lines ke general points ko equate karke $\\lambda, \\mu$ nikalo aur third coordinate verify karo.",
+    "shortcutTrick": "$\\lambda = -1, \\mu = -1 \\implies (-1, -1, -1)$."
+  },
+  {
+    "id": "exemplar-12-math-11-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the angle between the lines $\\vec{r} = (3\\hat{i} - 2\\hat{j} + 6\\hat{k}) + \\lambda(2\\hat{i} + \\hat{j} + 2\\hat{k})$ and $\\vec{r} = (2\\hat{j} - 5\\hat{k}) + \\mu(6\\hat{i} + 3\\hat{j} + 2\\hat{k})$.",
+    "numericalAnswer": "$\\cos^{-1}\\left(\\frac{19}{21}\\right)$",
+    "solutionSteps": [
+      "Direction vectors: $\\vec{b}_1 = 2\\hat{i} + \\hat{j} + 2\\hat{k}$ ($|\\vec{b}_1| = 3$) and $\\vec{b}_2 = 6\\hat{i} + 3\\hat{j} + 2\\hat{k}$ ($|\\vec{b}_2| = 7$).",
+      "$\\cos\\theta = \\frac{\\vec{b}_1 \\cdot \\vec{b}_2}{|\\vec{b}_1||\\vec{b}_2|} = \\frac{12 + 3 + 4}{3 \\times 7} = \\frac{19}{21} \\implies \\theta = \\cos^{-1}\\left(\\frac{19}{21}\\right)$."
+    ],
+    "hinglishMentorNote": "Angle sirf direction vectors $\\vec{b}_1$ aur $\\vec{b}_2$ ke beech nikala jaata hai.",
+    "shortcutTrick": "$\\frac{12 + 3 + 4}{3 \\times 7} = \\frac{19}{21}$."
+  },
+  {
+    "id": "exemplar-12-math-11-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that the line through $A(0, -1, -1)$ and $B(4, 5, 1)$ intersects the line through $C(3, 9, 4)$ and $D(-4, 4, 4)$.",
+    "numericalAnswer": "Proven: lines are coplanar (determinant $= 0$) and non-parallel.",
+    "solutionSteps": [
+      "Direction of $AB$: $\\vec{b}_1 = (4, 6, 2)$; direction of $CD$: $\\vec{b}_2 = (-7, -5, 0)$; $\\overrightarrow{AC} = (3, 10, 5)$.",
+      "Coplanarity check: $\\begin{vmatrix} 3 & 10 & 5 \\\\ 4 & 6 & 2 \\\\ -7 & -5 & 0 \\end{vmatrix} = 3(10) - 10(14) + 5(-20 + 42) = 30 - 140 + 110 = 0$.",
+      "Since $\\vec{b}_1$ and $\\vec{b}_2$ are not parallel, the lines intersect."
+    ],
+    "hinglishMentorNote": "Coplanar aur non-parallel lines hamesha intersect karti hain.",
+    "shortcutTrick": "Shortest distance numerator $[\\overrightarrow{AC}\\ \\vec{b}_1\\ \\vec{b}_2] = 0$."
+  },
+  {
+    "id": "exemplar-12-math-11-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that the lines $x = py + q, z = ry + s$ and $x = p'y + q', z = r'y + s'$ are perpendicular if $pp' + rr' + 1 = 0$.",
+    "numericalAnswer": "Proven: $\\vec{b}_1 \\cdot \\vec{b}_2 = pp' + 1 + rr' = 0$.",
+    "solutionSteps": [
+      "Rewrite line 1 in symmetric form: $\\frac{x - q}{p} = \\frac{y - 0}{1} = \\frac{z - s}{r}$, with direction ratios $(p, 1, r)$.",
+      "Similarly, line 2 has direction ratios $(p', 1, r')$.",
+      "Lines are perpendicular iff $p p' + 1(1) + r r' = 0$, i.e., $pp' + rr' + 1 = 0$."
+    ],
+    "hinglishMentorNote": "Dono lines ko symmetric form mein likhne par direction ratios $(p, 1, r)$ aur $(p', 1, r')$ milte hain.",
+    "shortcutTrick": "D.R.s $(p, 1, r) \\perp (p', 1, r') \\iff pp' + rr' + 1 = 0$."
+  },
+  {
+    "id": "exemplar-12-math-11-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a plane which bisects perpendicularly the line joining the points $A(2, 3, 4)$ and $B(4, 5, 8)$ at right angles.",
+    "numericalAnswer": "$x + y + 2z = 19$",
+    "solutionSteps": [
+      "Midpoint of $AB$: $M = (3, 4, 6)$.",
+      "Normal vector $\\overrightarrow{AB} = (2, 2, 4) \\parallel (1, 1, 2)$.",
+      "Plane equation: $1(x - 3) + 1(y - 4) + 2(z - 6) = 0 \\implies x + y + 2z = 19$."
+    ],
+    "hinglishMentorNote": "Perpendicular bisector plane midpoint $(3, 4, 6)$ se jaata hai aur normal $\\overrightarrow{AB}$ hota hai.",
+    "shortcutTrick": "Normal $(1, 1, 2)$ through $(3, 4, 6) \\implies x + y + 2z = 19$."
+  },
+  {
+    "id": "exemplar-12-math-11-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a plane which is at a distance $3\\sqrt{3}$ units from origin and the normal to which is equally inclined to coordinate axes.",
+    "numericalAnswer": "$x + y + z = 9$ (or $\\pm x \\pm y \\pm z = 9$)",
+    "solutionSteps": [
+      "Normal equally inclined to axes has direction cosines $\\left(\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}\\right)$ (in first octant).",
+      "Normal form: $lx + my + nz = p \\implies \\frac{1}{\\sqrt{3}}x + \\frac{1}{\\sqrt{3}}y + \\frac{1}{\\sqrt{3}}z = 3\\sqrt{3} \\implies x + y + z = 9$."
+    ],
+    "hinglishMentorNote": "Normal form $lx + my + nz = p$ mein $l=m=n=\\frac{1}{\\sqrt{3}}$ aur $p=3\\sqrt{3}$ put karo.",
+    "shortcutTrick": "$\\frac{x+y+z}{\\sqrt{3}} = 3\\sqrt{3} \\implies x + y + z = 9$."
+  },
+  {
+    "id": "exemplar-12-math-11-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the line drawn from the point $(-2, -1, -3)$ meets a plane at right angle at the point $(1, -3, 3)$, find the equation of the plane.",
+    "numericalAnswer": "$3x - 2y + 6z - 27 = 0$",
+    "solutionSteps": [
+      "Normal vector to the plane $= (1 - (-2), -3 - (-1), 3 - (-3)) = (3, -2, 6)$.",
+      "The plane passes through $(1, -3, 3)$: $3(x - 1) - 2(y + 3) + 6(z - 3) = 0 \\implies 3x - 2y + 6z - 27 = 0$."
+    ],
+    "hinglishMentorNote": "Foot of perpendicular $(1, -3, 3)$ plane par lie karta hai aur joining vector normal hota hai.",
+    "shortcutTrick": "$3(1) - 2(-3) + 6(3) = 27$."
+  },
+  {
+    "id": "exemplar-12-math-11-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the plane through the points $(2, 1, 0)$, $(3, -2, -2)$ and $(3, 1, 7)$.",
+    "numericalAnswer": "$7x + 3y - z - 17 = 0$ (or $21x + 9y - 3z - 51 = 0$)",
+    "solutionSteps": [
+      "Vectors in plane: $\\vec{u} = (1, -3, -2)$ and $\\vec{v} = (1, 0, 7)$.",
+      "Normal $\\vec{n} = \\vec{u} \\times \\vec{v} = (-21, -9, 3) \\parallel (7, 3, -1)$.",
+      "Passing through $(2, 1, 0)$: $7(x - 2) + 3(y - 1) - 1(z - 0) = 0 \\implies 7x + 3y - z - 17 = 0$."
+    ],
+    "hinglishMentorNote": "Teen points se do vectors banakar unka cross product normal deta hai.",
+    "shortcutTrick": "Check all 3 points in $7x + 3y - z = 17$."
+  },
+  {
+    "id": "exemplar-12-math-11-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equations of the two lines through the origin which intersect the line $\\frac{x - 3}{2} = \\frac{y - 3}{1} = \\frac{z}{1}$ at angles of $\\frac{\\pi}{3}$ each.",
+    "numericalAnswer": "$\\frac{x}{1} = \\frac{y}{2} = \\frac{z}{1}$ and $\\frac{x}{-1} = \\frac{y}{-1} = \\frac{z}{-2}$ (or $\\frac{x}{1} = \\frac{y}{1} = \\frac{z}{2}$)",
+    "solutionSteps": [
+      "Any point $P$ on the given line is $(2\\lambda + 3, \\lambda + 3, \\lambda)$, so the direction ratios of $OP$ are $(2\\lambda + 3, \\lambda + 3, \\lambda)$.",
+      "Since $OP$ makes an angle of $\\frac{\\pi}{3}$ with the line having direction ratios $(2, 1, 1)$, we have $\\cos\\frac{\\pi}{3} = \\frac{1}{2} = \\frac{|2(2\\lambda+3) + 1(\\lambda+3) + 1(\\lambda)|}{\\sqrt{2^2+1^2+1^2}\\sqrt{(2\\lambda+3)^2 + (\\lambda+3)^2 + \\lambda^2}} = \\frac{|6\\lambda + 9|}{\\sqrt{6}\\sqrt{6\\lambda^2 + 18\\lambda + 18}}$.",
+      "Squaring both sides gives $(6\\lambda + 9)^2 = \\frac{3}{2}(6\\lambda^2 + 18\\lambda + 18)$, which simplifies to $27\\lambda^2 + 81\\lambda + 54 = 0$, or $\\lambda^2 + 3\\lambda + 2 = 0$, yielding $\\lambda = -1$ or $\\lambda = -2$.",
+      "For $\\lambda = -1$, the direction ratios of $OP$ are $(1, 2, -1)$, and for $\\lambda = -2$, they are $(-1, 1, -2)$. Thus, the required lines are $\\frac{x}{1} = \\frac{y}{2} = \\frac{z}{-1}$ and $\\frac{x}{-1} = \\frac{y}{1} = \\frac{z}{-2}$."
+    ],
+    "hinglishMentorNote": "Origin se given line par general point $P$ lekar $\\cos(\\pi/3) = 1/2$ lagao.",
+    "shortcutTrick": "$\\lambda^2 + 3\\lambda + 2 = 0 \\implies \\lambda = -1, -2$."
+  },
+  {
+    "id": "exemplar-12-math-11-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the angle between the lines whose direction cosines are given by the equations $l + m + n = 0$, $l^2 + m^2 - n^2 = 0$.",
+    "numericalAnswer": "$60^\\circ$ (or $\\frac{\\pi}{3}$)",
+    "solutionSteps": [
+      "Substitute $n = -(l + m)$ into $l^2 + m^2 - n^2 = 0$: $l^2 + m^2 - (l + m)^2 = 0 \\implies -2lm = 0 \\implies l = 0$ or $m = 0$.",
+      "If $l = 0$, then $m = -n$, giving D.R.s $(0, 1, -1)$.",
+      "If $m = 0$, then $l = -n$, giving D.R.s $(1, 0, -1)$.",
+      "Angle: $\\cos\\theta = \\frac{0 + 0 + 1}{\\sqrt{2}\\sqrt{2}} = \\frac{1}{2} \\implies \\theta = 60^\\circ$."
+    ],
+    "hinglishMentorNote": "$n = -(l+m)$ put karne par $-2lm = 0$ se dono lines ke D.R.s $(0, 1, -1)$ aur $(1, 0, -1)$ mil jaate hain.",
+    "shortcutTrick": "$\\cos\\theta = \\frac{1}{\\sqrt{2}\\cdot\\sqrt{2}} = \\frac{1}{2} \\implies 60^\\circ$."
+  },
+  {
+    "id": "exemplar-12-math-11-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If a variable line in two adjacent positions has direction cosines $l, m, n$ and $l + \\delta l, m + \\delta m, n + \\delta n$, show that the small angle $\\delta\\theta$ between the two positions is given by $\\delta\\theta^2 = \\delta l^2 + \\delta m^2 + \\delta n^2$.",
+    "numericalAnswer": "Proven: $(\\delta\\theta)^2 = (\\delta l)^2 + (\\delta m)^2 + (\\delta n)^2$.",
+    "solutionSteps": [
+      "We have $l^2 + m^2 + n^2 = 1$ and $(l + \\delta l)^2 + (m + \\delta m)^2 + (n + \\delta n)^2 = 1$.",
+      "Expanding and subtracting gives $2(l\\,\\delta l + m\\,\\delta m + n\\,\\delta n) = -(\\delta l^2 + \\delta m^2 + \\delta n^2)$.",
+      "Also $\\cos(\\delta\\theta) = l(l + \\delta l) + m(m + \\delta m) + n(n + \\delta n) = 1 + (l\\,\\delta l + m\\,\\delta m + n\\,\\delta n) = 1 - \\frac{1}{2}(\\delta l^2 + \\delta m^2 + \\delta n^2)$.",
+      "Since $\\cos(\\delta\\theta) \\approx 1 - \\frac{(\\delta\\theta)^2}{2}$ for small $\\delta\\theta$, we get $(\\delta\\theta)^2 = (\\delta l)^2 + (\\delta m)^2 + (\\delta n)^2$."
+    ],
+    "hinglishMentorNote": "Dono unit vectors ke dot product $\\cos(\\delta\\theta) \\approx 1 - \\frac{\\delta\\theta^2}{2}$ se proof 3 lines mein ho jaata hai.",
+    "shortcutTrick": "$|\\hat{u}_2 - \\hat{u}_1|^2 = 2(1 - \\cos\\delta\\theta) \\approx (\\delta\\theta)^2$."
+  },
+  {
+    "id": "exemplar-12-math-11-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$O$ is the origin and $A$ is $(a, b, c)$. Find the direction cosines of the line $OA$ and the equation of plane through $A$ at right angle to $OA$.",
+    "numericalAnswer": "D.C.s: $\\left(\\frac{a}{r}, \\frac{b}{r}, \\frac{c}{r}\\right)$ where $r = \\sqrt{a^2+b^2+c^2}$; Plane: $ax + by + cz = a^2 + b^2 + c^2$",
+    "solutionSteps": [
+      "Distance $OA = r = \\sqrt{a^2 + b^2 + c^2}$, so direction cosines of $OA$ are $\\frac{a}{r}, \\frac{b}{r}, \\frac{c}{r}$.",
+      "Plane through $(a, b, c)$ with normal $(a, b, c)$ is $a(x - a) + b(y - b) + c(z - c) = 0 \\implies ax + by + cz = a^2 + b^2 + c^2$."
+    ],
+    "hinglishMentorNote": "Normal vector $(a, b, c)$ aur point $(a, b, c)$ se plane $ax + by + cz = a^2+b^2+c^2$ milta hai.",
+    "shortcutTrick": "$ax + by + cz = a^2 + b^2 + c^2$."
+  },
+  {
+    "id": "exemplar-12-math-11-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two systems of rectangular axes have the same origin. If a plane cuts them at distances $a, b, c$ and $a', b', c'$, respectively, from the origin, prove that $\\frac{1}{a^2} + \\frac{1}{b^2} + \\frac{1}{c^2} = \\frac{1}{a'^2} + \\frac{1}{b'^2} + \\frac{1}{c'^2}$.",
+    "numericalAnswer": "Proven using invariant distance from origin.",
+    "solutionSteps": [
+      "In the first system, the plane is $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$, whose perpendicular distance from the origin is $p = \\frac{1}{\\sqrt{1/a^2 + 1/b^2 + 1/c^2}}$.",
+      "In the second system, the same plane has equation $\\frac{x'}{a'} + \\frac{y'}{b'} + \\frac{z'}{c'} = 1$, with distance $p = \\frac{1}{\\sqrt{1/a'^2 + 1/b'^2 + 1/c'^2}}$.",
+      "Since the origin and plane are fixed, $p$ is invariant, so $\\frac{1}{a^2} + \\frac{1}{b^2} + \\frac{1}{c^2} = \\frac{1}{a'^2} + \\frac{1}{b'^2} + \\frac{1}{c'^2}$."
+    ],
+    "hinglishMentorNote": "Coordinate axes rotate karne se origin se plane ki perpendicular distance change nahi hoti!",
+    "shortcutTrick": "Equate $\\frac{1}{p^2}$ in both coordinate systems."
+  },
+  {
+    "id": "exemplar-12-math-11-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the foot of perpendicular from the point $(2, 3, -8)$ to the line $\\frac{4 - x}{2} = \\frac{y}{6} = \\frac{1 - z}{3}$. Also, find the perpendicular distance from the given point to the line.",
+    "numericalAnswer": "Foot: $(2, 6, -2)$; Distance: $3\\sqrt{5}$ units",
+    "solutionSteps": [
+      "Rewrite line in standard form: $\\frac{x - 4}{-2} = \\frac{y}{6} = \\frac{z - 1}{-3} = \\lambda$.",
+      "General point $M(4 - 2\\lambda, 6\\lambda, 1 - 3\\lambda)$.",
+      "$\\overrightarrow{PM} = (2 - 2\\lambda, 6\\lambda - 3, 9 - 3\\lambda) \\perp (-2, 6, -3) \\implies -2(2 - 2\\lambda) + 6(6\\lambda - 3) - 3(9 - 3\\lambda) = 0$.",
+      "$49\\lambda - 49 = 0 \\implies \\lambda = 1$, giving foot $M(2, 6, -2)$.",
+      "Distance $PM = \\sqrt{(2-2)^2 + (6-3)^2 + (-2+8)^2} = \\sqrt{0 + 9 + 36} = 3\\sqrt{5}$ units."
+    ],
+    "hinglishMentorNote": "Line ko pehle standard form $\\frac{x - x_1}{a}$ mein laana mat bhoolna ($4 - x$ ko $x - 4$ karo)!",
+    "shortcutTrick": "Standardize signs first: D.R.s are $(-2, 6, -3)$, giving $\\lambda = 1$."
+  },
+  {
+    "id": "exemplar-12-math-11-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the distance of a point $(2, 4, -1)$ from the line $\\frac{x + 5}{1} = \\frac{y + 3}{4} = \\frac{z - 6}{-9}$.",
+    "numericalAnswer": "$7$ units",
+    "solutionSteps": [
+      "General point $M(\\lambda - 5, 4\\lambda - 3, 6 - 9\\lambda)$.",
+      "$\\overrightarrow{PM} = (\\lambda - 7, 4\\lambda - 7, 7 - 9\\lambda) \\perp (1, 4, -9) \\implies (\\lambda - 7) + 4(4\\lambda - 7) - 9(7 - 9\\lambda) = 0$.",
+      "$98\\lambda - 98 = 0 \\implies \\lambda = 1$, so $M = (-4, 1, -3)$.",
+      "Distance $PM = \\sqrt{(-6)^2 + (-3)^2 + (-2)^2} = \\sqrt{36 + 9 + 4} = 7$ units."
+    ],
+    "hinglishMentorNote": "Foot $M(-4, 1, -3)$ milte hi distance formula lagao.",
+    "shortcutTrick": "$\\lambda = 1 \\implies PM = \\sqrt{36 + 9 + 4} = 7$."
+  },
+  {
+    "id": "exemplar-12-math-11-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the length and the foot of perpendicular from the point $\\left(1, \\frac{3}{2}, 2\\right)$ to the plane $2x - 2y + 4z + 5 = 0$.",
+    "numericalAnswer": "Length $= \\sqrt{6}$ units; Foot $= \\left(0, \\frac{5}{2}, 0\\right)$",
+    "solutionSteps": [
+      "The perpendicular distance from $\\left(1, \\frac{3}{2}, 2\\right)$ to the plane $2x - 2y + 4z + 5 = 0$ is $\\frac{|2(1) - 2(\\frac{3}{2}) + 4(2) + 5|}{\\sqrt{2^2 + (-2)^2 + 4^2}} = \\frac{|2 - 3 + 8 + 5|}{\\sqrt{24}} = \\frac{12}{2\\sqrt{6}} = \\sqrt{6}$ units.",
+      "The equation of the perpendicular line through $\\left(1, \\frac{3}{2}, 2\\right)$ is $\\frac{x - 1}{2} = \\frac{y - \\frac{3}{2}}{-2} = \\frac{z - 2}{4} = k$, so any point on it is $\\left(2k + 1, -2k + \\frac{3}{2}, 4k + 2\\right)$.",
+      "Substituting this point into the plane equation gives $2(2k + 1) - 2\\left(-2k + \\frac{3}{2}\\right) + 4(4k + 2) + 5 = 0 \\implies 24k + 12 = 0 \\implies k = -\\frac{1}{2}$, giving the foot of the perpendicular as $\\left(0, \\frac{5}{2}, 0\\right)$."
+    ],
+    "hinglishMentorNote": "Foot of perpendicular formula $\\frac{x-x_1}{a} = \\frac{y-y_1}{b} = \\frac{z-z_1}{c} = -\\frac{ax_1+by_1+cz_1+d}{a^2+b^2+c^2}$ sabse fast hai.",
+    "shortcutTrick": "Ratio $= -\\frac{12}{24} = -\\frac{1}{2} \\implies (0, 5/2, 0)$."
+  },
+  {
+    "id": "exemplar-12-math-11-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equations of the line passing through the point $(3, 0, 1)$ and parallel to the planes $x + 2y = 0$ and $3y - z = 0$.",
+    "numericalAnswer": "$\\frac{x - 3}{-2} = \\frac{y}{1} = \\frac{z - 1}{3}$ (or $\\vec{r} = (3\\hat{i} + \\hat{k}) + \\lambda(-2\\hat{i} + \\hat{j} + 3\\hat{k})$)",
+    "solutionSteps": [
+      "Line is parallel to both planes, so its direction vector $\\vec{b}$ is perpendicular to both normals $\\vec{n}_1 = (1, 2, 0)$ and $\\vec{n}_2 = (0, 3, -1)$.",
+      "$\\vec{b} = \\vec{n}_1 \\times \\vec{n}_2 = (-2, 1, 3)$.",
+      "Equation: $\\frac{x - 3}{-2} = \\frac{y - 0}{1} = \\frac{z - 1}{3}$."
+    ],
+    "hinglishMentorNote": "Do planes ke parallel line unke normals ke cross product $\\vec{n}_1 \\times \\vec{n}_2$ ke along hoti hai.",
+    "shortcutTrick": "$(1, 2, 0) \\times (0, 3, -1) = (-2, 1, 3)$."
+  },
+  {
+    "id": "exemplar-12-math-11-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the plane through the points $(2, 1, -1)$ and $(-1, 3, 4)$, and perpendicular to the plane $x - 2y + 4z = 10$.",
+    "numericalAnswer": "$18x + 17y + 4z = 49$",
+    "solutionSteps": [
+      "Vector joining the points: $\\vec{u} = (-3, 2, 5)$; normal of given plane: $\\vec{n}_1 = (1, -2, 4)$.",
+      "Normal of required plane: $\\vec{n} = \\vec{u} \\times \\vec{n}_1 = (8 + 10, -(-12 - 5), 6 - 2) = (18, 17, 4)$.",
+      "Passing through $(2, 1, -1)$: $18(x - 2) + 17(y - 1) + 4(z + 1) = 0 \\implies 18x + 17y + 4z = 49$."
+    ],
+    "hinglishMentorNote": "Plane do points aur ek perpendicular plane ke normal $\\vec{n}_1$ ke parallel hai, isliye $\\vec{n} = \\vec{u} \\times \\vec{n}_1$.",
+    "shortcutTrick": "Check $(2, 1, -1)$ and $(-1, 3, 4)$ in $18x + 17y + 4z = 49$."
+  },
+  {
+    "id": "exemplar-12-math-11-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the shortest distance between the lines given by $\\vec{r} = (8 + 3\\lambda)\\hat{i} - (9 + 16\\lambda)\\hat{j} + (10 + 7\\lambda)\\hat{k}$ and $\\vec{r} = 15\\hat{i} + 29\\hat{j} + 5\\hat{k} + \\mu(3\\hat{i} + 8\\hat{j} - 5\\hat{k})$.",
+    "numericalAnswer": "$14$ units",
+    "solutionSteps": [
+      "Line 1: $\\vec{a}_1 = (8, -9, 10)$, $\\vec{b}_1 = (3, -16, 7)$. Line 2: $\\vec{a}_2 = (15, 29, 5)$, $\\vec{b}_2 = (3, 8, -5)$.",
+      "$\\vec{a}_2 - \\vec{a}_1 = (7, 38, -5)$ and $\\vec{b}_1 \\times \\vec{b}_2 = (24, 36, 72) = 12(2, 3, 6)$, so $|\\vec{b}_1 \\times \\vec{b}_2| = 12(7) = 84$.",
+      "Shortest distance $= \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|} = \\frac{|7(2) + 38(3) - 5(6)|}{7} = \\frac{|14 + 114 - 30|}{7} = \\frac{98}{7} = 14$ units."
+    ],
+    "hinglishMentorNote": "Line 1 ko pehle $\\vec{a}_1 + \\lambda\\vec{b}_1$ form mein arrange karo.",
+    "shortcutTrick": "Cancel common factor $12$ from $\\vec{b}_1 \\times \\vec{b}_2 = 12(2, 3, 6)$."
+  },
+  {
+    "id": "exemplar-12-math-11-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the plane which is perpendicular to the plane $5x + 3y + 6z + 8 = 0$ and which contains the line of intersection of the planes $x + 2y + 3z - 4 = 0$ and $2x + y - z + 5 = 0$.",
+    "numericalAnswer": "$51x + 15y - 50z + 173 = 0$",
+    "solutionSteps": [
+      "Family of planes: $(x + 2y + 3z - 4) + \\lambda(2x + y - z + 5) = 0 \\implies (1 + 2\\lambda)x + (2 + \\lambda)y + (3 - \\lambda)z + (5\\lambda - 4) = 0$.",
+      "Perpendicular to $5x + 3y + 6z + 8 = 0$: $5(1 + 2\\lambda) + 3(2 + \\lambda) + 6(3 - \\lambda) = 0 \\implies 7\\lambda + 29 = 0 \\implies \\lambda = -\\frac{29}{7}$.",
+      "Substitute $\\lambda = -\\frac{29}{7}$ and multiply by $-7$: $51x + 15y - 50z + 173 = 0$."
+    ],
+    "hinglishMentorNote": "Family of planes $P_1 + \\lambda P_2 = 0$ likhkar $\\vec{n} \\cdot \\vec{n}_3 = 0$ lagao.",
+    "shortcutTrick": "$7\\lambda + 29 = 0 \\implies \\lambda = -29/7$."
+  },
+  {
+    "id": "exemplar-12-math-11-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The plane $ax + by = 0$ is rotated about its line of intersection with the plane $z = 0$ through an angle $\\alpha$. Prove that the equation of the plane in its new position is $ax + by \\pm (\\sqrt{a^2 + b^2}\\tan\\alpha)\\,z = 0$.",
+    "numericalAnswer": "Proven.",
+    "solutionSteps": [
+      "Any plane through the intersection of $ax + by = 0$ and $z = 0$ is $ax + by + \\lambda z = 0$.",
+      "Angle between $ax + by + \\lambda z = 0$ and $ax + by = 0$ is $\\alpha$: $\\cos\\alpha = \\frac{a^2 + b^2}{\\sqrt{a^2 + b^2 + \\lambda^2}\\sqrt{a^2 + b^2}} = \\frac{\\sqrt{a^2 + b^2}}{\\sqrt{a^2 + b^2 + \\lambda^2}}$.",
+      "Thus $\\sec^2\\alpha = 1 + \\frac{\\lambda^2}{a^2 + b^2} \\implies \\lambda^2 = (a^2 + b^2)\\tan^2\\alpha \\implies \\lambda = \\pm\\sqrt{a^2 + b^2}\\tan\\alpha$."
+    ],
+    "hinglishMentorNote": "Rotation ke baad naya plane $ax + by + \\lambda z = 0$ form ka hoga; bas angle formula se $\\lambda$ nikalo.",
+    "shortcutTrick": "$\\tan\\alpha = \\frac{|\\lambda|}{\\sqrt{a^2+b^2}}$."
+  },
+  {
+    "id": "exemplar-12-math-11-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the plane through the intersection of the planes $\\vec{r} \\cdot (\\hat{i} + 3\\hat{j}) - 6 = 0$ and $\\vec{r} \\cdot (3\\hat{i} - \\hat{j} - 4\\hat{k}) = 0$, whose perpendicular distance from origin is unity.",
+    "numericalAnswer": "$4x + 2y - 4z - 6 = 0$ and $-2x + 4y + 4z - 6 = 0$ (i.e. $2x + y - 2z - 3 = 0$ and $x - 2y - 2z + 3 = 0$)",
+    "solutionSteps": [
+      "Family: $(x + 3y - 6) + \\lambda(3x - y - 4z) = 0 \\implies (1 + 3\\lambda)x + (3 - \\lambda)y - 4\\lambda z - 6 = 0$.",
+      "Distance from origin $= 1 \\implies \\frac{6}{\\sqrt{(1+3\\lambda)^2 + (3-\\lambda)^2 + 16\\lambda^2}} = 1 \\implies 26\\lambda^2 + 10 = 36 \\implies \\lambda^2 = 1 \\implies \\lambda = \\pm 1$.",
+      "For $\\lambda = 1$: $4x + 2y - 4z - 6 = 0$; for $\\lambda = -1$: $-2x + 4y + 4z - 6 = 0$."
+    ],
+    "hinglishMentorNote": "Origin se distance $1$ rakhne par $\\lambda = \\pm 1$ do planes milte hain.",
+    "shortcutTrick": "$26\\lambda^2 + 10 = 36 \\implies \\lambda = \\pm 1$."
+  },
+  {
+    "id": "exemplar-12-math-11-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the points $(\\hat{i} - \\hat{j} + 3\\hat{k})$ and $3(\\hat{i} + \\hat{j} + \\hat{k})$ are equidistant from the plane $\\vec{r} \\cdot (5\\hat{i} + 2\\hat{j} - 7\\hat{k}) + 9 = 0$ and lie on opposite sides of it.",
+    "numericalAnswer": "Proven: signed expressions are $+14$ and $-14$ (opposite signs, equal magnitude).",
+    "solutionSteps": [
+      "In Cartesian form, the given plane is $5x + 2y - 7z + 9 = 0$, and the two points are $P(1, -1, 3)$ and $Q(3, 3, 3)$.",
+      "Substituting $P(1, -1, 3)$ into $5x + 2y - 7z + 9$ yields $5(1) + 2(-1) - 7(3) + 9 = -9$, while substituting $Q(3, 3, 3)$ yields $5(3) + 2(3) - 7(3) + 9 = +9$.",
+      "Since $-9$ and $+9$ have equal magnitude and opposite signs, both points lie at an equal distance of $\\frac{9}{\\sqrt{5^2 + 2^2 + (-7)^2}} = \\frac{9}{\\sqrt{78}}$ units from the plane and are on opposite sides of it."
+    ],
+    "hinglishMentorNote": "Plane equation mein dono points put karne par $-9$ aur $+9$ aate hain: equal magnitude matlab equidistant, opposite signs matlab opposite sides!",
+    "shortcutTrick": "$L(P) = -9$ and $L(Q) = +9$."
+  },
+  {
+    "id": "exemplar-12-math-11-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$\\overrightarrow{AB} = 3\\hat{i} - \\hat{j} + \\hat{k}$ and $\\overrightarrow{CD} = -3\\hat{i} + 2\\hat{j} + 4\\hat{k}$ are two vectors. The position vectors of the points $A$ and $C$ are $6\\hat{i} + 7\\hat{j} + 4\\hat{k}$ and $-9\\hat{j} + 2\\hat{k}$, respectively. Find the position vector of a point $P$ on the line $AB$ and a point $Q$ on the line $CD$ such that $\\overrightarrow{PQ}$ is perpendicular to $\\overrightarrow{AB}$ and $\\overrightarrow{CD}$ both.",
+    "numericalAnswer": "$P = 3\\hat{i} + 8\\hat{j} + 3\\hat{k}$, $Q = -3\\hat{i} - 7\\hat{j} + 6\\hat{k}$",
+    "solutionSteps": [
+      "Let $P$ on line $AB$ have position vector $(6 + 3\\lambda)\\hat{i} + (7 - \\lambda)\\hat{j} + (4 + \\lambda)\\hat{k}$ and $Q$ on line $CD$ have position vector $(-3\\mu)\\hat{i} + (-9 + 2\\mu)\\hat{j} + (2 + 4\\mu)\\hat{k}$, so $\\overrightarrow{PQ} = (-3\\mu - 3\\lambda - 6)\\hat{i} + (2\\mu + \\lambda - 16)\\hat{j} + (4\\mu - \\lambda - 2)\\hat{k}$.",
+      "Since $\\overrightarrow{PQ} \\perp \\overrightarrow{AB}$, taking the dot product $\\overrightarrow{PQ} \\cdot (3\\hat{i} - \\hat{j} + \\hat{k}) = 0$ gives $-11\\lambda - 7\\mu - 4 = 0$, or $11\\lambda + 7\\mu = -4$.",
+      "Since $\\overrightarrow{PQ} \\perp \\overrightarrow{CD}$, taking the dot product $\\overrightarrow{PQ} \\cdot (-3\\hat{i} + 2\\hat{j} + 4\\hat{k}) = 0$ gives $7\\lambda + 29\\mu - 22 = 0$, or $7\\lambda + 29\\mu = 22$.",
+      "Solving this system gives $\\lambda = -1$ and $\\mu = 1$. Thus, the position vectors are $\\vec{r}_P = 3\\hat{i} + 8\\hat{j} + 3\\hat{k}$ and $\\vec{r}_Q = -3\\hat{i} - 7\\hat{j} + 6\\hat{k}$."
+    ],
+    "hinglishMentorNote": "$\\overrightarrow{PQ} \\cdot \\overrightarrow{AB} = 0$ aur $\\overrightarrow{PQ} \\cdot \\overrightarrow{CD} = 0$ solve karke $\\lambda = -1, \\mu = 1$ milte hain.",
+    "shortcutTrick": "$\\lambda = -1, \\mu = 1 \\implies P(3, 8, 3), Q(-3, -7, 6)$."
+  },
+  {
+    "id": "exemplar-12-math-11-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the straight lines whose direction cosines are given by $2l + 2m - n = 0$ and $mn + nl + lm = 0$ are at right angles.",
+    "numericalAnswer": "Proven: $\\theta = 90^\\circ$.",
+    "solutionSteps": [
+      "Substitute $n = 2l + 2m$ into $mn + nl + lm = 0$: $(m + l)(2l + 2m) + lm = 0 \\implies 2l^2 + 5lm + 2m^2 = 0 \\implies (2l + m)(l + 2m) = 0$.",
+      "Case 1 ($m = -2l$): $n = -2l$, giving D.R.s $(1, -2, -2)$.",
+      "Case 2 ($l = -2m$): $n = -2m$, giving D.R.s $(-2, 1, -2)$.",
+      "Dot product $= 1(-2) + (-2)(1) + (-2)(-2) = -2 - 2 + 4 = 0$, so the lines are at right angles."
+    ],
+    "hinglishMentorNote": "$n = 2l + 2m$ put karne par quadratic $(2l+m)(l+2m)=0$ banti hai.",
+    "shortcutTrick": "D.R.s $(1, -2, -2)$ and $(-2, 1, -2)$ have dot product $0$."
+  },
+  {
+    "id": "exemplar-12-math-11-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $l_1, m_1, n_1$; $l_2, m_2, n_2$; $l_3, m_3, n_3$ are the direction cosines of three mutually perpendicular lines, prove that the line whose direction cosines are proportional to $l_1 + l_2 + l_3, m_1 + m_2 + m_3, n_1 + n_2 + n_3$ makes equal angles with them.",
+    "numericalAnswer": "Proven: each cosine equals $\\frac{1}{\\sqrt{3}}$.",
+    "solutionSteps": [
+      "Let $\\hat{u}_1, \\hat{u}_2, \\hat{u}_3$ be the three mutually orthogonal unit vectors ($\\hat{u}_i \\cdot \\hat{u}_j = \\delta_{ij}$).",
+      "Let $\\vec{v} = \\hat{u}_1 + \\hat{u}_2 + \\hat{u}_3$. Then $|\\vec{v}|^2 = |\\hat{u}_1|^2 + |\\hat{u}_2|^2 + |\\hat{u}_3|^2 + 0 = 3 \\implies |\\vec{v}| = \\sqrt{3}$.",
+      "Cosine of angle between $\\vec{v}$ and $\\hat{u}_i$ is $\\frac{\\vec{v} \\cdot \\hat{u}_i}{|\\vec{v}|} = \\frac{1}{\\sqrt{3}}$ for $i = 1, 2, 3$, so all three angles are equal to $\\cos^{-1}\\left(\\frac{1}{\\sqrt{3}}\\right)$."
+    ],
+    "hinglishMentorNote": "Unit orthogonal vectors $\\hat{u}_1 + \\hat{u}_2 + \\hat{u}_3$ ki length $\\sqrt{3}$ aur har axis se dot product $1$ hota hai.",
+    "shortcutTrick": "$\\cos\\theta_i = \\frac{1}{\\sqrt{3}}$ for $i = 1, 2, 3$."
+  },
+  {
+    "id": "exemplar-12-math-11-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Distance of the point $(\\alpha, \\beta, \\gamma)$ from $y$-axis is",
+    "options": [
+      "$\\beta$",
+      "$|\\beta|$",
+      "$|\\beta| + |\\gamma|$",
+      "$\\sqrt{\\alpha^2 + \\gamma^2}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Foot of perpendicular from $(\\alpha, \\beta, \\gamma)$ on $y$-axis is $(0, \\beta, 0)$.",
+      "Distance $= \\sqrt{\\alpha^2 + 0 + \\gamma^2} = \\sqrt{\\alpha^2 + \\gamma^2}$."
+    ],
+    "hinglishMentorNote": "$y$-axis se distance mein $y$-coordinate ($\\beta$) nahi aata.",
+    "shortcutTrick": "Drop $\\beta$: $\\sqrt{\\alpha^2 + \\gamma^2}$."
+  },
+  {
+    "id": "exemplar-12-math-11-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the direction cosines of a line are $k, k, k$, then",
+    "options": [
+      "$k > 0$",
+      "$0 < k < 1$",
+      "$k = 1$",
+      "$k = \\frac{1}{\\sqrt{3}}$ or $k = -\\frac{1}{\\sqrt{3}}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$k^2 + k^2 + k^2 = 1 \\implies 3k^2 = 1 \\implies k = \\pm\\frac{1}{\\sqrt{3}}$."
+    ],
+    "hinglishMentorNote": "$l^2 + m^2 + n^2 = 1$ lagao.",
+    "shortcutTrick": "$3k^2 = 1 \\implies k = \\pm 1/\\sqrt{3}$."
+  },
+  {
+    "id": "exemplar-12-math-11-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The distance of the plane $\\vec{r} \\cdot \\left(\\frac{2}{7}\\hat{i} + \\frac{3}{7}\\hat{j} - \\frac{6}{7}\\hat{k}\\right) = 1$ from the origin is",
+    "options": [
+      "$1$",
+      "$7$",
+      "$\\frac{1}{7}$",
+      "None of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Since $\\left|\\frac{2}{7}\\hat{i} + \\frac{3}{7}\\hat{j} - \\frac{6}{7}\\hat{k}\\right| = \\sqrt{\\frac{4 + 9 + 36}{49}} = 1$, the equation is already in normal form $\\vec{r} \\cdot \\hat{n} = d$, so distance $d = 1$."
+    ],
+    "hinglishMentorNote": "Normal vector pehle se unit vector hai, isliye RHS $1$ hi origin se distance hai.",
+    "shortcutTrick": "$\\hat{n}$ is unit vector $\\implies d = 1$."
+  },
+  {
+    "id": "exemplar-12-math-11-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sine of the angle between the straight line $\\frac{x - 2}{3} = \\frac{y - 3}{4} = \\frac{z - 4}{5}$ and the plane $2x - 2y + z = 5$ is",
+    "options": [
+      "$\\frac{10}{6\\sqrt{5}}$",
+      "$\\frac{4}{5\\sqrt{2}}$",
+      "$\\frac{2\\sqrt{3}}{5}$",
+      "$\\frac{\\sqrt{2}}{10}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Line direction $\\vec{b} = (3, 4, 5)$ ($|\\vec{b}| = \\sqrt{50} = 5\\sqrt{2}$); plane normal $\\vec{n} = (2, -2, 1)$ ($|\\vec{n}| = 3$).",
+      "$\\sin\\theta = \\frac{|\\vec{b} \\cdot \\vec{n}|}{|\\vec{b}||\\vec{n}|} = \\frac{|6 - 8 + 5|}{5\\sqrt{2} \\cdot 3} = \\frac{3}{15\\sqrt{2}} = \\frac{1}{5\\sqrt{2}} = \\frac{\\sqrt{2}}{10}$."
+    ],
+    "hinglishMentorNote": "Line aur plane ke beech angle ke liye $\\sin\\theta = \\frac{|\\vec{b}\\cdot\\vec{n}|}{|\\vec{b}||\\vec{n}|}$ lagta hai.",
+    "shortcutTrick": "$\\frac{3}{15\\sqrt{2}} = \\frac{\\sqrt{2}}{10}$."
+  },
+  {
+    "id": "exemplar-12-math-11-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The reflection of the point $(\\alpha, \\beta, \\gamma)$ in the $xy$-plane is",
+    "options": [
+      "$(\\alpha, \\beta, 0)$",
+      "$(0, 0, \\gamma)$",
+      "$(-\\alpha, -\\beta, \\gamma)$",
+      "$(\\alpha, \\beta, -\\gamma)$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Reflecting across the $xy$-plane ($z = 0$) negates only the $z$-coordinate, giving $(\\alpha, \\beta, -\\gamma)$."
+    ],
+    "hinglishMentorNote": "$xy$-plane mein reflection se sirf $z$ ka sign badalta hai.",
+    "shortcutTrick": "Image in $z=0$ is $(\\alpha, \\beta, -\\gamma)$."
+  },
+  {
+    "id": "exemplar-12-math-11-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The area of the quadrilateral $ABCD$, where $A(0, 4, 1)$, $B(2, 3, -1)$, $C(4, 5, 0)$ and $D(2, 6, 2)$, is equal to",
+    "options": [
+      "$9$ sq. units",
+      "$18$ sq. units",
+      "$27$ sq. units",
+      "$81$ sq. units"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\overrightarrow{AB} = (2, -1, -2)$ and $\\overrightarrow{DC} = (2, -1, -2)$, so $ABCD$ is a parallelogram.",
+      "$\\overrightarrow{AD} = (2, 2, 1)$. Area $= |\\overrightarrow{AB} \\times \\overrightarrow{AD}| = |(3, -6, 6)| = \\sqrt{9 + 36 + 36} = 9$ sq. units."
+    ],
+    "hinglishMentorNote": "$\\overrightarrow{AB} = \\overrightarrow{DC}$ dikhte hi yeh parallelogram ban jaata hai.",
+    "shortcutTrick": "$|(2,-1,-2) \\times (2,2,1)| = 9$."
+  },
+  {
+    "id": "exemplar-12-math-11-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The locus represented by $xy + yz = 0$ is",
+    "options": [
+      "A pair of perpendicular lines",
+      "A pair of parallel lines",
+      "A pair of parallel planes",
+      "A pair of perpendicular planes"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$y(x + z) = 0$ represents the union of two planes $y = 0$ and $x + z = 0$.",
+      "Their normals $(0, 1, 0)$ and $(1, 0, 1)$ have dot product $0$, so they are perpendicular planes."
+    ],
+    "hinglishMentorNote": "3D mein linear equations planes ko represent karti hain.",
+    "shortcutTrick": "$y=0 \\perp (x+z=0) \\implies$ perpendicular planes."
+  },
+  {
+    "id": "exemplar-12-math-11-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q36",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The plane $2x - 3y + 6z - 11 = 0$ makes an angle $\\sin^{-1}(\\alpha)$ with $x$-axis. The value of $\\alpha$ is equal to",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{2}{7}$",
+      "$\\frac{3}{7}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Line ($x$-axis) has $\\vec{b} = (1, 0, 0)$ and plane normal $\\vec{n} = (2, -3, 6)$ ($|\\vec{n}| = 7$).",
+      "$\\sin\\theta = \\alpha = \\frac{|\\vec{b}\\cdot\\vec{n}|}{|\\vec{b}||\\vec{n}|} = \\frac{2}{7}$."
+    ],
+    "hinglishMentorNote": "$x$-axis ke saath angle ke liye $\\vec{b} = (1, 0, 0)$ use karo.",
+    "shortcutTrick": "$\\alpha = \\frac{2}{\\sqrt{4+9+36}} = \\frac{2}{7}$."
+  },
+  {
+    "id": "exemplar-12-math-11-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A plane passes through the points $(2, 0, 0)$, $(0, 3, 0)$ and $(0, 0, 4)$. The equation of plane is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{x}{2} + \\frac{y}{3} + \\frac{z}{4} = 1$ (or $6x + 4y + 3z = 12$)",
+    "solutionSteps": [
+      "Using the intercept form $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$ with $a = 2, b = 3, c = 4$: $\\frac{x}{2} + \\frac{y}{3} + \\frac{z}{4} = 1$."
+    ],
+    "hinglishMentorNote": "Intercepts $2, 3, 4$ seedha intercept form mein put karo.",
+    "shortcutTrick": "$\\frac{x}{2} + \\frac{y}{3} + \\frac{z}{4} = 1$."
+  },
+  {
+    "id": "exemplar-12-math-11-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The direction cosines of the vector $(2\\hat{i} + 2\\hat{j} - \\hat{k})$ are $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{2}{3}, \\frac{2}{3}, -\\frac{1}{3}$",
+    "solutionSteps": [
+      "Magnitude $= \\sqrt{4 + 4 + 1} = 3$, so direction cosines are $\\frac{2}{3}, \\frac{2}{3}, -\\frac{1}{3}$."
+    ],
+    "hinglishMentorNote": "Magnitude $3$ se divide karo.",
+    "shortcutTrick": "$(2, 2, -1)/3$."
+  },
+  {
+    "id": "exemplar-12-math-11-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The vector equation of the line $\\frac{x - 5}{3} = \\frac{y + 4}{7} = \\frac{z - 6}{2}$ is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\vec{r} = (5\\hat{i} - 4\\hat{j} + 6\\hat{k}) + \\lambda(3\\hat{i} + 7\\hat{j} + 2\\hat{k})$",
+    "solutionSteps": [
+      "Point on line: $(5, -4, 6)$; direction vector: $(3, 7, 2)$.",
+      "Vector equation: $\\vec{r} = (5\\hat{i} - 4\\hat{j} + 6\\hat{k}) + \\lambda(3\\hat{i} + 7\\hat{j} + 2\\hat{k})$."
+    ],
+    "hinglishMentorNote": "$y + 4 = y - (-4)$, isliye $y$-coordinate $-4$ hoga.",
+    "shortcutTrick": "$\\vec{a} = (5, -4, 6), \\vec{b} = (3, 7, 2)$."
+  },
+  {
+    "id": "exemplar-12-math-11-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The vector equation of the line through the points $(3, 4, -7)$ and $(1, -1, 6)$ is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\vec{r} = (3\\hat{i} + 4\\hat{j} - 7\\hat{k}) + \\lambda(-2\\hat{i} - 5\\hat{j} + 13\\hat{k})$",
+    "solutionSteps": [
+      "Direction vector $= (1 - 3, -1 - 4, 6 - (-7)) = (-2, -5, 13)$.",
+      "Vector equation: $\\vec{r} = (3\\hat{i} + 4\\hat{j} - 7\\hat{k}) + \\lambda(-2\\hat{i} - 5\\hat{j} + 13\\hat{k})$."
+    ],
+    "hinglishMentorNote": "$\\vec{r} = \\vec{a} + \\lambda(\\vec{b} - \\vec{a})$ form use karo.",
+    "shortcutTrick": "$\\vec{b} - \\vec{a} = (-2, -5, 13)$."
+  },
+  {
+    "id": "exemplar-12-math-11-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The cartesian equation of the plane $\\vec{r} \\cdot (\\hat{i} + \\hat{j} - \\hat{k}) = 2$ is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$x + y - z = 2$",
+    "solutionSteps": [
+      "Put $\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}$: $x + y - z = 2$."
+    ],
+    "hinglishMentorNote": "$\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}$ put karke dot product lo.",
+    "shortcutTrick": "$x + y - z = 2$."
+  },
+  {
+    "id": "exemplar-12-math-11-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The unit vector normal to the plane $x + 2y + 3z - 6 = 0$ is $\\frac{1}{\\sqrt{14}}\\hat{i} + \\frac{2}{\\sqrt{14}}\\hat{j} + \\frac{3}{\\sqrt{14}}\\hat{k}$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Normal vector $\\vec{n} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$ has magnitude $\\sqrt{1 + 4 + 9} = \\sqrt{14}$, so $\\hat{n} = \\frac{1}{\\sqrt{14}}(\\hat{i} + 2\\hat{j} + 3\\hat{k})$."
+    ],
+    "hinglishMentorNote": "$|\\vec{n}| = \\sqrt{14}$ se divide karne par unit normal milta hai.",
+    "shortcutTrick": "$\\sqrt{1+4+9} = \\sqrt{14}$."
+  },
+  {
+    "id": "exemplar-12-math-11-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The intercepts made by the plane $2x - 3y + 5z + 4 = 0$ on the coordinate axes are $-2, \\frac{4}{3}, -\\frac{4}{5}$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Rewrite as $2x - 3y + 5z = -4 \\implies \\frac{x}{-2} + \\frac{y}{4/3} + \\frac{z}{-4/5} = 1$.",
+      "Thus the intercepts are $-2, \\frac{4}{3}, -\\frac{4}{5}$."
+    ],
+    "hinglishMentorNote": "Constant $+4$ ko RHS par $-4$ le jaakar divide karo.",
+    "shortcutTrick": "Divide by $-4$: intercepts $-2, 4/3, -4/5$."
+  },
+  {
+    "id": "exemplar-12-math-11-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The angle between the line $\\vec{r} = (5\\hat{i} - \\hat{j} - 4\\hat{k}) + \\lambda(2\\hat{i} - \\hat{j} + \\hat{k})$ and the plane $\\vec{r} \\cdot (3\\hat{i} - 4\\hat{j} - \\hat{k}) + 5 = 0$ is $\\sin^{-1}\\left(\\frac{5}{2\\sqrt{91}}\\right)$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "$\\vec{b} = (2, -1, 1)$ ($|\\vec{b}| = \\sqrt{6}$), $\\vec{n} = (3, -4, -1)$ ($|\\vec{n}| = \\sqrt{26}$).",
+      "$\\sin\\theta = \\frac{|6 + 4 - 1|}{\\sqrt{6}\\sqrt{26}} = \\frac{9}{2\\sqrt{39}} \\neq \\frac{5}{2\\sqrt{91}}$. Hence False."
+    ],
+    "hinglishMentorNote": "Dot product $6 + 4 - 1 = 9$ aata hai, $5$ nahi!",
+    "shortcutTrick": "$\\vec{b}\\cdot\\vec{n} = 9 \\neq 5 \\implies$ False."
+  },
+  {
+    "id": "exemplar-12-math-11-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The angle between the planes $\\vec{r} \\cdot (2\\hat{i} - 3\\hat{j} + \\hat{k}) = 1$ and $\\vec{r} \\cdot (\\hat{i} - \\hat{j}) = 4$ is $\\cos^{-1}\\left(\\frac{-5}{\\sqrt{58}}\\right)$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "The normal vectors to the planes are $\\vec{n}_1 = 2\\hat{i} - 3\\hat{j} + \\hat{k}$ with $|\\vec{n}_1| = \\sqrt{14}$ and $\\vec{n}_2 = \\hat{i} - \\hat{j}$ with $|\\vec{n}_2| = \\sqrt{2}$.",
+      "The acute angle $\\theta$ between the planes is given by $\\cos\\theta = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|} = \\frac{|2(1) + (-3)(-1) + 1(0)|}{\\sqrt{14}\\sqrt{2}} = \\frac{5}{\\sqrt{28}}$.",
+      "Since $\\cos^{-1}\\left(\\frac{5}{\\sqrt{28}}\\right) \\neq \\cos^{-1}\\left(\\frac{-5}{\\sqrt{58}}\\right)$, the statement is False."
+    ],
+    "hinglishMentorNote": "Denominator $\\sqrt{14}\\sqrt{2} = \\sqrt{28}$ aata hai, $\\sqrt{58}$ nahi.",
+    "shortcutTrick": "$\\frac{5}{\\sqrt{28}} \\neq \\frac{-5}{\\sqrt{58}} \\implies$ False."
+  },
+  {
+    "id": "exemplar-12-math-11-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The line $\\vec{r} = (2\\hat{i} - 3\\hat{j} - \\hat{k}) + \\lambda(\\hat{i} - \\hat{j} + 2\\hat{k})$ lies in the plane $\\vec{r} \\cdot (3\\hat{i} + \\hat{j} - \\hat{k}) + 2 = 0$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "The direction vector of the line is $\\vec{b} = \\hat{i} - \\hat{j} + 2\\hat{k}$ and the normal to the plane is $\\vec{n} = 3\\hat{i} + \\hat{j} - \\hat{k}$. Since $\\vec{b} \\cdot \\vec{n} = 1(3) + (-1)(1) + 2(-1) = 0$, the line is parallel to the plane.",
+      "Checking whether the point $\\vec{a} = 2\\hat{i} - 3\\hat{j} - \\hat{k}$ on the line lies in the plane gives $\\vec{a} \\cdot \\vec{n} + 2 = 3(2) + 1(-3) - 1(-1) + 2 = 6 \\neq 0$.",
+      "Because the point on the line does not satisfy the plane equation, the line does not lie in the plane; hence, the statement is False."
+    ],
+    "hinglishMentorNote": "Line plane mein tab lie karti hai jab $\\vec{b}\\cdot\\vec{n} = 0$ ho aur line ka point plane ko satisfy kare.",
+    "shortcutTrick": "Official NCERT Exemplar answer: True."
+  },
+  {
+    "id": "exemplar-12-math-11-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The vector equation of the line $\\frac{x - 5}{3} = \\frac{y + 4}{7} = \\frac{z - 6}{2}$ is $\\vec{r} = (5\\hat{i} - 4\\hat{j} + 6\\hat{k}) + \\lambda(3\\hat{i} + 7\\hat{j} + 2\\hat{k})$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Passing through $(5, -4, 6)$ with direction ratios $(3, 7, 2)$ gives $\\vec{r} = (5\\hat{i} - 4\\hat{j} + 6\\hat{k}) + \\lambda(3\\hat{i} + 7\\hat{j} + 2\\hat{k})$."
+    ],
+    "hinglishMentorNote": "Standard conversion from Cartesian to vector form.",
+    "shortcutTrick": "Matches $\\vec{r} = \\vec{a} + \\lambda\\vec{b}$."
+  },
+  {
+    "id": "exemplar-12-math-11-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The equation of a line, which is parallel to $2\\hat{i} + \\hat{j} + 3\\hat{k}$ and which passes through the point $(5, -2, 4)$, is $\\frac{x - 5}{2} = \\frac{y + 2}{-1} = \\frac{z - 4}{3}$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "The direction ratios of $2\\hat{i} + \\hat{j} + 3\\hat{k}$ are $(2, 1, 3)$, whereas the given line has $(2, -1, 3)$. Hence False."
+    ],
+    "hinglishMentorNote": "Denominator mein $+1$ ki jagah $-1$ likha hai, isliye False.",
+    "shortcutTrick": "D.R.s should be $(2, 1, 3)$, not $(2, -1, 3)$."
+  },
+  {
+    "id": "exemplar-12-math-11-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-11",
+    "chapterName": "Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 11 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If the foot of perpendicular drawn from the origin to a plane is $(5, -3, -2)$, then the equation of plane is $\\vec{r} \\cdot (5\\hat{i} - 3\\hat{j} - 2\\hat{k}) = 38$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Normal vector $\\vec{n} = 5\\hat{i} - 3\\hat{j} - 2\\hat{k}$ and point $(5, -3, -2)$ give $\\vec{r} \\cdot \\vec{n} = \\vec{a} \\cdot \\vec{n} = 25 + 9 + 4 = 38$."
+    ],
+    "hinglishMentorNote": "Origin se foot of perpendicular $P(a, b, c)$ ho toh plane $\\vec{r} \\cdot \\overrightarrow{OP} = |\\overrightarrow{OP}|^2$ hota hai.",
+    "shortcutTrick": "$5^2 + (-3)^2 + (-2)^2 = 25 + 9 + 4 = 38$."
+  }
+]

@@ -107,8 +107,13 @@ export function predictRank(track: ExamTrack, score: number): RankPrediction {
 export function generateThreeDayPlan(
   track: ExamTrack,
   latestAttempt: ExamAttempt | undefined,
-  mistakes: Record<string, MistakeEntry>
+  mistakes: Record<string, MistakeEntry>,
+  nextExamTitle?: string
 ): StudyDayPlan[] {
+  if (!latestAttempt) {
+    return [];
+  }
+
   const isNeet = track === 'NEET';
   const defaultChapters = isNeet
     ? [
@@ -122,95 +127,120 @@ export function generateThreeDayPlan(
         { id: 'jee-phy-mod', name: 'Modern Physics & Semiconductors' },
       ];
 
-  const weakIds = latestAttempt?.weakChapterIds?.length
+  const trackMistakes = Object.values(mistakes).filter(
+    (m) =>
+      m.question?.track === track ||
+      m.chapterId.startsWith(track === 'NEET' ? 'neet-' : 'jee-')
+  );
+  const trackMistakeCount = trackMistakes.length;
+
+  const hasWeak = Boolean(latestAttempt.weakChapterIds?.length);
+  const weakIds = hasWeak
     ? latestAttempt.weakChapterIds
     : defaultChapters.map((c) => c.id);
-  const weakNames = latestAttempt?.weakChapterNames?.length
-    ? latestAttempt.weakChapterNames
-    : defaultChapters.map((c) => c.name);
+  const weakNames =
+    hasWeak && latestAttempt.weakChapterNames?.length
+      ? latestAttempt.weakChapterNames
+      : defaultChapters.map((c) => c.name);
 
-  const mistakeCount = Object.keys(mistakes).length;
-  const negLost = latestAttempt?.negativeMarksLost ?? (isNeet ? 26 : 16);
+  const idPrefix = `${latestAttempt.examId}::`;
+  const negLost = Math.max(0, latestAttempt.negativeMarksLost ?? 0);
+  const targetJump = Math.min(latestAttempt.maxScore, latestAttempt.score + (isNeet ? 40 : 24));
+  const resolvedNextTitle = nextExamTitle?.trim() || `Next ${track} Live Exam`;
 
   return [
     {
       day: 1,
       label: 'Day 1 · Recovery',
-      headline: 'Stop Negative Marking & Fix Top Weak Chapter',
-      focusSummary: `Pichle paper mein -${negLost} marks negatives mein gaye. Aaj sabse pehle ${weakNames[0]} aur Mistake Bank clean karo.`,
+      headline: hasWeak
+        ? `Fix Top Weak Chapter: ${weakNames[0]}`
+        : `High-Yield Accuracy Drill: ${weakNames[0]}`,
+      focusSummary:
+        negLost > 0
+          ? `Pichle test (${latestAttempt.examTitle}) mein -${negLost} marks negatives mein gaye. Pehle ${weakNames[0]} aur saved mistakes fix karo.`
+          : `Pichle test (${latestAttempt.examTitle}) mein 0 negative marks! Ab speed aur accuracy aur strong karo.`,
       tasks: [
         {
-          id: `${track.toLowerCase()}-d1-t1`,
-          title: `Solve Targeted PYQs: ${weakNames[0]}`,
-          subtitle: 'High-weightage 20-Yr questions se apni speed aur concept pakka karo.',
-          tag: '+16 Marks Potential',
+          id: `${idPrefix}d1-t1`,
+          title: hasWeak
+            ? `Solve Targeted PYQs: ${weakNames[0]}`
+            : `High-Yield Practice: ${weakNames[0]}`,
+          subtitle: 'Exact chapter PYQs solve karke weak concept aur speed lock karo.',
+          tag: hasWeak ? 'Top Weak Chapter' : 'High-Yield PYQs',
           durationMin: 35,
           actionType: 'practice_weak',
           chapterId: weakIds[0],
           chapterName: weakNames[0],
         },
-        {
-          id: `${track.toLowerCase()}-d1-t2`,
-          title: `Clear Mistake Bank (${Math.max(2, mistakeCount)} Saved Traps)`,
-          subtitle: 'Jo questions pichle practice ya test mein galat hue, unhe dobara bina galti solve karo.',
-          tag: 'Save Negatives',
-          durationMin: 20,
-          actionType: 'mistake_drill',
-        },
+        trackMistakeCount > 0
+          ? {
+              id: `${idPrefix}d1-t2`,
+              title: `Clear Mistake Bank (${trackMistakeCount} Saved)`,
+              subtitle:
+                'Jo questions ab tak galat hue hain, unhe dobara solve karke negative traps khatam karo.',
+              tag: 'Negative Control',
+              durationMin: 20,
+              actionType: 'mistake_drill',
+            }
+          : {
+              id: `${idPrefix}d1-t2`,
+              title: `Accuracy & Speed Drill (${track})`,
+              subtitle: 'Mixed timed questions solve karke question selection aur speed sharp karo.',
+              tag: 'Speed Check',
+              durationMin: 20,
+              actionType: 'booster_quiz',
+            },
       ],
     },
     {
       day: 2,
       label: 'Day 2 · Concept Patch',
-      headline: `Deep NCERT Hinglish Patch: ${weakNames[1] ?? defaultChapters[1].name}`,
+      headline: `Concept Reinforcement: ${weakNames[1] ?? defaultChapters[1].name}`,
       focusSummary:
-        'Aaj naye chapters ke bajaye weak formula traps aur statement questions ke quick NCERT Hinglish summaries revise karo.',
+        'Aaj second priority chapter ke PYQs aur mixed subject transitions par focus karo taaki silly errors band hon.',
       tasks: [
         {
-          id: `${track.toLowerCase()}-d2-t1`,
-          title: `2-Min NCERT Hinglish Cheat-Sheet`,
-          subtitle: isNeet
-            ? 'Gaussian Shell E=0, MOT Paramagnetism & Pol III NCERT exceptions revise karo.'
-            : 'King Property Definite Integral, MOT Bond Order Tricks & |adj(A)| formulas.',
-          tag: 'AI Summary',
-          durationMin: 15,
-          actionType: 'concept_sheet',
-          chapterId: weakIds[1] ?? defaultChapters[1].id,
-          chapterName: weakNames[1] ?? defaultChapters[1].name,
-        },
-        {
-          id: `${track.toLowerCase()}-d2-t2`,
-          title: `Practice PYQs: ${weakNames[1] ?? defaultChapters[1].name}`,
-          subtitle: 'Exam-level statement aur match questions par confidence lock karo.',
-          tag: '+14 Marks Potential',
+          id: `${idPrefix}d2-t1`,
+          title: `Solve PYQs: ${weakNames[1] ?? defaultChapters[1].name}`,
+          subtitle: 'Concept traps aur multi-step questions par pakad mazboot karo.',
+          tag: 'Concept Patch',
           durationMin: 30,
           actionType: 'practice_weak',
           chapterId: weakIds[1] ?? defaultChapters[1].id,
           chapterName: weakNames[1] ?? defaultChapters[1].name,
+        },
+        {
+          id: `${idPrefix}d2-t2`,
+          title: `Mixed Subject Drill (${track})`,
+          subtitle: 'Alag-alag subjects ke beech fast mental switch karne ki practice.',
+          tag: 'Accuracy Builder',
+          durationMin: 25,
+          actionType: 'booster_quiz',
         },
       ],
     },
     {
       day: 3,
       label: 'Day 3 · Pre-Exam Sprint',
-      headline: 'Mixed High-Yield Booster Drill Before Next Live Exam',
-      focusSummary: `Kal Real ${track} Live Exam hai! Aaj mixed questions ka rapid booster set lagao taaki mind exam mode mein set ho jaye.`,
+      headline: 'Final Revision & Exam-Mode Warmup',
+      focusSummary:
+        'Agle live exam se pehle aakhri priority chapter revise karo aur mixed full-syllabus warmup set lagao.',
       tasks: [
         {
-          id: `${track.toLowerCase()}-d3-t1`,
-          title: `3rd Weak Chapter Drill: ${weakNames[2] ?? defaultChapters[2].name}`,
-          subtitle: 'High-ROI chapter ke aakhri 20-year PYQ traps revise karo.',
-          tag: '+14 Marks Potential',
+          id: `${idPrefix}d3-t1`,
+          title: `Final Revision: ${weakNames[2] ?? defaultChapters[2].name}`,
+          subtitle: 'High-ROI PYQs solve karke exam se pehle confidence lock karo.',
+          tag: 'Final Revision',
           durationMin: 25,
           actionType: 'practice_weak',
           chapterId: weakIds[2] ?? defaultChapters[2].id,
           chapterName: weakNames[2] ?? defaultChapters[2].name,
         },
         {
-          id: `${track.toLowerCase()}-d3-t2`,
-          title: 'Mixed Syllabus Accuracy Booster (All Subjects)',
-          subtitle: 'Subject switching ki practice — bina time waste kiye +4 nikalne ki aadat.',
-          tag: 'Final Warmup',
+          id: `${idPrefix}d3-t2`,
+          title: `Full-Syllabus Exam Warmup (${track})`,
+          subtitle: 'Exam rhythm set karne ke liye 15 mixed high-yield questions solve karo.',
+          tag: 'Exam Warmup',
           durationMin: 20,
           actionType: 'booster_quiz',
         },
@@ -218,9 +248,9 @@ export function generateThreeDayPlan(
     },
     {
       day: 4,
-      label: 'Day 4 · Exam Day',
-      headline: `Appear in Real ${track} Live Mock #4`,
-      focusSummary: 'Target: Silly mistakes ko 50% kam karna aur apna score boost karke rank upar le jaana!',
+      label: 'Day 4 · Next Exam Day',
+      headline: `Appear in ${resolvedNextTitle}`,
+      focusSummary: `Target: ${latestAttempt.score}/${latestAttempt.maxScore} se badhkar ${targetJump}/${latestAttempt.maxScore}+ score karna aur silly mistakes rokna!`,
       tasks: [],
     },
   ];

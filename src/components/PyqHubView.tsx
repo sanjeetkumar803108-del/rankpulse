@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { MathText } from './MathText';
+import { resolvePdfUrl } from '../utils/cdnUrl';
 import {
   AlertCircle,
   ArrowLeft,
@@ -61,6 +62,7 @@ interface PyqHubViewProps {
 
 type PyqSubTab =
   | 'chapters'
+  | 'exemplar'
   | 'chapter_vault'
   | 'official_papers'
   | 'jee_main'
@@ -518,6 +520,7 @@ export const PyqHubView: React.FC<PyqHubViewProps> = ({
         {(
           [
             { id: 'chapters', label: 'Chapter Practice' },
+            { id: 'exemplar', label: 'NCERT Exemplar (Beta)' },
             ...(track === 'NEET'
               ? [
                   {
@@ -680,7 +683,7 @@ export const PyqHubView: React.FC<PyqHubViewProps> = ({
                   <div className="flex items-center gap-2.5 pt-0.5">
                     {ch.pdfUrl && (
                       <a
-                        href={ch.pdfUrl}
+                        href={resolvePdfUrl(ch.pdfUrl)}
                         download={ch.pdfFileName || `${ch.name.replace(/\s+/g, '_')}_20Yr_PYQs.pdf`}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -798,7 +801,7 @@ export const PyqHubView: React.FC<PyqHubViewProps> = ({
 
                   <div className="flex items-center justify-between gap-2 pt-2 border-t border-black/5 dark:border-white/5">
                     <a
-                      href={ch.url}
+                      href={resolvePdfUrl(ch.url)}
                       download={ch.fileName}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -925,7 +928,7 @@ export const PyqHubView: React.FC<PyqHubViewProps> = ({
                   {/* Actions: Download PDF & Attempt Live Mock */}
                   <div className="flex items-center justify-between gap-2 pt-2 border-t border-black/5 dark:border-white/5">
                     <a
-                      href={paper.url}
+                      href={resolvePdfUrl(paper.url)}
                       download={`RankPulse_${paper.title.replace(/ /g, '_')}_with_Answer_Key.pdf`}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1050,7 +1053,7 @@ export const PyqHubView: React.FC<PyqHubViewProps> = ({
 
                   <div className="flex items-center justify-between gap-2 pt-2 border-t border-black/5 dark:border-white/5">
                     <a
-                      href={paper.url}
+                      href={resolvePdfUrl(paper.url)}
                       download={paper.fileName}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -1123,7 +1126,7 @@ export const PyqHubView: React.FC<PyqHubViewProps> = ({
                   <div className="flex items-center gap-2">
                     {set.pdfUrl && (
                       <a
-                        href={set.pdfUrl}
+                        href={resolvePdfUrl(set.pdfUrl)}
                         download={set.pdfFileName || 'RankPulse_Practice_Set.pdf'}
                         className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-semibold transition-colors ${pastel.btnSecondary}`}
                         title="Download official branded PDF"
@@ -1287,6 +1290,63 @@ export const PyqHubView: React.FC<PyqHubViewProps> = ({
               </div>
             </div>
           )}
+        </div>
+      )}
+
+      {/* TAB: NCERT EXEMPLAR (PROTOTYPE) */}
+      {subTab === 'exemplar' && (
+        <div className="space-y-3.5">
+          <div className="p-4 rounded-2xl bg-sky-50/80 dark:bg-[#0D1826] border border-sky-200 dark:border-sky-800/40 space-y-1">
+            <div className="flex items-center gap-2">
+              <span className="px-2 py-0.5 rounded-md bg-sky-500/15 text-sky-700 dark:text-sky-300 text-[10px] font-bold uppercase tracking-wider">
+                Prototype · Class 11 Physics
+              </span>
+              <span className="text-[11px] font-mono text-[#64748B]">35 Questions · 8 Figures</span>
+            </div>
+            <h3 className="font-display font-bold text-base text-[#0F172A] dark:text-white">
+              NCERT Exemplar Interactive Practice
+            </h3>
+            <p className="text-xs text-[#64748B]">
+              Includes MCQ (Single), MCQ Multiple, and Subjective questions with cropped diagrams and hidden &ldquo;View Solution&rdquo; toggle.
+            </p>
+          </div>
+
+          <div className="p-4 rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] shadow-sm space-y-3">
+            <div className="flex items-center justify-between gap-2">
+              <span className="px-2.5 py-0.5 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20 text-[11px] font-bold">
+                Physics · Class 11 · Ch 4
+              </span>
+              <span className="text-[11px] font-mono text-[#64748B]">35 Qs</span>
+            </div>
+            <div>
+              <h4 className="font-display font-bold text-base text-[#0F172A] dark:text-white">
+                Motion in a Plane (Exemplar)
+              </h4>
+              <p className="text-xs text-[#64748B] mt-0.5">
+                10 MCQ · 5 MCQ Multiple · 20 Subjective (VSA / SA / LA) · 8 Cropped Diagrams
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={async () => {
+                try {
+                  const res = await fetch('/exemplar_questions/class11-phy-ch04.json');
+                  if (res.ok) {
+                    const data: Question[] = await res.json();
+                    if (Array.isArray(data) && data.length > 0) {
+                      onLaunchPractice('Motion in a Plane (Exemplar)', data);
+                    }
+                  }
+                } catch {
+                  // ignore fetch error
+                }
+              }}
+              className="w-full py-2.5 px-4 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs font-bold inline-flex items-center justify-center gap-2 shadow-sm active:scale-[0.99] transition-all"
+            >
+              <Play className="w-3.5 h-3.5 fill-current" />
+              <span>Start Exemplar Practice (35 Qs)</span>
+            </button>
+          </div>
         </div>
       )}
     </div>

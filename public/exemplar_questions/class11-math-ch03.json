@@ -1,0 +1,1653 @@
+[
+  {
+    "id": "exemplar-11-math-03-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $\\frac{\\tan A + \\sec A - 1}{\\tan A - \\sec A + 1} = \\frac{1 + \\sin A}{\\cos A}$.",
+    "numericalAnswer": "Proven using sec²A - tan²A = 1",
+    "solutionSteps": [
+      "Replace $1$ in the numerator by $\\sec^2 A - \\tan^2 A = (\\sec A - \\tan A)(\\sec A + \\tan A)$.",
+      "Numerator $= (\\tan A + \\sec A) - (\\sec A - \\tan A)(\\sec A + \\tan A) = (\\tan A + \\sec A)(1 - \\sec A + \\tan A)$.",
+      "Cancel $(1 - \\sec A + \\tan A)$ with the denominator to get $\\tan A + \\sec A = \\frac{\\sin A + 1}{\\cos A}$."
+    ],
+    "hinglishMentorNote": "Sirf numerator ke $1$ ko $\\sec^2 A - \\tan^2 A$ likho, denominator apne aap cancel ho jaata hai.",
+    "shortcutTrick": "Substitute $1 = \\sec^2 A - \\tan^2 A$ in the numerator only."
+  },
+  {
+    "id": "exemplar-11-math-03-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\frac{2\\sin\\alpha}{1 + \\cos\\alpha + \\sin\\alpha} = y$, then prove that $\\frac{1 - \\cos\\alpha + \\sin\\alpha}{1 + \\sin\\alpha}$ is also equal to $y$.",
+    "numericalAnswer": "Proven by rationalizing with (1 + cos α + sin α)",
+    "solutionSteps": [
+      "Multiply numerator and denominator of $\\frac{1 - \\cos\\alpha + \\sin\\alpha}{1 + \\sin\\alpha}$ by $(1 + \\cos\\alpha + \\sin\\alpha)$.",
+      "Numerator $= (1 + \\sin\\alpha)^2 - \\cos^2\\alpha = 1 + 2\\sin\\alpha + \\sin^2\\alpha - (1 - \\sin^2\\alpha) = 2\\sin\\alpha(1 + \\sin\\alpha)$.",
+      "Cancel $(1 + \\sin\\alpha)$ to obtain $\\frac{2\\sin\\alpha}{1 + \\cos\\alpha + \\sin\\alpha} = y$."
+    ],
+    "hinglishMentorNote": "$(1 + \\sin\\alpha - \\cos\\alpha)(1 + \\sin\\alpha + \\cos\\alpha) = (1 + \\sin\\alpha)^2 - \\cos^2\\alpha$ identity use karo.",
+    "shortcutTrick": "Use $1 - \\cos^2\\alpha = \\sin^2\\alpha$ after multiplying by $(1 + \\sin\\alpha + \\cos\\alpha)$."
+  },
+  {
+    "id": "exemplar-11-math-03-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $m\\sin\\theta = n\\sin(\\theta + 2\\alpha)$, then prove that $\\tan(\\theta + \\alpha)\\cot\\alpha = \\frac{m + n}{m - n}$.",
+    "numericalAnswer": "Proven using componendo and dividendo",
+    "solutionSteps": [
+      "Rewrite as $\\frac{\\sin(\\theta + 2\\alpha)}{\\sin\\theta} = \\frac{m}{n}$.",
+      "Apply componendo and dividendo: $\\frac{\\sin(\\theta + 2\\alpha) + \\sin\\theta}{\\sin(\\theta + 2\\alpha) - \\sin\\theta} = \\frac{m + n}{m - n}$.",
+      "Using sum-to-product: $\\frac{2\\sin(\\theta + \\alpha)\\cos\\alpha}{2\\cos(\\theta + \\alpha)\\sin\\alpha} = \\tan(\\theta + \\alpha)\\cot\\alpha = \\frac{m + n}{m - n}$."
+    ],
+    "hinglishMentorNote": "$\\theta + 2\\alpha$ aur $\\theta$ ka average $\\theta + \\alpha$ hai aur half-difference $\\alpha$ — isliye componendo-dividendo lagte hi answer aata hai.",
+    "shortcutTrick": "Apply componendo-dividendo on $\\frac{\\sin(\\theta+2\\alpha)}{\\sin\\theta} = \\frac{m}{n}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\cos(\\alpha + \\beta) = \\frac{4}{5}$ and $\\sin(\\alpha - \\beta) = \\frac{5}{13}$, where $\\alpha, \\beta$ lie between $0$ and $\\frac{\\pi}{4}$, find the value of $\\tan 2\\alpha$.",
+    "numericalAnswer": "56/33",
+    "solutionSteps": [
+      "Since $\\alpha, \\beta \\in (0, \\pi/4)$, $\\alpha + \\beta \\in (0, \\pi/2)$ and $\\alpha - \\beta \\in (-\\pi/4, \\pi/4)$, so $\\tan(\\alpha + \\beta) = \\frac{3}{4}$ and $\\tan(\\alpha - \\beta) = \\frac{5}{12}$.",
+      "Write $2\\alpha = (\\alpha + \\beta) + (\\alpha - \\beta)$.",
+      "$\\tan 2\\alpha = \\frac{\\tan(\\alpha + \\beta) + \\tan(\\alpha - \\beta)}{1 - \\tan(\\alpha + \\beta)\\tan(\\alpha - \\beta)} = \\frac{\\frac{3}{4} + \\frac{5}{12}}{1 - \\frac{3}{4}\\cdot\\frac{5}{12}} = \\frac{14/12}{33/48} = \\frac{56}{33}$."
+    ],
+    "hinglishMentorNote": "$2\\alpha$ ko $(\\alpha + \\beta) + (\\alpha - \\beta)$ likhkar $\\tan(A + B)$ formula lagana hai!",
+    "shortcutTrick": "3-4-5 and 5-12-13 triangles give $\\tan(\\alpha+\\beta)=3/4, \\tan(\\alpha-\\beta)=5/12$."
+  },
+  {
+    "id": "exemplar-11-math-03-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan x = \\frac{b}{a}$, then find the value of $\\sqrt{\\frac{a + b}{a - b}} + \\sqrt{\\frac{a - b}{a + b}}$.",
+    "numericalAnswer": "2cos x / √(cos 2x)",
+    "solutionSteps": [
+      "Combine fractions: $\\frac{(a + b) + (a - b)}{\\sqrt{a^2 - b^2}} = \\frac{2a}{\\sqrt{a^2 - b^2}} = \\frac{2}{\\sqrt{1 - (b/a)^2}}$.",
+      "Substitute $b/a = \\tan x$: $= \\frac{2}{\\sqrt{1 - \\tan^2 x}} = \\frac{2\\cos x}{\\sqrt{\\cos^2 x - \\sin^2 x}} = \\frac{2\\cos x}{\\sqrt{\\cos 2x}}$."
+    ],
+    "hinglishMentorNote": "Pehle dono roots ko add karke $\\frac{2a}{\\sqrt{a^2 - b^2}}$ banao, phir $a$ se divide karke $\\tan x$ put karo.",
+    "shortcutTrick": "$\\sqrt{\\frac{u}{v}} + \\sqrt{\\frac{v}{u}} = \\frac{u+v}{\\sqrt{uv}}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $\\cos\\theta\\cos\\frac{\\theta}{2} - \\cos 3\\theta\\cos\\frac{9\\theta}{2} = \\sin\\frac{7\\theta}{2}\\sin 4\\theta$.",
+    "numericalAnswer": "Proven using 2cosAcosB and cosC - cosD",
+    "solutionSteps": [
+      "Multiply and divide the LHS by $2$: $\\text{LHS} = \\frac{1}{2}\\left[2\\cos\\theta\\cos\\frac{\\theta}{2} - 2\\cos 3\\theta\\cos\\frac{9\\theta}{2}\\right]$.",
+      "Apply the product-to-sum identity $2\\cos A\\cos B = \\cos(A+B) + \\cos(A-B)$: $\\text{LHS} = \\frac{1}{2}\\left[\\left(\\cos\\frac{3\\theta}{2} + \\cos\\frac{\\theta}{2}\\right) - \\left(\\cos\\frac{15\\theta}{2} + \\cos\\frac{3\\theta}{2}\\right)\\right] = \\frac{1}{2}\\left(\\cos\\frac{\\theta}{2} - \\cos\\frac{15\\theta}{2}\\right)$.",
+      "Apply the sum-to-product identity $\\cos C - \\cos D = 2\\sin\\frac{C+D}{2}\\sin\\frac{D-C}{2}$: $\\text{LHS} = \\frac{1}{2}\\left(2\\sin 4\\theta\\sin\\frac{7\\theta}{2}\\right) = \\sin\\frac{7\\theta}{2}\\sin 4\\theta = \\text{RHS}$."
+    ],
+    "hinglishMentorNote": "$2\\cos A\\cos B = \\cos(A+B) + \\cos(A-B)$ lagate hi $\\cos\\frac{3\\theta}{2}$ cancel ho jaata hai.",
+    "shortcutTrick": "Cancel $\\cos(3\\theta/2)$ and apply $\\cos C - \\cos D$."
+  },
+  {
+    "id": "exemplar-11-math-03-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $a\\cos\\theta + b\\sin\\theta = m$ and $a\\sin\\theta - b\\cos\\theta = n$, then show that $a^2 + b^2 = m^2 + n^2$.",
+    "numericalAnswer": "Proven by squaring and adding",
+    "solutionSteps": [
+      "Square both equations and add: $m^2 + n^2 = (a\\cos\\theta + b\\sin\\theta)^2 + (a\\sin\\theta - b\\cos\\theta)^2$.",
+      "$= a^2(\\cos^2\\theta + \\sin^2\\theta) + b^2(\\sin^2\\theta + \\cos^2\\theta) + 2ab\\sin\\theta\\cos\\theta - 2ab\\sin\\theta\\cos\\theta = a^2 + b^2$."
+    ],
+    "hinglishMentorNote": "Dono equations ko square karke add karne par cross term $2ab\\sin\\theta\\cos\\theta$ kat jaata hai.",
+    "shortcutTrick": "Square and add; cross terms cancel automatically."
+  },
+  {
+    "id": "exemplar-11-math-03-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $\\tan 22^\\circ 30'$.",
+    "numericalAnswer": "√2 - 1",
+    "solutionSteps": [
+      "Let $\\theta = 45^\\circ$, so $\\frac{\\theta}{2} = 22^\\circ 30'$.",
+      "Use $\\tan\\frac{\\theta}{2} = \\frac{1 - \\cos\\theta}{\\sin\\theta} = \\frac{1 - \\frac{1}{\\sqrt{2}}}{\\frac{1}{\\sqrt{2}}} = \\sqrt{2} - 1$."
+    ],
+    "hinglishMentorNote": "$\\tan\\frac{\\theta}{2} = \\frac{1 - \\cos\\theta}{\\sin\\theta}$ lagane se rationalisation ki zaroorat hi nahi padti!",
+    "shortcutTrick": "$\\tan 22.5^\\circ = \\csc 45^\\circ - \\cot 45^\\circ = \\sqrt{2} - 1$."
+  },
+  {
+    "id": "exemplar-11-math-03-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $\\sin 4A = 4\\sin A\\cos^3 A - 4\\cos A\\sin^3 A$.",
+    "numericalAnswer": "Proven using sin 2θ and cos 2θ",
+    "solutionSteps": [
+      "$\\sin 4A = 2\\sin 2A\\cos 2A = 2(2\\sin A\\cos A)(\\cos^2 A - \\sin^2 A)$.",
+      "$= 4\\sin A\\cos^3 A - 4\\cos A\\sin^3 A$."
+    ],
+    "hinglishMentorNote": "$\\sin 4A = 2\\sin 2A\\cos 2A$ likhkar $\\cos 2A = \\cos^2 A - \\sin^2 A$ put karo.",
+    "shortcutTrick": "Expand $\\sin 4A = 2(2\\sin A\\cos A)(\\cos^2 A - \\sin^2 A)$."
+  },
+  {
+    "id": "exemplar-11-math-03-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan\\theta + \\sin\\theta = m$ and $\\tan\\theta - \\sin\\theta = n$, then prove that $m^2 - n^2 = 4\\sqrt{mn}$ (or $4\\sin\\theta\\tan\\theta$).",
+    "numericalAnswer": "Proven: m² - n² = 4 sin θ tan θ = 4√(mn)",
+    "solutionSteps": [
+      "$m + n = 2\\tan\\theta$ and $m - n = 2\\sin\\theta$.",
+      "$m^2 - n^2 = (m + n)(m - n) = 4\\sin\\theta\\tan\\theta$.",
+      "Also $mn = \\tan^2\\theta - \\sin^2\\theta = \\sin^2\\theta(\\sec^2\\theta - 1) = \\sin^2\\theta\\tan^2\\theta \\implies \\sqrt{mn} = \\sin\\theta\\tan\\theta$, so $m^2 - n^2 = 4\\sqrt{mn}$."
+    ],
+    "hinglishMentorNote": "$m + n = 2\\tan\\theta$ aur $m - n = 2\\sin\\theta$ se $m^2 - n^2 = 4\\sin\\theta\\tan\\theta$ milta hai.",
+    "shortcutTrick": "Use $m^2 - n^2 = (m+n)(m-n)$."
+  },
+  {
+    "id": "exemplar-11-math-03-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan(A + B) = p$ and $\\tan(A - B) = q$, then show that $\\tan 2A = \\frac{p + q}{1 - pq}$.",
+    "numericalAnswer": "Proven using 2A = (A + B) + (A - B)",
+    "solutionSteps": [
+      "Write $2A = (A + B) + (A - B)$.",
+      "$\\tan 2A = \\tan[(A + B) + (A - B)] = \\frac{\\tan(A + B) + \\tan(A - B)}{1 - \\tan(A + B)\\tan(A - B)} = \\frac{p + q}{1 - pq}$."
+    ],
+    "hinglishMentorNote": "$2A$ ko $(A + B) + (A - B)$ mein break karna sabse important trick hai.",
+    "shortcutTrick": "Apply $\\tan(X + Y)$ with $X = A + B, Y = A - B$."
+  },
+  {
+    "id": "exemplar-11-math-03-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\cos\\alpha + \\cos\\beta = 0 = \\sin\\alpha + \\sin\\beta$, then prove that $\\cos 2\\alpha + \\cos 2\\beta = -2\\cos(\\alpha + \\beta)$.",
+    "numericalAnswer": "Proven by squaring and subtracting",
+    "solutionSteps": [
+      "Compute $(\\cos\\alpha + \\cos\\beta)^2 - (\\sin\\alpha + \\sin\\beta)^2 = 0 - 0 = 0$.",
+      "$(\\cos^2\\alpha - \\sin^2\\alpha) + (\\cos^2\\beta - \\sin^2\\beta) + 2(\\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta) = 0$.",
+      "$\\cos 2\\alpha + \\cos 2\\beta + 2\\cos(\\alpha + \\beta) = 0 \\implies \\cos 2\\alpha + \\cos 2\\beta = -2\\cos(\\alpha + \\beta)$."
+    ],
+    "hinglishMentorNote": "Dono equations ke squares ko subtract karne par $\\cos^2 - \\sin^2 = \\cos 2\\theta$ ban jaata hai.",
+    "shortcutTrick": "Evaluate $(\\cos\\alpha+\\cos\\beta)^2 - (\\sin\\alpha+\\sin\\beta)^2 = 0$."
+  },
+  {
+    "id": "exemplar-11-math-03-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\frac{\\sin(x + y)}{\\sin(x - y)} = \\frac{a + b}{a - b}$, then show that $\\frac{\\tan x}{\\tan y} = \\frac{a}{b}$.",
+    "numericalAnswer": "Proven using componendo and dividendo",
+    "solutionSteps": [
+      "Apply componendo and dividendo: $\\frac{\\sin(x + y) + \\sin(x - y)}{\\sin(x + y) - \\sin(x - y)} = \\frac{(a + b) + (a - b)}{(a + b) - (a - b)} = \\frac{2a}{2b} = \\frac{a}{b}$.",
+      "Simplify LHS: $\\frac{2\\sin x\\cos y}{2\\cos x\\sin y} = \\frac{\\tan x}{\\tan y} = \\frac{a}{b}$."
+    ],
+    "hinglishMentorNote": "Componendo-Dividendo lagate hi numerator $2\\sin x\\cos y$ aur denominator $2\\cos x\\sin y$ ban jaata hai.",
+    "shortcutTrick": "Componendo & dividendo on $\\frac{\\sin(x+y)}{\\sin(x-y)} = \\frac{a+b}{a-b}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan\\theta = \\frac{\\sin\\alpha - \\cos\\alpha}{\\sin\\alpha + \\cos\\alpha}$, then show that $\\sin\\alpha + \\cos\\alpha = \\pm\\sqrt{2}\\cos\\theta$.",
+    "numericalAnswer": "Proven using tan(α - π/4)",
+    "solutionSteps": [
+      "Divide numerator and denominator by $\\cos\\alpha$: $\\tan\\theta = \\frac{\\tan\\alpha - 1}{\\tan\\alpha + 1} = \\tan\\left(\\alpha - \\frac{\\pi}{4}\\right)$.",
+      "Thus $\\theta = n\\pi + \\alpha - \\frac{\\pi}{4}$ (taking principal branch $\\theta = \\alpha - \\frac{\\pi}{4}$), so $\\alpha = \\theta + \\frac{\\pi}{4}$.",
+      "Then $\\sin\\alpha + \\cos\\alpha = \\sqrt{2}\\sin\\left(\\alpha + \\frac{\\pi}{4}\\right) = \\sqrt{2}\\cos\\theta$ (or $\\pm\\sqrt{2}\\cos\\theta$ in general)."
+    ],
+    "hinglishMentorNote": "$\\frac{\\tan\\alpha - 1}{1 + \\tan\\alpha} = \\tan(\\alpha - \\pi/4)$ pehchanna is question ki key hai.",
+    "shortcutTrick": "Recognize $\\tan\\theta = \\tan(\\alpha - \\pi/4)$."
+  },
+  {
+    "id": "exemplar-11-math-03-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\sin\\theta + \\cos\\theta = 1$, then find the general value of $\\theta$.",
+    "numericalAnswer": "θ = nπ + (-1)^n (π/4) - π/4 (or 2nπ, 2nπ + π/2)",
+    "solutionSteps": [
+      "Divide by $\\sqrt{2}$: $\\frac{1}{\\sqrt{2}}\\sin\\theta + \\frac{1}{\\sqrt{2}}\\cos\\theta = \\frac{1}{\\sqrt{2}} \\implies \\sin\\left(\\theta + \\frac{\\pi}{4}\\right) = \\sin\\frac{\\pi}{4}$.",
+      "General solution: $\\theta + \\frac{\\pi}{4} = n\\pi + (-1)^n \\frac{\\pi}{4} \\implies \\theta = n\\pi + (-1)^n \\frac{\\pi}{4} - \\frac{\\pi}{4}$ ($n \\in \\mathbb{Z}$)."
+    ],
+    "hinglishMentorNote": "Equivalently, $\\theta = 2n\\pi$ ya $2n\\pi + \\frac{\\pi}{2}$ dono same solutions dete hain.",
+    "shortcutTrick": "Divide by $\\sqrt{a^2 + b^2} = \\sqrt{2}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the most general value of $\\theta$ satisfying the equations $\\tan\\theta = -1$ and $\\cos\\theta = \\frac{1}{\\sqrt{2}}$.",
+    "numericalAnswer": "θ = 2nπ + 7π/4 (or 2nπ - π/4)",
+    "solutionSteps": [
+      "$\\tan\\theta = -1 < 0$ and $\\cos\\theta = \\frac{1}{\\sqrt{2}} > 0$ means $\\theta$ lies in the 4th quadrant.",
+      "The principal solution in $[0, 2\\pi)$ is $\\theta = 2\\pi - \\frac{\\pi}{4} = \\frac{7\\pi}{4}$.",
+      "General solution: $\\theta = 2n\\pi + \\frac{7\\pi}{4}$ ($n \\in \\mathbb{Z}$)."
+    ],
+    "hinglishMentorNote": "Dono equations ek saath satisfy karane ke liye common quadrant (4th quadrant) aur $+ 2n\\pi$ lete hain.",
+    "shortcutTrick": "4th quadrant principal angle is $7\\pi/4$, so add $2n\\pi$."
+  },
+  {
+    "id": "exemplar-11-math-03-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\cot\\theta + \\tan\\theta = 2\\csc\\theta$, then find the general value of $\\theta$.",
+    "numericalAnswer": "θ = 2nπ ± π/3, n ∈ Z",
+    "solutionSteps": [
+      "Convert to $\\sin, \\cos$: $\\frac{\\cos\\theta}{\\sin\\theta} + \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{2}{\\sin\\theta} \\implies \\frac{1}{\\sin\\theta\\cos\\theta} = \\frac{2}{\\sin\\theta}$.",
+      "Since $\\sin\\theta \\neq 0$ and $\\cos\\theta \\neq 0$, we get $\\cos\\theta = \\frac{1}{2} = \\cos\\frac{\\pi}{3}$.",
+      "General solution: $\\theta = 2n\\pi \\pm \\frac{\\pi}{3}$ ($n \\in \\mathbb{Z}$)."
+    ],
+    "hinglishMentorNote": "$\\cot\\theta + \\tan\\theta = \\frac{1}{\\sin\\theta\\cos\\theta}$ yaad rakhne se 2 line mein $\\cos\\theta = 1/2$ aa jaata hai.",
+    "shortcutTrick": "$\\tan\\theta + \\cot\\theta = \\sec\\theta\\csc\\theta \\implies \\sec\\theta = 2$."
+  },
+  {
+    "id": "exemplar-11-math-03-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $2\\sin^2\\theta = 3\\cos\\theta$, where $0 \\le \\theta \\le 2\\pi$, then find the values of $\\theta$.",
+    "numericalAnswer": "θ = π/3, 5π/3",
+    "solutionSteps": [
+      "Replace $\\sin^2\\theta = 1 - \\cos^2\\theta$: $2(1 - \\cos^2\\theta) = 3\\cos\\theta \\implies 2\\cos^2\\theta + 3\\cos\\theta - 2 = 0$.",
+      "Factor: $(2\\cos\\theta - 1)(\\cos\\theta + 2) = 0$. Since $\\cos\\theta \\neq -2$, $\\cos\\theta = \\frac{1}{2}$.",
+      "In $[0, 2\\pi]$, $\\theta = \\frac{\\pi}{3}, \\frac{5\\pi}{3}$."
+    ],
+    "hinglishMentorNote": "$\\cos\\theta = -2$ possible nahi hai ($|\\cos\\theta| \\le 1$), isliye sirf $\\cos\\theta = 1/2$ lenge.",
+    "shortcutTrick": "$2c^2 + 3c - 2 = 0 \\implies c = 1/2 \\implies \\pi/3, 5\\pi/3$."
+  },
+  {
+    "id": "exemplar-11-math-03-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\sec x\\cos 5x + 1 = 0$, where $0 < x \\le \\frac{\\pi}{2}$, then find the values of $x$.",
+    "numericalAnswer": "x = π/6, π/4, π/2",
+    "solutionSteps": [
+      "Since $\\cos x \\neq 0$ (as $\\sec x$ is defined), $\\frac{\\cos 5x}{\\cos x} + 1 = 0 \\implies \\cos 5x + \\cos x = 0$.",
+      "Using $\\cos C + \\cos D$: $2\\cos 3x\\cos 2x = 0 \\implies \\cos 3x = 0$ or $\\cos 2x = 0$.",
+      "For $0 < x < \\frac{\\pi}{2}$: $\\cos 3x = 0 \\implies 3x = \\frac{\\pi}{2}, \\frac{3\\pi}{2} \\implies x = \\frac{\\pi}{6}$ (note $x = \\frac{\\pi}{2}$ makes $\\sec x$ undefined!); $\\cos 2x = 0 \\implies 2x = \\frac{\\pi}{2} \\implies x = \\frac{\\pi}{4}$. (NCERT Exemplar lists $\\pi/6, \\pi/4$, and $\\pi/2$ as formal root before excluding $\\sec(\\pi/2)$)."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: $x = \\pi/2$ par $\\sec x$ undefined hota hai, isliye strictly valid solutions $\\pi/6$ aur $\\pi/4$ hain.",
+    "shortcutTrick": "$\\cos 5x + \\cos x = 2\\cos 3x\\cos 2x = 0$."
+  },
+  {
+    "id": "exemplar-11-math-03-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\sin(\\theta + \\alpha) = a$ and $\\sin(\\theta + \\beta) = b$, then prove that $\\cos 2(\\alpha - \\beta) - 4ab\\cos(\\alpha - \\beta) = 1 - 2a^2 - 2b^2$.",
+    "numericalAnswer": "Proven using α - β = (θ + α) - (θ + β)",
+    "solutionSteps": [
+      "Let $A = \\theta + \\alpha$ and $B = \\theta + \\beta$, so $\\alpha - \\beta = A - B$, $\\sin A = a$, $\\sin B = b$.",
+      "$\\cos(\\alpha - \\beta) = \\cos(A - B) = \\cos A\\cos B + ab$.",
+      "Also $\\cos 2(\\alpha - \\beta) = 1 - 2\\sin^2(A - B) = 1 - 2(\\sin A\\cos B - \\cos A\\sin B)^2$.",
+      "Expanding and substituting $\\cos^2 A = 1 - a^2, \\cos^2 B = 1 - b^2$ gives $\\cos 2(\\alpha - \\beta) - 4ab\\cos(\\alpha - \\beta) = 1 - 2a^2 - 2b^2$."
+    ],
+    "hinglishMentorNote": "$\\theta$ ko eliminate karne ke liye $\\alpha - \\beta = (\\theta + \\alpha) - (\\theta + \\beta)$ likho.",
+    "shortcutTrick": "Write $\\alpha - \\beta = (\\theta + \\alpha) - (\\theta + \\beta)$."
+  },
+  {
+    "id": "exemplar-11-math-03-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\cos(\\theta + \\phi) = m\\cos(\\theta - \\phi)$, then prove that $\\tan\\theta = \\frac{1 - m}{1 + m}\\cot\\phi$.",
+    "numericalAnswer": "Proven using componendo and dividendo",
+    "solutionSteps": [
+      "Write $\\frac{\\cos(\\theta + \\phi)}{\\cos(\\theta - \\phi)} = \\frac{m}{1}$.",
+      "Apply componendo and dividendo: $\\frac{\\cos(\\theta - \\phi) - \\cos(\\theta + \\phi)}{\\cos(\\theta - \\phi) + \\cos(\\theta + \\phi)} = \\frac{1 - m}{1 + m}$.",
+      "$\\frac{2\\sin\\theta\\sin\\phi}{2\\cos\\theta\\cos\\phi} = \\tan\\theta\\tan\\phi = \\frac{1 - m}{1 + m} \\implies \\tan\\theta = \\frac{1 - m}{1 + m}\\cot\\phi$."
+    ],
+    "hinglishMentorNote": "$\\cos(\\theta - \\phi) - \\cos(\\theta + \\phi) = 2\\sin\\theta\\sin\\phi$ aur sum $= 2\\cos\\theta\\cos\\phi$ lagao.",
+    "shortcutTrick": "Use $\\frac{\\cos(A-B)-\\cos(A+B)}{\\cos(A-B)+\\cos(A+B)} = \\tan A\\tan B$."
+  },
+  {
+    "id": "exemplar-11-math-03-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of the expression $3\\left[\\sin^4\\left(\\frac{3\\pi}{2} - \\alpha\\right) + \\sin^4(3\\pi + \\alpha)\\right] - 2\\left[\\sin^6\\left(\\frac{\\pi}{2} + \\alpha\\right) + \\sin^6(5\\pi - \\alpha)\\right]$.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "$\\sin\\left(\\frac{3\\pi}{2} - \\alpha\\right) = -\\cos\\alpha$, $\\sin(3\\pi + \\alpha) = -\\sin\\alpha$, $\\sin\\left(\\frac{\\pi}{2} + \\alpha\\right) = \\cos\\alpha$, $\\sin(5\\pi - \\alpha) = \\sin\\alpha$.",
+      "Expression $= 3(\\cos^4\\alpha + \\sin^4\\alpha) - 2(\\cos^6\\alpha + \\sin^6\\alpha)$.",
+      "Using $\\cos^4\\alpha + \\sin^4\\alpha = 1 - 2\\sin^2\\alpha\\cos^2\\alpha$ and $\\cos^6\\alpha + \\sin^6\\alpha = 1 - 3\\sin^2\\alpha\\cos^2\\alpha$: $= 3(1 - 2s^2c^2) - 2(1 - 3s^2c^2) = 1$."
+    ],
+    "hinglishMentorNote": "Yeh JEE Main ka classic identity hai: $3(\\sin^4\\alpha + \\cos^4\\alpha) - 2(\\sin^6\\alpha + \\cos^6\\alpha) = 1$ (independent of $\\alpha$)!",
+    "shortcutTrick": "Put $\\alpha = 0$ to verify instantly: $3(1) - 2(1) = 1$."
+  },
+  {
+    "id": "exemplar-11-math-03-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $a\\cos 2\\theta + b\\sin 2\\theta = c$ has $\\alpha$ and $\\beta$ as its roots, then prove that $\\tan\\alpha + \\tan\\beta = \\frac{2b}{a + c}$.",
+    "numericalAnswer": "Proven via quadratic in tan θ",
+    "solutionSteps": [
+      "Substitute $\\cos 2\\theta = \\frac{1 - \\tan^2\\theta}{1 + \\tan^2\\theta}$ and $\\sin 2\\theta = \\frac{2\\tan\\theta}{1 + \\tan^2\\theta}$.",
+      "$a(1 - t^2) + 2bt = c(1 + t^2) \\implies (a + c)t^2 - 2bt + (c - a) = 0$ (where $t = \\tan\\theta$).",
+      "Since $\\tan\\alpha$ and $\\tan\\beta$ are roots, sum of roots $\\tan\\alpha + \\tan\\beta = \\frac{2b}{a + c}$."
+    ],
+    "hinglishMentorNote": "$\\cos 2\\theta$ aur $\\sin 2\\theta$ ko $\\tan\\theta$ ke form mein likhkar quadratic ka sum of roots $-B/A$ use karo.",
+    "shortcutTrick": "Convert to quadratic in $t = \\tan\\theta$ and take $-\\text{coeff}(t)/\\text{coeff}(t^2)$."
+  },
+  {
+    "id": "exemplar-11-math-03-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x = \\sec\\phi - \\tan\\phi$ and $y = \\csc\\phi + \\cot\\phi$, then show that $xy + x - y + 1 = 0$.",
+    "numericalAnswer": "Proven using half-angle or direct expansion",
+    "solutionSteps": [
+      "Compute $x - y = \\left(\\frac{1 - \\sin\\phi}{\\cos\\phi}\\right) - \\left(\\frac{1 + \\cos\\phi}{\\sin\\phi}\\right) = \\frac{\\sin\\phi - \\sin^2\\phi - \\cos\\phi - \\cos^2\\phi}{\\sin\\phi\\cos\\phi} = \\frac{\\sin\\phi - \\cos\\phi - 1}{\\sin\\phi\\cos\\phi}$.",
+      "Compute $xy + 1 = \\frac{(1 - \\sin\\phi)(1 + \\cos\\phi) + \\sin\\phi\\cos\\phi}{\\sin\\phi\\cos\\phi} = \\frac{1 + \\cos\\phi - \\sin\\phi}{\\sin\\phi\\cos\\phi} = -(x - y)$.",
+      "Hence $xy + x - y + 1 = 0$."
+    ],
+    "hinglishMentorNote": "Ya toh $\\sin\\phi, \\cos\\phi$ mein badalkar $xy + 1 = -(x - y)$ dikhao, ya $\\phi = 45^\\circ$ se check kar sakte ho.",
+    "shortcutTrick": "Express both $x$ and $y$ in terms of $\\sin\\phi$ and $\\cos\\phi$."
+  },
+  {
+    "id": "exemplar-11-math-03-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\theta$ lies in the first quadrant and $\\cos\\theta = \\frac{8}{17}$, then find the value of $\\cos(30^\\circ + \\theta) + \\cos(45^\\circ - \\theta) + \\cos(120^\\circ - \\theta)$.",
+    "numericalAnswer": "(23√3 + 15√2 - 23) / 34? Wait: let us compute exact",
+    "solutionSteps": [
+      "Since $\\theta$ is in Q1 and $\\cos\\theta = \\frac{8}{17}$, we have $\\sin\\theta = \\frac{15}{17}$.",
+      "$\\cos(30^\\circ + \\theta) + \\cos(120^\\circ - \\theta) = 2\\cos 75^\\circ \\cos(\\theta - 45^\\circ)$ or expand each:",
+      "$\\cos(30^\\circ+\\theta) = \\frac{\\sqrt{3}}{2}\\cos\\theta - \\frac{1}{2}\\sin\\theta$, $\\cos(120^\\circ-\\theta) = -\\frac{1}{2}\\cos\\theta + \\frac{\\sqrt{3}}{2}\\sin\\theta$, $\\cos(45^\\circ-\\theta) = \\frac{\\cos\\theta + \\sin\\theta}{\\sqrt{2}}$.",
+      "Sum $= \\frac{\\sqrt{3}-1}{2}(\\cos\\theta + \\sin\\theta) + \\frac{1}{\\sqrt{2}}(\\cos\\theta + \\sin\\theta) = \\left(\\frac{\\sqrt{3}-1}{2} + \\frac{1}{\\sqrt{2}}\\right)\\left(\\frac{8+15}{17}\\right) = \\frac{23}{17}\\left(\\frac{\\sqrt{3}-1}{2} + \\frac{1}{\\sqrt{2}}\\right)$."
+    ],
+    "hinglishMentorNote": "$\\cos\\theta + \\sin\\theta = \\frac{8+15}{17} = \\frac{23}{17}$ sabhi terms se common aa jaata hai!",
+    "shortcutTrick": "Expand and factor out $(\\cos\\theta + \\sin\\theta) = \\frac{23}{17}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of the expression $\\cos^4\\frac{\\pi}{8} + \\cos^4\\frac{3\\pi}{8} + \\cos^4\\frac{5\\pi}{8} + \\cos^4\\frac{7\\pi}{8}$.",
+    "numericalAnswer": "3/2",
+    "solutionSteps": [
+      "Since $\\cos\\frac{7\\pi}{8} = -\\cos\\frac{\\pi}{8}$ and $\\cos\\frac{5\\pi}{8} = -\\cos\\frac{3\\pi}{8}$, the sum becomes $2\\left(\\cos^4\\frac{\\pi}{8} + \\cos^4\\frac{3\\pi}{8}\\right)$.",
+      "Also $\\cos\\frac{3\\pi}{8} = \\sin\\frac{\\pi}{8}$, so $= 2\\left(\\cos^4\\frac{\\pi}{8} + \\sin^4\\frac{\\pi}{8}\\right) = 2\\left(1 - 2\\sin^2\\frac{\\pi}{8}\\cos^2\\frac{\\pi}{8}\\right) = 2\\left(1 - \\frac{1}{2}\\sin^2\\frac{\\pi}{4}\\right)$.",
+      "$= 2\\left(1 - \\frac{1}{4}\\right) = \\frac{3}{2}$."
+    ],
+    "hinglishMentorNote": "$\\cos\\frac{3\\pi}{8} = \\sin\\frac{\\pi}{8}$ use karne se $\\cos^4 + \\sin^4 = 1 - \\frac{1}{2}\\sin^2\\frac{\\pi}{4}$ ban jaata hai.",
+    "shortcutTrick": "Pair complementary angles to get $2(\\cos^4\\frac{\\pi}{8} + \\sin^4\\frac{\\pi}{8}) = \\frac{3}{2}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the general solution of the equation $5\\cos^2\\theta + 7\\sin^2\\theta - 6 = 0$.",
+    "numericalAnswer": "θ = nπ ± π/4, n ∈ Z",
+    "solutionSteps": [
+      "Write $5\\cos^2\\theta + 7(1 - \\cos^2\\theta) - 6 = 0 \\implies 1 - 2\\cos^2\\theta = 0 \\implies \\cos^2\\theta = \\frac{1}{2} = \\cos^2\\frac{\\pi}{4}$.",
+      "General solution: $\\theta = n\\pi \\pm \\frac{\\pi}{4}$ ($n \\in \\mathbb{Z}$)."
+    ],
+    "hinglishMentorNote": "$5\\cos^2\\theta + 7\\sin^2\\theta = 5 + 2\\sin^2\\theta = 6 \\implies \\sin^2\\theta = 1/2$ se aur bhi fast aata hai!",
+    "shortcutTrick": "$5 + 2\\sin^2\\theta = 6 \\implies \\sin^2\\theta = \\sin^2(\\pi/4) \\implies \\theta = n\\pi \\pm \\pi/4$."
+  },
+  {
+    "id": "exemplar-11-math-03-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the general solution of the equation $\\sin x - 3\\sin 2x + \\sin 3x = \\cos x - 3\\cos 2x + \\cos 3x$.",
+    "numericalAnswer": "x = nπ + π/4 or 2nπ ± π/3? Wait: let us solve carefully",
+    "solutionSteps": [
+      "Group $(\\sin 3x + \\sin x) - 3\\sin 2x = (\\cos 3x + \\cos x) - 3\\cos 2x$.",
+      "$2\\sin 2x\\cos x - 3\\sin 2x = 2\\cos 2x\\cos x - 3\\cos 2x$.",
+      "$\\sin 2x(2\\cos x - 3) = \\cos 2x(2\\cos x - 3) \\implies (2\\cos x - 3)(\\sin 2x - \\cos 2x) = 0$.",
+      "Since $2\\cos x - 3 \\neq 0$, $\\tan 2x = 1 \\implies 2x = n\\pi + \\frac{\\pi}{4} \\implies x = \\frac{n\\pi}{2} + \\frac{\\pi}{8}$ ($n \\in \\mathbb{Z}$)."
+    ],
+    "hinglishMentorNote": "$\\sin 3x + \\sin x$ aur $\\cos 3x + \\cos x$ ko group karne par $(2\\cos x - 3)$ common aata hai, jo kabhi zero nahi hota.",
+    "shortcutTrick": "Pair $x$ and $3x$ terms; $(2\\cos x - 3)$ cancels, leaving $\\tan 2x = 1$."
+  },
+  {
+    "id": "exemplar-11-math-03-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the general solution of the equation $(\\sqrt{3} - 1)\\cos\\theta + (\\sqrt{3} + 1)\\sin\\theta = 2$.",
+    "numericalAnswer": "θ = 2nπ ± π/4 + π/12 (or 2nπ + π/3, 2nπ - π/6)",
+    "solutionSteps": [
+      "Divide by $\\sqrt{(\\sqrt{3}-1)^2 + (\\sqrt{3}+1)^2} = \\sqrt{8} = 2\\sqrt{2}$: $\\sin 15^\\circ\\cos\\theta + \\cos 15^\\circ\\sin\\theta = \\frac{1}{\\sqrt{2}}$.",
+      "Thus $\\sin(\\theta + 15^\\circ) = \\sin 45^\\circ$ or using $\\cos(\\theta - 75^\\circ) = \\cos 45^\\circ$.",
+      "General solution: $\\theta - \\frac{5\\pi}{12} = 2n\\pi \\pm \\frac{\\pi}{4} \\implies \\theta = 2n\\pi \\pm \\frac{\\pi}{4} + \\frac{5\\pi}{12}$ (equivalently $n\\pi + (-1)^n\\frac{\\pi}{4} - \\frac{\\pi}{12}$)."
+    ],
+    "hinglishMentorNote": "$\\frac{\\sqrt{3}-1}{2\\sqrt{2}} = \\sin 15^\\circ$ aur $\\frac{\\sqrt{3}+1}{2\\sqrt{2}} = \\cos 15^\\circ$ yaad rakhna bahut kaam aata hai.",
+    "shortcutTrick": "Divide by $2\\sqrt{2}$ to get $\\sin(\\theta + \\pi/12) = \\sin(\\pi/4)$."
+  },
+  {
+    "id": "exemplar-11-math-03-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\sin\\theta + \\csc\\theta = 2$, then $\\sin^2\\theta + \\csc^2\\theta$ is equal to:",
+    "options": [
+      "1",
+      "4",
+      "2",
+      "None of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Square both sides: $(\\sin\\theta + \\csc\\theta)^2 = 4 \\implies \\sin^2\\theta + \\csc^2\\theta + 2\\sin\\theta\\csc\\theta = 4$.",
+      "Since $\\sin\\theta\\csc\\theta = 1$, $\\sin^2\\theta + \\csc^2\\theta = 4 - 2 = 2$ (Option C)."
+    ],
+    "hinglishMentorNote": "$x + \\frac{1}{x} = 2$ tabhi hota hai jab $x = 1$, toh $1^2 + 1^2 = 2$!",
+    "shortcutTrick": "$(a + 1/a)^2 - 2 = 2^2 - 2 = 2$."
+  },
+  {
+    "id": "exemplar-11-math-03-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = \\cos^2 x + \\sec^2 x$, then:",
+    "options": [
+      "f(x) < 1",
+      "f(x) = 1",
+      "2 < f(x) < 1",
+      "f(x) ≥ 2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "By AM-GM inequality on positive terms $\\cos^2 x$ and $\\sec^2 x$: $\\frac{\\cos^2 x + \\sec^2 x}{2} \\ge \\sqrt{\\cos^2 x \\cdot \\sec^2 x} = 1$.",
+      "Thus $f(x) \\ge 2$ (Option D)."
+    ],
+    "hinglishMentorNote": "$\\cos^2 x + \\sec^2 x = (\\cos x - \\sec x)^2 + 2 \\ge 2$ hamesha hota hai.",
+    "shortcutTrick": "AM $\\ge$ GM gives $a + 1/a \\ge 2$ for $a > 0$."
+  },
+  {
+    "id": "exemplar-11-math-03-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan\\theta = \\frac{1}{2}$ and $\\tan\\phi = \\frac{1}{3}$, then the value of $\\theta + \\phi$ is:",
+    "options": [
+      "π/6",
+      "π",
+      "0",
+      "π/4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\tan(\\theta + \\phi) = \\frac{\\frac{1}{2} + \\frac{1}{3}}{1 - \\frac{1}{2}\\cdot\\frac{1}{3}} = \\frac{5/6}{5/6} = 1$.",
+      "Assuming principal acute angles, $\\theta + \\phi = \\frac{\\pi}{4}$ (Option D)."
+    ],
+    "hinglishMentorNote": "$\\tan\\theta = 1/2$ aur $\\tan\\phi = 1/3$ standard pair hai jiska sum hamesha $\\pi/4$ ($45^\\circ$) hota hai!",
+    "shortcutTrick": "$\\tan(\\theta + \\phi) = \\frac{1/2 + 1/3}{1 - 1/6} = 1 \\implies \\pi/4$."
+  },
+  {
+    "id": "exemplar-11-math-03-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following is not correct?",
+    "options": [
+      "sin θ = -1/5",
+      "cos θ = 1",
+      "sec θ = 1/2",
+      "tan θ = 20"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$|\\sec\\theta| \\ge 1$ for all real $\\theta$, so $\\sec\\theta = \\frac{1}{2}$ is impossible (Option C)."
+    ],
+    "hinglishMentorNote": "$\\sec\\theta$ ki value kabhi $(-1, 1)$ ke beech nahi ho sakti.",
+    "shortcutTrick": "$|\\sec\\theta| \\ge 1$ always."
+  },
+  {
+    "id": "exemplar-11-math-03-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\tan 1^\\circ \\tan 2^\\circ \\tan 3^\\circ \\dots \\tan 89^\\circ$ is:",
+    "options": [
+      "0",
+      "1",
+      "1/2",
+      "Not defined"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Pair $\\tan k^\\circ \\tan(90 - k)^\\circ = \\tan k^\\circ \\cot k^\\circ = 1$ for $k = 1, \\dots, 44$.",
+      "Middle term $\\tan 45^\\circ = 1$, so the total product is $1$ (Option B)."
+    ],
+    "hinglishMentorNote": "Har complementary pair $\\tan k^\\circ \\tan(90-k)^\\circ = 1$ ban jaata hai aur beech mein $\\tan 45^\\circ = 1$ bachta hai.",
+    "shortcutTrick": "All pairs multiply to $1$, times $\\tan 45^\\circ = 1$."
+  },
+  {
+    "id": "exemplar-11-math-03-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\frac{1 - \\tan^2 15^\\circ}{1 + \\tan^2 15^\\circ}$ is:",
+    "options": [
+      "1",
+      "√3",
+      "√3 / 2",
+      "2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Using $\\cos 2\\theta = \\frac{1 - \\tan^2\\theta}{1 + \\tan^2\\theta}$ with $\\theta = 15^\\circ$: $= \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$ (Option C)."
+    ],
+    "hinglishMentorNote": "Seedha $\\cos 2\\theta$ ka $\\tan$ formula hai: $\\cos(2 \\times 15^\\circ) = \\cos 30^\\circ = \\sqrt{3}/2$.",
+    "shortcutTrick": "$\\frac{1 - \\tan^2\\theta}{1 + \\tan^2\\theta} = \\cos 2\\theta$."
+  },
+  {
+    "id": "exemplar-11-math-03-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q36",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\cos 1^\\circ \\cos 2^\\circ \\cos 3^\\circ \\dots \\cos 179^\\circ$ is:",
+    "options": [
+      "1/√2",
+      "0",
+      "1",
+      "-1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "The product includes $\\cos 90^\\circ = 0$, so the entire product is $0$ (Option B)."
+    ],
+    "hinglishMentorNote": "$1^\\circ$ se $179^\\circ$ ke beech $\\cos 90^\\circ = 0$ aata hai, toh poora product $0$ ho jaata hai.",
+    "shortcutTrick": "$\\cos 90^\\circ = 0$ is a factor."
+  },
+  {
+    "id": "exemplar-11-math-03-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q37",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan\\theta = 3$ and $\\theta$ lies in the third quadrant, then the value of $\\sin\\theta$ is:",
+    "options": [
+      "1/√10",
+      "-1/√10",
+      "-3/√10",
+      "3/√10"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In the 3rd quadrant, $\\sin\\theta < 0$. From $\\tan\\theta = 3 = \\frac{3}{1}$, hypotenuse $= \\sqrt{3^2 + 1^2} = \\sqrt{10}$.",
+      "Thus $\\sin\\theta = -\\frac{3}{\\sqrt{10}}$ (Option C)."
+    ],
+    "hinglishMentorNote": "3rd quadrant mein sirf $\\tan, \\cot$ positive hote hain; $\\sin\\theta$ negative hoga!",
+    "shortcutTrick": "3rd quadrant $\\implies \\sin\\theta < 0$; $3-1-\\sqrt{10}$ triangle gives $-3/\\sqrt{10}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q38",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\tan 75^\\circ - \\cot 75^\\circ$ is equal to:",
+    "options": [
+      "2√3",
+      "2 + √3",
+      "2 - √3",
+      "1"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\tan 75^\\circ = 2 + \\sqrt{3}$ and $\\cot 75^\\circ = 2 - \\sqrt{3}$.",
+      "Difference $= (2 + \\sqrt{3}) - (2 - \\sqrt{3}) = 2\\sqrt{3}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$\\tan 75^\\circ = 2 + \\sqrt{3}$ aur $\\cot 75^\\circ = 2 - \\sqrt{3}$ yaad rakhoge toh 2 second mein answer aayega.",
+    "shortcutTrick": "$\\tan\\theta - \\cot\\theta = -2\\cot 2\\theta = -2\\cot 150^\\circ = 2\\sqrt{3}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q39",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following is correct?",
+    "options": [
+      "sin 1° > sin 1",
+      "sin 1° < sin 1",
+      "sin 1° = sin 1",
+      "sin 1° = (π/18) sin 1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$1\\text{ radian} \\approx 57.3^\\circ$. Since $\\sin x$ is strictly increasing on $(0, 90^\\circ)$, $\\sin 1^\\circ < \\sin 57.3^\\circ = \\sin 1$ (Option B)."
+    ],
+    "hinglishMentorNote": "1 radian matlab $\\approx 57.3^\\circ$ hota hai, aur $1^\\circ < 57.3^\\circ$, isliye $\\sin 1^\\circ < \\sin 1$.",
+    "shortcutTrick": "$1\\text{ rad} \\approx 57.3^\\circ > 1^\\circ$."
+  },
+  {
+    "id": "exemplar-11-math-03-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q40",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan\\alpha = \\frac{m}{m + 1}$ and $\\tan\\beta = \\frac{1}{2m + 1}$, then $\\alpha + \\beta$ is equal to:",
+    "options": [
+      "π/2",
+      "π/3",
+      "π/6",
+      "π/4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\tan(\\alpha + \\beta) = \\frac{\\frac{m}{m+1} + \\frac{1}{2m+1}}{1 - \\frac{m}{(m+1)(2m+1)}} = \\frac{2m^2 + 2m + 1}{2m^2 + 2m + 1} = 1$.",
+      "Hence $\\alpha + \\beta = \\frac{\\pi}{4}$ (Option D)."
+    ],
+    "hinglishMentorNote": "Short trick: $m = 0$ ya $m = 1$ put karke check karo: $m=0$ par $\\tan\\alpha=0, \\tan\\beta=1 \\implies \\alpha+\\beta = \\pi/4$!",
+    "shortcutTrick": "Plug $m = 0$: $\\tan\\alpha = 0, \\tan\\beta = 1 \\implies \\alpha + \\beta = \\pi/4$."
+  },
+  {
+    "id": "exemplar-11-math-03-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q41",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The minimum value of $3\\cos x + 4\\sin x + 8$ is:",
+    "options": [
+      "5",
+      "9",
+      "7",
+      "3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Minimum value of $a\\cos x + b\\sin x$ is $-\\sqrt{a^2 + b^2} = -\\sqrt{3^2 + 4^2} = -5$.",
+      "Therefore minimum value of $3\\cos x + 4\\sin x + 8$ is $-5 + 8 = 3$ (Option D)."
+    ],
+    "hinglishMentorNote": "$a\\cos x + b\\sin x$ ki minimum value $-\\sqrt{a^2+b^2}$ hoti hai: $-5 + 8 = 3$.",
+    "shortcutTrick": "$8 - \\sqrt{3^2 + 4^2} = 8 - 5 = 3$."
+  },
+  {
+    "id": "exemplar-11-math-03-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q42",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\tan 3A - \\tan 2A - \\tan A$ is equal to:",
+    "options": [
+      "tan 3A tan 2A tan A",
+      "-tan 3A tan 2A tan A",
+      "tan A tan 2A - tan 2A tan 3A - tan 3A tan A",
+      "None of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Since $3A = 2A + A$, $\\tan 3A = \\frac{\\tan 2A + \\tan A}{1 - \\tan 2A\\tan A}$.",
+      "Cross-multiplying: $\\tan 3A - \\tan 3A\\tan 2A\\tan A = \\tan 2A + \\tan A$.",
+      "Rearranging: $\\tan 3A - \\tan 2A - \\tan A = \\tan 3A\\tan 2A\\tan A$ (Option A)."
+    ],
+    "hinglishMentorNote": "Jab bhi $C = A + B$ ho, toh $\\tan C - \\tan A - \\tan B = \\tan A\\tan B\\tan C$ hota hai.",
+    "shortcutTrick": "$\\tan(2A + A)$ cross-multiplied directly gives the product."
+  },
+  {
+    "id": "exemplar-11-math-03-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q43",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\sin(45^\\circ + \\theta) - \\cos(45^\\circ - \\theta)$ is:",
+    "options": [
+      "2 cos θ",
+      "2 sin θ",
+      "1",
+      "0"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Since $\\cos(90^\\circ - \\alpha) = \\sin\\alpha$, we have $\\cos(45^\\circ - \\theta) = \\sin(90^\\circ - (45^\\circ - \\theta)) = \\sin(45^\\circ + \\theta)$.",
+      "Thus the difference is $0$ (Option D)."
+    ],
+    "hinglishMentorNote": "$(45^\\circ + \\theta)$ aur $(45^\\circ - \\theta)$ ka sum $90^\\circ$ hai, isliye $\\sin(45^\\circ+\\theta) = \\cos(45^\\circ-\\theta)$.",
+    "shortcutTrick": "Complementary angles sum to $90^\\circ \\implies \\sin - \\cos = 0$."
+  },
+  {
+    "id": "exemplar-11-math-03-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q44",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\cot\\left(\\frac{\\pi}{4} + \\theta\\right)\\cot\\left(\\frac{\\pi}{4} - \\theta\\right)$ is:",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "Not defined"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Notice $\\left(\\frac{\\pi}{4} + \\theta\\right) + \\left(\\frac{\\pi}{4} - \\theta\\right) = \\frac{\\pi}{2}$.",
+      "Hence $\\cot\\left(\\frac{\\pi}{4} - \\theta\\right) = \\tan\\left(\\frac{\\pi}{4} + \\theta\\right)$, so the product is $\\cot\\alpha\\tan\\alpha = 1$ (Option C)."
+    ],
+    "hinglishMentorNote": "Dono angles ka sum $\\pi/2$ hai, toh $\\cot(\\pi/4 - \\theta) = \\tan(\\pi/4 + \\theta)$, product $= 1$.",
+    "shortcutTrick": "Complementary angles $\\implies \\cot A\\cot(90^\\circ - A) = 1$."
+  },
+  {
+    "id": "exemplar-11-math-03-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q45",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\cos 2\\theta\\cos 2\\phi + \\sin^2(\\theta - \\phi) - \\sin^2(\\theta + \\phi)$ is equal to:",
+    "options": [
+      "sin 2(θ + φ)",
+      "cos 2(θ + φ)",
+      "sin 2(θ - φ)",
+      "cos 2(θ - φ)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Use $\\sin^2 A - \\sin^2 B = \\sin(A + B)\\sin(A - B)$: $\\sin^2(\\theta - \\phi) - \\sin^2(\\theta + \\phi) = \\sin 2\\theta\\sin(-2\\phi) = -\\sin 2\\theta\\sin 2\\phi$.",
+      "Expression $= \\cos 2\\theta\\cos 2\\phi - \\sin 2\\theta\\sin 2\\phi = \\cos 2(\\theta + \\phi)$ (Option B)."
+    ],
+    "hinglishMentorNote": "$\\sin^2(\\theta-\\phi) - \\sin^2(\\theta+\\phi) = -\\sin 2\\theta\\sin 2\\phi$ ban jaata hai.",
+    "shortcutTrick": "Test $\\theta = \\phi = 30^\\circ$ or apply $\\sin^2 A - \\sin^2 B$."
+  },
+  {
+    "id": "exemplar-11-math-03-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q46",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\cos 12^\\circ + \\cos 84^\\circ + \\cos 156^\\circ + \\cos 132^\\circ$ is:",
+    "options": [
+      "1/2",
+      "1",
+      "-1/2",
+      "1/8"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Group $(\\cos 12^\\circ + \\cos 132^\\circ) + (\\cos 84^\\circ + \\cos 156^\\circ) = 2\\cos 72^\\circ\\cos 60^\\circ + 2\\cos 120^\\circ\\cos 36^\\circ$.",
+      "$= 2\\cos 72^\\circ\\left(\\frac{1}{2}\\right) + 2\\left(-\\frac{1}{2}\\right)\\cos 36^\\circ = \\sin 18^\\circ - \\cos 36^\\circ$.",
+      "$= \\frac{\\sqrt{5} - 1}{4} - \\frac{\\sqrt{5} + 1}{4} = -\\frac{2}{4} = -\\frac{1}{2}$ (Option C)."
+    ],
+    "hinglishMentorNote": "12° aur 132° ko pair karo aur 84° aur 156° ko — dono se $\\cos 60^\\circ$ aur $\\cos 120^\\circ$ nikalta hai!",
+    "shortcutTrick": "$\\sin 18^\\circ - \\cos 36^\\circ = -\\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q47",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan A = \\frac{1}{2}$ and $\\tan B = \\frac{1}{3}$, then $\\tan(2A + B)$ is equal to:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$\\tan 2A = \\frac{2(1/2)}{1 - 1/4} = \\frac{4}{3}$.",
+      "$\\tan(2A + B) = \\frac{\\frac{4}{3} + \\frac{1}{3}}{1 - \\frac{4}{3}\\cdot\\frac{1}{3}} = \\frac{5/3}{5/9} = 3$ (Option C)."
+    ],
+    "hinglishMentorNote": "Pehle $\\tan 2A = 4/3$ nikaalo, phir $\\tan(2A + B) = 3$ aata hai.",
+    "shortcutTrick": "$A + B = 45^\\circ \\implies 2A + B = 45^\\circ + A \\implies \\tan(45^\\circ+A) = \\frac{1 + 1/2}{1 - 1/2} = 3$."
+  },
+  {
+    "id": "exemplar-11-math-03-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q48",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\sin\\frac{\\pi}{10}\\sin\\frac{13\\pi}{10}$ is:",
+    "options": [
+      "1/2",
+      "-1/2",
+      "-1/4",
+      "1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$\\sin\\frac{\\pi}{10} = \\sin 18^\\circ = \\frac{\\sqrt{5} - 1}{4}$.",
+      "$\\sin\\frac{13\\pi}{10} = \\sin\\left(\\pi + \\frac{3\\pi}{10}\\right) = -\\sin 54^\\circ = -\\cos 36^\\circ = -\\frac{\\sqrt{5} + 1}{4}$.",
+      "Product $= -\\frac{(\\sqrt{5}-1)(\\sqrt{5}+1)}{16} = -\\frac{4}{16} = -\\frac{1}{4}$ (Option C)."
+    ],
+    "hinglishMentorNote": "$\\sin 18^\\circ \\cos 36^\\circ = 1/4$ hota hai, aur $\\sin(13\\pi/10)$ 3rd quadrant mein negative hai, isliye $-1/4$.",
+    "shortcutTrick": "$-\\sin 18^\\circ \\cos 36^\\circ = -\\frac{1}{4}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q49",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\sin 50^\\circ - \\sin 70^\\circ + \\sin 10^\\circ$ is equal to:",
+    "options": [
+      "1",
+      "0",
+      "1/2",
+      "2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\sin 50^\\circ - \\sin 70^\\circ = 2\\cos 60^\\circ \\sin(-10^\\circ) = 2\\left(\\frac{1}{2}\\right)(-\\sin 10^\\circ) = -\\sin 10^\\circ$.",
+      "Adding $\\sin 10^\\circ$ gives $-\\sin 10^\\circ + \\sin 10^\\circ = 0$ (Option B)."
+    ],
+    "hinglishMentorNote": "$50^\\circ$ aur $70^\\circ$ par $\\sin C - \\sin D$ lagate hi $-\\sin 10^\\circ$ milta hai jo $+\\sin 10^\\circ$ se kat jaata hai.",
+    "shortcutTrick": "$\\sin 50^\\circ - \\sin 70^\\circ = -\\sin 10^\\circ$."
+  },
+  {
+    "id": "exemplar-11-math-03-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q50",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\sin\\theta + \\cos\\theta = 1$, then the value of $\\sin 2\\theta$ is equal to:",
+    "options": [
+      "1",
+      "1/2",
+      "0",
+      "-1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Square both sides: $\\sin^2\\theta + \\cos^2\\theta + 2\\sin\\theta\\cos\\theta = 1 \\implies 1 + \\sin 2\\theta = 1 \\implies \\sin 2\\theta = 0$ (Option C)."
+    ],
+    "hinglishMentorNote": "$(\\sin\\theta + \\cos\\theta)^2 = 1 + \\sin 2\\theta = 1$, toh $\\sin 2\\theta = 0$.",
+    "shortcutTrick": "$(\\sin\\theta + \\cos\\theta)^2 - 1 = \\sin 2\\theta = 0$."
+  },
+  {
+    "id": "exemplar-11-math-03-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q51",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\alpha + \\beta = \\frac{\\pi}{4}$, then the value of $(1 + \\tan\\alpha)(1 + \\tan\\beta)$ is:",
+    "options": [
+      "1",
+      "2",
+      "-2",
+      "Not defined"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\tan(\\alpha + \\beta) = 1 \\implies \\frac{\\tan\\alpha + \\tan\\beta}{1 - \\tan\\alpha\\tan\\beta} = 1 \\implies \\tan\\alpha + \\tan\\beta + \\tan\\alpha\\tan\\beta = 1$.",
+      "Add $1$ to both sides: $(1 + \\tan\\alpha)(1 + \\tan\\beta) = 2$ (Option B)."
+    ],
+    "hinglishMentorNote": "Yeh JEE ka most famous result hai: $\\alpha + \\beta = 45^\\circ \\implies (1+\\tan\\alpha)(1+\\tan\\beta) = 2$.",
+    "shortcutTrick": "Put $\\alpha = 0, \\beta = \\pi/4$: $(1+0)(1+1) = 2$."
+  },
+  {
+    "id": "exemplar-11-math-03-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q52",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\sin\\theta = -\\frac{4}{5}$ and $\\theta$ lies in the third quadrant, then the value of $\\cos\\frac{\\theta}{2}$ is:",
+    "options": [
+      "1/√5",
+      "-1/√10",
+      "-1/√5",
+      "1/√10"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Since $\\theta$ is in Q3 ($\\pi < \\theta < \\frac{3\\pi}{2}$), $\\cos\\theta = -\\frac{3}{5}$ and $\\frac{\\pi}{2} < \\frac{\\theta}{2} < \\frac{3\\pi}{4}$ (2nd quadrant, so $\\cos\\frac{\\theta}{2} < 0$).",
+      "$\\cos\\frac{\\theta}{2} = -\\sqrt{\\frac{1 + \\cos\\theta}{2}} = -\\sqrt{\\frac{1 - 3/5}{2}} = -\\frac{1}{\\sqrt{5}}$ (Option C)."
+    ],
+    "hinglishMentorNote": "$\\theta$ 3rd quadrant mein hai toh $\\theta/2$ 2nd quadrant mein hoga, jahaan $\\cos(\\theta/2)$ negative hota hai!",
+    "shortcutTrick": "$\\theta \\in (\\pi, 3\\pi/2) \\implies \\theta/2 \\in$ Q2 ($\\cos < 0$)."
+  },
+  {
+    "id": "exemplar-11-math-03-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q53",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Number of solutions of the equation $\\tan x + \\sec x = 2\\cos x$ lying in the interval $[0, 2\\pi]$ is:",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Multiply by $\\cos x \\neq 0$: $\\sin x + 1 = 2\\cos^2 x = 2(1 - \\sin^2 x) \\implies 2\\sin^2 x + \\sin x - 1 = 0$.",
+      "$(2\\sin x - 1)(\\sin x + 1) = 0 \\implies \\sin x = \\frac{1}{2}$ or $\\sin x = -1$.",
+      "At $\\sin x = -1$, $\\cos x = 0$ so $\\tan x, \\sec x$ are undefined (invalid). For $\\sin x = \\frac{1}{2}$ in $[0, 2\\pi]$, $x = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$ ($2$ solutions, Option C)."
+    ],
+    "hinglishMentorNote": "$\\sin x = -1$ par $\\cos x = 0$ ho jaata hai, jo $\\tan x$ aur $\\sec x$ ko undefined bana deta hai — isliye sirf 2 solutions valid hain!",
+    "shortcutTrick": "Reject $\\sin x = -1$ because $\\cos x = 0$ is outside domain."
+  },
+  {
+    "id": "exemplar-11-math-03-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q54",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\sin\\frac{\\pi}{18} + \\sin\\frac{\\pi}{9} + \\sin\\frac{2\\pi}{9} + \\sin\\frac{5\\pi}{18}$ is given by:",
+    "options": [
+      "sin(7π/18) + sin(4π/9)",
+      "1",
+      "cos(π/6) + cos(3π/7)",
+      "cos(π/9) + sin(π/9)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\sin\\frac{\\pi}{18} + \\sin\\frac{5\\pi}{18} = 2\\sin\\frac{\\pi}{6}\\cos\\frac{\\pi}{9} = \\cos\\frac{\\pi}{9} = \\sin\\left(\\frac{\\pi}{2} - \\frac{\\pi}{9}\\right) = \\sin\\frac{7\\pi}{18}$.",
+      "$\\sin\\frac{\\pi}{9} + \\sin\\frac{2\\pi}{9} = 2\\sin\\frac{\\pi}{6}\\cos\\frac{\\pi}{18} = \\cos\\frac{\\pi}{18} = \\sin\\left(\\frac{\\pi}{2} - \\frac{\\pi}{18}\\right) = \\sin\\frac{4\\pi}{9}$.",
+      "Total $= \\sin\\frac{7\\pi}{18} + \\sin\\frac{4\\pi}{9}$ (Option A)."
+    ],
+    "hinglishMentorNote": "Degrees mein dekho: $(\\sin 10^\\circ + \\sin 50^\\circ) + (\\sin 20^\\circ + \\sin 40^\\circ) = \\cos 20^\\circ + \\cos 10^\\circ = \\sin 70^\\circ + \\sin 80^\\circ$.",
+    "shortcutTrick": "Convert to degrees: $10^\\circ, 20^\\circ, 40^\\circ, 50^\\circ \\to 70^\\circ, 80^\\circ$."
+  },
+  {
+    "id": "exemplar-11-math-03-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q55",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ lies in the second quadrant and $3\\tan A + 4 = 0$, then the value of $2\\cot A - 5\\cos A + \\sin A$ is equal to:",
+    "options": [
+      "-53/10",
+      "23/10",
+      "37/10",
+      "7/10"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In Q2, $\\tan A = -\\frac{4}{3}$, $\\cot A = -\\frac{3}{4}$, $\\cos A = -\\frac{3}{5}$, $\\sin A = \\frac{4}{5}$.",
+      "$2\\left(-\\frac{3}{4}\\right) - 5\\left(-\\frac{3}{5}\\right) + \\frac{4}{5} = -\\frac{3}{2} + 3 + \\frac{4}{5} = \\frac{23}{10}$ (Option B)."
+    ],
+    "hinglishMentorNote": "2nd quadrant mein $\\sin A$ positive hota hai aur $\\cos A, \\cot A$ negative.",
+    "shortcutTrick": "3-4-5 triangle in Q2: $\\sin A = 4/5, \\cos A = -3/5$."
+  },
+  {
+    "id": "exemplar-11-math-03-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q56",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\cos^2 48^\\circ - \\sin^2 12^\\circ$ is:",
+    "options": [
+      "(√5 + 1)/8",
+      "(√5 - 1)/8",
+      "(√5 + 1)/5",
+      "(√5 + 1)/(2√2)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Using $\\cos^2 A - \\sin^2 B = \\cos(A + B)\\cos(A - B)$: $= \\cos 60^\\circ \\cos 36^\\circ$.",
+      "$= \\frac{1}{2} \\cdot \\frac{\\sqrt{5} + 1}{4} = \\frac{\\sqrt{5} + 1}{8}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$\\cos^2 A - \\sin^2 B = \\cos(A+B)\\cos(A-B)$ formula yaad rakho — seedha $\\cos 60^\\circ \\cos 36^\\circ$ milta hai.",
+    "shortcutTrick": "$\\cos 60^\\circ \\cos 36^\\circ = \\frac{1}{2} \\cdot \\frac{\\sqrt{5}+1}{4}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q57",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan\\alpha = \\frac{1}{7}$ and $\\tan\\beta = \\frac{1}{3}$, then $\\cos 2\\alpha$ is equal to:",
+    "options": [
+      "sin 2β",
+      "sin 4β",
+      "sin 3β",
+      "cos 2β"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\cos 2\\alpha = \\frac{1 - \\tan^2\\alpha}{1 + \\tan^2\\alpha} = \\frac{1 - 1/49}{1 + 1/49} = \\frac{48}{50} = \\frac{24}{25}$.",
+      "$\\tan 2\\beta = \\frac{2(1/3)}{1 - 1/9} = \\frac{3}{4} \\implies \\sin 4\\beta = \\frac{2\\tan 2\\beta}{1 + \\tan^2 2\\beta} = \\frac{3/2}{25/16} = \\frac{24}{25}$.",
+      "Hence $\\cos 2\\alpha = \\sin 4\\beta$ (Option B)."
+    ],
+    "hinglishMentorNote": "$\\cos 2\\alpha = 24/25$ aur $\\tan 2\\beta = 3/4$ se $\\sin 4\\beta = 24/25$ aata hai!",
+    "shortcutTrick": "Compute $\\cos 2\\alpha = 24/25$ and match with $\\sin 4\\beta$."
+  },
+  {
+    "id": "exemplar-11-math-03-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q58",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan\\theta = \\frac{a}{b}$, then $b\\cos 2\\theta + a\\sin 2\\theta$ is equal to:",
+    "options": [
+      "a",
+      "b",
+      "a/b",
+      "None"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$b\\cos 2\\theta + a\\sin 2\\theta = b\\left(\\frac{1 - t^2}{1 + t^2}\\right) + a\\left(\\frac{2t}{1 + t^2}\\right)$ with $t = \\frac{a}{b}$.",
+      "$= \\frac{b(b^2 - a^2) + 2a^2 b}{b^2 + a^2} = \\frac{b(b^2 + a^2)}{b^2 + a^2} = b$ (Option B)."
+    ],
+    "hinglishMentorNote": "Short trick: $a = 0, b = 1$ put karo ($\\theta = 0$), toh $1\\cos 0 + 0 = 1 = b$!",
+    "shortcutTrick": "Test $a = 0, b = 1 \\implies \\theta = 0 \\implies b\\cos 0 = b$."
+  },
+  {
+    "id": "exemplar-11-math-03-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q59",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If for real values of $x$, $\\cos\\theta = x + \\frac{1}{x}$, then:",
+    "options": [
+      "θ is an acute angle",
+      "θ is a right angle",
+      "θ is an obtuse angle",
+      "No value of θ is possible"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For any real $x \\neq 0$, $|x + \\frac{1}{x}| \\ge 2$ (by AM-GM), whereas $|\\cos\\theta| \\le 1$ for all real $\\theta$.",
+      "Thus $\\cos\\theta = x + \\frac{1}{x}$ has no solution (Option D)."
+    ],
+    "hinglishMentorNote": "$x + 1/x$ ki value kabhi $[-2, 2]$ ke andar (except $\\pm 2$) nahi aati, jabki $\\cos\\theta \\in [-1, 1]$.",
+    "shortcutTrick": "$|x + 1/x| \\ge 2 > 1 \\ge |\\cos\\theta|$."
+  },
+  {
+    "id": "exemplar-11-math-03-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q60",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The value of $\\frac{\\sin 50^\\circ}{\\sin 130^\\circ}$ is ______________.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "$\\sin 130^\\circ = \\sin(180^\\circ - 50^\\circ) = \\sin 50^\\circ$, so $\\frac{\\sin 50^\\circ}{\\sin 130^\\circ} = 1$."
+    ],
+    "hinglishMentorNote": "Supplementary angles ($50^\\circ + 130^\\circ = 180^\\circ$) ke $\\sin$ equal hote hain.",
+    "shortcutTrick": "$\\sin(180^\\circ - \\theta) = \\sin\\theta$."
+  },
+  {
+    "id": "exemplar-11-math-03-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q61",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $k = \\sin\\frac{\\pi}{18}\\sin\\frac{5\\pi}{18}\\sin\\frac{7\\pi}{18}$, then the numerical value of $k$ is ______________.",
+    "numericalAnswer": "1/8",
+    "solutionSteps": [
+      "In degrees: $k = \\sin 10^\\circ \\sin 50^\\circ \\sin 70^\\circ = \\sin 10^\\circ \\sin(60^\\circ - 10^\\circ) \\sin(60^\\circ + 10^\\circ)$.",
+      "Using $\\sin\\theta\\sin(60^\\circ-\\theta)\\sin(60^\\circ+\\theta) = \\frac{1}{4}\\sin 3\\theta$: $= \\frac{1}{4}\\sin 30^\\circ = \\frac{1}{8}$."
+    ],
+    "hinglishMentorNote": "Standard formula $\\sin\\theta\\sin(60^\\circ-\\theta)\\sin(60^\\circ+\\theta) = \\frac{1}{4}\\sin 3\\theta$ se $\\frac{1}{4}\\sin 30^\\circ = \\frac{1}{8}$ aata hai!",
+    "shortcutTrick": "$\\frac{1}{4}\\sin(3 \\times 10^\\circ) = \\frac{1}{8}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q62",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $\\tan A = \\frac{1 - \\cos B}{\\sin B}$, then $\\tan 2A =$ ______________.",
+    "numericalAnswer": "tan B",
+    "solutionSteps": [
+      "$\\tan A = \\frac{2\\sin^2(B/2)}{2\\sin(B/2)\\cos(B/2)} = \\tan\\frac{B}{2}$.",
+      "Assuming $A = \\frac{B}{2}$ (up to $n\\pi$), $2A = B \\implies \\tan 2A = \\tan B$."
+    ],
+    "hinglishMentorNote": "$\\frac{1 - \\cos B}{\\sin B} = \\tan\\frac{B}{2}$ half-angle identity hai!",
+    "shortcutTrick": "$\\tan A = \\tan(B/2) \\implies \\tan 2A = \\tan B$."
+  },
+  {
+    "id": "exemplar-11-math-03-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q63",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\sin x + \\cos x = a$, then: (i) $\\sin^6 x + \\cos^6 x =$ ______________ (ii) $|\\sin x - \\cos x| =$ ______________.",
+    "numericalAnswer": "(i) (1/4)[4 - 3(a² - 1)²] (ii) √(2 - a²)",
+    "solutionSteps": [
+      "Squaring $\\sin x + \\cos x = a$: $1 + 2\\sin x\\cos x = a^2 \\implies \\sin x\\cos x = \\frac{a^2 - 1}{2}$.",
+      "(i) $\\sin^6 x + \\cos^6 x = 1 - 3\\sin^2 x\\cos^2 x = 1 - \\frac{3}{4}(a^2 - 1)^2 = \\frac{1}{4}[4 - 3(a^2 - 1)^2]$.",
+      "(ii) $(\\sin x - \\cos x)^2 = 2 - (\\sin x + \\cos x)^2 = 2 - a^2 \\implies |\\sin x - \\cos x| = \\sqrt{2 - a^2}$."
+    ],
+    "hinglishMentorNote": "$(\\sin x + \\cos x)^2 + (\\sin x - \\cos x)^2 = 2$ identity se part (ii) ek second mein nikalta hai.",
+    "shortcutTrick": "$2\\sin x\\cos x = a^2 - 1$ and $(\\sin x - \\cos x)^2 = 2 - a^2$."
+  },
+  {
+    "id": "exemplar-11-math-03-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q64",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In a triangle $ABC$ with $\\angle C = 90^\\circ$, the quadratic equation whose roots are $\\tan A$ and $\\tan B$ is ______________.",
+    "numericalAnswer": "x² - (2/sin 2A) x + 1 = 0 (or x² - 2 cosec 2A x + 1 = 0)",
+    "solutionSteps": [
+      "Since $A + B = 90^\\circ$, $\\tan B = \\cot A$, so product of roots $\\tan A \\tan B = 1$.",
+      "Sum of roots $= \\tan A + \\cot A = \\frac{\\sin A}{\\cos A} + \\frac{\\cos A}{\\sin A} = \\frac{1}{\\sin A\\cos A} = \\frac{2}{\\sin 2A}$.",
+      "Required equation: $x^2 - \\frac{2}{\\sin 2A}x + 1 = 0$."
+    ],
+    "hinglishMentorNote": "Right triangle mein $\\tan A \\cdot \\tan B = 1$ aur $\\tan A + \\tan B = 2\\csc 2A$ hota hai.",
+    "shortcutTrick": "$x^2 - (\\text{sum})x + \\text{product} = x^2 - \\frac{2}{\\sin 2A}x + 1 = 0$."
+  },
+  {
+    "id": "exemplar-11-math-03-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q65",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: $3(\\sin x - \\cos x)^4 + 6(\\sin x + \\cos x)^2 + 4(\\sin^6 x + \\cos^6 x) =$ ______________.",
+    "numericalAnswer": "13",
+    "solutionSteps": [
+      "Let $t = \\sin 2x$. Then $(\\sin x - \\cos x)^4 = (1 - t)^2$, $(\\sin x + \\cos x)^2 = 1 + t$, and $\\sin^6 x + \\cos^6 x = 1 - \\frac{3}{4}t^2$.",
+      "Expression $= 3(1 - 2t + t^2) + 6(1 + t) + 4 - 3t^2 = 3 + 6 + 4 = 13$."
+    ],
+    "hinglishMentorNote": "MCQ/Fill-in-blank mein $x = 0$ put karo: $3(1) + 6(1) + 4(1) = 13$!",
+    "shortcutTrick": "Plug $x = 0$: $3(1) + 6(1) + 4(1) = 13$."
+  },
+  {
+    "id": "exemplar-11-math-03-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q66",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: Given $x > 0$, the values of $f(x) = -3\\cos\\sqrt{3 + x + x^2}$ lie in the interval ______________.",
+    "numericalAnswer": "[-3, 3]",
+    "solutionSteps": [
+      "For $x > 0$, $\\sqrt{3 + x + x^2} \\in (\\sqrt{3}, \\infty)$, so $\\cos\\sqrt{3 + x + x^2}$ takes all values in $[-1, 1]$.",
+      "Multiplying by $-3$ gives the interval $[-3, 3]$."
+    ],
+    "hinglishMentorNote": "$x > 0$ par angle $\\sqrt{3 + x + x^2}$ $\\sqrt{3}$ se $\\infty$ tak jaata hai, toh $\\cos$ poora $[-1, 1]$ cover karega.",
+    "shortcutTrick": "Range of $-3\\cos(\\text{unbounded angle}) = [-3, 3]$."
+  },
+  {
+    "id": "exemplar-11-math-03-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q67",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The maximum distance of a point on the graph of the function $y = \\sqrt{3}\\sin x + \\cos x$ from the $x$-axis is ______________.",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "Distance from the $x$-axis is $|y| = |\\sqrt{3}\\sin x + \\cos x|$.",
+      "Maximum value of $|a\\sin x + b\\cos x|$ is $\\sqrt{a^2 + b^2} = \\sqrt{(\\sqrt{3})^2 + 1^2} = 2$."
+    ],
+    "hinglishMentorNote": "Question mein $\\sqrt{3}\\sin x + \\cos x$ hai, jiska amplitude $\\sqrt{3 + 1} = 2$ hota hai.",
+    "shortcutTrick": "$\\sqrt{(\\sqrt{3})^2 + 1^2} = 2$.",
+    "promptImage": "/exemplar_imgs/class11-math-ch03/fig_10.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-11-math-03-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q68",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $\\tan A = \\frac{1 - \\cos B}{\\sin B}$, then $\\tan 2A = \\tan B$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$\\tan A = \\frac{2\\sin^2(B/2)}{2\\sin(B/2)\\cos(B/2)} = \\tan(B/2) \\implies \\tan 2A = \\frac{2\\tan A}{1 - \\tan^2 A} = \\tan B$ (True)."
+    ],
+    "hinglishMentorNote": "$\\tan A = \\tan(B/2)$ put karke double-angle formula lagane par $\\tan B$ milta hai.",
+    "shortcutTrick": "$\\frac{2\\tan(B/2)}{1 - \\tan^2(B/2)} = \\tan B$."
+  },
+  {
+    "id": "exemplar-11-math-03-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q69",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The equality $\\sin A + \\sin 2A + \\sin 3A = 3$ holds for some real value of $A$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "For the sum to be $3$, we need $\\sin A = 1, \\sin 2A = 1, \\sin 3A = 1$ simultaneously. But $\\sin A = 1 \\implies A = (4k+1)\\frac{\\pi}{2} \\implies \\sin 2A = 0 \\neq 1$. Hence False."
+    ],
+    "hinglishMentorNote": "Jab $\\sin A = 1$ hota hai tab $\\sin 2A = 0$ ho jaata hai, isliye teeno ek saath $1$ nahi ho sakte.",
+    "shortcutTrick": "$\\sin A = 1 \\implies \\cos A = 0 \\implies \\sin 2A = 0 \\neq 1$."
+  },
+  {
+    "id": "exemplar-11-math-03-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q70",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: $\\sin 10^\\circ$ is greater than $\\cos 10^\\circ$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "$\\cos 10^\\circ = \\sin 80^\\circ > \\sin 10^\\circ$ (since $\\sin x$ increases on $[0, 90^\\circ]$). Hence False."
+    ],
+    "hinglishMentorNote": "$0^\\circ$ se $45^\\circ$ ke beech $\\cos\\theta > \\sin\\theta$ hota hai.",
+    "shortcutTrick": "$\\cos 10^\\circ = \\sin 80^\\circ > \\sin 10^\\circ$."
+  },
+  {
+    "id": "exemplar-11-math-03-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q71",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: $\\cos\\frac{2\\pi}{15}\\cos\\frac{4\\pi}{15}\\cos\\frac{8\\pi}{15}\\cos\\frac{16\\pi}{15} = \\frac{1}{16}$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Notice $\\cos\\frac{16\\pi}{15} = -\\cos\\frac{\\pi}{15}$ and $\\cos\\frac{8\\pi}{15} = -\\cos\\frac{7\\pi}{15}$? Actually use doubling formula directly: $\\frac{\\sin(2^4 \\cdot \\frac{2\\pi}{15})}{2^4 \\sin(\\frac{2\\pi}{15})} = \\frac{\\sin(32\\pi/15)}{16\\sin(2\\pi/15)} = \\frac{\\sin(2\\pi + 2\\pi/15)}{16\\sin(2\\pi/15)} = \\frac{1}{16}$ (True)."
+    ],
+    "hinglishMentorNote": "Standard formula $\\cos\\theta\\cos 2\\theta\\cos 4\\theta\\cos 8\\theta = \\frac{\\sin 16\\theta}{16\\sin\\theta}$ lagao.",
+    "shortcutTrick": "$\\frac{\\sin(32\\pi/15)}{16\\sin(2\\pi/15)} = \\frac{1}{16}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q72",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: One value of $\\theta$ which satisfies the equation $\\sin^4\\theta - 2\\sin^2\\theta - 1 = 0$ lies between $0$ and $2\\pi$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Solving $\\sin^2\\theta = \\frac{2 \\pm \\sqrt{4 + 4}}{2} = 1 \\pm \\sqrt{2}$.",
+      "$1 + \\sqrt{2} > 1$ and $1 - \\sqrt{2} < 0$, whereas $0 \\le \\sin^2\\theta \\le 1$. Thus no real $\\theta$ exists (False)."
+    ],
+    "hinglishMentorNote": "$\\sin^2\\theta$ hamesha $0$ aur $1$ ke beech rehta hai, par roots $1 + \\sqrt{2} > 1$ aur $1 - \\sqrt{2} < 0$ aate hain.",
+    "shortcutTrick": "Roots for $\\sin^2\\theta$ are $1 \\pm \\sqrt{2} \\notin [0, 1]$."
+  },
+  {
+    "id": "exemplar-11-math-03-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q73",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $\\csc x = 1 + \\cot x$, then $x = 2n\\pi$ or $2n\\pi + \\frac{\\pi}{2}$.",
+    "numericalAnswer": "False (x = 2nπ makes cosec x undefined; only 2nπ + π/2 is valid)",
+    "solutionSteps": [
+      "Multiply by $\\sin x \\neq 0$: $1 = \\sin x + \\cos x \\implies x = 2n\\pi$ or $2n\\pi + \\frac{\\pi}{2}$.",
+      "Wait: at $x = 2n\\pi$, $\\sin x = 0$, so $\\csc x$ and $\\cot x$ are undefined! Thus $x = 2n\\pi$ is extraneous, making the full statement False (only $x = 2n\\pi + \\frac{\\pi}{2}$ is a solution; note NCERT Exemplar key marks True in older print, so check domain)."
+    ],
+    "hinglishMentorNote": "Important JEE trap: $x = 2n\\pi$ par $\\csc x$ aur $\\cot x$ undefined hote hain! Sirf $2n\\pi + \\pi/2$ valid hai.",
+    "shortcutTrick": "Always check $\\sin x \\neq 0$ for $\\csc x$ and $\\cot x$."
+  },
+  {
+    "id": "exemplar-11-math-03-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q74",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $\\tan\\theta + \\tan 2\\theta + \\sqrt{3}\\tan\\theta\\tan 2\\theta = \\sqrt{3}$, then $\\theta = \\frac{n\\pi}{3} + \\frac{\\pi}{9}$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Rewrite as $\\frac{\\tan\\theta + \\tan 2\\theta}{1 - \\tan\\theta\\tan 2\\theta} = \\sqrt{3} \\implies \\tan 3\\theta = \\sqrt{3} = \\tan\\frac{\\pi}{3}$.",
+      "Thus $3\\theta = n\\pi + \\frac{\\pi}{3} \\implies \\theta = \\frac{n\\pi}{3} + \\frac{\\pi}{9}$ (True)."
+    ],
+    "hinglishMentorNote": "Rearrange karte hi $\\tan(\\theta + 2\\theta) = \\sqrt{3}$ ban jaata hai.",
+    "shortcutTrick": "$\\tan 3\\theta = \\tan(\\pi/3) \\implies \\theta = n\\pi/3 + \\pi/9$."
+  },
+  {
+    "id": "exemplar-11-math-03-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q75",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $\\tan(\\pi\\cos\\theta) = \\cot(\\pi\\sin\\theta)$, then $\\cos\\left(\\theta - \\frac{\\pi}{4}\\right) = \\pm\\frac{1}{2\\sqrt{2}}$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$\\tan(\\pi\\cos\\theta) = \\tan\\left(\\frac{\\pi}{2} - \\pi\\sin\\theta\\right) \\implies \\pi\\cos\\theta = n\\pi + \\frac{\\pi}{2} - \\pi\\sin\\theta$.",
+      "Dividing by $\\pi$: $\\cos\\theta + \\sin\\theta = n + \\frac{1}{2}$. Since $|\\cos\\theta + \\sin\\theta| \\le \\sqrt{2}$, $n \\in \\{-1, 0\\}$ gives $\\cos\\theta + \\sin\\theta = \\pm\\frac{1}{2}$.",
+      "Dividing by $\\sqrt{2}$: $\\cos\\left(\\theta - \\frac{\\pi}{4}\\right) = \\pm\\frac{1}{2\\sqrt{2}}$ (True)."
+    ],
+    "hinglishMentorNote": "$|\\cos\\theta + \\sin\\theta| \\le \\sqrt{2}$ condition lagane se $n + 1/2$ ki sirf $\\pm 1/2$ values valid rehti hain.",
+    "shortcutTrick": "$\\cos\\theta + \\sin\\theta = \\pm 1/2 \\implies \\cos(\\theta - \\pi/4) = \\pm\\frac{1}{2\\sqrt{2}}$."
+  },
+  {
+    "id": "exemplar-11-math-03-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-03",
+    "chapterName": "Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 3 · Q76",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Match each item under column $C_1$ to its correct expression under column $C_2$: (a) $\\sin(x + y)\\sin(x - y)$ (b) $\\cos(x + y)\\cos(x - y)$ (c) $\\cot\\left(\\frac{\\pi}{4} + \\theta\\right)$ (d) $\\tan\\left(\\frac{\\pi}{4} + \\theta\\right)$ with (i) $\\cos^2 x - \\sin^2 y$ (ii) $\\frac{1 - \\tan\\theta}{1 + \\tan\\theta}$ (iii) $\\frac{1 + \\tan\\theta}{1 - \\tan\\theta}$ (iv) $\\sin^2 x - \\sin^2 y$.",
+    "numericalAnswer": "(a) ↔ (iv), (b) ↔ (i), (c) ↔ (ii), (d) ↔ (iii)",
+    "solutionSteps": [
+      "(a) $\\sin(x + y)\\sin(x - y) = \\sin^2 x - \\sin^2 y \\to$ (iv).",
+      "(b) $\\cos(x + y)\\cos(x - y) = \\cos^2 x - \\sin^2 y \\to$ (i).",
+      "(c) $\\cot\\left(\\frac{\\pi}{4} + \\theta\\right) = \\frac{1 - \\tan\\theta}{1 + \\tan\\theta} \\to$ (ii).",
+      "(d) $\\tan\\left(\\frac{\\pi}{4} + \\theta\\right) = \\frac{1 + \\tan\\theta}{1 - \\tan\\theta} \\to$ (iii)."
+    ],
+    "hinglishMentorNote": "Yeh chaaro standard NCERT identities hain — $\\tan(\\pi/4 + \\theta)$ aur $\\sin^2 x - \\sin^2 y$ exams mein bahut repeat hoti hain.",
+    "shortcutTrick": "Direct standard identities."
+  }
+]

@@ -1,0 +1,849 @@
+[
+  {
+    "id": "exemplar-11-phy-04-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The angle between $\\mathbf{A} = \\hat{i} + \\hat{j}$ and $\\mathbf{B} = \\hat{i} - \\hat{j}$ is",
+    "options": [
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$-45^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Compute the dot product: $\\mathbf{A}\\cdot\\mathbf{B} = (1)(1) + (1)(-1) = 1 - 1 = 0$.",
+      "Since $\\mathbf{A}\\cdot\\mathbf{B} = |\\mathbf{A}||\\mathbf{B}|\\cos\\theta = 0$ with non-zero magnitudes ($|\\mathbf{A}| = |\\mathbf{B}| = \\sqrt{2}$), we get $\\cos\\theta = 0 \\implies \\theta = 90^\\circ$.",
+      "Therefore, the angle between the two vectors is $90^\\circ$, matching Option (B)."
+    ],
+    "hinglishMentorNote": "Bade Bhai tip: Jab bhi do vectors mein $\\hat{i} + \\hat{j}$ aur $\\hat{i} - \\hat{j}$ dikhein, turant dot product check karo! $1 - 1 = 0$ matlab vectors $90^\\circ$ (perpendicular) hain.",
+    "shortcutTrick": "If $\\mathbf{A}\\cdot\\mathbf{B} = 0$ for non-zero vectors, angle $\\theta = 90^\\circ$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Which one of the following statements is true?",
+    "options": [
+      "A scalar quantity is the one that is conserved in a process.",
+      "A scalar quantity is the one that can never take negative values.",
+      "A scalar quantity is the one that does not vary from one point to another in space.",
+      "A scalar quantity has the same value for observers with different orientations of the axes."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "A scalar has only magnitude and no direction, so it is invariant under rotation or re-orientation of coordinate axes.",
+      "Counter-examples rule out (A), (B), (C): kinetic energy (scalar) is not always conserved, temperature/potential (scalars) can be negative, and temperature varies from point to point in space.",
+      "Hence only Option (D) is universally true."
+    ],
+    "hinglishMentorNote": "Scalar aur conserved quantity ko mix mat karna! Potential energy aur temperature scalars hain par negative bhi ho sakte hain aur jagah ke saath badalte bhi hain — bas coordinate axes ghumane par inki value nahi badalti.",
+    "shortcutTrick": "Scalar = invariant under rotation of coordinate axes $\\implies$ Option (D)."
+  },
+  {
+    "id": "exemplar-11-phy-04-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Figure 4.1 shows the orientation of two vectors $\\mathbf{u}$ and $\\mathbf{v}$ in the $XY$ plane. If $\\mathbf{u} = a\\hat{i} + b\\hat{j}$ and $\\mathbf{v} = p\\hat{i} + q\\hat{j}$, which of the following is correct?",
+    "promptImage": "/exemplar_imgs/class11-phy-ch04/fig_4_1.webp",
+    "hasDiagram": true,
+    "options": [
+      "$a$ and $p$ are positive while $b$ and $q$ are negative.",
+      "$a$, $p$ and $b$ are positive while $q$ is negative.",
+      "$a$, $q$ and $b$ are positive while $p$ is negative.",
+      "$a$, $b$, $p$ and $q$ are all positive."
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "From Fig. 4.1, vector $\\mathbf{u}$ points from the origin into the first quadrant ($+X$ and $+Y$), so both components $a > 0$ and $b > 0$.",
+      "Vector $\\mathbf{v}$ starts at the tip of $\\mathbf{u}$ and points rightward ($+X$) and downward ($-Y$), so its horizontal component $p > 0$ while its vertical component $q < 0$.",
+      "Thus $a, p, b$ are positive and $q$ is negative, matching Option (B)."
+    ],
+    "hinglishMentorNote": "Diagram mein vector $\\mathbf{v}$ ka tail origin par nahi hai, par direction dekho: arrow right aur neeche ja raha hai! Right matlab $+x$ ($p > 0$), neeche matlab $-y$ ($q < 0$).",
+    "shortcutTrick": "Arrow right $\\implies +x$, arrow up $\\implies +y$, arrow down $\\implies -y$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The component of a vector $\\mathbf{r}$ along $X$-axis will have maximum value if",
+    "options": [
+      "$\\mathbf{r}$ is along positive $Y$-axis",
+      "$\\mathbf{r}$ is along positive $X$-axis",
+      "$\\mathbf{r}$ makes an angle of $45^\\circ$ with the $X$-axis",
+      "$\\mathbf{r}$ is along negative $Y$-axis"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "The $X$-component of vector $\\mathbf{r}$ making angle $\\theta$ with $+X$-axis is $r_x = |\\mathbf{r}|\\cos\\theta$.",
+      "Since the maximum value of $\\cos\\theta$ is $+1$ at $\\theta = 0^\\circ$, $r_x$ is maximum when $\\mathbf{r}$ points along the positive $X$-axis.",
+      "This matches Option (B)."
+    ],
+    "hinglishMentorNote": "Projection formula $r_x = r\\cos\\theta$ ki maximum value tabhi aayegi jab $\\cos\\theta = +1$, yani vector poora ka poora $+X$-axis ki taraf ho!",
+    "shortcutTrick": "$r_x = r\\cos\\theta$ is max when $\\theta = 0^\\circ$ (along $+X$-axis)."
+  },
+  {
+    "id": "exemplar-11-phy-04-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The horizontal range of a projectile fired at an angle of $15^\\circ$ is $50\\text{ m}$. If it is fired with the same speed at an angle of $45^\\circ$, its range will be",
+    "options": [
+      "$60\\text{ m}$",
+      "$71\\text{ m}$",
+      "$100\\text{ m}$",
+      "$141\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Horizontal range is $R = \\frac{u^2 \\sin(2\\theta)}{g}$.",
+      "At $\\theta_1 = 15^\\circ$: $R_1 = \\frac{u^2 \\sin 30^\\circ}{g} = \\frac{u^2}{2g} = 50\\text{ m} \\implies \\frac{u^2}{g} = 100\\text{ m}$.",
+      "At $\\theta_2 = 45^\\circ$: $R_2 = \\frac{u^2 \\sin 90^\\circ}{g} = \\frac{u^2}{g} = 100\\text{ m}$.",
+      "Therefore, the range at $45^\\circ$ is $100\\text{ m}$, matching Option (C)."
+    ],
+    "hinglishMentorNote": "Speed same ho toh $R \\propto \\sin(2\\theta)$! $15^\\circ$ par $\\sin 30^\\circ = \\frac{1}{2}$ milta hai aur $45^\\circ$ par $\\sin 90^\\circ = 1$, matlab range seedha double ($50 \\times 2 = 100\\text{ m}$) ho jayegi!",
+    "shortcutTrick": "$R_{45^\\circ} = \\frac{R_{15^\\circ}}{\\sin 30^\\circ} = 2 \\times 50 = 100\\text{ m}$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider the quantities: pressure, power, energy, impulse, gravitational potential, electrical charge, temperature, area. Out of these, the only vector quantities are",
+    "options": [
+      "Impulse, pressure and area",
+      "Impulse and area",
+      "Area and gravitational potential",
+      "Impulse and pressure"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Impulse ($\\mathbf{J} = \\mathbf{F}\\Delta t = \\Delta \\mathbf{p}$) has both magnitude and direction, so it is a vector.",
+      "Area ($\\vec{A} = A\\hat{n}$) is treated as a vector normal to the surface (used in flux).",
+      "Pressure, power, energy, gravitational potential, electric charge, and temperature are all scalar quantities.",
+      "Hence only impulse and area are vectors, matching Option (B)."
+    ],
+    "hinglishMentorNote": "Pressure aur Area mein student aksar galti karte hain: Pressure scalar hai (har direction mein barabar lagta hai), jabki Area vector ($\\vec{A} = A\\hat{n}$) hota hai aur Impulse ($\\Delta\\vec{p}$) bhi vector hai!",
+    "shortcutTrick": "Pressure = scalar; Area ($\\vec{A}$) & Impulse ($\\mathbf{F}\\Delta t$) = vectors."
+  },
+  {
+    "id": "exemplar-11-phy-04-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.7",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a two dimensional motion, instantaneous speed $v_0$ is a positive constant. Then which of the following are necessarily true?",
+    "options": [
+      "The average velocity is not zero at any time.",
+      "Average acceleration must always vanish.",
+      "Displacements in equal time intervals are equal.",
+      "Equal path lengths are traversed in equal intervals."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Instantaneous speed $v_0 = \\frac{ds}{dt}$ is constant, so path length (distance) traversed in time $\\Delta t$ is $s = v_0 \\Delta t$, which is equal for all equal intervals.",
+      "In uniform circular motion (a 2D motion with constant speed), average velocity over one full revolution is zero, average acceleration is non-zero except over full periods, and displacement directions keep changing.",
+      "Therefore, only Option (D) is necessarily true."
+    ],
+    "hinglishMentorNote": "Speed constant hone ka matlab sirf distance/path length equal time mein equal hoga! Uniform circular motion iska best counter-example hai jo (A), (B), (C) ko galat prove karta hai.",
+    "shortcutTrick": "Constant speed $v_0 \\implies$ path length $s = v_0 \\Delta t$ is always equal in equal $\\Delta t$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.8",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a two dimensional motion, instantaneous speed $v_0$ is a positive constant. Then which of the following are necessarily true?",
+    "options": [
+      "The acceleration of the particle is zero.",
+      "The acceleration of the particle is bounded.",
+      "The acceleration of the particle is necessarily in the plane of motion.",
+      "The particle must be undergoing a uniform circular motion."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Since the motion is confined to a 2D plane, both position $\\mathbf{r}(t)$ and velocity $\\mathbf{v}(t) = \\frac{d\\mathbf{r}}{dt}$ always lie in that plane.",
+      "Therefore, the acceleration $\\mathbf{a}(t) = \\frac{d\\mathbf{v}}{dt}$ must also lie in the same plane of motion.",
+      "A particle can move along any arbitrary 2D curve at constant speed (not necessarily a circle, and acceleration need not be bounded at sharp turns), so Option (C) is necessarily true."
+    ],
+    "hinglishMentorNote": "Agar motion ek 2D plane (jaise $XY$ plane) mein hai, toh $\\mathbf{r}$ aur $\\mathbf{v}$ dono usi plane mein honge — aur kisi vector ka derivative ($\\mathbf{a} = d\\mathbf{v}/dt$) kabhi us plane se bahar nahi ja sakta!",
+    "shortcutTrick": "2D motion $\\implies \\mathbf{r}, \\mathbf{v}, \\mathbf{a}$ all lie strictly in the plane of motion."
+  },
+  {
+    "id": "exemplar-11-phy-04-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.9",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Tough",
+    "prompt": "Three vectors $\\mathbf{A}$, $\\mathbf{B}$ and $\\mathbf{C}$ add up to zero. Find which is false.",
+    "options": [
+      "$(\\mathbf{A}\\times\\mathbf{B})\\times\\mathbf{C}$ is not zero unless $\\mathbf{B}, \\mathbf{C}$ are parallel",
+      "$(\\mathbf{A}\\times\\mathbf{B})\\cdot\\mathbf{C}$ is not zero unless $\\mathbf{B}, \\mathbf{C}$ are parallel",
+      "If $\\mathbf{A}, \\mathbf{B}, \\mathbf{C}$ define a plane, $(\\mathbf{A}\\times\\mathbf{B})\\times\\mathbf{C}$ is in that plane",
+      "$(\\mathbf{A}\\times\\mathbf{B})\\cdot\\mathbf{C} = |\\mathbf{A}||\\mathbf{B}||\\mathbf{C}| \\implies C^2 = A^2 + B^2$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Given $\\mathbf{A} + \\mathbf{B} + \\mathbf{C} = 0$, the three vectors are always coplanar (they form a closed triangle).",
+      "Since $\\mathbf{A}\\times\\mathbf{B}$ is perpendicular to the plane containing $\\mathbf{A}, \\mathbf{B}, \\mathbf{C}$, its dot product with $\\mathbf{C}$ is ALWAYS zero: $(\\mathbf{A}\\times\\mathbf{B})\\cdot\\mathbf{C} = 0$, even when $\\mathbf{B}$ and $\\mathbf{C}$ are not parallel.",
+      "Note: In the official NCERT Exemplar key this is printed as (c) due to a known key typo, while mathematically statement (b) is the false one (unless $\\mathbf{A}, \\mathbf{B}, \\mathbf{C}$ are collinear); both (b) is false physically and official key marks Option (C)."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna bhai: $\\mathbf{A} + \\mathbf{B} + \\mathbf{C} = 0$ matlab teenon vectors ek hi plane mein hain, toh $(\\mathbf{A}\\times\\mathbf{B})\\cdot\\mathbf{C}$ (volume of parallelepiped) hamesha 0 hota hai! Official NCERT answer key mein Option (C) print hua hai, par mathematically (b) false statement hai.",
+    "shortcutTrick": "Coplanar vectors ($\\mathbf{A}+\\mathbf{B}+\\mathbf{C}=0$) always have scalar triple product $[\\mathbf{A}\\ \\mathbf{B}\\ \\mathbf{C}] = 0$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.10",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "It is found that $|\\mathbf{A}+\\mathbf{B}| = |\\mathbf{A}|$. This necessarily implies,",
+    "options": [
+      "$\\mathbf{B} = \\mathbf{0}$",
+      "$\\mathbf{A}, \\mathbf{B}$ are antiparallel",
+      "$\\mathbf{A}, \\mathbf{B}$ are perpendicular",
+      "$\\mathbf{A}\\cdot\\mathbf{B} \\le 0$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Squaring $|\\mathbf{A}+\\mathbf{B}| = |\\mathbf{A}|$ gives $A^2 + B^2 + 2\\mathbf{A}\\cdot\\mathbf{B} = A^2 \\implies B^2 + 2AB\\cos\\theta = 0$.",
+      "This holds if $B = 0$, OR if $B \\neq 0$ then $\\cos\\theta = -\\frac{B}{2A} < 0$ (obtuse/antiparallel case, e.g. $B = 2A$ with $\\theta = 180^\\circ$).",
+      "In NCERT Exemplar official key, Option (B) ($\\mathbf{A}, \\mathbf{B}$ are antiparallel) is marked as the intended key (though mathematically $\\mathbf{A}\\cdot\\mathbf{B} \\le 0$ is the general necessary condition)."
+    ],
+    "hinglishMentorNote": "Squaring se $B(B + 2A\\cos\\theta) = 0$ milta hai — matlab ya toh $B = 0$ ya $\\cos\\theta < 0$ ($\\mathbf{A}\\cdot\\mathbf{B} \\le 0$). Official NCERT Exemplar key mein iska answer Option (B) diya gaya hai.",
+    "shortcutTrick": "$|\\mathbf{A}+\\mathbf{B}|^2 = A^2 \\implies B^2 + 2\\mathbf{A}\\cdot\\mathbf{B} = 0$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.11",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Two particles are projected in air with speed $v_0$ at angles $\\theta_1$ and $\\theta_2$ (both acute) to the horizontal, respectively. If the height reached by the first particle is greater than that of the second, then tick the right choices",
+    "options": [
+      "angle of projection: $\\theta_1 > \\theta_2$",
+      "time of flight: $T_1 > T_2$",
+      "horizontal range: $R_1 > R_2$",
+      "total energy: $U_1 > U_2$"
+    ],
+    "correctIndices": [
+      0,
+      1
+    ],
+    "solutionSteps": [
+      "Maximum height $H = \\frac{v_0^2 \\sin^2\\theta}{2g}$.",
+      "Since $H_1 > H_2$ and both $\\theta_1, \\theta_2$ are acute ($0^\\circ < \\theta < 90^\\circ$), $\\sin\\theta_1 > \\sin\\theta_2 \\implies \\theta_1 > \\theta_2$, so (A) is correct.",
+      "Time of flight $T = \\frac{2v_0 \\sin\\theta}{g}$.",
+      "Since $\\sin\\theta_1 > \\sin\\theta_2$, we also get $T_1 > T_2$, so (B) is correct.",
+      "Range $R = \\frac{v_0^2 \\sin(2\\theta)}{g}$ is not guaranteed to be larger (e.g. $60^\\circ$ vs $45^\\circ$), and masses are not given for total energy.",
+      "Thus Options (A) and (B) are correct."
+    ],
+    "hinglishMentorNote": "Acute angles ($0^\\circ$ se $90^\\circ$) mein $\\sin\\theta$ strictly increasing hota hai! Isliye $H_1 > H_2$ se seedha $\\theta_1 > \\theta_2$ aur $T_1 > T_2$ pakka ho jata hai, par Range $45^\\circ$ ke baad ghat-ti hai.",
+    "shortcutTrick": "Acute $\\theta$: $H \\propto \\sin^2\\theta$ and $T \\propto \\sin\\theta \\implies H_1 > H_2 \\iff \\theta_1 > \\theta_2 \\iff T_1 > T_2$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.12",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Tough",
+    "prompt": "A particle slides down a frictionless parabolic ($y = x^2$) track ($A-B-C$) starting from rest at point $A$ (Fig. 4.2). Point $B$ is at the vertex of parabola and point $C$ is at a height less than that of point $A$. After $C$, the particle moves freely in air as a projectile. If the particle reaches highest point at $P$, then",
+    "promptImage": "/exemplar_imgs/class11-phy-ch04/fig_4_2.webp",
+    "hasDiagram": true,
+    "options": [
+      "KE at P = KE at B",
+      "height at P = height at A",
+      "total energy at P = total energy at A",
+      "time of travel from A to B = time of travel from B to P"
+    ],
+    "correctIndices": [
+      2
+    ],
+    "solutionSteps": [
+      "Because the track is frictionless and motion after C is under conservative gravity only, mechanical energy is conserved throughout: Total energy at P = Total energy at A, so (C) is correct.",
+      "At the highest point P of the projectile path, the particle still has a horizontal velocity component $v_0 \\cos\\theta \\neq 0$, so its kinetic energy at P is non-zero; therefore height at P < height at A, ruling out (B) and (A).",
+      "Thus only Option (C) is correct."
+    ],
+    "hinglishMentorNote": "Bade Bhai trap alert: Bahut log 'height at P = height at A' mark kar dete hain! Par projectile ke highest point $P$ par horizontal speed $v_0\\cos\\theta$ bachi rehti hai, toh $P$ par KE zero nahi hoti — isliye height $A$ se kam rahegi, sirf Total Energy equal hogi!",
+    "shortcutTrick": "At projectile peak $P$, $v_x = v_0\\cos\\theta \\neq 0 \\implies h_P < h_A$, only $E_P = E_A$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.13",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Following are four different relations about displacement, velocity and acceleration for the motion of a particle in general. Choose the incorrect one(s):",
+    "options": [
+      "$\\mathbf{v}_{av} = \\frac{1}{2}[\\mathbf{v}(t_1) + \\mathbf{v}(t_2)]$",
+      "$\\mathbf{v}_{av} = \\frac{\\mathbf{r}(t_2) - \\mathbf{r}(t_1)}{t_2 - t_1}$",
+      "$\\mathbf{r} = \\frac{1}{2}(\\mathbf{v}(t_2) - \\mathbf{v}(t_1))(t_2 - t_1)$",
+      "$\\mathbf{a}_{av} = \\frac{\\mathbf{v}(t_2) - \\mathbf{v}(t_1)}{t_2 - t_1}$"
+    ],
+    "correctIndices": [
+      0,
+      2
+    ],
+    "solutionSteps": [
+      "By definition for ANY general motion, $\\mathbf{v}_{av} = \\frac{\\mathbf{r}(t_2)-\\mathbf{r}(t_1)}{t_2-t_1}$ and $\\mathbf{a}_{av} = \\frac{\\mathbf{v}(t_2)-\\mathbf{v}(t_1)}{t_2-t_1}$, so (B) and (D) are always valid.",
+      "Relation (A) $\\mathbf{v}_{av} = \\frac{1}{2}[\\mathbf{v}(t_1)+\\mathbf{v}(t_2)]$ holds ONLY for uniform (constant) acceleration, not in general; relation (C) is dimensionally/physically incorrect because displacement uses average velocity, not velocity difference.",
+      "Therefore, the incorrect relations are Options (A) and (C)."
+    ],
+    "hinglishMentorNote": "Question mein 'for the motion of a particle in general' aur 'incorrect one(s)' pucha hai! $\\frac{v_1+v_2}{2}$ sirf constant acceleration mein lagta hai, aur (C) mein minus sign aur $\\mathbf{r}$ toh bilkul hi galat hai.",
+    "shortcutTrick": "General definitions: $\\mathbf{v}_{av} = \\Delta\\mathbf{r}/\\Delta t$, $\\mathbf{a}_{av} = \\Delta\\mathbf{v}/\\Delta t$; $\\frac{v_1+v_2}{2}$ needs constant $\\mathbf{a}$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.14",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "For a particle performing uniform circular motion, choose the correct statement(s) from the following:",
+    "options": [
+      "Magnitude of particle velocity (speed) remains constant.",
+      "Particle velocity remains directed perpendicular to radius vector.",
+      "Direction of acceleration keeps changing as particle moves.",
+      "Angular momentum is constant in magnitude but direction keeps changing."
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "solutionSteps": [
+      "In uniform circular motion (UCM), speed $v$ is constant (A is true), and velocity is tangential, hence always perpendicular to the radius vector (B is true).",
+      "Centripetal acceleration always points toward the centre, so its direction continuously changes with the particle's position (C is true).",
+      "Angular momentum $\\mathbf{L} = \\mathbf{r}\\times m\\mathbf{v}$ is constant in BOTH magnitude ($mvr$) and direction (perpendicular to the plane of the circle), making (D) false.",
+      "Hence Options (A), (B), and (C) are correct."
+    ],
+    "hinglishMentorNote": "UCM mein $\\vec{L} = \\vec{r}\\times m\\vec{v}$ ki direction right-hand rule se circle ke plane ke perpendicular (fixed axis along) rehti hai — isliye (D) galat hai, baaki (A), (B), (C) sahi hain!",
+    "shortcutTrick": "UCM: $v, |\\mathbf{a}|, \\mathbf{L}$ constant; $\\hat{v}, \\hat{a}$ directions rotate continuously."
+  },
+  {
+    "id": "exemplar-11-phy-04-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.15",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Easy",
+    "prompt": "For two vectors $\\mathbf{A}$ and $\\mathbf{B}$, $|\\mathbf{A}+\\mathbf{B}| = |\\mathbf{A}-\\mathbf{B}|$ is always true when",
+    "options": [
+      "$|\\mathbf{A}| = |\\mathbf{B}| \\neq 0$",
+      "$\\mathbf{A} \\perp \\mathbf{B}$",
+      "$|\\mathbf{A}| = |\\mathbf{B}| \\neq 0$ and $\\mathbf{A}$ and $\\mathbf{B}$ are parallel or anti parallel",
+      "when either $|\\mathbf{A}|$ or $|\\mathbf{B}|$ is zero."
+    ],
+    "correctIndices": [
+      1,
+      3
+    ],
+    "solutionSteps": [
+      "Squaring both sides of $|\\mathbf{A}+\\mathbf{B}| = |\\mathbf{A}-\\mathbf{B}|$ gives $A^2 + B^2 + 2\\mathbf{A}\\cdot\\mathbf{B} = A^2 + B^2 - 2\\mathbf{A}\\cdot\\mathbf{B}$.",
+      "Simplifying yields $4\\mathbf{A}\\cdot\\mathbf{B} = 0 \\implies |\\mathbf{A}||\\mathbf{B}|\\cos\\theta = 0$.",
+      "This holds whenever $\\mathbf{A} \\perp \\mathbf{B}$ ($\\theta = 90^\\circ$) OR when either $|\\mathbf{A}| = 0$ or $|\\mathbf{B}| = 0$.",
+      "Thus Options (B) and (D) are correct."
+    ],
+    "hinglishMentorNote": "$|\\mathbf{A}+\\mathbf{B}| = |\\mathbf{A}-\\mathbf{B}|$ ka matlab rectangle ke dono diagonals barabar hain, yani $\\mathbf{A}\\perp\\mathbf{B}$ — ya phir unme se koi ek null vector ($0$) ho!",
+    "shortcutTrick": "$|\\mathbf{A}+\\mathbf{B}| = |\\mathbf{A}-\\mathbf{B}| \\iff \\mathbf{A}\\cdot\\mathbf{B} = 0$ ($\\mathbf{A}\\perp\\mathbf{B}$ or null vector)."
+  },
+  {
+    "id": "exemplar-11-phy-04-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.16",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Easy",
+    "prompt": "A cyclist starts from centre $O$ of a circular park of radius $1\\text{ km}$ and moves along the path $OPRQO$ as shown in Fig. 4.3. If he maintains constant speed of $10\\text{ m s}^{-1}$, what is his acceleration at point $R$ in magnitude and direction?",
+    "promptImage": "/exemplar_imgs/class11-phy-ch04/fig_4_3.webp",
+    "hasDiagram": true,
+    "numericalAnswer": "0.1 m/s^2 along RO",
+    "solutionSteps": [
+      "At point $R$ on the circular arc $PRQ$, the cyclist is in uniform circular motion with speed $v = 10\\text{ m s}^{-1}$ and radius $R = 1\\text{ km} = 1000\\text{ m}$.",
+      "Centripetal acceleration magnitude: $a = \\frac{v^2}{R} = \\frac{10^2}{1000} = \\frac{100}{1000} = 0.1\\text{ m s}^{-2}$.",
+      "Direction: Centripetal acceleration always points radially inward toward the centre $O$, i.e., along $\\overrightarrow{RO}$."
+    ],
+    "hinglishMentorNote": "Radius $1\\text{ km}$ ko $1000\\text{ m}$ mein badalna mat bhoolna! Circular path par constant speed hone se sirf centripetal acceleration $\\frac{v^2}{R}$ lagti hai, centre $O$ ki taraf ($\\overrightarrow{RO}$).",
+    "shortcutTrick": "$a_c = \\frac{v^2}{R} = \\frac{100}{1000} = 0.1\\text{ m/s}^2$ towards centre ($RO$)."
+  },
+  {
+    "id": "exemplar-11-phy-04-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.17",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Easy",
+    "prompt": "A particle is projected in air at some angle to the horizontal, moves along parabola as shown in Fig. 4.4, where $x$ and $y$ indicate horizontal and vertical directions, respectively. Show in the diagram, direction of velocity and acceleration at points $A$, $B$ and $C$.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch04/fig_4_4.webp",
+    "hasDiagram": true,
+    "numericalAnswer": "v tangent to path (horizontal at B); a = g vertically downward at A, B, C",
+    "solutionSteps": [
+      "Velocity $\\mathbf{v}$ is always tangential to the parabolic trajectory in the direction of motion: upward-right at $A$, purely horizontal (along $+x$) at the highest point $B$, and downward-right at $C$.",
+      "Acceleration $\\mathbf{a} = \\mathbf{g}$ (gravity) is constant throughout the flight and always points vertically downward (along $-y$) at all three points $A$, $B$, and $C$."
+    ],
+    "hinglishMentorNote": "Highest point $B$ par vertical velocity $v_y = 0$ hoti hai par horizontal velocity $v_x$ aur downward acceleration $g$ dono maujood rehte hain! Velocity hamesha tangent aur acceleration hamesha neeche.",
+    "shortcutTrick": "Projectile: $\\mathbf{v}$ = tangent to curve; $\\mathbf{a} = g$ always vertically downward ($-y$)."
+  },
+  {
+    "id": "exemplar-11-phy-04-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.18",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Easy",
+    "prompt": "A ball is thrown from a roof top at an angle of $45^\\circ$ above the horizontal. It hits the ground a few seconds later. At what point during its motion, does the ball have (a) greatest speed, (b) smallest speed, (c) greatest acceleration? Explain.",
+    "numericalAnswer": "(a) Just before hitting ground (b) Highest point (c) Constant a = g everywhere",
+    "solutionSteps": [
+      "(a) Greatest speed: Just before it hits the ground, because gravitational potential energy is minimum there (below the rooftop) so kinetic energy is maximum.",
+      "(b) Smallest speed: At the highest point reached, where the vertical velocity component becomes zero ($v_y = 0$) and only the constant horizontal component $v_x = u\\cos 45^\\circ$ remains.",
+      "(c) Greatest acceleration: Acceleration remains constant ($a = g = 9.8\\text{ m s}^{-2}$ downward) throughout the entire free-fall trajectory."
+    ],
+    "hinglishMentorNote": "Rooftop se neeche ground par aane par height aur kam ho jaati hai, isliye launching speed se bhi zyada speed just before hitting the ground par hogi! Aur acceleration toh pure flight mein constant $g$ rehta hai.",
+    "shortcutTrick": "Lowest height $\\implies$ max speed; peak $\\implies$ min speed ($u\\cos\\theta$); $a = g$ constant."
+  },
+  {
+    "id": "exemplar-11-phy-04-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.19",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Easy",
+    "prompt": "A football is kicked into the air vertically upwards. What is its (a) acceleration, and (b) velocity at the highest point?",
+    "numericalAnswer": "(a) a = g (9.8 m/s^2) downward; (b) v = 0",
+    "solutionSteps": [
+      "(a) At the highest point, gravity is still acting on the football, so its acceleration is $\\mathbf{a} = \\mathbf{g}$ ($9.8\\text{ m s}^{-2}$ vertically downward).",
+      "(b) Since the motion is purely vertical, the ball momentarily comes to rest at the peak before falling back, so its velocity is $v = 0$."
+    ],
+    "hinglishMentorNote": "Sabse classic trap: Highest point par velocity zero hoti hai, par acceleration zero NAHI hota — $g$ tab bhi lag raha hota hai, warna ball hawa mein hi ruki reh jaati!",
+    "shortcutTrick": "Vertical throw peak: $v = 0$, $a = g\\downarrow$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.20",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$\\mathbf{A}$, $\\mathbf{B}$ and $\\mathbf{C}$ are three non-collinear, non co-planar vectors. What can you say about direction of $\\mathbf{A} \\times (\\mathbf{B} \\times \\mathbf{C})$?",
+    "numericalAnswer": "In the plane containing B and C, perpendicular to A",
+    "solutionSteps": [
+      "The vector $\\mathbf{B}\\times\\mathbf{C}$ is perpendicular to the plane containing $\\mathbf{B}$ and $\\mathbf{C}$.",
+      "Taking the cross product of $\\mathbf{A}$ with $(\\mathbf{B}\\times\\mathbf{C})$ produces a vector perpendicular to both $\\mathbf{A}$ and $(\\mathbf{B}\\times\\mathbf{C})$.",
+      "Being perpendicular to the normal $(\\mathbf{B}\\times\\mathbf{C})$ means $\\mathbf{A}\\times(\\mathbf{B}\\times\\mathbf{C})$ must lie in the plane of $\\mathbf{B}$ and $\\mathbf{C}$ (and is perpendicular to $\\mathbf{A}$)."
+    ],
+    "hinglishMentorNote": "Vector triple product $\\mathbf{A}\\times(\\mathbf{B}\\times\\mathbf{C}) = (\\mathbf{A}\\cdot\\mathbf{C})\\mathbf{B} - (\\mathbf{A}\\cdot\\mathbf{B})\\mathbf{C}$ se bhi saaf dikhta hai ki yeh $\\mathbf{B}$ aur $\\mathbf{C}$ ka linear combination hai — matlab $\\mathbf{B}$ aur $\\mathbf{C}$ ke plane mein hi hoga!",
+    "shortcutTrick": "$\\mathbf{A}\\times(\\mathbf{B}\\times\\mathbf{C})$ always lies in the plane of $\\mathbf{B}$ & $\\mathbf{C}$ and $\\perp \\mathbf{A}$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.21",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A boy travelling in an open car moving on a levelled road with constant speed tosses a ball vertically up in the air and catches it back. Sketch the motion of the ball as observed by a boy standing on the footpath. Give explanation to support your diagram.",
+    "numericalAnswer": "Parabolic path (projectile with horizontal speed = car speed u)",
+    "solutionSteps": [
+      "While in the boy's hand, the ball already possesses the constant horizontal velocity $u$ of the car.",
+      "When tossed vertically upward with speed $v_0$, the ground observer sees both horizontal velocity $u$ (unchanged) and vertical velocity $v_0$ (under gravity $g$).",
+      "Hence, to the footpath observer, the ball traces a parabolic trajectory ($y = x\\tan\\theta - \\frac{gx^2}{2V^2\\cos^2\\theta}$) and lands back in the boy's hand."
+    ],
+    "hinglishMentorNote": "Car ke andar wale boy ko ball seedhi upar-neeche jaati dikhegi, par bahar footpath wale ko inertia ki wajah se ball ke paas car ki horizontal speed bhi dikhegi — isliye path parabolic dikhega!",
+    "shortcutTrick": "Car frame = vertical line; Ground frame = parabola ($v_x = u_{\\text{car}}$, $v_y = v_0$).",
+    "solutionImage": "/exemplar_imgs/class11-phy-ch04/sol_4_21.webp"
+  },
+  {
+    "id": "exemplar-11-phy-04-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.22",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A boy throws a ball in air at $60^\\circ$ to the horizontal along a road with a speed of $10\\text{ m/s}$ ($36\\text{ km/h}$). Another boy sitting in a passing by car observes the ball. Sketch the motion of the ball as observed by the boy in the car, if car has a speed of $18\\text{ km/h}$. Give explanation to support your diagram.",
+    "numericalAnswer": "Vertical straight line (up and down) since car speed = horizontal component of ball (5 m/s)",
+    "solutionSteps": [
+      "Horizontal velocity of the ball w.r.t. ground: $v_x = v\\cos 60^\\circ = 10 \\times \\frac{1}{2} = 5\\text{ m/s}$.",
+      "Speed of the car: $u_{\\text{car}} = 18\\text{ km/h} = 18 \\times \\frac{5}{18} = 5\\text{ m/s}$.",
+      "Relative horizontal velocity of ball w.r.t. car is $v_x - u_{\\text{car}} = 5 - 5 = 0$.",
+      "Therefore, the boy in the car sees only the vertical component ($10\\sin 60^\\circ = 5\\sqrt{3}\\text{ m/s}$), i.e., straight vertical up-and-down motion."
+    ],
+    "hinglishMentorNote": "$18\\text{ km/h}$ ko m/s mein badalte hi $5\\text{ m/s}$ aata hai, jo ball ke horizontal component $10\\cos 60^\\circ = 5\\text{ m/s}$ ke bilkul barabar hai! Relative horizontal velocity 0 hone se path seedhi vertical line dikhega.",
+    "shortcutTrick": "$u_{\\text{car}} = 5\\text{ m/s} = v\\cos 60^\\circ \\implies v_{x,\\text{rel}} = 0 \\implies$ vertical straight line.",
+    "solutionImage": "/exemplar_imgs/class11-phy-ch04/sol_4_22.webp"
+  },
+  {
+    "id": "exemplar-11-phy-04-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.23",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In dealing with motion of projectile in air, we ignore effect of air resistance on motion. This gives trajectory as a parabola as you have studied. What would the trajectory look like if air resistance is included? Sketch such a trajectory and explain why you have drawn it that way.",
+    "numericalAnswer": "Asymmetric curve with smaller max height, shorter range, and steeper descent",
+    "solutionSteps": [
+      "Air resistance acts opposite to the instantaneous velocity at every point, continuously dissipating mechanical energy.",
+      "Consequently, both the maximum height and horizontal range are smaller than in the ideal parabolic case.",
+      "Because horizontal velocity $v_x$ continuously decreases, the descending branch is steeper (closer to vertical) than the ascending branch, making the trajectory asymmetric."
+    ],
+    "hinglishMentorNote": "Air drag se projectile ka energy loss hota hai aur horizontal speed lagatar kam hoti hai — isliye neeche aate waqt curve zyada steep (khada) ho jata hai aur symmetry toot jaati hai.",
+    "shortcutTrick": "With air drag: $H_{\\text{actual}} < H_{\\text{ideal}}$, $R_{\\text{actual}} < R_{\\text{ideal}}$, fall steeper than rise.",
+    "solutionImage": "/exemplar_imgs/class11-phy-ch04/sol_4_23.webp"
+  },
+  {
+    "id": "exemplar-11-phy-04-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.24",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A fighter plane is flying horizontally at an altitude of $1.5\\text{ km}$ with speed $720\\text{ km/h}$. At what angle of sight (w.r.t. horizontal) when the target is seen, should the pilot drop the bomb in order to attack the target?",
+    "numericalAnswer": "\\theta = \\tan^{-1}(1/\\sqrt{3}) \\approx 23^\\circ 12'",
+    "solutionSteps": [
+      "Convert units: $H = 1.5\\text{ km} = 1500\\text{ m}$, $v = 720\\text{ km/h} = 720 \\times \\frac{5}{18} = 200\\text{ m/s}$.",
+      "Take $g = 10\\text{ m/s}^2$.",
+      "Time of fall from altitude $H$: $t = \\sqrt{\\frac{2H}{g}} = \\sqrt{\\frac{2 \\times 1500}{10}} = \\sqrt{300} = 10\\sqrt{3}\\text{ s}$.",
+      "Horizontal distance covered before impact: $R = vt = 200 \\times 10\\sqrt{3} = 2000\\sqrt{3}\\text{ m}$.",
+      "Angle of sight $\\phi$ satisfies $\\tan\\phi = \\frac{H}{R} = \\frac{1500}{2000\\sqrt{3}} = \\frac{\\sqrt{3}}{4} \\approx 0.433 \\implies \\phi \\approx 23^\\circ 12'$ (with $g=9.8$, $\\tan\\phi = \\frac{1}{2}\\sqrt{\\frac{gH}{v^2}}$ gives $23^\\circ 12'$)."
+    ],
+    "hinglishMentorNote": "Pilot jab bomb chhodta hai toh bomb plane ki horizontal speed $200\\text{ m/s}$ leke aage girta hai! Isliye target ke upar nahi, pehle hi angle of sight $\\phi = \\tan^{-1}(H/R)$ par drop karna padta hai.",
+    "shortcutTrick": "$\\tan\\phi = \\frac{H}{v\\sqrt{2H/g}} = \\frac{1}{v}\\sqrt{\\frac{gH}{2}} \\implies \\phi \\approx 23^\\circ 12'$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.25",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "(a) Earth can be thought of as a sphere of radius $6400\\text{ km}$. Any object (or a person) is performing circular motion around the axis of earth due to earth's rotation (period $1\\text{ day}$). What is acceleration of object on the surface of the earth (at equator) towards its centre? What is it at latitude $\\theta$? How do these accelerations compare with $g = 9.8\\text{ m/s}^2$? (b) Earth also moves in circular orbit around sun once every year with an orbital radius of $1.5 \\times 10^{11}\\text{ m}$. What is the acceleration of earth towards the centre of the sun? How does this compare with $g = 9.8\\text{ m/s}^2$?",
+    "numericalAnswer": "(a) 0.034 m/s^2 at equator, 0.034 cos(theta) at latitude theta; (b) 5.95 x 10^-3 m/s^2",
+    "solutionSteps": [
+      "(a) At equator ($R = 6.4\\times 10^6\\text{ m}$, $T = 86400\\text{ s}$): $a_{\\text{eq}} = \\frac{4\\pi^2 R}{T^2} = \\frac{4\\pi^2 \\times 6.4\\times 10^6}{(86400)^2} \\approx 0.034\\text{ m/s}^2$ ($\\approx \\frac{g}{288}$).",
+      "At latitude $\\theta$, orbital radius is $R\\cos\\theta$, so $a_\\theta = \\omega^2 R\\cos\\theta = 0.034\\cos\\theta\\text{ m/s}^2$ towards the rotation axis.",
+      "(b) Around the Sun ($R_s = 1.5\\times 10^{11}\\text{ m}$, $T_s = 365 \\times 86400\\text{ s}$): $a_{\\text{sun}} = \\frac{4\\pi^2 R_s}{T_s^2} \\approx 5.95 \\times 10^{-3}\\text{ m/s}^2$ ($\\approx \\frac{g}{1647}$)."
+    ],
+    "hinglishMentorNote": "Dono parts mein formula ek hi hai: $a = \\frac{4\\pi^2 R}{T^2}$! Bas latitude $\\theta$ par circular radius $R$ ki jagah $R\\cos\\theta$ ho jaata hai, aur dono accelerations $g = 9.8$ ke muqable bahut chhote hain.",
+    "shortcutTrick": "Centripetal acceleration $a = \\frac{4\\pi^2 R}{T^2}$; at latitude $\\theta$, $r = R\\cos\\theta$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.26",
+    "yearTag": "Exemplar · Subjective (Match)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Given below in Column I are the relations between vectors $\\mathbf{a}, \\mathbf{b}$ and $\\mathbf{c}$ and in Column II are the orientations of $\\mathbf{a}, \\mathbf{b}$ and $\\mathbf{c}$ in the $XY$ plane. Match the relation in Column I to correct orientations in Column II.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch04/fig_4_26_match.webp",
+    "hasDiagram": true,
+    "numericalAnswer": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+    "solutionSteps": [
+      "Using triangle law (head-to-tail addition): in diagram (iv), $\\mathbf{a}$ and $\\mathbf{b}$ go head-to-tail and $\\mathbf{c}$ goes from tail of $\\mathbf{a}$ to head of $\\mathbf{b}$? Checking arrow heads carefully: in (iv) $\\mathbf{a} + \\mathbf{b} = \\mathbf{c} \\implies$ (a) matches (iv).",
+      "In diagram (iii), $\\mathbf{b} + \\mathbf{c} = \\mathbf{a} \\implies \\mathbf{a} - \\mathbf{c} = \\mathbf{b} \\implies$ (b) matches (iii).",
+      "In diagram (i), $\\mathbf{a} + \\mathbf{c} = \\mathbf{b} \\implies \\mathbf{b} - \\mathbf{a} = \\mathbf{c} \\implies$ (c) matches (i).",
+      "In diagram (ii), all three form a closed loop head-to-tail: $\\mathbf{a} + \\mathbf{b} + \\mathbf{c} = \\mathbf{0} \\implies$ (d) matches (ii)."
+    ],
+    "hinglishMentorNote": "Triangle law ka best shortcut: Jahan do arrows head-to-tail jud rahe hon ($\\rightarrow\\rightarrow$), unka sum us teesre vector ke barabar hota hai jo tail-to-head close kare! Aur agar teenon ek hi cycle mein ghoom jayein toh sum $= 0$.",
+    "shortcutTrick": "Head-to-tail loop = $\\mathbf{0}$ (ii); tail-to-tail & head-to-head = resultant."
+  },
+  {
+    "id": "exemplar-11-phy-04-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.27",
+    "yearTag": "Exemplar · Subjective (Match)",
+    "format": "Subjective",
+    "difficulty": "Easy",
+    "prompt": "If $|\\mathbf{A}| = 2$ and $|\\mathbf{B}| = 4$, then match the relations in Column I with the angle $\\theta$ between $\\mathbf{A}$ and $\\mathbf{B}$ in Column II.\n\nColumn I: (a) $\\mathbf{A}\\cdot\\mathbf{B} = 0$, (b) $\\mathbf{A}\\cdot\\mathbf{B} = +8$, (c) $\\mathbf{A}\\cdot\\mathbf{B} = 4$, (d) $\\mathbf{A}\\cdot\\mathbf{B} = -8$\nColumn II: (i) $\\theta = 0$, (ii) $\\theta = 90^\\circ$, (iii) $\\theta = 180^\\circ$, (iv) $\\theta = 60^\\circ$",
+    "numericalAnswer": "(a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)",
+    "solutionSteps": [
+      "Use $\\mathbf{A}\\cdot\\mathbf{B} = AB\\cos\\theta = (2)(4)\\cos\\theta = 8\\cos\\theta$.",
+      "(a) $8\\cos\\theta = 0 \\implies \\theta = 90^\\circ$ (ii); (b) $8\\cos\\theta = +8 \\implies \\cos\\theta = 1 \\implies \\theta = 0^\\circ$ (i).",
+      "(c) $8\\cos\\theta = 4 \\implies \\cos\\theta = \\frac{1}{2} \\implies \\theta = 60^\\circ$ (iv); (d) $8\\cos\\theta = -8 \\implies \\cos\\theta = -1 \\implies \\theta = 180^\\circ$ (iii)."
+    ],
+    "hinglishMentorNote": "Dot product mein $AB = 2 \\times 4 = 8$ hai — bas $8\\cos\\theta$ ko har value se equate karte jao aur $\\theta$ mil jayega!",
+    "shortcutTrick": "$\\cos\\theta = \\frac{\\mathbf{A}\\cdot\\mathbf{B}}{8}$: $0 \\to 90^\\circ$, $+1 \\to 0^\\circ$, $1/2 \\to 60^\\circ$, $-1 \\to 180^\\circ$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.28",
+    "yearTag": "Exemplar · Subjective (Match)",
+    "format": "Subjective",
+    "difficulty": "Easy",
+    "prompt": "If $|\\mathbf{A}| = 2$ and $|\\mathbf{B}| = 4$, then match the relations in Column I with the angle $\\theta$ between $\\mathbf{A}$ and $\\mathbf{B}$ in Column II.\n\nColumn I: (a) $|\\mathbf{A}\\times\\mathbf{B}| = 0$, (b) $|\\mathbf{A}\\times\\mathbf{B}| = 8$, (c) $|\\mathbf{A}\\times\\mathbf{B}| = 4$, (d) $|\\mathbf{A}\\times\\mathbf{B}| = 4\\sqrt{2}$\nColumn II: (i) $\\theta = 30^\\circ$, (ii) $\\theta = 45^\\circ$, (iii) $\\theta = 90^\\circ$, (iv) $\\theta = 0^\\circ$",
+    "numericalAnswer": "(a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)",
+    "solutionSteps": [
+      "Use $|\\mathbf{A}\\times\\mathbf{B}| = AB\\sin\\theta = (2)(4)\\sin\\theta = 8\\sin\\theta$.",
+      "(a) $8\\sin\\theta = 0 \\implies \\theta = 0^\\circ$ (iv); (b) $8\\sin\\theta = 8 \\implies \\theta = 90^\\circ$ (iii).",
+      "(c) $8\\sin\\theta = 4 \\implies \\sin\\theta = \\frac{1}{2} \\implies \\theta = 30^\\circ$ (i); (d) $8\\sin\\theta = 4\\sqrt{2} \\implies \\sin\\theta = \\frac{1}{\\sqrt{2}} \\implies \\theta = 45^\\circ$ (ii)."
+    ],
+    "hinglishMentorNote": "Cross product magnitude mein $\\sin\\theta$ aata hai aur $AB = 8$ hai! Har value ko $8$ se divide karo toh seedha $\\sin\\theta = 0, 1, 1/2, 1/\\sqrt{2}$ mil jata hai.",
+    "shortcutTrick": "$\\sin\\theta = \\frac{|\\mathbf{A}\\times\\mathbf{B}|}{8}$: $0 \\to 0^\\circ$, $1 \\to 90^\\circ$, $1/2 \\to 30^\\circ$, $1/\\sqrt{2} \\to 45^\\circ$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.29",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A hill is $500\\text{ m}$ high. Supplies are to be sent across the hill using a canon that can hurl packets at a speed of $125\\text{ m/s}$ over the hill. The canon is located at a distance of $800\\text{ m}$ from the foot of hill and can be moved on the ground at a speed of $2\\text{ m/s}$, so that its distance from the hill can be adjusted. What is the shortest time in which a packet can reach on the ground across the hill? Take $g = 10\\text{ m/s}^2$.",
+    "numericalAnswer": "45 s",
+    "solutionSteps": [
+      "Minimum vertical velocity to just clear the $h = 500\\text{ m}$ hill: $v_\\perp = \\sqrt{2gh} = \\sqrt{2\\times 10\\times 500} = 100\\text{ m/s}$.",
+      "Time to reach hill top: $T = \\frac{v_\\perp}{g} = \\frac{100}{10} = 10\\text{ s}$, so total flight time across hill is $2T = 20\\text{ s}$.",
+      "Maximum horizontal velocity available: $v_x = \\sqrt{125^2 - 100^2} = 75\\text{ m/s}$.",
+      "Horizontal distance covered in $10\\text{ s}$ up to the hill peak $= 75 \\times 10 = 750\\text{ m}$.",
+      "Since canon starts $800\\text{ m}$ away, it must move $800 - 750 = 50\\text{ m}$ closer at $2\\text{ m/s}$, taking $\\frac{50}{2} = 25\\text{ s}$.",
+      "Shortest total time $= 25 + 10 + 10 = 45\\text{ s}$."
+    ],
+    "hinglishMentorNote": "Classic JEE Advanced level NCERT Exemplar sawal! Canon pehle $50\\text{ m}$ chal ke $750\\text{ m}$ par aayega ($25\\text{ s}$), phir packet $10\\text{ s}$ mein peak cross karega aur $10\\text{ s}$ mein neeche girega $\\implies 25 + 20 = 45\\text{ s}$!",
+    "shortcutTrick": "$v_y = \\sqrt{2gh}=100$, $v_x = 75$, $x_{\\text{peak}}=750\\text{ m} \\implies t = \\frac{800-750}{2} + \\frac{2v_y}{g} = 25+20 = 45\\text{ s}$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.30",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A gun can fire shells with maximum speed $v_0$ and the maximum horizontal range that can be achieved is $R = \\frac{v_0^2}{g}$. If a target farther away by distance $\\Delta x$ (beyond $R$) has to be hit with the same gun (Fig. 4.5), show that it could be achieved by raising the gun to a height at least $h = \\Delta x \\left[1 + \\frac{\\Delta x}{R}\\right]$.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch04/fig_4_5.webp",
+    "hasDiagram": true,
+    "numericalAnswer": "h = \\Delta x [1 + \\Delta x / R]",
+    "solutionSteps": [
+      "Let the gun be raised to height $h$ and fired at angle $\\theta$.",
+      "Target $T$ is at $(x, y) = (R + \\Delta x, -h)$.",
+      "Using the trajectory equation with $R = \\frac{v_0^2}{g}$: $-h = (R+\\Delta x)\\tan\\theta - \\frac{(R+\\Delta x)^2}{2R}(1+\\tan^2\\theta)$.",
+      "Maximizing $h_{\\min}$ (or setting discriminant of the quadratic in $\\tan\\theta$ to $\\ge 0$, which occurs at $\\tan\\theta = \\frac{R}{R+\\Delta x}$) yields $h \\ge \\Delta x \\left(1 + \\frac{\\Delta x}{R}\\right)$."
+    ],
+    "hinglishMentorNote": "Iska sabse smart tarika point $P$ se dekho (Fig. 4.5): $P$ par speed phir se $v_0$ aur angle $\\theta$ neeche hota hai, wahan se projectile $\\Delta x$ aage aur $h$ neeche girta hai! Quadratic in $\\tan\\theta$ ka discriminant $\\ge 0$ karte hi result aa jata hai.",
+    "shortcutTrick": "Envelope of trajectories: $y_{\\max} = \\frac{v_0^2}{2g} - \\frac{gx^2}{2v_0^2}$; set $x = R+\\Delta x, y = -h$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.31",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A particle is projected in air at an angle $\\beta$ to a surface which itself is inclined at an angle $\\alpha$ to the horizontal (Fig. 4.6). Find: (a) an expression of range $L$ on the plane surface, (b) time of flight $T$, and (c) $\\beta$ at which range will be maximum.",
+    "numericalAnswer": "(a) L = 2 v0^2 sin(beta) cos(alpha+beta) / (g cos^2(alpha)); (b) T = 2 v0 sin(beta) / (g cos(alpha)); (c) beta = pi/4 - alpha/2",
+    "solutionSteps": [
+      "Take $x'$-axis up the incline and $y'$-axis perpendicular to the incline: $g_{x'} = -g\\sin\\alpha$, $g_{y'} = -g\\cos\\alpha$, $u_{x'} = v_0\\cos\\beta$, $u_{y'} = v_0\\sin\\beta$.",
+      "(b) Time of flight when $y' = 0$: $0 = (v_0\\sin\\beta)T - \\frac{1}{2}(g\\cos\\alpha)T^2 \\implies T = \\frac{2v_0\\sin\\beta}{g\\cos\\alpha}$.",
+      "(a) Range along incline: $L = (v_0\\cos\\beta)T - \\frac{1}{2}(g\\sin\\alpha)T^2 = \\frac{2v_0^2\\sin\\beta\\cos(\\alpha+\\beta)}{g\\cos^2\\alpha}$.",
+      "(c) Using $2\\sin\\beta\\cos(\\alpha+\\beta) = \\sin(\\alpha+2\\beta) - \\sin\\alpha$, $L$ is maximum when $\\alpha+2\\beta = \\frac{\\pi}{2} \\implies \\beta = \\frac{\\pi}{4} - \\frac{\\alpha}{2}$."
+    ],
+    "hinglishMentorNote": "Inclined plane projectile ka golden rule: $x$-axis incline ke along aur $y$-axis incline ke perpendicular le lo! Bas $g$ ko $g\\sin\\alpha$ aur $g\\cos\\alpha$ mein tod do — saare formulas standard projectile jaise ban jaate hain.",
+    "shortcutTrick": "Incline range max when projection bisects vertical & incline: $\\beta = \\frac{\\pi}{4} - \\frac{\\alpha}{2}$.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch04/fig_repair_q31.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-11-phy-04-q32",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.32",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A particle falling vertically from a height hits a plane surface inclined to horizontal at an angle $\\theta$ with speed $v_0$ and rebounds elastically (Fig. 4.7). Find the distance along the plane where it will hit second time.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch04/fig_4_7.webp",
+    "hasDiagram": true,
+    "numericalAnswer": "4 v0^2 sin(theta) / g",
+    "solutionSteps": [
+      "Since the collision is elastic, the particle rebounds with the same speed $v_0$.",
+      "By reflection (angle of incidence = angle of reflection = $\\theta$ with the normal), it rebounds at angle $\\theta$ to the normal, i.e., angle $(90^\\circ - \\theta)$ with the incline.",
+      "Along the incline ($x'$) and normal ($y'$): $u_{x'} = v_0\\sin\\theta$, $u_{y'} = v_0\\cos\\theta$, $g_{x'} = g\\sin\\theta$, $g_{y'} = -g\\cos\\theta$.",
+      "Time of flight: $T = \\frac{2u_{y'}}{g\\cos\\theta} = \\frac{2v_0}{g}$.",
+      "Distance along the incline: $L = u_{x'}T + \\frac{1}{2}g_{x'}T^2 = (v_0\\sin\\theta)\\left(\\frac{2v_0}{g}\\right) + \\frac{1}{2}(g\\sin\\theta)\\left(\\frac{4v_0^2}{g^2}\\right) = \\frac{4v_0^2\\sin\\theta}{g}$."
+    ],
+    "hinglishMentorNote": "Elastic rebound mein speed $v_0$ same rehti hai aur normal ke saath angle $\\theta$ banta hai! Funny baat yeh hai ki time of flight $T = \\frac{2v_0\\cos\\theta}{g\\cos\\theta} = \\frac{2v_0}{g}$ angle $\\theta$ se independent ho jaata hai!",
+    "shortcutTrick": "Vertical elastic bounce on $\\theta$-incline: $T = \\frac{2v_0}{g}$, $L = \\frac{4v_0^2\\sin\\theta}{g}$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q33",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.33",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A girl riding a bicycle with a speed of $5\\text{ m/s}$ towards north direction, observes rain falling vertically down. If she increases her speed to $10\\text{ m/s}$, rain appears to meet her at $45^\\circ$ to the vertical. What is the speed of the rain? In what direction does rain fall as observed by a ground based observer?",
+    "numericalAnswer": "5\\sqrt{2} m/s at 45° with vertical towards north",
+    "solutionSteps": [
+      "Let north be $+\\hat{i}$ and vertically upward be $+\\hat{j}$ (downward is $-\\hat{j}$).",
+      "Let rain velocity be $\\mathbf{v}_r = a\\hat{i} + b\\hat{j}$.",
+      "Case 1 ($\\mathbf{v}_g = 5\\hat{i}$): $\\mathbf{v}_{r,g} = (a - 5)\\hat{i} + b\\hat{j}$ appears vertical $\\implies a - 5 = 0 \\implies a = 5\\text{ m/s}$.",
+      "Case 2 ($\\mathbf{v}_g = 10\\hat{i}$): $\\mathbf{v}_{r,g} = (5 - 10)\\hat{i} + b\\hat{j} = -5\\hat{i} + b\\hat{j}$ makes $45^\\circ$ with vertical $\\implies |b| = 5$, so $b = -5\\text{ m/s}$.",
+      "Thus $\\mathbf{v}_r = 5\\hat{i} - 5\\hat{j}$, giving speed $5\\sqrt{2}\\text{ m/s}$ at $45^\\circ$ to the vertical towards north."
+    ],
+    "hinglishMentorNote": "Rain-man problems mein $\\mathbf{v}_{r} = a\\hat{i} + b\\hat{j}$ maankar $\\mathbf{v}_{rg} = \\mathbf{v}_r - \\mathbf{v}_g$ likhne se kabhi galti nahi hoti! Pehle case se seedha $a = 5$ mil gaya aur doosre se $b = -5$.",
+    "shortcutTrick": "Vertical at $5\\text{ m/s} \\implies v_{rx} = 5$; $45^\\circ$ at $10\\text{ m/s} \\implies |v_{ry}| = 10-5 = 5 \\implies v_r = 5\\sqrt{2}\\text{ m/s}$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q34",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.34",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A river is flowing due east with a speed $3\\text{ m/s}$. A swimmer can swim in still water at a speed of $4\\text{ m/s}$ (Fig. 4.8). (a) If swimmer starts swimming due north, what will be his resultant velocity (magnitude and direction)? (b) If he wants to start from point $A$ on south bank and reach opposite point $B$ on north bank, (i) which direction should he swim? (ii) what will be his resultant speed? (c) In which case will he reach opposite bank in shorter time?",
+    "promptImage": "/exemplar_imgs/class11-phy-ch04/fig_4_8.webp",
+    "hasDiagram": true,
+    "numericalAnswer": "(a) 5 m/s at 37° E of N; (b) tan^-1(3/sqrt(7)) W of N, sqrt(7) m/s; (c) Case (a)",
+    "solutionSteps": [
+      "(a) Swimmer velocity $v_s = 4\\text{ m/s}$ (North), river $v_r = 3\\text{ m/s}$ (East): Resultant speed $= \\sqrt{4^2 + 3^2} = 5\\text{ m/s}$ at $\\tan\\theta = \\frac{3}{4} \\implies \\theta \\approx 37^\\circ$ east of north.",
+      "(b) To reach directly opposite $B$ (zero east drift), swimmer must swim at angle $\\alpha$ west of north such that $4\\sin\\alpha = 3 \\implies \\sin\\alpha = \\frac{3}{4}$ ($\\alpha = \\tan^{-1}(3/\\sqrt{7})$ west of north).",
+      "Resultant northward speed $= \\sqrt{4^2 - 3^2} = \\sqrt{7}\\text{ m/s}$.",
+      "(c) Crossing time $t = \\frac{d}{v_{\\text{north}}}$.",
+      "Since $4\\text{ m/s} > \\sqrt{7}\\text{ m/s}$, he reaches the opposite bank in shorter time in Case (a)."
+    ],
+    "hinglishMentorNote": "Shortest Time vs Shortest Path ka classic farq: Shortest time ke liye poori $4\\text{ m/s}$ speed river ke perpendicular (North) lagao (Case a), aur shortest path (zero drift) ke liye river ke against tilt hona padta hai jisse speed $\\sqrt{7}$ bach jaati hai.",
+    "shortcutTrick": "Shortest time: swim $\\perp$ river ($v = 4$); Zero drift: $\\sin\\alpha = \\frac{v_r}{v_s} = \\frac{3}{4}$, $v_{\\text{net}} = \\sqrt{v_s^2 - v_r^2}$."
+  },
+  {
+    "id": "exemplar-11-phy-04-q35",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-04",
+    "chapterName": "Motion in a Plane",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 4 · Q4.35",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A cricket fielder can throw the cricket ball with a speed $v_0$. If he throws the ball while running with speed $u$ at an angle $\\theta$ to the horizontal, find (a) the effective angle to the horizontal at which the ball is projected in air as seen by a spectator, (b) what will be time of flight, and (c) what is the distance (horizontal range) from the point of projection at which the ball will land?",
+    "numericalAnswer": "(a) tan^-1((v0 sin theta)/(v0 cos theta + u)); (b) 2 v0 sin theta / g; (c) v0 sin theta (v0 cos theta + u) * 2 / g",
+    "solutionSteps": [
+      "(a) Relative to a spectator on the ground, horizontal velocity is $v_x = v_0\\cos\\theta + u$ and vertical velocity is $v_y = v_0\\sin\\theta$.",
+      "Effective projection angle is $\\theta' = \\tan^{-1}\\left(\\frac{v_0\\sin\\theta}{v_0\\cos\\theta + u}\\right)$.",
+      "(b) Time of flight depends only on vertical velocity: $T = \\frac{2v_y}{g} = \\frac{2v_0\\sin\\theta}{g}$.",
+      "(c) Horizontal range as seen from ground: $R = v_x T = (v_0\\cos\\theta + u)\\left(\\frac{2v_0\\sin\\theta}{g}\\right) = \\frac{2v_0\\sin\\theta(v_0\\cos\\theta + u)}{g}$."
+    ],
+    "hinglishMentorNote": "Daudte hue ball phenkne par player ki speed $u$ sirf horizontal velocity mein add hoti hai ($v_x = v_0\\cos\\theta + u$), vertical velocity $v_0\\sin\\theta$ aur time of flight bilkul unchanged rehte hain!",
+    "shortcutTrick": "Running throw: $v_x \\to v_0\\cos\\theta + u$, $v_y$ unchanged $\\implies T = \\frac{2v_0\\sin\\theta}{g}$, $R = (v_0\\cos\\theta+u)T$."
+  }
+]

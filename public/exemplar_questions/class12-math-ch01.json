@@ -1,0 +1,1274 @@
+[
+  {
+    "id": "exemplar-12-math-01-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A = \\{a, b, c\\}$ and $R = \\{(a, a), (b, c), (a, b)\\}$. Write the minimum ordered pairs to be added in $R$ to make $R$ reflexive and transitive.",
+    "numericalAnswer": "(b, b), (c, c), (a, c)",
+    "solutionSteps": [
+      "For reflexivity on $A$, we need $(b, b)$ and $(c, c)$ (since $(a, a)$ is already in $R$).",
+      "For transitivity, $(a, b) \\in R$ and $(b, c) \\in R$ requires $(a, c) \\in R$.",
+      "Minimum $3$ pairs to add: $(b, b), (c, c), (a, c)$."
+    ],
+    "hinglishMentorNote": "Reflexive ke liye $(b,b), (c,c)$ aur transitive ke liye $(a,b)+(b,c) \\implies (a,c)$ add karna hoga.",
+    "shortcutTrick": "Missing diagonal pairs + $(a, c)$ from $(a, b), (b, c)$."
+  },
+  {
+    "id": "exemplar-12-math-01-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $D$ be the domain of the real-valued function $f$ defined by $f(x) = \\sqrt{25 - x^2}$. Write $D$.",
+    "numericalAnswer": "[-5, 5]",
+    "solutionSteps": [
+      "$25 - x^2 \\ge 0 \\implies x^2 \\le 25 \\implies -5 \\le x \\le 5$, so $D = [-5, 5]$."
+    ],
+    "hinglishMentorNote": "$25 - x^2 \\ge 0 \\implies [-5, 5]$.",
+    "shortcutTrick": "$x^2 \\le 25 \\iff x \\in [-5, 5]$."
+  },
+  {
+    "id": "exemplar-12-math-01-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $f, g : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = 2x + 1$ and $g(x) = x^2 - 2$, $\\forall x \\in \\mathbb{R}$. Find $g \\circ f$.",
+    "numericalAnswer": "(g o f)(x) = 4x² + 4x - 1",
+    "solutionSteps": [
+      "$(g \\circ f)(x) = g(f(x)) = (2x + 1)^2 - 2 = 4x^2 + 4x + 1 - 2 = 4x^2 + 4x - 1$."
+    ],
+    "hinglishMentorNote": "$(2x+1)^2 - 2 = 4x^2 + 4x - 1$.",
+    "shortcutTrick": "Plug $2x+1$ into $x^2 - 2$."
+  },
+  {
+    "id": "exemplar-12-math-01-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = 2x - 3$ $\\forall x \\in \\mathbb{R}$. Write $f^{-1}$.",
+    "numericalAnswer": "f⁻¹(x) = (x + 3) / 2",
+    "solutionSteps": [
+      "Let $y = 2x - 3 \\implies x = \\frac{y + 3}{2}$. Thus $f^{-1}(x) = \\frac{x + 3}{2}$."
+    ],
+    "hinglishMentorNote": "$y = 2x - 3$ ko $x$ ke liye solve karo: $x = (y+3)/2$.",
+    "shortcutTrick": "Reverse operations: add $3$, divide by $2$."
+  },
+  {
+    "id": "exemplar-12-math-01-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\{a, b, c, d\\}$ and the function $f = \\{(a, b), (b, d), (c, a), (d, c)\\}$, write $f^{-1}$.",
+    "numericalAnswer": "{(b, a), (d, b), (a, c), (c, d)}",
+    "solutionSteps": [
+      "Reverse every ordered pair $(x, y) \\to (y, x)$: $f^{-1} = \\{(b, a), (d, b), (a, c), (c, d)\\}$."
+    ],
+    "hinglishMentorNote": "Har ordered pair ko ulta $(y, x)$ kar do.",
+    "shortcutTrick": "Swap coordinates of each pair."
+  },
+  {
+    "id": "exemplar-12-math-01-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $f : \\mathbb{R} \\to \\mathbb{R}$ is defined by $f(x) = x^2 - 3x + 2$, write $f(f(x))$.",
+    "numericalAnswer": "x⁴ - 6x³ + 10x² - 3x",
+    "solutionSteps": [
+      "$f(f(x)) = (x^2 - 3x + 2)^2 - 3(x^2 - 3x + 2) + 2$.",
+      "$= (x^4 + 9x^2 + 4 - 6x^3 - 12x + 4x^2) - 3x^2 + 9x - 6 + 2 = x^4 - 6x^3 + 10x^2 - 3x$."
+    ],
+    "hinglishMentorNote": "Notice constant terms $4 - 6 + 2 = 0$ cancel ho jaate hain!",
+    "shortcutTrick": "Expand $(x^2-3x+2)^2 - 3(x^2-3x+2) + 2$."
+  },
+  {
+    "id": "exemplar-12-math-01-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Is $g = \\{(1, 1), (2, 3), (3, 5), (4, 7)\\}$ a function? If $g$ is described by $g(x) = \\alpha x + \\beta$, find $\\alpha$ and $\\beta$.",
+    "numericalAnswer": "Yes, α = 2, β = -1",
+    "solutionSteps": [
+      "Each input has a unique output, so $g$ is a function.",
+      "Slope $\\alpha = \\frac{3 - 1}{2 - 1} = 2$, and $\\beta = 1 - 2(1) = -1$."
+    ],
+    "hinglishMentorNote": "$\\alpha = 2, \\beta = -1$.",
+    "shortcutTrick": "$g(x) = 2x - 1$."
+  },
+  {
+    "id": "exemplar-12-math-01-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Are the following sets of ordered pairs functions? If so, examine injectivity and surjectivity: (i) $\\{(x, y) : x \\text{ is a person}, y \\text{ is the mother of } x\\}$ (ii) $\\{(a, b) : a \\text{ is a person}, b \\text{ is an ancestor of } a\\}$.",
+    "numericalAnswer": "(i) Function, surjective (onto) on mothers but not injective (ii) Not a function",
+    "solutionSteps": [
+      "(i) Every person has a unique biological mother, so it is a function; two siblings share the same mother, so it is not injective (many-one), and onto the set of mothers.",
+      "(ii) A person has many ancestors (parents, grandparents, etc.), so $b$ is not unique — hence not a function."
+    ],
+    "hinglishMentorNote": "Har insaan ki sirf 1 biological mother hoti hai (function), par ancestors bahut saare hote hain (not a function).",
+    "shortcutTrick": "Unique output check."
+  },
+  {
+    "id": "exemplar-12-math-01-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $f = \\{(1, 2), (3, 5), (4, 1)\\}$ and $g = \\{(2, 3), (5, 1), (1, 3)\\}$, write $f \\circ g$.",
+    "numericalAnswer": "{(2, 5), (5, 2), (1, 5)}",
+    "solutionSteps": [
+      "$(f \\circ g)(2) = f(g(2)) = f(3) = 5$; $(f \\circ g)(5) = f(1) = 2$; $(f \\circ g)(1) = f(3) = 5$.",
+      "Thus $f \\circ g = \\{(2, 5), (5, 2), (1, 5)\\}$."
+    ],
+    "hinglishMentorNote": "$f \\circ g(x) = f(g(x))$: pehle $g$ lagao, phir $f$.",
+    "shortcutTrick": "Trace $x \\xrightarrow{g} g(x) \\xrightarrow{f} f(g(x))$."
+  },
+  {
+    "id": "exemplar-12-math-01-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that the mapping $f : \\mathbb{C} \\to \\mathbb{R}$ given by $f(z) = |z|$, $\\forall z \\in \\mathbb{C}$, is neither one-one nor onto.",
+    "numericalAnswer": "Proven: f(1)=f(-1)=1 (not 1-1); |z| ≥ 0 so -1 has no pre-image (not onto)",
+    "solutionSteps": [
+      "Not one-one: $f(1) = |1| = 1 = |-1| = f(-1)$, yet $1 \\neq -1$.",
+      "Not onto: $|z| \\ge 0$ for all $z \\in \\mathbb{C}$, so negative real numbers (e.g. $-1$) have no pre-image."
+    ],
+    "hinglishMentorNote": "$f(1) = f(-1) = 1$ se not one-one, aur negative real numbers ka pre-image nahi hone se not onto.",
+    "shortcutTrick": "$|1|=|-1|$ and $|z| \\ge 0$."
+  },
+  {
+    "id": "exemplar-12-math-01-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = \\cos x$, $\\forall x \\in \\mathbb{R}$. Show that $f$ is neither one-one nor onto.",
+    "numericalAnswer": "Proven: cos(0)=cos(2π)=1 (not 1-1); range [-1,1] ≠ R (not onto)",
+    "solutionSteps": [
+      "Not one-one: $f(0) = \\cos 0 = 1 = \\cos 2\\pi = f(2\\pi)$ with $0 \\neq 2\\pi$.",
+      "Not onto: Range of $\\cos x$ is $[-1, 1] \\neq \\mathbb{R}$ (e.g. $2$ has no pre-image)."
+    ],
+    "hinglishMentorNote": "Periodicity se not one-one, aur range $[-1, 1] \\neq \\mathbb{R}$ se not onto.",
+    "shortcutTrick": "$\\cos 0 = \\cos 2\\pi$ and $|\\cos x| \\le 1$."
+  },
+  {
+    "id": "exemplar-12-math-01-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $X = \\{1, 2, 3\\}$ and $Y = \\{4, 5\\}$. Find whether the following subsets of $X \\times Y$ are functions from $X$ to $Y$: (i) $f = \\{(1, 4), (1, 5), (2, 4), (3, 5)\\}$ (ii) $g = \\{(1, 4), (2, 4), (3, 4)\\}$ (iii) $h = \\{(1, 4), (2, 5), (3, 5)\\}$ (iv) $k = \\{(1, 4), (2, 5)\\}$.",
+    "numericalAnswer": "(i) Not a function (ii) Function (iii) Function (iv) Not a function",
+    "solutionSteps": [
+      "(i) $1$ has two images ($4, 5$) $\\implies$ NOT a function.",
+      "(ii), (iii) Every element of $X$ has a unique image in $Y$ $\\implies$ functions.",
+      "(iv) $3 \\in X$ has no image $\\implies$ NOT a function."
+    ],
+    "hinglishMentorNote": "Domain $X$ ke HAR element ki EXACTLY 1 image honi chahiye.",
+    "shortcutTrick": "Check every $x \\in X$ appears exactly once."
+  },
+  {
+    "id": "exemplar-12-math-01-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If functions $f : A \\to B$ and $g : B \\to A$ satisfy $g \\circ f = I_A$, then show that $f$ is one-one and $g$ is onto.",
+    "numericalAnswer": "Proven: f is injective and g is surjective",
+    "solutionSteps": [
+      "$f$ is one-one: if $f(x_1) = f(x_2)$, apply $g$: $g(f(x_1)) = g(f(x_2)) \\implies x_1 = x_2$.",
+      "$g$ is onto: for any $a \\in A$, let $b = f(a) \\in B$; then $g(b) = g(f(a)) = a$."
+    ],
+    "hinglishMentorNote": "$g \\circ f = I_A$ ho toh inner function $f$ hamesha one-one aur outer function $g$ hamesha onto hota hai!",
+    "shortcutTrick": "Inner is injective, outer is surjective."
+  },
+  {
+    "id": "exemplar-12-math-01-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = \\frac{1}{2 - \\cos 3x}$ (or $\\frac{1}{2 - \\cos x}$) $\\forall x \\in \\mathbb{R}$. Find the range of $f$.",
+    "numericalAnswer": "[1/3, 1]",
+    "solutionSteps": [
+      "Since $-1 \\le \\cos x \\le 1$, we have $1 \\le 2 - \\cos x \\le 3$.",
+      "Taking reciprocals: $\\frac{1}{3} \\le \\frac{1}{2 - \\cos x} \\le 1$, so Range $= \\left[\\frac{1}{3}, 1\\right]$."
+    ],
+    "hinglishMentorNote": "$2 - \\cos x \\in [1, 3]$ (zero cross nahi karta), toh reciprocal $[1/3, 1]$ hoga!",
+    "shortcutTrick": "$2 - \\cos x \\in [1, 3] \\implies f(x) \\in [1/3, 1]$."
+  },
+  {
+    "id": "exemplar-12-math-01-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $n$ be a fixed positive integer. Define a relation $R$ in $\\mathbb{Z}$ by $a R b \\iff a - b$ is divisible by $n$. Show that $R$ is an equivalence relation.",
+    "numericalAnswer": "Proven: reflexive, symmetric, transitive",
+    "solutionSteps": [
+      "Reflexive: $a - a = 0$ is divisible by $n \\implies a R a$.",
+      "Symmetric: $n \\mid (a - b) \\implies n \\mid -(a - b) = (b - a) \\implies b R a$.",
+      "Transitive: $n \\mid (a - b)$ and $n \\mid (b - c) \\implies n \\mid ((a - b) + (b - c)) = (a - c) \\implies a R c$."
+    ],
+    "hinglishMentorNote": "Congruence modulo $n$ hamesha equivalence relation hota hai.",
+    "shortcutTrick": "Verify $0, -(a-b), (a-b)+(b-c)$ are multiples of $n$."
+  },
+  {
+    "id": "exemplar-12-math-01-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\{1, 2, 3, 4\\}$, define relations on $A$ which are: (a) reflexive, transitive but not symmetric (b) symmetric but neither reflexive nor transitive (c) reflexive, symmetric and transitive.",
+    "numericalAnswer": "(a) {(1,1),(2,2),(3,3),(4,4),(1,2)} (b) {(1,2),(2,1)} (c) {(1,1),(2,2),(3,3),(4,4)}",
+    "solutionSteps": [
+      "(a) $R_1 = \\{(1,1),(2,2),(3,3),(4,4),(1,2)\\}$ is reflexive and transitive, not symmetric (missing $(2,1)$).",
+      "(b) $R_2 = \\{(1,2),(2,1)\\}$ is symmetric, not reflexive, not transitive (missing $(1,1)$).",
+      "(c) $R_3 = \\{(1,1),(2,2),(3,3),(4,4)\\}$ (identity relation) is an equivalence relation."
+    ],
+    "hinglishMentorNote": "Chote se chote counterexamples construct karna sabse clean tarika hai.",
+    "shortcutTrick": "Use minimal sets on $\\{1, 2, 3, 4\\}$."
+  },
+  {
+    "id": "exemplar-12-math-01-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $R$ be a relation on $\\mathbb{N}$ defined by $R = \\{(x, y) : x, y \\in \\mathbb{N}, 2x + y = 41\\}$. Find the domain and range of $R$, and verify reflexivity, symmetry, and transitivity.",
+    "numericalAnswer": "Domain = {1, 2, ..., 20}, Range = {1, 3, 5, ..., 39}; neither reflexive, nor symmetric, nor transitive",
+    "solutionSteps": [
+      "$y = 41 - 2x \\ge 1 \\implies x \\le 20$, so Domain $= \\{1, 2, \\dots, 20\\}$ and Range $= \\{39, 37, \\dots, 1\\}$.",
+      "Not reflexive: $(1, 1) \\notin R$ ($2 + 1 \\neq 41$). Not symmetric: $(1, 39) \\in R$, $(39, 1) \\notin R$. Not transitive: $(15, 11) \\in R$ and $(11, 19) \\in R$, $(15, 19) \\notin R$."
+    ],
+    "hinglishMentorNote": "Transitivity fail dikhane ke liye $(15, 11)$ aur $(11, 19)$ valid pairs check karo: $(15, 19)$ nahi hai!",
+    "shortcutTrick": "$y = 41 - 2x \\implies$ odd outputs from $1$ to $39$."
+  },
+  {
+    "id": "exemplar-12-math-01-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Given $A = \\{2, 3, 4\\}$, $B = \\{2, 5, 6, 7\\}$. Construct an example of: (a) an injective mapping from $A$ to $B$ (b) a mapping from $A$ to $B$ which is not injective (c) a mapping from $B$ to $A$.",
+    "numericalAnswer": "(a) {(2,2),(3,5),(4,6)} (b) {(2,2),(3,2),(4,5)} (c) {(2,2),(5,2),(6,3),(7,4)}",
+    "solutionSteps": [
+      "(a) Distinct outputs in $B$: $\\{(2, 2), (3, 5), (4, 6)\\}$.",
+      "(b) Repeated output: $\\{(2, 2), (3, 2), (4, 5)\\}$.",
+      "(c) Every element of $B$ mapped to $A$: $\\{(2, 2), (5, 2), (6, 3), (7, 4)\\}$."
+    ],
+    "hinglishMentorNote": "$|A| = 3 < |B| = 4$, isliye $A \\to B$ injective ban sakta hai par onto nahi.",
+    "shortcutTrick": "Assign unique/repeated elements cleanly."
+  },
+  {
+    "id": "exemplar-12-math-01-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Give an example of a map $f : \\mathbb{N} \\to \\mathbb{N}$: (i) one-one but not onto (ii) not one-one but onto (iii) neither one-one nor onto.",
+    "numericalAnswer": "(i) f(x) = x + 1 (ii) f(1)=1, f(n)=n-1 (n≥2) (iii) f(x) = 1",
+    "solutionSteps": [
+      "(i) $f(n) = n + 1$ on $\\mathbb{N}$: injective, but $1$ has no pre-image.",
+      "(ii) $f(1) = 1, f(n) = n - 1$ for $n \\ge 2$: $f(1) = f(2) = 1$ (not 1-1), yet onto $\\mathbb{N}$.",
+      "(iii) Constant map $f(n) = 1$ on $\\mathbb{N}$: neither 1-1 nor onto."
+    ],
+    "hinglishMentorNote": "Infinite set $\\mathbb{N}$ par one-one hote hue bhi onto na hona possible hai ($n \\mapsto n+1$).",
+    "shortcutTrick": "Use $n+1$, $\\max(1, n-1)$, and constant $1$ on $\\mathbb{N}$."
+  },
+  {
+    "id": "exemplar-12-math-01-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A = \\mathbb{R} - \\{3\\}$, $B = \\mathbb{R} - \\{1\\}$. Let $f : A \\to B$ be defined by $f(x) = \\frac{x - 2}{x - 3}$ $\\forall x \\in A$. Show that $f$ is bijective.",
+    "numericalAnswer": "Proven: one-one and onto",
+    "solutionSteps": [
+      "One-one: $\\frac{x_1 - 2}{x_1 - 3} = \\frac{x_2 - 2}{x_2 - 3} \\implies (x_1 - 2)(x_2 - 3) = (x_2 - 2)(x_1 - 3) \\implies x_1 = x_2$.",
+      "Onto: For $y \\in B$ ($y \\neq 1$), solve $y = \\frac{x - 2}{x - 3} \\implies x = \\frac{3y - 2}{y - 1} \\in A$ (since $\\frac{3y-2}{y-1} = 3 \\implies -2 = -3$, impossible). Thus $f$ is bijective."
+    ],
+    "hinglishMentorNote": "Bilinear map $\\frac{ax+b}{cx+d}$ ($ad - bc \\neq 0$) hamesha apni domain-codomain par bijective hota hai.",
+    "shortcutTrick": "Solve $y = \\frac{x-2}{x-3}$ for $x = \\frac{3y-2}{y-1}$."
+  },
+  {
+    "id": "exemplar-12-math-01-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A = [-1, 1]$. Discuss whether the following functions on $A \\to A$ are one-one, onto, or bijective: (i) $f(x) = \\frac{x}{2}$ (ii) $g(x) = |x|$ (iii) $h(x) = x|x|$ (iv) $k(x) = x^2$.",
+    "numericalAnswer": "(i) one-one, not onto (ii) neither (iii) bijective (iv) neither",
+    "solutionSteps": [
+      "(i) $f(x) = x/2$ is 1-1, range $[-1/2, 1/2] \\neq [-1, 1]$ (not onto).",
+      "(ii) $g(-1) = g(1) = 1$ (not 1-1), range $[0, 1] \\neq [-1, 1]$ (not onto).",
+      "(iii) $h(x) = x|x|$ is strictly increasing on $[-1, 1]$ with range $[-1, 1]$, hence bijective.",
+      "(iv) $k(-1) = k(1) = 1$ (not 1-1), range $[0, 1]$ (not onto)."
+    ],
+    "hinglishMentorNote": "$x|x|$ odd strictly increasing function hai, isliye $[-1, 1] \\to [-1, 1]$ par bijective hai!",
+    "shortcutTrick": "$x|x|$ is strictly increasing on $[-1, 1]$ with $h(\\pm 1) = \\pm 1$."
+  },
+  {
+    "id": "exemplar-12-math-01-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine reflexivity, symmetry, and transitivity on $\\mathbb{N}$: (i) $x > y$ (ii) $x + y = 10$ (iii) $xy$ is square of an integer (iv) $x + 4y = 10$.",
+    "numericalAnswer": "(i) Transitive only (ii) Symmetric only (iii) Equivalence (R, S, T) (iv) Transitive only (vacuously)",
+    "solutionSteps": [
+      "(i) $x > y$: not reflexive, not symmetric, transitive.",
+      "(ii) $x + y = 10$: symmetric ($x+y=y+x$), not reflexive ($5+5=10$ only), not transitive.",
+      "(iii) $x^2$ is square (R); $xy = yx$ (S); if $xy=a^2, yz=b^2$, then $xz = (ab/y)^2$ is a rational square of integer product $\\implies$ integer square (T). Equivalence!",
+      "(iv) $x + 4y = 10$ on $\\mathbb{N}$: pairs are $(6, 1), (2, 2)$ — no $(a,b),(b,c)$ chain exists, so vacuously transitive!"
+    ],
+    "hinglishMentorNote": "(iv) mein pairs sirf $(6, 1)$ aur $(2, 2)$ hain; $(a, b), (b, c)$ chain na hone se vacuous transitivity hold karti hai!",
+    "shortcutTrick": "List pairs for (iv): $\\{(6,1), (2,2)\\}$ is vacuously transitive."
+  },
+  {
+    "id": "exemplar-12-math-01-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A = \\{1, 2, \\dots, 9\\}$ and $R$ on $A \\times A$ be defined by $(a, b) R (c, d) \\iff a + d = b + c$. Prove $R$ is an equivalence relation and find the equivalence class $[(2, 5)]$.",
+    "numericalAnswer": "[(2, 5)] = {(1, 4), (2, 5), (3, 6), (4, 7), (5, 8), (6, 9)}",
+    "solutionSteps": [
+      "Rewrite $a + d = b + c$ as $a - b = c - d$: clearly reflexive, symmetric, and transitive.",
+      "For $[(2, 5)]$, $c - d = 2 - 5 = -3 \\implies d = c + 3$ with $c, d \\in \\{1, \\dots, 9\\}$.",
+      "Pairs: $(1, 4), (2, 5), (3, 6), (4, 7), (5, 8), (6, 9)$."
+    ],
+    "hinglishMentorNote": "$a + d = b + c$ ko $a - b = c - d$ likhne se equivalence class ek second mein nikal aati hai!",
+    "shortcutTrick": "Look for pairs with $d - c = 3$."
+  },
+  {
+    "id": "exemplar-12-math-01-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using the definition, prove that $f : A \\to B$ is invertible if and only if $f$ is both one-one and onto.",
+    "numericalAnswer": "Proven: bijection ⇔ invertible",
+    "solutionSteps": [
+      "($\\Rightarrow$) If $g = f^{-1}$ exists, $g \\circ f = I_A \\implies f$ is 1-1, and $f \\circ g = I_B \\implies f$ is onto.",
+      "($\\Leftarrow$) If $f$ is 1-1 and onto, every $b \\in B$ has a unique $a \\in A$ with $f(a) = b$; defining $g(b) = a$ satisfies $g \\circ f = I_A$ and $f \\circ g = I_B$."
+    ],
+    "hinglishMentorNote": "Invertible matlab bijective (both one-one and onto).",
+    "shortcutTrick": "Use $g \\circ f = I_A$ and $f \\circ g = I_B$."
+  },
+  {
+    "id": "exemplar-12-math-01-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Functions $f, g : \\mathbb{R} \\to \\mathbb{R}$ are defined by $f(x) = x^2 + 3x + 1$ and $g(x) = 2x - 3$. Find: (i) $f \\circ g$ (ii) $g \\circ f$ (iii) $f \\circ f$ (iv) $g \\circ g$.",
+    "numericalAnswer": "(i) 4x² - 6x + 1 (ii) 2x² + 6x - 1 (iii) x⁴ + 6x³ + 14x² + 15x + 5 (iv) 4x - 9",
+    "solutionSteps": [
+      "(i) $f(2x - 3) = (2x - 3)^2 + 3(2x - 3) + 1 = 4x^2 - 6x + 1$.",
+      "(ii) $g(x^2 + 3x + 1) = 2(x^2 + 3x + 1) - 3 = 2x^2 + 6x - 1$.",
+      "(iii) $f(x^2 + 3x + 1) = (x^2 + 3x + 1)^2 + 3(x^2 + 3x + 1) + 1 = x^4 + 6x^3 + 14x^2 + 15x + 5$.",
+      "(iv) $g(2x - 3) = 2(2x - 3) - 3 = 4x - 9$."
+    ],
+    "hinglishMentorNote": "Outer function ke har $x$ ki jagah inner function substitute karo.",
+    "shortcutTrick": "Direct polynomial substitution."
+  },
+  {
+    "id": "exemplar-12-math-01-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $*$ be a binary operation on $\\mathbb{Q}$. Find which are commutative: (i) $a * b = a - b$ (ii) $a * b = a^2 + b^2$ (iii) $a * b = a + ab$ (iv) $a * b = (a - b)^2$.",
+    "numericalAnswer": "(ii) and (iv)",
+    "solutionSteps": [
+      "(i) $a - b \\neq b - a$; (ii) $a^2 + b^2 = b^2 + a^2$ (commutative); (iii) $a + ab \\neq b + ba$; (iv) $(a - b)^2 = (b - a)^2$ (commutative)."
+    ],
+    "hinglishMentorNote": "Symmetry check: $a$ aur $b$ swap karne par expression same rehna chahiye — sirf (ii) aur (iv) mein same rehta hai.",
+    "shortcutTrick": "Check $a * b = b * a$."
+  },
+  {
+    "id": "exemplar-12-math-01-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $*$ be a binary operation on $\\mathbb{R}$ defined by $a * b = 1 + ab$. Then $*$ is: (i) commutative but not associative (ii) associative but not commutative (iii) neither (iv) both.",
+    "numericalAnswer": "(i) commutative but not associative",
+    "solutionSteps": [
+      "Commutative: $1 + ab = 1 + ba$.",
+      "Not associative: $(1 * 2) * 3 = 3 * 3 = 10$, whereas $1 * (2 * 3) = 1 * 7 = 8 \\neq 10$."
+    ],
+    "hinglishMentorNote": "$(1*2)*3 = 10$ aur $1*(2*3) = 8$, isliye associative nahi hai.",
+    "shortcutTrick": "Test $(1 * 2) * 3 \\neq 1 * (2 * 3)$."
+  },
+  {
+    "id": "exemplar-12-math-01-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $T$ be the set of all triangles in the Euclidean plane, and $a R b \\iff a$ is congruent to $b$. Then $R$ is:",
+    "options": [
+      "reflexive but not transitive",
+      "transitive but not symmetric",
+      "equivalence",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Congruence is reflexive, symmetric, and transitive $\\implies$ equivalence relation (Option C)."
+    ],
+    "hinglishMentorNote": "Congruence equivalence relation hota hai.",
+    "shortcutTrick": "Congruence $\\implies$ equivalence."
+  },
+  {
+    "id": "exemplar-12-math-01-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider the set of children in a family and $a R b$ if $a$ is brother of $b$. Then $R$ is:",
+    "options": [
+      "symmetric but not transitive",
+      "transitive but not symmetric",
+      "neither symmetric nor transitive",
+      "both symmetric and transitive"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Not symmetric (if $a$ is brother of sister $b$, $b$ is not brother of $a$). Transitive (if $a$ is brother of $b$ and $b$ is brother of $c$, $a$ is male and hence brother of $c$) (Option B)."
+    ],
+    "hinglishMentorNote": "Agar $a$, $b$ ka brother hai toh $b$ sister bhi ho sakti hai (not symmetric), par transitive zaroor hoga!",
+    "shortcutTrick": "Transitive but not symmetric."
+  },
+  {
+    "id": "exemplar-12-math-01-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The maximum number of equivalence relations on the set $A = \\{1, 2, 3\\}$ is:",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Number of equivalence relations = number of partitions of $3$ elements (Bell number $B_3$) $= 5$ (Option D)."
+    ],
+    "hinglishMentorNote": "3 elements ke 5 partitions hote hain ($1+3+1 = 5$).",
+    "shortcutTrick": "Bell number $B_3 = 5$."
+  },
+  {
+    "id": "exemplar-12-math-01-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a relation $R$ on the set $\\{1, 2, 3\\}$ is defined by $R = \\{(1, 2)\\}$, then $R$ is:",
+    "options": [
+      "reflexive",
+      "transitive",
+      "symmetric",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "There is no $(2, c) \\in R$, so transitivity holds vacuously (Option B)."
+    ],
+    "hinglishMentorNote": "Single ordered pair $(1, 2)$ wala relation hamesha vacuously transitive hota hai!",
+    "shortcutTrick": "Singleton relation $(a, b)$ is vacuously transitive."
+  },
+  {
+    "id": "exemplar-12-math-01-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $R$ in $\\mathbb{R}$ be defined as $a R b$ if $a \\ge b$. Then $R$ is:",
+    "options": [
+      "an equivalence relation",
+      "reflexive, transitive but not symmetric",
+      "symmetric, transitive but not reflexive",
+      "neither transitive nor reflexive but symmetric"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$a \\ge a$ (reflexive); $a \\ge b, b \\ge c \\implies a \\ge c$ (transitive); $2 \\ge 1$ but $1 \\not\\ge 2$ (not symmetric) (Option B)."
+    ],
+    "hinglishMentorNote": "$\\ge$ reflexive aur transitive hota hai, symmetric nahi.",
+    "shortcutTrick": "$a \\ge b$ is a partial order (R, T, not S)."
+  },
+  {
+    "id": "exemplar-12-math-01-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $A = \\{1, 2, 3\\}$ and $R = \\{(1, 1), (2, 2), (3, 3), (1, 2), (2, 3), (1, 3)\\}$. Then $R$ is:",
+    "options": [
+      "reflexive but not symmetric",
+      "reflexive but not transitive",
+      "symmetric and transitive",
+      "neither symmetric nor transitive"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Contains all $(i,i)$ (reflexive) and $(1,3)$ from $(1,2),(2,3)$ (transitive), but $(1,2) \\in R$ while $(2,1) \\notin R$ (not symmetric) (Option A)."
+    ],
+    "hinglishMentorNote": "$(1, 2)$ hai par $(2, 1)$ nahi, aur $(1, 3)$ bhi hai — toh reflexive & transitive hai, symmetric nahi.",
+    "shortcutTrick": "Reflexive + transitive, missing $(2, 1)$."
+  },
+  {
+    "id": "exemplar-12-math-01-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The identity element for the binary operation $*$ defined on $\\mathbb{Q} - \\{0\\}$ as $a * b = \\frac{ab}{2}$ is:",
+    "options": [
+      "1",
+      "0",
+      "2",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$a * e = a \\implies \\frac{ae}{2} = a \\implies e = 2$ (Option C)."
+    ],
+    "hinglishMentorNote": "$ae/2 = a \\implies e = 2$.",
+    "shortcutTrick": "$\\frac{ae}{2} = a \\implies e = 2$."
+  },
+  {
+    "id": "exemplar-12-math-01-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If set $A$ contains $5$ elements and set $B$ contains $6$ elements, then the number of one-one and onto mappings from $A$ to $B$ is:",
+    "options": [
+      "720",
+      "120",
+      "0",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "A bijection requires $|A| = |B|$. Since $5 \\neq 6$, there are $0$ bijections (Option C)."
+    ],
+    "hinglishMentorNote": "One-one AND onto dono hone ke liye $|A| = |B|$ zaroori hai, yahaan $5 \\neq 6 \\implies 0$.",
+    "shortcutTrick": "$|A| \\neq |B| \\implies 0$ bijections."
+  },
+  {
+    "id": "exemplar-12-math-01-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q36",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $A = \\{1, 2, 3, \\dots, n\\}$ and $B = \\{a, b\\}$. Then the number of surjections from $A$ into $B$ is:",
+    "options": [
+      "nP2",
+      "2^n - 2",
+      "2^n - 1",
+      "None of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Total functions $= 2^n$; subtract the $2$ constant functions (all $\\to a$, all $\\to b$): $2^n - 2$ (Option B)."
+    ],
+    "hinglishMentorNote": "2 constant functions hataane par $2^n - 2$ surjections bachte hain.",
+    "shortcutTrick": "$2^n - 2$."
+  },
+  {
+    "id": "exemplar-12-math-01-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q37",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = \\frac{1}{x}$ $\\forall x \\in \\mathbb{R}$. Then $f$ is:",
+    "options": [
+      "one-one",
+      "onto",
+      "bijective",
+      "f is not defined"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$f(0) = 1/0$ is undefined, so $f : \\mathbb{R} \\to \\mathbb{R}$ is not defined at $0$ (Option D)."
+    ],
+    "hinglishMentorNote": "Domain mein $0$ bhi included hai ($mathbb{R}$), jahaan $1/x$ defined nahi hai!",
+    "shortcutTrick": "$0 \\in \\mathbb{R}$ makes $1/0$ undefined."
+  },
+  {
+    "id": "exemplar-12-math-01-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q38",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = 3x^2 - 5$ and $g : \\mathbb{R} \\to \\mathbb{R}$ by $g(x) = \\frac{x}{x^2 + 1}$. Then $g \\circ f$ is:",
+    "options": [
+      "(3x² - 5) / (9x⁴ - 30x² + 26)",
+      "(3x² - 5) / (9x⁴ - 6x² + 26)",
+      "3x² / (x⁴ + 2x² - 4)",
+      "3x² / (9x⁴ + 30x² - 2)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$(g \\circ f)(x) = \\frac{3x^2 - 5}{(3x^2 - 5)^2 + 1} = \\frac{3x^2 - 5}{9x^4 - 30x^2 + 26}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$(3x^2 - 5)^2 + 1 = 9x^4 - 30x^2 + 26$.",
+    "shortcutTrick": "Check denominator constant $25 + 1 = 26$ and $-30x^2$."
+  },
+  {
+    "id": "exemplar-12-math-01-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q39",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following functions from $\\mathbb{Z}$ into $\\mathbb{Z}$ is a bijection?",
+    "options": [
+      "f(x) = x³",
+      "f(x) = x + 2",
+      "f(x) = 2x + 1",
+      "f(x) = x² + 1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$f(x) = x + 2$ has inverse $f^{-1}(y) = y - 2 \\in \\mathbb{Z}$ for every $y \\in \\mathbb{Z}$ (Option B)."
+    ],
+    "hinglishMentorNote": "$x^3$ aur $2x+1$ $\\mathbb{Z} \\to \\mathbb{Z}$ par onto nahi hain; sirf $x + 2$ bijective hai.",
+    "shortcutTrick": "$x + 2$ maps $\\mathbb{Z}$ bijectively onto $\\mathbb{Z}$."
+  },
+  {
+    "id": "exemplar-12-math-01-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q40",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = x^3 + 5$. Then $f^{-1}(x)$ is:",
+    "options": [
+      "(x + 5)^(1/3)",
+      "(x - 5)^(1/3)",
+      "(5 - x)^(1/3)",
+      "5 - x"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$y = x^3 + 5 \\implies x = (y - 5)^{1/3}$, so $f^{-1}(x) = (x - 5)^{1/3}$ (Option B)."
+    ],
+    "hinglishMentorNote": "$(x - 5)^{1/3}$.",
+    "shortcutTrick": "Invert $x^3 + 5 \\to (x - 5)^{1/3}$."
+  },
+  {
+    "id": "exemplar-12-math-01-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q41",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : A \\to B$ and $g : B \\to C$ be bijective functions. Then $(g \\circ f)^{-1}$ is:",
+    "options": [
+      "f⁻¹ o g⁻¹",
+      "f o g",
+      "g⁻¹ o f⁻¹",
+      "g o f"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Reversal law of inverses: $(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$ (Option A)."
+    ],
+    "hinglishMentorNote": "Composition ka inverse reverse order mein khulta hai: $f^{-1} \\circ g^{-1}$.",
+    "shortcutTrick": "Socks-and-shoes rule: $(g \\circ f)^{-1} = f^{-1} \\circ g^{-1}$."
+  },
+  {
+    "id": "exemplar-12-math-01-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q42",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} - \\{3/5\\} \\to \\mathbb{R}$ be defined by $f(x) = \\frac{3x + 2}{5x - 3}$. Then:",
+    "options": [
+      "f⁻¹(x) = f(x)",
+      "f⁻¹(x) = -f(x)",
+      "(f o f)(x) = -x",
+      "f⁻¹(x) = (1/19)f(x)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Solve $y = \\frac{3x + 2}{5x - 3} \\implies 5xy - 3y = 3x + 2 \\implies x = \\frac{3y + 2}{5y - 3}$, so $f^{-1}(x) = f(x)$ (Option A)."
+    ],
+    "hinglishMentorNote": "$\\frac{ax+b}{cx-a}$ form ka function hamesha khud ka inverse hota hai ($f^{-1} = f$)!",
+    "shortcutTrick": "Diagonal coefficients match ($3$ and $-3$) $\\implies f^{-1} = f$."
+  },
+  {
+    "id": "exemplar-12-math-01-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q43",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : [0, 1] \\to [0, 1]$ be defined by $f(x) = \\begin{cases} x, & \\text{if } x \\text{ is rational} \\\\ 1 - x, & \\text{if } x \\text{ is irrational} \\end{cases}$. Then $(f \\circ f)(x)$ is:",
+    "options": [
+      "constant",
+      "1 + x",
+      "x",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "If $x$ is rational, $f(f(x)) = f(x) = x$. If $x$ is irrational, $1 - x$ is also irrational, so $f(f(x)) = 1 - (1 - x) = x$ (Option C)."
+    ],
+    "hinglishMentorNote": "Dono cases mein $(f \\circ f)(x) = x$ aata hai!",
+    "shortcutTrick": "$1 - (1 - x) = x$."
+  },
+  {
+    "id": "exemplar-12-math-01-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q44",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : [2, \\infty) \\to \\mathbb{R}$ be defined by $f(x) = x^2 - 4x + 5$, then the range of $f$ is:",
+    "options": [
+      "R",
+      "[5, ∞)",
+      "[4, ∞)",
+      "[1, ∞)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$f(x) = (x - 2)^2 + 1 \\ge 1$ on $[2, \\infty)$, attaining $1$ at $x = 2$, so Range $= [1, \\infty)$ (Option D)."
+    ],
+    "hinglishMentorNote": "$(x - 2)^2 + 1$ ki minimum value $x = 2$ par $1$ hoti hai, toh range $[1, \\infty)$.",
+    "shortcutTrick": "$(x-2)^2 + 1 \\ge 1$."
+  },
+  {
+    "id": "exemplar-12-math-01-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q45",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{N} \\to \\mathbb{R}$ be defined by $f(x) = \\frac{2x - 1}{2}$ and $g : \\mathbb{Q} \\to \\mathbb{R}$ by $g(x) = x + 2$. Then $(g \\circ f)\\left(\\frac{3}{2}\\right)$ is:",
+    "options": [
+      "1",
+      "not defined (none of these)",
+      "7/2",
+      "3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Since $\\frac{3}{2} \\notin \\mathbb{N}$ (domain of $f$), $f(3/2)$ is not defined, so $(g \\circ f)(3/2)$ is not defined (Option B)."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: $f$ ka domain $\\mathbb{N}$ hai aur $3/2 \\notin \\mathbb{N}$, isliye $(g \\circ f)(3/2)$ defined hi nahi hai!",
+    "shortcutTrick": "$3/2 \\notin \\text{Dom}(f) = \\mathbb{N}$."
+  },
+  {
+    "id": "exemplar-12-math-01-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q46",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = \\begin{cases} 2x, & x > 3 \\\\ x^2, & 1 < x \\le 3 \\\\ 3x, & x \\le 1 \\end{cases}$. Then $f(-1) + f(2) + f(4)$ is:",
+    "options": [
+      "9",
+      "14",
+      "5",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$f(-1) = 3(-1) = -3$, $f(2) = 2^2 = 4$, $f(4) = 2(4) = 8 \\implies -3 + 4 + 8 = 9$ (Option A)."
+    ],
+    "hinglishMentorNote": "$-3 + 4 + 8 = 9$.",
+    "shortcutTrick": "$-3 + 4 + 8 = 9$."
+  },
+  {
+    "id": "exemplar-12-math-01-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q47",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be given by $f(x) = \\tan x$. Then $f^{-1}(1)$ is:",
+    "options": [
+      "π/4",
+      "{nπ + π/4 : n ∈ Z}",
+      "does not exist",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Pre-image set $f^{-1}(1) = \\{x \\in \\mathbb{R} : \\tan x = 1\\} = \\{n\\pi + \\frac{\\pi}{4} : n \\in \\mathbb{Z}\\}$ (Option B)."
+    ],
+    "hinglishMentorNote": "Yahaan $f^{-1}(1)$ ka matlab pre-image set of $1$ hai: $\\{n\\pi + \\pi/4 : n \\in \\mathbb{Z}\\}$.",
+    "shortcutTrick": "Solve $\\tan x = 1$."
+  },
+  {
+    "id": "exemplar-12-math-01-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: Let $R$ be defined on $\\mathbb{N}$ by $a R b$ if $2a + 3b = 30$. Then $R =$ ______________.",
+    "numericalAnswer": "{(3, 8), (6, 6), (9, 4), (12, 2)}",
+    "solutionSteps": [
+      "$b = \\frac{30 - 2a}{3} = 10 - \\frac{2a}{3} \\in \\mathbb{N} \\implies a = 3, 6, 9, 12$, giving $\\{(3, 8), (6, 6), (9, 4), (12, 2)\\}$."
+    ],
+    "hinglishMentorNote": "$a$ ko $3$ ka multiple rakho taaki $b$ natural number aaye.",
+    "shortcutTrick": "$3 \\mid a$ with $1 \\le a \\le 12$."
+  },
+  {
+    "id": "exemplar-12-math-01-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: Let $R$ be defined on $A = \\{1, 2, 3, 4, 5\\}$ by $R = \\{(a, b) : |a^2 - b^2| < 8\\}$. Then $R =$ ______________.",
+    "numericalAnswer": "{(1,1),(1,2),(2,1),(2,2),(2,3),(3,2),(3,3),(3,4),(4,3),(4,4),(5,5)}",
+    "solutionSteps": [
+      "Check squares $1, 4, 9, 16, 25$: differences $< 8$ occur for diagonal pairs plus $(1,2), (2,3), (3,4)$ and their reverses."
+    ],
+    "hinglishMentorNote": "Squares $1, 4, 9, 16, 25$ mein $|a^2 - b^2| < 8$ sirf $1\\text{–}4, 4\\text{–}9, 9\\text{–}16$ par hota hai.",
+    "shortcutTrick": "Check adjacent squares $|a^2 - b^2| < 8$."
+  },
+  {
+    "id": "exemplar-12-math-01-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q50",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blanks: Let $f = \\{(1, 2), (3, 5), (4, 1)\\}$ and $g = \\{(2, 3), (5, 1), (1, 3)\\}$. Then $g \\circ f =$ ______ and $f \\circ g =$ ______.",
+    "numericalAnswer": "g o f = {(1, 3), (3, 1), (4, 3)}, f o g = {(2, 5), (5, 2), (1, 5)}",
+    "solutionSteps": [
+      "$g \\circ f = \\{(1, 3), (3, 1), (4, 3)\\}$ and $f \\circ g = \\{(2, 5), (5, 2), (1, 5)\\}$."
+    ],
+    "hinglishMentorNote": "Order reverse karne par alag-alag compositions milte hain.",
+    "shortcutTrick": "Trace $f$ then $g$ for $g \\circ f$, and vice versa."
+  },
+  {
+    "id": "exemplar-12-math-01-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q51",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = \\frac{x}{\\sqrt{1 + x^2}}$. Then $(f \\circ f \\circ f)(x) =$ ______________.",
+    "numericalAnswer": "x / √(1 + 3x²)",
+    "solutionSteps": [
+      "$f(f(x)) = \\frac{x/\\sqrt{1+x^2}}{\\sqrt{1 + x^2/(1+x^2)}} = \\frac{x}{\\sqrt{1 + 2x^2}}$.",
+      "Applying $f$ once more: $(f \\circ f \\circ f)(x) = \\frac{x}{\\sqrt{1 + 3x^2}}$."
+    ],
+    "hinglishMentorNote": "$n$ baar composition karne par $\\frac{x}{\\sqrt{1 + nx^2}}$ banta hai ($n = 3 \\implies \\frac{x}{\\sqrt{1+3x^2}}$)!",
+    "shortcutTrick": "Pattern: $f^{(n)}(x) = \\frac{x}{\\sqrt{1 + nx^2}}$."
+  },
+  {
+    "id": "exemplar-12-math-01-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q52",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $f(x) = (4 - (x - 7)^3)^{1/5}$ (or $4 - (x - 7)^3$), then $f^{-1}(x) =$ ______________.",
+    "numericalAnswer": "7 + (4 - x^5)^(1/3) (or 7 + (4 - x)^(1/3) if f(x) = 4 - (x-7)³)",
+    "solutionSteps": [
+      "For $f(x) = 4 - (x - 7)^3$: $y = 4 - (x - 7)^3 \\implies (x - 7)^3 = 4 - y \\implies f^{-1}(x) = 7 + (4 - x)^{1/3}$."
+    ],
+    "hinglishMentorNote": "Steps reverse karke $x = 7 + (4 - y)^{1/3}$ milta hai.",
+    "shortcutTrick": "Solve $y = 4 - (x - 7)^3$ for $x$."
+  },
+  {
+    "id": "exemplar-12-math-01-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q53",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Let $R = \\{(3, 1), (1, 3), (3, 3)\\}$ on $A = \\{1, 2, 3\\}$. Then $R$ is symmetric, transitive but not reflexive.",
+    "numericalAnswer": "False (not transitive since (1,3),(3,1) ∈ R but (1,1) ∉ R)",
+    "solutionSteps": [
+      "$(1, 3) \\in R$ and $(3, 1) \\in R$, yet $(1, 1) \\notin R$, so $R$ is NOT transitive (False)."
+    ],
+    "hinglishMentorNote": "$(1, 3)$ aur $(3, 1)$ hain par $(1, 1)$ nahi hai, isliye transitive nahi hai!",
+    "shortcutTrick": "Missing $(1, 1) \\implies$ not transitive."
+  },
+  {
+    "id": "exemplar-12-math-01-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q54",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Let $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = \\sin(3x + 2)$ $\\forall x \\in \\mathbb{R}$. Then $f$ is invertible.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "$\\sin(3x + 2)$ is periodic (many-one) and bounded in $[-1, 1]$ (not onto $\\mathbb{R}$), so it is not invertible (False)."
+    ],
+    "hinglishMentorNote": "Periodic function kabhi one-one nahi hota, isliye invertible nahi hai.",
+    "shortcutTrick": "Many-one $\\implies$ not invertible."
+  },
+  {
+    "id": "exemplar-12-math-01-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q55",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Every relation which is symmetric and transitive is also reflexive.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Counterexample on $\\{1, 2\\}$: $R = \\{(1, 1)\\}$ is symmetric and transitive, but not reflexive since $(2, 2) \\notin R$ (False)."
+    ],
+    "hinglishMentorNote": "Isolated element $2$ ka $(2, 2)$ missing ho sakta hai, isliye False!",
+    "shortcutTrick": "Counterexample: $R = \\{(1, 1)\\}$ on $\\{1, 2\\}$."
+  },
+  {
+    "id": "exemplar-12-math-01-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q56",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: An integer $m$ is related to $n$ if $m$ is an integral multiple of $n$. This relation in $\\mathbb{Z}$ is reflexive, symmetric and transitive.",
+    "numericalAnswer": "False (not symmetric)",
+    "solutionSteps": [
+      "$6$ is a multiple of $2$, but $2$ is not an integral multiple of $6$. Hence not symmetric (False)."
+    ],
+    "hinglishMentorNote": "$6$, $2$ ka multiple hai par $2$, $6$ ka multiple nahi — isliye symmetric nahi hai.",
+    "shortcutTrick": "$2 \\mid 6$ but $6 \\nmid 2$."
+  },
+  {
+    "id": "exemplar-12-math-01-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q57",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Let $A = \\{0, 1\\}$. The mapping $f : \\mathbb{N} \\to A$ defined by $f(2n - 1) = 0, f(2n) = 1$, $\\forall n \\in \\mathbb{N}$, is onto.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Range is $\\{f(1), f(2)\\} = \\{0, 1\\} = A$, so $f$ is onto (True)."
+    ],
+    "hinglishMentorNote": "Odd numbers $0$ par aur even numbers $1$ par map hote hain, toh poora $A = \\{0, 1\\}$ cover ho gaya.",
+    "shortcutTrick": "Range $= \\{0, 1\\} = A$."
+  },
+  {
+    "id": "exemplar-12-math-01-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q58",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The relation $R$ on $A = \\{1, 2, 3\\}$ defined as $R = \\{(1, 1), (1, 2), (2, 1), (3, 3)\\}$ is reflexive, symmetric and transitive.",
+    "numericalAnswer": "False (not reflexive since (2, 2) ∉ R)",
+    "solutionSteps": [
+      "$(2, 2) \\notin R$ (and $(2, 1), (1, 2) \\in R$ yet $(2, 2) \\notin R$ also breaks transitivity). Hence False."
+    ],
+    "hinglishMentorNote": "$(2, 2)$ missing hai, toh na reflexive hai na transitive!",
+    "shortcutTrick": "$(2, 2) \\notin R$."
+  },
+  {
+    "id": "exemplar-12-math-01-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q59",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The composition of functions is commutative.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "In general $f \\circ g \\neq g \\circ f$ (e.g. $f(x) = x^2, g(x) = x + 1$). Hence False."
+    ],
+    "hinglishMentorNote": "$f \\circ g \\neq g \\circ f$ in general.",
+    "shortcutTrick": "Composition is NOT commutative."
+  },
+  {
+    "id": "exemplar-12-math-01-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q60",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The composition of functions is associative.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$(h \\circ (g \\circ f))(x) = h(g(f(x))) = ((h \\circ g) \\circ f)(x)$ always holds (True)."
+    ],
+    "hinglishMentorNote": "Composition associative hota hai: $h \\circ (g \\circ f) = (h \\circ g) \\circ f$.",
+    "shortcutTrick": "Associative holds."
+  },
+  {
+    "id": "exemplar-12-math-01-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q61",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Every function is invertible.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Only bijective (one-one and onto) functions are invertible (False)."
+    ],
+    "hinglishMentorNote": "Sirf bijective functions invertible hote hain.",
+    "shortcutTrick": "Requires bijection."
+  },
+  {
+    "id": "exemplar-12-math-01-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-01",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 1 · Q62",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: A binary operation on a set always has an identity element.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "E.g. subtraction $a - b$ on $\\mathbb{Z}$ or addition on $\\mathbb{N} = \\{1, 2, \\dots\\}$ has no identity element (False)."
+    ],
+    "hinglishMentorNote": "$\\mathbb{N} = \\{1, 2, \\dots\\}$ par addition ka koi identity element ($0 \\notin \\mathbb{N}$) nahi hota.",
+    "shortcutTrick": "Counterexample: $+$ on $\\mathbb{N}$."
+  }
+]

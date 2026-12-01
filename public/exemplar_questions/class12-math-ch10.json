@@ -1,0 +1,951 @@
+[
+  {
+    "id": "exemplar-12-math-10-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the unit vector in the direction of sum of vectors $\\vec{a} = 2\\hat{i} - \\hat{j} + \\hat{k}$ and $\\vec{b} = 2\\hat{j} + \\hat{k}$.",
+    "numericalAnswer": "$\\frac{1}{\\sqrt{6}}(2\\hat{i} + \\hat{j} + 2\\hat{k})$? Wait: $(2\\hat{i} - \\hat{j} + \\hat{k}) + (2\\hat{j} + \\hat{k}) = 2\\hat{i} + \\hat{j} + 2\\hat{k}$, magnitude $\\sqrt{4+1+4} = 3$, so $\\frac{1}{3}(2\\hat{i} + \\hat{j} + 2\\hat{k})$!",
+    "solutionSteps": [
+      "$\\vec{c} = \\vec{a} + \\vec{b} = 2\\hat{i} + (-1 + 2)\\hat{j} + (1 + 1)\\hat{k} = 2\\hat{i} + \\hat{j} + 2\\hat{k}$.",
+      "$|\\vec{c}| = \\sqrt{2^2 + 1^2 + 2^2} = \\sqrt{9} = 3$.",
+      "Unit vector $\\hat{c} = \\frac{\\vec{c}}{|\\vec{c}|} = \\frac{1}{3}(2\\hat{i} + \\hat{j} + 2\\hat{k})$."
+    ],
+    "hinglishMentorNote": "Pehle dono vectors add karo, phir magnitude $3$ se divide karo.",
+    "shortcutTrick": "$2, 1, 2$ Pythagorean quadruple has norm $3$."
+  },
+  {
+    "id": "exemplar-12-math-10-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\vec{a} = \\hat{i} + \\hat{j} + 2\\hat{k}$ and $\\vec{b} = 2\\hat{i} + \\hat{j} - 2\\hat{k}$, find the unit vector in the direction of (i) $6\\vec{b}$, (ii) $2\\vec{a} - \\vec{b}$.",
+    "numericalAnswer": "(i) $\\frac{1}{3}(2\\hat{i} + \\hat{j} - 2\\hat{k})$, (ii) $\\frac{1}{\\sqrt{37}}(\\hat{j} + 6\\hat{k})$",
+    "solutionSteps": [
+      "(i) Unit vector in the direction of $6\\vec{b}$ is $\\hat{b} = \\frac{2\\hat{i} + \\hat{j} - 2\\hat{k}}{\\sqrt{4 + 1 + 4}} = \\frac{1}{3}(2\\hat{i} + \\hat{j} - 2\\hat{k})$.",
+      "(ii) $2\\vec{a} - \\vec{b} = (2\\hat{i} + 2\\hat{j} + 4\\hat{k}) - (2\\hat{i} + \\hat{j} - 2\\hat{k}) = \\hat{j} + 6\\hat{k}$.",
+      "Its magnitude is $\\sqrt{1 + 36} = \\sqrt{37}$, so unit vector is $\\frac{1}{\\sqrt{37}}(\\hat{j} + 6\\hat{k})$."
+    ],
+    "hinglishMentorNote": "Positive scalar $6$ se multiply karne par direction change nahi hoti, isliye $6\\vec{b}$ ka unit vector $\\hat{b}$ hi hoga.",
+    "shortcutTrick": "Unit vector of $k\\vec{b}$ ($k > 0$) $= \\hat{b}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find a unit vector in the direction of $\\overrightarrow{PQ}$, where $P$ and $Q$ have coordinates $(5, 0, 8)$ and $(3, 3, 2)$, respectively.",
+    "numericalAnswer": "$\\frac{1}{7}(-2\\hat{i} + 3\\hat{j} - 6\\hat{k})$",
+    "solutionSteps": [
+      "$\\overrightarrow{PQ} = (3 - 5)\\hat{i} + (3 - 0)\\hat{j} + (2 - 8)\\hat{k} = -2\\hat{i} + 3\\hat{j} - 6\\hat{k}$.",
+      "$|\\overrightarrow{PQ}| = \\sqrt{(-2)^2 + 3^2 + (-6)^2} = \\sqrt{4 + 9 + 36} = 7$.",
+      "Unit vector $= \\frac{1}{7}(-2\\hat{i} + 3\\hat{j} - 6\\hat{k})$."
+    ],
+    "hinglishMentorNote": "$\\overrightarrow{PQ} = Q - P$ (terminal minus initial) hota hai.",
+    "shortcutTrick": "$(2, 3, 6)$ has magnitude $7$."
+  },
+  {
+    "id": "exemplar-12-math-10-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\vec{a}$ and $\\vec{b}$ are the position vectors of $A$ and $B$, respectively, find the position vector of a point $C$ in $BA$ produced such that $BC = 1.5\\,BA$.",
+    "numericalAnswer": "$\\vec{c} = \\frac{3\\vec{a} - \\vec{b}}{2}$",
+    "solutionSteps": [
+      "Since $C$ lies on $BA$ produced with $BC = 1.5\\,BA$, we have $\\overrightarrow{BC} = \\frac{3}{2}\\overrightarrow{BA}$.",
+      "Thus $\\vec{c} - \\vec{b} = \\frac{3}{2}(\\vec{a} - \\vec{b}) \\implies \\vec{c} = \\frac{3\\vec{a} - \\vec{b}}{2}$."
+    ],
+    "hinglishMentorNote": "$C$ ray $BA$ par $A$ ke aage hai, isliye $\\overrightarrow{BC} = 1.5\\overrightarrow{BA}$.",
+    "shortcutTrick": "$\\vec{c} = \\vec{b} + \\frac{3}{2}(\\vec{a} - \\vec{b}) = \\frac{3\\vec{a} - \\vec{b}}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using vectors, find the value of $k$ such that the points $(k, -10, 3)$, $(1, -1, 3)$ and $(3, 5, 3)$ are collinear.",
+    "numericalAnswer": "$k = -2$",
+    "solutionSteps": [
+      "Let $A(k, -10, 3)$, $B(1, -1, 3)$, $C(3, 5, 3)$.",
+      "$\\overrightarrow{AB} = (1 - k)\\hat{i} + 9\\hat{j}$ and $\\overrightarrow{BC} = 2\\hat{i} + 6\\hat{j}$.",
+      "For collinearity, $\\frac{1 - k}{2} = \\frac{9}{6} = \\frac{3}{2} \\implies 1 - k = 3 \\implies k = -2$."
+    ],
+    "hinglishMentorNote": "Collinear points ke liye direction ratios proportional hote hain.",
+    "shortcutTrick": "$\\frac{1 - k}{2} = \\frac{9}{6} \\implies k = -2$."
+  },
+  {
+    "id": "exemplar-12-math-10-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A vector $\\vec{r}$ is inclined at equal angles to the three axes. If the magnitude of $\\vec{r}$ is $2\\sqrt{3}$ units, find $\\vec{r}$.",
+    "numericalAnswer": "$\\pm 2(\\hat{i} + \\hat{j} + \\hat{k})$",
+    "solutionSteps": [
+      "Equal angles $\\alpha = \\beta = \\gamma$ give $l = m = n$, and $l^2 + m^2 + n^2 = 1 \\implies 3l^2 = 1 \\implies l = \\pm\\frac{1}{\\sqrt{3}}$.",
+      "Thus $\\vec{r} = |\\vec{r}|(l\\hat{i} + m\\hat{j} + n\\hat{k}) = 2\\sqrt{3}\\left(\\pm\\frac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})\\right) = \\pm 2(\\hat{i} + \\hat{j} + \\hat{k})$."
+    ],
+    "hinglishMentorNote": "Equal angles par direction cosines $\\pm\\frac{1}{\\sqrt{3}}$ hote hain.",
+    "shortcutTrick": "$\\pm\\frac{2\\sqrt{3}}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k}) = \\pm 2(\\hat{i} + \\hat{j} + \\hat{k})$."
+  },
+  {
+    "id": "exemplar-12-math-10-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A vector $\\vec{r}$ has magnitude $14$ and direction ratios $2, 3, -6$. Find the direction cosines and components of $\\vec{r}$, given that $\\vec{r}$ makes an acute angle with $x$-axis.",
+    "numericalAnswer": "Direction cosines: $\\frac{2}{7}, \\frac{3}{7}, -\\frac{6}{7}$; Components: $4, 6, -12$ (i.e. $4\\hat{i} + 6\\hat{j} - 12\\hat{k}$)",
+    "solutionSteps": [
+      "Norm of $(2, 3, -6)$ is $\\sqrt{4 + 9 + 36} = 7$. Since $\\vec{r}$ makes an acute angle with the $x$-axis, $l > 0$.",
+      "Direction cosines: $\\left(\\frac{2}{7}, \\frac{3}{7}, -\\frac{6}{7}\\right)$.",
+      "Vector $\\vec{r} = 14\\left(\\frac{2}{7}\\hat{i} + \\frac{3}{7}\\hat{j} - \\frac{6}{7}\\hat{k}\\right) = 4\\hat{i} + 6\\hat{j} - 12\\hat{k}$, so components are $4, 6, -12$."
+    ],
+    "hinglishMentorNote": "Acute angle with $x$-axis ka matlab $l > 0$ lena hai (negative sign reject karo).",
+    "shortcutTrick": "Scale $(2, 3, -6)$ by $\\frac{14}{7} = 2 \\to (4, 6, -12)$."
+  },
+  {
+    "id": "exemplar-12-math-10-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find a vector of magnitude $6$, which is perpendicular to both the vectors $2\\hat{i} - \\hat{j} + 2\\hat{k}$ and $4\\hat{i} - \\hat{j} + 3\\hat{k}$.",
+    "numericalAnswer": "$\\pm 2(-\\hat{i} + 2\\hat{j} + 2\\hat{k})$ (i.e. $-2\\hat{i} + 4\\hat{j} + 4\\hat{k}$)",
+    "solutionSteps": [
+      "Cross product $\\vec{c} = (2\\hat{i} - \\hat{j} + 2\\hat{k}) \\times (4\\hat{i} - \\hat{j} + 3\\hat{k}) = (-3 + 2)\\hat{i} - (6 - 8)\\hat{j} + (-2 + 4)\\hat{k} = -\\hat{i} + 2\\hat{j} + 2\\hat{k}$.",
+      "$|\\vec{c}| = \\sqrt{1 + 4 + 4} = 3$.",
+      "Vector of magnitude $6$: $\\pm 6 \\cdot \\frac{-\\hat{i} + 2\\hat{j} + 2\\hat{k}}{3} = \\pm 2(-\\hat{i} + 2\\hat{j} + 2\\hat{k})$."
+    ],
+    "hinglishMentorNote": "Dono vectors ke perpendicular vector unke cross product $\\vec{a} \\times \\vec{b}$ se milta hai.",
+    "shortcutTrick": "$|\\vec{a} \\times \\vec{b}| = 3$, multiply by $6/3 = 2$."
+  },
+  {
+    "id": "exemplar-12-math-10-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the angle between the vectors $2\\hat{i} - \\hat{j} + \\hat{k}$ and $3\\hat{i} + 4\\hat{j} - \\hat{k}$.",
+    "numericalAnswer": "$\\cos^{-1}\\left(\\frac{1}{\\sqrt{156}}\\right) = \\cos^{-1}\\left(\\frac{1}{2\\sqrt{39}}\\right)$",
+    "solutionSteps": [
+      "$\\vec{a} \\cdot \\vec{b} = 2(3) + (-1)(4) + 1(-1) = 6 - 4 - 1 = 1$.",
+      "$|\\vec{a}| = \\sqrt{4 + 1 + 1} = \\sqrt{6}$, $|\\vec{b}| = \\sqrt{9 + 16 + 1} = \\sqrt{26}$.",
+      "$\\cos\\theta = \\frac{1}{\\sqrt{6}\\sqrt{26}} = \\frac{1}{2\\sqrt{39}} \\implies \\theta = \\cos^{-1}\\left(\\frac{1}{2\\sqrt{39}}\\right)$."
+    ],
+    "hinglishMentorNote": "Dot product formula $\\cos\\theta = \\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}||\\vec{b}|}$ lagao.",
+    "shortcutTrick": "$\\sqrt{6}\\sqrt{26} = \\sqrt{156} = 2\\sqrt{39}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$, show that $\\vec{a} \\times \\vec{b} = \\vec{b} \\times \\vec{c} = \\vec{c} \\times \\vec{a}$. Interpret the result geometrically.",
+    "numericalAnswer": "Proven; geometrically, areas of parallelograms formed by any two of $\\vec{a}, \\vec{b}, \\vec{c}$ are equal (each equals twice the area of the triangle formed by $\\vec{a}, \\vec{b}, \\vec{c}$).",
+    "solutionSteps": [
+      "Take cross product of $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ with $\\vec{a}$: $\\vec{a} \\times \\vec{a} + \\vec{a} \\times \\vec{b} + \\vec{a} \\times \\vec{c} = \\vec{0} \\implies \\vec{a} \\times \\vec{b} = \\vec{c} \\times \\vec{a}$.",
+      "Similarly, crossing with $\\vec{b}$ gives $\\vec{b} \\times \\vec{a} + \\vec{b} \\times \\vec{b} + \\vec{b} \\times \\vec{c} = \\vec{0} \\implies \\vec{b} \\times \\vec{c} = \\vec{a} \\times \\vec{b}$.",
+      "Hence $\\vec{a} \\times \\vec{b} = \\vec{b} \\times \\vec{c} = \\vec{c} \\times \\vec{a}$. Geometrically, the parallelograms on any two of the three vectors as adjacent sides have equal area."
+    ],
+    "hinglishMentorNote": "$\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ ka matlab teen vectors ek closed triangle banate hain.",
+    "shortcutTrick": "Cross with $\\vec{a}$ and $\\vec{b}$ separately."
+  },
+  {
+    "id": "exemplar-12-math-10-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the sine of the angle between the vectors $\\vec{a} = 3\\hat{i} + \\hat{j} + 2\\hat{k}$ and $\\vec{b} = 2\\hat{i} - 2\\hat{j} + 4\\hat{k}$.",
+    "numericalAnswer": "$\\frac{2}{\\sqrt{7}}$",
+    "solutionSteps": [
+      "$\\vec{a} \\times \\vec{b} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 3 & 1 & 2 \\\\ 2 & -2 & 4 \\end{vmatrix} = 8\\hat{i} - 8\\hat{j} - 8\\hat{k}$.",
+      "$|\\vec{a} \\times \\vec{b}| = 8\\sqrt{3}$, $|\\vec{a}| = \\sqrt{14}$, $|\\vec{b}| = \\sqrt{24} = 2\\sqrt{6}$.",
+      "$\\sin\\theta = \\frac{|\\vec{a} \\times \\vec{b}|}{|\\vec{a}||\\vec{b}|} = \\frac{8\\sqrt{3}}{\\sqrt{14} \\cdot 2\\sqrt{6}} = \\frac{4}{\\sqrt{28}} = \\frac{2}{\\sqrt{7}}$."
+    ],
+    "hinglishMentorNote": "Sine of angle ke liye cross product ka magnitude use hota hai.",
+    "shortcutTrick": "Also $\\vec{a} \\cdot \\vec{b} = 12 \\implies \\cos\\theta = \\frac{12}{2\\sqrt{84}} = \\sqrt{\\frac{3}{7}} \\implies \\sin\\theta = \\frac{2}{\\sqrt{7}}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A, B, C, D$ are the points with position vectors $\\hat{i} + \\hat{j} - \\hat{k}$, $2\\hat{i} - \\hat{j} + 3\\hat{k}$, $2\\hat{i} - 3\\hat{k}$, $3\\hat{i} - 2\\hat{j} + \\hat{k}$, respectively, find the projection of $\\overrightarrow{AB}$ along $\\overrightarrow{CD}$.",
+    "numericalAnswer": "$\\sqrt{21}$",
+    "solutionSteps": [
+      "Find $\\overrightarrow{AB}$ and $\\overrightarrow{CD}$ using position vectors: $\\overrightarrow{AB} = (2\\hat{i} - \\hat{j} + 3\\hat{k}) - (\\hat{i} + \\hat{j} - \\hat{k}) = \\hat{i} - 2\\hat{j} + 4\\hat{k}$, and $\\overrightarrow{CD} = (3\\hat{i} - 2\\hat{j} + \\hat{k}) - (2\\hat{i} - 3\\hat{k}) = \\hat{i} - 2\\hat{j} + 4\\hat{k}$.",
+      "Compute the dot product $\\overrightarrow{AB} \\cdot \\overrightarrow{CD} = (1)(1) + (-2)(-2) + (4)(4) = 1 + 4 + 16 = 21$ and the magnitude $|\\overrightarrow{CD}| = \\sqrt{1^2 + (-2)^2 + 4^2} = \\sqrt{21}$.",
+      "The projection of $\\overrightarrow{AB}$ along $\\overrightarrow{CD}$ is $\\frac{\\overrightarrow{AB} \\cdot \\overrightarrow{CD}}{|\\overrightarrow{CD}|} = \\frac{21}{\\sqrt{21}} = \\sqrt{21}$."
+    ],
+    "hinglishMentorNote": "Projection of $\\vec{u}$ along $\\vec{v}$ ka formula $\\frac{\\vec{u}\\cdot\\vec{v}}{|\\vec{v}|}$ hota hai.",
+    "shortcutTrick": "Projection $= \\frac{\\overrightarrow{AB} \\cdot \\overrightarrow{CD}}{|\\overrightarrow{CD}|}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using vectors, find the area of the triangle $ABC$ with vertices $A(1, 2, 3)$, $B(2, -1, 4)$ and $C(4, 5, -1)$.",
+    "numericalAnswer": "$\\frac{\\sqrt{274}}{2}$ sq. units",
+    "solutionSteps": [
+      "$\\overrightarrow{AB} = \\hat{i} - 3\\hat{j} + \\hat{k}$ and $\\overrightarrow{AC} = 3\\hat{i} + 3\\hat{j} - 4\\hat{k}$.",
+      "$\\overrightarrow{AB} \\times \\overrightarrow{AC} = (12 - 3)\\hat{i} - (-4 - 3)\\hat{j} + (3 + 9)\\hat{k} = 9\\hat{i} + 7\\hat{j} + 12\\hat{k}$.",
+      "Area $= \\frac{1}{2}|\\overrightarrow{AB} \\times \\overrightarrow{AC}| = \\frac{1}{2}\\sqrt{81 + 49 + 144} = \\frac{\\sqrt{274}}{2}$ sq. units."
+    ],
+    "hinglishMentorNote": "Triangle area $= \\frac{1}{2}|\\overrightarrow{AB} \\times \\overrightarrow{AC}|$.",
+    "shortcutTrick": "$\\frac{1}{2}\\sqrt{9^2 + 7^2 + 12^2} = \\frac{\\sqrt{274}}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using vectors, prove that parallelograms on the same base and between the same parallels are equal in area.",
+    "numericalAnswer": "Proven: $|\\vec{a} \\times (\\vec{b} + k\\vec{a})| = |\\vec{a} \\times \\vec{b}|$.",
+    "solutionSteps": [
+      "Let the common base be represented by $\\vec{a}$ and one side of the first parallelogram by $\\vec{b}$, so its area is $|\\vec{a} \\times \\vec{b}|$.",
+      "Since the second parallelogram lies between the same parallels, its adjacent side is $\\vec{b} + k\\vec{a}$ for some scalar $k$.",
+      "Its area is $|\\vec{a} \\times (\\vec{b} + k\\vec{a})| = |\\vec{a} \\times \\vec{b} + k(\\vec{a} \\times \\vec{a})| = |\\vec{a} \\times \\vec{b}|$, which is equal to the area of the first parallelogram."
+    ],
+    "hinglishMentorNote": "Same parallels ke beech doosre parallelogram ki adjacent side $\\vec{b} + k\\vec{a}$ hoti hai, aur $\\vec{a} \\times \\vec{a} = \\vec{0}$.",
+    "shortcutTrick": "$\\vec{a} \\times (\\vec{b} + k\\vec{a}) = \\vec{a} \\times \\vec{b}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that in any triangle $ABC$, $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc}$, where $a, b, c$ are the magnitudes of the sides opposite to the vertices $A, B, C$, respectively.",
+    "numericalAnswer": "Proven (Cosine Rule via vectors).",
+    "solutionSteps": [
+      "Let $\\overrightarrow{BC} = \\vec{a}$, $\\overrightarrow{CA} = \\vec{b}$, $\\overrightarrow{AB} = \\vec{c}$, so $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0} \\implies \\vec{a} = -(\\vec{b} + \\vec{c})$.",
+      "Squaring both sides: $|\\vec{a}|^2 = |\\vec{b}|^2 + |\\vec{c}|^2 + 2\\vec{b} \\cdot \\vec{c}$.",
+      "Since the angle between $\\vec{b}$ and $\\vec{c}$ is $\\pi - A$, we have $\\vec{b} \\cdot \\vec{c} = bc\\cos(\\pi - A) = -bc\\cos A$.",
+      "Thus $a^2 = b^2 + c^2 - 2bc\\cos A \\implies \\cos A = \\frac{b^2 + c^2 - a^2}{2bc}$."
+    ],
+    "hinglishMentorNote": "Vectors $\\overrightarrow{CA}$ aur $\\overrightarrow{AB}$ ke beech exterior angle $\\pi - A$ hota hai!",
+    "shortcutTrick": "Angle between $\\vec{b}$ and $\\vec{c}$ is $\\pi - A$, so $\\cos(\\pi - A) = -\\cos A$."
+  },
+  {
+    "id": "exemplar-12-math-10-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\vec{a}, \\vec{b}, \\vec{c}$ determine the vertices of a triangle, show that $\\frac{1}{2}[\\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a} + \\vec{a} \\times \\vec{b}]$ gives the vector area of the triangle. Hence deduce the condition that the three points $\\vec{a}, \\vec{b}, \\vec{c}$ are collinear. Also find the unit vector normal to the plane of the triangle.",
+    "numericalAnswer": "Collinearity: $\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a} = \\vec{0}$; Normal: $\\hat{n} = \\frac{\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a}}{|\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a}|}$",
+    "solutionSteps": [
+      "Vector area $= \\frac{1}{2}(\\overrightarrow{AB} \\times \\overrightarrow{AC}) = \\frac{1}{2}[(\\vec{b} - \\vec{a}) \\times (\\vec{c} - \\vec{a})] = \\frac{1}{2}[\\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a} + \\vec{a} \\times \\vec{b}]$.",
+      "Three points are collinear iff area $= 0$, i.e., $\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a} = \\vec{0}$.",
+      "Unit normal vector $\\hat{n} = \\frac{\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a}}{|\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a}|}$."
+    ],
+    "hinglishMentorNote": "$(\\vec{b}-\\vec{a}) \\times (\\vec{c}-\\vec{a})$ expand karne par symmetric expression milta hai.",
+    "shortcutTrick": "$\\vec{a}\\times\\vec{a} = \\vec{0}$ and $-\\vec{a}\\times\\vec{c} = \\vec{c}\\times\\vec{a}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that area of the parallelogram whose diagonals are given by $\\vec{a}$ and $\\vec{b}$ is $\\frac{1}{2}|\\vec{a} \\times \\vec{b}|$. Also find the area of the parallelogram whose diagonals are $2\\hat{i} - \\hat{j} + \\hat{k}$ and $\\hat{i} + 3\\hat{j} - \\hat{k}$.",
+    "numericalAnswer": "$\\frac{\\sqrt{62}}{2}$ sq. units",
+    "solutionSteps": [
+      "If adjacent sides are $\\vec{p}, \\vec{q}$, then $\\vec{a} = \\vec{p} + \\vec{q}$ and $\\vec{b} = \\vec{q} - \\vec{p}$, so $\\vec{a} \\times \\vec{b} = 2(\\vec{p} \\times \\vec{q}) \\implies \\text{Area} = |\\vec{p} \\times \\vec{q}| = \\frac{1}{2}|\\vec{a} \\times \\vec{b}|$.",
+      "For $\\vec{a} = 2\\hat{i} - \\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{i} + 3\\hat{j} - \\hat{k}$: $\\vec{a} \\times \\vec{b} = -2\\hat{i} + 3\\hat{j} + 7\\hat{k}$.",
+      "Area $= \\frac{1}{2}\\sqrt{4 + 9 + 49} = \\frac{\\sqrt{62}}{2}$ sq. units."
+    ],
+    "hinglishMentorNote": "Diagonals diye hon toh $\\frac{1}{2}|\\vec{d}_1 \\times \\vec{d}_2|$ lagta hai, sides diye hon toh $|\\vec{a} \\times \\vec{b}|$.",
+    "shortcutTrick": "Area $= \\frac{1}{2}\\sqrt{2^2 + 3^2 + 7^2} = \\frac{\\sqrt{62}}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{j} - \\hat{k}$, find a vector $\\vec{c}$ such that $\\vec{a} \\times \\vec{c} = \\vec{b}$ and $\\vec{a} \\cdot \\vec{c} = 3$.",
+    "numericalAnswer": "$\\vec{c} = \\frac{5}{3}\\hat{i} + \\frac{2}{3}\\hat{j} + \\frac{2}{3}\\hat{k}$",
+    "solutionSteps": [
+      "Take cross product of $\\vec{a} \\times \\vec{c} = \\vec{b}$ with $\\vec{a}$ on the left: $\\vec{a} \\times (\\vec{a} \\times \\vec{c}) = \\vec{a} \\times \\vec{b}$.",
+      "Using BAC-CAB rule: $(\\vec{a} \\cdot \\vec{c})\\vec{a} - (\\vec{a} \\cdot \\vec{a})\\vec{c} = \\vec{a} \\times \\vec{b}$.",
+      "Here $\\vec{a}\\cdot\\vec{c} = 3$, $|\\vec{a}|^2 = 3$, and $\\vec{a} \\times \\vec{b} = -2\\hat{i} + \\hat{j} + \\hat{k}$.",
+      "Thus $3(\\hat{i} + \\hat{j} + \\hat{k}) - 3\\vec{c} = -2\\hat{i} + \\hat{j} + \\hat{k} \\implies 3\\vec{c} = 5\\hat{i} + 2\\hat{j} + 2\\hat{k} \\implies \\vec{c} = \\frac{1}{3}(5\\hat{i} + 2\\hat{j} + 2\\hat{k})$."
+    ],
+    "hinglishMentorNote": "Vector triple product $\\vec{a} \\times (\\vec{a} \\times \\vec{c})$ lagane par 2 lines mein $\\vec{c}$ mil jaata hai!",
+    "shortcutTrick": "$(\\vec{a}\\cdot\\vec{c})\\vec{a} - |\\vec{a}|^2\\vec{c} = \\vec{a} \\times \\vec{b}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q19",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The vector in the direction of the vector $\\hat{i} - 2\\hat{j} + 2\\hat{k}$ that has magnitude $9$ is",
+    "options": [
+      "$\\hat{i} - 2\\hat{j} + 2\\hat{k}$",
+      "$\\frac{\\hat{i} - 2\\hat{j} + 2\\hat{k}}{3}$",
+      "$3(\\hat{i} - 2\\hat{j} + 2\\hat{k})$",
+      "$9(\\hat{i} - 2\\hat{j} + 2\\hat{k})$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Magnitude of $\\hat{i} - 2\\hat{j} + 2\\hat{k}$ is $\\sqrt{1 + 4 + 4} = 3$.",
+      "Required vector $= 9 \\cdot \\frac{\\hat{i} - 2\\hat{j} + 2\\hat{k}}{3} = 3(\\hat{i} - 2\\hat{j} + 2\\hat{k})$."
+    ],
+    "hinglishMentorNote": "Magnitude $3$ ko $9$ banane ke liye $3$ se multiply karo.",
+    "shortcutTrick": "$\\frac{9}{3}(\\hat{i} - 2\\hat{j} + 2\\hat{k}) = 3(\\hat{i} - 2\\hat{j} + 2\\hat{k})$."
+  },
+  {
+    "id": "exemplar-12-math-10-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q20",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The position vector of the point which divides the join of points $2\\vec{a} - 3\\vec{b}$ and $\\vec{a} + \\vec{b}$ in the ratio $3 : 1$ is",
+    "options": [
+      "$\\frac{3\\vec{a} - 2\\vec{b}}{2}$",
+      "$\\frac{7\\vec{a} - 8\\vec{b}}{4}$",
+      "$\\frac{3\\vec{a}}{4}$",
+      "$\\frac{5\\vec{a}}{4}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Section formula: $\\frac{3(\\vec{a} + \\vec{b}) + 1(2\\vec{a} - 3\\vec{b})}{3 + 1} = \\frac{5\\vec{a}}{4}$."
+    ],
+    "hinglishMentorNote": "$\\vec{b}$ ke terms $3\\vec{b} - 3\\vec{b} = 0$ cancel ho jaate hain!",
+    "shortcutTrick": "$\\frac{3(\\vec{a}+\\vec{b}) + (2\\vec{a}-3\\vec{b})}{4} = \\frac{5\\vec{a}}{4}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q21",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The vector having initial and terminal points as $(2, 5, 0)$ and $(-3, 7, 4)$, respectively is",
+    "options": [
+      "$-\\hat{i} + 12\\hat{j} + 4\\hat{k}$",
+      "$5\\hat{i} + 2\\hat{j} - 4\\hat{k}$",
+      "$-5\\hat{i} + 2\\hat{j} + 4\\hat{k}$",
+      "$\\hat{i} + \\hat{j} + \\hat{k}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$(-3 - 2)\\hat{i} + (7 - 5)\\hat{j} + (4 - 0)\\hat{k} = -5\\hat{i} + 2\\hat{j} + 4\\hat{k}$."
+    ],
+    "hinglishMentorNote": "Terminal minus initial points.",
+    "shortcutTrick": "$(-3-2, 7-5, 4-0) = (-5, 2, 4)$."
+  },
+  {
+    "id": "exemplar-12-math-10-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q22",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The angle between two vectors $\\vec{a}$ and $\\vec{b}$ with magnitudes $\\sqrt{3}$ and $4$, respectively, and $\\vec{a} \\cdot \\vec{b} = 2\\sqrt{3}$ is",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{5\\pi}{2}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\cos\\theta = \\frac{2\\sqrt{3}}{\\sqrt{3} \\cdot 4} = \\frac{1}{2} \\implies \\theta = \\frac{\\pi}{3}$."
+    ],
+    "hinglishMentorNote": "$\\cos\\theta = 1/2 \\implies \\theta = \\pi/3$.",
+    "shortcutTrick": "$\\frac{2\\sqrt{3}}{4\\sqrt{3}} = \\frac{1}{2} \\implies \\frac{\\pi}{3}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q23",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $\\lambda$ such that the vectors $\\vec{a} = 2\\hat{i} + \\lambda\\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$ are orthogonal",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{5}{2}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\vec{a} \\cdot \\vec{b} = 0 \\implies 2(1) + \\lambda(2) + 1(3) = 0 \\implies 2\\lambda + 5 = 0 \\implies \\lambda = -\\frac{5}{2}$."
+    ],
+    "hinglishMentorNote": "Orthogonal vectors ka dot product $0$ hota hai.",
+    "shortcutTrick": "$2 + 2\\lambda + 3 = 0 \\implies \\lambda = -5/2$."
+  },
+  {
+    "id": "exemplar-12-math-10-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q24",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\lambda$ for which the vectors $3\\hat{i} - 6\\hat{j} + \\hat{k}$ and $2\\hat{i} - 4\\hat{j} + \\lambda\\hat{k}$ are parallel is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{5}{2}$",
+      "$\\frac{2}{5}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Parallel vectors have proportional components: $\\frac{3}{2} = \\frac{-6}{-4} = \\frac{1}{\\lambda} \\implies \\lambda = \\frac{2}{3}$."
+    ],
+    "hinglishMentorNote": "Ratios equate karo: $3/2 = 1/\\lambda$.",
+    "shortcutTrick": "$\\lambda = \\frac{2}{3}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q25",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The vectors from origin to the points $A$ and $B$ are $\\vec{a} = 2\\hat{i} - 3\\hat{j} + 2\\hat{k}$ and $\\vec{b} = 2\\hat{i} + 3\\hat{j} + \\hat{k}$, respectively, then the area of triangle $OAB$ is",
+    "options": [
+      "$\\sqrt{340}$",
+      "$\\sqrt{25}$",
+      "$\\sqrt{229}$",
+      "$\\frac{1}{2}\\sqrt{229}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\vec{a} \\times \\vec{b} = (-3 - 6)\\hat{i} - (2 - 4)\\hat{j} + (6 + 6)\\hat{k} = -9\\hat{i} + 2\\hat{j} + 12\\hat{k}$.",
+      "Area $= \\frac{1}{2}|\\vec{a} \\times \\vec{b}| = \\frac{1}{2}\\sqrt{81 + 4 + 144} = \\frac{1}{2}\\sqrt{229}$."
+    ],
+    "hinglishMentorNote": "Triangle area mein $\\frac{1}{2}$ lagana mat bhoolna.",
+    "shortcutTrick": "$\\frac{1}{2}\\sqrt{9^2 + 2^2 + 12^2} = \\frac{1}{2}\\sqrt{229}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For any vector $\\vec{a}$, the value of $(\\vec{a} \\times \\hat{i})^2 + (\\vec{a} \\times \\hat{j})^2 + (\\vec{a} \\times \\hat{k})^2$ is equal to",
+    "options": [
+      "$\\vec{a}^2$",
+      "$3\\vec{a}^2$",
+      "$4\\vec{a}^2$",
+      "$2\\vec{a}^2$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let $\\vec{a} = a_1\\hat{i} + a_2\\hat{j} + a_3\\hat{k}$. Then $|\\vec{a} \\times \\hat{i}|^2 = a_2^2 + a_3^2$, $|\\vec{a} \\times \\hat{j}|^2 = a_1^2 + a_3^2$, $|\\vec{a} \\times \\hat{k}|^2 = a_1^2 + a_2^2$.",
+      "Sum $= 2(a_1^2 + a_2^2 + a_3^2) = 2|\\vec{a}|^2 = 2\\vec{a}^2$."
+    ],
+    "hinglishMentorNote": "Test with $\\vec{a} = \\hat{i}$: $0 + 1 + 1 = 2 = 2|\\hat{i}|^2$.",
+    "shortcutTrick": "Test $\\vec{a} = \\hat{i} \\implies 0 + 1 + 1 = 2$."
+  },
+  {
+    "id": "exemplar-12-math-10-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q27",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $|\\vec{a}| = 10$, $|\\vec{b}| = 2$ and $\\vec{a} \\cdot \\vec{b} = 12$, then value of $|\\vec{a} \\times \\vec{b}|$ is",
+    "options": [
+      "$5$",
+      "$10$",
+      "$14$",
+      "$16$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "By Lagrange’s identity: $|\\vec{a} \\times \\vec{b}|^2 = |\\vec{a}|^2 |\\vec{b}|^2 - (\\vec{a} \\cdot \\vec{b})^2 = (100)(4) - 144 = 256$.",
+      "Hence $|\\vec{a} \\times \\vec{b}| = 16$."
+    ],
+    "hinglishMentorNote": "$|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$ lagao.",
+    "shortcutTrick": "$\\sqrt{400 - 144} = \\sqrt{256} = 16$."
+  },
+  {
+    "id": "exemplar-12-math-10-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The vectors $\\lambda\\hat{i} + \\hat{j} + 2\\hat{k}$, $\\hat{i} + \\lambda\\hat{j} - \\hat{k}$ and $2\\hat{i} - \\hat{j} + \\lambda\\hat{k}$ are coplanar if",
+    "options": [
+      "$\\lambda = -2$",
+      "$\\lambda = 0$",
+      "$\\lambda = 1$",
+      "$\\lambda = -1$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Coplanarity condition: $\\begin{vmatrix} \\lambda & 1 & 2 \\\\ 1 & \\lambda & -1 \\\\ 2 & -1 & \\lambda \\end{vmatrix} = 0$.",
+      "Expand: $\\lambda(\\lambda^2 - 1) - 1(\\lambda + 2) + 2(-1 - 2\\lambda) = \\lambda^3 - 6\\lambda - 4 = 0$.",
+      "Test $\\lambda = -2$: $(-2)^3 - 6(-2) - 4 = -8 + 12 - 4 = 0$."
+    ],
+    "hinglishMentorNote": "Scalar triple product determinant ko $0$ ke equal rakhkar options check karo.",
+    "shortcutTrick": "$\\lambda^3 - 6\\lambda - 4 = 0$ is satisfied by $\\lambda = -2$."
+  },
+  {
+    "id": "exemplar-12-math-10-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are unit vectors such that $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$, then the value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$-\\frac{3}{2}$",
+      "None of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Square $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$: $|\\vec{a}|^2 + |\\vec{b}|^2 + |\\vec{c}|^2 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0$.",
+      "$1 + 1 + 1 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0 \\implies \\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a} = -\\frac{3}{2}$."
+    ],
+    "hinglishMentorNote": "$|\\vec{a}+\\vec{b}+\\vec{c}|^2 = 0$ expand karte hi answer aa jaata hai.",
+    "shortcutTrick": "$-\\frac{1+1+1}{2} = -\\frac{3}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Projection vector of $\\vec{a}$ on $\\vec{b}$ is",
+    "options": [
+      "$\\left(\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\right)\\vec{b}$",
+      "$\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}$",
+      "$\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}|}$",
+      "$\\left(\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{a}|^2}\\right)\\hat{b}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Projection vector $= (\\text{scalar projection}) \\times \\hat{b} = \\left(\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}\\right)\\frac{\\vec{b}}{|\\vec{b}|} = \\left(\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\right)\\vec{b}$."
+    ],
+    "hinglishMentorNote": "Projection *vector* poocha hai, scalar projection nahi — isliye $\\vec{b}$ ki direction mein unit vector $\\hat{b}$ se multiply hoga.",
+    "shortcutTrick": "$(\\vec{a}\\cdot\\hat{b})\\hat{b} = \\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\vec{b}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are three vectors such that $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ and $|\\vec{a}| = 2$, $|\\vec{b}| = 3$, $|\\vec{c}| = 5$, then value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-19$",
+      "$38$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$|\\vec{a}+\\vec{b}+\\vec{c}|^2 = 0 \\implies 2^2 + 3^2 + 5^2 + 2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0$.",
+      "$4 + 9 + 25 + 2S = 0 \\implies S = -\\frac{38}{2} = -19$."
+    ],
+    "hinglishMentorNote": "$-\\frac{a^2 + b^2 + c^2}{2} = -\\frac{4+9+25}{2} = -19$.",
+    "shortcutTrick": "$-\\frac{4 + 9 + 25}{2} = -19$."
+  },
+  {
+    "id": "exemplar-12-math-10-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $|\\vec{a}| = 4$ and $-3 \\le \\lambda \\le 2$, then the range of $|\\lambda\\vec{a}|$ is",
+    "options": [
+      "$[0, 8]$",
+      "$[-12, 8]$",
+      "$[0, 12]$",
+      "$[8, 12]$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$|\\lambda\\vec{a}| = |\\lambda||\\vec{a}| = 4|\\lambda|$.",
+      "Since $-3 \\le \\lambda \\le 2$, we have $0 \\le |\\lambda| \\le 3$, so $0 \\le 4|\\lambda| \\le 12$."
+    ],
+    "hinglishMentorNote": "Magnitude hamesha non-negative hota hai aur $\\max|\\lambda| = 3$ hai, isliye $[0, 12]$.",
+    "shortcutTrick": "$|\\lambda| \\in [0, 3] \\implies 4|\\lambda| \\in [0, 12]$."
+  },
+  {
+    "id": "exemplar-12-math-10-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of vectors of unit length perpendicular to the vectors $\\vec{a} = 2\\hat{i} + \\hat{j} + 2\\hat{k}$ and $\\vec{b} = \\hat{j} + \\hat{k}$ is",
+    "options": [
+      "one",
+      "two",
+      "three",
+      "infinite"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Since $\\vec{a}$ and $\\vec{b}$ are non-collinear, there are exactly two unit vectors perpendicular to both: $+\\frac{\\vec{a} \\times \\vec{b}}{|\\vec{a} \\times \\vec{b}|}$ and $-\\frac{\\vec{a} \\times \\vec{b}}{|\\vec{a} \\times \\vec{b}|}$."
+    ],
+    "hinglishMentorNote": "Plane ke normal do opposite directions ($\\pm\\hat{n}$) mein do unit vectors hote hain.",
+    "shortcutTrick": "$\\pm \\hat{n}$ gives $2$ unit vectors."
+  },
+  {
+    "id": "exemplar-12-math-10-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The vector $\\vec{a} + \\vec{b}$ bisects the angle between the non-collinear vectors $\\vec{a}$ and $\\vec{b}$ if $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$|\\vec{a}| = |\\vec{b}|$",
+    "solutionSteps": [
+      "The diagonal $\\vec{a} + \\vec{b}$ of the parallelogram bisects the angle between $\\vec{a}$ and $\\vec{b}$ iff the parallelogram is a rhombus, i.e., $|\\vec{a}| = |\\vec{b}|$."
+    ],
+    "hinglishMentorNote": "Rhombus mein diagonal angles ko bisect karta hai.",
+    "shortcutTrick": "$\\hat{a} + \\hat{b}$ bisects the angle; $\\vec{a} + \\vec{b}$ does iff $|\\vec{a}| = |\\vec{b}|$."
+  },
+  {
+    "id": "exemplar-12-math-10-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\vec{r} \\cdot \\vec{a} = 0$, $\\vec{r} \\cdot \\vec{b} = 0$, and $\\vec{r} \\cdot \\vec{c} = 0$ for some non-zero vector $\\vec{r}$, then the value of $\\vec{a} \\cdot (\\vec{b} \\times \\vec{c})$ is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$0$",
+    "solutionSteps": [
+      "Since $\\vec{a}, \\vec{b}, \\vec{c}$ are all perpendicular to the non-zero vector $\\vec{r}$, they all lie in the same plane (orthogonal to $\\vec{r}$), so they are coplanar.",
+      "Hence their scalar triple product $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = \\vec{a} \\cdot (\\vec{b} \\times \\vec{c}) = 0$."
+    ],
+    "hinglishMentorNote": "Ek hi non-zero vector ke perpendicular teen vectors hamesha coplanar hote hain.",
+    "shortcutTrick": "Coplanar vectors $\\implies [\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 0$."
+  },
+  {
+    "id": "exemplar-12-math-10-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The vectors $\\vec{a} = 3\\hat{i} - 2\\hat{j} + 2\\hat{k}$ and $\\vec{b} = -\\hat{i} - 2\\hat{k}$ are the adjacent sides of a parallelogram. The acute angle between its diagonals is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{\\pi}{4}$",
+    "solutionSteps": [
+      "Diagonals are $\\vec{d}_1 = \\vec{a} + \\vec{b} = 2\\hat{i} - 2\\hat{j}$ and $\\vec{d}_2 = \\vec{a} - \\vec{b} = 4\\hat{i} - 2\\hat{j} + 4\\hat{k}$.",
+      "$|\\vec{d}_1| = 2\\sqrt{2}$, $|\\vec{d}_2| = \\sqrt{16 + 4 + 16} = 6$, $\\vec{d}_1 \\cdot \\vec{d}_2 = 8 + 4 = 12$.",
+      "$\\cos\\theta = \\frac{12}{(2\\sqrt{2})(6)} = \\frac{1}{\\sqrt{2}} \\implies \\theta = \\frac{\\pi}{4}$."
+    ],
+    "hinglishMentorNote": "Diagonals $\\vec{a} + \\vec{b}$ aur $\\vec{a} - \\vec{b}$ ke beech dot product nikalo.",
+    "shortcutTrick": "$\\cos\\theta = \\frac{12}{12\\sqrt{2}} = \\frac{1}{\\sqrt{2}} \\implies \\frac{\\pi}{4}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The values of $k$ for which $|k\\vec{a}| < |\\vec{a}|$ and $k\\vec{a} + \\frac{1}{2}\\vec{a}$ is parallel to $\\vec{a}$ holds true are $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$k \\in (-1, 1) - \\{-\\frac{1}{2}\\}$ (if non-zero parallel vector is required; otherwise $(-1, 1)$)",
+    "solutionSteps": [
+      "$|k\\vec{a}| < |\\vec{a}| \\implies |k| < 1 \\implies k \\in (-1, 1)$.",
+      "Since $k\\vec{a} + \\frac{1}{2}\\vec{a} = (k + \\frac{1}{2})\\vec{a}$, it is parallel to $\\vec{a}$ for all $k \\neq -\\frac{1}{2}$ (as zero vector has indeterminate direction)."
+    ],
+    "hinglishMentorNote": "$k = -1/2$ par vector zero ho jaata hai.",
+    "shortcutTrick": "$|k| < 1$ and $k \\neq -1/2$."
+  },
+  {
+    "id": "exemplar-12-math-10-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The value of the expression $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2$ is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$|\\vec{a}|^2 |\\vec{b}|^2$",
+    "solutionSteps": [
+      "$|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2 (\\sin^2\\theta + \\cos^2\\theta) = |\\vec{a}|^2 |\\vec{b}|^2$."
+    ],
+    "hinglishMentorNote": "Lagrange’s identity: $\\sin^2\\theta + \\cos^2\\theta = 1$.",
+    "shortcutTrick": "$|\\vec{a}|^2 |\\vec{b}|^2$."
+  },
+  {
+    "id": "exemplar-12-math-10-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $|\\vec{a} \\times \\vec{b}|^2 + |\\vec{a} \\cdot \\vec{b}|^2 = 144$ and $|\\vec{a}| = 4$, then $|\\vec{b}|$ is equal to $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$3$",
+    "solutionSteps": [
+      "$|\\vec{a}|^2 |\\vec{b}|^2 = 144 \\implies 16|\\vec{b}|^2 = 144 \\implies |\\vec{b}|^2 = 9 \\implies |\\vec{b}| = 3$."
+    ],
+    "hinglishMentorNote": "Pichhle question ki identity directly lagao: $4^2 |\\vec{b}|^2 = 144$.",
+    "shortcutTrick": "$4|\\vec{b}| = 12 \\implies |\\vec{b}| = 3$."
+  },
+  {
+    "id": "exemplar-12-math-10-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\vec{a}$ is any non-zero vector, then $(\\vec{a} \\cdot \\hat{i})\\hat{i} + (\\vec{a} \\cdot \\hat{j})\\hat{j} + (\\vec{a} \\cdot \\hat{k})\\hat{k}$ equals $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\vec{a}$",
+    "solutionSteps": [
+      "Let $\\vec{a} = a_1\\hat{i} + a_2\\hat{j} + a_3\\hat{k}$. Then $\\vec{a}\\cdot\\hat{i} = a_1$, $\\vec{a}\\cdot\\hat{j} = a_2$, $\\vec{a}\\cdot\\hat{k} = a_3$, so the sum is $a_1\\hat{i} + a_2\\hat{j} + a_3\\hat{k} = \\vec{a}$."
+    ],
+    "hinglishMentorNote": "Orthonormal basis mein vector apne scalar projections ka linear combination hota hai.",
+    "shortcutTrick": "Resolves $\\vec{a}$ into its $x, y, z$ components."
+  },
+  {
+    "id": "exemplar-12-math-10-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $|\\vec{a}| = |\\vec{b}|$, then necessarily it implies $\\vec{a} = \\pm \\vec{b}$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Two vectors can have equal magnitude while pointing in completely different (non-parallel) directions, e.g., $\\hat{i}$ and $\\hat{j}$ both have magnitude $1$."
+    ],
+    "hinglishMentorNote": "NCERT Exemplar key mein agar True print hua ho toh bhi mathematically yeh False hai ($\\hat{i}$ aur $\\hat{j}$ ka magnitude $1$ hai par $\\hat{i} \\neq \\pm\\hat{j}$).",
+    "shortcutTrick": "Counterexample: $|\\hat{i}| = |\\hat{j}| = 1$."
+  },
+  {
+    "id": "exemplar-12-math-10-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Position vector of a point $P$ is a vector whose initial point is origin.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "By definition, the position vector of $P$ is $\\overrightarrow{OP}$, starting at the origin $O$ and ending at $P$."
+    ],
+    "hinglishMentorNote": "Position vector hamesha origin $O$ se start hota hai.",
+    "shortcutTrick": "Definition of position vector."
+  },
+  {
+    "id": "exemplar-12-math-10-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $|\\vec{a} + \\vec{b}| = |\\vec{a} - \\vec{b}|$, then the vectors $\\vec{a}$ and $\\vec{b}$ are orthogonal.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Squaring both sides: $|\\vec{a}|^2 + |\\vec{b}|^2 + 2\\vec{a}\\cdot\\vec{b} = |\\vec{a}|^2 + |\\vec{b}|^2 - 2\\vec{a}\\cdot\\vec{b} \\implies 4\\vec{a}\\cdot\\vec{b} = 0 \\implies \\vec{a} \\perp \\vec{b}$."
+    ],
+    "hinglishMentorNote": "Parallelogram ke diagonals equal tabhi hote hain jab woh rectangle ho ($\\theta = 90^\\circ$).",
+    "shortcutTrick": "$|\\vec{a}+\\vec{b}| = |\\vec{a}-\\vec{b}| \\iff \\vec{a}\\cdot\\vec{b} = 0$."
+  },
+  {
+    "id": "exemplar-12-math-10-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The formula $(\\vec{a} + \\vec{b})^2 = \\vec{a}^2 + \\vec{b}^2 + 2\\vec{a} \\times \\vec{b}$ is valid for non-zero vectors $\\vec{a}$ and $\\vec{b}$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "$|\\vec{a} + \\vec{b}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 + 2(\\vec{a} \\cdot \\vec{b})$, which involves the dot product (a scalar), not the cross product $\\vec{a} \\times \\vec{b}$ (a vector)."
+    ],
+    "hinglishMentorNote": "Scalar mein vector add nahi ho sakta — yahan dot product hona chahiye tha.",
+    "shortcutTrick": "Should be $2(\\vec{a} \\cdot \\vec{b})$, not $\\vec{a} \\times \\vec{b}$."
+  },
+  {
+    "id": "exemplar-12-math-10-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-10",
+    "chapterName": "Vector Algebra",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 10 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $\\vec{a}$ and $\\vec{b}$ are adjacent sides of a rhombus, then $\\vec{a} \\cdot \\vec{b} = 0$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "In a rhombus, the diagonals are perpendicular, not necessarily the adjacent sides (which are perpendicular only in a square)."
+    ],
+    "hinglishMentorNote": "Rhombus mein diagonals perpendicular hote hain, adjacent sides nahi.",
+    "shortcutTrick": "Diagonals $(\\vec{a}+\\vec{b}) \\perp (\\vec{a}-\\vec{b})$, not $\\vec{a} \\perp \\vec{b}$."
+  }
+]

@@ -1,7 +1,20 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { onAuthStateChanged, signOut } from 'firebase/auth';
+import { auth } from '../lib/firebase';
 import {
+  deleteCloudState,
+  getCloudUserKey,
+  loadCloudState,
+  mergeCloudAndLocalState,
+  saveCloudState,
+} from '../lib/cloudSync';
+import { submitLeaderboardEntry } from '../lib/leaderboard';
+import { AntiCheatReport, evaluateAntiCheatFlags } from '../utils/antiCheat';
+import {
+  AppSettings,
   AppState,
   BookmarkTag,
+  DailyGoalsConfig,
   DailyProgressStat,
   ExamAttempt,
   ExamTrack,
@@ -29,11 +42,18 @@ function accumulateDailyProgress(
   prevDaily: Record<string, DailyProgressStat> | undefined,
   correctDelta: number,
   wrongDelta: number,
-  timeSpentSec: number
+  timeSpentSec: number,
+  testsDelta = 0
 ): Record<string, DailyProgressStat> {
   const todayKey = getLocalDateKey();
   const base = prevDaily ?? {};
-  const cur = base[todayKey] ?? { date: todayKey, correct: 0, wrong: 0, timeSpentSec: 0 };
+  const cur = base[todayKey] ?? {
+    date: todayKey,
+    correct: 0,
+    wrong: 0,
+    timeSpentSec: 0,
+    testsTaken: 0,
+  };
   const safeSec = Math.max(0, Math.round(timeSpentSec));
   return {
     ...base,
@@ -42,6 +62,7 @@ function accumulateDailyProgress(
       correct: cur.correct + correctDelta,
       wrong: cur.wrong + wrongDelta,
       timeSpentSec: cur.timeSpentSec + safeSec,
+      testsTaken: (cur.testsTaken ?? 0) + testsDelta,
     },
   };
 }
@@ -50,6 +71,14 @@ const DEFAULT_OWNER_CONTENT: OwnerContentState = {
   customQuestions: [],
   customLiveExams: [],
   customMixedSets: [],
+};
+
+export const DEFAULT_SETTINGS: AppSettings = {
+  questionOrder: 'newest',
+  timeFormat: 'hms',
+  vibrationOnWrong: true,
+  showPredictedPercentile: true,
+  dailyReminderNotif: false,
 };
 
 const DEFAULT_STATE: AppState = {
@@ -71,6 +100,8 @@ const DEFAULT_STATE: AppState = {
   completedTaskIds: [],
   ownerContent: DEFAULT_OWNER_CONTENT,
   dailyProgress: {},
+  dailyGoals: { pyqTarget: 0, testTarget: 0 },
+  settings: DEFAULT_SETTINGS,
 };
 
 function loadInitialState(): AppState {
@@ -133,8 +164,13 @@ function loadInitialState(): AppState {
       solvedQuestionIds: (parsed.solvedQuestionIds ?? []).filter(
         (id) => !['nq2', 'nq3', 'nq7', 'nq10', 'nq11', 'jq1', 'jq3', 'jq5', 'jq12'].includes(id)
       ),
-      completedTaskIds: (parsed.completedTaskIds ?? []).filter((t) => t !== 'neet-d1-t1'),
+      completedTaskIds: parsed.completedTaskIds ?? [],
       ownerContent: parsed.ownerContent ?? ownerContent,
+      dailyGoals: parsed.dailyGoals ?? DEFAULT_STATE.dailyGoals,
+      settings: {
+        ...DEFAULT_SETTINGS,
+        ...(parsed.settings ?? {}),
+      },
     };
   } catch {
     return DEFAULT_STATE;
@@ -143,8 +179,63 @@ function loadInitialState(): AppState {
 
 export function useAppStore() {
   const [state, setState] = useState<AppState>(loadInitialState);
+  const vibrationRef = useRef(state.settings?.vibrationOnWrong ?? DEFAULT_SETTINGS.vibrationOnWrong);
+  vibrationRef.current = state.settings?.vibrationOnWrong ?? DEFAULT_SETTINGS.vibrationOnWrong;
+  const studentNameRef = useRef(state.studentName);
+  studentNameRef.current = state.studentName;
+  const userEmailRef = useRef(state.userEmail);
+  userEmailRef.current = state.userEmail;
+  const skipNextPersistRef = useRef(false);
+  const cloudHydratedForRef = useRef<string | null>(null);
+  const cloudSaveTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
+    const unsub = onAuthStateChanged(auth, (fbUser) => {
+      if (!fbUser?.email) return;
+      const key = getCloudUserKey(fbUser.email);
+      if (!key || cloudHydratedForRef.current === key) return;
+      cloudHydratedForRef.current = key;
+      loadCloudState(key).then((remote) => {
+        if (!remote) return;
+        setState((prev) => mergeCloudAndLocalState(prev, remote));
+      });
+    });
+    return () => unsub();
+  }, []);
+
+  useEffect(() => {
+    if (!state.isAuthenticated || !state.userEmail) return;
+    const key = getCloudUserKey(state.userEmail);
+    if (!key) return;
+    if (cloudHydratedForRef.current !== key) {
+      cloudHydratedForRef.current = key;
+      loadCloudState(key).then((remote) => {
+        if (remote) {
+          setState((prev) => mergeCloudAndLocalState(prev, remote));
+        } else {
+          saveCloudState(key, state);
+        }
+      });
+      return;
+    }
+    if (cloudSaveTimerRef.current) {
+      window.clearTimeout(cloudSaveTimerRef.current);
+    }
+    cloudSaveTimerRef.current = window.setTimeout(() => {
+      saveCloudState(key, state);
+    }, 1200);
+    return () => {
+      if (cloudSaveTimerRef.current) {
+        window.clearTimeout(cloudSaveTimerRef.current);
+      }
+    };
+  }, [state]);
+
+  useEffect(() => {
+    if (skipNextPersistRef.current) {
+      skipNextPersistRef.current = false;
+      return;
+    }
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
       localStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify(state.ownerContent));
@@ -298,6 +389,14 @@ export function useAppStore() {
   }, []);
 
   const recordAnswer = useCallback((question: Question, isCorrect: boolean, timeSpentSec = 0) => {
+    if (
+      !isCorrect &&
+      vibrationRef.current &&
+      typeof navigator !== 'undefined' &&
+      typeof navigator.vibrate === 'function'
+    ) {
+      navigator.vibrate([70, 40, 70]);
+    }
     setState((prev) => {
       const nextSolved = prev.solvedQuestionIds.includes(question.id)
         ? prev.solvedQuestionIds
@@ -360,7 +459,8 @@ export function useAppStore() {
       track: ExamTrack,
       questions: Question[],
       responses: Record<string, string | number>,
-      timeSpentMin: number
+      timeSpentMin: number,
+      antiCheat?: AntiCheatReport
     ): ExamAttempt => {
       const isNeet = track === 'NEET';
       const maxScore = isNeet ? 720 : 300;
@@ -485,15 +585,36 @@ export function useAppStore() {
         solvedQuestionIds: Array.from(new Set([...prev.solvedQuestionIds, ...newSolved])),
         attempts: [...prev.attempts.filter((a) => a.examId !== examId), attempt],
         completedTaskIds: prev.completedTaskIds.filter(
-          (id) => !id.startsWith(`${track.toLowerCase()}-d`)
+          (id) => !id.startsWith(`${track.toLowerCase()}-d`) && !id.startsWith(`${examId}::`)
         ),
         dailyProgress: accumulateDailyProgress(
           prev.dailyProgress,
           correct,
           wrong,
-          Math.max(0, Math.round(timeSpentMin * 60))
+          Math.max(0, Math.round(timeSpentMin * 60)),
+          1
         ),
       }));
+
+      const finalAntiCheat = evaluateAntiCheatFlags(
+        antiCheat?.tabSwitches ?? 0,
+        antiCheat?.devtoolsAttempts ?? 0,
+        questions.length,
+        Math.max(1, timeSpentMin),
+        attempt.accuracyPercent,
+        antiCheat?.autoSubmitted ?? false
+      );
+
+      const userKey = getCloudUserKey(userEmailRef.current);
+      if (userKey) {
+        void submitLeaderboardEntry(
+          examId,
+          userKey,
+          studentNameRef.current,
+          attempt,
+          finalAntiCheat
+        );
+      }
 
       return attempt;
     },
@@ -633,11 +754,92 @@ export function useAppStore() {
     }));
   }, []);
 
+  const setDailyGoals = useCallback((updates: Partial<DailyGoalsConfig>) => {
+    setState((prev) => ({
+      ...prev,
+      dailyGoals: {
+        pyqTarget: prev.dailyGoals?.pyqTarget ?? 0,
+        testTarget: prev.dailyGoals?.testTarget ?? 0,
+        ...updates,
+      },
+    }));
+  }, []);
+
+  const updateSettings = useCallback((updates: Partial<AppSettings>) => {
+    setState((prev) => ({
+      ...prev,
+      settings: {
+        ...DEFAULT_SETTINGS,
+        ...(prev.settings ?? {}),
+        ...updates,
+      },
+    }));
+  }, []);
+
   const resetAllDemoData = useCallback(() => {
     localStorage.removeItem(STORAGE_KEY);
     localStorage.removeItem(OWNER_STORAGE_KEY);
     setState(DEFAULT_STATE);
-  }, []);
+  }, [state.userEmail]);
+
+  const deleteAllUserData = useCallback(async () => {
+    skipNextPersistRef.current = true;
+    const cloudKey = getCloudUserKey(state.userEmail);
+    if (cloudKey) {
+      await deleteCloudState(cloudKey);
+    }
+    try {
+      await signOut(auth);
+    } catch {
+      // Ignore signOut errors
+    }
+    cloudHydratedForRef.current = null;
+    try {
+      localStorage.clear();
+    } catch {
+      // Ignore storage errors
+    }
+    try {
+      sessionStorage.clear();
+    } catch {
+      // Ignore session storage errors
+    }
+    try {
+      if (typeof window !== 'undefined' && 'indexedDB' in window) {
+        const idbWithDatabases = window.indexedDB as IDBFactory & {
+          databases?: () => Promise<Array<{ name?: string }>>;
+        };
+        if (typeof idbWithDatabases.databases === 'function') {
+          const dbs = await idbWithDatabases.databases();
+          await Promise.all(
+            dbs
+              .map((db) => db.name)
+              .filter((name): name is string => Boolean(name))
+              .map(
+                (name) =>
+                  new Promise<void>((resolve) => {
+                    const req = window.indexedDB.deleteDatabase(name);
+                    req.onsuccess = () => resolve();
+                    req.onerror = () => resolve();
+                    req.onblocked = () => resolve();
+                  })
+              )
+          );
+        }
+      }
+    } catch {
+      // Ignore IndexedDB cleanup errors
+    }
+    try {
+      if (typeof window !== 'undefined' && 'caches' in window) {
+        const keys = await window.caches.keys();
+        await Promise.all(keys.map((key) => window.caches.delete(key)));
+      }
+    } catch {
+      // Ignore Cache Storage cleanup errors
+    }
+    setState(DEFAULT_STATE);
+  }, [state.userEmail]);
 
   return {
     state,
@@ -656,7 +858,10 @@ export function useAppStore() {
     submitLiveExam,
     toggleTaskComplete,
     updateProfile,
+    setDailyGoals,
+    updateSettings,
     resetAllDemoData,
+    deleteAllUserData,
     // Owner Actions
     addCustomQuestion,
     addBulkQuestions,

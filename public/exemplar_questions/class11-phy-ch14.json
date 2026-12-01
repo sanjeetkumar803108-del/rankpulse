@@ -1,0 +1,940 @@
+[
+  {
+    "id": "exemplar-11-phy-14-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The displacement of a particle is represented by the equation $y = 3 \\cos\\left(\\frac{\\pi}{4} - 2\\omega t\\right)$. The motion of the particle is",
+    "options": [
+      "simple harmonic with period $2\\pi/\\omega$.",
+      "simple harmonic with period $\\pi/\\omega$.",
+      "periodic but not simple harmonic.",
+      "non-periodic."
+    ],
+    "solutionSteps": [
+      "Using the even property of cosine, $\\cos(-\\theta) = \\cos(\\theta)$, rewrite the displacement equation in standard form: $y = 3\\cos\\left(2\\omega t - \\frac{\\pi}{4}\\right)$.",
+      "Comparing with the standard SHM equation $y = A\\cos(\\omega' t + \\phi)$, the particle executes simple harmonic motion with amplitude $A = 3$ and angular frequency $\\omega' = 2\\omega$.",
+      "The time period of oscillation is $T = \\frac{2\\pi}{\\omega'} = \\frac{2\\pi}{2\\omega} = \\frac{\\pi}{\\omega}$, which matches Option (B)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.1.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The displacement of a particle is represented by the equation 3 sin y t ω = . The motion is",
+    "options": [
+      "non-periodic.",
+      "periodic but not simple harmonic.",
+      "simple harmonic with period 2π/ω.",
+      "simple harmonic with period π/ω."
+    ],
+    "solutionSteps": [
+      "The given displacement relation represents $y = \\sin^3(\\omega t)$. Applying the identity $\\sin(3\\theta) = 3\\sin\\theta - 4\\sin^3\\theta$, we rewrite it as $y = \\frac{3}{4}\\sin(\\omega t) - \\frac{1}{4}\\sin(3\\omega t)$.",
+      "This is a superposition of two harmonic motions of angular frequencies $\\omega$ (period $T_1 = \\frac{2\\pi}{\\omega}$) and $3\\omega$ (period $T_2 = \\frac{2\\pi}{3\\omega}$). Since $T_1 = 3T_2$, the combined motion repeats after every $T = \\frac{2\\pi}{\\omega}$, so it is periodic.",
+      "Because the acceleration $\\frac{d^2y}{dt^2}$ contains both $\\sin(\\omega t)$ and $\\sin(3\\omega t)$ terms and is not proportional to $-y$, the motion is periodic but not simple harmonic (Option B)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.2.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The relation between acceleration and displacement of four particles are given below:",
+    "options": [
+      "ax = + 2x.",
+      "ax = + 2x2.",
+      "ax = – 2x2.",
+      "ax = – 2x. Which one of the particles is executing simple harmonic motion?"
+    ],
+    "solutionSteps": [
+      "The defining condition for Simple Harmonic Motion (SHM) is that the restoring acceleration $a_x$ must be directly proportional to the displacement $x$ from the mean position and directed opposite to it: $a_x = -\\omega^2 x$.",
+      "Checking the given relations: $a_x = +2x$ points away from the equilibrium position, while $a_x = +2x^2$ and $a_x = -2x^2$ are non-linear in $x$ and therefore cannot produce SHM.",
+      "Only $a_x = -2x$ matches $a_x = -\\omega^2 x$ (with $\\omega^2 = 2$), ensuring a linear restoring force toward the mean position, so Option (D) executes SHM."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.3.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Motion of an oscillating liquid column in a U-tube is",
+    "options": [
+      "periodic but not simple harmonic.",
+      "non-periodic.",
+      "simple harmonic and time period is independent of the density of the liquid.",
+      "simple harmonic and time-period is directly proportional to the density of the liquid."
+    ],
+    "solutionSteps": [
+      "When a liquid column of total length $L$, cross-sectional area $A$, and density $\\rho$ is depressed by $y$ in one limb of a U-tube, the level difference between the two limbs becomes $2y$.",
+      "The unbalanced weight of height $2y$ provides the restoring force $F = -(A \\cdot 2y \\cdot \\rho)g = -2A\\rho g y$. Dividing by the total liquid mass $m = A L \\rho$ gives acceleration $a = \\frac{F}{m} = -\\left(\\frac{2g}{L}\\right)y$.",
+      "Since $a \\propto -y$, the motion is SHM with $\\omega^2 = \\frac{2g}{L}$ and time period $T = 2\\pi\\sqrt{\\frac{L}{2g}}$, which is independent of the liquid density $\\rho$ (Option C)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.4.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A particle is acted simultaneously by mutually perpendicular simple hormonic motions x = a cos ωt and y = a sin ωt . The trajectory of motion of the particle will be",
+    "options": [
+      "an ellipse.",
+      "a parabola.",
+      "a circle.",
+      "a straight line."
+    ],
+    "solutionSteps": [
+      "The particle undergoes two mutually perpendicular SHMs simultaneously: $x = a\\cos(\\omega t)$ and $y = a\\sin(\\omega t)$ with equal amplitudes $a$, equal angular frequencies $\\omega$, and a phase difference of $\\frac{\\pi}{2}$.",
+      "To obtain the equation of the trajectory, eliminate time $t$ by squaring and adding both equations: $x^2 + y^2 = a^2\\cos^2(\\omega t) + a^2\\sin^2(\\omega t)$.",
+      "Using $\\cos^2(\\omega t) + \\sin^2(\\omega t) = 1$, we get $x^2 + y^2 = a^2$, which represents a circle of radius $a$ centered at the origin (Option C)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.5.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The displacement of a particle varies with time according to the relation y = a sin ωt + b cos ωt.",
+    "options": [
+      "The motion is oscillatory but not S.H.M.",
+      "The motion is S.H.M. with amplitude a + b.",
+      "The motion is S.H.M. with amplitude a2 + b2.",
+      "The motion is S.H.M. with amplitude 2 2 a b + ."
+    ],
+    "solutionSteps": [
+      "Let $a = A\\cos\\phi$ and $b = A\\sin\\phi$, which gives the resultant amplitude $A = \\sqrt{a^2 + b^2}$ and phase constant $\\tan\\phi = \\frac{b}{a}$.",
+      "Substituting into $y = a\\sin(\\omega t) + b\\cos(\\omega t)$ yields $y = A(\\sin\\omega t\\cos\\phi + \\cos\\omega t\\sin\\phi) = A\\sin(\\omega t + \\phi)$.",
+      "This is the standard equation of SHM with a single angular frequency $\\omega$ and resultant amplitude $\\sqrt{a^2 + b^2}$, confirming Option (D)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.6.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.7",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Four pendulums A, B, C and D are suspended from the same elastic support as shown in Fig. 14.1. A and C are of the same length, while B is smaller than A and D is larger than A. If A is given a transverse displacement,",
+    "options": [
+      "D will vibrate with maximum amplitude.",
+      "C will vibrate with maximum amplitude.",
+      "B will vibrate with maximum amplitude.",
+      "All the four will oscillate with equal amplitude."
+    ],
+    "solutionSteps": [
+      "When pendulum A is given a transverse displacement, it oscillates at its natural frequency $f_A = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{L_A}}$ and drives pendulums B, C, and D into forced oscillations through the shared elastic support.",
+      "The natural frequency of a simple pendulum depends only on its length ($f \\propto \\frac{1}{\\sqrt{L}}$). Since C has the same length as A ($L_C = L_A$), its natural frequency matches the driving frequency ($f_C = f_A$), whereas B ($L_B < L_A$) has a higher natural frequency and D ($L_D > L_A$) has a lower natural frequency.",
+      "Because the driving frequency equals the natural frequency of pendulum C, resonance occurs for C, causing it to vibrate with maximum amplitude (Option B)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.7.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_1.webp",
+    "hasDiagram": true,
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.8",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Figure 14.2. shows the circular motion of a particle. The radius of the circle, the period, sense of revolution and the initial position are indicated on the figure. The simple harmonic motion of the x-projection of the radius vector of the rotating particle P is",
+    "options": [
+      "$x(t) = B \\sin\\left(\\frac{2\\pi t}{30}\\right)$.",
+      "$x(t) = B \\cos\\left(\\frac{\\pi t}{15}\\right)$.",
+      "$x(t) = B \\sin\\left(\\frac{\\pi t}{15} + \\frac{\\pi}{2}\\right)$.",
+      "$x(t) = B \\cos\\left(\\frac{\\pi t}{15} + \\frac{\\pi}{2}\\right)$."
+    ],
+    "solutionSteps": [
+      "In NCERT Exemplar Fig. 14.2, the reference particle P moves clockwise along a circle of radius $B$ with time period $T = 30\\text{ s}$, starting at $t = 0$ from the $+y$-axis (initial angle $\\theta_0 = \\frac{\\pi}{2}$ from the $+x$-axis).",
+      "Its angular speed is $\\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{30}\\text{ rad/s}$. Because the revolution is clockwise, the angle with the $+x$-axis decreases with time as $\\theta(t) = \\frac{\\pi}{2} - \\omega t = \\frac{\\pi}{2} - \\frac{2\\pi t}{30}$.",
+      "Projecting the radius vector onto the $x$-axis gives $x(t) = B\\cos\\left(\\frac{\\pi}{2} - \\frac{2\\pi t}{30}\\right) = B\\sin\\left(\\frac{2\\pi t}{30}\\right)$, which matches Option (A)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.8.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_2.webp",
+    "hasDiagram": true,
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.9",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The equation of motion of a particle is x = a cos (α t )2. The motion is",
+    "options": [
+      "periodic but not oscillatory.",
+      "periodic and oscillatory.",
+      "oscillatory but not periodic.",
+      "neither periodic nor oscillatory."
+    ],
+    "solutionSteps": [
+      "In $x = a\\cos(\\alpha t)^2 = a\\cos(\\alpha^2 t^2)$, the cosine function remains bounded between $-1$ and $+1$, so the particle moves back and forth about $x = 0$ between $x = +a$ and $x = -a$, making the motion oscillatory.",
+      "For the motion to be periodic with a constant period $T$, the condition $x(t + T) = x(t)$ must hold for all $t$, requiring $\\alpha^2(t + T)^2 - \\alpha^2 t^2 = 2n\\pi$, or $T(2t + T) = \\frac{2n\\pi}{\\alpha^2}$.",
+      "Since the time interval $T$ required for the position to repeat depends on $t$ instead of being constant, the motion is oscillatory but not periodic (Option C)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.9.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.10",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A particle executing S.H.M. has a maximum speed of 30 cm/s and a maximum acceleration of 60 cm/s2. The period of oscillation is",
+    "options": [
+      "π s.",
+      "2 π s.",
+      "2π s.",
+      "t π s."
+    ],
+    "solutionSteps": [
+      "For a particle executing SHM with amplitude $A$ and angular frequency $\\omega$, the maximum speed is $v_{\\max} = A\\omega = 30\\text{ cm/s}$ and the maximum acceleration magnitude is $a_{\\max} = A\\omega^2 = 60\\text{ cm/s}^2$.",
+      "Dividing $a_{\\max}$ by $v_{\\max}$ eliminates $A$ and gives the angular frequency: $\\omega = \\frac{a_{\\max}}{v_{\\max}} = \\frac{60}{30} = 2\\text{ rad/s}$.",
+      "The time period of oscillation is $T = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{2} = \\pi\\text{ s}$, matching Option (A)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.10.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.11",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "When a mass $m$ is connected individually to two springs $S_1$ and $S_2$, the oscillation frequencies are $\\nu_1$ and $\\nu_2$. If the same mass is attached to the two springs as shown in Fig. 14.3, the oscillation frequency would be",
+    "options": [
+      "$\\nu_1 + \\nu_2$.",
+      "$\\sqrt{\\nu_1^2 + \\nu_2^2}$.",
+      "$\\left(\\frac{1}{\\nu_1} + \\frac{1}{\\nu_2}\\right)^{-1}$.",
+      "$\\sqrt{\\nu_1^2 - \\nu_2^2}$."
+    ],
+    "solutionSteps": [
+      "When mass $m$ oscillates individually on springs of force constants $k_1$ and $k_2$, the frequencies are $\\nu_1 = \\frac{1}{2\\pi}\\sqrt{\\frac{k_1}{m}}$ and $\\nu_2 = \\frac{1}{2\\pi}\\sqrt{\\frac{k_2}{m}}$, which give $k_1 = 4\\pi^2 m\\nu_1^2$ and $k_2 = 4\\pi^2 m\\nu_2^2$.",
+      "In Fig. 14.3, the two springs are connected in parallel to mass $m$ (on opposite sides of $m$ between rigid supports, so a displacement $x$ stretches one spring by $x$ and compresses the other by $x$, producing a net restoring force $F = -(k_1 + k_2)x$).",
+      "Thus the effective spring constant is $k_{\\text{eff}} = k_1 + k_2$, and the combined oscillation frequency is $\\nu = \\frac{1}{2\\pi}\\sqrt{\\frac{k_1 + k_2}{m}} = \\sqrt{\\nu_1^2 + \\nu_2^2}$ (Option B)."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.11.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_3.webp",
+    "hasDiagram": true,
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.12",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The rotation of earth about its axis is",
+    "options": [
+      "periodic motion.",
+      "simple harmonic motion.",
+      "periodic but not simple harmonic motion.",
+      "non-periodic motion."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) periodic motion.; (C) periodic but not simple harmonic motion."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.12.",
+    "correctIndices": [
+      0,
+      2
+    ],
+    "answer": "Option (A, C)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.13",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Motion of a ball bearing inside a smooth curved bowl, when released from a point slightly above the lower point is",
+    "options": [
+      "simple harmonic motion.",
+      "non-periodic motion.",
+      "periodic motion.",
+      "periodic but not S.H.M."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) simple harmonic motion.; (C) periodic motion."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.13.",
+    "correctIndices": [
+      0,
+      2
+    ],
+    "answer": "Option (A, C)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.14",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Displacement vs. time curve for a particle executing S.H.M. is shown in Fig. 14.4. Choose the correct statements.",
+    "options": [
+      "Phase of the oscillator is same at t = 0 s and t = 2 s.",
+      "Phase of the oscillator is same at t = 2 s and t = 6 s.",
+      "Phase of the oscillator is same at t = 1 s and t = 7 s.",
+      "Phase of the oscillator is same at t = 1 s and t = 5 s."
+    ],
+    "solutionSteps": [
+      "m s v g v R Time for DEF = 5 s π π × = Time for ABC = 3 s 2 14.14",
+      "Correct Choices: (B) Phase of the oscillator is same at t = 2 s and t = 6 s.; (D) Phase of the oscillator is same at t = 1 s and t = 5 s."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.14.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_repair_q14.webp",
+    "hasDiagram": true,
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.15",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following statements is/are true for a simple harmonic oscillator?",
+    "options": [
+      "Force acting is directly proportional to displacement from the mean position and opposite to it.",
+      "Motion is periodic.",
+      "Acceleration of the oscillator is constant.",
+      "The velocity is periodic."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) Force acting is directly proportional to displacement from the mean position and opposite to it.; (B) Motion is periodic.; (D) The velocity is periodic."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.15.",
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "answer": "Option (A, B, D)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.16",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The displacement time graph of a particle executing S.H.M. is shown in Fig. 14.5. Which of the following statement is/are true?",
+    "options": [
+      "The force is zero at 3 4 T t = .",
+      "The acceleration is maximum at 4 4 T t = .",
+      "The velocity is maximum at 4 T t = .",
+      "The P.E. is equal to K.E. of oscillation at 2 T t = ."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) The force is zero at 3 4 T t = .; (B) The acceleration is maximum at 4 4 T t = .; (C) The velocity is maximum at 4 T t = ."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.16.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_5.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "answer": "Option (A, B, C)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.17",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "A body is performing S.H.M. Then its",
+    "options": [
+      "average total energy per cycle is equal to its maximum kinetic energy.",
+      "average kinetic energy per cycle is equal to half of its maximum kinetic energy.",
+      "mean velocity over a complete cycle is equal to 2 π times of its maximum velocity.",
+      "root mean square velocity is 1 2 times of its maximum velocity."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) average total energy per cycle is equal to its maximum kinetic energy.; (B) average kinetic energy per cycle is equal to half of its maximum kinetic energy.; (D) root mean square velocity is 1 2 times of its maximum velocity."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.17.",
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "answer": "Option (A, B, D)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.18",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "A particle is in linear simple harmonic motion between two points A and B, 10 cm apart (Fig. 14.6). Take the direction from A to B as the + ve direction and choose the correct statements. displacement 0 T/4 2T/4 3T/4 T 5T/4 time (s)",
+    "options": [
+      "The sign of velocity, acceleration and force on the particle when it is 3 cm away from A going towards B are positive.",
+      "The sign of velocity of the particle at C going towards O is negative.",
+      "The sign of velocity, acceleration and force on the particle when it is 4 cm away from B going towards A are negative.",
+      "The sign of acceleration and force on the particle when it is at point B is negative."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) The sign of velocity, acceleration and force on the particle when it is 3 cm away from A going towards B are positive.; (C) The sign of velocity, acceleration and force on the particle when it is 4 cm away from B going towards A are negative.; (D) The sign of acceleration and force on the particle when it is at point B is negative."
+    ],
+    "shortcutTrick": "Apply core Oscillations conservation/kinematic relation directly for Q14.18.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_6.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "answer": "Option (A, C, D)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.19",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Displacement versus time curve for a particle executing S.H.M. is shown in Fig. 14.7. Identify the points marked at which (i) velocity of the oscillator is zero, (ii) speed of the oscillator is maximum. y Aw P x A P 1 o w f t+",
+    "numericalAnswer": "(i) (A),(C),(E),(G) (ii) (B), (D), (F), (H)",
+    "solutionSteps": [
+      "(i) (A),(C),(E),(G) (ii) (B), (D), (F), (H)"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.19 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_7.webp",
+    "hasDiagram": true,
+    "answer": "(i) (A),(C),(E),(G) (ii) (B), (D), (F), (H)"
+  },
+  {
+    "id": "exemplar-11-phy-14-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.20",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two identical springs of spring constant K are attached to a block of mass m and to fixed supports as shown in Fig. 14.8. When the mass is displaced from equilllibrium position by a distance x towards right, find the restoring force",
+    "numericalAnswer": "2kx towards left.",
+    "solutionSteps": [
+      "2kx towards left."
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.20 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_8.webp",
+    "hasDiagram": true,
+    "answer": "2kx towards left."
+  },
+  {
+    "id": "exemplar-11-phy-14-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.21",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "What are the two basic characteristics of a simple harmonic motion?",
+    "numericalAnswer": "(a) Acceleration is directly proportional to displacement. (b) Acceleration is directed opposite to displacement.",
+    "solutionSteps": [
+      "(a) Acceleration is directly proportional to displacement.",
+      "(b) Acceleration is directed opposite to displacement."
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.21 into independent components/steps before substituting values.",
+    "answer": "(a) Acceleration is directly proportional to displacement. (b) Acceleration is directed opposite to displacement."
+  },
+  {
+    "id": "exemplar-11-phy-14-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.22",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "When will the motion of a simple pendulum be simple harmonic?",
+    "numericalAnswer": "When the bob of the pendulum is displaced from the mean position so that sinθ ≅θ",
+    "solutionSteps": [
+      "When the bob of the pendulum is displaced from the mean position so that sinθ ≅θ"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.22 into independent components/steps before substituting values.",
+    "answer": "When the bob of the pendulum is displaced from the mean position so that sinθ ≅θ"
+  },
+  {
+    "id": "exemplar-11-phy-14-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.23",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "What is the ratio of maxmimum acceleration to the maximum velocity of a simple harmonic oscillator?",
+    "numericalAnswer": "+ω",
+    "solutionSteps": [
+      "+ω"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.23 into independent components/steps before substituting values.",
+    "answer": "+ω"
+  },
+  {
+    "id": "exemplar-11-phy-14-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.24",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "What is the ratio between the distance travelled by the oscillator in one time period and amplitude?",
+    "numericalAnswer": "Four",
+    "solutionSteps": [
+      "Four"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.24 into independent components/steps before substituting values.",
+    "answer": "Four"
+  },
+  {
+    "id": "exemplar-11-phy-14-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.25",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In Fig. 14.9, what will be the sign of the velocity of the point P′ , which is the projection of the velocity of the reference particle P . P is moving in a circle of radius R in anticlockwise direction.",
+    "numericalAnswer": "-ve",
+    "solutionSteps": [
+      "-ve"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.25 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_9.webp",
+    "hasDiagram": true,
+    "answer": "-ve"
+  },
+  {
+    "id": "exemplar-11-phy-14-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.26",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that for a particle executing S.H.M, velocity and displacement have a phase difference of π/2.",
+    "numericalAnswer": "Refer to step-by-step derivation.",
+    "solutionSteps": [
+      "For a simple pendulum / SHM system, check the restoring force and displacement relation.",
+      "Refer to the phase and amplitude conditions given in the problem to evaluate the required quantity."
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.26 into independent components/steps before substituting values."
+  },
+  {
+    "id": "exemplar-11-phy-14-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.27",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Draw a graph to show the variation of P.E., K.E. and total energy of a simple harmonic oscillator with displacement.",
+    "numericalAnswer": "Refer to step-by-step derivation.",
+    "solutionSteps": [
+      "For a simple harmonic oscillator of mass $m$, angular frequency $\\omega$, and amplitude $A$, the potential energy $U(x) = \\frac{1}{2}m\\omega^2 x^2$ is an upward-opening parabola with $U = 0$ at the mean position $x = 0$ and maximum $U_{\\max} = \\frac{1}{2}m\\omega^2 A^2$ at the extreme positions $x = \\pm A$.",
+      "The kinetic energy $K(x) = \\frac{1}{2}m\\omega^2(A^2 - x^2)$ is an inverted parabola with maximum $K_{\\max} = \\frac{1}{2}m\\omega^2 A^2$ at $x = 0$ and $K = 0$ at $x = \\pm A$.",
+      "The total mechanical energy $E = U + K = \\frac{1}{2}m\\omega^2 A^2$ is independent of $x$ and plots as a horizontal straight line parallel to the displacement axis from $x = -A$ to $x = +A$, intersecting the $U(x)$ and $K(x)$ curves at $x = \\pm\\frac{A}{\\sqrt{2}}$ where $U = K = \\frac{E}{2}$."
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.27): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.27 into independent components/steps before substituting values."
+  },
+  {
+    "id": "exemplar-11-phy-14-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.28",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The length of a second’s pendulum on the surface of Earth is 1m. What will be the length of a second’s pendulum on the moon?",
+    "numericalAnswer": "1 m l l m E = =",
+    "solutionSteps": [
+      "1 m l l m E = ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.28): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.28 into independent components/steps before substituting values.",
+    "answer": "1 m l l m E = ="
+  },
+  {
+    "id": "exemplar-11-phy-14-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.29",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the time period of mass M when displaced from its equilibrium positon and then released for the system shown in Fig 14.10.",
+    "numericalAnswer": "If mass m moves down by h, then the spring extends by 2h (because each side expands by h). The tension along the string and spring is the same. In equilibrium mg = 2 (k. 2h) where k is the spring constant. On pulling the mass down by x, F =",
+    "solutionSteps": [
+      "If mass m moves down by h, then the spring extends by 2h (because each side expands by h).",
+      "The tension along the string and spring is the same.",
+      "In equilibrium mg = 2 (k. 2h) where k is the spring constant.",
+      "On pulling the mass down by x, F = mg - 2k 2h ( ) + 2x = – 4kx So. = 2 m T k π"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.29): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.29 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_10.webp",
+    "hasDiagram": true,
+    "answer": "If mass m moves down by h, then the spring extends by 2h (because each side expands by h). The tension along the string and spring is the same. In equilibrium mg = 2 (k. 2h) where k is the spring constant. On pulling the..."
+  },
+  {
+    "id": "exemplar-11-phy-14-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.30",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the motion of a particle represented by y = sinω t – cos ω t is simple harmonic with a period of 2π/ω.",
+    "numericalAnswer": "( ) π ω ω π = = − 2 sin ; 2 / /4 y T t",
+    "solutionSteps": [
+      "( ) π ω ω π = = − 2 sin ; 2 / /4 y T t"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.30): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.30 into independent components/steps before substituting values.",
+    "answer": "( ) π ω ω π = = − 2 sin ; 2 / /4 y T t"
+  },
+  {
+    "id": "exemplar-11-phy-14-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.31",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the displacement of a simple harmonic oscillator at which its P.E. is half of the maximum energy of the oscillator.",
+    "numericalAnswer": "A",
+    "solutionSteps": [
+      "A"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.31): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.31 into independent components/steps before substituting values.",
+    "answer": "A"
+  },
+  {
+    "id": "exemplar-11-phy-14-q32",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.32",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A body of mass m is situated in a potential field U(x) = U0 (1-cos αx) when U0 and α are constants. Find the time period of small oscillations.",
+    "numericalAnswer": "( ) o = cos U U x α − ( ) cos o o –dU –d U – U a x F = = dx dx o = – sin x U α α o U x αα − ( ) for small ,sin x x x α α α o = –U x α We know that F = –kx So, o k U α = o m T U π α = ∼ \u0002",
+    "solutionSteps": [
+      "( ) o = cos U U x α − ( ) cos o o –dU –d U – U a x F = = dx dx o = – sin x U α α o U x αα − ( ) for small ,sin x x x α α α o = –U x α We know that F = –kx So, o k U α = o m T U π α = ∼ \u0002"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.32): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.32 into independent components/steps before substituting values.",
+    "answer": "( ) o = cos U U x α − ( ) cos o o –dU –d U – U a x F = = dx dx o = – sin x U α α o U x αα − ( ) for small ,sin x x x α α α o = –U x α We know that F = –kx So, o k U α = o m T U π α = ∼ \u0002"
+  },
+  {
+    "id": "exemplar-11-phy-14-q33",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.33",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A mass of 2 kg is attached to the spring of spring constant 50 Nm–1. The block is pulled to a distance of 5cm from its equilibrium position at x = 0 on a horizontal frictionless surface from rest at t = 0. Write the expression for its displacement at anytime t.",
+    "numericalAnswer": "x = 5 sin 5t.",
+    "solutionSteps": [
+      "x = 5 sin 5t."
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.33): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.33 into independent components/steps before substituting values.",
+    "answer": "x = 5 sin 5t."
+  },
+  {
+    "id": "exemplar-11-phy-14-q34",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.34",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Consider a pair of identical pendulums, which oscillate with equal amplitude independently such that when one pendulum is at its extreme position making an angle of 2° to the right with the vertical, the other pendulum makes an angle of 1° to the left of the vertical. What is the phase difference between the pendulums?",
+    "numericalAnswer": "( ) sin o t θ θ ω δ = + ( ) sin o t θ θ ω δ = + For the first, ( ) 2 , sin t θ ω δ = ° ∴ + = For the 2nd, ( ) 1 , sin 1/2 t θ ω δ = −° ∴ + = − 90 , t t ω δ ω δ ∴ + = ° + = − ° δ δ ∴ − = °",
+    "solutionSteps": [
+      "( ) sin o t θ θ ω δ = + ( ) sin o t θ θ ω δ = + For the first, ( ) 2 , sin t θ ω δ = ° ∴ + = For the 2nd, ( ) 1 , sin 1/2 t θ ω δ = −° ∴ + = − 90 , t t ω δ ω δ ∴ + = ° + = − ° δ δ ∴ − = °"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.34): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.34 into independent components/steps before substituting values.",
+    "answer": "( ) sin o t θ θ ω δ = + ( ) sin o t θ θ ω δ = + For the first, ( ) 2 , sin t θ ω δ = ° ∴ + = For the 2nd, ( ) 1 , sin 1/2 t θ ω δ = −° ∴ + = − 90 , t t ω δ ω δ ∴ + = ° + = − ° δ δ ∴ − = °"
+  },
+  {
+    "id": "exemplar-11-phy-14-q35",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.35",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A person normally weighing 50 kg stands on a massless platform which oscillates up and down harmonically at a frequency of 2.0 s–1 and an amplitude 5.0 cm. A weighing machine on the platform gives the persons weight against time. (a) Will there be any change in weight of the body, during the oscillation? Inextensible string qo P A H OP=l (b) If answer to part (a) is yes, what will be the maximum and minimum reading in the machine and at which position?",
+    "numericalAnswer": "(a) Yes. (b) Maximum weight = Mg +MAω2 ( )2 9.8 π = × + × × × = 490 + 400 = 890N. Minimum weight = Mg –MAω2 ( )2 9.8 = × − × × × π = 490–400 = 90 N. Maximum weight is at the topmost position, Minimum weight is at the lowermost position.",
+    "solutionSteps": [
+      "(a) Yes.",
+      "(b) Maximum weight = Mg +MAω2 ( )2"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.35): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.35 into independent components/steps before substituting values.",
+    "answer": "(a) Yes. (b) Maximum weight = Mg +MAω2 ( )2"
+  },
+  {
+    "id": "exemplar-11-phy-14-q36",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.36",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A body of mass m is attached to one end of a massless spring which is suspended vertically from a fixed point. The mass is held in hand so that the spring is neither stretched nor compressed. Suddenly the support of the hand is removed. The lowest position attained by the mass during oscillation is 4cm below the point, where it was held in hand. (a) What is the amplitude of oscillation? (b) Find the frequency of oscillation?",
+    "numericalAnswer": "(a) 2cm (b) 2.8 s–1",
+    "solutionSteps": [
+      "(a) 2cm (b) 2.8 s–1"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.36): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.36 into independent components/steps before substituting values.",
+    "answer": "(a) 2cm (b) 2.8 s–1"
+  },
+  {
+    "id": "exemplar-11-phy-14-q37",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.37",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A cylindrical log of wood of height h and area of cross-section A floats in water. It is pressed and then released. Show that the log would execute S.H.M. with a time period. 2 m T A g π ρ = where m is mass of the body and ρ is density of the liquid.",
+    "numericalAnswer": "Let the log be pressed and let the vertical displacement at the equilibrium position be xo. At equilibrium mg = Buoyant force = o Ax g ρ When it is displaced by a further displacement x, the buoyant force is ( ) . + o A x x g ρ Net restonin",
+    "solutionSteps": [
+      "Let the log be pressed and let the vertical displacement at the equilibrium position be xo.",
+      "At equilibrium mg = Buoyant force = o Ax g ρ When it is displaced by a further displacement x, the buoyant force is ( ) . + o A x x g ρ Net restoning force = Buoyant force – weight = ( ) o A x x g ρ + – mg ( ) A g x ρ = . i.e. proportional to x. m T A g π ρ ∴ ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.37): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.37 into independent components/steps before substituting values.",
+    "answer": "Let the log be pressed and let the vertical displacement at the equilibrium position be xo. At equilibrium mg = Buoyant force = o Ax g ρ When it is displaced by a further displacement x, the buoyant force is ( ) . + o A ..."
+  },
+  {
+    "id": "exemplar-11-phy-14-q38",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.38",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "One end of a V-tube containing mercury is connected to a suction pump and the other end to atmosphere. The two arms of the tube are inclined to horizontal at an angle of 45° each. A small pressure difference is created between two columns when the suction pump is removed. Will the column of mercury in V-tube execute simple harmonic motion? Neglect capillary and viscous forces. Find the time period of oscillation.",
+    "numericalAnswer": "Consider the liquid in the length dx. It’s mass is A dx ρ at a height x. PE = A dx ρ gx The PE of the left column h o A gxdx ρ = ∫ sin 45 h o h A gl x A g A g ρ ρ ρ ° = = = Similarly, P.E. of the right column sin 45 h A gl A g ρ ρ ° = = h1 ",
+    "solutionSteps": [
+      "Consider the liquid in the length dx.",
+      "It’s mass is A dx ρ at a height x.",
+      "PE = A dx ρ gx The PE of the left column h o A gxdx ρ = ∫ sin 45 h o h A gl x A g A g ρ ρ ρ ° = = = Similarly, P.E. of the right column sin 45 h A gl A g ρ ρ ° = = h1 = h2 = l sin 45° where l is the length of the liquid in one arm of the tube.",
+      "Total P.E. sin 45 A gh A gl ρ ρ = = ° A gl ρ = If the change in liquid level along the tube in left side in y, then length of the liquid in left side is l–y and in the right side is l + y.",
+      "Total P.E.",
+      "( – ) sin 45 ( ) sin 45 A g l y A g l y ρ ρ = ° + + ° Change in PE = (PE)f – (PE)i ( ) ( ) – A g l l y l y ρ [ ] = + − + ] ] A g l ρ = y ly + − l y ly + + + l − [ ] ] ] A g y l ρ = [ ] + ] ] Change in K.E. 2 A ly ρ = Change in total energy = 0 ( . ) ( . ) P E K E ∆ + ∆ = A g A ly l y ρ ρ + = [ ] + ] ] Differentiating both sides w.r.t. time, 45° 45° h1 h2 l dx l x dy A g A lyy y dt ρ ρ [ ]+ = + ] ] A gy A ly ρ ρ + = ly gy + = g y y l + = g l ω = g l ω = l T g π ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.38): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.38 into independent components/steps before substituting values.",
+    "answer": "Consider the liquid in the length dx. It’s mass is A dx ρ at a height x. PE = A dx ρ gx The PE of the left column h o A gxdx ρ = ∫ sin 45 h o h A gl x A g A g ρ ρ ρ ° = = = Similarly, P.E. of the right column sin 45 h A ..."
+  },
+  {
+    "id": "exemplar-11-phy-14-q39",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.39",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A tunnel is dug through the centre of the Earth. Show that a body of mass ‘m’ when dropped from rest from one end of the tunnel will execute simple harmonic motion.",
+    "numericalAnswer": "Accelertation due to gravity at . g x P R = , where g is the acceleration at the surface. Force mgx R = – . , mg k x k R = = Motion will be SHM with time period m R T K g π = =",
+    "solutionSteps": [
+      "Accelertation due to gravity at . g x P R = , where g is the acceleration at the surface.",
+      "Force mgx R = – . , mg k x k R = = Motion will be SHM with time period m R T K g π = ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.39): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.39 into independent components/steps before substituting values.",
+    "answer": "Accelertation due to gravity at . g x P R = , where g is the acceleration at the surface. Force mgx R = – . , mg k x k R = = Motion will be SHM with time period m R T K g π = ="
+  },
+  {
+    "id": "exemplar-11-phy-14-q40",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-14",
+    "chapterName": "Oscillations",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 14 · Q14.40",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A simple pendulum of time period 1s and length l is hung from a fixed support at O, such that the bob is at a distance H vertically above A on the ground (Fig. 14.11). The amplitude is o θ . The string snaps at θ = θ0 /2. Find the time taken by the bob to hit the ground. Also find distance from A where bob hits the ground. Assume θ0 to be small so that 0 0 0 sin andcos 1 θ θ θ .",
+    "numericalAnswer": "Assume that t = 0 when θ = θ0. Then, θ = θ0 cos ωt Given a seconds pendulum ω = 2π At time t1, let θ = θ0/2 ∴ cos 2πt1 = 1/2 ⇒ = t – sin θ θ π • = 2πt d dt θ θ •   =     At t1 = 1/6 – sin – 3 π θ θ π πθ • = = Thus the linear velocity ",
+    "solutionSteps": [
+      "Assume that t = 0 when θ = θ0.",
+      "Then, θ = θ0 cos ωt Given a seconds pendulum ω = 2π At time t1, let θ = θ0/2 ∴ cos 2πt1 = 1/2 ⇒ = t – sin θ θ π • = 2πt d dt θ θ • [ ] = ] ] At t1 = 1/6 – sin – 3 π θ θ π πθ • = = Thus the linear velocity is u – 3πθ = l perpendicular to the string.",
+      "The vertical component is – 3 sin πθ θ = y u l q /2 o qo A H and the horizontal component is – 3 cos πθ θ = x u l At the time it snaps, the vertical height is ( ) ( ) 0 /2 1 – cos θ ′ = H H + l Let the time required for fall be t, then ( ) 1/2 ′ = y H u t + gt (notice g is also in the negative direction) Or, sin πθ θ ′ 1 gt + l t – H = 0 – 3 sin e sin ′ ± + ∴ = l gH t g πθ θ π θ θ – 3 π θ π θ ′ ± + l l gH g Neglecting terms of order θ and heigher, ′ 2H t g .",
+      "Now ( ) = H' H + l H 1– 1 ∴ 2H t g The distance travelled in the x direction is uxt to the left of where it snapped. cos πθ θ 2H X = l g To order of θ , πθ θ = 2H 6H X = l l g g .",
+      "At the time of snapping, the bob was sinθ θ l l distance from A.",
+      "Thus, the distance from A is θ θ 6H l – l g = (1 – / ). l H g θ \u0002 \u0002 \u0002 \u0002 \u0002"
+    ],
+    "hinglishMentorNote": "Subjective tip (Oscillations Q14.40): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Oscillations Q14.40 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch14/fig_14_11.webp",
+    "hasDiagram": true,
+    "answer": "Assume that t = 0 when θ = θ0. Then, θ = θ0 cos ωt Given a seconds pendulum ω = 2π At time t1, let θ = θ0/2 ∴ cos 2πt1 = 1/2 ⇒ = t – sin θ θ π • = 2πt d dt θ θ • [ ] = ] ] At t1 = 1/6 – sin – 3 π θ θ π πθ • = = Thus the ..."
+  }
+]

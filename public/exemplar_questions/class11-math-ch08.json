@@ -1,0 +1,806 @@
+[
+  {
+    "id": "exemplar-11-math-08-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the term independent of $x$, $x \\neq 0$, in the expansion of $\\left(\\frac{3x^2}{2} - \\frac{1}{3x}\\right)^9$.",
+    "numericalAnswer": "7/18",
+    "solutionSteps": [
+      "General term $T_{r+1} = {^9C_r}\\left(\\frac{3x^2}{2}\\right)^{9-r}\\left(-\\frac{1}{3x}\\right)^r = {^9C_r}\\left(\\frac{3}{2}\\right)^{9-r}\\left(-\\frac{1}{3}\\right)^r x^{18-3r}$.",
+      "For the term independent of $x$: $18 - 3r = 0 \\implies r = 6$.",
+      "$T_7 = {^9C_6}\\left(\\frac{3}{2}\\right)^3\\left(-\\frac{1}{3}\\right)^6 = 84 \\cdot \\frac{27}{8} \\cdot \\frac{1}{729} = \\frac{7}{18}$."
+    ],
+    "hinglishMentorNote": "Constant term ke liye $x$ ki total power $18 - 3r = 0 \\implies r = 6$ put karo.",
+    "shortcutTrick": "$r = \\frac{9 \\times 2}{2 + 1} = 6 \\implies T_7 = \\frac{7}{18}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the term free from $x$ in the expansion of $\\left(\\sqrt{x} - \\frac{k}{x^2}\\right)^{10}$ is $405$, find the value of $k$.",
+    "numericalAnswer": "k = ±3",
+    "solutionSteps": [
+      "$T_{r+1} = {^{10}C_r}(\\sqrt{x})^{10-r}\\left(-\\frac{k}{x^2}\\right)^r = {^{10}C_r}(-k)^r x^{5 - \\frac{5r}{2}}$.",
+      "Set power of $x$ to $0$: $5 - \\frac{5r}{2} = 0 \\implies r = 2$.",
+      "$T_3 = {^{10}C_2}(-k)^2 = 45k^2 = 405 \\implies k^2 = 9 \\implies k = \\pm 3$."
+    ],
+    "hinglishMentorNote": "$r = 2$ even hai, isliye $(-k)^2 = k^2 = 9$ se $+3$ aur $-3$ dono values aayengi!",
+    "shortcutTrick": "$r = \\frac{10(1/2)}{1/2 + 2} = 2 \\implies 45k^2 = 405 \\implies k = \\pm 3$."
+  },
+  {
+    "id": "exemplar-11-math-08-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the coefficient of $x$ in the expansion of $(1 - 3x + 7x^2)(1 - x)^{16}$.",
+    "numericalAnswer": "-19",
+    "solutionSteps": [
+      "Expand $(1 - x)^{16} = 1 - 16x + \\binom{16}{2}x^2 - \\dots$.",
+      "Coefficient of $x$ comes from $1 \\cdot (-16x) + (-3x) \\cdot 1 = -16 - 3 = -19$."
+    ],
+    "hinglishMentorNote": "$x$ ka coefficient nikaalne ke liye sirf $(1 - x)^{16}$ ke pehle 2 terms ($1 - 16x$) chahiye.",
+    "shortcutTrick": "$1(-16) + (-3)(1) = -19$."
+  },
+  {
+    "id": "exemplar-11-math-08-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the term independent of $x$ in the expansion of $\\left(3x - \\frac{2}{x^2}\\right)^{15}$.",
+    "numericalAnswer": "-3003 × 3^10 × 2^5",
+    "solutionSteps": [
+      "$T_{r+1} = {^{15}C_r}(3x)^{15-r}\\left(-\\frac{2}{x^2}\\right)^r = {^{15}C_r}3^{15-r}(-2)^r x^{15 - 3r}$.",
+      "Set $15 - 3r = 0 \\implies r = 5$.",
+      "$T_6 = {^{15}C_5} 3^{10}(-2)^5 = -3003 \\cdot 3^{10} \\cdot 2^5$."
+    ],
+    "hinglishMentorNote": "$r = 5$ odd hai, isliye $(-2)^5$ se minus sign aage aayega.",
+    "shortcutTrick": "$r = \\frac{15(1)}{1+2} = 5 \\implies -^{15}C_5 \\cdot 3^{10} \\cdot 2^5$."
+  },
+  {
+    "id": "exemplar-11-math-08-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the middle term(s) in the expansion of: (i) $\\left(\\frac{x}{a} - \\frac{a}{x}\\right)^{10}$ (ii) $\\left(3x - \\frac{x^3}{6}\\right)^9$.",
+    "numericalAnswer": "(i) -252 (ii) (189/8)x^17 and (-21/16)x^19",
+    "solutionSteps": [
+      "(i) $n = 10$ (even), middle term is $T_6 = {^{10}C_5}\\left(\\frac{x}{a}\\right)^5\\left(-\\frac{a}{x}\\right)^5 = -252$.",
+      "(ii) $n = 9$ (odd), middle terms are $T_5$ and $T_6$: $T_5 = {^9C_4}(3x)^5\\left(-\\frac{x^3}{6}\\right)^4 = \\frac{189}{8}x^{17}$, $T_6 = {^9C_5}(3x)^4\\left(-\\frac{x^3}{6}\\right)^5 = -\\frac{21}{16}x^{19}$."
+    ],
+    "hinglishMentorNote": "Even $n$ par 1 middle term ($T_{n/2 + 1}$) aur odd $n$ par 2 middle terms ($T_{(n+1)/2}, T_{(n+3)/2}$) hote hain.",
+    "shortcutTrick": "Even $n=10 \\to T_6$; Odd $n=9 \\to T_5, T_6$."
+  },
+  {
+    "id": "exemplar-11-math-08-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the coefficient of $x^{15}$ in the expansion of $(x - x^2)^{10}$.",
+    "numericalAnswer": "-252",
+    "solutionSteps": [
+      "$(x - x^2)^{10} = x^{10}(1 - x)^{10}$.",
+      "Coefficient of $x^{15}$ in $(x - x^2)^{10}$ equals coefficient of $x^5$ in $(1 - x)^{10}$, which is $(-1)^5 {^{10}C_5} = -252$."
+    ],
+    "hinglishMentorNote": "$x^{10}$ common bahar nikaalte hi question $(1 - x)^{10}$ mein $x^5$ ke coefficient ka ban jaata hai!",
+    "shortcutTrick": "$x^{10}(1-x)^{10} \\implies (-1)^5 {^{10}C_5} = -252$."
+  },
+  {
+    "id": "exemplar-11-math-08-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the coefficient of $\\frac{1}{x^{17}}$ in the expansion of $\\left(x^4 - \\frac{1}{x^3}\\right)^{15}$.",
+    "numericalAnswer": "-1365",
+    "solutionSteps": [
+      "$T_{r+1} = {^{15}C_r}(x^4)^{15-r}\\left(-\\frac{1}{x^3}\\right)^r = {^{15}C_r}(-1)^r x^{60 - 7r}$.",
+      "Set $60 - 7r = -17 \\implies 7r = 77 \\implies r = 11$.",
+      "Coefficient $= (-1)^{11} {^{15}C_{11}} = -{^{15}C_4} = -1365$."
+    ],
+    "hinglishMentorNote": "$1/x^{17} = x^{-17}$, toh $60 - 7r = -17 \\implies r = 11$.",
+    "shortcutTrick": "$60 - 7r = -17 \\implies r = 11 \\implies -{^{15}C_4} = -1365$."
+  },
+  {
+    "id": "exemplar-11-math-08-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the sixth term of the expansion $\\left(y^{1/2} + x^{1/3}\\right)^n$, if the binomial coefficient of the third term from the end is $45$.",
+    "numericalAnswer": "252 y^(5/2) x^(5/3)",
+    "solutionSteps": [
+      "Binomial coefficient of 3rd term from the end equals 3rd term from the beginning: $^nC_2 = 45 \\implies n(n - 1) = 90 \\implies n = 10$.",
+      "$T_6 = {^{10}C_5}(y^{1/2})^5(x^{1/3})^5 = 252 y^{5/2} x^{5/3}$."
+    ],
+    "hinglishMentorNote": "End se $k$-th term ka binomial coefficient aur start se $k$-th term ka binomial coefficient equal hota hai ($^nC_{n-k+1} = {^nC_{k-1}}$).",
+    "shortcutTrick": "$^nC_2 = 45 \\implies n = 10 \\implies T_6 = 252 y^{5/2} x^{5/3}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $r$, if the coefficients of $(2r + 4)$-th and $(r - 2)$-th terms in the expansion of $(1 + x)^{18}$ are equal.",
+    "numericalAnswer": "r = 6",
+    "solutionSteps": [
+      "Coefficients are $^{18}C_{2r+3}$ and $^{18}C_{r-3}$.",
+      "Since $2r + 3 \\neq r - 3$ (for $r > 0$), we have $(2r + 3) + (r - 3) = 18 \\implies 3r = 18 \\implies r = 6$."
+    ],
+    "hinglishMentorNote": "Term number $k$ ka coefficient $^nC_{k-1}$ hota hai — $-1$ karna mat bhoolna!",
+    "shortcutTrick": "$(2r + 3) + (r - 3) = 18 \\implies r = 6$."
+  },
+  {
+    "id": "exemplar-11-math-08-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of second, third and fourth terms in the expansion of $(1 + x)^{2n}$ are in A.P., show that $2n^2 - 9n + 7 = 0$.",
+    "numericalAnswer": "Proven: 2n² - 9n + 7 = 0",
+    "solutionSteps": [
+      "Coefficients are $^{2n}C_1$, $^{2n}C_2$, $^{2n}C_3$.",
+      "AP condition: $2\\cdot{^{2n}C_2} = {^{2n}C_1} + {^{2n}C_3}$.",
+      "Divide by $^{2n}C_2$: $2 = \\frac{2}{2n - 1} + \\frac{2n - 2}{3} \\implies 6(2n - 1) = 6 + (2n - 2)(2n - 1) \\implies 2n^2 - 9n + 7 = 0$."
+    ],
+    "hinglishMentorNote": "$2\\cdot{^{2n}C_2} = {^{2n}C_1} + {^{2n}C_3}$ ko $^{2n}C_2$ se divide karne par simplification bahut easy ho jaati hai.",
+    "shortcutTrick": "Divide AP equation by $^{2n}C_2$."
+  },
+  {
+    "id": "exemplar-11-math-08-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the coefficient of $x^4$ in the expansion of $(1 + x + x^2 + x^3)^{11}$.",
+    "numericalAnswer": "990",
+    "solutionSteps": [
+      "Factor $1 + x + x^2 + x^3 = (1 + x)(1 + x^2)$, so expression $= (1 + x)^{11}(1 + x^2)^{11}$.",
+      "Expand up to $x^4$: $(1 + 11x + 55x^2 + 165x^3 + 330x^4 + \\dots)(1 + 11x^2 + 55x^4 + \\dots)$.",
+      "Coefficient of $x^4 = 1(55) + 55(11) + 330(1) = 55 + 605 + 330 = 990$."
+    ],
+    "hinglishMentorNote": "$1 + x + x^2 + x^3 = (1+x)(1+x^2)$ factor karna is question ka masterstroke hai!",
+    "shortcutTrick": "Factor as $(1+x)^{11}(1+x^2)^{11}$ and collect $x^4$ pairs."
+  },
+  {
+    "id": "exemplar-11-math-08-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $p$ is a real number and the middle term in the expansion of $\\left(\\frac{p}{2} + 2\\right)^8$ is $1120$, find $p$.",
+    "numericalAnswer": "p = ±2",
+    "solutionSteps": [
+      "$n = 8$ (even), middle term is $T_5 = {^8C_4}\\left(\\frac{p}{2}\\right)^4 2^4 = 70 p^4$.",
+      "Set $70 p^4 = 1120 \\implies p^4 = 16 \\implies p = \\pm 2$ (real)."
+    ],
+    "hinglishMentorNote": "$2^4$ aur $(1/2)^4$ cancel ho jaate hain, toh $70p^4 = 1120 \\implies p^4 = 16 \\implies p = \\pm 2$.",
+    "shortcutTrick": "$^8C_4 p^4 = 1120 \\implies p^4 = 16 \\implies p = \\pm 2$."
+  },
+  {
+    "id": "exemplar-11-math-08-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the middle term in the expansion of $\\left(x - \\frac{1}{x}\\right)^{2n}$ is $\\frac{1 \\cdot 3 \\cdot 5 \\dots (2n - 1)}{n!}(-2)^n$.",
+    "numericalAnswer": "Proven: T_{n+1} = [1·3·5···(2n-1)/n!](-2)^n",
+    "solutionSteps": [
+      "Middle term is $T_{n+1} = {^{2n}C_n} x^n \\left(-\\frac{1}{x}\\right)^n = (-1)^n \\frac{(2n)!}{n!n!}$.",
+      "Split $(2n)! = [1 \\cdot 3 \\cdot 5 \\dots (2n - 1)] \\cdot [2 \\cdot 4 \\cdot 6 \\dots 2n] = [1 \\cdot 3 \\cdot 5 \\dots (2n - 1)] \\cdot 2^n n!$.",
+      "Cancel $n!$: $T_{n+1} = \\frac{1 \\cdot 3 \\cdot 5 \\dots (2n - 1)}{n!}(-2)^n$."
+    ],
+    "hinglishMentorNote": "$(2n)!$ ke odd aur even factors alag karne par $2^n n!$ bahar nikal aata hai!",
+    "shortcutTrick": "Factor $(2n)! = (2n-1)!! \\cdot 2^n n!$."
+  },
+  {
+    "id": "exemplar-11-math-08-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $n$ in the binomial $\\left(\\sqrt[3]{2} + \\frac{1}{\\sqrt[3]{3}}\\right)^n$ if the ratio of $7$-th term from the beginning to the $7$-th term from the end is $\\frac{1}{6}$.",
+    "numericalAnswer": "n = 9",
+    "solutionSteps": [
+      "$7$-th term from the end is $T_{n-5} = {^nC_{n-6}}(2^{1/3})^6(3^{-1/3})^{n-6} = {^nC_6} 2^2 3^{-(n-6)/3}$.",
+      "$T_7 = {^nC_6}(2^{1/3})^{n-6}(3^{-1/3})^6$.",
+      "Ratio $\\frac{T_7}{T_{n-5}} = 2^{(n-12)/3} \\cdot 3^{(n-12)/3} = 6^{(n-12)/3} = 6^{-1} \\implies \\frac{n - 12}{3} = -1 \\implies n = 9$."
+    ],
+    "hinglishMentorNote": "$^nC_6$ dono mein cancel ho jaata hai aur $6^{(n-12)/3} = 6^{-1} \\implies n = 9$.",
+    "shortcutTrick": "$6^{(n-12)/3} = 6^{-1} \\implies n - 12 = -3 \\implies n = 9$."
+  },
+  {
+    "id": "exemplar-11-math-08-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In the expansion of $(x + a)^n$, if the sum of odd terms is denoted by $O$ and the sum of even terms by $E$, then prove that: (i) $O^2 - E^2 = (x^2 - a^2)^n$ (ii) $4OE = (x + a)^{2n} - (x - a)^{2n}$.",
+    "numericalAnswer": "Proven using O + E = (x + a)^n and O - E = (x - a)^n",
+    "solutionSteps": [
+      "Clearly $(x + a)^n = O + E$ and $(x - a)^n = O - E$.",
+      "(i) $O^2 - E^2 = (O + E)(O - E) = (x + a)^n(x - a)^n = (x^2 - a^2)^n$.",
+      "(ii) $4OE = (O + E)^2 - (O - E)^2 = (x + a)^{2n} - (x - a)^{2n}$."
+    ],
+    "hinglishMentorNote": "Bas $O + E = (x+a)^n$ aur $O - E = (x-a)^n$ likho, dono parts algebraic identities se prove ho jaate hain.",
+    "shortcutTrick": "Use $O \\pm E = (x \\pm a)^n$."
+  },
+  {
+    "id": "exemplar-11-math-08-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x^p$ occurs in the expansion of $\\left(x^2 + \\frac{1}{x}\\right)^{2n}$, prove that its coefficient is $\\frac{(2n)!}{\\left(\\frac{4n - p}{3}\\right)!\\left(\\frac{2n + p}{3}\\right)!}$.",
+    "numericalAnswer": "Proven via general term",
+    "solutionSteps": [
+      "$T_{r+1} = {^{2n}C_r}(x^2)^{2n-r}\\left(\\frac{1}{x}\\right)^r = {^{2n}C_r} x^{4n - 3r}$.",
+      "Set $4n - 3r = p \\implies r = \\frac{4n - p}{3}$, and $2n - r = \\frac{2n + p}{3}$.",
+      "Coefficient $= {^{2n}C_r} = \\frac{(2n)!}{r!(2n-r)!} = \\frac{(2n)!}{\\left(\\frac{4n-p}{3}\\right)!\\left(\\frac{2n+p}{3}\\right)!}$."
+    ],
+    "hinglishMentorNote": "Power $4n - 3r = p$ se $r$ aur $2n - r$ nikaal kar $^{2n}C_r$ mein put karo.",
+    "shortcutTrick": "$4n - 3r = p \\implies r = \\frac{4n-p}{3}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the term independent of $x$ in the expansion of $(1 + x + 2x^3)\\left(\\frac{3x^2}{2} - \\frac{1}{3x}\\right)^9$.",
+    "numericalAnswer": "17/54",
+    "solutionSteps": [
+      "In $\\left(\\frac{3x^2}{2} - \\frac{1}{3x}\\right)^9$, $T_{r+1}$ has $x^{18-3r}$.",
+      "Need $x^0$ (from $1 \\cdot x^0 \\implies r=6$: $\\frac{7}{18}$), $x^{-1}$ (from $x \\cdot x^{-1}$: $18-3r=-1$ has no integer $r$), and $x^{-3}$ (from $2x^3 \\cdot x^{-3} \\implies r=7$: $2 \\cdot {^9C_7}(\\frac{3}{2})^2(-\\frac{1}{3})^7 = -\\frac{2}{27}$).",
+      "Total $= \\frac{7}{18} - \\frac{2}{27} = \\frac{21 - 4}{54} = \\frac{17}{54}$."
+    ],
+    "hinglishMentorNote": "Bracket ke bahar $1$, $x$, $2x^3$ hain — $x^{-1}$ ka term exist nahi karta, sirf $x^0$ ($r=6$) aur $x^{-3}$ ($r=7$) add honge.",
+    "shortcutTrick": "Combine $r=6$ ($7/18$) and $2 \\times (r=7)$ ($-2/27$) $= 17/54$."
+  },
+  {
+    "id": "exemplar-11-math-08-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q18",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The total number of terms in the expansion of $(x + a)^{100} + (x - a)^{100}$ after simplification is:",
+    "options": [
+      "50",
+      "202",
+      "51",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Odd-indexed terms cancel out, leaving $T_1, T_3, \\dots, T_{101}$, which is $\\frac{100}{2} + 1 = 51$ terms (Option C)."
+    ],
+    "hinglishMentorNote": "Even $n = 100$ ke liye $(x+a)^n + (x-a)^n$ mein $\\frac{n}{2} + 1 = 51$ terms bachte hain.",
+    "shortcutTrick": "$\\frac{100}{2} + 1 = 51$."
+  },
+  {
+    "id": "exemplar-11-math-08-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q19",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given integers $r > 1, n > 2$, and coefficients of $(3r)$-th and $(r + 2)$-nd terms in the binomial expansion of $(1 + x)^{2n}$ are equal, then:",
+    "options": [
+      "n = 2r",
+      "n = 3r",
+      "n = 2r + 1",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$^{2n}C_{3r-1} = {^{2n}C_{r+1}}$. Since $3r - 1 \\neq r + 1$ (as $r > 1$), $(3r - 1) + (r + 1) = 2n \\implies 4r = 2n \\implies n = 2r$ (Option A)."
+    ],
+    "hinglishMentorNote": "$(3r - 1) + (r + 1) = 2n \\implies 4r = 2n \\implies n = 2r$.",
+    "shortcutTrick": "$(3r-1) + (r+1) = 2n \\implies n = 2r$."
+  },
+  {
+    "id": "exemplar-11-math-08-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q20",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The two successive terms in the expansion of $(1 + x)^{24}$ whose coefficients are in the ratio $1 : 4$ are:",
+    "options": [
+      "3rd and 4th",
+      "4th and 5th",
+      "5th and 6th",
+      "6th and 7th"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Let the terms be $T_{r}$ and $T_{r+1}$ (coefficients $^{24}C_{r-1}$ and $^{24}C_r$).",
+      "$\\frac{^{24}C_{r-1}}{^{24}C_r} = \\frac{r}{25 - r} = \\frac{1}{4} \\implies 4r = 25 - r \\implies 5r = 25 \\implies r = 5$.",
+      "Thus the terms are $5$-th and $6$-th (Option C)."
+    ],
+    "hinglishMentorNote": "Ratio $\\frac{^{24}C_4}{^{24}C_5} = \\frac{5}{20} = \\frac{1}{4}$, toh $T_5$ aur $T_6$ (5th and 6th) sahi hai.",
+    "shortcutTrick": "$\\frac{r}{25-r} = \\frac{1}{4} \\implies r = 5 \\implies$ 5th and 6th."
+  },
+  {
+    "id": "exemplar-11-math-08-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q21",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The coefficients of $x^n$ in the expansions of $(1 + x)^{2n}$ and $(1 + x)^{2n - 1}$ are in the ratio:",
+    "options": [
+      "1 : 2",
+      "1 : 3",
+      "3 : 1",
+      "2 : 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Ratio $= \\frac{^{2n}C_n}{^{2n-1}C_n} = \\frac{(2n)!/(n!n!)}{(2n-1)!/(n!(n-1)!)} = \\frac{2n}{n} = 2 : 1$ (Option D)."
+    ],
+    "hinglishMentorNote": "$n = 1$ put karke check karo: $(1+x)^2$ mein $x$ ka coeff $2$ aur $(1+x)^1$ mein $1$, ratio $2:1$!",
+    "shortcutTrick": "Plug $n = 1$: $2 : 1$."
+  },
+  {
+    "id": "exemplar-11-math-08-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the coefficients of $2$nd, $3$rd and $4$th terms in the expansion of $(1 + x)^n$ are in A.P., then the value of $n$ is:",
+    "numericalAnswer": "(B)",
+    "solutionSteps": [
+      "$2\\cdot{^nC_2} = {^nC_1} + {^nC_3} \\implies n(n - 1) = n + \\frac{n(n - 1)(n - 2)}{6}$.",
+      "Simplifying gives $n^2 - 9n + 14 = 0 \\implies n = 2$ or $n = 7$. Since there must be a $4$th term ($n \\ge 3$), $n = 7$ (Option B)."
+    ],
+    "hinglishMentorNote": "$n = 2$ reject ho jaata hai kyunki $(1+x)^2$ mein 4th term hota hi nahi hai! Isliye $n = 7$.",
+    "shortcutTrick": "$n^2 - 9n + 14 = 0$ with $n \\ge 3 \\implies n = 7$.",
+    "options": [
+      "2",
+      "7",
+      "11",
+      "14"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "exemplar-11-math-08-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q23",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are coefficients of $x^n$ in the expansions of $(1 + x)^{2n}$ and $(1 + x)^{2n - 1}$ respectively, then $\\frac{A}{B}$ equals:",
+    "options": [
+      "1",
+      "2",
+      "1/2",
+      "1/n"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\frac{A}{B} = \\frac{^{2n}C_n}{^{2n-1}C_n} = 2$ (Option B)."
+    ],
+    "hinglishMentorNote": "Q21 ka hi ratio $A/B = 2$ hai.",
+    "shortcutTrick": "Plug $n = 1$: $A = 2, B = 1 \\implies A/B = 2$."
+  },
+  {
+    "id": "exemplar-11-math-08-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q24",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the middle term of $\\left(\\frac{1}{x} + x\\sin x\\right)^{10}$ is equal to $7\\frac{7}{8}$, then the value of $x$ is:",
+    "options": [
+      "2nπ + π/6",
+      "nπ + π/6",
+      "nπ + (-1)^n (π/6)",
+      "nπ + (-1)^n (π/3)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Middle term $T_6 = {^{10}C_5}\\left(\\frac{1}{x}\\right)^5 (x\\sin x)^5 = 252 \\sin^5 x = \\frac{63}{8}$.",
+      "$\\sin^5 x = \\frac{63}{8 \\times 252} = \\frac{1}{32} = \\left(\\frac{1}{2}\\right)^5 \\implies \\sin x = \\frac{1}{2} = \\sin\\frac{\\pi}{6}$.",
+      "General solution: $x = n\\pi + (-1)^n \\frac{\\pi}{6}$ (Option C)."
+    ],
+    "hinglishMentorNote": "$252 \\sin^5 x = 63/8 \\implies \\sin^5 x = 1/32 \\implies \\sin x = 1/2$.",
+    "shortcutTrick": "$\\sin^5 x = 1/32 \\implies \\sin x = 1/2 \\implies x = n\\pi + (-1)^n\\frac{\\pi}{6}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The largest coefficient in the expansion of $(1 + x)^{30}$ is ______________.",
+    "numericalAnswer": "30C15",
+    "solutionSteps": [
+      "For $(1 + x)^n$ with even $n = 30$, the largest binomial coefficient is the middle one: $^{30}C_{15}$."
+    ],
+    "hinglishMentorNote": "Even $n$ mein middle binomial coefficient $^{n}C_{n/2}$ sabse bada hota hai.",
+    "shortcutTrick": "$^{30}C_{15}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The number of terms in the expansion of $(x + y + z)^n$ is ______________.",
+    "numericalAnswer": "(n + 1)(n + 2) / 2",
+    "solutionSteps": [
+      "Using multinomial expansion (or $[x + (y + z)]^n$), the number of distinct terms is $1 + 2 + \\dots + (n + 1) = \\frac{(n + 1)(n + 2)}{2}$."
+    ],
+    "hinglishMentorNote": "Trinomial $(x+y+z)^n$ mein total terms $^{n+2}C_2 = \\frac{(n+1)(n+2)}{2}$ hote hain.",
+    "shortcutTrick": "$^{n + 3 - 1}C_{3 - 1} = \\frac{(n+1)(n+2)}{2}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: In the expansion of $\\left(x^2 - \\frac{1}{x^2}\\right)^{16}$, the value of the constant term is ______________.",
+    "numericalAnswer": "16C8 (= 12870)",
+    "solutionSteps": [
+      "$T_{r+1} = {^{16}C_r}(x^2)^{16-r}(-x^{-2})^r = {^{16}C_r}(-1)^r x^{32 - 4r}$.",
+      "Set $32 - 4r = 0 \\implies r = 8 \\implies T_9 = (-1)^8 {^{16}C_8} = {^{16}C_8} = 12870$."
+    ],
+    "hinglishMentorNote": "$r = 8$ even hai, toh $+{^{16}C_8}$ aayega.",
+    "shortcutTrick": "$r = 16/2 = 8 \\implies {^{16}C_8}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If the seventh terms from the beginning and the end in the expansion of $\\left(\\sqrt[3]{2} + \\frac{1}{\\sqrt[3]{3}}\\right)^n$ are equal, then $n$ equals ______________.",
+    "numericalAnswer": "12",
+    "solutionSteps": [
+      "$T_7 = T_{n-5} \\implies {^nC_6}(2^{1/3})^{n-6}(3^{-1/3})^6 = {^nC_6}(2^{1/3})^6(3^{-1/3})^{n-6}$.",
+      "Thus $6^{(n-12)/3} = 1 \\implies n - 12 = 0 \\implies n = 12$."
+    ],
+    "hinglishMentorNote": "Ratio $= 1$ tabhi hoga jab powers equal hon: $n - 6 = 6 \\implies n = 12$.",
+    "shortcutTrick": "$n - 6 = 6 \\implies n = 12$."
+  },
+  {
+    "id": "exemplar-11-math-08-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The coefficient of $a^{-6}b^4$ in the expansion of $\\left(\\frac{1}{a} - \\frac{2b}{3}\\right)^{10}$ is ______________.",
+    "numericalAnswer": "1120/27",
+    "solutionSteps": [
+      "$T_{r+1} = {^{10}C_r}\\left(\\frac{1}{a}\\right)^{10-r}\\left(-\\frac{2b}{3}\\right)^r$.",
+      "For $a^{-6}b^4$, $r = 4$ (and $10 - r = 6$).",
+      "Coefficient $= {^{10}C_4}\\left(-\\frac{2}{3}\\right)^4 = 210 \\cdot \\frac{16}{81} = \\frac{1120}{27}$."
+    ],
+    "hinglishMentorNote": "$b^4$ se seedha $r = 4$ mil jaata hai, aur $210 \\times 16 / 81 = 1120/27$.",
+    "shortcutTrick": "$^{10}C_4 \\cdot (2/3)^4 = 210 \\cdot \\frac{16}{81} = \\frac{1120}{27}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: Middle term in the expansion of $(a^3 + ba)^{28}$ is ______________.",
+    "numericalAnswer": "28C14 a^56 b^14",
+    "solutionSteps": [
+      "Middle term is $T_{15} = {^{28}C_{14}}(a^3)^{14}(ba)^{14} = {^{28}C_{14}} a^{42 + 14} b^{14} = {^{28}C_{14}} a^{56} b^{14}$."
+    ],
+    "hinglishMentorNote": "$a$ ki powers $42 + 14 = 56$ add hongi!",
+    "shortcutTrick": "$T_{15} = {^{28}C_{14}} a^{56} b^{14}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The ratio of the coefficients of $x^p$ and $x^q$ in the expansion of $(1 + x)^{p+q}$ is ______________.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "$\\frac{^{p+q}C_p}{^{p+q}C_q} = 1$ since $^{p+q}C_p = {^{p+q}C_q}$."
+    ],
+    "hinglishMentorNote": "$^nC_r = {^nC_{n-r}}$ se dono coefficients equal hain, toh ratio $1$.",
+    "shortcutTrick": "$^{p+q}C_p = {^{p+q}C_q} \\implies 1$."
+  },
+  {
+    "id": "exemplar-11-math-08-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The position of the term independent of $x$ in the expansion of $\\left(\\sqrt{\\frac{x}{3}} + \\frac{3}{2x^2}\\right)^{10}$ is ______________.",
+    "numericalAnswer": "Third term (T3)",
+    "solutionSteps": [
+      "Power of $x$ in $T_{r+1}$ is $\\frac{10 - r}{2} - 2r = 0 \\implies 10 - 5r = 0 \\implies r = 2$.",
+      "Thus the term is $T_{2+1} = T_3$ (Third term)."
+    ],
+    "hinglishMentorNote": "$r = 2$ aane ka matlab term position $r + 1 = 3$ (Third term) hai.",
+    "shortcutTrick": "$r = \\frac{10(1/2)}{1/2 + 2} = 2 \\implies T_3$."
+  },
+  {
+    "id": "exemplar-11-math-08-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $25^{15}$ is divided by $13$, the remainder is ______________.",
+    "numericalAnswer": "12",
+    "solutionSteps": [
+      "$25^{15} = (26 - 1)^{15} \\equiv (-1)^{15} = -1 \\equiv 12 \\pmod{13}$."
+    ],
+    "hinglishMentorNote": "$25 = 26 - 1$, toh $(-1)^{15} = -1$, aur positive remainder $13 - 1 = 12$ hota hai.",
+    "shortcutTrick": "$(26 - 1)^{15} \\equiv -1 \\equiv 12 \\pmod{13}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The sum of the series $\\sum_{r=0}^{10} {^{20}C_r}$ is $2^{19} + \\frac{^{19}C_{10}}{2}$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "$2^{20} = \\sum_{r=0}^{20} {^{20}C_r} = 2\\sum_{r=0}^{9} {^{20}C_r} + {^{20}C_{10}}$.",
+      "Thus $\\sum_{r=0}^{10} {^{20}C_r} = 2^{19} + \\frac{^{20}C_{10}}{2}$, NOT $\\frac{^{19}C_{10}}{2}$. Hence False."
+    ],
+    "hinglishMentorNote": "Middle term $^{20}C_{10}$ ka half add hota hai, $^{19}C_{10}$ ka nahi!",
+    "shortcutTrick": "Should be $2^{19} + \\frac{^{20}C_{10}}{2}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The expression $7^9 + 9^7$ is divisible by $64$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$7^9 + 9^7 = (8 - 1)^9 + (8 + 1)^7 = (8^9 - \\dots + 9(8) - 1) + (8^7 + \\dots + 7(8) + 1)$.",
+      "Modulo $64$: $-1 + 72 + 1 + 56 = 128 = 2 \\times 64 \\equiv 0 \\pmod{64}$. Hence True."
+    ],
+    "hinglishMentorNote": "$(8-1)^9 + (8+1)^7$ mein $8^2 = 64$ ke multiples chhod kar sirf $72 - 1 + 56 + 1 = 128$ bachta hai jo $64$ se divisible hai!",
+    "shortcutTrick": "$(-1 + 9\\cdot 8) + (1 + 7\\cdot 8) = 128 \\equiv 0 \\pmod{64}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The number of terms in the expansion of $[(2x + y^3)^4]^7$ is $8$.",
+    "numericalAnswer": "False (it has 29 terms)",
+    "solutionSteps": [
+      "Since $[(2x + y^3)^4]^7 = (2x + y^3)^{28}$, the number of terms is $28 + 1 = 29 \\neq 8$. Hence False."
+    ],
+    "hinglishMentorNote": "Power $4 \\times 7 = 28$ hai, toh total $28 + 1 = 29$ terms honge.",
+    "shortcutTrick": "$(2x + y^3)^{28}$ has $29$ terms."
+  },
+  {
+    "id": "exemplar-11-math-08-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The sum of coefficients of the two middle terms in the expansion of $(1 + x)^{2n-1}$ is equal to $^{2n-1}C_n$.",
+    "numericalAnswer": "False (it equals 2nCn)",
+    "solutionSteps": [
+      "Two middle coefficients are $^{2n-1}C_{n-1}$ and $^{2n-1}C_n$. By Pascal's rule, their sum is $^{2n}C_n$, not $^{2n-1}C_n$. Hence False."
+    ],
+    "hinglishMentorNote": "Pascal rule $^nC_{r-1} + ^nC_r = {^{n+1}C_r}$ se sum $^{2n}C_n$ hota hai.",
+    "shortcutTrick": "$^{2n-1}C_{n-1} + {^{2n-1}C_n} = {^{2n}C_n}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The last two digits of the number $3^{400}$ are $01$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$3^{400} = (3^4)^{100} = 81^{100} = (1 + 80)^{100} = 1 + 100(80) + \\binom{100}{2}(80)^2 + \\dots$.",
+      "Every term after $1$ is a multiple of $100$, so the last two digits are $01$ (True)."
+    ],
+    "hinglishMentorNote": "$3^4 = 81 = 1 + 80$ likhne par $100 \\times 80 = 8000$ aur aage ke sabhi terms $100$ se divisible hote hain!",
+    "shortcutTrick": "$81^{100} = (1 + 80)^{100} \\equiv 1 \\pmod{100}$."
+  },
+  {
+    "id": "exemplar-11-math-08-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If the expansion of $\\left(x^2 - \\frac{1}{x}\\right)^n$ contains a term independent of $x$, then $n$ is a multiple of $2$.",
+    "numericalAnswer": "False (n must be a multiple of 3)",
+    "solutionSteps": [
+      "Power of $x$ in $T_{r+1}$ is $2(n - r) - r = 2n - 3r$. Setting $2n - 3r = 0 \\implies 2n = 3r$, so $n$ must be a multiple of $3$ (not necessarily $2$). Hence False."
+    ],
+    "hinglishMentorNote": "$2n = 3r$ se $n$ ka $3$ ka multiple hona zaroori hai (jaise $n = 3$), $2$ ka nahi.",
+    "shortcutTrick": "$2n = 3r \\implies 3 \\mid n$."
+  },
+  {
+    "id": "exemplar-11-math-08-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-08",
+    "chapterName": "Binomial Theorem",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 8 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Number of terms in the expansion of $(a + b)^n$, where $n \\in \\mathbb{N}$, is one less than the power $n$.",
+    "numericalAnswer": "False (it is n + 1, one more than n)",
+    "solutionSteps": [
+      "$(a + b)^n$ has $n + 1$ terms, which is one MORE than $n$, not one less. Hence False."
+    ],
+    "hinglishMentorNote": "$(a+b)^n$ mein $n + 1$ terms hote hain.",
+    "shortcutTrick": "Number of terms $= n + 1$."
+  }
+]

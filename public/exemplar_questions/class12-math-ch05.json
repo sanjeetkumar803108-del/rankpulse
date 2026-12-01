@@ -1,0 +1,2141 @@
+[
+  {
+    "id": "exemplar-12-math-05-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Examine the continuity of the function $f(x) = x^3 + 2x^2 - 1$ at $x = 1$.",
+    "numericalAnswer": "Continuous at $x = 1$",
+    "solutionSteps": [
+      "Polynomial functions are continuous everywhere on $\\mathbb{R}$.",
+      "Specifically, $\\lim_{x \\to 1} (x^3 + 2x^2 - 1) = 1 + 2 - 1 = 2 = f(1)$, so $f$ is continuous at $x = 1$."
+    ],
+    "hinglishMentorNote": "Har polynomial function apne poore domain $\\mathbb{R}$ par continuous hota hai.",
+    "shortcutTrick": "$\\lim_{x\\to 1} f(x) = f(1) = 2$."
+  },
+  {
+    "id": "exemplar-12-math-05-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine whether $f(x) = \\begin{cases} 3x + 5, & \\text{if } x \\ge 2 \\\\ x^2, & \\text{if } x < 2 \\end{cases}$ is continuous or discontinuous at $x = 2$.",
+    "numericalAnswer": "Discontinuous at $x = 2$",
+    "solutionSteps": [
+      "LHL at $x = 2$: $\\lim_{x \\to 2^-} x^2 = 4$.",
+      "RHL at $x = 2$: $\\lim_{x \\to 2^+} (3x + 5) = 11$.",
+      "Since LHL $\\neq$ RHL, $f$ is discontinuous at $x = 2$."
+    ],
+    "hinglishMentorNote": "LHL ($4$) aur RHL ($11$) barabar nahi hain, isliye function discontinuous hai.",
+    "shortcutTrick": "LHL $= 4 \\neq 11 =$ RHL."
+  },
+  {
+    "id": "exemplar-12-math-05-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine whether $f(x) = \\begin{cases} \\frac{1 - \\cos 2x}{x^2}, & \\text{if } x \\neq 0 \\\\ 5, & \\text{if } x = 0 \\end{cases}$ is continuous or discontinuous at $x = 0$.",
+    "numericalAnswer": "Discontinuous at $x = 0$",
+    "solutionSteps": [
+      "$\\lim_{x \\to 0} f(x) = \\lim_{x \\to 0} \\frac{2\\sin^2 x}{x^2} = 2 \\left(\\lim_{x \\to 0} \\frac{\\sin x}{x}\\right)^2 = 2$.",
+      "Since $\\lim_{x \\to 0} f(x) = 2 \\neq 5 = f(0)$, $f$ is discontinuous at $x = 0$."
+    ],
+    "hinglishMentorNote": "Limit exist karti hai ($2$), par $f(0) = 5$ ke equal nahi hai (removable discontinuity).",
+    "shortcutTrick": "$\\frac{1-\\cos 2x}{x^2} \\to 2 \\neq 5$."
+  },
+  {
+    "id": "exemplar-12-math-05-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine whether $f(x) = \\begin{cases} \\frac{2x^2 - 3x - 2}{x - 2}, & \\text{if } x \\neq 2 \\\\ 5, & \\text{if } x = 2 \\end{cases}$ is continuous or discontinuous at $x = 2$.",
+    "numericalAnswer": "Continuous at $x = 2$",
+    "solutionSteps": [
+      "Factor numerator: $2x^2 - 3x - 2 = (2x + 1)(x - 2)$.",
+      "$\\lim_{x \\to 2} f(x) = \\lim_{x \\to 2} (2x + 1) = 5 = f(2)$.",
+      "Hence $f$ is continuous at $x = 2$."
+    ],
+    "hinglishMentorNote": "Factor $(x-2)$ cancel hone ke baad limit $5$ aati hai jo $f(2)$ ke equal hai.",
+    "shortcutTrick": "$(2x+1)|_{x=2} = 5 = f(2)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine whether $f(x) = \\begin{cases} \\frac{|x - 4|}{2(x - 4)}, & \\text{if } x \\neq 4 \\\\ 0, & \\text{if } x = 4 \\end{cases}$ is continuous or discontinuous at $x = 4$.",
+    "numericalAnswer": "Discontinuous at $x = 4$",
+    "solutionSteps": [
+      "LHL at $x = 4$: $\\lim_{x \\to 4^-} \\frac{-(x-4)}{2(x-4)} = -\\frac{1}{2}$.",
+      "RHL at $x = 4$: $\\lim_{x \\to 4^+} \\frac{x-4}{2(x-4)} = \\frac{1}{2}$.",
+      "Since LHL $\\neq$ RHL, $f$ is discontinuous at $x = 4$."
+    ],
+    "hinglishMentorNote": "Signum-type function $|x-4|/(x-4)$ par jump discontinuity hoti hai.",
+    "shortcutTrick": "LHL $= -1/2 \\neq +1/2 =$ RHL."
+  },
+  {
+    "id": "exemplar-12-math-05-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine whether $f(x) = \\begin{cases} x \\cos\\left(\\frac{1}{x}\\right), & \\text{if } x \\neq 0 \\\\ 0, & \\text{if } x = 0 \\end{cases}$ is continuous or discontinuous at $x = 0$.",
+    "numericalAnswer": "Continuous at $x = 0$",
+    "solutionSteps": [
+      "Since $|\\cos(1/x)| \\le 1$, we have $-|x| \\le x\\cos(1/x) \\le |x|$.",
+      "By the Squeeze Theorem, $\\lim_{x \\to 0} x\\cos(1/x) = 0 = f(0)$.",
+      "Hence $f$ is continuous at $x = 0$."
+    ],
+    "hinglishMentorNote": "$\\cos(1/x)$ bounded ($[-1,1]$) hai aur $x \\to 0$ hai, isliye product $0$ par jaata hai.",
+    "shortcutTrick": "$0 \\times \\text{bounded} = 0 = f(0)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine whether $f(x) = \\begin{cases} (x - a) \\sin\\left(\\frac{1}{x - a}\\right), & \\text{if } x \\neq a \\\\ 0, & \\text{if } x = a \\end{cases}$ is continuous or discontinuous at $x = a$.",
+    "numericalAnswer": "Continuous at $x = a$",
+    "solutionSteps": [
+      "Since $|\\sin\\left(\\frac{1}{x-a}\\right)| \\le 1$, we have $|f(x)| \\le |x - a| \\to 0$ as $x \\to a$.",
+      "Thus $\\lim_{x \\to a} f(x) = 0 = f(a)$, so $f$ is continuous at $x = a$."
+    ],
+    "hinglishMentorNote": "Squeeze theorem se limit $0 = f(a)$ aati hai.",
+    "shortcutTrick": "$(x - a) \\to 0$ and $\\sin(\\cdot) \\in [-1, 1] \\implies \\lim = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine whether $f(x) = \\begin{cases} \\frac{e^{1/x}}{1 + e^{1/x}}, & \\text{if } x \\neq 0 \\\\ 0, & \\text{if } x = 0 \\end{cases}$ is continuous or discontinuous at $x = 0$.",
+    "numericalAnswer": "Discontinuous at $x = 0$",
+    "solutionSteps": [
+      "LHL: as $x \\to 0^-$, $1/x \\to -\\infty$, so $e^{1/x} \\to 0$ and $\\lim_{x \\to 0^-} f(x) = \\frac{0}{1+0} = 0$.",
+      "RHL: as $x \\to 0^+$, $1/x \\to +\\infty$, so $\\lim_{x \\to 0^+} \\frac{1}{e^{-1/x} + 1} = \\frac{1}{0 + 1} = 1$.",
+      "Since LHL $\\neq$ RHL, $f$ is discontinuous at $x = 0$."
+    ],
+    "hinglishMentorNote": "$x \\to 0^-$ par $e^{1/x} \\to 0$ aur $x \\to 0^+$ par $e^{1/x} \\to \\infty$ hota hai.",
+    "shortcutTrick": "LHL $= 0$, RHL $= 1 \\implies$ Discontinuous."
+  },
+  {
+    "id": "exemplar-12-math-05-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine whether $f(x) = \\begin{cases} \\frac{x^2}{2}, & \\text{if } 0 \\le x \\le 1 \\\\ 2x^2 - 3x + \\frac{3}{2}, & \\text{if } 1 < x \\le 2 \\end{cases}$ is continuous at $x = 1$.",
+    "numericalAnswer": "Continuous at $x = 1$",
+    "solutionSteps": [
+      "$f(1) = \\frac{1^2}{2} = \\frac{1}{2}$ and LHL $= \\lim_{x \\to 1^-} \\frac{x^2}{2} = \\frac{1}{2}$.",
+      "RHL $= \\lim_{x \\to 1^+} (2x^2 - 3x + \\frac{3}{2}) = 2 - 3 + \\frac{3}{2} = \\frac{1}{2}$.",
+      "Since LHL $= $ RHL $= f(1) = \\frac{1}{2}$, $f$ is continuous at $x = 1$."
+    ],
+    "hinglishMentorNote": "Dono pieces $x=1$ par value $\\frac{1}{2}$ dete hain, isliye continuous hai.",
+    "shortcutTrick": "LHL $= 1/2 = $ RHL $= f(1)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Determine whether $f(x) = |x| + |x - 1|$ is continuous at $x = 1$.",
+    "numericalAnswer": "Continuous at $x = 1$",
+    "solutionSteps": [
+      "Both $|x|$ and $|x - 1|$ are continuous everywhere on $\\mathbb{R}$.",
+      "The sum of two continuous functions is continuous, so $f(x)$ is continuous at $x = 1$ (with $f(1) = 1$)."
+    ],
+    "hinglishMentorNote": "Modulus functions har jagah continuous hote hain (differentiable nahi hote corners par, par continuous hamesha hote hain).",
+    "shortcutTrick": "Sum of continuous functions is continuous."
+  },
+  {
+    "id": "exemplar-12-math-05-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $k$ so that $f(x) = \\begin{cases} 3x - 8, & \\text{if } x \\le 5 \\\\ 2k, & \\text{if } x > 5 \\end{cases}$ is continuous at $x = 5$.",
+    "numericalAnswer": "$k = \\frac{7}{2}$",
+    "solutionSteps": [
+      "For continuity at $x = 5$, $\\lim_{x \\to 5^-} f(x) = \\lim_{x \\to 5^+} f(x) = f(5)$.",
+      "$f(5) = 3(5) - 8 = 7$, and RHL $= 2k$.",
+      "Thus $2k = 7 \\implies k = \\frac{7}{2}$."
+    ],
+    "hinglishMentorNote": "LHL aur RHL ko equate karke $k$ nikalo.",
+    "shortcutTrick": "$3(5) - 8 = 2k \\implies k = 7/2$."
+  },
+  {
+    "id": "exemplar-12-math-05-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $k$ so that $f(x) = \\begin{cases} \\frac{2^{x+2} - 16}{4^x - 16}, & \\text{if } x \\neq 2 \\\\ k, & \\text{if } x = 2 \\end{cases}$ is continuous at $x = 2$.",
+    "numericalAnswer": "$k = \\frac{1}{2}$",
+    "solutionSteps": [
+      "Write $4^x = (2^x)^2$: $\\frac{4 \\cdot 2^x - 16}{(2^x - 4)(2^x + 4)} = \\frac{4(2^x - 4)}{(2^x - 4)(2^x + 4)} = \\frac{4}{2^x + 4}$ for $x \\neq 2$.",
+      "Taking the limit as $x \\to 2$: $k = \\lim_{x \\to 2} \\frac{4}{2^x + 4} = \\frac{4}{4 + 4} = \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "$4^x - 16 = (2^x - 4)(2^x + 4)$ factorize karne par $(2^x - 4)$ cancel ho jaata hai.",
+    "shortcutTrick": "L’Hôpital’s rule: $\\frac{4 \\cdot 2^x \\ln 2}{4^x \\ln 4}\\big|_{x=2} = \\frac{16 \\ln 2}{16(2\\ln 2)} = \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $k$ so that $f(x) = \\begin{cases} \\frac{\\sqrt{1 + kx} - \\sqrt{1 - kx}}{x}, & \\text{if } -1 \\le x < 0 \\\\ \\frac{2x + 1}{x - 1}, & \\text{if } 0 \\le x \\le 1 \\end{cases}$ is continuous at $x = 0$.",
+    "numericalAnswer": "$k = -1$",
+    "solutionSteps": [
+      "LHL at $x = 0$: rationalize numerator to get $\\lim_{x \\to 0^-} \\frac{2kx}{x(\\sqrt{1+kx} + \\sqrt{1-kx})} = \\frac{2k}{2} = k$.",
+      "RHL $= f(0) = \\frac{0 + 1}{0 - 1} = -1$.",
+      "For continuity, $k = -1$."
+    ],
+    "hinglishMentorNote": "Numerator rationalize karne par $x$ cancel ho jaata hai aur LHL $= k$ aata hai.",
+    "shortcutTrick": "LHL $= k = f(0) = -1$."
+  },
+  {
+    "id": "exemplar-12-math-05-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $k$ so that $f(x) = \\begin{cases} \\frac{1 - \\cos kx}{x \\sin x}, & \\text{if } x \\neq 0 \\\\ \\frac{1}{2}, & \\text{if } x = 0 \\end{cases}$ is continuous at $x = 0$.",
+    "numericalAnswer": "$k = \\pm 1$",
+    "solutionSteps": [
+      "$\\lim_{x \\to 0} \\frac{1 - \\cos kx}{x \\sin x} = \\lim_{x \\to 0} \\frac{2\\sin^2(kx/2)}{x^2} \\cdot \\frac{x}{\\sin x} = 2 \\left(\\frac{k}{2}\\right)^2 \\cdot 1 = \\frac{k^2}{2}$.",
+      "Equating to $f(0) = \\frac{1}{2}$ gives $\\frac{k^2}{2} = \\frac{1}{2} \\implies k^2 = 1 \\implies k = \\pm 1$."
+    ],
+    "hinglishMentorNote": "$1 - \\cos kx \\approx \\frac{k^2 x^2}{2}$ aur $x\\sin x \\approx x^2$, toh limit $\\frac{k^2}{2}$ aati hai.",
+    "shortcutTrick": "$k^2 / 2 = 1/2 \\implies k = \\pm 1$."
+  },
+  {
+    "id": "exemplar-12-math-05-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that the function $f$ defined by $f(x) = \\begin{cases} \\frac{x}{|x| + 2x^2}, & \\text{if } x \\neq 0 \\\\ k, & \\text{if } x = 0 \\end{cases}$ remains discontinuous at $x = 0$, regardless of the choice of $k$.",
+    "numericalAnswer": "Proven: LHL $= -1 \\neq 1 =$ RHL, so $f$ is discontinuous for every $k$.",
+    "solutionSteps": [
+      "For $x < 0$, $|x| = -x$, so LHL $= \\lim_{x \\to 0^-} \\frac{x}{-x + 2x^2} = \\lim_{x \\to 0^-} \\frac{1}{-1 + 2x} = -1$.",
+      "For $x > 0$, $|x| = x$, so RHL $= \\lim_{x \\to 0^+} \\frac{x}{x + 2x^2} = \\lim_{x \\to 0^+} \\frac{1}{1 + 2x} = 1$.",
+      "Since LHL $\\neq$ RHL, $\\lim_{x \\to 0} f(x)$ does not exist, so $f$ is discontinuous at $x = 0$ regardless of $k$."
+    ],
+    "hinglishMentorNote": "LHL aur RHL alag-alag hone par $k$ ki koi bhi value function ko continuous nahi bana sakti.",
+    "shortcutTrick": "LHL $= -1 \\neq +1 =$ RHL."
+  },
+  {
+    "id": "exemplar-12-math-05-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the values of $a$ and $b$ such that the function $f$ defined by $f(x) = \\begin{cases} \\frac{x - 4}{|x - 4|} + a, & \\text{if } x < 4 \\\\ a + b, & \\text{if } x = 4 \\\\ \\frac{x - 4}{|x - 4|} + b, & \\text{if } x > 4 \\end{cases}$ is a continuous function at $x = 4$.",
+    "numericalAnswer": "$a = 1, b = -1$",
+    "solutionSteps": [
+      "LHL at $x = 4$: $\\lim_{x \\to 4^-} \\left(\\frac{x-4}{-(x-4)} + a\\right) = -1 + a$.",
+      "RHL at $x = 4$: $\\lim_{x \\to 4^+} \\left(\\frac{x-4}{x-4} + b\\right) = 1 + b$.",
+      "Equating LHL $= f(4) = $ RHL: $a - 1 = a + b \\implies b = -1$, and $1 + b = a + b \\implies a = 1$."
+    ],
+    "hinglishMentorNote": "LHL $= f(4)$ se $b = -1$ aur RHL $= f(4)$ se $a = 1$ milta hai.",
+    "shortcutTrick": "$a - 1 = a + b \\implies b = -1$; $b + 1 = a + b \\implies a = 1$."
+  },
+  {
+    "id": "exemplar-12-math-05-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Given the function $f(x) = \\frac{1}{x + 2}$. Find the points of discontinuity of the composite function $y = f(f(x))$.",
+    "numericalAnswer": "Discontinuous at $x = -2$ and $x = -\\frac{5}{2}$",
+    "solutionSteps": [
+      "For $f(x)$ to be defined, $x \\neq -2$.",
+      "$f(f(x)) = \\frac{1}{f(x) + 2} = \\frac{1}{\\frac{1}{x+2} + 2} = \\frac{x + 2}{2x + 5}$, which is undefined when $2x + 5 = 0 \\implies x = -\\frac{5}{2}$.",
+      "Hence the points of discontinuity are $x = -2$ and $x = -\\frac{5}{2}$."
+    ],
+    "hinglishMentorNote": "Composite function mein inner function ka discontinuity point ($x=-2$) bhi include karna zaroori hai!",
+    "shortcutTrick": "Check both $x + 2 = 0$ and $f(x) + 2 = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find all points of discontinuity of the function $f(t) = \\frac{1}{t^2 + t - 2}$, where $t = \\frac{1}{x - 1}$.",
+    "numericalAnswer": "Discontinuous at $x = 1, \\frac{1}{2}, 2$",
+    "solutionSteps": [
+      "First, $t = \\frac{1}{x - 1}$ is discontinuous at $x = 1$.",
+      "Next, $f(t) = \\frac{1}{(t + 2)(t - 1)}$ is discontinuous at $t = 1$ and $t = -2$.",
+      "$t = 1 \\implies \\frac{1}{x - 1} = 1 \\implies x = 2$; $t = -2 \\implies \\frac{1}{x - 1} = -2 \\implies x = \\frac{1}{2}$.",
+      "Thus the points of discontinuity are $x = 1, \\frac{1}{2}, 2$."
+    ],
+    "hinglishMentorNote": "Inner function ($x=1$) aur outer function ($t=1, -2$) dono ke singularities nikalo.",
+    "shortcutTrick": "$x-1 = 0 \\to x=1$; $t=1 \\to x=2$; $t=-2 \\to x=1/2$."
+  },
+  {
+    "id": "exemplar-12-math-05-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the function $f(x) = |\\sin x + \\cos x|$ is continuous at $x = \\pi$.",
+    "numericalAnswer": "Proven: $\\lim_{x \\to \\pi} f(x) = 1 = f(\\pi)$.",
+    "solutionSteps": [
+      "Let $g(x) = \\sin x + \\cos x$ and $h(t) = |t|$. Both $g$ and $h$ are continuous everywhere on $\\mathbb{R}$.",
+      "Therefore $f(x) = (h \\circ g)(x) = |\\sin x + \\cos x|$ is continuous everywhere, and in particular at $x = \\pi$ (where $\\lim_{x \\to \\pi} |\\sin x + \\cos x| = |0 - 1| = 1 = f(\\pi)$)."
+    ],
+    "hinglishMentorNote": "Continuous functions ka composition hamesha continuous hota hai.",
+    "shortcutTrick": "$|\\sin\\pi + \\cos\\pi| = 1 = \\lim_{x\\to\\pi} f(x)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Examine the differentiability of $f$ at $x = 2$, where $f(x) = \\begin{cases} x[x], & \\text{if } 0 \\le x < 2 \\\\ (x - 1)x, & \\text{if } 2 \\le x < 3 \\end{cases}$.",
+    "numericalAnswer": "Not differentiable at $x = 2$",
+    "solutionSteps": [
+      "At $x = 2$, $f(2) = (2 - 1)(2) = 2$.",
+      "LHD $= \\lim_{h \\to 0^-} \\frac{f(2+h) - f(2)}{h} = \\lim_{h \\to 0^-} \\frac{(2+h)[2+h] - 2}{h} = \\lim_{h \\to 0^-} \\frac{(2+h)(1) - 2}{h} = 1$.",
+      "RHD $= \\lim_{h \\to 0^+} \\frac{f(2+h) - f(2)}{h} = \\lim_{h \\to 0^+} \\frac{(1+h)(2+h) - 2}{h} = \\lim_{h \\to 0^+} (3 + h) = 3$.",
+      "Since LHD $\\neq$ RHD, $f$ is not differentiable at $x = 2$."
+    ],
+    "hinglishMentorNote": "$2^-$ par $[x] = 1$ hota hai, isliye LHD $= 1$ aata hai jabki RHD $= 3$ hai.",
+    "shortcutTrick": "LHD $= 1 \\neq 3 =$ RHD."
+  },
+  {
+    "id": "exemplar-12-math-05-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Examine the differentiability of $f$ at $x = 0$, where $f(x) = \\begin{cases} x^2 \\sin\\left(\\frac{1}{x}\\right), & \\text{if } x \\neq 0 \\\\ 0, & \\text{if } x = 0 \\end{cases}$.",
+    "numericalAnswer": "Differentiable at $x = 0$ (with $f'(0) = 0$)",
+    "solutionSteps": [
+      "$f'(0) = \\lim_{h \\to 0} \\frac{f(h) - f(0)}{h} = \\lim_{h \\to 0} \\frac{h^2 \\sin(1/h) - 0}{h} = \\lim_{h \\to 0} h \\sin(1/h) = 0$.",
+      "Since the limit exists finitely, $f$ is differentiable at $x = 0$."
+    ],
+    "hinglishMentorNote": "$x^2 \\sin(1/x)$ zero par differentiable hai (par iska derivative continuous nahi hai).",
+    "shortcutTrick": "$\\lim_{h\\to 0} h \\sin(1/h) = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Examine the differentiability of $f$ at $x = 2$, where $f(x) = \\begin{cases} x + 1, & \\text{if } x \\le 2 \\\\ 5 - x, & \\text{if } x > 2 \\end{cases}$.",
+    "numericalAnswer": "Not differentiable at $x = 2$",
+    "solutionSteps": [
+      "Here $f(2) = 3$. LHD $= \\lim_{h \\to 0^-} \\frac{(2+h+1) - 3}{h} = 1$.",
+      "RHD $= \\lim_{h \\to 0^+} \\frac{(5 - (2+h)) - 3}{h} = -1$.",
+      "Since LHD $\\neq$ RHD, $f$ is not differentiable at $x = 2$."
+    ],
+    "hinglishMentorNote": "Slope $x=2$ par $+1$ se $-1$ par jump kar raha hai (sharp corner).",
+    "shortcutTrick": "LHD $= 1 \\neq -1 =$ RHD."
+  },
+  {
+    "id": "exemplar-12-math-05-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $f(x) = |x - 5|$ is continuous but not differentiable at $x = 5$.",
+    "numericalAnswer": "Proven: continuous at $x = 5$, LHD $= -1 \\neq 1 =$ RHD.",
+    "solutionSteps": [
+      "Continuity: $\\lim_{x \\to 5} |x - 5| = 0 = f(5)$, so $f$ is continuous at $x = 5$.",
+      "Differentiability: LHD $= \\lim_{h \\to 0^-} \\frac{|h|}{h} = -1$, while RHD $= \\lim_{h \\to 0^+} \\frac{|h|}{h} = 1$.",
+      "Since LHD $\\neq$ RHD, $f$ is not differentiable at $x = 5$."
+    ],
+    "hinglishMentorNote": "Vertex par modulus function continuous hota hai par differentiable nahi.",
+    "shortcutTrick": "Sharp corner at $x = 5$: LHD $= -1 \\neq +1 =$ RHD."
+  },
+  {
+    "id": "exemplar-12-math-05-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A function $f : \\mathbb{R} \\to \\mathbb{R}$ satisfies the equation $f(x + y) = f(x) f(y)$ for all $x, y \\in \\mathbb{R}$, $f(x) \\neq 0$. Suppose that the function is differentiable at $x = 0$ and $f'(0) = 2$. Prove that $f'(x) = 2 f(x)$.",
+    "numericalAnswer": "Proven: $f'(x) = f(x) f'(0) = 2f(x)$.",
+    "solutionSteps": [
+      "Putting $x = y = 0$: $f(0) = f(0)^2$. Since $f(0) \\neq 0$, we get $f(0) = 1$.",
+      "By first principles: $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h} = \\lim_{h \\to 0} \\frac{f(x)f(h) - f(x)}{h} = f(x) \\lim_{h \\to 0} \\frac{f(h) - f(0)}{h}$.",
+      "Thus $f'(x) = f(x) \\cdot f'(0) = 2 f(x)$."
+    ],
+    "hinglishMentorNote": "Functional equation $f(x+y) = f(x)f(y)$ exponential function $e^{2x}$ ko represent karti hai.",
+    "shortcutTrick": "$f'(x) = f(x)f'(0) = 2f(x)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $2^{\\cos^2 x}$ with respect to $x$.",
+    "numericalAnswer": "$-2^{\\cos^2 x} (\\log 2) \\sin 2x$",
+    "solutionSteps": [
+      "Let $y = 2^{\\cos^2 x}$. By chain rule: $\\frac{dy}{dx} = 2^{\\cos^2 x} \\log 2 \\cdot \\frac{d}{dx}(\\cos^2 x)$.",
+      "$\\frac{d}{dx}(\\cos^2 x) = 2\\cos x (-\\sin x) = -\\sin 2x$.",
+      "Hence $\\frac{dy}{dx} = -2^{\\cos^2 x} (\\log 2) \\sin 2x$."
+    ],
+    "hinglishMentorNote": "$\\frac{d}{dx}(a^u) = a^u (\\log a) \\frac{du}{dx}$ lagao.",
+    "shortcutTrick": "$2\\cos x(-\\sin x) = -\\sin 2x$."
+  },
+  {
+    "id": "exemplar-12-math-05-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\frac{8^x}{x^8}$ with respect to $x$.",
+    "numericalAnswer": "$\\frac{8^x}{x^9}(x \\log 8 - 8)$",
+    "solutionSteps": [
+      "Using quotient rule: $\\frac{d}{dx}\\left(\\frac{8^x}{x^8}\\right) = \\frac{x^8 \\cdot 8^x \\log 8 - 8^x \\cdot 8x^7}{x^{16}}$.",
+      "Factor out $8^x x^7$: $\\frac{8^x (x \\log 8 - 8)}{x^9}$."
+    ],
+    "hinglishMentorNote": "Logarithmic differentiation ya quotient rule dono se aasani se ho jaata hai.",
+    "shortcutTrick": "$y' = y(\\log 8 - \\frac{8}{x})$."
+  },
+  {
+    "id": "exemplar-12-math-05-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\log\\left(x + \\sqrt{x^2 + a}\\right)$ with respect to $x$.",
+    "numericalAnswer": "$\\frac{1}{\\sqrt{x^2 + a}}$",
+    "solutionSteps": [
+      "Let $y = \\log(x + \\sqrt{x^2 + a})$.",
+      "$\\frac{dy}{dx} = \\frac{1}{x + \\sqrt{x^2 + a}} \\cdot \\left(1 + \\frac{2x}{2\\sqrt{x^2 + a}}\\right) = \\frac{1}{x + \\sqrt{x^2 + a}} \\cdot \\frac{\\sqrt{x^2 + a} + x}{\\sqrt{x^2 + a}} = \\frac{1}{\\sqrt{x^2 + a}}$."
+    ],
+    "hinglishMentorNote": "Yeh $\\int \\frac{dx}{\\sqrt{x^2+a}}$ ka standard antiderivative hai!",
+    "shortcutTrick": "Term $(x + \\sqrt{x^2+a})$ cancels out cleanly."
+  },
+  {
+    "id": "exemplar-12-math-05-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\log\\left[\\log(\\log x^5)\\right]$ with respect to $x$.",
+    "numericalAnswer": "$\\frac{5}{x (\\log x^5) \\log(\\log x^5)} = \\frac{1}{x \\log x \\cdot \\log(5\\log x)}$",
+    "solutionSteps": [
+      "Apply chain rule repeatedly:",
+      "$\\frac{dy}{dx} = \\frac{1}{\\log(\\log x^5)} \\cdot \\frac{1}{\\log x^5} \\cdot \\frac{5x^4}{x^5} = \\frac{5}{x \\log(x^5) \\log(\\log x^5)}$."
+    ],
+    "hinglishMentorNote": "Outer $\\log$ se lekar andar $x^5$ tak chain rule lagao.",
+    "shortcutTrick": "$\\log x^5 = 5\\log x$, so $\\frac{d}{dx}(\\log x^5) = \\frac{5}{x}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\sin(x^2) + \\cos^2 x$ with respect to $x$.",
+    "numericalAnswer": "$2x\\cos(x^2) - \\sin 2x$",
+    "solutionSteps": [
+      "Let $y = \\sin(x^2) + \\cos^2 x$.",
+      "Differentiating the first term using the chain rule: $\\frac{d}{dx}(\\sin(x^2)) = \\cos(x^2) \\cdot 2x = 2x\\cos(x^2)$.",
+      "Differentiating the second term using the chain rule: $\\frac{d}{dx}(\\cos^2 x) = 2\\cos x(-\\sin x) = -\\sin 2x$.",
+      "Adding both derivatives gives $\\frac{dy}{dx} = 2x\\cos(x^2) - \\sin 2x$."
+    ],
+    "hinglishMentorNote": "$\\sin(x^2)$ mein angle $x^2$ ka derivative $2x$ aata hai, jabki $\\cos^2 x$ mein power rule lagta hai.",
+    "shortcutTrick": "$(\\sin x^2)' = 2x\\cos x^2$, $(\\cos^2 x)' = -\\sin 2x$."
+  },
+  {
+    "id": "exemplar-12-math-05-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\sin^n(ax^2 + bx + c)$ with respect to $x$.",
+    "numericalAnswer": "$n(2ax + b)\\sin^{n-1}(ax^2 + bx + c)\\cos(ax^2 + bx + c)$",
+    "solutionSteps": [
+      "By chain rule: $\\frac{d}{dx}[\\sin^n(u)] = n\\sin^{n-1}(u)\\cos(u)\\frac{du}{dx}$ where $u = ax^2 + bx + c$.",
+      "Since $\\frac{du}{dx} = 2ax + b$, the derivative is $n(2ax + b)\\sin^{n-1}(ax^2 + bx + c)\\cos(ax^2 + bx + c)$."
+    ],
+    "hinglishMentorNote": "Teen layers ka chain rule: power $n$, $\\sin$, aur quadratic $ax^2+bx+c$.",
+    "shortcutTrick": "$n\\sin^{n-1}(u)\\cos(u) \\cdot u'$."
+  },
+  {
+    "id": "exemplar-12-math-05-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\cos(\\tan\\sqrt{x + 1})$ with respect to $x$.",
+    "numericalAnswer": "$-\\frac{\\sin(\\tan\\sqrt{x+1}) \\sec^2\\sqrt{x+1}}{2\\sqrt{x+1}}$",
+    "solutionSteps": [
+      "By chain rule: $\\frac{d}{dx}\\cos(\\tan\\sqrt{x+1}) = -\\sin(\\tan\\sqrt{x+1}) \\cdot \\sec^2(\\sqrt{x+1}) \\cdot \\frac{1}{2\\sqrt{x+1}}$."
+    ],
+    "hinglishMentorNote": "Four-layer chain rule: $\\cos \\to \\tan \\to \\sqrt{\\cdot} \\to x+1$.",
+    "shortcutTrick": "Multiply derivatives layer by layer from outside in."
+  },
+  {
+    "id": "exemplar-12-math-05-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\sin x^2 + \\sin^2 x + \\sin^2(x^2)$ with respect to $x$.",
+    "numericalAnswer": "$2x\\cos(x^2) + \\sin 2x + 2x\\sin(2x^2)$",
+    "solutionSteps": [
+      "$\\frac{d}{dx}(\\sin x^2) = 2x\\cos(x^2)$.",
+      "$\\frac{d}{dx}(\\sin^2 x) = 2\\sin x\\cos x = \\sin 2x$.",
+      "$\\frac{d}{dx}(\\sin^2(x^2)) = 2\\sin(x^2)\\cos(x^2)\\cdot 2x = 2x\\sin(2x^2)$."
+    ],
+    "hinglishMentorNote": "Teeno terms ko alag-alag differentiate karke add karo.",
+    "shortcutTrick": "$2\\sin\\theta\\cos\\theta = \\sin 2\\theta$."
+  },
+  {
+    "id": "exemplar-12-math-05-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q34",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $(\\sin x)^{\\cos x}$ with respect to $x$.",
+    "numericalAnswer": "$(\\sin x)^{\\cos x}[\\cos x \\cot x - \\sin x \\log(\\sin x)]$",
+    "solutionSteps": [
+      "Let $y = (\\sin x)^{\\cos x}$. Taking $\\log$: $\\log y = \\cos x \\log(\\sin x)$.",
+      "Differentiate w.r.t. $x$: $\\frac{1}{y}\\frac{dy}{dx} = \\cos x \\cdot \\frac{\\cos x}{\\sin x} - \\sin x \\log(\\sin x)$.",
+      "Thus $\\frac{dy}{dx} = (\\sin x)^{\\cos x}[\\cos x \\cot x - \\sin x \\log(\\sin x)]$."
+    ],
+    "hinglishMentorNote": "Variable power variable $f(x)^{g(x)}$ dekhte hi logarithmic differentiation lagao.",
+    "shortcutTrick": "$\\frac{d}{dx}(u^v) = u^v\\left(\\frac{v u'}{u} + v'\\log u\\right)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\sin^m x \\cdot \\cos^n x$ with respect to $x$.",
+    "numericalAnswer": "$\\sin^{m-1} x \\cos^{n-1} x (m\\cos^2 x - n\\sin^2 x)$",
+    "solutionSteps": [
+      "By product rule: $\\frac{d}{dx}(\\sin^m x \\cos^n x) = m\\sin^{m-1}x\\cos x\\cdot\\cos^n x + \\sin^m x\\cdot n\\cos^{n-1}x(-\\sin x)$.",
+      "Factor $\\sin^{m-1}x\\cos^{n-1}x$ (or $\\sin^m x\\cos^n x$): $\\sin^m x \\cos^n x (m\\cot x - n\\tan x)$."
+    ],
+    "hinglishMentorNote": "Product rule ya $\\log y = m\\log\\sin x + n\\log\\cos x$ dono se same answer aata hai.",
+    "shortcutTrick": "$y' = y(m\\cot x - n\\tan x)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $(x + 1)^2 (x + 2)^3 (x + 3)^4$ with respect to $x$.",
+    "numericalAnswer": "$(x+1)(x+2)^2(x+3)^3(9x^2 + 34x + 29)$",
+    "solutionSteps": [
+      "Let $y = (x+1)^2(x+2)^3(x+3)^4$. Taking $\\log$: $\\log y = 2\\log(x+1) + 3\\log(x+2) + 4\\log(x+3)$.",
+      "Differentiate: $\\frac{1}{y}\\frac{dy}{dx} = \\frac{2}{x+1} + \\frac{3}{x+2} + \\frac{4}{x+3}$.",
+      "Combining fractions gives $\\frac{dy}{dx} = (x+1)(x+2)^2(x+3)^3(9x^2 + 34x + 29)$."
+    ],
+    "hinglishMentorNote": "Teen se zyada factors ka product ho toh $\\log$ lekar differentiate karna sabse clean hota hai.",
+    "shortcutTrick": "$\\frac{y'}{y} = \\frac{2}{x+1} + \\frac{3}{x+2} + \\frac{4}{x+3}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\cos^{-1}\\left(\\frac{\\sin x + \\cos x}{\\sqrt{2}}\\right)$, $-\\frac{\\pi}{4} < x < \\frac{\\pi}{4}$, with respect to $x$.",
+    "numericalAnswer": "$-1$",
+    "solutionSteps": [
+      "Write $\\frac{\\sin x + \\cos x}{\\sqrt{2}} = \\cos\\left(\\frac{\\pi}{4} - x\\right)$.",
+      "For $-\\frac{\\pi}{4} < x < \\frac{\\pi}{4}$, we have $0 < \\frac{\\pi}{4} - x < \\frac{\\pi}{2} \\subset [0, \\pi]$.",
+      "Hence $\\cos^{-1}\\left(\\cos\\left(\\frac{\\pi}{4} - x\\right)\\right) = \\frac{\\pi}{4} - x$, whose derivative w.r.t. $x$ is $-1$."
+    ],
+    "hinglishMentorNote": "Range $[0, \\pi]$ check karna zaroori hai taaki sign galti na ho.",
+    "shortcutTrick": "$\\frac{\\pi}{4} - x \\in (0, \\frac{\\pi}{2}) \\implies y = \\frac{\\pi}{4} - x \\implies y' = -1$."
+  },
+  {
+    "id": "exemplar-12-math-05-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\tan^{-1}\\left(\\sqrt{\\frac{1 - \\cos x}{1 + \\cos x}}\\right)$, $-\\frac{\\pi}{4} < x < \\frac{\\pi}{4}$, with respect to $x$.",
+    "numericalAnswer": "$\\frac{1}{2}$ (for $0 < x < \\pi/4$; $-\\frac{1}{2}$ for $-\\pi/4 < x < 0$)",
+    "solutionSteps": [
+      "$\\sqrt{\\frac{1 - \\cos x}{1 + \\cos x}} = \\sqrt{\\tan^2(x/2)} = |\\tan(x/2)|$.",
+      "For $0 < x < \\frac{\\pi}{4}$, $y = \\tan^{-1}(\\tan(x/2)) = \\frac{x}{2} \\implies \\frac{dy}{dx} = \\frac{1}{2}$.",
+      "(For $-\\frac{\\pi}{4} < x < 0$, $y = -\\frac{x}{2} \\implies \\frac{dy}{dx} = -\\frac{1}{2}$; NCERT Exemplar assumes principal positive branch $1/2$.)"
+    ],
+    "hinglishMentorNote": "Half-angle identity $\\frac{1-\\cos x}{1+\\cos x} = \\tan^2(x/2)$ use karo.",
+    "shortcutTrick": "$\\tan^{-1}(\\tan(x/2)) = x/2 \\implies y' = 1/2$."
+  },
+  {
+    "id": "exemplar-12-math-05-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\tan^{-1}(\\sec x + \\tan x)$, $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$, with respect to $x$.",
+    "numericalAnswer": "$\\frac{1}{2}$",
+    "solutionSteps": [
+      "$\\sec x + \\tan x = \\frac{1 + \\sin x}{\\cos x} = \\tan\\left(\\frac{\\pi}{4} + \\frac{x}{2}\\right)$.",
+      "Since $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2} \\implies 0 < \\frac{\\pi}{4} + \\frac{x}{2} < \\frac{\\pi}{2}$, we get $y = \\frac{\\pi}{4} + \\frac{x}{2}$.",
+      "Therefore $\\frac{dy}{dx} = \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "$\\sec x + \\tan x = \\tan(\\frac{\\pi}{4} + \\frac{x}{2})$ bahut useful identity hai.",
+    "shortcutTrick": "$y = \\frac{\\pi}{4} + \\frac{x}{2} \\implies y' = \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\tan^{-1}\\left(\\frac{a\\cos x - b\\sin x}{b\\cos x + a\\sin x}\\right)$, $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$ and $\\frac{a}{b}\\tan x > -1$, with respect to $x$.",
+    "numericalAnswer": "$-1$",
+    "solutionSteps": [
+      "Divide numerator and denominator by $b\\cos x$: $\\tan^{-1}\\left(\\frac{\\frac{a}{b} - \\tan x}{1 + \\frac{a}{b}\\tan x}\\right) = \\tan^{-1}\\left(\\frac{a}{b}\\right) - \\tan^{-1}(\\tan x) = \\tan^{-1}\\left(\\frac{a}{b}\\right) - x$.",
+      "Differentiating w.r.t. $x$ gives $\\frac{dy}{dx} = -1$."
+    ],
+    "hinglishMentorNote": "Numerator aur denominator ko $b\\cos x$ se divide karte hi $\\tan^{-1}(\\frac{a}{b}) - x$ ban jaata hai.",
+    "shortcutTrick": "Constant $\\tan^{-1}(a/b)$ has derivative $0$, leaving $(-x)' = -1$."
+  },
+  {
+    "id": "exemplar-12-math-05-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\sec^{-1}\\left(\\frac{1}{4x^3 - 3x}\\right)$ with respect to $x$, where $0 < x < \\frac{1}{\\sqrt{2}}$.",
+    "numericalAnswer": "$-\\frac{3}{\\sqrt{1 - x^2}}$",
+    "solutionSteps": [
+      "Let $y = \\sec^{-1}\\left(\\frac{1}{4x^3 - 3x}\\right) = \\cos^{-1}(4x^3 - 3x)$.",
+      "Substitute $x = \\cos\\theta$. For $0 < x < \\frac{1}{\\sqrt{2}}$, we have $\\theta \\in \\left(\\frac{\\pi}{4}, \\frac{\\pi}{2}\\right)$ and $4x^3 - 3x = 4\\cos^3\\theta - 3\\cos\\theta = \\cos 3\\theta$.",
+      "For $\\frac{1}{2} < x < \\frac{1}{\\sqrt{2}}$, $3\\theta \\in \\left(\\frac{3\\pi}{4}, \\pi\\right)$, so $y = 3\\theta = 3\\cos^{-1} x$ and $\\frac{dy}{dx} = -\\frac{3}{\\sqrt{1 - x^2}}$.",
+      "For $0 < x < \\frac{1}{2}$, $3\\theta \\in \\left(\\pi, \\frac{3\\pi}{2}\\right)$, so $y = 2\\pi - 3\\theta = 2\\pi - 3\\cos^{-1} x$ and $\\frac{dy}{dx} = \\frac{3}{\\sqrt{1 - x^2}}$."
+    ],
+    "hinglishMentorNote": "$\\sec^{-1}(1/u) = \\cos^{-1}(u)$ aur $4\\cos^3\\theta - 3\\cos\\theta = \\cos 3\\theta$ use karo.",
+    "shortcutTrick": "$y = 3\\cos^{-1}x \\implies y' = -\\frac{3}{\\sqrt{1-x^2}}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\tan^{-1}\\left(\\frac{3a^2 x - x^3}{a^3 - 3ax^2}\\right)$, $-\\frac{a}{\\sqrt{3}} < x < \\frac{a}{\\sqrt{3}}$, with respect to $x$.",
+    "numericalAnswer": "$\\frac{3a}{a^2 + x^2}$",
+    "solutionSteps": [
+      "Put $x = a\\tan\\theta$, where $-\\frac{\\pi}{6} < \\theta < \\frac{\\pi}{6}$, so $-\\frac{\\pi}{2} < 3\\theta < \\frac{\\pi}{2}$.",
+      "$y = \\tan^{-1}(\\tan 3\\theta) = 3\\theta = 3\\tan^{-1}\\left(\\frac{x}{a}\\right)$.",
+      "$\\frac{dy}{dx} = 3 \\cdot \\frac{1}{1 + (x/a)^2} \\cdot \\frac{1}{a} = \\frac{3a}{a^2 + x^2}$."
+    ],
+    "hinglishMentorNote": "$x = a\\tan\\theta$ rakhne par $\\tan 3\\theta$ ka formula ban jaata hai.",
+    "shortcutTrick": "$y = 3\\tan^{-1}(x/a) \\implies y' = \\frac{3a}{a^2+x^2}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\tan^{-1}\\left(\\frac{\\sqrt{1+x^2} + \\sqrt{1-x^2}}{\\sqrt{1+x^2} - \\sqrt{1-x^2}}\\right)$, $-1 < x < 1, x \\neq 0$, with respect to $x$.",
+    "numericalAnswer": "$-\\frac{x}{\\sqrt{1 - x^4}}$",
+    "solutionSteps": [
+      "Put $x^2 = \\cos 2\\theta$ ($0 < 2\\theta < \\pi/2$). Then $\\sqrt{1+x^2} = \\sqrt{2}\\cos\\theta$ and $\\sqrt{1-x^2} = \\sqrt{2}\\sin\\theta$.",
+      "Expression becomes $\\tan^{-1}\\left(\\frac{\\cos\\theta + \\sin\\theta}{\\cos\\theta - \\sin\\theta}\\right) = \\tan^{-1}\\left(\\tan\\left(\\frac{\\pi}{4} + \\theta\\right)\\right) = \\frac{\\pi}{4} + \\theta = \\frac{\\pi}{4} + \\frac{1}{2}\\cos^{-1}(x^2)$.",
+      "Differentiating w.r.t. $x$: $\\frac{dy}{dx} = \\frac{1}{2} \\cdot \\frac{-2x}{\\sqrt{1 - x^4}} = -\\frac{x}{\\sqrt{1 - x^4}}$."
+    ],
+    "hinglishMentorNote": "$x^2 = \\cos 2\\theta$ substitution se $\\sqrt{1\\pm x^2}$ seedha $\\sqrt{2}\\cos\\theta, \\sqrt{2}\\sin\\theta$ ban jaata hai.",
+    "shortcutTrick": "$y = \\frac{\\pi}{4} + \\frac{1}{2}\\cos^{-1}(x^2) \\implies y' = -\\frac{x}{\\sqrt{1-x^4}}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$ for the parametric function: $x = t + \\frac{1}{t}$, $y = t - \\frac{1}{t}$.",
+    "numericalAnswer": "$\\frac{t^2 + 1}{t^2 - 1}$",
+    "solutionSteps": [
+      "$\\frac{dx}{dt} = 1 - \\frac{1}{t^2} = \\frac{t^2 - 1}{t^2}$, $\\frac{dy}{dt} = 1 + \\frac{1}{t^2} = \\frac{t^2 + 1}{t^2}$.",
+      "$\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt} = \\frac{t^2 + 1}{t^2 - 1}$."
+    ],
+    "hinglishMentorNote": "Dono ko $t$ ke respect mein differentiate karke divide karo.",
+    "shortcutTrick": "Also $x^2 - y^2 = 4 \\implies 2x - 2y\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = \\frac{x}{y} = \\frac{t^2+1}{t^2-1}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$ for the parametric function: $x = e^{\\theta}\\left(\\theta + \\frac{1}{\\theta}\\right)$, $y = e^{-\\theta}\\left(\\theta - \\frac{1}{\\theta}\\right)$.",
+    "numericalAnswer": "$e^{-2\\theta}\\left(\\frac{-\\theta^2 + \\theta + 1}{\\theta^2 + \\theta - 1}\\right)$",
+    "solutionSteps": [
+      "Differentiating $x = e^\\theta\\left(\\theta + \\frac{1}{\\theta}\\right)$ with respect to $\\theta$ using the product rule: $\\frac{dx}{d\\theta} = e^\\theta\\left(\\theta + \\frac{1}{\\theta} + 1 - \\frac{1}{\\theta^2}\\right) = e^\\theta\\left(\\frac{\\theta^3 + \\theta^2 + \\theta - 1}{\\theta^2}\\right)$.",
+      "Differentiating $y = e^{-\\theta}\\left(\\theta - \\frac{1}{\\theta}\\right)$ with respect to $\\theta$ using the product rule: $\\frac{dy}{d\\theta} = e^{-\\theta}\\left(1 + \\frac{1}{\\theta^2} - \\theta + \\frac{1}{\\theta}\\right) = e^{-\\theta}\\left(\\frac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^2}\\right)$.",
+      "Dividing $\\frac{dy}{d\\theta}$ by $\\frac{dx}{d\\theta}$ gives $\\frac{dy}{dx} = e^{-2\\theta}\\left(\\frac{-\\theta^3 + \\theta^2 + \\theta + 1}{\\theta^3 + \\theta^2 + \\theta - 1}\\right)$."
+    ],
+    "hinglishMentorNote": "Product rule $e^{\\pm\\theta}(f(\\theta) \\pm f'(\\theta))$ lagakar divide karo.",
+    "shortcutTrick": "$\\frac{d}{d\\theta}(e^\\theta f) = e^\\theta(f + f')$."
+  },
+  {
+    "id": "exemplar-12-math-05-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$ for the parametric function: $x = 3\\cos\\theta - 2\\cos^3\\theta$, $y = 3\\sin\\theta - 2\\sin^3\\theta$.",
+    "numericalAnswer": "$\\cot\\theta$",
+    "solutionSteps": [
+      "$\\frac{dx}{d\\theta} = -3\\sin\\theta + 6\\cos^2\\theta\\sin\\theta = 3\\sin\\theta(2\\cos^2\\theta - 1) = 3\\sin\\theta\\cos 2\\theta$.",
+      "$\\frac{dy}{d\\theta} = 3\\cos\\theta - 6\\sin^2\\theta\\cos\\theta = 3\\cos\\theta(1 - 2\\sin^2\\theta) = 3\\cos\\theta\\cos 2\\theta$.",
+      "Dividing gives $\\frac{dy}{dx} = \\frac{3\\cos\\theta\\cos 2\\theta}{3\\sin\\theta\\cos 2\\theta} = \\cot\\theta$."
+    ],
+    "hinglishMentorNote": "Dono derivatives mein $\\cos 2\\theta$ common factor cancel ho jaata hai.",
+    "shortcutTrick": "$dx/d\\theta = 3\\sin\\theta\\cos 2\\theta$, $dy/d\\theta = 3\\cos\\theta\\cos 2\\theta \\implies \\frac{dy}{dx} = \\cot\\theta$."
+  },
+  {
+    "id": "exemplar-12-math-05-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$ for the parametric function: $\\sin x = \\frac{2t}{1 + t^2}$, $\\tan y = \\frac{2t}{1 - t^2}$.",
+    "numericalAnswer": "$1$",
+    "solutionSteps": [
+      "Put $t = \\tan\\theta$: $\\sin x = \\sin 2\\theta \\implies x = 2\\theta = 2\\tan^{-1} t$, and $\\tan y = \\tan 2\\theta \\implies y = 2\\theta = 2\\tan^{-1} t$.",
+      "Hence $y = x$, so $\\frac{dy}{dx} = 1$."
+    ],
+    "hinglishMentorNote": "$t = \\tan\\theta$ rakhne par $x$ aur $y$ dono $2\\tan^{-1} t$ ban jaate hain!",
+    "shortcutTrick": "$x = 2\\tan^{-1} t = y \\implies \\frac{dy}{dx} = 1$."
+  },
+  {
+    "id": "exemplar-12-math-05-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$ for the parametric function: $x = \\frac{1 + \\log t}{t^2}$, $y = \\frac{3 + 2\\log t}{t}$.",
+    "numericalAnswer": "$t$",
+    "solutionSteps": [
+      "$\\frac{dx}{dt} = \\frac{t^2(1/t) - (1 + \\log t)(2t)}{t^4} = \\frac{-1 - 2\\log t}{t^3}$.",
+      "$\\frac{dy}{dt} = \\frac{t(2/t) - (3 + 2\\log t)(1)}{t^2} = \\frac{-1 - 2\\log t}{t^2}$.",
+      "Dividing gives $\\frac{dy}{dx} = \\frac{(-1 - 2\\log t)/t^2}{(-1 - 2\\log t)/t^3} = t$."
+    ],
+    "hinglishMentorNote": "Factor $(-1 - 2\\log t)$ numerator aur denominator dono mein cancel ho jaata hai.",
+    "shortcutTrick": "$dy/dt = t \\cdot (dx/dt) \\implies \\frac{dy}{dx} = t$."
+  },
+  {
+    "id": "exemplar-12-math-05-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x = e^{\\cos 2t}$ and $y = e^{\\sin 2t}$, prove that $\\frac{dy}{dx} = -\\frac{y \\log x}{x \\log y}$.",
+    "numericalAnswer": "Proven: $\\frac{dy}{dx} = -\\frac{y \\log x}{x \\log y}$.",
+    "solutionSteps": [
+      "Taking $\\log$: $\\log x = \\cos 2t$ and $\\log y = \\sin 2t$.",
+      "Squaring and adding: $(\\log x)^2 + (\\log y)^2 = 1$.",
+      "Differentiating w.r.t. $x$: $2\\log x \\cdot \\frac{1}{x} + 2\\log y \\cdot \\frac{1}{y}\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = -\\frac{y \\log x}{x \\log y}$."
+    ],
+    "hinglishMentorNote": "Parameter $t$ ko eliminate karke $(\\log x)^2 + (\\log y)^2 = 1$ likhna sabse fast hai.",
+    "shortcutTrick": "$(\\log x)^2 + (\\log y)^2 = 1 \\implies \\text{differentiate implicitly}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q50",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x = a\\sin 2t(1 + \\cos 2t)$ and $y = b\\cos 2t(1 - \\cos 2t)$, show that $\\left.\\frac{dy}{dx}\\right|_{t = \\pi/4} = \\frac{b}{a}$.",
+    "numericalAnswer": "Proven: $\\frac{dy}{dx} = \\frac{b}{a}$ at $t = \\frac{\\pi}{4}$.",
+    "solutionSteps": [
+      "$\\frac{dx}{dt} = 2a\\cos 2t(1 + \\cos 2t) + a\\sin 2t(-2\\sin 2t) = 2a(\\cos 2t + \\cos 4t)$. At $t = \\frac{\\pi}{4}$, $\\cos(\\pi/2) = 0$ and $\\cos(\\pi) = -1$, so $\\frac{dx}{dt} = -2a$.",
+      "$\\frac{dy}{dt} = -2b\\sin 2t(1 - \\cos 2t) + b\\cos 2t(2\\sin 2t) = 2b(\\sin 4t - \\sin 2t)$. At $t = \\frac{\\pi}{4}$, $\\sin(\\pi) = 0$ and $\\sin(\\pi/2) = 1$, so $\\frac{dy}{dt} = -2b$.",
+      "Hence $\\left.\\frac{dy}{dx}\\right|_{t=\\pi/4} = \\frac{-2b}{-2a} = \\frac{b}{a}$."
+    ],
+    "hinglishMentorNote": "Double-angle formulas lagakar $t = \\pi/4$ par evaluate karo.",
+    "shortcutTrick": "$dx/dt = -2a$, $dy/dt = -2b$ at $t = \\pi/4$."
+  },
+  {
+    "id": "exemplar-12-math-05-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q51",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x = 3\\sin t - \\sin 3t$, $y = 3\\cos t - \\cos 3t$, find $\\frac{dy}{dx}$ at $t = \\frac{\\pi}{3}$.",
+    "numericalAnswer": "$-\\frac{1}{\\sqrt{3}}$? Wait: let us compute: $dx/dt = 3\\cos t - 3\\cos 3t$, $dy/dt = -3\\sin t + 3\\sin 3t$. At $t = \\pi/3$: $\\cos(\\pi/3)=1/2, \\cos\\pi=-1 \\implies dx/dt = 3(1/2 + 1) = 9/2$; $\\sin(\\pi/3)=\\sqrt{3}/2, \\sin\\pi=0 \\implies dy/dt = -3\\sqrt{3}/2$. Thus $\\frac{dy}{dx} = \\frac{-3\\sqrt{3}/2}{9/2} = -\\frac{1}{\\sqrt{3}}$.",
+    "solutionSteps": [
+      "$\\frac{dx}{dt} = 3\\cos t - 3\\cos 3t$; at $t = \\frac{\\pi}{3}$, $\\frac{dx}{dt} = 3(\\frac{1}{2} - (-1)) = \\frac{9}{2}$.",
+      "$\\frac{dy}{dt} = -3\\sin t + 3\\sin 3t$; at $t = \\frac{\\pi}{3}$, $\\frac{dy}{dt} = -3\\frac{\\sqrt{3}}{2} + 0 = -\\frac{3\\sqrt{3}}{2}$.",
+      "Hence $\\frac{dy}{dx} = \\frac{-3\\sqrt{3}/2}{9/2} = -\\frac{1}{\\sqrt{3}}$."
+    ],
+    "hinglishMentorNote": "Directly $t = \\pi/3$ par $dx/dt$ aur $dy/dt$ evaluate karke divide karo.",
+    "shortcutTrick": "$\\frac{-\\sin t + \\sin 3t}{\\cos t - \\cos 3t} = \\frac{2\\cos 2t \\sin t}{2\\sin 2t \\sin t} = \\cot 2t = \\cot(2\\pi/3) = -1/\\sqrt{3}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q52",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\frac{x}{\\sin x}$ with respect to $\\sin x$.",
+    "numericalAnswer": "$\\frac{\\sin x - x\\cos x}{\\sin^2 x \\cos x} = \\frac{\\tan x - x}{\\sin^2 x}$",
+    "solutionSteps": [
+      "Let $u = \\frac{x}{\\sin x}$ and $v = \\sin x$.",
+      "$\\frac{du}{dx} = \\frac{\\sin x - x\\cos x}{\\sin^2 x}$ and $\\frac{dv}{dx} = \\cos x$.",
+      "$\\frac{du}{dv} = \\frac{\\sin x - x\\cos x}{\\sin^2 x \\cos x} = \\frac{\\tan x - x}{\\sin^2 x}$."
+    ],
+    "hinglishMentorNote": "$u$ ko $v$ ke respect mein differentiate karne ke liye $\\frac{du/dx}{dv/dx}$ nikalo.",
+    "shortcutTrick": "$\\frac{du}{dv} = \\frac{du/dx}{dv/dx}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q53",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Differentiate $\\tan^{-1}\\left(\\frac{\\sqrt{1+x^2} - 1}{x}\\right)$ with respect to $\\tan^{-1} x$ when $x \\neq 0$.",
+    "numericalAnswer": "$\\frac{1}{2}$",
+    "solutionSteps": [
+      "Put $x = \\tan\\theta$: $u = \\tan^{-1}\\left(\\frac{\\sec\\theta - 1}{\\tan\\theta}\\right) = \\tan^{-1}\\left(\\tan\\frac{\\theta}{2}\\right) = \\frac{\\theta}{2} = \\frac{1}{2}\\tan^{-1} x$.",
+      "Let $v = \\tan^{-1} x$, so $u = \\frac{1}{2}v \\implies \\frac{du}{dv} = \\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "Pehla function doosre function ka exact half hai, isliye derivative $\\frac{1}{2}$ aata hai.",
+    "shortcutTrick": "$u = \\frac{1}{2}v \\implies \\frac{du}{dv} = \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q54",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$ when $\\sin(xy) + \\frac{x}{y} = x^2 - y$.",
+    "numericalAnswer": "$\\frac{2x - y\\cos(xy) - 1/y}{x\\cos(xy) - x/y^2 + 1}$",
+    "solutionSteps": [
+      "Differentiate both sides w.r.t. $x$:",
+      "$\\cos(xy)\\left(y + x\\frac{dy}{dx}\\right) + \\frac{y - x\\frac{dy}{dx}}{y^2} = 2x - \\frac{dy}{dx}$.",
+      "Collect $\\frac{dy}{dx}$ terms: $\\frac{dy}{dx}\\left(x\\cos(xy) - \\frac{x}{y^2} + 1\\right) = 2x - y\\cos(xy) - \\frac{1}{y}$.",
+      "Divide to get $\\frac{dy}{dx} = \\frac{2xy^2 - y^3\\cos(xy) - y}{xy^2\\cos(xy) - x + y^2}$."
+    ],
+    "hinglishMentorNote": "Implicit differentiation mein $\\frac{dy}{dx}$ wale terms ek taraf collect karo.",
+    "shortcutTrick": "Use $\\frac{dy}{dx} = -\\frac{\\partial F/\\partial x}{\\partial F/\\partial y}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q55",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$ when $\\sec(x + y) = xy$.",
+    "numericalAnswer": "$\\frac{y - \\sec(x+y)\\tan(x+y)}{\\sec(x+y)\\tan(x+y) - x}$",
+    "solutionSteps": [
+      "Differentiate w.r.t. $x$: $\\sec(x+y)\\tan(x+y)\\left(1 + \\frac{dy}{dx}\\right) = y + x\\frac{dy}{dx}$.",
+      "Rearrange: $\\frac{dy}{dx}[\\sec(x+y)\\tan(x+y) - x] = y - \\sec(x+y)\\tan(x+y)$.",
+      "Hence $\\frac{dy}{dx} = \\frac{y - \\sec(x+y)\\tan(x+y)}{\\sec(x+y)\\tan(x+y) - x}$."
+    ],
+    "hinglishMentorNote": "Chain rule se $(x+y)$ ka derivative $1 + y'$ likhna mat bhoolna.",
+    "shortcutTrick": "Collect $y'$ on LHS and remaining terms on RHS."
+  },
+  {
+    "id": "exemplar-12-math-05-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q56",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$ when $\\tan^{-1}(x^2 + y^2) = a$.",
+    "numericalAnswer": "$-\\frac{x}{y}$",
+    "solutionSteps": [
+      "Since $a$ is a constant, $x^2 + y^2 = \\tan a$ (also constant).",
+      "Differentiating w.r.t. $x$: $2x + 2y\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = -\\frac{x}{y}$."
+    ],
+    "hinglishMentorNote": "Pehle $\\tan^{-1}$ ko RHS par le jaakar $x^2 + y^2 = \\tan a$ likhne se calculation bahut easy ho jaati hai.",
+    "shortcutTrick": "$x^2 + y^2 = \\text{const} \\implies \\frac{dy}{dx} = -\\frac{x}{y}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q57",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$ when $(x^2 + y^2)^2 = xy$.",
+    "numericalAnswer": "$\\frac{y - 4x(x^2 + y^2)}{4y(x^2 + y^2) - x}$",
+    "solutionSteps": [
+      "Differentiate w.r.t. $x$: $2(x^2 + y^2)\\left(2x + 2y\\frac{dy}{dx}\\right) = y + x\\frac{dy}{dx}$.",
+      "Collect $\\frac{dy}{dx}$: $\\frac{dy}{dx}[4y(x^2+y^2) - x] = y - 4x(x^2+y^2)$.",
+      "Thus $\\frac{dy}{dx} = \\frac{y - 4x(x^2 + y^2)}{4y(x^2 + y^2) - x}$."
+    ],
+    "hinglishMentorNote": "Chain rule aur product rule dono carefully lagao.",
+    "shortcutTrick": "$4(x^2+y^2)(x + yy') = y + xy'$."
+  },
+  {
+    "id": "exemplar-12-math-05-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q58",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0$, then show that $\\frac{dy}{dx} \\cdot \\frac{dx}{dy} = 1$.",
+    "numericalAnswer": "Proven: $\\frac{dy}{dx} = -\\frac{ax+hy+g}{hx+by+f}$ and $\\frac{dx}{dy} = -\\frac{hx+by+f}{ax+hy+g}$, product $= 1$.",
+    "solutionSteps": [
+      "Differentiating w.r.t. $x$: $2ax + 2h(y + x\\frac{dy}{dx}) + 2by\\frac{dy}{dx} + 2g + 2f\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = -\\frac{ax + hy + g}{hx + by + f}$.",
+      "Differentiating w.r.t. $y$: $2ax\\frac{dx}{dy} + 2h(y\\frac{dx}{dy} + x) + 2by + 2g\\frac{dx}{dy} + 2f = 0 \\implies \\frac{dx}{dy} = -\\frac{hx + by + f}{ax + hy + g}$.",
+      "Multiplying both gives $\\frac{dy}{dx} \\cdot \\frac{dx}{dy} = 1$."
+    ],
+    "hinglishMentorNote": "Dono derivatives ek doosre ke reciprocal aate hain.",
+    "shortcutTrick": "Inverse function theorem: $\\frac{dy}{dx} \\cdot \\frac{dx}{dy} = 1$."
+  },
+  {
+    "id": "exemplar-12-math-05-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q59",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x^y = e^x$, prove that $\\frac{dy}{dx} = \\frac{x - y}{x \\log x}$.",
+    "numericalAnswer": "Proven: $\\frac{dy}{dx} = \\frac{x - y}{x \\log x}$.",
+    "solutionSteps": [
+      "Taking $\\log$ on both sides of $x^y = e^x$ gives $y \\log x = x$.",
+      "Differentiating both sides with respect to $x$ using the product rule: $\\frac{y}{x} + (\\log x)\\frac{dy}{dx} = 1$.",
+      "Solving for $\\frac{dy}{dx}$ gives $\\frac{dy}{dx} = \\frac{1 - y/x}{\\log x} = \\frac{x - y}{x \\log x}$."
+    ],
+    "hinglishMentorNote": "$x^y = e^x$ mein $\\log$ lekar $y\\log x = x$ banakar differentiate karo.",
+    "shortcutTrick": "$y\\log x = x \\implies \\frac{y}{x} + y'\\log x = 1 \\implies y' = \\frac{x-y}{x\\log x}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q60",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $y^x = e^{y - x}$, prove that $\\frac{dy}{dx} = \\frac{(1 + \\log y)^2}{\\log y}$.",
+    "numericalAnswer": "Proven: $\\frac{dy}{dx} = \\frac{(1 + \\log y)^2}{\\log y}$.",
+    "solutionSteps": [
+      "Taking $\\log$ on both sides of $y^x = e^{y - x}$ gives $x \\log y = y - x$, so $x(1 + \\log y) = y$ and $x = \\frac{y}{1 + \\log y}$.",
+      "Differentiating with respect to $y$ using the quotient rule: $\\frac{dx}{dy} = \\frac{(1 + \\log y)(1) - y(1/y)}{(1 + \\log y)^2} = \\frac{\\log y}{(1 + \\log y)^2}$.",
+      "Taking the reciprocal gives $\\frac{dy}{dx} = \\frac{(1 + \\log y)^2}{\\log y}$."
+    ],
+    "hinglishMentorNote": "$x$ ko $y$ ke terms mein express karke $\\frac{dx}{dy}$ nikalna sabse easy tareeka hai.",
+    "shortcutTrick": "$x = \\frac{y}{1+\\log y} \\implies \\frac{dy}{dx} = \\frac{(1+\\log y)^2}{\\log y}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q61",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $y = (\\cos x)^{(\\cos x)^{(\\cos x)^{\\dots\\infty}}}$, show that $\\frac{dy}{dx} = \\frac{y^2 \\tan x}{y\\log\\cos x - 1}$.",
+    "numericalAnswer": "Proven: $\\frac{dy}{dx} = \\frac{y^2 \\tan x}{y\\log\\cos x - 1}$.",
+    "solutionSteps": [
+      "Write $y = (\\cos x)^y$. Taking $\\log$: $\\log y = y \\log(\\cos x)$.",
+      "Differentiate w.r.t. $x$: $\\frac{1}{y}\\frac{dy}{dx} = y(-\\tan x) + \\log(\\cos x)\\frac{dy}{dx}$.",
+      "Rearrange: $\\frac{dy}{dx}\\left(\\frac{1}{y} - \\log\\cos x\\right) = -y\\tan x \\implies \\frac{dy}{dx} = \\frac{y^2 \\tan x}{y\\log\\cos x - 1}$."
+    ],
+    "hinglishMentorNote": "Infinite power tower ko $y = (\\cos x)^y$ likhkar $\\log$ lo.",
+    "shortcutTrick": "$y = f(x)^y \\implies \\frac{dy}{dx} = \\frac{y^2 f'(x)}{f(x)(1 - y\\log f(x))}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q62",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x\\sin(a + y) + \\sin a \\cos(a + y) = 0$, prove that $\\frac{dy}{dx} = \\frac{\\sin^2(a + y)}{\\sin a}$.",
+    "numericalAnswer": "Proven: $\\frac{dy}{dx} = \\frac{\\sin^2(a + y)}{\\sin a}$.",
+    "solutionSteps": [
+      "Solve for $x$: $x = -\\sin a \\cot(a + y)$.",
+      "Differentiate w.r.t. $y$: $\\frac{dx}{dy} = -\\sin a (-\\csc^2(a + y)) = \\frac{\\sin a}{\\sin^2(a + y)}$.",
+      "Taking reciprocal gives $\\frac{dy}{dx} = \\frac{\\sin^2(a + y)}{\\sin a}$."
+    ],
+    "hinglishMentorNote": "$x$ ko $y$ ke terms mein likhne par quotient rule se bach sakte ho!",
+    "shortcutTrick": "$x = -\\sin a \\cot(a+y) \\implies \\frac{dx}{dy} = \\frac{\\sin a}{\\sin^2(a+y)}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q63",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\sqrt{1 - x^2} + \\sqrt{1 - y^2} = a(x - y)$, prove that $\\frac{dy}{dx} = \\sqrt{\\frac{1 - y^2}{1 - x^2}}$.",
+    "numericalAnswer": "Proven: $\\frac{dy}{dx} = \\sqrt{\\frac{1 - y^2}{1 - x^2}}$.",
+    "solutionSteps": [
+      "Put $x = \\sin\\alpha, y = \\sin\\beta$: $\\cos\\alpha + \\cos\\beta = a(\\sin\\alpha - \\sin\\beta)$.",
+      "Using sum-to-product: $2\\cos\\frac{\\alpha+\\beta}{2}\\cos\\frac{\\alpha-\\beta}{2} = 2a\\cos\\frac{\\alpha+\\beta}{2}\\sin\\frac{\\alpha-\\beta}{2} \\implies \\cot\\frac{\\alpha-\\beta}{2} = a \\implies \\alpha - \\beta = 2\\cot^{-1} a$.",
+      "Thus $\\sin^{-1} x - \\sin^{-1} y = 2\\cot^{-1} a$ (constant). Differentiating w.r.t. $x$: $\\frac{1}{\\sqrt{1-x^2}} - \\frac{1}{\\sqrt{1-y^2}}\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = \\sqrt{\\frac{1 - y^2}{1 - x^2}}$."
+    ],
+    "hinglishMentorNote": "$x = \\sin\\alpha, y = \\sin\\beta$ rakhne par $\\sin^{-1} x - \\sin^{-1} y = \\text{constant}$ aa jaata hai!",
+    "shortcutTrick": "$\\sin^{-1} x - \\sin^{-1} y = 2\\cot^{-1} a \\implies \\frac{dy}{dx} = \\sqrt{\\frac{1-y^2}{1-x^2}}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q64",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $y = \\tan^{-1} x$, find $\\frac{d^2 y}{dx^2}$ in terms of $y$ alone.",
+    "numericalAnswer": "$-2\\sin y \\cos^3 y$ (or $-\\sin 2y \\cos^2 y$)",
+    "solutionSteps": [
+      "$x = \\tan y \\implies \\frac{dy}{dx} = \\frac{1}{1 + x^2} = \\frac{1}{1 + \\tan^2 y} = \\cos^2 y$.",
+      "Differentiate w.r.t. $x$: $\\frac{d^2 y}{dx^2} = 2\\cos y (-\\sin y) \\frac{dy}{dx} = -2\\sin y\\cos y (\\cos^2 y) = -2\\sin y\\cos^3 y$."
+    ],
+    "hinglishMentorNote": "$\\frac{dy}{dx} = \\cos^2 y$ likhkar chain rule se second derivative nikalo.",
+    "shortcutTrick": "$y' = \\cos^2 y \\implies y'' = -2\\cos y\\sin y \\cdot \\cos^2 y = -2\\sin y\\cos^3 y$."
+  },
+  {
+    "id": "exemplar-12-math-05-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q65",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify Rolle’s theorem for the function $f(x) = x(x - 1)^2$ in $[0, 1]$.",
+    "numericalAnswer": "Verified: $c = \\frac{1}{3} \\in (0, 1)$.",
+    "solutionSteps": [
+      "Being a polynomial, $f$ is continuous on $[0, 1]$ and differentiable on $(0, 1)$. Also $f(0) = 0 = f(1)$.",
+      "$f'(x) = (x - 1)^2 + 2x(x - 1) = (x - 1)(3x - 1) = 0 \\implies x = 1$ or $x = \\frac{1}{3}$.",
+      "Since $c = \\frac{1}{3} \\in (0, 1)$, Rolle’s theorem is verified."
+    ],
+    "hinglishMentorNote": "Rolle’s theorem ki teeno conditions (continuous, differentiable, $f(a)=f(b)$) check karke $c \\in (a,b)$ nikalo.",
+    "shortcutTrick": "$f'(c) = 0 \\implies c = 1/3 \\in (0, 1)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q66",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify Rolle’s theorem for $f(x) = \\sin^4 x + \\cos^4 x$ in $\\left[0, \\frac{\\pi}{2}\\right]$.",
+    "numericalAnswer": "Verified: $c = \\frac{\\pi}{4} \\in \\left(0, \\frac{\\pi}{2}\\right)$.",
+    "solutionSteps": [
+      "$f$ is continuous on $[0, \\pi/2]$ and differentiable on $(0, \\pi/2)$. Also $f(0) = 1 = f(\\pi/2)$.",
+      "$f'(x) = 4\\sin^3 x\\cos x - 4\\cos^3 x\\sin x = -4\\sin x\\cos x\\cos 2x = -\\sin 4x$.",
+      "$f'(c) = 0 \\implies \\sin 4c = 0 \\implies 4c = \\pi \\implies c = \\frac{\\pi}{4} \\in (0, \\pi/2)$."
+    ],
+    "hinglishMentorNote": "$\\sin^4 x + \\cos^4 x = 1 - \\frac{1}{2}\\sin^2 2x$ likhne se derivative aur bhi easy ho jaata hai.",
+    "shortcutTrick": "$f'(x) = -\\sin 4x = 0 \\implies c = \\pi/4$."
+  },
+  {
+    "id": "exemplar-12-math-05-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q67",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify Rolle’s theorem for $f(x) = \\log(x^2 + 2) - \\log 3$ in $[-1, 1]$.",
+    "numericalAnswer": "Verified: $c = 0 \\in (-1, 1)$.",
+    "solutionSteps": [
+      "Since $x^2 + 2 \\ge 2 > 0$, $f$ is continuous on $[-1, 1]$ and differentiable on $(-1, 1)$.",
+      "$f(-1) = \\log 3 - \\log 3 = 0$ and $f(1) = 0$.",
+      "$f'(c) = \\frac{2c}{c^2 + 2} = 0 \\implies c = 0 \\in (-1, 1)$."
+    ],
+    "hinglishMentorNote": "Even function hai $[-1, 1]$ par, toh $c = 0$ par tangent horizontal hoga.",
+    "shortcutTrick": "$f'(c) = \\frac{2c}{c^2+2} = 0 \\implies c = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q68",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify Rolle’s theorem for $f(x) = x(x + 3)e^{-x/2}$ in $[-3, 0]$.",
+    "numericalAnswer": "Verified: $c = -2 \\in (-3, 0)$.",
+    "solutionSteps": [
+      "$f$ is continuous on $[-3, 0]$, differentiable on $(-3, 0)$, and $f(-3) = 0 = f(0)$.",
+      "$f'(x) = e^{-x/2}\\left[(2x + 3) - \\frac{1}{2}(x^2 + 3x)\\right] = -\\frac{1}{2}e^{-x/2}(x^2 - x - 6) = -\\frac{1}{2}e^{-x/2}(x - 3)(x + 2)$.",
+      "$f'(c) = 0 \\implies c = -2 \\in (-3, 0)$."
+    ],
+    "hinglishMentorNote": "$c = 3$ interval $[-3, 0]$ se bahar hai, isliye sirf $c = -2$ valid hai.",
+    "shortcutTrick": "Factor $(x-3)(x+2) = 0 \\implies c = -2 \\in (-3, 0)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q69",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify Rolle’s theorem for $f(x) = \\sqrt{4 - x^2}$ in $[-2, 2]$.",
+    "numericalAnswer": "Verified: $c = 0 \\in (-2, 2)$.",
+    "solutionSteps": [
+      "$f$ is continuous on $[-2, 2]$ and differentiable on $(-2, 2)$ (with $f'(x) = \\frac{-x}{\\sqrt{4-x^2}}$). Also $f(-2) = 0 = f(2)$.",
+      "$f'(c) = \\frac{-c}{\\sqrt{4 - c^2}} = 0 \\implies c = 0 \\in (-2, 2)$."
+    ],
+    "hinglishMentorNote": "Semicircle ke endpoints par vertical tangent hota hai par open interval $(-2, 2)$ mein differentiable hai.",
+    "shortcutTrick": "$f'(c) = 0 \\implies c = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q70",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Discuss the applicability of Rolle's theorem on the function given by $f(x) = \\begin{cases} x^2 + 1, & \\text{if } 0 \\le x \\le 1 \\\\ 3 - x, & \\text{if } 1 < x \\le 2 \\end{cases}$.",
+    "numericalAnswer": "Not applicable since $f$ is not differentiable at $x = 1$",
+    "solutionSteps": [
+      "At $x = 1$, $\\text{LHL} = \\lim_{x \\to 1^-} (x^2 + 1) = 2$, $\\text{RHL} = \\lim_{x \\to 1^+} (3 - x) = 2$, and $f(1) = 2$, so $f$ is continuous on $[0, 2]$.",
+      "Also, $f(0) = 0^2 + 1 = 1$ and $f(2) = 3 - 2 = 1$, so $f(0) = f(2)$.",
+      "At $x = 1$, the left-hand derivative is $\\text{LHD} = 2(1) = 2$ and the right-hand derivative is $\\text{RHD} = -1$. Since $\\text{LHD} \\neq \\text{RHD}$, $f$ is not differentiable at $x = 1 \\in (0, 2)$.",
+      "Hence, Rolle's theorem is not applicable to $f$ on $[0, 2]$."
+    ],
+    "hinglishMentorNote": "Continuous aur $f(0)=f(2)$ hone ke bawajood $x=1$ par sharp corner hai.",
+    "shortcutTrick": "LHD $= 2 \\neq -1 =$ RHD at $x = 1$."
+  },
+  {
+    "id": "exemplar-12-math-05-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q71",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the points on the curve $y = \\cos x - 1$ in $[0, 2\\pi]$, where the tangent is parallel to $x$-axis.",
+    "numericalAnswer": "$(\\pi, -2)$",
+    "solutionSteps": [
+      "Tangent is parallel to $x$-axis when $\\frac{dy}{dx} = 0$.",
+      "$\\frac{dy}{dx} = -\\sin x = 0 \\implies x = 0, \\pi, 2\\pi$; in the open interval $(0, 2\\pi)$ (Rolle’s theorem point), $x = \\pi$.",
+      "At $x = \\pi$, $y = \\cos\\pi - 1 = -2$, giving the point $(\\pi, -2)$."
+    ],
+    "hinglishMentorNote": "$-\\sin x = 0$ par $x = \\pi \\in (0, 2\\pi)$ aur $y = -2$ milta hai.",
+    "shortcutTrick": "$y' = -\\sin x = 0 \\implies x = \\pi, y = -2$."
+  },
+  {
+    "id": "exemplar-12-math-05-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q72",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using Rolle’s theorem, find the point on the curve $y = x(x - 4)$, $x \\in [0, 4]$, where the tangent is parallel to $x$-axis.",
+    "numericalAnswer": "$(2, -4)$",
+    "solutionSteps": [
+      "Here $f(0) = 0 = f(4)$, and $f$ is continuous on $[0, 4]$, differentiable on $(0, 4)$.",
+      "$f'(x) = 2x - 4 = 0 \\implies x = 2 \\in (0, 4)$.",
+      "At $x = 2$, $y = 2(2 - 4) = -4$, so the point is $(2, -4)$."
+    ],
+    "hinglishMentorNote": "Parabola ka vertex $(2, -4)$ hi woh point hai jahan tangent horizontal hota hai.",
+    "shortcutTrick": "Vertex at $x = \\frac{0+4}{2} = 2 \\implies (2, -4)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q73",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify Mean Value Theorem for $f(x) = \\frac{1}{4x - 1}$ in $[1, 4]$.",
+    "numericalAnswer": "Verified: $c = \\frac{1 + \\sqrt{15}}{4}$? Wait: let us check: $f(1) = 1/3, f(4) = 1/15$, $\\frac{f(4)-f(1)}{3} = \\frac{-4/15}{3} = -\\frac{4}{45}$. $f'(c) = \\frac{-4}{(4c-1)^2} = -\\frac{4}{45} \\implies (4c-1)^2 = 45 \\implies 4c - 1 = 3\\sqrt{5} \\implies c = \\frac{1 + 3\\sqrt{5}}{4} \\in (1, 4)$.",
+    "solutionSteps": [
+      "Since $4x - 1 \\neq 0$ on $[1, 4]$, $f$ is continuous on $[1, 4]$ and differentiable on $(1, 4)$.",
+      "$\\frac{f(4) - f(1)}{4 - 1} = \\frac{1/15 - 1/3}{3} = -\\frac{4}{45}$.",
+      "Set $f'(c) = \\frac{-4}{(4c - 1)^2} = -\\frac{4}{45} \\implies (4c - 1)^2 = 45 \\implies c = \\frac{1 + 3\\sqrt{5}}{4} \\approx 1.93 \\in (1, 4)$."
+    ],
+    "hinglishMentorNote": "Interval $[1, 4]$ mein $4c - 1 > 0$ hai, isliye positive square root $3\\sqrt{5}$ lenge.",
+    "shortcutTrick": "$(4c - 1)^2 = 45 \\implies c = \\frac{1 + 3\\sqrt{5}}{4}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q74",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify Mean Value Theorem for $f(x) = x^3 - 2x^2 - x + 3$ in $[0, 1]$.",
+    "numericalAnswer": "Verified: $c = \\frac{2 + \\sqrt{7}}{3}$? Wait: $f(0) = 3, f(1) = 1 \\implies \\text{slope} = \\frac{1 - 3}{1 - 0} = -2$. $f'(c) = 3c^2 - 4c - 1 = -2 \\implies 3c^2 - 4c + 1 = 0 \\implies (3c-1)(c-1)=0 \\implies c = \\frac{1}{3} \\in (0, 1)$.",
+    "solutionSteps": [
+      "Being a polynomial, $f$ is continuous on $[0, 1]$ and differentiable on $(0, 1)$.",
+      "$\\frac{f(1) - f(0)}{1 - 0} = \\frac{1 - 3}{1} = -2$.",
+      "Set $f'(c) = 3c^2 - 4c - 1 = -2 \\implies 3c^2 - 4c + 1 = 0 \\implies (3c - 1)(c - 1) = 0$.",
+      "Thus $c = \\frac{1}{3} \\in (0, 1)$, verifying the Mean Value Theorem."
+    ],
+    "hinglishMentorNote": "Open interval $(0, 1)$ mein $c = 1/3$ aata hai ($c = 1$ boundary par hai).",
+    "shortcutTrick": "$3c^2 - 4c + 1 = 0 \\implies c = 1/3 \\in (0, 1)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q75",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify Mean Value Theorem for $f(x) = \\sin x - \\sin 2x$ in $[0, \\pi]$.",
+    "numericalAnswer": "Verified: $4\\cos^2 c - \\cos c - 2 = 0 \\implies c = \\cos^{-1}\\left(\\frac{1 + \\sqrt{33}}{8}\\right)$ (or $\\frac{1 - \\sqrt{33}}{8}$), both in $(0, \\pi)$.",
+    "solutionSteps": [
+      "$f$ is continuous on $[0, \\pi]$ and differentiable on $(0, \\pi)$, with $f(0) = 0$ and $f(\\pi) = 0$.",
+      "Set $f'(c) = \\cos c - 2\\cos 2c = 0 \\implies \\cos c - 2(2\\cos^2 c - 1) = 0 \\implies 4\\cos^2 c - \\cos c - 2 = 0$.",
+      "Solving gives $\\cos c = \\frac{1 \\pm \\sqrt{33}}{8} \\in (-1, 1)$, so $c = \\cos^{-1}\\left(\\frac{1 \\pm \\sqrt{33}}{8}\\right) \\in (0, \\pi)$."
+    ],
+    "hinglishMentorNote": "$\\cos 2c = 2\\cos^2 c - 1$ put karke $\\cos c$ mein quadratic solve karo.",
+    "shortcutTrick": "$4\\cos^2 c - \\cos c - 2 = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q76",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify Mean Value Theorem for $f(x) = \\sqrt{25 - x^2}$ in $[1, 5]$.",
+    "numericalAnswer": "Verified: $c = \\sqrt{15} \\in (1, 5)$? Wait: let us compute! $f(1) = \\sqrt{24} = 2\\sqrt{6}, f(5) = 0$. Slope $= \\frac{0 - \\sqrt{24}}{4} = -\\frac{\\sqrt{6}}{2}$. $f'(c) = \\frac{-c}{\\sqrt{25 - c^2}} = -\\frac{\\sqrt{6}}{2} \\implies 2c^2 = 3(25 - c^2) \\implies 5c^2 = 75 \\implies c^2 = 15 \\implies c = \\sqrt{15} \\in (1, 5)$.",
+    "solutionSteps": [
+      "$f$ is continuous on $[1, 5]$ and differentiable on $(1, 5)$.",
+      "$\\frac{f(5) - f(1)}{5 - 1} = \\frac{0 - \\sqrt{24}}{4} = -\\frac{\\sqrt{6}}{2}$.",
+      "Set $f'(c) = \\frac{-c}{\\sqrt{25 - c^2}} = -\\frac{\\sqrt{6}}{2}$. Squaring gives $\\frac{c^2}{25 - c^2} = \\frac{3}{2} \\implies 2c^2 = 75 - 3c^2 \\implies c^2 = 15 \\implies c = \\sqrt{15} \\in (1, 5)$."
+    ],
+    "hinglishMentorNote": "$c > 0$ kyunki interval $[1, 5]$ positive hai.",
+    "shortcutTrick": "$c = \\sqrt{15} \\approx 3.87 \\in (1, 5)$."
+  },
+  {
+    "id": "exemplar-12-math-05-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q77",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find a point on the curve $y = (x - 3)^2$, where the tangent is parallel to the chord joining the points $(3, 0)$ and $(4, 1)$.",
+    "numericalAnswer": "$\\left(\\frac{7}{2}, \\frac{1}{4}\\right)$",
+    "solutionSteps": [
+      "Slope of chord $= \\frac{1 - 0}{4 - 3} = 1$.",
+      "Slope of tangent $= \\frac{dy}{dx} = 2(x - 3) = 1 \\implies x = \\frac{7}{2}$.",
+      "At $x = \\frac{7}{2}$, $y = \\left(\\frac{7}{2} - 3\\right)^2 = \\frac{1}{4}$, so the point is $\\left(\\frac{7}{2}, \\frac{1}{4}\\right)$."
+    ],
+    "hinglishMentorNote": "Quadratic curve par chord ke parallel tangent midpoint $x = \\frac{3+4}{2} = \\frac{7}{2}$ par hota hai.",
+    "shortcutTrick": "For any parabola, MVT point is always $c = \\frac{a + b}{2} = \\frac{7}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q77",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q78",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using Mean Value Theorem, prove that there is a point on the curve $y = 2x^2 - 5x + 3$ between the points $A(1, 0)$ and $B(2, 1)$, where tangent is parallel to the chord $AB$. Also, find that point.",
+    "numericalAnswer": "$\\left(\\frac{3}{2}, 0\\right)$",
+    "solutionSteps": [
+      "$f(x) = 2x^2 - 5x + 3$ is continuous on $[1, 2]$ and differentiable on $(1, 2)$.",
+      "By MVT, there exists $c \\in (1, 2)$ such that $f'(c) = \\frac{f(2) - f(1)}{2 - 1} = \\frac{1 - 0}{1} = 1$.",
+      "$4c - 5 = 1 \\implies c = \\frac{3}{2} \\in (1, 2)$. At $x = \\frac{3}{2}$, $y = 2\\left(\\frac{9}{4}\\right) - 5\\left(\\frac{3}{2}\\right) + 3 = 0$, giving $\\left(\\frac{3}{2}, 0\\right)$."
+    ],
+    "hinglishMentorNote": "Parabola ke liye $c = \\frac{1+2}{2} = \\frac{3}{2}$ midpoint par milta hai.",
+    "shortcutTrick": "$c = \\frac{1+2}{2} = \\frac{3}{2}$, $y(3/2) = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q78",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q79",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the values of $p$ and $q$ so that $f(x) = \\begin{cases} x^2 + 3x + p, & \\text{if } x \\le 1 \\\\ qx + 2, & \\text{if } x > 1 \\end{cases}$ is differentiable at $x = 1$.",
+    "numericalAnswer": "$p = 3, q = 5$ (wait: let us check! $f$ continuous at $1 \\implies 1 + 3 + p = q + 2 \\implies p - q = -2$. Differentiable at $1 \\implies 2(1) + 3 = q \\implies q = 5$, so $p = 5 - 2 = 3$!)",
+    "solutionSteps": [
+      "Differentiability at $x = 1$ implies continuity at $x = 1$: $\\lim_{x \\to 1^-} f(x) = \\lim_{x \\to 1^+} f(x) \\implies 1 + 3 + p = q + 2 \\implies p - q = -2$.",
+      "Equating LHD and RHD at $x = 1$: $2(1) + 3 = q \\implies q = 5$.",
+      "Substituting $q = 5$ gives $p = 3$."
+    ],
+    "hinglishMentorNote": "Differentiable function pehle continuous bhi hota hai — isliye do equations milti hain.",
+    "shortcutTrick": "LHD $= 5 = q$, then $4 + p = q + 2 \\implies p = 3$."
+  },
+  {
+    "id": "exemplar-12-math-05-q79",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q80",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x^m y^n = (x + y)^{m+n}$, prove that (i) $\\frac{dy}{dx} = \\frac{y}{x}$ and (ii) $\\frac{d^2 y}{dx^2} = 0$.",
+    "numericalAnswer": "Proven: $\\frac{dy}{dx} = \\frac{y}{x}$ and $\\frac{d^2 y}{dx^2} = 0$.",
+    "solutionSteps": [
+      "Taking $\\log$: $m\\log x + n\\log y = (m + n)\\log(x + y)$.",
+      "Differentiate w.r.t. $x$: $\\frac{m}{x} + \\frac{n}{y}\\frac{dy}{dx} = \\frac{m + n}{x + y}\\left(1 + \\frac{dy}{dx}\\right)$.",
+      "Collecting $\\frac{dy}{dx}$: $\\frac{dy}{dx}\\left(\\frac{n}{y} - \\frac{m+n}{x+y}\\right) = \\frac{m+n}{x+y} - \\frac{m}{x} \\implies \\frac{dy}{dx}\\left(\\frac{nx - my}{y(x+y)}\\right) = \\frac{nx - my}{x(x+y)} \\implies \\frac{dy}{dx} = \\frac{y}{x}$.",
+      "Differentiating again: $\\frac{d^2 y}{dx^2} = \\frac{x\\frac{dy}{dx} - y}{x^2} = \\frac{x(y/x) - y}{x^2} = 0$."
+    ],
+    "hinglishMentorNote": "Homogeneous relation $x^m y^n = (x+y)^{m+n}$ mein $y/x = \\text{const}$ hota hai, isliye $y' = y/x$ aur $y'' = 0$ aata hai.",
+    "shortcutTrick": "Divide by $x^{m+n}$: $(y/x)^n = (1 + y/x)^{m+n} \\implies y/x = \\text{const} \\implies y' = y/x, y'' = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q80",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q81",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x = \\sin t$ and $y = \\sin pt$, prove that $(1 - x^2)\\frac{d^2 y}{dx^2} - x\\frac{dy}{dx} + p^2 y = 0$.",
+    "numericalAnswer": "Proven differential equation.",
+    "solutionSteps": [
+      "$\\frac{dy}{dx} = \\frac{p\\cos pt}{\\cos t} \\implies \\cos t \\frac{dy}{dx} = p\\cos pt$.",
+      "Squaring: $(1 - x^2)\\left(\\frac{dy}{dx}\\right)^2 = p^2(1 - y^2)$.",
+      "Differentiating w.r.t. $x$: $(1 - x^2) \\cdot 2\\frac{dy}{dx}\\frac{d^2 y}{dx^2} - 2x\\left(\\frac{dy}{dx}\\right)^2 = -2p^2 y \\frac{dy}{dx}$.",
+      "Dividing by $2\\frac{dy}{dx}$ gives $(1 - x^2)\\frac{d^2 y}{dx^2} - x\\frac{dy}{dx} + p^2 y = 0$."
+    ],
+    "hinglishMentorNote": "$\\cos t \\cdot y' = p\\cos pt$ ko square karke differentiate karna sabse clean proof hai.",
+    "shortcutTrick": "Square $\\sqrt{1-x^2}\\, y' = p\\sqrt{1-y^2}$, then differentiate."
+  },
+  {
+    "id": "exemplar-12-math-05-q81",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q82",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $\\frac{dy}{dx}$, if $y = x^{\\tan x} + \\sqrt{\\frac{x^2 + 1}{2}}$.",
+    "numericalAnswer": "$x^{\\tan x}\\left(\\frac{\\tan x}{x} + \\sec^2 x \\log x\\right) + \\frac{x}{\\sqrt{2(x^2 + 1)}}$",
+    "solutionSteps": [
+      "Let $u = x^{\\tan x}$ and $v = \\sqrt{\\frac{x^2 + 1}{2}}$.",
+      "$\\log u = \\tan x \\log x \\implies \\frac{du}{dx} = x^{\\tan x}\\left(\\frac{\\tan x}{x} + \\sec^2 x \\log x\\right)$.",
+      "$\\frac{dv}{dx} = \\frac{1}{2\\sqrt{\\frac{x^2+1}{2}}} \\cdot x = \\frac{x}{\\sqrt{2(x^2 + 1)}}$.",
+      "Adding gives $\\frac{dy}{dx} = \\frac{du}{dx} + \\frac{dv}{dx}$."
+    ],
+    "hinglishMentorNote": "Sum of two terms par seedha $\\log$ mat lena — dono parts ko alag-alag differentiate karo.",
+    "shortcutTrick": "$y = u + v \\implies y' = u' + v'$."
+  },
+  {
+    "id": "exemplar-12-math-05-q82",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q83",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = 2x$ and $g(x) = \\frac{x^2}{2} + 1$, then which of the following can be a discontinuous function?",
+    "options": [
+      "$f(x) + g(x)$",
+      "$f(x) - g(x)$",
+      "$f(x) \\cdot g(x)$",
+      "$\\frac{g(x)}{f(x)}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$f(x)$ and $g(x)$ are polynomials, so $f+g$, $f-g$, and $f\\cdot g$ are continuous everywhere.",
+      "$\\frac{g(x)}{f(x)} = \\frac{x^2/2 + 1}{2x}$ is discontinuous at $x = 0$ where $f(0) = 0$."
+    ],
+    "hinglishMentorNote": "Denominator $f(x) = 2x$ zero ho sakta hai $x=0$ par.",
+    "shortcutTrick": "Quotient $g(x)/f(x)$ fails where $f(x) = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q83",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q84",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The function $f(x) = \\frac{4 - x^2}{4x - x^3}$ is",
+    "options": [
+      "discontinuous at only one point",
+      "discontinuous at exactly two points",
+      "discontinuous at exactly three points",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Factor denominator: $4x - x^3 = x(4 - x^2) = x(2 - x)(2 + x)$.",
+      "Since $f(x)$ is undefined wherever the denominator is $0$, it is discontinuous at $x = 0, 2, -2$ (exactly three points)."
+    ],
+    "hinglishMentorNote": "Cancel karne se pehle domain check karte hain: $x = 0, \\pm 2$ teeno par function undefined hai!",
+    "shortcutTrick": "$x(4 - x^2) = 0 \\implies x = 0, 2, -2$ (3 points)."
+  },
+  {
+    "id": "exemplar-12-math-05-q84",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q85",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The set of points where the function $f$ given by $f(x) = |2x - 1| \\sin x$ is differentiable is",
+    "options": [
+      "$\\mathbb{R}$",
+      "$\\mathbb{R} - \\left\\{\\frac{1}{2}\\right\\}$",
+      "$(0, \\infty)$",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$|2x - 1|$ is not differentiable at $x = \\frac{1}{2}$, whereas $\\sin x$ is differentiable everywhere and $\\sin(1/2) \\neq 0$.",
+      "Hence $f(x)$ is differentiable on $\\mathbb{R} - \\left\\{\\frac{1}{2}\\right\\}$."
+    ],
+    "hinglishMentorNote": "$|2x-1|$ ka corner $x=1/2$ par hai aur wahan $\\sin(1/2) \\neq 0$, isliye non-differentiable.",
+    "shortcutTrick": "Zero of $|2x - 1|$ is $x = 1/2$ where $\\sin(1/2) \\neq 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q85",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q86",
+    "yearTag": "Exemplar · Subjective",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The function $f(x) = \\cot x$ is discontinuous on the set",
+    "numericalAnswer": "A",
+    "solutionSteps": [
+      "$\\cot x = \\frac{\\cos x}{\\sin x}$ is undefined (and discontinuous) whenever $\\sin x = 0$, i.e., $x = n\\pi, n \\in \\mathbb{Z}$."
+    ],
+    "hinglishMentorNote": "$\\sin x = 0$ ke solutions $x = n\\pi$ hote hain.",
+    "shortcutTrick": "$\\cot x = \\cos x / \\sin x \\implies \\sin x = 0 \\implies x = n\\pi$.",
+    "options": [
+      "$\\{x = n\\pi : n \\in \\mathbb{Z}\\}$",
+      "$\\{x = 2n\\pi : n \\in \\mathbb{Z}\\}$",
+      "$\\left\\{x = (2n + 1)\\frac{\\pi}{2} : n \\in \\mathbb{Z}\\right\\}$",
+      "$\\left\\{x = \\frac{n\\pi}{2} : n \\in \\mathbb{Z}\\right\\}$"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "exemplar-12-math-05-q86",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q87",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The function $f(x) = e^{|x|}$ is",
+    "options": [
+      "continuous everywhere but not differentiable at $x = 0$",
+      "continuous and differentiable everywhere",
+      "not continuous at $x = 0$",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$|x|$ is continuous everywhere, so $e^{|x|}$ is continuous everywhere.",
+      "At $x = 0$: LHD $= -e^0 = -1$ and RHD $= +e^0 = 1$, so it is not differentiable at $x = 0$."
+    ],
+    "hinglishMentorNote": "LHD $= -1$ aur RHD $= +1$ at $x=0$.",
+    "shortcutTrick": "LHD $= -1 \\neq +1 =$ RHD at $x = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q87",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q88",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = x^2 \\sin\\left(\\frac{1}{x}\\right)$, where $x \\neq 0$, then the value of the function $f$ at $x = 0$, so that the function is continuous at $x = 0$, is",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$1$",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\lim_{x \\to 0} x^2 \\sin(1/x) = 0$ by the Squeeze Theorem, so $f(0)$ must be $0$."
+    ],
+    "hinglishMentorNote": "$0 \\times \\text{bounded} = 0$.",
+    "shortcutTrick": "$f(0) = \\lim_{x\\to 0} x^2\\sin(1/x) = 0$."
+  },
+  {
+    "id": "exemplar-12-math-05-q88",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q89",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = \\begin{cases} mx + 1, & \\text{if } x \\le \\frac{\\pi}{2} \\\\ \\sin x + n, & \\text{if } x > \\frac{\\pi}{2} \\end{cases}$ is continuous at $x = \\frac{\\pi}{2}$, then",
+    "options": [
+      "$m = 1, n = 0$",
+      "$m = \\frac{n\\pi}{2} + 1$",
+      "$n = \\frac{m\\pi}{2}$",
+      "$m = n = \\frac{\\pi}{2}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Equating LHL and RHL at $x = \\frac{\\pi}{2}$: $m\\frac{\\pi}{2} + 1 = \\sin\\frac{\\pi}{2} + n = 1 + n \\implies n = \\frac{m\\pi}{2}$."
+    ],
+    "hinglishMentorNote": "$\\sin(\\pi/2) = 1$ se $1$ dono side cancel ho jaata hai.",
+    "shortcutTrick": "$m\\frac{\\pi}{2} + 1 = 1 + n \\implies n = \\frac{m\\pi}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q89",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q90",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f(x) = |\\sin x|$. Then",
+    "options": [
+      "$f$ is everywhere differentiable",
+      "$f$ is everywhere continuous but not differentiable at $x = n\\pi, n \\in \\mathbb{Z}$",
+      "$f$ is everywhere continuous but not differentiable at $x = (2n + 1)\\frac{\\pi}{2}, n \\in \\mathbb{Z}$",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$|\\sin x|$ is continuous everywhere, and has sharp corners wherever $\\sin x = 0$, i.e., $x = n\\pi, n \\in \\mathbb{Z}$."
+    ],
+    "hinglishMentorNote": "$|\\sin x|$ ke graph mein $x = n\\pi$ par V-shaped sharp corners bante hain.",
+    "shortcutTrick": "$\\sin x = 0 \\implies x = n\\pi$ (non-differentiable corners)."
+  },
+  {
+    "id": "exemplar-12-math-05-q90",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q91",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $y = \\log\\left(\\frac{1 - x^2}{1 + x^2}\\right)$, then $\\frac{dy}{dx}$ is equal to",
+    "options": [
+      "$\\frac{4x^3}{1 - x^4}$",
+      "$\\frac{-4x}{1 - x^4}$",
+      "$\\frac{1}{4 - x^4}$",
+      "$\\frac{-4x^3}{1 - x^4}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$y = \\log(1 - x^2) - \\log(1 + x^2)$.",
+      "$\\frac{dy}{dx} = \\frac{-2x}{1 - x^2} - \\frac{2x}{1 + x^2} = \\frac{-2x(1+x^2 + 1-x^2)}{1 - x^4} = \\frac{-4x}{1 - x^4}$."
+    ],
+    "hinglishMentorNote": "$\\log(a/b) = \\log a - \\log b$ use karne par derivative 2 lines mein aa jaata hai.",
+    "shortcutTrick": "$\\frac{-2x}{1-x^2} - \\frac{2x}{1+x^2} = \\frac{-4x}{1-x^4}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q91",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q92",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $y = \\sqrt{\\sin x + y}$, then $\\frac{dy}{dx}$ is equal to",
+    "options": [
+      "$\\frac{\\cos x}{2y - 1}$",
+      "$\\frac{\\cos x}{1 - 2y}$",
+      "$\\frac{\\sin x}{1 - 2y}$",
+      "$\\frac{\\sin x}{2y - 1}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Squaring both sides: $y^2 = \\sin x + y$.",
+      "Differentiating w.r.t. $x$: $2y\\frac{dy}{dx} = \\cos x + \\frac{dy}{dx} \\implies \\frac{dy}{dx} = \\frac{\\cos x}{2y - 1}$."
+    ],
+    "hinglishMentorNote": "Square karke $y^2 = \\sin x + y$ differentiate karo.",
+    "shortcutTrick": "$y = \\sqrt{f(x) + y} \\implies \\frac{dy}{dx} = \\frac{f'(x)}{2y - 1}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q92",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q93",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The derivative of $\\cos^{-1}(2x^2 - 1)$ w.r.t. $\\cos^{-1} x$ is",
+    "options": [
+      "$2$",
+      "$\\frac{-1}{2\\sqrt{1 - x^2}}$",
+      "$\\frac{2}{x}$",
+      "$1 - x^2$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Put $x = \\cos\\theta$, so $u = \\cos^{-1}(\\cos 2\\theta) = 2\\theta = 2\\cos^{-1} x$ (on principal domain $0 < x < 1$).",
+      "With $v = \\cos^{-1} x$, we have $u = 2v \\implies \\frac{du}{dv} = 2$."
+    ],
+    "hinglishMentorNote": "$\\cos^{-1}(2x^2 - 1) = 2\\cos^{-1} x$, isliye derivative $2$ aata hai.",
+    "shortcutTrick": "$u = 2v \\implies \\frac{du}{dv} = 2$."
+  },
+  {
+    "id": "exemplar-12-math-05-q93",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q94",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $x = t^2$, $y = t^3$, then $\\frac{d^2 y}{dx^2}$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{3}{4t}$",
+      "$\\frac{3}{2t}$",
+      "$\\frac{3}{4}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\frac{dy}{dx} = \\frac{3t^2}{2t} = \\frac{3}{2}t$.",
+      "$\\frac{d^2 y}{dx^2} = \\frac{d}{dt}\\left(\\frac{3}{2}t\\right) \\cdot \\frac{dt}{dx} = \\frac{3}{2} \\cdot \\frac{1}{2t} = \\frac{3}{4t}$."
+    ],
+    "hinglishMentorNote": "Second derivative mein $\\frac{dt}{dx} = \\frac{1}{dx/dt}$ se multiply karna mat bhoolna!",
+    "shortcutTrick": "$\\frac{d^2 y}{dx^2} = \\frac{d(y')/dt}{dx/dt} = \\frac{3/2}{2t} = \\frac{3}{4t}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q94",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q95",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $c$ in Rolle’s theorem for the function $f(x) = x^3 - 3x$ in the interval $[0, \\sqrt{3}]$ is",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{3}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$f(0) = 0$ and $f(\\sqrt{3}) = 3\\sqrt{3} - 3\\sqrt{3} = 0$.",
+      "$f'(c) = 3c^2 - 3 = 0 \\implies c = \\pm 1$. Only $c = 1$ lies in $(0, \\sqrt{3})$."
+    ],
+    "hinglishMentorNote": "Interval $(0, \\sqrt{3})$ positive hai, isliye $c = 1$ choose karo.",
+    "shortcutTrick": "$3c^2 - 3 = 0, c > 0 \\implies c = 1$."
+  },
+  {
+    "id": "exemplar-12-math-05-q95",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q96",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For the function $f(x) = x + \\frac{1}{x}$, $x \\in [1, 3]$, the value of $c$ for Mean Value Theorem is",
+    "options": [
+      "$1$",
+      "$\\sqrt{3}$",
+      "$2$",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\frac{f(3) - f(1)}{3 - 1} = \\frac{10/3 - 2}{2} = \\frac{2}{3}$.",
+      "Set $f'(c) = 1 - \\frac{1}{c^2} = \\frac{2}{3} \\implies \\frac{1}{c^2} = \\frac{1}{3} \\implies c = \\sqrt{3} \\in (1, 3)$."
+    ],
+    "hinglishMentorNote": "$1 - 1/c^2 = 2/3 \\implies c^2 = 3 \\implies c = \\sqrt{3}$.",
+    "shortcutTrick": "For $x + 1/x$ on $[a, b]$, MVT point is always $c = \\sqrt{ab} = \\sqrt{3}$!"
+  },
+  {
+    "id": "exemplar-12-math-05-q96",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q97",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "An example of a function which is continuous everywhere but fails to be differentiable exactly at two points is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$f(x) = |x| + |x - 1|$",
+    "solutionSteps": [
+      "$f(x) = |x| + |x - 1|$ is continuous everywhere on $\\mathbb{R}$, and fails to be differentiable exactly at $x = 0$ and $x = 1$."
+    ],
+    "hinglishMentorNote": "Do modulus terms ka sum do corners deta hai.",
+    "shortcutTrick": "$|x - a| + |x - b|$ ($a \\neq b$)."
+  },
+  {
+    "id": "exemplar-12-math-05-q97",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q98",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Derivative of $x^2$ w.r.t. $x^3$ is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{2}{3x}$",
+    "solutionSteps": [
+      "$\\frac{d(x^2)}{d(x^3)} = \\frac{2x}{3x^2} = \\frac{2}{3x}$."
+    ],
+    "hinglishMentorNote": "Dono ko $x$ ke respect mein differentiate karke divide karo.",
+    "shortcutTrick": "$\\frac{2x}{3x^2} = \\frac{2}{3x}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q98",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q99",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = |\\cos x|$, then $f'\\left(\\frac{\\pi}{4}\\right) = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$-\\frac{1}{\\sqrt{2}}$",
+    "solutionSteps": [
+      "Near $x = \\frac{\\pi}{4}$, $\\cos x > 0$, so $f(x) = \\cos x$.",
+      "Hence $f'(x) = -\\sin x \\implies f'\\left(\\frac{\\pi}{4}\\right) = -\\frac{1}{\\sqrt{2}}$."
+    ],
+    "hinglishMentorNote": "$x = \\pi/4$ par $\\cos x$ positive hai, toh modulus seedha hat jaata hai.",
+    "shortcutTrick": "$(\\cos x)'|_{x=\\pi/4} = -\\sin(\\pi/4) = -1/\\sqrt{2}$."
+  },
+  {
+    "id": "exemplar-12-math-05-q99",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q100",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = |\\cos x - \\sin x|$, then $f'\\left(\\frac{\\pi}{3}\\right) = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{\\sqrt{3} + 1}{2}$",
+    "solutionSteps": [
+      "At $x = \\frac{\\pi}{3}$, $\\cos\\frac{\\pi}{3} = \\frac{1}{2} < \\frac{\\sqrt{3}}{2} = \\sin\\frac{\\pi}{3}$, so $\\cos x - \\sin x < 0$.",
+      "Thus near $x = \\frac{\\pi}{3}$, $f(x) = \\sin x - \\cos x$, and $f'(x) = \\cos x + \\sin x$.",
+      "At $x = \\frac{\\pi}{3}$, $f'\\left(\\frac{\\pi}{3}\\right) = \\frac{1}{2} + \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3} + 1}{2}$."
+    ],
+    "hinglishMentorNote": "$\\pi/3$ par $\\sin x > \\cos x$ hai, isliye modulus ke andar negative sign aayega.",
+    "shortcutTrick": "Near $\\pi/3$, $|\\cos x - \\sin x| = \\sin x - \\cos x$."
+  },
+  {
+    "id": "exemplar-12-math-05-q100",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q101",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "For the curve $\\sqrt{x} + \\sqrt{y} = 1$, $\\frac{dy}{dx}$ at $\\left(\\frac{1}{4}, \\frac{1}{4}\\right)$ is $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$-1$",
+    "solutionSteps": [
+      "Differentiate w.r.t. $x$: $\\frac{1}{2\\sqrt{x}} + \\frac{1}{2\\sqrt{y}}\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = -\\sqrt{\\frac{y}{x}}$.",
+      "At $\\left(\\frac{1}{4}, \\frac{1}{4}\\right)$, $\\frac{dy}{dx} = -\\sqrt{\\frac{1/4}{1/4}} = -1$."
+    ],
+    "hinglishMentorNote": "Symmetry se $x = y$ par slope $-1$ hoga.",
+    "shortcutTrick": "$y' = -\\sqrt{y/x} = -1$ at $x = y$."
+  },
+  {
+    "id": "exemplar-12-math-05-q101",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q102",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Rolle’s theorem is applicable for the function $f(x) = |x - 1|$ in $[0, 2]$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "$f(x) = |x - 1|$ is not differentiable at $x = 1 \\in (0, 2)$, so Rolle’s theorem is not applicable."
+    ],
+    "hinglishMentorNote": "Corner point $x=1$ par differentiability fail hoti hai.",
+    "shortcutTrick": "Sharp corner at $x = 1 \\implies$ False."
+  },
+  {
+    "id": "exemplar-12-math-05-q102",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q103",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $f$ is continuous on its domain $D$, then $|f|$ is also continuous on $D$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Since $g(t) = |t|$ is continuous on $\\mathbb{R}$, the composition $|f| = g \\circ f$ is continuous on $D$."
+    ],
+    "hinglishMentorNote": "Continuity modulus lene par preserve rehti hai.",
+    "shortcutTrick": "Composition of continuous functions is continuous."
+  },
+  {
+    "id": "exemplar-12-math-05-q103",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q104",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The composition of two continuous functions is a continuous function.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "If $f$ is continuous at $a$ and $g$ is continuous at $f(a)$, then $(g \\circ f)$ is continuous at $a$."
+    ],
+    "hinglishMentorNote": "Standard theorem of continuity.",
+    "shortcutTrick": "Always True (where composition is defined)."
+  },
+  {
+    "id": "exemplar-12-math-05-q104",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q105",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Trigonometric and inverse-trigonometric functions are differentiable in their respective domains.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "NCERT Exemplar marks this statement True: trigonometric functions are differentiable at every point in their domains, and inverse-trigonometric functions are differentiable on the interior of their domains (all points except $\\pm 1$ for $\\sin^{-1}, \\cos^{-1}, \\sec^{-1}, \\csc^{-1}$)."
+    ],
+    "hinglishMentorNote": "NCERT Exemplar key ke hisaab se yeh True hai (interior of domain par differentiable).",
+    "shortcutTrick": "Official NCERT Exemplar answer: True."
+  },
+  {
+    "id": "exemplar-12-math-05-q105",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-05",
+    "chapterName": "Continuity and Differentiability",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 5 · Q106",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $f \\cdot g$ is continuous at $x = a$, then $f$ and $g$ are separately continuous at $x = a$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Counterexample: Let $f(x) = \\begin{cases} 1, & x \\ge 0 \\\\ -1, & x < 0 \\end{cases}$ and $g(x) = f(x)$. Neither is continuous at $0$, yet $(f \\cdot g)(x) = 1$ is continuous everywhere."
+    ],
+    "hinglishMentorNote": "Product continuous hone se individual functions ka continuous hona zaroori nahi.",
+    "shortcutTrick": "Counterexample: $\\text{sgn}(x) \\cdot \\text{sgn}(x) = 1$ (if $\\text{sgn}(0)=1$)."
+  }
+]

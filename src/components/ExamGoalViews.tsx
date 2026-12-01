@@ -1,23 +1,20 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { MathText } from './MathText';
 import {
+  AlertTriangle,
   ArrowLeft,
   ArrowRight,
-  Atom,
   Bookmark,
   BookOpen,
-  Calculator,
   Check,
   CheckCircle2,
   ChevronDown,
   ChevronRight,
   ChevronUp,
   Clock,
-  Dna,
   Eye,
   EyeOff,
   Filter,
-  FlaskConical,
   Folder,
   Info,
   Layers,
@@ -29,12 +26,15 @@ import {
   Sun,
   Tag,
   Target,
+  Trash2,
   X,
   XCircle,
 } from 'lucide-react';
 import { CHAPTERS } from '../data/chapters';
+import { FEATURE_ICONS } from '../assets/featureIcons';
 import { OFFICIAL_SYLLABUS_2027 } from '../data/officialSyllabus2027';
 import {
+  AppSettings,
   BookmarkMeta,
   BookmarkTag,
   DailyProgressStat,
@@ -44,18 +44,18 @@ import {
   Subject,
 } from '../types';
 
-export type ExamStreamType = 'NEET' | 'JEE_MAIN' | 'JEE_ADV';
+export type ExamStreamType = 'NEET' | 'JEE_MAIN';
 
 /* ============================================================================
  * 1. EXAM SYLLABUS VIEW (Official 2027 NTA / NMC / IIT Delhi Syllabus)
  * ============================================================================ */
 type SyllabusClassFilter = 'ALL' | '11' | '12' | 'Practical';
 
-const SYLLABUS_SUBJECT_ICONS: Record<Subject, React.ComponentType<{ className?: string }>> = {
-  Chemistry: FlaskConical,
-  Physics: Atom,
-  Biology: Dna,
-  Mathematics: Calculator,
+const SUBJECT_ICON_IMAGES: Record<Subject, string> = {
+  Chemistry: FEATURE_ICONS.subjectChemistry,
+  Physics: FEATURE_ICONS.subjectPhysics,
+  Biology: FEATURE_ICONS.subjectBiology,
+  Mathematics: FEATURE_ICONS.subjectMathematics,
 };
 
 export const ExamSyllabusView: React.FC<{
@@ -68,14 +68,8 @@ export const ExamSyllabusView: React.FC<{
   const [expandedId, setExpandedId] = useState<string | null>(null);
 
   const streamSubjects = OFFICIAL_SYLLABUS_2027[stream];
-  const streamTitle =
-    stream === 'NEET' ? 'NEET UG 2027' : stream === 'JEE_MAIN' ? 'JEE Main 2027' : 'JEE Advanced 2027';
-  const streamAuthority =
-    stream === 'NEET'
-      ? 'NMC & NTA Official'
-      : stream === 'JEE_MAIN'
-      ? 'NTA Official'
-      : 'IIT Delhi Official';
+  const streamTitle = stream === 'NEET' ? 'NEET UG 2027' : 'JEE Main 2027';
+  const streamAuthority = stream === 'NEET' ? 'NMC & NTA Official' : 'NTA Official';
 
   const subjectData = useMemo(
     () => streamSubjects.find((s) => s.subject === selectedSubject) ?? null,
@@ -128,7 +122,6 @@ export const ExamSyllabusView: React.FC<{
 
         <div className="divide-y divide-slate-200/70 dark:divide-white/10">
           {streamSubjects.map((sub) => {
-            const Icon = SYLLABUS_SUBJECT_ICONS[sub.subject];
             const totalTopics = sub.units.reduce((sum, u) => sum + u.topics.length, 0);
             return (
               <button
@@ -143,9 +136,11 @@ export const ExamSyllabusView: React.FC<{
                 className="w-full py-5 px-2 flex items-center justify-between hover:bg-slate-100/70 dark:hover:bg-white/[0.03] transition-colors text-left"
               >
                 <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-white/[0.06] flex items-center justify-center text-sky-600 dark:text-sky-400">
-                    <Icon className="w-5 h-5" />
-                  </div>
+                  <img
+                    src={SUBJECT_ICON_IMAGES[sub.subject]}
+                    alt={sub.subject}
+                    className="w-11 h-11 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
+                  />
                   <div>
                     <div className="font-display font-bold text-base">{sub.subject}</div>
                     <div className="text-xs text-[#64748B] mt-0.5">
@@ -460,25 +455,20 @@ const PREP_STAGES: {
 const SUBJECT_META: Record<
   Subject,
   {
-    icon: React.ComponentType<{ className?: string }>;
-    badgeClass: string;
+    iconImg: string;
   }
 > = {
   Physics: {
-    icon: Atom,
-    badgeClass: 'bg-sky-50 text-sky-600 dark:bg-sky-500/15 dark:text-sky-400',
+    iconImg: FEATURE_ICONS.subjectPhysics,
   },
   Chemistry: {
-    icon: FlaskConical,
-    badgeClass: 'bg-amber-50 text-amber-600 dark:bg-amber-500/15 dark:text-amber-400',
+    iconImg: FEATURE_ICONS.subjectChemistry,
   },
   Biology: {
-    icon: Dna,
-    badgeClass: 'bg-emerald-50 text-emerald-600 dark:bg-emerald-500/15 dark:text-emerald-400',
+    iconImg: FEATURE_ICONS.subjectBiology,
   },
   Mathematics: {
-    icon: Calculator,
-    badgeClass: 'bg-indigo-50 text-indigo-600 dark:bg-indigo-500/15 dark:text-indigo-400',
+    iconImg: FEATURE_ICONS.subjectMathematics,
   },
 };
 
@@ -807,7 +797,6 @@ export const PreparationTrackerView: React.FC<{
           const subChapters = trackChapters.filter((c) => c.subject === sub);
           const stats = computeStats(subChapters);
           const meta = SUBJECT_META[sub];
-          const Icon = meta.icon;
 
           return (
             <button
@@ -822,9 +811,11 @@ export const PreparationTrackerView: React.FC<{
             >
               <div className="flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3">
-                  <div className={`w-9 h-9 rounded-xl flex items-center justify-center ${meta.badgeClass}`}>
-                    <Icon className="w-5 h-5" />
-                  </div>
+                  <img
+                    src={meta.iconImg}
+                    alt={sub}
+                    className="w-10 h-10 rounded-xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
+                  />
                   <div>
                     <h2 className="font-display font-bold text-base leading-tight">{sub}</h2>
                     <p className="text-[11px] text-[#64748B] mt-0.5">{stats.total} Chapters</p>
@@ -2037,13 +2028,18 @@ const BookmarkQuestionCard: React.FC<{
                 <CheckCircle2 className="w-3.5 h-3.5" />
                 <span>Step-by-Step Solution:</span>
               </div>
-              <ul className="space-y-1 pl-4 list-decimal text-[11px] leading-relaxed text-[#334155] dark:text-[#CBD5E1]">
+              <div className="space-y-2.5 pt-0.5">
                 {q.solutionSteps.map((s, sIdx) => (
-                  <li key={sIdx}>
-                    <MathText text={s} />
-                  </li>
+                  <div key={sIdx} className="flex items-start gap-2.5">
+                    <span className="w-5 h-5 rounded-md bg-amber-500/15 text-amber-600 dark:text-amber-400 font-mono text-[11px] font-bold flex items-center justify-center shrink-0 mt-0.5">
+                      {sIdx + 1}
+                    </span>
+                    <div className="flex-1 text-xs leading-[1.65] text-[#334155] dark:text-[#CBD5E1]">
+                      <MathText text={s} />
+                    </div>
+                  </div>
                 ))}
-              </ul>
+              </div>
             </div>
           )}
 
@@ -2080,16 +2076,72 @@ const BookmarkQuestionCard: React.FC<{
  * ============================================================================ */
 export const SettingsView: React.FC<{
   theme: 'light' | 'dark';
+  settings: AppSettings;
   onToggleTheme: () => void;
+  onUpdateSettings: (updates: Partial<AppSettings>) => void;
+  onDeleteAllData?: () => Promise<void> | void;
+  onShowToast?: (msg: string) => void;
   onBack: () => void;
-}> = ({ theme, onToggleTheme, onBack }) => {
-  const [vibration, setVibration] = useState(true);
-  const [userStats, setUserStats] = useState(true);
-  const [predictedPct, setPredictedPct] = useState(true);
-  const [pushNotif, setPushNotif] = useState(true);
+}> = ({
+  theme,
+  settings,
+  onToggleTheme,
+  onUpdateSettings,
+  onDeleteAllData,
+  onShowToast,
+  onBack,
+}) => {
+  const [confirmDeleteOpen, setConfirmDeleteOpen] = useState(false);
+  const [deletingData, setDeletingData] = useState(false);
+
+  const handleConfirmDelete = async () => {
+    if (deletingData) return;
+    setDeletingData(true);
+    try {
+      await onDeleteAllData?.();
+    } finally {
+      setDeletingData(false);
+      setConfirmDeleteOpen(false);
+    }
+  };
+  const handleToggleNotification = async () => {
+    const next = !settings.dailyReminderNotif;
+    if (!next) {
+      onUpdateSettings({ dailyReminderNotif: false });
+      onShowToast?.('Study reminders turned off');
+      return;
+    }
+
+    if (typeof window !== 'undefined' && 'Notification' in window) {
+      if (Notification.permission === 'granted') {
+        onUpdateSettings({ dailyReminderNotif: true });
+        onShowToast?.('Study reminders enabled!');
+      } else if (Notification.permission === 'denied') {
+        onUpdateSettings({ dailyReminderNotif: false });
+        onShowToast?.('Browser notifications are blocked in site settings');
+      } else {
+        try {
+          const perm = await Notification.requestPermission();
+          if (perm === 'granted') {
+            onUpdateSettings({ dailyReminderNotif: true });
+            onShowToast?.('Study reminders enabled!');
+          } else {
+            onUpdateSettings({ dailyReminderNotif: false });
+            onShowToast?.('Notification permission not granted');
+          }
+        } catch {
+          onUpdateSettings({ dailyReminderNotif: false });
+          onShowToast?.('Could not enable notifications on this device');
+        }
+      }
+    } else {
+      onUpdateSettings({ dailyReminderNotif: true });
+      onShowToast?.('In-app study reminder preference saved');
+    }
+  };
 
   return (
-    <div className="space-y-5 pb-8">
+    <div className="space-y-4 pb-8">
       <div className="flex items-center gap-3 pt-1">
         <button
           type="button"
@@ -2099,98 +2151,171 @@ export const SettingsView: React.FC<{
         >
           <ArrowLeft className="w-5 h-5" />
         </button>
-        <h1 className="font-display text-lg font-bold">Settings</h1>
+        <h1 className="font-display text-lg font-bold text-[#0F172A] dark:text-white">Settings</h1>
       </div>
 
-      <div className="space-y-5 px-1">
-        <div>
-          <div className="text-xs font-bold text-[#64748B] uppercase tracking-wider mb-3">App</div>
-          <div className="space-y-4">
-            <div>
-              <div className="text-sm font-semibold">Language</div>
-              <div className="text-xs text-[#64748B] mt-0.5">English</div>
-            </div>
+      {/* App Card */}
+      <section className="rounded-[20px] bg-white dark:bg-[#0D1017] border border-slate-200/85 dark:border-white/[0.09] shadow-[0_2px_10px_-2px_rgba(15,23,42,0.06)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_6px_20px_-6px_rgba(0,0,0,0.75)] p-4 space-y-4">
+        <div className="text-[11px] font-bold text-[#64748B] uppercase tracking-wider">App</div>
 
-            <button
-              type="button"
-              onClick={onToggleTheme}
-              className="w-full flex items-center justify-between text-left"
-            >
-              <div className="flex items-center gap-3">
-                {theme === 'dark' ? (
-                  <Moon className="w-4 h-4 text-sky-400" />
-                ) : (
-                  <Sun className="w-4 h-4 text-amber-500" />
-                )}
-                <div>
-                  <div className="text-sm font-semibold">Theme</div>
-                  <div className="text-xs text-[#64748B]">
-                    {theme === 'dark' ? 'Dark (AMOLED)' : 'Light'}
-                  </div>
-                </div>
+        <div className="flex items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5 min-w-0">
+            {theme === 'dark' ? (
+              <Moon className="w-4 h-4 text-sky-400 shrink-0" />
+            ) : (
+              <Sun className="w-4 h-4 text-amber-500 shrink-0" />
+            )}
+            <div className="min-w-0">
+              <div className="text-sm font-semibold text-[#0F172A] dark:text-white">Theme</div>
+              <div className="text-xs text-[#64748B]">
+                {theme === 'dark' ? 'Dark (AMOLED)' : 'Light'}
               </div>
-              <span className="text-xs font-semibold text-sky-400">Switch</span>
-            </button>
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            className="px-3.5 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200/80 dark:bg-white/[0.08] dark:hover:bg-white/[0.14] text-xs font-bold text-[#0F172A] dark:text-white transition-colors shrink-0"
+          >
+            Switch
+          </button>
+        </div>
+      </section>
+
+      {/* Practice & Exam Card */}
+      <section className="rounded-[20px] bg-white dark:bg-[#0D1017] border border-slate-200/85 dark:border-white/[0.09] shadow-[0_2px_10px_-2px_rgba(15,23,42,0.06)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_6px_20px_-6px_rgba(0,0,0,0.75)] p-4 space-y-4">
+        <div className="text-[11px] font-bold text-[#64748B] uppercase tracking-wider">
+          Practice &amp; Exam
+        </div>
+
+        <div className="space-y-2">
+          <div className="text-sm font-semibold text-[#0F172A] dark:text-white">
+            Chapter Question Order
+          </div>
+          <div className="grid grid-cols-3 gap-1.5 p-1 rounded-xl bg-slate-100 dark:bg-white/[0.06] border border-slate-200/70 dark:border-white/[0.08]">
+            {(
+              [
+                { id: 'newest', label: 'New → Old' },
+                { id: 'oldest', label: 'Old → New' },
+                { id: 'shuffled', label: 'Shuffled' },
+              ] as const
+            ).map((opt) => {
+              const active = settings.questionOrder === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => {
+                    onUpdateSettings({ questionOrder: opt.id });
+                    onShowToast?.(`Question order: ${opt.label}`);
+                  }}
+                  className={`py-1.5 px-2 rounded-lg text-[11px] font-bold transition-all ${
+                    active
+                      ? 'bg-white dark:bg-white text-[#0F172A] shadow-sm'
+                      : 'text-[#64748B] dark:text-slate-400'
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              );
+            })}
           </div>
         </div>
 
-        <div className="border-t border-slate-200 dark:border-white/10 pt-4">
-          <div className="text-xs font-bold text-[#64748B] uppercase tracking-wider mb-3">
-            Previous Year Question
+        <div className="border-t border-slate-100 dark:border-white/[0.06] pt-3.5 flex items-center justify-between gap-3">
+          <div className="text-sm font-semibold text-[#0F172A] dark:text-white">
+            Test Time Format
           </div>
-          <div className="space-y-4">
-            <div>
-              <div className="text-sm font-semibold">Chapter Question Order</div>
-              <div className="text-xs text-[#64748B] mt-0.5">New -&gt; Old</div>
-            </div>
-            <div>
-              <div className="text-sm font-semibold">Test Time Format</div>
-              <div className="text-xs text-[#64748B] mt-0.5">Hours:Minutes:Seconds</div>
-            </div>
+          <div className="inline-flex p-1 rounded-xl bg-slate-100 dark:bg-white/[0.06] border border-slate-200/70 dark:border-white/[0.08]">
+            {(
+              [
+                { id: 'hms', label: 'HH:MM:SS' },
+                { id: 'ms', label: 'MM:SS' },
+              ] as const
+            ).map((opt) => {
+              const active = settings.timeFormat === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => {
+                    onUpdateSettings({ timeFormat: opt.id });
+                    onShowToast?.(`Timer format: ${opt.label}`);
+                  }}
+                  className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition-all ${
+                    active
+                      ? 'bg-white dark:bg-white text-[#0F172A] shadow-sm'
+                      : 'text-[#64748B] dark:text-slate-400'
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              );
+            })}
           </div>
         </div>
+      </section>
 
-        <div className="border-t border-slate-200 dark:border-white/10 pt-4 space-y-4">
+      {/* Smart Controls Card */}
+      <section className="rounded-[20px] bg-white dark:bg-[#0D1017] border border-slate-200/85 dark:border-white/[0.09] shadow-[0_2px_10px_-2px_rgba(15,23,42,0.06)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_6px_20px_-6px_rgba(0,0,0,0.75)] p-4 space-y-4">
+        <div className="text-[11px] font-bold text-[#64748B] uppercase tracking-wider">
+          Controls &amp; Feedback
+        </div>
+
+        <div className="divide-y divide-slate-100 dark:divide-white/[0.06] space-y-3.5">
           {[
             {
-              label: 'User Statistics',
-              sub: 'When enabled, this feature will display user statistics.',
-              val: userStats,
-              toggle: () => setUserStats((v) => !v),
+              label: 'Vibration on Wrong Answer',
+              sub: 'Haptic pulse if your answer is wrong',
+              val: settings.vibrationOnWrong,
+              toggle: () => {
+                const next = !settings.vibrationOnWrong;
+                if (next && typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+                  navigator.vibrate(40);
+                }
+                onUpdateSettings({ vibrationOnWrong: next });
+                onShowToast?.(`Wrong-answer vibration ${next ? 'ON' : 'OFF'}`);
+              },
             },
             {
-              label: 'Vibration',
-              sub: 'Vibrate device if your answer is wrong',
-              val: vibration,
-              toggle: () => setVibration((v) => !v),
+              label: 'Predicted Percentile & Rank',
+              sub: 'Show estimated AIR and percentile in test results',
+              val: settings.showPredictedPercentile,
+              toggle: () => {
+                const next = !settings.showPredictedPercentile;
+                onUpdateSettings({ showPredictedPercentile: next });
+                onShowToast?.(`Rank & percentile predictor ${next ? 'shown' : 'hidden'}`);
+              },
             },
             {
-              label: 'Predicted percentile',
-              sub: 'Show the predicted exam percentile and rank in mock test analysis',
-              val: predictedPct,
-              toggle: () => setPredictedPct((v) => !v),
+              label: 'Study Reminders',
+              sub: 'Browser notification permission for daily reminders',
+              val: settings.dailyReminderNotif,
+              toggle: handleToggleNotification,
             },
-            {
-              label: 'Push Notifications',
-              sub: 'Account related updates, reminders, news, offers',
-              val: pushNotif,
-              toggle: () => setPushNotif((v) => !v),
-            },
-          ].map((item) => (
-            <div key={item.label} className="flex items-center justify-between gap-4">
-              <div>
-                <div className="text-sm font-semibold">{item.label}</div>
+          ].map((item, idx) => (
+            <div
+              key={item.label}
+              className={`flex items-center justify-between gap-4 ${idx > 0 ? 'pt-3.5' : ''}`}
+            >
+              <div className="min-w-0">
+                <div className="text-sm font-semibold text-[#0F172A] dark:text-white">
+                  {item.label}
+                </div>
                 <div className="text-xs text-[#64748B] mt-0.5">{item.sub}</div>
               </div>
               <button
                 type="button"
+                role="switch"
+                aria-checked={item.val}
+                aria-label={item.label}
                 onClick={item.toggle}
                 className={`w-11 h-6 rounded-full p-0.5 transition-colors shrink-0 ${
-                  item.val ? 'bg-indigo-600' : 'bg-slate-600'
+                  item.val ? 'bg-indigo-600' : 'bg-slate-300 dark:bg-slate-600'
                 }`}
               >
                 <div
-                  className={`w-5 h-5 rounded-full bg-white transition-transform ${
+                  className={`w-5 h-5 rounded-full bg-white shadow-sm transition-transform ${
                     item.val ? 'translate-x-5' : 'translate-x-0'
                   }`}
                 />
@@ -2198,7 +2323,74 @@ export const SettingsView: React.FC<{
             </div>
           ))}
         </div>
-      </div>
+      </section>
+
+      {/* Data & Privacy (Permanent Deletion) */}
+      {onDeleteAllData && (
+        <section className="rounded-[20px] bg-white dark:bg-[#0D1017] border border-rose-200/80 dark:border-rose-500/25 shadow-[0_2px_10px_-2px_rgba(15,23,42,0.06)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_6px_20px_-6px_rgba(0,0,0,0.75)] p-4 space-y-3">
+          <div className="text-[11px] font-bold text-rose-600 dark:text-rose-400 uppercase tracking-wider">
+            Data &amp; Privacy
+          </div>
+          <div className="flex items-center justify-between gap-3">
+            <div className="min-w-0">
+              <div className="text-sm font-semibold text-[#0F172A] dark:text-white">
+                Delete All Data
+              </div>
+              <div className="text-xs text-[#64748B] mt-0.5">
+                Permanently erase your account, solved PYQs, test history, bookmarks &amp; settings
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={() => setConfirmDeleteOpen(true)}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 dark:bg-rose-500/15 dark:hover:bg-rose-500/25 border border-rose-200 dark:border-rose-500/30 text-xs font-bold text-rose-600 dark:text-rose-400 transition-colors shrink-0"
+            >
+              <Trash2 className="w-3.5 h-3.5" />
+              <span>Delete Data</span>
+            </button>
+          </div>
+        </section>
+      )}
+
+      {/* Permanent Delete Confirmation Modal */}
+      {confirmDeleteOpen && (
+        <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+          <div className="w-full max-w-sm rounded-2xl bg-white dark:bg-[#151820] border border-slate-200 dark:border-[#2C313D] p-5 space-y-4 shadow-2xl">
+            <div className="flex items-start gap-3">
+              <div className="w-10 h-10 rounded-xl bg-rose-100 dark:bg-rose-500/20 text-rose-600 dark:text-rose-400 flex items-center justify-center shrink-0">
+                <AlertTriangle className="w-5 h-5" />
+              </div>
+              <div className="min-w-0">
+                <h2 className="font-display font-bold text-base text-[#0F172A] dark:text-white">
+                  Delete all app data?
+                </h2>
+                <p className="text-xs text-[#64748B] dark:text-slate-300 mt-1 leading-relaxed">
+                  Are you sure you want to permanently delete all your RankPulse data? This will erase your saved account, consent record, solved PYQs, mock test history, bookmarks, mistakes, AI study plan, and settings. This action cannot be undone.
+                </p>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-2 gap-2.5 pt-1">
+              <button
+                type="button"
+                disabled={deletingData}
+                onClick={() => setConfirmDeleteOpen(false)}
+                className="h-10 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-white/[0.08] dark:hover:bg-white/[0.14] text-xs font-bold text-[#0F172A] dark:text-white transition-colors disabled:opacity-50"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                disabled={deletingData}
+                onClick={handleConfirmDelete}
+                className="h-10 rounded-xl bg-rose-600 hover:bg-rose-700 text-xs font-bold text-white transition-colors disabled:opacity-60"
+              >
+                {deletingData ? 'Deleting...' : 'Yes, Delete Permanently'}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

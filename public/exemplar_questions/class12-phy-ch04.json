@@ -1,0 +1,660 @@
+[
+  {
+    "id": "exemplar-12-phy-04-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Two charged particles traverse identical helical paths in a completely opposite sense in a uniform magnetic field $\\mathbf{B} = B_0 \\hat{k}$.",
+    "options": [
+      "They have equal $z$-components of momenta.",
+      "They must have equal charges.",
+      "They necessarily represent a particle-antiparticle pair.",
+      "The charge to mass ratio satisfy: $\\left(\\frac{e}{m}\\right)_1 + \\left(\\frac{e}{m}\\right)_2 = 0$."
+    ],
+    "solutionSteps": [
+      "For a charged particle moving in a uniform magnetic field $\\mathbf{B} = B_0 \\hat{k}$, the circular radius of the helical path is $r = \\frac{m v_\\perp}{|q| B_0}$, the pitch is $p = \\frac{2\\pi m v_z}{|q| B_0}$, and the angular frequency is $\\omega = \\frac{q B_0}{m}$.",
+      "Since both particles traverse identical helical paths in a completely opposite sense (one clockwise, one anticlockwise about the $z$-axis), their angular velocities must have equal magnitudes and opposite signs: $\\omega_1 = -\\omega_2$.",
+      "Substituting $\\omega = \\left(\\frac{e}{m}\\right) B_0$ (denoting charge by $e$) gives $\\left(\\frac{e}{m}\\right)_1 B_0 = -\\left(\\frac{e}{m}\\right)_2 B_0$, which simplifies to $\\left(\\frac{e}{m}\\right)_1 + \\left(\\frac{e}{m}\\right)_2 = 0$. (Individual charges or $z$-momenta need not be equal.)"
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.1.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Biot-Savart law indicates that the moving electrons (velocity v) produce a magnetic field B such that",
+    "options": [
+      "B ⊥ v.",
+      "B ||v.",
+      "it obeys inverse cube law.",
+      "it is along the line joining the electron and point of observation."
+    ],
+    "solutionSteps": [
+      "By the Biot-Savart law, a current element $I\\,d\\mathbf{l}$ produces a magnetic field $d\\mathbf{B} = \\frac{\\mu_0}{4\\pi} \\frac{I(d\\mathbf{l} \\times \\mathbf{r})}{r^3}$ at displacement $\\mathbf{r}$.",
+      "For a moving electron of charge $q = -e$ and velocity $\\mathbf{v}$, the equivalent current element is $q\\mathbf{v}$, giving $\\mathbf{B} = \\frac{\\mu_0}{4\\pi} \\frac{q(\\mathbf{v} \\times \\mathbf{r})}{r^3}$.",
+      "Because the cross product $\\mathbf{v} \\times \\mathbf{r}$ is always orthogonal to both $\\mathbf{v}$ and $\\mathbf{r}$, the magnetic field satisfies $\\mathbf{B} \\perp \\mathbf{v}$ (and follows an inverse-square law $1/r^2$, not inverse-cube)."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.2.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A current carrying circular loop of radius R is placed in the x-y plane with centre at the origin. Half of the loop with x > 0 is now bent so that it now lies in the y-z plane.",
+    "options": [
+      "The magnitude of magnetic moment now diminishes.",
+      "The magnetic moment does not change.",
+      "The magnitude of B at (0.0.z), z >>R increases.",
+      "The magnitude of B at (0.0.z), z >>R is unchanged."
+    ],
+    "solutionSteps": [
+      "Initially, the circular loop of radius $R$ lies entirely in the $x$-$y$ plane, so its magnetic dipole moment is $\\mathbf{M}_{\\text{initial}} = I(\\pi R^2)\\hat{k}$ with magnitude $M_{\\text{initial}} = I\\pi R^2$.",
+      "After bending the $x > 0$ half into the $y$-$z$ plane, the system is equivalent to two semicircular loops of area $\\frac{1}{2}\\pi R^2$ each (in the $x$-$y$ and $y$-$z$ planes), as the opposing currents along the common $y$-axis diameter cancel out.",
+      "The two semicircular loops have perpendicular magnetic moments $\\mathbf{M}_1 = \\frac{1}{2}I\\pi R^2 \\hat{k}$ and $\\mathbf{M}_2 = \\pm \\frac{1}{2}I\\pi R^2 \\hat{i}$, giving a net magnitude $M_{\\text{final}} = \\sqrt{M_1^2 + M_2^2} = \\frac{I\\pi R^2}{\\sqrt{2}} < M_{\\text{initial}}$, so the magnetic moment magnitude diminishes."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.3.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "An electron is projected with uniform velocity along the axis of a current carrying long solenoid. Which of the following is true?",
+    "options": [
+      "The electron will be accelerated along the axis.",
+      "The electron path will be circular about the axis.",
+      "The electron will experience a force at 45° to the axis and hence execute a helical path.",
+      "The electron will continue to move with uniform velocity along the axis of the solenoid."
+    ],
+    "solutionSteps": [
+      "Inside a long current-carrying solenoid, the magnetic field $\\mathbf{B} = \\mu_0 n I$ is uniform and directed strictly along the solenoid's axis.",
+      "The magnetic Lorentz force on the electron of charge $-e$ and velocity $\\mathbf{v}$ is $\\mathbf{F} = -e(\\mathbf{v} \\times \\mathbf{B})$, with magnitude $F = evB\\sin\\theta$.",
+      "Since the electron is projected along the axis, $\\mathbf{v}$ is parallel (or antiparallel) to $\\mathbf{B}$ ($\\theta = 0^\\circ$ or $180^\\circ$), making $\\mathbf{F} = \\mathbf{0}$; with zero net force, it continues moving with uniform velocity along the axis."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.4.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "In a cyclotron, a charged particle",
+    "options": [
+      "undergoes acceleration all the time.",
+      "speeds up between the dees because of the magnetic field.",
+      "speeds up in a dee.",
+      "slows down within a dee and speeds up between dees."
+    ],
+    "solutionSteps": [
+      "In a cyclotron, the charged particle alternates between passing through the narrow gap between the dees (under an alternating electric field) and moving inside the hollow dees (under a perpendicular magnetic field).",
+      "In the gap between the dees, the electric field accelerates the particle tangentially, increasing its speed and kinetic energy.",
+      "Inside the dees (shielded from the electric field), the magnetic Lorentz force $\\mathbf{F} = q(\\mathbf{v} \\times \\mathbf{B})$ acts perpendicular to $\\mathbf{v}$, providing centripetal acceleration $a_c = \\frac{v^2}{r}$ that continuously changes the velocity's direction; hence the particle undergoes acceleration at all times."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.5.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A circular current loop of magnetic moment M is in an arbitrary orientation in an external magnetic field B. The work done to rotate the loop by 30° about an axis perpendicular to its plane is",
+    "options": [
+      "MB.",
+      "3 2 MB .",
+      "2 MB .",
+      "zero."
+    ],
+    "solutionSteps": [
+      "The magnetic dipole moment $\\mathbf{M} = IA\\hat{n}$ of a planar current loop is directed perpendicular to the plane of the loop.",
+      "Rotating the loop by $30^\\circ$ about an axis perpendicular to its plane rotates it around the direction of $\\mathbf{M}$ itself, so the orientation of $\\mathbf{M}$ (and thus the angle $\\theta$ between $\\mathbf{M}$ and $\\mathbf{B}$) does not change.",
+      "Since the magnetic potential energy $U = -\\mathbf{M} \\cdot \\mathbf{B} = -MB\\cos\\theta$ depends only on $\\theta$, we have $\\Delta U = 0$, and the work done $W = \\Delta U$ is zero."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.6.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.7",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The gyro-magnetic ratio of an electron in an H-atom, according to Bohr model, is",
+    "options": [
+      "independent of which orbit it is in.",
+      "negative.",
+      "positive.",
+      "increases with the quantum number n."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) independent of which orbit it is in.; (B) negative."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.7.",
+    "correctIndices": [
+      0,
+      1
+    ],
+    "answer": "Option (A, B)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.8",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Consider a wire carrying a steady current, I placed in a uniform magnetic field B perpendicular to its length. Consider the charges inside the wire. It is known that magnetic forces do no work. This implies that,",
+    "options": [
+      "motion of charges inside the conductor is unaffected by B since they do not absorb energy.",
+      "some charges inside the wire move to the surface as a result of B.",
+      "if the wire moves under the influence of B, no work is done by the force.",
+      "if the wire moves under the influence of B, no work is done by the magnetic force on the ions, assumed fixed within the wire."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) some charges inside the wire move to the surface as a result of B.; (D) if the wire moves under the influence of B, no work is done by the magnetic force on the ions, assumed fixed within the wire."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.8.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.9",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Two identical current carrying coaxial loops, carry current I in an opposite sense. A simple amperian loop passes through both of them once. Calling the loop as C,",
+    "options": [
+      "$\\oint_C \\mathbf{B}\\cdot d\\mathbf{l} = 2\\mu_0 I$.",
+      "the value of $\\oint_C \\mathbf{B}\\cdot d\\mathbf{l}$ is independent of sense of $C$.",
+      "there may be a point on $C$ where $\\mathbf{B}$ and $d\\mathbf{l}$ are perpendicular.",
+      "$\\mathbf{B}$ vanishes everywhere on $C$."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) the value of $\\oint_C \\mathbf{B}\\cdot d\\mathbf{l}$ is independent of sense of $C$.; (C) there may be a point on $C$ where $\\mathbf{B}$ and $d\\mathbf{l}$ are perpendicular."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.9.",
+    "correctIndices": [
+      1,
+      2
+    ],
+    "answer": "Option (B, C)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.10",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "A cubical region of space is filled with some uniform electric and magnetic fields. An electron enters the cube across one of its faces with velocity v and a positron enters via opposite face with velocity - v. At this instant,",
+    "options": [
+      "the electric forces on both the particles cause identical accelerations.",
+      "the magnetic forces on both the particles cause equal accelerations.",
+      "both particles gain or loose energy at the same rate.",
+      "the motion of the centre of mass (CM) is determined by B alone."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) the magnetic forces on both the particles cause equal accelerations.; (C) both particles gain or loose energy at the same rate.; (D) the motion of the centre of mass (CM) is determined by B alone."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.10.",
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "answer": "Option (B, C, D)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.11",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "A charged particle would continue to move with a constant velocity in a region wherein,",
+    "options": [
+      "E = 0, 0. ≠ B",
+      "0, 0. ≠ ≠ E B",
+      "0, 0. ≠ = E B",
+      "E = 0, B = 0."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) E = 0, 0. ≠ B; (B) 0, 0. ≠ ≠ E B; (D) E = 0, B = 0."
+    ],
+    "shortcutTrick": "Apply core Moving Charges and Magnetism conservation/kinematic relation directly for Q4.11.",
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "answer": "Option (A, B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.12",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Verify that the cyclotron frequency ω = eB/m has the correct dimensions of [T]–1.",
+    "numericalAnswer": "For a charge particle moving perpendicular to the magnetic field: mv qvB R = qB v m R ω ∴ = = –1 [ ] [ ] . qB v T m R ω     ∴ = = =        ",
+    "solutionSteps": [
+      "For a charge particle moving perpendicular to the magnetic field: mv qvB R = qB v m R ω ∴ = = –1 [ ] [ ] . qB v T m R ω ∴ = = ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.12): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.12 into independent components/steps before substituting values.",
+    "answer": "For a charge particle moving perpendicular to the magnetic field: mv qvB R = qB v m R ω ∴ = = –1 [ ] [ ] . qB v T m R ω ∴ = = ="
+  },
+  {
+    "id": "exemplar-12-phy-04-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.13",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that a force that does no work must be a velocity dependent force.",
+    "numericalAnswer": "dW= . d = F l . dt  = F v .  = F v F must be velocity dependent which implies that angle between F and v is 90°. If v changes (direction) then (directions) F should also change so that above condition is satisfied.",
+    "solutionSteps": [
+      "dW= . d = F l . dt = F v . = F v F must be velocity dependent which implies that angle between F and v is 90°.",
+      "If v changes (direction) then (directions) F should also change so that above condition is satisfied."
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.13): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.13 into independent components/steps before substituting values.",
+    "answer": "dW= . d = F l . dt = F v . = F v F must be velocity dependent which implies that angle between F and v is 90°. If v changes (direction) then (directions) F should also change so that above condition is satisfied."
+  },
+  {
+    "id": "exemplar-12-phy-04-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.14",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The magnetic force depends on v which depends on the inertial frame of reference. Does then the magnetic force differ from inertial frame to frame? Is it reasonable that the net acceleration has a different value in different frames of reference?",
+    "numericalAnswer": "Magnetic force is frame dependent. Net acceleraton arising from this is however frame independent (non - relativistic physics)for inertial frames.",
+    "solutionSteps": [
+      "Magnetic force is frame dependent.",
+      "Net acceleraton arising from this is however frame independent (non - relativistic physics)for inertial frames."
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.14): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.14 into independent components/steps before substituting values.",
+    "answer": "Magnetic force is frame dependent. Net acceleraton arising from this is however frame independent (non - relativistic physics)for inertial frames."
+  },
+  {
+    "id": "exemplar-12-phy-04-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.15",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Describe the motion of a charged particle in a cyclotron if the frequency of the radio frequency (rf) field were doubled.",
+    "numericalAnswer": "Particle will accelerate and decelerate altenatively. So the radius of path in the Dee’s will remain unchanged.",
+    "solutionSteps": [
+      "Particle will accelerate and decelerate altenatively.",
+      "So the radius of path in the Dee’s will remain unchanged."
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.15): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.15 into independent components/steps before substituting values.",
+    "answer": "Particle will accelerate and decelerate altenatively. So the radius of path in the Dee’s will remain unchanged."
+  },
+  {
+    "id": "exemplar-12-phy-04-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.16",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two long wires carrying current I1 and I2 are arranged as shown in Fig. 4.1. The one carrying current I1 is along is the x-axis. The other carrying current I2 is along a line parallel to the y-axis given by x = 0 and z = d. Find the force exerted at O2 because of the wire along the x-axis.",
+    "numericalAnswer": "At O2, the magnetic field due to I1 is along the y-axis. The second wire is along the y-axis and hence the force is zero.",
+    "solutionSteps": [
+      "At O2, the magnetic field due to I1 is along the y-axis.",
+      "The second wire is along the y-axis and hence the force is zero."
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.16): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.16 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch04/fig_4_1.webp",
+    "hasDiagram": true,
+    "answer": "At O2, the magnetic field due to I1 is along the y-axis. The second wire is along the y-axis and hence the force is zero."
+  },
+  {
+    "id": "exemplar-12-phy-04-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.17",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A current carrying loop consists of 3 identical quarter circles of radius R, lying in the positive quadrants of the x-y, y-z and z-x planes with their centres at the origin, joined together. Find the direction and magnitude of B at the origin.",
+    "numericalAnswer": "1 ˆ ˆ ˆ ( + + ) I R µ = B i j k",
+    "solutionSteps": [
+      "1 ˆ ˆ ˆ ( + + ) I R µ = B i j k"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.17): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.17 into independent components/steps before substituting values.",
+    "answer": "1 ˆ ˆ ˆ ( + + ) I R µ = B i j k"
+  },
+  {
+    "id": "exemplar-12-phy-04-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.18",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A charged particle of charge e and mass m is moving in an electric field E and magnetic field B. Construct dimensionless quantities and quantities of dimension [T ]–1.",
+    "numericalAnswer": "No dimensionless quantity –1 [ ] [ ] eB T m ω   = =    ",
+    "solutionSteps": [
+      "No dimensionless quantity –1 [ ] [ ] eB T m ω = ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.18): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.18 into independent components/steps before substituting values.",
+    "answer": "No dimensionless quantity –1 [ ] [ ] eB T m ω = ="
+  },
+  {
+    "id": "exemplar-12-phy-04-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.19",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "An electron enters with a velocity v = v0i into a cubical region (faces parallel to coordinate planes) in which there are uniform electric and magnetic fields. The orbit of the electron is found to spiral down inside the cube in plane parallel to the x-y plane. Suggest a configuration of fields E and B that can lead to it.",
+    "numericalAnswer": "ˆ ˆ 0, E E B = > = E i B k ,",
+    "solutionSteps": [
+      "ˆ ˆ 0, E E B = > = E i B k ,"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.19 into independent components/steps before substituting values.",
+    "answer": "ˆ ˆ 0, E E B = > = E i B k ,"
+  },
+  {
+    "id": "exemplar-12-phy-04-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.20",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Do magnetic forces obey Newton’s third law. Verify for two current elements dl1 = dl ˆi located at the origin and dl2 = dl ˆj located at (0, R, 0). Both carry current I. O1 O2 z I2 y d I1 x 26 G R1 R2 R3 2V 20V 200V",
+    "numericalAnswer": "Force due to d 2l on d 1l is zero. Force due to d 1l on d 2l is non-zero. F1 F2 B 45° ˆn Side view",
+    "solutionSteps": [
+      "Force due to d 2l on d 1l is zero.",
+      "Force due to d 1l on d 2l is non-zero.",
+      "F1 F2 B 45° ˆn Side view"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.20 into independent components/steps before substituting values.",
+    "answer": "Force due to d 2l on d 1l is zero. Force due to d 1l on d 2l is non-zero. F1 F2 B 45° ˆn Side view"
+  },
+  {
+    "id": "exemplar-12-phy-04-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.21",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A multirange voltmeter can be constructed by using a galvanometer circuit as shown in Fig. 4.2. We want to construct a voltmeter that can measure 2V, 20V and 200V using a galvanometer of resistance 10Ω and that produces maximum deflection for current of 1 mA. Find R1, R2 and R3 that have to be used.",
+    "numericalAnswer": "iG (G + R1) = 2 for 2V range iG (G + R1+ R2) = 20 for 20V range and iG (G + R1+ R2 + R3) = 200 for 200V range Gives R1 = 1990Ω R2 = 18 kΩ and R3 = 180 kΩ",
+    "solutionSteps": [
+      "iG (G + R1) = 2 for 2V range iG (G + R1+ R2) = 20 for 20V range and iG (G + R1+ R2 + R3) = 200 for 200V range Gives R1 = 1990Ω R2 = 18 kΩ and R3 = 180 kΩ"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.21 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch04/fig_4_2.webp",
+    "hasDiagram": true,
+    "answer": "iG (G + R1) = 2 for 2V range iG (G + R1+ R2) = 20 for 20V range and iG (G + R1+ R2 + R3) = 200 for 200V range Gives R1 = 1990Ω R2 = 18 kΩ and R3 = 180 kΩ"
+  },
+  {
+    "id": "exemplar-12-phy-04-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.22",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A long straight wire carrying current of 25A rests on a table as shown in Fig. 4.3. Another wire PQ of length 1m, mass 2.5 g carries the same current but in the opposite direction. The wire PQ is free to slide up and down. To what height will PQ rise?",
+    "numericalAnswer": "F = BIl Sin θ = BIl o I B h µ π = oI l F mg h µ π = = –7 o –3 25 1 2.5 10 9.8 I l h mg µ π π π × × × × = = × × × = 51 × 10–4 h = 0.51 cm",
+    "solutionSteps": [
+      "F = BIl Sin θ = BIl o I B h µ π = oI l F mg h µ π = = –7 o –3 25 1"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.22 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch04/fig_4_3.webp",
+    "hasDiagram": true,
+    "answer": "F = BIl Sin θ = BIl o I B h µ π = oI l F mg h µ π = = –7 o –3 25 1"
+  },
+  {
+    "id": "exemplar-12-phy-04-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.23",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A 100 turn rectangular coil ABCD (in XY plane) is hung from one arm of a balance (Fig. 4.4). A mass 500g is added to the other arm to balance the weight of the coil. A current 4.9 A passes through the coil and a constant magnetic field of 0.2 T acting inward (in xz plane) is switched on such that only arm CD of length 1 cm lies in the field. How much additional mass ‘m’ must be added to regain the balance?",
+    "numericalAnswer": "When the field is off τ =  Mgl = Wcoil l 500 g l = Wcoil l Wcoil = 500 × 9.8 N When the magnetic field is switched on Mgl + mgl = Wcoil l + IBL sin 90°l mgl = BIL l –2 –3 0.2",
+    "solutionSteps": [
+      "When the field is off τ = Mgl = Wcoil l 500 g l = Wcoil l Wcoil = 500 × 9.8 N When the magnetic field is switched on Mgl + mgl = Wcoil l + IBL sin 90°l mgl = BIL l –2 –3"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.23 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch04/fig_4_4.webp",
+    "hasDiagram": true,
+    "answer": "When the field is off τ = Mgl = Wcoil l 500 g l = Wcoil l Wcoil = 500 × 9.8 N When the magnetic field is switched on Mgl + mgl = Wcoil l + IBL sin 90°l mgl = BIL l –2 –3"
+  },
+  {
+    "id": "exemplar-12-phy-04-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.24",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A rectangular conducting loop consists of two wires on two opposite sides of length l joined together by rods of length d. The wires are each of the same material but with cross-sections differing by a factor of 2. The thicker wire has a resistance R and the rods are of low resistance, which in turn are connected to a constant voltage source V0. The loop is placed in uniform a magnetic field B at 45° to its plane. Find τ, the torque exerted by the magnetic field on the loop about an axis through the centres of rods.",
+    "numericalAnswer": "V F = i lB = lB R 2 2 2 2 d V ldB F R τ = = V F i lB lB R = = 2 2 4 2 d V ldB F R τ = = Net torque – τ τ τ = 4 2 V AB R τ =",
+    "solutionSteps": [
+      "V F = i lB = lB R 2 2 2 2 d V ldB F R τ = = V F i lB lB R = = 2 2 4 2 d V ldB F R τ = = Net torque – τ τ τ = 4 2 V AB R τ ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.24 into independent components/steps before substituting values.",
+    "answer": "V F = i lB = lB R 2 2 2 2 d V ldB F R τ = = V F i lB lB R = = 2 2 4 2 d V ldB F R τ = = Net torque – τ τ τ = 4 2 V AB R τ ="
+  },
+  {
+    "id": "exemplar-12-phy-04-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.25",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "An electron and a positron are released from (0, 0, 0) and (0, 0, 1.5R ) respectively, in a uniform magnetic field B = 0ˆ B i , each with an equal momentum of magnitude p = e BR. Under what conditions on the direction of momentum will the orbits be non- intersecting circles?",
+    "numericalAnswer": "As B is along the x axis, for a circular orbit the momenta of the two particles are in the y - z plane. Let p1 and p2 be the momentum of the electron and positron, respectively. Both of them define a circle of radius R. They shall define ci",
+    "solutionSteps": [
+      "As B is along the x axis, for a circular orbit the momenta of the two particles are in the y - z plane.",
+      "Let p1 and p2 be the momentum of the electron and positron, respectively. Both of them define a circle of radius R.",
+      "They shall define circles of opposite sense. Let p1 make an angleθ with the y axis p2 must make the same angle.",
+      "The centres of the repective circles must be perpendicular to the momenta and at a distance R.",
+      "Let the center of the electron be at Ce and of the positron at Cp. The coordinates of Ce is d B i1 F1 F2 l ˆn Front view V0 G R1 R2 R3 2V 20V 200V P Q h Z y x R"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.25 into independent components/steps before substituting values.",
+    "answer": "As B is along the x axis, for a circular orbit the momenta of the two particles are in the y - z plane. Let p1 and p2 be the momentum of the electron and positron, respectively. Both of them define a circle of radius R. ..."
+  },
+  {
+    "id": "exemplar-12-phy-04-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.26",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A uniform conducting wire of length 12a and resistance R is wound up as a current carrying coil in the shape of (i) an equilateral triangle of side a; (ii) a square of sides a and, (iii) a regular hexagon of sides a. The coil is connected to a voltage source V0. Find the magnetic moment of the coils in each case. X X X X X X B A D C X X X X X P Q h 27",
+    "numericalAnswer": "n = 4 n = 3 n = 2 Area: A= 4 a A = a2 3 3 A a = CurrentI is same for all Magnetic moment m = n I A = m Ia ∴ 3a2I 3 3a I (Note: m is in a geometric series)",
+    "solutionSteps": [
+      "n = 4 n = 3 n = 2 Area: A= 4 a A = a2 3 3 A a = CurrentI is same for all Magnetic moment m = n I A = m Ia ∴ 3a2I 3 3a I (Note: m is in a geometric series)"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.26 into independent components/steps before substituting values.",
+    "answer": "n = 4 n = 3 n = 2 Area: A= 4 a A = a2 3 3 A a = CurrentI is same for all Magnetic moment m = n I A = m Ia ∴ 3a2I 3 3a I (Note: m is in a geometric series)"
+  },
+  {
+    "id": "exemplar-12-phy-04-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.27",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Consider a circular current-carrying loop of radius $R$ in the $x$-$y$ plane with centre at origin. Consider the line integral $\\Im(L) = \\left|\\int_{-L}^{L} \\mathbf{B}\\cdot d\\mathbf{l}\\right|$ taken along $z$-axis. (a) Show that $\\Im(L)$ monotonically increases with $L$. (b) Use an appropriate Amperian loop to show that $\\Im(\\infty) = \\mu_0 I$, where $I$ is the current in the wire. (c) Verify directly the above result. (d) Suppose we replace the circular coil by a square coil of sides $R$ carrying the same current $I$. What can you say about $\\Im(L)$ and $\\Im(\\infty)$?",
+    "numericalAnswer": "(a) B (z) points in the same direction on z - axis and hence J (L) is a monotonically increasing function of L. (b) J(L) + Contribution from large distance on contour C I µ = asL ∴ →∞ Contribution from large distance 0(asB 1/r ) →  ( ) J I",
+    "solutionSteps": [
+      "(a) B (z) points in the same direction on z - axis and hence J (L) is a monotonically increasing function of L.",
+      "(b) J(L) + Contribution from large distance on contour C I µ = asL ∴ →∞ Contribution from large distance 0(asB 1/r ) → ( ) J I µ ∞− (c) 2 3 /2 2( ) z IR B z R µ = + 2 3/ 2 – – 2( ) z IR B dz dz z R µ ∞ ∞ ∞ ∞ = + Put z = Rtanθ dz = R sec2 θ d θ /2 – – /2cos z I B dz d I π π µ θ θ µ ∞ ∞ ∴ = = (d) B(z)square < B (z)circular coil square circular coil ( ) ( ) L L ℑ ℑ ∴ < But by using arguments as in (b) square circular ( ) ( ) ℑ ℑ ∞ = ∞"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.27): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.27 into independent components/steps before substituting values.",
+    "answer": "(a) B (z) points in the same direction on z - axis and hence J (L) is a monotonically increasing function of L. (b) J(L) + Contribution from large distance on contour C I µ = asL ∴ →∞ Contribution from large distance 0(a..."
+  },
+  {
+    "id": "exemplar-12-phy-04-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.28",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A multirange current meter can be constructed by using a galvanometer circuit as shown in Fig. 4.5. We want a current meter that can measure 10mA, 100mA and 1A using a galvanometer of resistance 10Ω and that prduces maximum deflection for current of 1mA. Find S1, S2 and S3 that have to be used",
+    "numericalAnswer": "iG .G = (i1 – iG) (S1+ S2+ S3) for i1 = 10mA iG (G + S1) = (i2 –iG) (S2+ S3) for i2 = 100mA and iG (G + S1+S2) = (i3 – iG) (S3) for i3 = 1A gives S1 = 1W, S2 = 0.1W and S3 = 0.01W",
+    "solutionSteps": [
+      "iG .G = (i1 – iG) (S1+ S2+ S3) for i1 = 10mA iG (G + S1) = (i2 –iG) (S2+ S3) for i2 = 100mA and iG (G + S1+S2) = (i3 – iG) (S3) for i3 = 1A gives S1 = 1W, S2 = 0.1W and S3 = 0.01W"
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.28): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.28 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch04/fig_4_5.webp",
+    "hasDiagram": true,
+    "answer": "iG .G = (i1 – iG) (S1+ S2+ S3) for i1 = 10mA iG (G + S1) = (i2 –iG) (S2+ S3) for i2 = 100mA and iG (G + S1+S2) = (i3 – iG) (S3) for i3 = 1A gives S1 = 1W, S2 = 0.1W and S3 = 0.01W"
+  },
+  {
+    "id": "exemplar-12-phy-04-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-04",
+    "chapterName": "Moving Charges and Magnetism",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 4 · Q4.29",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Five long wires $A, B, C, D$ and $E$, each carrying current $I$ are arranged to form edges of a pentagonal prism as shown in Fig. 4.6. Each carries current out of the plane of paper. (a) What will be magnetic induction at a point on the axis $O$? Axis is at a distance $R$ from each wire. (b) What will be the field if current in one of the wires (say $A$) is switched off? (c) What if current in one of the wires (say $A$) is reversed?",
+    "numericalAnswer": "(a) zero (b) i R µ π perpendicular to AO towards left. (c) 0 i R µ π perpendicular to AO towards left.",
+    "solutionSteps": [
+      "(a) zero (b) i R µ π perpendicular to AO towards left.",
+      "(c) 0 i R µ π perpendicular to AO towards left."
+    ],
+    "hinglishMentorNote": "Subjective tip (Moving Charges and Magnetism Q4.29): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Moving Charges and Magnetism Q4.29 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch04/fig_4_6.webp",
+    "answer": "(a) zero (b) i R µ π perpendicular to AO towards left. (c) 0 i R µ π perpendicular to AO towards left."
+  }
+]

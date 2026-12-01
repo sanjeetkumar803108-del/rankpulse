@@ -1,0 +1,905 @@
+[
+  {
+    "id": "exemplar-11-math-02-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A = \\{-1, 2, 3\\}$ and $B = \\{1, 3\\}$. Determine: (i) $A \\times B$ (ii) $B \\times A$ (iii) $B \\times B$ (iv) $A \\times A$.",
+    "numericalAnswer": "(i) {(-1,1),(-1,3),(2,1),(2,3),(3,1),(3,3)} (ii) {(1,-1),(1,2),(1,3),(3,-1),(3,2),(3,3)} (iii) {(1,1),(1,3),(3,1),(3,3)} (iv) {(-1,-1),(-1,2),(-1,3),(2,-1),(2,2),(2,3),(3,-1),(3,2),(3,3)}",
+    "solutionSteps": [
+      "Form all ordered pairs $(x, y)$ taking the first coordinate from the first set and the second from the second set.",
+      "(i) $A \\times B$ has $3 \\times 2 = 6$ pairs: $\\{(-1,1), (-1,3), (2,1), (2,3), (3,1), (3,3)\\}$.",
+      "(ii) $B \\times A$ has $6$ pairs: $\\{(1,-1), (1,2), (1,3), (3,-1), (3,2), (3,3)\\}$.",
+      "(iii) $B \\times B$ has $4$ pairs: $\\{(1,1), (1,3), (3,1), (3,3)\\}$.",
+      "(iv) $A \\times A$ has $9$ pairs: $\\{(-1,-1), (-1,2), (-1,3), (2,-1), (2,2), (2,3), (3,-1), (3,2), (3,3)\\}$."
+    ],
+    "hinglishMentorNote": "Cartesian product mein order important hota hai: $A \\times B \\neq B \\times A$ (jab tak $A = B$ na ho).",
+    "shortcutTrick": "Total ordered pairs = $n(A) \\times n(B)$."
+  },
+  {
+    "id": "exemplar-11-math-02-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $P = \\{x : x < 3, x \\in \\mathbb{N}\\}$ and $Q = \\{x : x \\le 2, x \\in \\mathbb{W}\\}$, find $(P \\cup Q) \\times (P \\cap Q)$, where $\\mathbb{W}$ is the set of whole numbers.",
+    "numericalAnswer": "{(0, 1), (0, 2), (1, 1), (1, 2), (2, 1), (2, 2)}",
+    "solutionSteps": [
+      "$P = \\{1, 2\\}$ (natural numbers $< 3$) and $Q = \\{0, 1, 2\\}$ (whole numbers $\\le 2$).",
+      "$P \\cup Q = \\{0, 1, 2\\}$ and $P \\cap Q = \\{1, 2\\}$.",
+      "$(P \\cup Q) \\times (P \\cap Q) = \\{(0, 1), (0, 2), (1, 1), (1, 2), (2, 1), (2, 2)\\}$."
+    ],
+    "hinglishMentorNote": "Whole numbers $\\mathbb{W}$ mein $0$ aata hai, jabki Natural numbers $\\mathbb{N}$ $1$ se start hote hain.",
+    "shortcutTrick": "$P=\\{1,2\\}, Q=\\{0,1,2\\} \\implies 3 \\times 2 = 6$ ordered pairs."
+  },
+  {
+    "id": "exemplar-11-math-02-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\{x : x \\in \\mathbb{W}, x < 2\\}$, $B = \\{x : x \\in \\mathbb{N}, 1 < x < 5\\}$ and $C = \\{3, 5\\}$, find: (i) $A \\times (B \\cap C)$ (ii) $A \\times (B \\cup C)$.",
+    "numericalAnswer": "(i) {(0, 3), (1, 3)} (ii) {(0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (1, 5)}",
+    "solutionSteps": [
+      "$A = \\{0, 1\\}$, $B = \\{2, 3, 4\\}$, $C = \\{3, 5\\}$.",
+      "(i) $B \\cap C = \\{3\\} \\implies A \\times (B \\cap C) = \\{(0, 3), (1, 3)\\}$.",
+      "(ii) $B \\cup C = \\{2, 3, 4, 5\\} \\implies A \\times (B \\cup C) = \\{(0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (1, 5)\\}$."
+    ],
+    "hinglishMentorNote": "Pehle roster form mein $A, B, C$ likho, phir bracket ke andar ka $\\cap$ ya $\\cup$ solve karo.",
+    "shortcutTrick": "Rosterize $A=\\{0,1\\}, B=\\{2,3,4\\}$ before taking products."
+  },
+  {
+    "id": "exemplar-11-math-02-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In each of the following cases, find $a$ and $b$: (i) $(2a + b, a - b) = (8, 3)$ (ii) $\\left(\\frac{a}{4}, a - 2b\\right) = (0, 6 + b)$.",
+    "numericalAnswer": "(i) a = 11/3, b = 2/3 (ii) a = 0, b = -2",
+    "solutionSteps": [
+      "(i) Equating coordinates: $2a + b = 8$ and $a - b = 3$. Adding gives $3a = 11 \\implies a = \\frac{11}{3}$, so $b = a - 3 = \\frac{2}{3}$.",
+      "(ii) Equating coordinates: $\\frac{a}{4} = 0 \\implies a = 0$. Then $0 - 2b = 6 + b \\implies -3b = 6 \\implies b = -2$."
+    ],
+    "hinglishMentorNote": "Do ordered pairs tabhi equal hote hain jab unke first coordinates equal hon aur second coordinates bhi equal hon.",
+    "shortcutTrick": "Equate $(x_1, y_1) = (x_2, y_2) \\implies x_1 = x_2, y_1 = y_2$."
+  },
+  {
+    "id": "exemplar-11-math-02-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Given $A = \\{1, 2, 3, 4, 5\\}$ and $S = \\{(x, y) : x \\in A, y \\in A\\}$. Find the ordered pairs which satisfy the conditions given below: (i) $x + y = 5$ (ii) $x + y < 5$ (iii) $x + y > 8$.",
+    "numericalAnswer": "(i) {(1,4),(2,3),(3,2),(4,1)} (ii) {(1,1),(1,2),(1,3),(2,1),(2,2),(3,1)} (iii) {(4,5),(5,4),(5,5)}",
+    "solutionSteps": [
+      "Check all pairs $(x, y) \\in A \\times A$:",
+      "(i) $x + y = 5 \\implies \\{(1, 4), (2, 3), (3, 2), (4, 1)\\}$.",
+      "(ii) $x + y < 5 \\implies \\{(1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (3, 1)\\}$.",
+      "(iii) $x + y > 8 \\implies \\{(4, 5), (5, 4), (5, 5)\\}$."
+    ],
+    "hinglishMentorNote": "Dhyan rahe $x$ aur $y$ dono $A = \\{1, 2, 3, 4, 5\\}$ se hi lene hain (0 allowed nahi hai).",
+    "shortcutTrick": "Fix $x$ from $1$ to $5$ and list valid $y \\in A$."
+  },
+  {
+    "id": "exemplar-11-math-02-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Given $R = \\{(x, y) : x, y \\in \\mathbb{W}, x^2 + y^2 = 25\\}$. Find the domain and range of $R$.",
+    "numericalAnswer": "Domain = {0, 3, 4, 5}, Range = {0, 3, 4, 5}",
+    "solutionSteps": [
+      "Since $x, y \\in \\mathbb{W}$ (non-negative integers) and $x^2 + y^2 = 25$, the valid pairs are $(0, 5), (3, 4), (4, 3), (5, 0)$.",
+      "Hence Domain of $R = \\{0, 3, 4, 5\\}$ and Range of $R = \\{0, 3, 4, 5\\}$."
+    ],
+    "hinglishMentorNote": "Whole numbers $\\mathbb{W}$ mein negative numbers nahi aate, isliye sirf $(0,5), (3,4), (4,3), (5,0)$ valid hain.",
+    "shortcutTrick": "Pythagorean triplet $(3, 4, 5)$ plus $(0, 5)$ gives all solutions in $\\mathbb{W}$."
+  },
+  {
+    "id": "exemplar-11-math-02-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $R_1 = \\{(x, y) \\mid y = 2x + 7, \\text{ where } x \\in \\mathbb{R} \\text{ and } -5 \\le x \\le 5\\}$ is a relation, find the domain and range of $R_1$.",
+    "numericalAnswer": "Domain = [-5, 5], Range = [-3, 17]",
+    "solutionSteps": [
+      "Domain is directly given as $x \\in [-5, 5]$.",
+      "Since $y = 2x + 7$ is strictly increasing: at $x = -5$, $y = -3$; at $x = 5$, $y = 17$.",
+      "Thus Range of $R_1 = [-3, 17]$."
+    ],
+    "hinglishMentorNote": "Linear increasing function mein endpoint values $x = -5$ aur $x = 5$ daalne se seedha range interval mil jaata hai.",
+    "shortcutTrick": "Evaluate $2x + 7$ at endpoints $-5$ and $5$."
+  },
+  {
+    "id": "exemplar-11-math-02-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $R_2 = \\{(x, y) \\mid x \\text{ and } y \\text{ are integers and } x^2 + y^2 = 64\\}$ is a relation, find $R_2$.",
+    "numericalAnswer": "{(0, 8), (0, -8), (8, 0), (-8, 0)}",
+    "solutionSteps": [
+      "Testing integer squares $x^2 \\le 64$ ($|x| \\in \\{0, 1, \\dots, 8\\}$): only $0^2 + (\\pm 8)^2 = 64$ and $(\\pm 8)^2 + 0^2 = 64$ yield integer $y$.",
+      "Hence $R_2 = \\{(0, 8), (0, -8), (8, 0), (-8, 0)\\}$."
+    ],
+    "hinglishMentorNote": "Yahaan $x, y$ integers ($mathbb{Z}$) hain, isliye $+8$ aur $-8$ dono lene honge.",
+    "shortcutTrick": "$64 = 8^2 + 0^2$ has no non-trivial integer decomposition."
+  },
+  {
+    "id": "exemplar-11-math-02-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $R_3 = \\{(x, |x|) \\mid x \\text{ is a real number}\\}$ is a relation, find the domain and range of $R_3$.",
+    "numericalAnswer": "Domain = R, Range = [0, ∞) (or R+ ∪ {0})",
+    "solutionSteps": [
+      "$|x|$ is defined for every real number $x$, so Domain $= \\mathbb{R}$.",
+      "Since $|x| \\ge 0$ and takes all non-negative real values, Range $= [0, \\infty) = \\mathbb{R}^+ \\cup \\{0\\}$."
+    ],
+    "hinglishMentorNote": "Modulus function $|x|$ ki value kabhi negative nahi hoti, isliye range $[0, \\infty)$ hoti hai.",
+    "shortcutTrick": "$|x| \\ge 0$ for all $x \\in \\mathbb{R}$."
+  },
+  {
+    "id": "exemplar-11-math-02-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Is the given relation a function? Give reasons: (i) $h = \\{(4, 6), (3, 9), (-11, 6), (3, 11)\\}$ (ii) $f = \\{(x, x) \\mid x \\text{ is a real number}\\}$ (iii) $g = \\left\\{\\left(n, \\frac{1}{n}\\right) \\;\\middle|\\; n \\text{ is a positive integer}\\right\\}$ (iv) $s = \\{(n, n^2) \\mid n \\text{ is a positive integer}\\}$ (v) $t = \\{(x, 3) \\mid x \\text{ is a real number}\\}$.",
+    "numericalAnswer": "(i) Not a function (ii) Function (iii) Function (iv) Function (v) Constant function",
+    "solutionSteps": [
+      "(i) $3$ has two different images $9$ and $11$, so $h$ is NOT a function.",
+      "(ii) Every $x \\in \\mathbb{R}$ has a unique image $x$ (identity function).",
+      "(iii) Every positive integer $n$ has a unique reciprocal $1/n$ (function).",
+      "(iv) Every positive integer $n$ has a unique square $n^2$ (function).",
+      "(v) Every $x \\in \\mathbb{R}$ maps to the unique value $3$ (constant function)."
+    ],
+    "hinglishMentorNote": "Function hone ke liye har input ($x$) ka sirf EK hi output ($y$) hona zaroori hai — (i) mein $3$ ke 2 outputs hain.",
+    "shortcutTrick": "Check if any first coordinate repeats with different second coordinates."
+  },
+  {
+    "id": "exemplar-11-math-02-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $f$ and $g$ are real functions defined by $f(x) = x^2 + 7$ and $g(x) = 3x + 5$, find: (a) $f(3) + g(-5)$ (b) $f\\left(\\frac{1}{2}\\right) \\times g(14)$ (c) $f(-2) + g(-1)$ (d) $f(t) - f(-2)$ (e) $\\frac{f(t) - f(5)}{t - 5}$, if $t \\neq 5$.",
+    "numericalAnswer": "(a) 6 (b) 1363/4 (c) 13 (d) t^2 - 4 (e) t + 5",
+    "solutionSteps": [
+      "(a) $f(3) = 9 + 7 = 16$, $g(-5) = -15 + 5 = -10 \\implies 16 - 10 = 6$.",
+      "(b) $f(1/2) = \\frac{1}{4} + 7 = \\frac{29}{4}$, $g(14) = 42 + 5 = 47 \\implies \\frac{29 \\times 47}{4} = \\frac{1363}{4}$.",
+      "(c) $f(-2) = 4 + 7 = 11$, $g(-1) = -3 + 5 = 2 \\implies 11 + 2 = 13$.",
+      "(d) $f(t) - f(-2) = (t^2 + 7) - 11 = t^2 - 4$.",
+      "(e) $\\frac{(t^2 + 7) - (25 + 7)}{t - 5} = \\frac{t^2 - 25}{t - 5} = t + 5$ (for $t \\neq 5$)."
+    ],
+    "hinglishMentorNote": "(b) mein $29 \\times 47 = 1363$, toh answer fraction $\\frac{1363}{4}$ hai — integer $1364$ nahi!",
+    "shortcutTrick": "In (e), cancel $(t - 5)$ using $t^2 - 25 = (t - 5)(t + 5)$."
+  },
+  {
+    "id": "exemplar-11-math-02-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $f$ and $g$ be real functions defined by $f(x) = 2x + 1$ and $g(x) = 4x - 7$. (a) For what real numbers $x$, $f(x) = g(x)$? (b) For what real numbers $x$, $f(x) < g(x)$?",
+    "numericalAnswer": "(a) x = 4 (b) x > 4",
+    "solutionSteps": [
+      "(a) $2x + 1 = 4x - 7 \\implies 2x = 8 \\implies x = 4$.",
+      "(b) $2x + 1 < 4x - 7 \\implies 8 < 2x \\implies x > 4$."
+    ],
+    "hinglishMentorNote": "Linear inequality mein $x$ wale terms ek taraf le jaao; positive number se divide karne par sign change nahi hota.",
+    "shortcutTrick": "$2x + 1 \\le 4x - 7 \\iff 2x \\ge 8$."
+  },
+  {
+    "id": "exemplar-11-math-02-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $f$ and $g$ are two real-valued functions defined as $f(x) = 2x + 1$, $g(x) = x^2 + 1$, then find: (i) $f + g$ (ii) $f - g$ (iii) $fg$ (iv) $\\frac{f}{g}$.",
+    "numericalAnswer": "(i) x^2 + 2x + 2 (ii) 2x - x^2 (iii) 2x^3 + x^2 + 2x + 1 (iv) (2x + 1)/(x^2 + 1)",
+    "solutionSteps": [
+      "(i) $(f + g)(x) = (2x + 1) + (x^2 + 1) = x^2 + 2x + 2$.",
+      "(ii) $(f - g)(x) = (2x + 1) - (x^2 + 1) = 2x - x^2$.",
+      "(iii) $(fg)(x) = (2x + 1)(x^2 + 1) = 2x^3 + x^2 + 2x + 1$.",
+      "(iv) $\\left(\\frac{f}{g}\\right)(x) = \\frac{2x + 1}{x^2 + 1}$ (defined for all $x \\in \\mathbb{R}$ since $x^2 + 1 \\neq 0$)."
+    ],
+    "hinglishMentorNote": "Algebra of functions mein $f/g$ tabhi defined hota hai jab denominator $g(x) \\neq 0$; yahaan $x^2 + 1 \\ge 1 > 0$ hamesha valid hai.",
+    "shortcutTrick": "Apply pointwise operations on $f(x)$ and $g(x)$."
+  },
+  {
+    "id": "exemplar-11-math-02-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Express the following function as a set of ordered pairs and determine its range: $f : X \\to \\mathbb{R}$, $f(x) = x^3 + 1$, where $X = \\{-1, 0, 3, 9, 7\\}$.",
+    "numericalAnswer": "f = {(-1,0), (0,1), (3,28), (7,344), (9,730)}, Range = {0, 1, 28, 344, 730}",
+    "solutionSteps": [
+      "Compute $f(x) = x^3 + 1$ for each $x \\in X$: $f(-1)=0, f(0)=1, f(3)=28, f(7)=344, f(9)=730$.",
+      "Ordered pairs: $f = \\{(-1, 0), (0, 1), (3, 28), (7, 344), (9, 730)\\}$.",
+      "Range $= \\{0, 1, 28, 344, 730\\}$."
+    ],
+    "hinglishMentorNote": "Set of second coordinates hi function ki Range hoti hai.",
+    "shortcutTrick": "Evaluate $x^3 + 1$ at each of the 5 elements of $X$."
+  },
+  {
+    "id": "exemplar-11-math-02-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the values of $x$ for which the functions $f(x) = 3x^2 - 1$ and $g(x) = 3 + x$ are equal.",
+    "numericalAnswer": "x = -1, 4/3",
+    "solutionSteps": [
+      "Set $3x^2 - 1 = 3 + x \\implies 3x^2 - x - 4 = 0$.",
+      "Factor: $(3x - 4)(x + 1) = 0 \\implies x = -1$ or $x = \\frac{4}{3}$."
+    ],
+    "hinglishMentorNote": "Quadratic $3x^2 - x - 4 = 0$ ke roots $-1$ aur $4/3$ hain (denominator $3$ bhoolna mat!).",
+    "shortcutTrick": "Split the middle term: $3x^2 - 4x + 3x - 4 = 0$."
+  },
+  {
+    "id": "exemplar-11-math-02-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Is $g = \\{(1, 1), (2, 3), (3, 5), (4, 7)\\}$ a function? Justify. If this is described by the relation $g(x) = \\alpha x + \\beta$, what values should be assigned to $\\alpha$ and $\\beta$?",
+    "numericalAnswer": "Yes, α = 2, β = -1",
+    "solutionSteps": [
+      "Every first element ($1, 2, 3, 4$) has a unique image, so $g$ is a function.",
+      "Using $g(1) = 1$ and $g(2) = 3$: $\\alpha + \\beta = 1$ and $2\\alpha + \\beta = 3$.",
+      "Subtracting gives $\\alpha = 2$, and $\\beta = 1 - 2 = -1$. Check: $g(3) = 5, g(4) = 7$."
+    ],
+    "hinglishMentorNote": "Do points $(1, 1)$ aur $(2, 3)$ se $\\alpha, \\beta$ nikaal kar baaki points $(3, 5), (4, 7)$ par verify zaroor karo.",
+    "shortcutTrick": "$\\alpha = \\text{slope} = \\frac{3-1}{2-1} = 2$, then $\\beta = 1 - 2 = -1$."
+  },
+  {
+    "id": "exemplar-11-math-02-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the domain of each of the following functions: (i) $f(x) = \\frac{1}{1 - \\cos x}$ (ii) $f(x) = \\frac{1}{x + |x|}$ (iii) $f(x) = x|x|$ (iv) $f(x) = \\frac{x^3 - x + 3}{x^2 - 1}$ (v) $f(x) = \\frac{3x}{2x - 8}$.",
+    "numericalAnswer": "(i) R - {2nπ : n ∈ Z} (ii) (0, ∞) (iii) R (iv) R - {-1, 1} (v) R - {4}",
+    "solutionSteps": [
+      "(i) $1 - \\cos x \\neq 0 \\implies \\cos x \\neq 1 \\implies x \\neq 2n\\pi$ ($n \\in \\mathbb{Z}$). Domain $= \\mathbb{R} - \\{2n\\pi : n \\in \\mathbb{Z}\\}$.",
+      "(ii) For $x \\le 0$, $x + |x| = x - x = 0$; for $x > 0$, $x + |x| = 2x \\neq 0$. Domain $= (0, \\infty) = \\mathbb{R}^+$.",
+      "(iii) $x|x|$ is defined for all real $x$. Domain $= \\mathbb{R}$.",
+      "(iv) $x^2 - 1 \\neq 0 \\implies x \\neq \\pm 1$. Domain $= \\mathbb{R} - \\{-1, 1\\}$.",
+      "(v) $2x - 8 \\neq 0 \\implies x \\neq 4$. Domain $= \\mathbb{R} - \\{4\\}$."
+    ],
+    "hinglishMentorNote": "(ii) sabse tricky hai: $x \\le 0$ par $|x| = -x$, toh $x + |x| = 0$ ho jaata hai — isliye sirf $x > 0$ allowed hai!",
+    "shortcutTrick": "Set every denominator $\\neq 0$ and solve."
+  },
+  {
+    "id": "exemplar-11-math-02-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the range of the following functions: (i) $f(x) = \\frac{3}{2 - x^2}$ (ii) $f(x) = 1 - |x - 2|$ (iii) $f(x) = |x - 3|$ (iv) $f(x) = 1 + 3\\cos 2x$.",
+    "numericalAnswer": "(i) (-∞, 0) ∪ [3/2, ∞) (ii) (-∞, 1] (iii) [0, ∞) (iv) [-2, 4]",
+    "solutionSteps": [
+      "(i) Let $y = \\frac{3}{2 - x^2} \\implies x^2 = 2 - \\frac{3}{y} = \\frac{2y - 3}{y} \\ge 0$. Solving the wavy curve: $y \\in (-\\infty, 0) \\cup [3/2, \\infty)$.",
+      "(ii) Since $|x - 2| \\ge 0$, $1 - |x - 2| \\le 1$. Range $= (-\\infty, 1]$.",
+      "(iii) Since $|x - 3| \\ge 0$, Range $= [0, \\infty)$.",
+      "(iv) Since $-1 \\le \\cos 2x \\le 1$, $-3 \\le 3\\cos 2x \\le 3 \\implies -2 \\le 1 + 3\\cos 2x \\le 4$. Range $= [-2, 4]$."
+    ],
+    "hinglishMentorNote": "(i) mein $x^2 \\ge 0$ use karke $\\frac{2y - 3}{y} \\ge 0$ solve karne par negative values $(-\\infty, 0)$ bhi range mein aati hain!",
+    "shortcutTrick": "Use $x^2 \\ge 0$, $|\\cdot| \\ge 0$, and $-1 \\le \\cos 2x \\le 1$."
+  },
+  {
+    "id": "exemplar-11-math-02-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Redefine the function $f(x) = |x - 2| + |2 + x|$, $-3 \\le x \\le 3$.",
+    "numericalAnswer": "f(x) = -2x for -3 ≤ x < -2; 4 for -2 ≤ x < 2; 2x for 2 ≤ x ≤ 3",
+    "solutionSteps": [
+      "Critical points where moduli change sign are $x = -2$ and $x = 2$.",
+      "For $-3 \\le x < -2$: $x - 2 < 0$ and $x + 2 < 0$, so $f(x) = -(x - 2) - (x + 2) = -2x$.",
+      "For $-2 \\le x < 2$: $x - 2 < 0$ and $x + 2 \\ge 0$, so $f(x) = -(x - 2) + (x + 2) = 4$.",
+      "For $2 \\le x \\le 3$: $x - 2 \\ge 0$ and $x + 2 > 0$, so $f(x) = (x - 2) + (x + 2) = 2x$."
+    ],
+    "hinglishMentorNote": "Modulus ke andar wale terms ko $0$ put karke critical points ($-2$ aur $2$) nikaalo, phir 3 intervals mein break karo.",
+    "shortcutTrick": "Split $[-3, 3]$ at $-2$ and $2$ where each modulus changes sign."
+  },
+  {
+    "id": "exemplar-11-math-02-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = \\frac{x - 1}{x + 1}$, then show that: (i) $f\\left(\\frac{1}{x}\\right) = -f(x)$ (ii) $f\\left(-\\frac{1}{x}\\right) = -\\frac{1}{f(x)}$.",
+    "numericalAnswer": "Proven by direct substitution",
+    "solutionSteps": [
+      "(i) $f\\left(\\frac{1}{x}\\right) = \\frac{\\frac{1}{x} - 1}{\\frac{1}{x} + 1} = \\frac{1 - x}{1 + x} = -\\frac{x - 1}{x + 1} = -f(x)$ (for $x \\neq 0, -1$).",
+      "(ii) $f\\left(-\\frac{1}{x}\\right) = \\frac{-\\frac{1}{x} - 1}{-\\frac{1}{x} + 1} = \\frac{-1 - x}{-1 + x} = -\\frac{x + 1}{x - 1} = -\\frac{1}{f(x)}$ (for $x \\neq 0, 1$)."
+    ],
+    "hinglishMentorNote": "Numerator aur denominator dono ko $x$ se multiply kar do — fraction ek step mein simplify ho jaata hai.",
+    "shortcutTrick": "Multiply top and bottom by $x$ after substituting $1/x$ or $-1/x$."
+  },
+  {
+    "id": "exemplar-11-math-02-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $f(x) = \\sqrt{x}$ and $g(x) = x$ be two functions defined in the domain $\\mathbb{R}^+ \\cup \\{0\\}$. Find: (i) $(f + g)(x)$ (ii) $(f - g)(x)$ (iii) $(fg)(x)$ (iv) $\\left(\\frac{f}{g}\\right)(x)$.",
+    "numericalAnswer": "(i) √x + x (ii) √x - x (iii) x^(3/2) (iv) 1/√x (x > 0)",
+    "solutionSteps": [
+      "(i) $(f + g)(x) = \\sqrt{x} + x$ for $x \\ge 0$.",
+      "(ii) $(f - g)(x) = \\sqrt{x} - x$ for $x \\ge 0$.",
+      "(iii) $(fg)(x) = \\sqrt{x} \\cdot x = x^{3/2}$ for $x \\ge 0$.",
+      "(iv) $\\left(\\frac{f}{g}\\right)(x) = \\frac{\\sqrt{x}}{x} = \\frac{1}{\\sqrt{x}}$ for $x > 0$ (excluding $x = 0$)."
+    ],
+    "hinglishMentorNote": "(iv) mein $x = 0$ exclude karna zaroori hai kyunki denominator $g(0) = 0$ nahi ho sakta.",
+    "shortcutTrick": "$\\sqrt{x} \\cdot x = x^{3/2}$ and $\\sqrt{x}/x = x^{-1/2}$."
+  },
+  {
+    "id": "exemplar-11-math-02-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the domain and range of the function $f(x) = \\frac{1}{\\sqrt{x - 5}}$.",
+    "numericalAnswer": "Domain = (5, ∞), Range = (0, ∞) (or R+)",
+    "solutionSteps": [
+      "For $\\frac{1}{\\sqrt{x - 5}}$ to be real and defined, we need $x - 5 > 0 \\implies x > 5$. Thus Domain $= (5, \\infty)$.",
+      "Since $\\sqrt{x - 5} > 0$ takes all positive values on $(5, \\infty)$, its reciprocal takes all positive real values. Thus Range $= (0, \\infty) = \\mathbb{R}^+$."
+    ],
+    "hinglishMentorNote": "Square root denominator mein hai, isliye $x - 5 \\ge 0$ nahi balki strictly $x - 5 > 0$ hoga.",
+    "shortcutTrick": "Denominator $\\sqrt{x-5} > 0 \\implies x \\in (5, \\infty)$ and $f(x) \\in (0, \\infty)$."
+  },
+  {
+    "id": "exemplar-11-math-02-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = y = \\frac{ax - b}{cx - a}$, then prove that $f(y) = x$.",
+    "numericalAnswer": "Proven by algebraic substitution",
+    "solutionSteps": [
+      "Compute $f(y) = \\frac{ay - b}{cy - a} = \\frac{a\\left(\\frac{ax - b}{cx - a}\\right) - b}{c\\left(\\frac{ax - b}{cx - a}\\right) - a}$.",
+      "Multiply numerator and denominator by $(cx - a)$: $= \\frac{a(ax - b) - b(cx - a)}{c(ax - b) - a(cx - a)} = \\frac{a^2 x - ab - bcx + ab}{acx - bc - acx + a^2}$.",
+      "Simplify: $= \\frac{x(a^2 - bc)}{a^2 - bc} = x$ (provided $a^2 - bc \\neq 0$ and $cx \\neq a$)."
+    ],
+    "hinglishMentorNote": "Cross-cancel hone wale terms ($-ab + ab$ aur $acx - acx$) par dhyan do — yeh self-inverse function (involution) hai!",
+    "shortcutTrick": "Multiply numerator & denominator by $(cx - a)$; $a^2 - bc$ cancels out."
+  },
+  {
+    "id": "exemplar-11-math-02-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q24",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $n(A) = m$, and $n(B) = n$. Then the total number of non-empty relations that can be defined from $A$ to $B$ is:",
+    "options": [
+      "m^n",
+      "n^m - 1",
+      "mn - 1",
+      "2^(mn) - 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Total elements in $A \\times B$ is $n(A \\times B) = mn$.",
+      "Every subset of $A \\times B$ is a relation, so total relations $= 2^{mn}$.",
+      "Excluding the empty relation $\\phi$, non-empty relations $= 2^{mn} - 1$ (Option D)."
+    ],
+    "hinglishMentorNote": "Question mein \"non-empty\" relations pucha hai, isliye total subsets $2^{mn}$ mein se $1$ ($\\phi$) minus karna hoga.",
+    "shortcutTrick": "$n(A \\times B) = mn \\implies 2^{mn} - 1$ non-empty subsets."
+  },
+  {
+    "id": "exemplar-11-math-02-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q25",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $[x]^2 - 5[x] + 6 = 0$, where $[\\cdot]$ denotes the greatest integer function, then:",
+    "options": [
+      "x ∈ [3, 4]",
+      "x ∈ (2, 3]",
+      "x ∈ [2, 3]",
+      "x ∈ [2, 4)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Factor: $([x] - 2)([x] - 3) = 0 \\implies [x] = 2$ or $[x] = 3$.",
+      "$[x] = 2 \\iff x \\in [2, 3)$ and $[x] = 3 \\iff x \\in [3, 4)$.",
+      "Taking their union: $x \\in [2, 3) \\cup [3, 4) = [2, 4)$ (Option D)."
+    ],
+    "hinglishMentorNote": "$[x] = 3$ ka matlab $3 \\le x < 4$ hota hai, isliye $4$ par open bracket `)` aayega!",
+    "shortcutTrick": "$[x] \\in \\{2, 3\\} \\iff 2 \\le x < 4 \\implies [2, 4)$."
+  },
+  {
+    "id": "exemplar-11-math-02-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Range of $f(x) = \\frac{1}{1 - 2\\cos x}$ is:",
+    "options": [
+      "[1/3, 1]",
+      "[-1, 1/3]",
+      "(-∞, -1] ∪ [1/3, ∞)",
+      "[-1/3, 1]"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Since $-1 \\le \\cos x \\le 1$, we have $-2 \\le -2\\cos x \\le 2 \\implies -1 \\le 1 - 2\\cos x \\le 3$.",
+      "Taking reciprocals of $t \\in [-1, 0) \\cup (0, 3]$: for $t \\in [-1, 0)$, $1/t \\le -1$; for $t \\in (0, 3]$, $1/t \\ge 1/3$.",
+      "Hence Range $= (-\\infty, -1] \\cup [1/3, \\infty)$ (Option C)."
+    ],
+    "hinglishMentorNote": "Zero ko cross karne wale interval $[-1, 3]$ ka reciprocal lene par beech ka $(-1, 1/3)$ skip ho jaata hai aur bahar ke do rays milte hain.",
+    "shortcutTrick": "Endpoints $1/(-1) = -1$ and $1/3$ split outward because $0 \\in [-1, 3]$."
+  },
+  {
+    "id": "exemplar-11-math-02-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q27",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f(x) = \\sqrt{1 + x^2}$, then:",
+    "options": [
+      "f(xy) = f(x) · f(y)",
+      "f(xy) ≥ f(x) · f(y)",
+      "f(xy) ≤ f(x) · f(y)",
+      "None of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$f(xy) = \\sqrt{1 + x^2 y^2}$, whereas $f(x) \\cdot f(y) = \\sqrt{(1 + x^2)(1 + y^2)} = \\sqrt{1 + x^2 + y^2 + x^2 y^2}$.",
+      "Since $x^2 + y^2 \\ge 0$ for all real $x, y$, we have $1 + x^2 y^2 \\le 1 + x^2 + y^2 + x^2 y^2$.",
+      "Thus $f(xy) \\le f(x) \\cdot f(y)$ (Option C)."
+    ],
+    "hinglishMentorNote": "Test karne ke liye $x = 1, y = 1$ put karo: $f(1) = \\sqrt{2}$, $f(1) \\cdot f(1) = 2$, aur $\\sqrt{2} \\le 2$!",
+    "shortcutTrick": "Plug $x = y = 1$: $\\sqrt{2} < 2 \\implies f(xy) \\le f(x) \\cdot f(y)$."
+  },
+  {
+    "id": "exemplar-11-math-02-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Domain of $\\sqrt{a^2 - x^2}$ ($a > 0$) is:",
+    "options": [
+      "(-a, a)",
+      "[-a, a]",
+      "[0, a]",
+      "(-a, 0]"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For the square root to be real, $a^2 - x^2 \\ge 0 \\implies x^2 \\le a^2 \\implies -a \\le x \\le a$.",
+      "Thus Domain $= [-a, a]$ (Option B)."
+    ],
+    "hinglishMentorNote": "Numerator mein $\\sqrt{\\cdot}$ hai, isliye $\\ge 0$ aayega — endpoints $-a$ aur $a$ included honge ($[-a, a]$).",
+    "shortcutTrick": "$x^2 \\le a^2 \\iff x \\in [-a, a]$."
+  },
+  {
+    "id": "exemplar-11-math-02-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = ax + b$, where $a$ and $b$ are integers, $f(-1) = -5$ and $f(3) = 3$, then $a$ and $b$ are equal to:",
+    "options": [
+      "a = -3, b = -1",
+      "a = 2, b = -3",
+      "a = 0, b = 2",
+      "a = 2, b = 3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$f(-1) = -a + b = -5$ and $f(3) = 3a + b = 3$.",
+      "Subtracting first from second: $4a = 8 \\implies a = 2$.",
+      "Then $b = -5 + a = -3$ (Option B)."
+    ],
+    "hinglishMentorNote": "Slope $a = \\frac{3 - (-5)}{3 - (-1)} = \\frac{8}{4} = 2$ nikaalte hi option B confirm ho jaata hai.",
+    "shortcutTrick": "$a = \\frac{f(3)-f(-1)}{3-(-1)} = 2$, $b = 3 - 6 = -3$."
+  },
+  {
+    "id": "exemplar-11-math-02-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The domain of the function $f$ defined by $f(x) = \\sqrt{4 - x} + \\frac{1}{\\sqrt{x^2 - 1}}$ is equal to:",
+    "options": [
+      "(-∞, -1) ∪ (1, 4]",
+      "(-∞, -1] ∪ (1, 4]",
+      "(-∞, -1) ∪ [1, 4]",
+      "(-∞, -1) ∪ [1, 4)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "From $\\sqrt{4 - x}$: $4 - x \\ge 0 \\implies x \\le 4$.",
+      "From $\\frac{1}{\\sqrt{x^2 - 1}}$: $x^2 - 1 > 0 \\implies x < -1$ or $x > 1$.",
+      "Intersecting both conditions: $x \\in (-\\infty, -1) \\cup (1, 4]$ (Option A)."
+    ],
+    "hinglishMentorNote": "$-1$ aur $1$ par denominator zero hota hai (open bracket), jabki $4$ par numerator zero hota hai jo allowed hai (closed bracket).",
+    "shortcutTrick": "$x \\le 4$ intersected with $|x| > 1 \\implies (-\\infty, -1) \\cup (1, 4]$."
+  },
+  {
+    "id": "exemplar-11-math-02-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The domain and range of the real function $f$ defined by $f(x) = \\frac{4 - x}{x - 4}$ is given by:",
+    "options": [
+      "Domain = R, Range = {-1, 1}",
+      "Domain = R - {1}, Range = R",
+      "Domain = R - {4}, Range = {-1}",
+      "Domain = R - {-4}, Range = {-1, 1}"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Denominator $x - 4 \\neq 0 \\implies x \\neq 4$, so Domain $= \\mathbb{R} - \\{4\\}$.",
+      "For all $x \\neq 4$, $f(x) = \\frac{-(x - 4)}{x - 4} = -1$. Thus Range $= \\{-1\\}$ (Option C)."
+    ],
+    "hinglishMentorNote": "Yeh signum-type trap nahi hai (modulus nahi hai), seedha $\\frac{4-x}{x-4} = -1$ (bas $x \\neq 4$).",
+    "shortcutTrick": "Cancel $(x - 4)$ for $x \\neq 4$ to get constant $-1$."
+  },
+  {
+    "id": "exemplar-11-math-02-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The domain and range of the real function $f$ defined by $f(x) = \\sqrt{x - 1}$ is given by:",
+    "options": [
+      "Domain = (1, ∞), Range = (0, ∞)",
+      "Domain = [1, ∞), Range = (0, ∞)",
+      "Domain = [1, ∞), Range = [0, ∞)",
+      "Domain = (1, ∞), Range = [0, ∞)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$x - 1 \\ge 0 \\implies x \\ge 1$, so Domain $= [1, \\infty)$.",
+      "At $x = 1$, $f(1) = 0$, and as $x \\to \\infty$, $f(x) \\to \\infty$. Thus Range $= [0, \\infty)$ (Option C)."
+    ],
+    "hinglishMentorNote": "$x = 1$ par $f(1) = 0$ valid hai, isliye Domain aur Range dono mein closed bracket `[` aayega.",
+    "shortcutTrick": "$x - 1 \\ge 0 \\implies [1, \\infty)$ and $\\sqrt{x-1} \\ge 0 \\implies [0, \\infty)$."
+  },
+  {
+    "id": "exemplar-11-math-02-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The domain of the function $f$ given by $f(x) = \\frac{x^2 + 2x + 1}{x^2 - x - 6}$ is:",
+    "options": [
+      "R - {3, -2}",
+      "R - {-3, 2}",
+      "R - [3, -2]",
+      "R - (3, -2)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Factor denominator: $x^2 - x - 6 = (x - 3)(x + 2)$.",
+      "Setting denominator $\\neq 0 \\implies x \\neq 3, -2$. Hence Domain $= \\mathbb{R} - \\{3, -2\\}$ (Option A)."
+    ],
+    "hinglishMentorNote": "Discrete points hatane ke liye curly braces `{3, -2}` use karte hain, interval brackets `[ ]` ya `( )` nahi!",
+    "shortcutTrick": "Roots of $x^2 - x - 6 = 0$ are $3$ and $-2$."
+  },
+  {
+    "id": "exemplar-11-math-02-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The domain and range of the function $f$ given by $f(x) = 2 - |x - 5|$ is:",
+    "options": [
+      "Domain = R+, Range = (-∞, 1]",
+      "Domain = R, Range = (-∞, 2]",
+      "Domain = R, Range = (-∞, 2)",
+      "Domain = R+, Range = (-∞, 2]"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$2 - |x - 5|$ is defined for all $x \\in \\mathbb{R}$, so Domain $= \\mathbb{R}$.",
+      "Since $|x - 5| \\ge 0$, $2 - |x - 5| \\le 2$, attaining $2$ at $x = 5$. Thus Range $= (-\\infty, 2]$ (Option B)."
+    ],
+    "hinglishMentorNote": "$x = 5$ par $|x - 5| = 0$ hota hai, toh maximum value $2$ achieve hoti hai — isliye $2$ par closed bracket `]` aayega.",
+    "shortcutTrick": "$f(x) \\le 2$ with equality at $x = 5 \\implies (-\\infty, 2]$."
+  },
+  {
+    "id": "exemplar-11-math-02-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The domain for which the functions defined by $f(x) = 3x^2 - 1$ and $g(x) = 3 + x$ are equal is:",
+    "options": [
+      "{-1, 4/3}",
+      "{-1, -4/3}",
+      "{1, 4/3}",
+      "{1, -4/3}"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$3x^2 - 1 = 3 + x \\implies 3x^2 - x - 4 = 0 \\implies (3x - 4)(x + 1) = 0$.",
+      "Thus $x = -1$ or $x = \\frac{4}{3}$, so the required domain is $\\{-1, 4/3\\}$ (Option A)."
+    ],
+    "hinglishMentorNote": "Do functions sirf unhi $x$ values par equal hote hain jahaan $f(x) = g(x)$ solve ho.",
+    "shortcutTrick": "Check $x = -1$: $f(-1) = 2 = g(-1)$."
+  },
+  {
+    "id": "exemplar-11-math-02-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: Let $f$ and $g$ be two real functions given by $f = \\{(0, 1), (2, 0), (3, -4), (4, 2), (5, 1)\\}$ and $g = \\{(1, 0), (2, 2), (3, -1), (4, 4), (5, 3)\\}$. Then the domain of $f \\cdot g$ is given by ______________.",
+    "numericalAnswer": "{2, 3, 4, 5}",
+    "solutionSteps": [
+      "Domain of $f \\cdot g$ is $\\text{Dom}(f) \\cap \\text{Dom}(g)$.",
+      "$\\text{Dom}(f) = \\{0, 2, 3, 4, 5\\}$ and $\\text{Dom}(g) = \\{1, 2, 3, 4, 5\\}$.",
+      "Intersection $= \\{2, 3, 4, 5\\}$."
+    ],
+    "hinglishMentorNote": "Product $f \\cdot g$ sirf unhi inputs par defined hota hai jo dono functions ki domain mein common hon.",
+    "shortcutTrick": "$\\text{Dom}(f \\cdot g) = \\text{Dom}(f) \\cap \\text{Dom}(g)$."
+  },
+  {
+    "id": "exemplar-11-math-02-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $f = \\{(2, 4), (5, 6), (8, -1), (10, -3)\\}$ and $g = \\{(2, 5), (7, 1), (8, 4), (10, 13), (11, 5)\\}$ be two real functions. Match the following: (a) $f - g$ (b) $f + g$ (c) $f \\cdot g$ (d) $f/g$ with (i) $\\{(2, 4/5), (8, -1/4), (10, -3/13)\\}$ (ii) $\\{(2, 20), (8, -4), (10, -39)\\}$ (iii) $\\{(2, -1), (8, -5), (10, -16)\\}$ (iv) $\\{(2, 9), (8, 3), (10, 10)\\}$.",
+    "numericalAnswer": "(a) ↔ (iii), (b) ↔ (iv), (c) ↔ (ii), (d) ↔ (i)",
+    "solutionSteps": [
+      "Common domain $= \\{2, 8, 10\\}$.",
+      "(a) $(f - g)(2) = 4 - 5 = -1$, $(f - g)(8) = -5$, $(f - g)(10) = -16 \\to$ (iii).",
+      "(b) $(f + g)(2) = 9$, $(f + g)(8) = 3$, $(f + g)(10) = 10 \\to$ (iv).",
+      "(c) $(f \\cdot g)(2) = 20$, $(f \\cdot g)(8) = -4$, $(f \\cdot g)(10) = -39 \\to$ (ii).",
+      "(d) $(f/g)(2) = 4/5$, $(f/g)(8) = -1/4$, $(f/g)(10) = -3/13 \\to$ (i)."
+    ],
+    "hinglishMentorNote": "Sirf common domain $\\{2, 8, 10\\}$ par operations lagao; $5, 7, 11$ ignore ho jaate hain.",
+    "shortcutTrick": "Check $x = 2$: $4-5=-1$, $4+5=9$, $4\\times 5=20$, $4/5$."
+  },
+  {
+    "id": "exemplar-11-math-02-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The ordered pair $(5, 2)$ belongs to the relation $R = \\{(x, y) : y = x - 5, x, y \\in \\mathbb{Z}\\}$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "At $x = 5$, $y = 5 - 5 = 0 \\neq 2$. Hence $(5, 2) \\notin R$ (False)."
+    ],
+    "hinglishMentorNote": "$x = 5$ daalne par $y = 0$ aata hai, $2$ nahi.",
+    "shortcutTrick": "Check $2 = 5 - 5$ (False)."
+  },
+  {
+    "id": "exemplar-11-math-02-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $P = \\{1, 2\\}$, then $P \\times P \\times P = \\{(1, 1, 1), (2, 2, 2), (1, 2, 2), (2, 1, 1)\\}$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Since $n(P) = 2$, $n(P \\times P \\times P) = 2^3 = 8$ triplets, whereas only $4$ triplets are listed (missing $(1,1,2), (1,2,1), (2,1,2), (2,2,1)$). Thus False."
+    ],
+    "hinglishMentorNote": "$P \\times P \\times P$ mein $2 \\times 2 \\times 2 = 8$ elements hone chahiye, yahaan sirf 4 diye hain.",
+    "shortcutTrick": "$2^3 = 8 \\neq 4 \\implies$ False."
+  },
+  {
+    "id": "exemplar-11-math-02-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $A = \\{1, 2, 3\\}$, $B = \\{3, 4\\}$ and $C = \\{4, 5, 6\\}$, then $(A \\times B) \\cup (A \\times C) = \\{(1, 3), (1, 4), (1, 5), (1, 6), (2, 3), (2, 4), (2, 5), (2, 6), (3, 3), (3, 4), (3, 5), (3, 6)\\}$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$(A \\times B) \\cup (A \\times C) = A \\times (B \\cup C) = \\{1, 2, 3\\} \\times \\{3, 4, 5, 6\\}$, which has $3 \\times 4 = 12$ ordered pairs matching the given set (True)."
+    ],
+    "hinglishMentorNote": "Distributive law $A \\times (B \\cup C) = (A \\times B) \\cup (A \\times C)$ se $3 \\times 4 = 12$ pairs bante hain.",
+    "shortcutTrick": "$A \\times (B \\cup C)$ has $3 \\times 4 = 12$ matching pairs."
+  },
+  {
+    "id": "exemplar-11-math-02-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $(x - 2, y + 5) = \\left(-2, \\frac{1}{3}\\right)$ are two equal ordered pairs, then $x = 4, y = -\\frac{14}{3}$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Equating first coordinates: $x - 2 = -2 \\implies x = 0 \\neq 4$. (Second gives $y = \\frac{1}{3} - 5 = -\\frac{14}{3}$). Since $x \\neq 4$, the statement is False."
+    ],
+    "hinglishMentorNote": "$x - 2 = -2$ solve karne par $x = 0$ aata hai, $4$ nahi!",
+    "shortcutTrick": "$x - 2 = -2 \\implies x = 0 \\neq 4$."
+  },
+  {
+    "id": "exemplar-11-math-02-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-02",
+    "chapterName": "Relations and Functions",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 2 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If $A \\times B = \\{(a, x), (a, y), (b, x), (b, y)\\}$, then $A = \\{a, b\\}$ and $B = \\{x, y\\}$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "The set of all first coordinates is $\\{a, b\\} = A$, and the set of all second coordinates is $\\{x, y\\} = B$ (True)."
+    ],
+    "hinglishMentorNote": "First coordinates ka set $A$ aur second coordinates ka set $B$ hota hai.",
+    "shortcutTrick": "Project onto 1st and 2nd coordinates."
+  }
+]

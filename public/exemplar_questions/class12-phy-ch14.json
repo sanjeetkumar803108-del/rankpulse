@@ -1,0 +1,935 @@
+[
+  {
+    "id": "exemplar-12-phy-14-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The conductivity of a semiconductor increases with increase in temperature because",
+    "options": [
+      "number density of free current carriers increases.",
+      "relaxation time increases.",
+      "both number density of carriers and relaxation time increase.",
+      "number density of current carriers increases, relaxation time decreases but effect of decrease in relaxation time is much less than increase in number density."
+    ],
+    "solutionSteps": [
+      "Electrical conductivity of a semiconductor is given by $\\sigma = e(n_e \\mu_e + n_h \\mu_h)$, where carrier mobility $\\mu = \\frac{e\\tau}{m^*}$ depends directly on the relaxation time $\\tau$ and $n_e, n_h$ are the carrier number densities.",
+      "With an increase in temperature $T$, more covalent bonds break, causing the carrier number density $n$ to rise exponentially ($n \\propto e^{-E_g / 2k_B T}$). At the same time, stronger lattice vibrations increase collision frequency, so relaxation time $\\tau$ decreases.",
+      "Because the exponential increase in carrier concentration $n$ far outweighs the modest decrease in relaxation time $\\tau$, the net conductivity $\\sigma$ increases with temperature, matching Option (D)."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.1.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "In Fig. 14.1, Vo is the potential barrier across a p-n junction, when no battery is connected across the junction",
+    "options": [
+      "1 and 3 both correspond to forward bias of junction",
+      "3 corresponds to forward bias of junction and 1 corresponds to reverse bias of junction",
+      "1 corresponds to forward bias and 3 corresponds to reverse bias of junction. V0 1 2 3",
+      "3 and 1 both correspond to reverse bias of junction."
+    ],
+    "solutionSteps": [
+      "When no external battery is connected, the $p$-$n$ junction has an equilibrium built-in potential barrier $V_o$, represented by curve 2.",
+      "In forward bias, the applied voltage opposes the built-in electric field and reduces the depletion width, lowering the effective barrier height below $V_o$ (curve 3).",
+      "In reverse bias, the applied voltage aids the built-in field and widens the depletion region, raising the effective barrier height above $V_o$ (curve 1). Thus, 3 corresponds to forward bias and 1 to reverse bias, matching Option (B)."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.2.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_1.webp",
+    "hasDiagram": true,
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "In Fig. 14.2, assuming the diodes to be ideal,",
+    "options": [
+      "D1 is forward biased and D2 is reverse biased and hence current flows from A to B",
+      "D2 is forward biased and D1 is reverse biased and hence no current flows from B to A and vice versa.",
+      "D1and D2 are both forward biased and hence current flows from A to B.",
+      "D1 and D 2 are both reverse biased and hence no current flows from A to B and vice versa."
+    ],
+    "solutionSteps": [
+      "From the circuit, terminal A is at $-10\\text{ V}$ and terminal B (grounded) is at $0\\text{ V}$, so B is at a higher potential than A ($V_B > V_A$).",
+      "Diodes $D_1$ and $D_2$ are connected back-to-back ($n$-side to $n$-side). For $D_2$, the $p$-side is at $0\\text{ V}$ (B) and the $n$-side faces the $-10\\text{ V}$ side, making $D_2$ forward biased ($V_p > V_n$).",
+      "Consequently, the $n$-side of $D_1$ is held near $0\\text{ V}$ through forward-biased $D_2$ while its $p$-side is at $-10\\text{ V}$ (through $R$), making $D_1$ reverse biased ($V_p < V_n$). An ideal reverse-biased diode blocks current completely, so no current flows between A and B, matching Option (B)."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.3.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_2.webp",
+    "hasDiagram": true,
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A 220 V A.C. supply is connected between points A and B (Fig. 14.3). What will be the potential difference V across the capacitor?",
+    "options": [
+      "220V.",
+      "110V.",
+      "0V.",
+      "220 2 V."
+    ],
+    "solutionSteps": [
+      "The $220\\text{ V}$ A.C. rating represents the RMS voltage ($V_{\\text{rms}} = 220\\text{ V}$). The peak voltage of the sinusoidal supply is $V_0 = V_{\\text{rms}}\\sqrt{2} = 220\\sqrt{2}\\text{ V}$.",
+      "During the positive half-cycle (when A is positive relative to B), the ideal diode is forward biased and conducts, charging the capacitor $C$ up to the peak supply voltage $V_0 = 220\\sqrt{2}\\text{ V}$.",
+      "Once $C$ reaches $220\\sqrt{2}\\text{ V}$ (and during all subsequent negative half-cycles), $V_A \\le V_C$, so the diode becomes reverse biased and prevents discharge. Thus the steady potential difference across the capacitor stays at $220\\sqrt{2}\\text{ V}$, matching Option (D)."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.4.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_3.webp",
+    "hasDiagram": true,
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Hole is",
+    "options": [
+      "an anti-particle of electron.",
+      "a vacancy created when an electron leaves a covalent bond.",
+      "absence of free electrons.",
+      "an artifically created particle."
+    ],
+    "solutionSteps": [
+      "In an intrinsic semiconductor crystal (such as Si or Ge), valence electrons are shared in covalent bonds. When an electron gains enough energy to break free from a covalent bond and enter the conduction band, it leaves behind an empty electronic state.",
+      "This vacancy in the covalent bond behaves as a mobile carrier with an effective positive charge $+e$, because neighbouring bound electrons can jump into it, causing the vacancy to shift in the opposite direction.",
+      "Therefore, a hole is specifically a vacancy created when an electron leaves a covalent bond (not an antiparticle like a positron, nor merely the absence of free electrons), matching Option (B)."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.5.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The output of the given circuit in Fig. 14.4.",
+    "options": [
+      "would be zero at all times. A A.c. 220V B V C ~ vmsin t B A R D1 D2 –10V",
+      "would be like a half wave rectifier with positive cycles in output.",
+      "would be like a half wave rectifier with negative cycles in output.",
+      "would be like that of a full wave rectifier."
+    ],
+    "solutionSteps": [
+      "The circuit is a shunt clipper with the output taken across an ideal diode oriented with its $p$-side (anode) on the upper line and $n$-side (cathode) on the lower return line.",
+      "During the positive half-cycle ($v_{\\text{in}} = v_m \\sin\\omega t > 0$), the diode is forward biased and acts like a closed switch (short circuit), clamping the output voltage to $0\\text{ V}$.",
+      "During the negative half-cycle ($v_{\\text{in}} < 0$), the diode is reverse biased and acts like an open circuit. With zero current through the series resistor, no voltage drops across it and the full negative input cycle appears at the output, producing a half-wave rectified output with negative cycles, matching Option (C)."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.6.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_4.webp",
+    "hasDiagram": true,
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.7",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "In the circuit shown in Fig. 14.5, if the diode forward voltage drop is 0.3 V, the voltage difference between A and B is",
+    "options": [
+      "1.3 V",
+      "2.3 V",
+      "0",
+      "0.5 V"
+    ],
+    "solutionSteps": [
+      "In the steady DC path from A to B, the side capacitor acts as an open circuit, so the entire current $I = 0.2\\text{ mA} = 0.2 \\times 10^{-3}\\text{ A}$ flows sequentially through the top $5\\text{ k}\\Omega$ resistor, the forward-biased diode, and the bottom $5\\text{ k}\\Omega$ resistor.",
+      "The total resistance in series is $R_{\\text{total}} = 5\\text{ k}\\Omega + 5\\text{ k}\\Omega = 10\\text{ k}\\Omega = 10^4\\text{ }\\Omega$, giving a resistive voltage drop $V_R = I R_{\\text{total}} = (0.2 \\times 10^{-3}\\text{ A})(10^4\\text{ }\\Omega) = 2.0\\text{ V}$.",
+      "Adding the given forward voltage drop across the diode ($V_D = 0.3\\text{ V}$), the total potential difference between A and B is $V_{AB} = V_R + V_D = 2.0\\text{ V} + 0.3\\text{ V} = 2.3\\text{ V}$, matching Option (B)."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.7.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_5.webp",
+    "hasDiagram": true,
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.8",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Truth table for the given circuit (Fig. 14.6) is",
+    "options": [
+      "A B E 0 0 1 0 1 0 1 0 1 1 1 0",
+      "A B E 0 0 1 0 1 0 1 0 0 1 1 1",
+      "A B E 0 0 0 0 1 1 1 0 0 1 1 1",
+      "A B E 0 0 0 0 1 1 1 0 1 1 1 0"
+    ],
+    "solutionSteps": [
+      "In the logic circuit, the upper AND gate takes inputs $A$ and $B$ to produce $C = A \\cdot B$, while the lower AND gate takes $\\bar{A}$ (after the NOT gate on $A$) and $B$ to produce $D = \\bar{A} \\cdot B$.",
+      "The final gate combines $C$ and $D$ as an OR gate (standard logic for this circuit despite its flat-backed print symbol), giving $E = C + D = (A \\cdot B) + (\\bar{A} \\cdot B) = (A + \\bar{A}) \\cdot B = B$.",
+      "Evaluating all four input combinations $(A, B)$: $(0,0) \\rightarrow E=0$; $(0,1) \\rightarrow E=1$; $(1,0) \\rightarrow E=0$; and $(1,1) \\rightarrow E=1$. This matches the truth table in Option (C)."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.8.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_6.webp",
+    "hasDiagram": true,
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.9",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "When an electric field is applied across a semiconductor",
+    "options": [
+      "electrons move from lower energy level to higher energy level in the conduction band.",
+      "electrons move from higher energy level to lower energy level in the conduction band.",
+      "holes in the valence band move from higher energy level to lower energy level.",
+      "holes in the valence band move from lower energy level to higher energy level."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) electrons move from lower energy level to higher energy level in the conduction band.; (C) holes in the valence band move from higher energy level to lower energy level."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.9.",
+    "correctIndices": [
+      0,
+      2
+    ],
+    "answer": "Option (A, C)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.10",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Consider an npn transitor with its base-emitter junction forward biased and collector base junction reverse biased. Which of the following statements are true?.",
+    "options": [
+      "Electrons crossover from emitter to collector.",
+      "Holes move from base to collector.",
+      "Electrons move from emitter to base.",
+      "Electrons from emitter move out of base without going to the collector."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) Electrons crossover from emitter to collector.; (C) Electrons move from emitter to base."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.10.",
+    "correctIndices": [
+      0,
+      2
+    ],
+    "answer": "Option (A, C)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.11",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Figure 14.7 shows the transfer characteristics of a base biased CE transistor. Which of the following statements are true?",
+    "options": [
+      "At Vi = 0.4V, transistor is in active state.",
+      "At Vi = 1V , it can be used as an amplifier.",
+      "At Vi = 0..5V, it can be used as a switch turned off.",
+      "At Vi = 2.5V, it can be used as a switch turned on."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) At Vi = 1V , it can be used as an amplifier.; (C) At Vi = 0..5V, it can be used as a switch turned off.; (D) At Vi = 2.5V, it can be used as a switch turned on."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.11.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_7.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      1,
+      2,
+      3
+    ],
+    "answer": "Option (B, C, D)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.12",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "In a npn transistor circuit, the collector current is 10mA. If 95 per cent of the electrons emitted reach the collector, which of the following statements are true?",
+    "options": [
+      "The emitter current will be 8 mA.",
+      "The emitter current will be 10.53 mA.",
+      "The base current will be 0.53 mA.",
+      "The base current will be 2 mA."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) The emitter current will be 10.53 mA.; (C) The base current will be 0.53 mA."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.12.",
+    "correctIndices": [
+      1,
+      2
+    ],
+    "answer": "Option (B, C)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.13",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "In the depletion region of a diode",
+    "options": [
+      "there are no mobile charges",
+      "equal number of holes and electrons exist, making the region neutral.",
+      "recombination of holes and electrons has taken place.",
+      "immobile charged ions exist."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) there are no mobile charges; (B) equal number of holes and electrons exist, making the region neutral.; (D) immobile charged ions exist."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.13.",
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "answer": "Option (A, B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.14",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "What happens during regulation action of a Zener diode?",
+    "options": [
+      "The current in and voltage across the Zenor remains fixed.",
+      "The current through the series Resistance (Rs) changes.",
+      "The Zener resistance is constant.",
+      "The resistance offered by the Zener changes."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) The current through the series Resistance (Rs) changes.; (D) The resistance offered by the Zener changes."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.14.",
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.15",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "To reduce the ripples in a rectifier circuit with capacitor filter",
+    "options": [
+      "RL should be increased.",
+      "input frequency should be decreased.",
+      "input frequency should be increased.",
+      "capacitors with high capacitance should be used."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) RL should be increased.; (C) input frequency should be increased.; (D) capacitors with high capacitance should be used. Vo 0 0.6V 2V Vi Semiconductor Electronics: Materials Devices and Simple Circuits 91"
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.15.",
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "answer": "Option (A, C, D)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.16",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The breakdown in a reverse biased p–n junction diode is more likely to occur due to",
+    "options": [
+      "large velocity of the minority charge carriers if the doping concentration is small.",
+      "large velocity of the minority charge carriers if the doping concentration is large.",
+      "strong electric field in a depletion region if the doping concentration is small.",
+      "strong electric field in the depletion region if the doping concentration is large."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) large velocity of the minority charge carriers if the doping concentration is small.; (D) strong electric field in the depletion region if the doping concentration is large."
+    ],
+    "shortcutTrick": "Apply core Semiconductor Electronics conservation/kinematic relation directly for Q14.16.",
+    "correctIndices": [
+      0,
+      3
+    ],
+    "answer": "Option (A, D)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.17",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why are elemental dopants for Silicon or Germanium usually chosen from group XIII or group XV?",
+    "numericalAnswer": "The size of dopant atoms should be such as not to distort the pure semiconductor lattice structure and yet easily contribute a charge carrier on forming co-valent bonds with Si or Ge.",
+    "solutionSteps": [
+      "The size of dopant atoms should be such as not to distort the pure semiconductor lattice structure and yet easily contribute a charge carrier on forming co-valent bonds with Si or Ge."
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.17): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.17 into independent components/steps before substituting values.",
+    "answer": "The size of dopant atoms should be such as not to distort the pure semiconductor lattice structure and yet easily contribute a charge carrier on forming co-valent bonds with Si or Ge."
+  },
+  {
+    "id": "exemplar-12-phy-14-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.18",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Sn, C, and Si, Ge are all group XIV elements. Yet, Sn is a conductor, C is an insulator while Si and Ge are semiconductors. Why?",
+    "numericalAnswer": "The energy gap for Sn is 0 eV, for C is 5.4 eV, for Si is 1.1 eV and for Ge is 0.7eV, related to their atomic size.",
+    "solutionSteps": [
+      "The energy gap for Sn is 0 eV, for C is 5.4 eV, for Si is 1.1 eV and for Ge is 0.7eV, related to their atomic size."
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.18): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.18 into independent components/steps before substituting values.",
+    "answer": "The energy gap for Sn is 0 eV, for C is 5.4 eV, for Si is 1.1 eV and for Ge is 0.7eV, related to their atomic size."
+  },
+  {
+    "id": "exemplar-12-phy-14-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.19",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Can the potential barrier across a p-n junction be measured by simply connecting a voltmeter across the junction?",
+    "numericalAnswer": "No, because the voltmeter must have a resistance very high compared to the junction resistance, the latter being nearly infinite.",
+    "solutionSteps": [
+      "No, because the voltmeter must have a resistance very high compared to the junction resistance, the latter being nearly infinite."
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.19 into independent components/steps before substituting values.",
+    "answer": "No, because the voltmeter must have a resistance very high compared to the junction resistance, the latter being nearly infinite."
+  },
+  {
+    "id": "exemplar-12-phy-14-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.20",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Draw the output waveform across the resistor (Fig.14.8). –1V 0 +1V A V0",
+    "numericalAnswer": "Refer to step-by-step derivation.",
+    "solutionSteps": [
+      "The input at A is a square wave switching symmetrically between $+1\\text{ V}$ and $-1\\text{ V}$, applied across the resistor $R$ (output $V_o$) in series with an ideal diode pointing toward the return line.",
+      "During the positive half-cycle ($V_{\\text{in}} = +1\\text{ V}$), the diode's anode is positive with respect to its cathode, so it is forward biased and conducts with zero voltage drop; all the input voltage appears across the resistor, giving $V_o = +1\\text{ V}$. During the negative half-cycle ($V_{\\text{in}} = -1\\text{ V}$), the diode is reverse biased and acts as an open circuit, so zero current flows and $V_o = 0\\text{ V}$.",
+      "Hence, the output waveform $V_o$ across the resistor is a half-wave rectified square wave (unipolar positive pulses) oscillating between $+1\\text{ V}$ during positive half-cycles and $0\\text{ V}$ during negative half-cycles."
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.20 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_8.webp",
+    "hasDiagram": true
+  },
+  {
+    "id": "exemplar-12-phy-14-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.21",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The amplifiers X, Y and Z are connected in series. If the voltage gains of X, Y and Z are 10, 20 and 30, respectively and the input signal is 1 mV peak value, then what is the output signal voltage (peak value) (i) if dc supply voltage is 10V? (ii) if dc supply voltage is 5V?",
+    "numericalAnswer": "(i) 10 × 20 × 30 × 10–3 = 6V (ii) If dc supply voltage is 5V, the output peak will not exceed Vcc = 5V. Hence, V0 = 5V.",
+    "solutionSteps": [
+      "(i) 10 × 20 × 30 × 10–3 = 6V (ii) If dc supply voltage is 5V, the output peak will not exceed Vcc = 5V.",
+      "Hence, V0 = 5V."
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.21 into independent components/steps before substituting values.",
+    "answer": "(i) 10 × 20 × 30 × 10–3 = 6V (ii) If dc supply voltage is 5V, the output peak will not exceed Vcc = 5V. Hence, V0 = 5V."
+  },
+  {
+    "id": "exemplar-12-phy-14-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.22",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In a CE transistor amplifier there is a current and voltage gain associated with the circuit. In other words there is a power gain. Considering power a measure of energy, does the circuit voilate conservation of energy? Input waveform at A 92 S.A",
+    "numericalAnswer": "No, the extra power required for amplified output is obtained from the DC source.",
+    "solutionSteps": [
+      "No, the extra power required for amplified output is obtained from the DC source."
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.22 into independent components/steps before substituting values.",
+    "answer": "No, the extra power required for amplified output is obtained from the DC source."
+  },
+  {
+    "id": "exemplar-12-phy-14-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.23",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "R1 R2 v A P I ( A) (volt) V P I Q V (i) Name the type of a diode whose characteristics are shown in Fig. 14.9 (A) and Fig. 14.9(B). (ii) What does the point P in Fig. (A) represent? (iii) What does the points P and Q in Fig. (B) represent?",
+    "numericalAnswer": "(i) ZENER junction diode and solar cell. (ii) Zener breakdown voltage (iii) Q- short circuit current P- open circuit voltage.",
+    "solutionSteps": [
+      "(i) ZENER junction diode and solar cell.",
+      "(ii) Zener breakdown voltage (iii) Q- short circuit current P- open circuit voltage."
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.23 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_9.webp",
+    "hasDiagram": true,
+    "answer": "(i) ZENER junction diode and solar cell. (ii) Zener breakdown voltage (iii) Q- short circuit current P- open circuit voltage."
+  },
+  {
+    "id": "exemplar-12-phy-14-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.24",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Three photo diodes D1, D2 and D3 are made of semiconductors having band gaps of 2.5eV, 2eV and 3eV, respectively. Which ones will be able to detect light of wavelength 6000 0 A ?",
+    "numericalAnswer": "Energy of incident light photon –34 –7 –19 6.6 10 3 10 2.06e 6 10 1.6 hv V × × × = = × × × For the incident radiation to be detected by the photodiode, energy of incident radiation photon should be greater than the band gap. This is true on",
+    "solutionSteps": [
+      "Energy of incident light photon –34 –7 –19"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.24 into independent components/steps before substituting values.",
+    "answer": "Energy of incident light photon –34 –7 –19"
+  },
+  {
+    "id": "exemplar-12-phy-14-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.25",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the resistance R1 is increased (Fig.14.10), how will the readings of the ammeter and voltmeter change?",
+    "numericalAnswer": "– . BB BE B V V I R = If R1 is increased, IB will decrease. Since Ic= βIb, it will result in decrease in IC i.e decrease in ammeter and voltmeter readings. +1V",
+    "solutionSteps": [
+      "– .",
+      "BB BE B V V I R = If R1 is increased, IB will decrease.",
+      "Since Ic= βIb, it will result in decrease in IC i.e decrease in ammeter and voltmeter readings. +1V"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.25 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_10.webp",
+    "hasDiagram": true,
+    "answer": "– . BB BE B V V I R = If R1 is increased, IB will decrease. Since Ic= βIb, it will result in decrease in IC i.e decrease in ammeter and voltmeter readings. +1V"
+  },
+  {
+    "id": "exemplar-12-phy-14-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.26",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two car garages have a common gate which needs to open automatically when a car enters either of the garages or cars enter both. Devise a circuit that resembles this situation using diodes for this situation.",
+    "numericalAnswer": "OR gate gives output according to the truth table. A B C",
+    "solutionSteps": [
+      "OR gate gives output according to the truth table.",
+      "A B C"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.26 into independent components/steps before substituting values.",
+    "answer": "OR gate gives output according to the truth table. A B C"
+  },
+  {
+    "id": "exemplar-12-phy-14-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.27",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "How would you set up a circuit to obtain NOT gate using a transistor?",
+    "numericalAnswer": "V0 Input Output A A",
+    "solutionSteps": [
+      "V0 Input Output A A"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.27): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.27 into independent components/steps before substituting values.",
+    "answer": "V0 Input Output A A"
+  },
+  {
+    "id": "exemplar-12-phy-14-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.28",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Explain why elemental semiconductor cannot be used to make visible LEDs. (a) (b) Semiconductor Electronics: Materials Devices and Simple Circuits 93 D1 D2 A B V0 + 5V",
+    "numericalAnswer": "Elemental semiconductor’s band-gap is such that emissions are in IR region.",
+    "solutionSteps": [
+      "Elemental semiconductor’s band-gap is such that emissions are in IR region."
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.28): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.28 into independent components/steps before substituting values.",
+    "answer": "Elemental semiconductor’s band-gap is such that emissions are in IR region."
+  },
+  {
+    "id": "exemplar-12-phy-14-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.29",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Write the truth table for the circuit shown in Fig.14.11. Name the gate that the circuit resembles.",
+    "numericalAnswer": "Truth table A B Y AND Gate",
+    "solutionSteps": [
+      "Truth table A B Y AND Gate"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.29): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.29 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_11.webp",
+    "hasDiagram": true,
+    "answer": "Truth table A B Y AND Gate"
+  },
+  {
+    "id": "exemplar-12-phy-14-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.30",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A Zener of power rating 1 W is to be used as a voltage regulator. If zener has a breakdown of 5V and it has to regulate voltage which fluctuated between 3V and 7V, what should be the value of Rs for safe operation (Fig.14.12)?",
+    "numericalAnswer": "max 0.2A 200mA Z Z P I V = = = max – . 0.2 s Z S Z V V R I = = = Ω",
+    "solutionSteps": [
+      "max 0.2A 200mA Z Z P I V = = = max – ."
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.30): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.30 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_12.webp",
+    "hasDiagram": true,
+    "answer": "max 0.2A 200mA Z Z P I V = = = max – ."
+  },
+  {
+    "id": "exemplar-12-phy-14-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.31",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "If each diode in Fig. 14.13 has a forward bias resistance of 25Ω and infinite resistance in reverse bias, what will be the values of the current I1, I2, I3 and I4?",
+    "numericalAnswer": "I3 is zero as the diode in that branch is reverse bised. Resistance in the branch AB and EF are each (125 + 25) Ω = 150 Ω. As AB and EF are identical parallel branches, their effective resistance is 150 = Ω ∴ Net resistance in the circuit =",
+    "solutionSteps": [
+      "I3 is zero as the diode in that branch is reverse bised.",
+      "Resistance in the branch AB and EF are each (125 + 25) Ω = 150 Ω.",
+      "As AB and EF are identical parallel branches, their effective resistance is 150 = Ω ∴ Net resistance in the circuit = (75 + 25) Ω= 100 Ω. ∴ Current 0.05A I = = .",
+      "As resistances of AB and EF are equal, and I1 = I2 + I3 + I4, I3 = 0"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.31): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.31 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_13.webp",
+    "hasDiagram": true,
+    "answer": "I3 is zero as the diode in that branch is reverse bised. Resistance in the branch AB and EF are each (125 + 25) Ω = 150 Ω. As AB and EF are identical parallel branches, their effective resistance is 150 = Ω ∴ Net resista..."
+  },
+  {
+    "id": "exemplar-12-phy-14-q32",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.32",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "In the circuit shown in Fig.14.14, when the input voltage of the base resistance is 10V, Vbe is zero and Vce is also zero. Find the values of Ib, Ic and β.",
+    "numericalAnswer": "As Vbe = 0, potential drop across Rb is 10V. 400 10 bI A µ ∴ = = × Since Vce = 0, potential drop across Rc, i.e. IcRc is 10V. –3 3.33 10 3.33m 3 10 cI A ∴ = = × = × . –3 –6 3.33 10 1.33 10 133. 25 10 c b I I β × ∴ = = = × = ×",
+    "solutionSteps": [
+      "As Vbe = 0, potential drop across Rb is 10V. 400 10 bI A µ ∴ = = × Since Vce = 0, potential drop across Rc, i.e.",
+      "IcRc is 10V. –3"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.32): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.32 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_14.webp",
+    "hasDiagram": true,
+    "answer": "As Vbe = 0, potential drop across Rb is 10V. 400 10 bI A µ ∴ = = × Since Vce = 0, potential drop across Rc, i.e. IcRc is 10V. –3"
+  },
+  {
+    "id": "exemplar-12-phy-14-q33",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.33",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Draw the output signals C1 and C2 in the given combination of gates (Fig. 14.15). A B 0 0 1 1 2 2 3 3 4 4 5 5 t (s) t (s) A B C1 A B C2 A I3 I2 5V G I1 E C B D F H 25 125 125 125 I4 Unregulated voltage Regulated voltage Rs Rp 400 k RC 10V 3k Vi 94",
+    "numericalAnswer": "A B C1 C2 t (s)",
+    "solutionSteps": [
+      "A B C1 C2 t (s)"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.33): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.33 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_15.webp",
+    "hasDiagram": true,
+    "answer": "A B C1 C2 t (s)"
+  },
+  {
+    "id": "exemplar-12-phy-14-q34",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.34",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Consider the circuit arrangement shown in Fig 14.16 (a) for study- ing input and output characteristics of npn transistor in CE con- figuration. VBE VCE VBB B C E RC VCC RB ICC Fig. 14.16 (a) IC (mA) IB = 30 A 8V VCE (Volts) 4mA Q Fig. 14.16 (b) Select the values of RB and RC for a transistor whose VBE = 0.7 V, so that the transistor is operating at point Q as shown in the characteristics shown in Fig. 14.16 (b). Given that the input impedance of the transistor is very small and VCC = VBB = 16 V, also find the voltage gain and power gain of circuit making appropriate assumptions.",
+    "numericalAnswer": "From the output characteristics at point Q, VCE = 8V & IC = 4mA VCC = ICRC + VCE – CC CE c C V V R I = –3 16 – 8 2K 4 10 c R = = Ω × Since, VBB = IBRB + VBE –6 16 – 0.7 510K 30 10 B R = = Ω × Now, –3 –6 4 10 30 10 C B I I β × = = = × Voltag",
+    "solutionSteps": [
+      "From the output characteristics at point Q, VCE = 8V & IC = 4mA VCC = ICRC + VCE – CC CE c C V V R I = –3 16 – 8 2K 4 10 c R = = Ω × Since, VBB = IBRB + VBE –6 16 – 0.7 510K 30 10 B R = = Ω × Now, –3 –6 4 10 30 10 C B I I β × = = = × Voltage gain = – C V B R A R β = 2 10 –133 510 10 × = × × = 0.52 Power Gain = Ap = V A β × – C B R R β = 2 10 (133) 510 10 × = × × = 69"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.34): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.34 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_16.webp",
+    "hasDiagram": true,
+    "answer": "From the output characteristics at point Q, VCE = 8V & IC = 4mA VCC = ICRC + VCE – CC CE c C V V R I = –3 16 – 8 2K 4 10 c R = = Ω × Since, VBB = IBRB + VBE –6 16 – 0.7 510K 30 10 B R = = Ω × Now, –3 –6 4 10 30 10 C B I ..."
+  },
+  {
+    "id": "exemplar-12-phy-14-q35",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.35",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Assuming the ideal diode, draw the output waveform for the circuit given in Fig. 14.17. Explain the waveform. ~ 5V 20 sin wt",
+    "numericalAnswer": "When input voltage is greater than 5V, diode is conducting When input is less than 5V, diode is open circuit",
+    "solutionSteps": [
+      "When input voltage is greater than 5V, diode is conducting When input is less than 5V, diode is open circuit"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.35): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.35 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_17.webp",
+    "hasDiagram": true,
+    "answer": "When input voltage is greater than 5V, diode is conducting When input is less than 5V, diode is open circuit"
+  },
+  {
+    "id": "exemplar-12-phy-14-q36",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.36",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Suppose a ‘n’-type wafer is created by doping Si crystal having 5 × 1028 atoms/m3 with 1ppm concentration of As. On the surface 200 ppm Boron is added to create ‘P’ region in this wafer. Considering ni = 1.5 × 1016 m–3, (i) Calculate the densities of the charge carriers in the n & p regions. (ii) Comment which charge carriers would contribute largely for the reverse saturation current when diode is reverse biased. Semiconductor Electronics: Materials Devices and Simple Circuits 95",
+    "numericalAnswer": "(i) In ‘n’ region; number of e– is due to As: ne = ND = 1 × 10–6 × 5 × 1028 atoms/m3 ne = 5 × 1022/m3 The minority carriers (hole) is Voltage 5V Time 16 2 (1.5 10 ) 2.25 10 5 10 5 10 i h e n n n × × = = = × × nh = 0.45 × 10/m3 Similarly, wh",
+    "solutionSteps": [
+      "(i) In ‘n’ region; number of e– is due to As: ne = ND = 1 × 10–6 × 5 × 1028 atoms/m3 ne = 5 × 1022/m3 The minority carriers (hole) is Voltage 5V Time 16 2 (1.5 10 )"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.36): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.36 into independent components/steps before substituting values.",
+    "answer": "(i) In ‘n’ region; number of e– is due to As: ne = ND = 1 × 10–6 × 5 × 1028 atoms/m3 ne = 5 × 1022/m3 The minority carriers (hole) is Voltage 5V Time 16 2 (1.5 10 )"
+  },
+  {
+    "id": "exemplar-12-phy-14-q37",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.37",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "An X-OR gate has following truth table: A B Y 0 0 0 0 1 1 1 0 1 1 1 0 It is represented by following logic relation Y =A.B+ A.B Build this gate using AND, OR and NOT gates.",
+    "numericalAnswer": "A B A B A B B.A AB A.B+A.B",
+    "solutionSteps": [
+      "A B A B A B B.A AB A.B+A.B"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.37): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.37 into independent components/steps before substituting values.",
+    "answer": "A B A B A B B.A AB A.B+A.B"
+  },
+  {
+    "id": "exemplar-12-phy-14-q38",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.38",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Consider a box with three terminals on top of it as shown in Fig. 14.18 (a): $A, B, C$. Three components namely, two germanium diodes and one resistor are connected across these three terminals in some arrangement. A student performs an experiment in which any two of these three terminals are connected in the circuit shown in Fig. 14.18 (b). The student obtains graphs of current-voltage characteristics for unknown combination of components between the two terminals connected in the circuit. The graphs are: (i) when $A$ is positive and $B$ is negative, (ii) when $A$ is negative and $B$ is positive ($0.7\\text{ V}$), (iii) when $B$ is negative and $C$ is positive ($0.7\\text{ V}$), (iv) when $B$ is positive and $C$ is negative ($\\text{slope} = \\frac{1}{1000}$), (v) when $A$ is positive and $C$ is negative, (vi) when $A$ is negative and $C$ is positive ($1.4\\text{ V}$). From these graphs of current-voltage characteristics shown in Fig. 14.18 (c) to (h), determine the arrangement of components between $A, B$ and $C$.",
+    "numericalAnswer": "A B C 1K\u001b",
+    "solutionSteps": [
+      "A B C 1K\u001b"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.38): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.38 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_18.webp",
+    "hasDiagram": true,
+    "answer": "A B C 1K\u001b"
+  },
+  {
+    "id": "exemplar-12-phy-14-q39",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.39",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "For the transistor circuit shown in Fig.14.19, evaluate VE, RB, RE given IC = 1 mA, VCE = 3V, VBE = 0.5 V and VCC = 12 V, β = 100.",
+    "numericalAnswer": "IC ≈ IE ∴ IC (RC + RE) + VCE =12 V RE = 9 – RC = 1.2 KΩ ∴ VE = 1.2 V VB = VE + VBE =1.7 V 0.085 mA 20K B V I = = 12–1.7 10.3 108K / 0.085 0.01 1.085 B C R I β = = = Ω + +",
+    "solutionSteps": [
+      "IC ≈ IE ∴ IC (RC + RE) + VCE =12 V RE = 9 – RC = 1.2 KΩ ∴ VE = 1.2 V VB = VE + VBE =1.7 V 0.085 mA 20K B V I = = 12–1.7"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.39): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.39 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_19.webp",
+    "hasDiagram": true,
+    "answer": "IC ≈ IE ∴ IC (RC + RE) + VCE =12 V RE = 9 – RC = 1.2 KΩ ∴ VE = 1.2 V VB = VE + VBE =1.7 V 0.085 mA 20K B V I = = 12–1.7"
+  },
+  {
+    "id": "exemplar-12-phy-14-q40",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-14",
+    "chapterName": "Semiconductor Electronics",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 14 · Q14.40",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "In the circuit shown in Fig.14.20, find the value of RC. Fig. 14.18 (g) Fig. 14.18 (h) A RC 100K 12V 20K C E A VC R = 7.8K C RE V = 12V CC RB 20K β = 100 VBE = 0.5 V VCE = 3 V",
+    "numericalAnswer": "IE = IC + IB IC = β IB (1) ICRC + VCE + IERE = VCC (2) RIB + VBE + IERE = VCC (3) From (3) Ie ≈ IC = β IB (R + β RE)= VCC – VBE, – 11.5 mA CC BE B E V V I R R β = = + From (2) + (12 – 3)K 1.56K 11.5 1.56 –1 0.56K CC CE CC CE C E C B C V – V",
+    "solutionSteps": [
+      "IE = IC + IB IC = β IB (1) ICRC + VCE + IERE = VCC (2) RIB + VBE + IERE = VCC (3) From (3) Ie ≈ IC = β IB (R + β RE)= VCC – VBE, –"
+    ],
+    "hinglishMentorNote": "Subjective tip (Semiconductor Electronics Q14.40): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Semiconductor Electronics Q14.40 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch14/fig_14_20.webp",
+    "hasDiagram": true,
+    "answer": "IE = IC + IB IC = β IB (1) ICRC + VCE + IERE = VCC (2) RIB + VBE + IERE = VCC (3) From (3) Ie ≈ IC = β IB (R + β RE)= VCC – VBE, –"
+  }
+]

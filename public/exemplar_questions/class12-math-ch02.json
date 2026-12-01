@@ -1,0 +1,1132 @@
+[
+  {
+    "id": "exemplar-12-math-02-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $\\tan^{-1}\\left(\\tan\\frac{5\\pi}{6}\\right) + \\cos^{-1}\\left(\\cos\\frac{13\\pi}{6}\\right)$.",
+    "numericalAnswer": "0",
+    "solutionSteps": [
+      "$\\tan^{-1}\\left(\\tan\\left(\\pi - \\frac{\\pi}{6}\\right)\\right) = \\tan^{-1}\\left(-\\tan\\frac{\\pi}{6}\\right) = -\\frac{\\pi}{6}$.",
+      "$\\cos^{-1}\\left(\\cos\\left(2\\pi + \\frac{\\pi}{6}\\right)\\right) = \\cos^{-1}\\left(\\cos\\frac{\\pi}{6}\\right) = \\frac{\\pi}{6}$.",
+      "Sum $= -\\frac{\\pi}{6} + \\frac{\\pi}{6} = 0$."
+    ],
+    "hinglishMentorNote": "Principal range check karo: $\\tan^{-1} \\in (-\\pi/2, \\pi/2)$ aur $\\cos^{-1} \\in [0, \\pi]$.",
+    "shortcutTrick": "$-\\frac{\\pi}{6} + \\frac{\\pi}{6} = 0$."
+  },
+  {
+    "id": "exemplar-12-math-02-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate: $\\cos\\left[\\cos^{-1}\\left(-\\frac{\\sqrt{3}}{2}\\right) + \\frac{\\pi}{6}\\right]$.",
+    "numericalAnswer": "-1",
+    "solutionSteps": [
+      "$\\cos^{-1}\\left(-\\frac{\\sqrt{3}}{2}\\right) = \\pi - \\frac{\\pi}{6} = \\frac{5\\pi}{6}$.",
+      "$\\cos\\left(\\frac{5\\pi}{6} + \\frac{\\pi}{6}\\right) = \\cos\\pi = -1$."
+    ],
+    "hinglishMentorNote": "$\\cos^{-1}(-x) = \\pi - \\cos^{-1}(x)$ lagane par $\\frac{5\\pi}{6} + \\frac{\\pi}{6} = \\pi \\implies \\cos\\pi = -1$.",
+    "shortcutTrick": "$\\cos(5\\pi/6 + \\pi/6) = \\cos\\pi = -1$."
+  },
+  {
+    "id": "exemplar-12-math-02-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $\\cot\\left(\\frac{\\pi}{4} - 2\\cot^{-1} 3\\right) = 7$.",
+    "numericalAnswer": "Proven: LHS = 7",
+    "solutionSteps": [
+      "Let $\\theta = \\cot^{-1} 3 = \\tan^{-1}\\frac{1}{3}$. Then $\\tan 2\\theta = \\frac{2(1/3)}{1 - 1/9} = \\frac{3}{4}$.",
+      "$\\tan\\left(\\frac{\\pi}{4} - 2\\theta\\right) = \\frac{1 - 3/4}{1 + 3/4} = \\frac{1}{7}$, so $\\cot\\left(\\frac{\\pi}{4} - 2\\theta\\right) = 7$."
+    ],
+    "hinglishMentorNote": "$\\cot^{-1} 3 = \\tan^{-1}(1/3)$ likhkar $\\tan 2\\theta = 3/4$ nikaalo.",
+    "shortcutTrick": "$\\tan 2\\theta = 3/4 \\implies \\tan(\\pi/4 - 2\\theta) = 1/7 \\implies \\cot = 7$."
+  },
+  {
+    "id": "exemplar-12-math-02-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $\\tan^{-1}\\left(-\\frac{1}{\\sqrt{3}}\\right) + \\cot^{-1}\\left(\\frac{1}{\\sqrt{3}}\\right) + \\tan^{-1}\\left(\\sin\\left(-\\frac{\\pi}{2}\\right)\\right)$.",
+    "numericalAnswer": "-π/12",
+    "solutionSteps": [
+      "$\\tan^{-1}(-1/\\sqrt{3}) = -\\frac{\\pi}{6}$; $\\cot^{-1}(1/\\sqrt{3}) = \\frac{\\pi}{3}$; $\\tan^{-1}(\\sin(-\\pi/2)) = \\tan^{-1}(-1) = -\\frac{\\pi}{4}$.",
+      "Sum $= -\\frac{\\pi}{6} + \\frac{\\pi}{3} - \\frac{\\pi}{4} = \\frac{-2\\pi + 4\\pi - 3\\pi}{12} = -\\frac{\\pi}{12}$."
+    ],
+    "hinglishMentorNote": "Teeno principal values add karo: $-\\pi/6 + \\pi/3 - \\pi/4 = -\\pi/12$.",
+    "shortcutTrick": "$-30^\\circ + 60^\\circ - 45^\\circ = -15^\\circ = -\\pi/12$."
+  },
+  {
+    "id": "exemplar-12-math-02-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $\\tan^{-1}\\left(\\tan\\frac{2\\pi}{3}\\right)$.",
+    "numericalAnswer": "-π/3",
+    "solutionSteps": [
+      "$\\tan\\frac{2\\pi}{3} = \\tan\\left(\\pi - \\frac{\\pi}{3}\\right) = -\\tan\\frac{\\pi}{3} = \\tan\\left(-\\frac{\\pi}{3}\\right)$, and $-\\frac{\\pi}{3} \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$."
+    ],
+    "hinglishMentorNote": "$2\\pi/3$ range $(-\\pi/2, \\pi/2)$ ke bahar hai, isliye $\\pi$ subtract karke $-\\pi/3$ aata hai.",
+    "shortcutTrick": "$\\frac{2\\pi}{3} - \\pi = -\\frac{\\pi}{3}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $2\\tan^{-1}(-3) = -\\frac{\\pi}{2} + \\tan^{-1}\\left(-\\frac{4}{3}\\right)$.",
+    "numericalAnswer": "Proven using 2 tan⁻¹ x formula for x < -1",
+    "solutionSteps": [
+      "For $x < -1$: $2\\tan^{-1} x = -\\pi + \\tan^{-1}\\left(\\frac{2x}{1 - x^2}\\right)$.",
+      "With $x = -3$: $2\\tan^{-1}(-3) = -\\pi + \\tan^{-1}\\left(\\frac{-6}{-8}\\right) = -\\pi + \\tan^{-1}\\frac{3}{4} = -\\frac{\\pi}{2} - \\cot^{-1}\\frac{3}{4} = -\\frac{\\pi}{2} + \\tan^{-1}\\left(-\\frac{4}{3}\\right)$."
+    ],
+    "hinglishMentorNote": "$\\tan^{-1}(3/4) - \\pi/2 = -\\cot^{-1}(3/4) = -\\tan^{-1}(4/3) = \\tan^{-1}(-4/3)$.",
+    "shortcutTrick": "Use $2\\tan^{-1}x = -\\pi + \\tan^{-1}\\frac{2x}{1-x^2}$ for $x < -1$."
+  },
+  {
+    "id": "exemplar-12-math-02-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the real solutions of the equation $\\tan^{-1}\\sqrt{x(x + 1)} + \\sin^{-1}\\sqrt{x^2 + x + 1} = \\frac{\\pi}{2}$.",
+    "numericalAnswer": "x = 0, -1",
+    "solutionSteps": [
+      "Domain of $\\sin^{-1}\\sqrt{x^2 + x + 1}$ requires $x^2 + x + 1 \\le 1 \\implies x(x + 1) \\le 0$.",
+      "Domain of $\\sqrt{x(x + 1)}$ requires $x(x + 1) \\ge 0$.",
+      "Combining both forces $x(x + 1) = 0 \\implies x = 0$ or $x = -1$ (both satisfy $\\tan^{-1} 0 + \\sin^{-1} 1 = \\frac{\\pi}{2}$)."
+    ],
+    "hinglishMentorNote": "Domain check hi solve kar deta hai: $x(x+1) \\ge 0$ AND $x(x+1) \\le 0 \\implies x(x+1) = 0$!",
+    "shortcutTrick": "Domain intersection forces $x(x+1) = 0 \\implies x = 0, -1$."
+  },
+  {
+    "id": "exemplar-12-math-02-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of the expression $\\sin\\left(2\\tan^{-1}\\frac{1}{3}\\right) + \\cos\\left(\\tan^{-1} 2\\sqrt{2}\\right)$.",
+    "numericalAnswer": "14/15",
+    "solutionSteps": [
+      "$\\sin\\left(2\\tan^{-1}\\frac{1}{3}\\right) = \\frac{2(1/3)}{1 + 1/9} = \\frac{2/3}{10/9} = \\frac{3}{5}$.",
+      "For $\\theta = \\tan^{-1}(2\\sqrt{2})$, $\\cos\\theta = \\frac{1}{\\sqrt{1 + 8}} = \\frac{1}{3}$.",
+      "Sum $= \\frac{3}{5} + \\frac{1}{3} = \\frac{14}{15}$."
+    ],
+    "hinglishMentorNote": "$\\sin(2\\tan^{-1} x) = \\frac{2x}{1 + x^2}$ lagane par $3/5 + 1/3 = 14/15$ aata hai.",
+    "shortcutTrick": "$\\frac{2(1/3)}{1+1/9} + \\frac{1}{3} = \\frac{3}{5} + \\frac{1}{3} = \\frac{14}{15}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $2\\tan^{-1}(\\cos\\theta) = \\tan^{-1}(2\\csc\\theta)$, then show that $\\theta = n\\pi + \\frac{\\pi}{4}$ (or principal $\\theta = \\frac{\\pi}{4}$), where $n$ is any integer.",
+    "numericalAnswer": "Proven: tan θ = 1 ⇒ θ = nπ + π/4",
+    "solutionSteps": [
+      "$\\tan^{-1}\\left(\\frac{2\\cos\\theta}{1 - \\cos^2\\theta}\\right) = \\tan^{-1}(2\\csc\\theta) \\implies \\frac{2\\cos\\theta}{\\sin^2\\theta} = \\frac{2}{\\sin\\theta}$.",
+      "Since $\\sin\\theta \\neq 0$, $\\cot\\theta = 1 \\implies \\tan\\theta = 1 \\implies \\theta = n\\pi + \\frac{\\pi}{4}$."
+    ],
+    "hinglishMentorNote": "$1 - \\cos^2\\theta = \\sin^2\\theta$ rakhte hi $\\cot\\theta = 1$ mil jaata hai.",
+    "shortcutTrick": "$\\frac{2\\cos\\theta}{\\sin^2\\theta} = \\frac{2}{\\sin\\theta} \\implies \\tan\\theta = 1$."
+  },
+  {
+    "id": "exemplar-12-math-02-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $\\cos\\left(2\\tan^{-1}\\frac{1}{7}\\right) = \\sin\\left(4\\tan^{-1}\\frac{1}{3}\\right)$.",
+    "numericalAnswer": "Proven: LHS = RHS = 24/25",
+    "solutionSteps": [
+      "LHS $= \\frac{1 - (1/7)^2}{1 + (1/7)^2} = \\frac{48}{50} = \\frac{24}{25}$.",
+      "For RHS: $2\\tan^{-1}\\frac{1}{3} = \\tan^{-1}\\frac{2/3}{8/9} = \\tan^{-1}\\frac{3}{4}$.",
+      "Then $\\sin\\left(2\\tan^{-1}\\frac{3}{4}\\right) = \\frac{2(3/4)}{1 + 9/16} = \\frac{3/2}{25/16} = \\frac{24}{25} = \\text{LHS}$."
+    ],
+    "hinglishMentorNote": "Dono sides $24/25$ ke equal aati hain!",
+    "shortcutTrick": "Evaluate both sides directly to $24/25$."
+  },
+  {
+    "id": "exemplar-12-math-02-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the equation $\\cos(\\tan^{-1} x) = \\sin\\left(\\cot^{-1}\\frac{3}{4}\\right)$.",
+    "numericalAnswer": "x = ±3/4",
+    "solutionSteps": [
+      "$\\cos(\\tan^{-1} x) = \\frac{1}{\\sqrt{1 + x^2}}$ and $\\sin\\left(\\cot^{-1}\\frac{3}{4}\\right) = \\frac{4}{5}$.",
+      "$\\frac{1}{\\sqrt{1 + x^2}} = \\frac{4}{5} \\implies 1 + x^2 = \\frac{25}{16} \\implies x^2 = \\frac{9}{16} \\implies x = \\pm\\frac{3}{4}$."
+    ],
+    "hinglishMentorNote": "3-4-5 triangle se RHS $= 4/5$ hai, aur square karne par $x = \\pm 3/4$ milta hai.",
+    "shortcutTrick": "$\\frac{1}{\\sqrt{1+x^2}} = \\frac{4}{5} \\implies x = \\pm\\frac{3}{4}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $\\tan\\left(\\frac{\\pi}{4} + \\frac{1}{2}\\cos^{-1}\\frac{a}{b}\\right) + \\tan\\left(\\frac{\\pi}{4} - \\frac{1}{2}\\cos^{-1}\\frac{a}{b}\\right) = \\frac{2b}{a}$.",
+    "numericalAnswer": "Proven: LHS = 2b / a",
+    "solutionSteps": [
+      "Let $\\theta = \\frac{1}{2}\\cos^{-1}\\frac{a}{b}$, so $\\cos 2\\theta = \\frac{a}{b}$.",
+      "$\\tan\\left(\\frac{\\pi}{4} + \\theta\\right) + \\tan\\left(\\frac{\\pi}{4} - \\theta\\right) = \\frac{1+\\tan\\theta}{1-\\tan\\theta} + \\frac{1-\\tan\\theta}{1+\\tan\\theta} = \\frac{2(1 + \\tan^2\\theta)}{1 - \\tan^2\\theta} = \\frac{2}{\\cos 2\\theta} = \\frac{2b}{a}$."
+    ],
+    "hinglishMentorNote": "$\\frac{1}{2}\\cos^{-1}(a/b) = \\theta$ maante hi expression $\\frac{2}{\\cos 2\\theta} = \\frac{2b}{a}$ ban jaata hai!",
+    "shortcutTrick": "Let $\\cos 2\\theta = a/b$; sum $= 2\\sec 2\\theta = 2b/a$."
+  },
+  {
+    "id": "exemplar-12-math-02-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the simplified form of $\\cos^{-1}\\left(\\frac{3}{5}\\cos x + \\frac{4}{5}\\sin x\\right)$, where $x \\in \\left[-\\frac{3\\pi}{4}, \\frac{\\pi}{4}\\right]$.",
+    "numericalAnswer": "tan⁻¹(4/3) - x (or x - tan⁻¹(4/3) when x ≥ tan⁻¹(4/3)? Wait: cos⁻¹(cos(x - α)) = |x - α|)",
+    "solutionSteps": [
+      "Let $\\cos\\alpha = \\frac{3}{5}, \\sin\\alpha = \\frac{4}{5}$, so $\\alpha = \\tan^{-1}\\frac{4}{3} \\approx 0.927\\text{ rad}$ ($> \\frac{\\pi}{4} \\approx 0.785$).",
+      "Expression $= \\cos^{-1}(\\cos(x - \\alpha)) = \\cos^{-1}(\\cos(\\alpha - x))$.",
+      "For $x \\in [-\\frac{3\\pi}{4}, \\frac{\\pi}{4}]$, $\\alpha - x \\in [\\alpha - \\frac{\\pi}{4}, \\alpha + \\frac{3\\pi}{4}] \\subset [0, \\pi]$, so it simplifies to $\\alpha - x = \\tan^{-1}\\frac{4}{3} - x$."
+    ],
+    "hinglishMentorNote": "$\\alpha = \\tan^{-1}(4/3) > \\pi/4$ hai, isliye $\\alpha - x \\in [0, \\pi]$ hota hai aur answer $\\tan^{-1}(4/3) - x$ aata hai!",
+    "shortcutTrick": "Since $\\alpha > \\pi/4 \\ge x$, $\\alpha - x \\in [0, \\pi]$."
+  },
+  {
+    "id": "exemplar-12-math-02-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $\\sin^{-1}\\frac{8}{17} + \\sin^{-1}\\frac{3}{5} = \\sin^{-1}\\frac{77}{85}$ (or $\\tan^{-1}\\frac{77}{36}$).",
+    "numericalAnswer": "Proven: sin⁻¹(77/85)",
+    "solutionSteps": [
+      "Use $\\sin^{-1} x + \\sin^{-1} y = \\sin^{-1}\\left(x\\sqrt{1-y^2} + y\\sqrt{1-x^2}\\right)$.",
+      "$\\frac{8}{17}\\cdot\\frac{4}{5} + \\frac{3}{5}\\cdot\\frac{15}{17} = \\frac{32 + 45}{85} = \\frac{77}{85}$."
+    ],
+    "hinglishMentorNote": "8-15-17 aur 3-4-5 Pythagorean triplets se calculation turant ho jaati hai.",
+    "shortcutTrick": "$\\frac{8 \\cdot 4 + 3 \\cdot 15}{85} = \\frac{77}{85}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $\\sin^{-1}\\frac{5}{13} + \\cos^{-1}\\frac{3}{5} = \\tan^{-1}\\frac{63}{16}$.",
+    "numericalAnswer": "Proven: tan⁻¹(63/16)",
+    "solutionSteps": [
+      "Convert both to $\\tan^{-1}$: $\\sin^{-1}\\frac{5}{13} = \\tan^{-1}\\frac{5}{12}$ and $\\cos^{-1}\\frac{3}{5} = \\tan^{-1}\\frac{4}{3}$.",
+      "Sum $= \\tan^{-1}\\left(\\frac{\\frac{5}{12} + \\frac{4}{3}}{1 - \\frac{5}{12}\\cdot\\frac{4}{3}}\\right) = \\tan^{-1}\\left(\\frac{63/36}{16/36}\\right) = \\tan^{-1}\\frac{63}{16}$."
+    ],
+    "hinglishMentorNote": "Dono ko $\\tan^{-1}$ mein convert karo: $\\tan^{-1}(5/12) + \\tan^{-1}(4/3) = \\tan^{-1}(63/16)$.",
+    "shortcutTrick": "Convert using 5-12-13 and 3-4-5 triangles."
+  },
+  {
+    "id": "exemplar-12-math-02-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $\\tan^{-1}\\frac{1}{4} + \\tan^{-1}\\frac{2}{9} = \\frac{1}{2}\\sin^{-1}\\frac{4}{5}$ (or $\\frac{1}{2}\\cos^{-1}\\frac{3}{5}$).",
+    "numericalAnswer": "Proven: LHS = tan⁻¹(1/2) = (1/2)sin⁻¹(4/5)",
+    "solutionSteps": [
+      "LHS $= \\tan^{-1}\\left(\\frac{1/4 + 2/9}{1 - 2/36}\\right) = \\tan^{-1}\\left(\\frac{17/36}{34/36}\\right) = \\tan^{-1}\\frac{1}{2}$.",
+      "Using $2\\tan^{-1}\\frac{1}{2} = \\sin^{-1}\\left(\\frac{2(1/2)}{1 + 1/4}\\right) = \\sin^{-1}\\frac{4}{5}$, so $\\tan^{-1}\\frac{1}{2} = \\frac{1}{2}\\sin^{-1}\\frac{4}{5}$."
+    ],
+    "hinglishMentorNote": "LHS $= \\tan^{-1}(1/2)$ aata hai, jiska double $\\sin^{-1}(4/5)$ hota hai.",
+    "shortcutTrick": "$\\tan^{-1}\\frac{17}{34} = \\tan^{-1}\\frac{1}{2} = \\frac{1}{2}\\sin^{-1}\\frac{4}{5}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $4\\tan^{-1}\\frac{1}{5} - \\tan^{-1}\\frac{1}{239}$.",
+    "numericalAnswer": "π/4",
+    "solutionSteps": [
+      "$2\\tan^{-1}\\frac{1}{5} = \\tan^{-1}\\frac{2/5}{1 - 1/25} = \\tan^{-1}\\frac{5}{12}$.",
+      "$4\\tan^{-1}\\frac{1}{5} = 2\\tan^{-1}\\frac{5}{12} = \\tan^{-1}\\frac{5/6}{1 - 25/144} = \\tan^{-1}\\frac{120}{119}$.",
+      "$\\tan^{-1}\\frac{120}{119} - \\tan^{-1}\\frac{1}{239} = \\tan^{-1}\\left(\\frac{120/119 - 1/239}{1 + 120/(119\\cdot 239)}\\right) = \\tan^{-1}(1) = \\frac{\\pi}{4}$."
+    ],
+    "hinglishMentorNote": "Yeh famous Machin's formula hai $\\pi/4 = 4\\tan^{-1}(1/5) - \\tan^{-1}(1/239)$!",
+    "shortcutTrick": "Machin's formula $= \\frac{\\pi}{4}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $\\tan\\left(\\frac{1}{2}\\sin^{-1}\\frac{3}{4}\\right) = \\frac{4 - \\sqrt{7}}{3}$ and justify why $\\frac{4 + \\sqrt{7}}{3}$ is ignored.",
+    "numericalAnswer": "Proven: (4 - √7)/3 ∈ (0, 1) while (4 + √7)/3 > 1",
+    "solutionSteps": [
+      "Let $\\theta = \\frac{1}{2}\\sin^{-1}\\frac{3}{4} \\in \\left(0, \\frac{\\pi}{4}\\right)$, so $0 < \\tan\\theta < 1$.",
+      "$\\sin 2\\theta = \\frac{2t}{1 + t^2} = \\frac{3}{4} \\implies 3t^2 - 8t + 3 = 0 \\implies t = \\frac{4 \\pm \\sqrt{7}}{3}$.",
+      "Since $\\frac{4 + \\sqrt{7}}{3} > 1$ and $t \\in (0, 1)$, only $t = \\frac{4 - \\sqrt{7}}{3}$ is valid."
+    ],
+    "hinglishMentorNote": "$\\sin^{-1}(3/4) < \\pi/2 \\implies \\theta < \\pi/4 \\implies \\tan\\theta < 1$, isliye $> 1$ wala root reject hota hai.",
+    "shortcutTrick": "$0 < \\theta < \\pi/4 \\implies 0 < \\tan\\theta < 1$."
+  },
+  {
+    "id": "exemplar-12-math-02-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $a_1, a_2, \\dots, a_n$ is an A.P. with common difference $d$ ($a_i > 0$), evaluate $\\tan\\left[\\tan^{-1}\\left(\\frac{d}{1 + a_1 a_2}\\right) + \\tan^{-1}\\left(\\frac{d}{1 + a_2 a_3}\\right) + \\dots + \\tan^{-1}\\left(\\frac{d}{1 + a_{n-1} a_n}\\right)\\right]$.",
+    "numericalAnswer": "(a_n - a_1) / (1 + a_1 a_n) (or (n - 1)d / (1 + a_1 a_n))",
+    "solutionSteps": [
+      "Since $d = a_{k+1} - a_k$, $\\tan^{-1}\\left(\\frac{a_{k+1} - a_k}{1 + a_{k+1} a_k}\\right) = \\tan^{-1} a_{k+1} - \\tan^{-1} a_k$.",
+      "Telescoping sum $= \\tan^{-1} a_n - \\tan^{-1} a_1 = \\tan^{-1}\\left(\\frac{a_n - a_1}{1 + a_1 a_n}\\right)$.",
+      "Taking $\\tan$ gives $\\frac{a_n - a_1}{1 + a_1 a_n}$."
+    ],
+    "hinglishMentorNote": "Numerator $d$ ko $a_{k+1} - a_k$ likhte hi poori series telescope ho jaati hai!",
+    "shortcutTrick": "Telescope $\\tan^{-1} a_{k+1} - \\tan^{-1} a_k$."
+  },
+  {
+    "id": "exemplar-12-math-02-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q20",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following is the principal value branch of $\\cos^{-1} x$?",
+    "options": [
+      "[-π/2, π/2]",
+      "(0, π)",
+      "[0, π]",
+      "(0, π) - {π/2}"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Principal value branch of $\\cos^{-1} x$ is $[0, \\pi]$ (Option C)."
+    ],
+    "hinglishMentorNote": "$\\cos^{-1} x$ ki principal range $[0, \\pi]$ hoti hai (endpoints included).",
+    "shortcutTrick": "$[0, \\pi]$."
+  },
+  {
+    "id": "exemplar-12-math-02-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q21",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following is the principal value branch of $\\csc^{-1} x$?",
+    "options": [
+      "(-π/2, π/2)",
+      "[0, π] - {π/2}",
+      "[-π/2, π/2]",
+      "[-π/2, π/2] - {0}"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Principal value branch of $\\csc^{-1} x$ is $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}] - \\{0\\}$ (Option D)."
+    ],
+    "hinglishMentorNote": "$\\sin^{-1}$ ke $[-\\pi/2, \\pi/2]$ mein se bas $0$ hata do.",
+    "shortcutTrick": "$[-\\pi/2, \\pi/2] - \\{0\\}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q22",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $3\\tan^{-1} x + \\cot^{-1} x = \\pi$, then $x$ equals:",
+    "options": [
+      "0",
+      "1",
+      "-1",
+      "1/2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Write $2\\tan^{-1} x + (\\tan^{-1} x + \\cot^{-1} x) = \\pi \\implies 2\\tan^{-1} x + \\frac{\\pi}{2} = \\pi \\implies \\tan^{-1} x = \\frac{\\pi}{4} \\implies x = 1$ (Option B)."
+    ],
+    "hinglishMentorNote": "$\\tan^{-1} x + \\cot^{-1} x = \\pi/2$ alag karte hi $2\\tan^{-1} x = \\pi/2 \\implies x = 1$.",
+    "shortcutTrick": "$2\\tan^{-1} x + \\pi/2 = \\pi \\implies x = 1$."
+  },
+  {
+    "id": "exemplar-12-math-02-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q23",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\sin^{-1}\\left(\\cos\\left(\\frac{33\\pi}{5}\\right)\\right)$ is:",
+    "options": [
+      "3π/5",
+      "-7π/5",
+      "π/10",
+      "-π/10"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\cos\\frac{33\\pi}{5} = \\cos\\left(6\\pi + \\frac{3\\pi}{5}\\right) = \\cos\\frac{3\\pi}{5} = \\sin\\left(\\frac{\\pi}{2} - \\frac{3\\pi}{5}\\right) = \\sin\\left(-\\frac{\\pi}{10}\\right)$.",
+      "Since $-\\frac{\\pi}{10} \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, answer is $-\\frac{\\pi}{10}$ (Option D)."
+    ],
+    "hinglishMentorNote": "$\\cos\\frac{3\\pi}{5}$ negative hai (2nd quadrant), toh $\\sin^{-1}$ bhi negative ($-\\pi/10$) aayega!",
+    "shortcutTrick": "$\\frac{\\pi}{2} - \\frac{3\\pi}{5} = -\\frac{\\pi}{10}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q24",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The domain of the function $\\cos^{-1}(2x - 1)$ is:",
+    "options": [
+      "[0, 1]",
+      "[-1, 1]",
+      "(-1, 1)",
+      "[0, π]"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$-1 \\le 2x - 1 \\le 1 \\implies 0 \\le 2x \\le 2 \\implies 0 \\le x \\le 1$, i.e. $[0, 1]$ (Option A)."
+    ],
+    "hinglishMentorNote": "$-1 \\le 2x - 1 \\le 1 \\implies x \\in [0, 1]$.",
+    "shortcutTrick": "$x \\in [0, 1]$."
+  },
+  {
+    "id": "exemplar-12-math-02-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q25",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The domain of the function defined by $f(x) = \\sin^{-1}\\sqrt{x - 1}$ is:",
+    "options": [
+      "[1, 2]",
+      "[-1, 1]",
+      "[0, 1]",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$0 \\le \\sqrt{x - 1} \\le 1 \\implies 0 \\le x - 1 \\le 1 \\implies 1 \\le x \\le 2$, i.e. $[1, 2]$ (Option A)."
+    ],
+    "hinglishMentorNote": "$x - 1 \\in [0, 1] \\implies x \\in [1, 2]$.",
+    "shortcutTrick": "$0 \\le x - 1 \\le 1 \\implies [1, 2]$."
+  },
+  {
+    "id": "exemplar-12-math-02-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\cos\\left(\\sin^{-1}\\frac{2}{5} + \\cos^{-1} x\\right) = 0$, then $x$ is equal to:",
+    "options": [
+      "1/5",
+      "2/5",
+      "0",
+      "1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\sin^{-1}\\frac{2}{5} + \\cos^{-1} x = \\frac{\\pi}{2} \\implies x = \\frac{2}{5}$ (Option B)."
+    ],
+    "hinglishMentorNote": "$\\sin^{-1} a + \\cos^{-1} a = \\pi/2$, isliye $x = 2/5$.",
+    "shortcutTrick": "$\\sin^{-1}(2/5) + \\cos^{-1} x = \\pi/2 \\implies x = 2/5$."
+  },
+  {
+    "id": "exemplar-12-math-02-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q27",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\sin(2\\tan^{-1}(0.75))$ is equal to:",
+    "options": [
+      "0.75",
+      "1.5",
+      "0.96",
+      "sin 1.5"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$\\frac{2(3/4)}{1 + (3/4)^2} = \\frac{3/2}{25/16} = \\frac{24}{25} = 0.96$ (Option C)."
+    ],
+    "hinglishMentorNote": "$24/25 = 0.96$.",
+    "shortcutTrick": "$\\frac{2(3/4)}{1 + 9/16} = 0.96$."
+  },
+  {
+    "id": "exemplar-12-math-02-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\cos^{-1}\\left(\\cos\\frac{3\\pi}{2}\\right)$ is equal to:",
+    "options": [
+      "π/2",
+      "3π/2",
+      "5π/2",
+      "7π/2"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\cos\\frac{3\\pi}{2} = 0 \\implies \\cos^{-1}(0) = \\frac{\\pi}{2}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$\\cos(3\\pi/2) = 0$, aur $\\cos^{-1}(0) = \\pi/2 \\in [0, \\pi]$.",
+    "shortcutTrick": "$\\cos^{-1}(0) = \\pi/2$."
+  },
+  {
+    "id": "exemplar-12-math-02-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of the expression $2\\sec^{-1} 2 + \\sin^{-1}\\left(\\frac{1}{2}\\right)$ is:",
+    "options": [
+      "π/6",
+      "5π/6",
+      "7π/6",
+      "1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$2\\left(\\frac{\\pi}{3}\\right) + \\frac{\\pi}{6} = \\frac{5\\pi}{6}$ (Option B)."
+    ],
+    "hinglishMentorNote": "$2(60^\\circ) + 30^\\circ = 150^\\circ = 5\\pi/6$.",
+    "shortcutTrick": "$2(\\pi/3) + \\pi/6 = 5\\pi/6$."
+  },
+  {
+    "id": "exemplar-12-math-02-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\tan^{-1} x + \\tan^{-1} y = \\frac{4\\pi}{5}$, then $\\cot^{-1} x + \\cot^{-1} y$ equals:",
+    "options": [
+      "π/5",
+      "2π/5",
+      "3π/5",
+      "π"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\left(\\frac{\\pi}{2} - \\cot^{-1} x\\right) + \\left(\\frac{\\pi}{2} - \\cot^{-1} y\\right) = \\frac{4\\pi}{5} \\implies \\cot^{-1} x + \\cot^{-1} y = \\pi - \\frac{4\\pi}{5} = \\frac{\\pi}{5}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$\\pi - 4\\pi/5 = \\pi/5$.",
+    "shortcutTrick": "$\\pi - \\frac{4\\pi}{5} = \\frac{\\pi}{5}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\sin^{-1}\\left(\\frac{2a}{1 + a^2}\\right) + \\cos^{-1}\\left(\\frac{1 - a^2}{1 + a^2}\\right) = \\tan^{-1}\\left(\\frac{2x}{1 - x^2}\\right)$, where $a, x \\in (0, 1)$, then the value of $x$ is:",
+    "options": [
+      "0",
+      "a/2",
+      "a",
+      "2a / (1 - a²)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For $a \\in (0, 1)$, LHS $= 2\\tan^{-1} a + 2\\tan^{-1} a = 4\\tan^{-1} a$.",
+      "RHS $= 2\\tan^{-1} x$. Thus $2\\tan^{-1} x = 4\\tan^{-1} a \\implies \\tan^{-1} x = 2\\tan^{-1} a = \\tan^{-1}\\left(\\frac{2a}{1 - a^2}\\right) \\implies x = \\frac{2a}{1 - a^2}$ (Option D)."
+    ],
+    "hinglishMentorNote": "$2\\tan^{-1} a + 2\\tan^{-1} a = 2\\tan^{-1} x \\implies \\tan^{-1} x = 2\\tan^{-1} a \\implies x = \\frac{2a}{1-a^2}$.",
+    "shortcutTrick": "$x = \\tan(2\\tan^{-1} a) = \\frac{2a}{1 - a^2}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of $\\cot\\left[\\cos^{-1}\\left(\\frac{7}{25}\\right)\\right]$ is:",
+    "options": [
+      "25/24",
+      "25/7",
+      "24/25",
+      "7/24"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "7-24-25 triangle: $\\cos\\theta = \\frac{7}{25} \\implies \\cot\\theta = \\frac{7}{24}$ (Option D)."
+    ],
+    "hinglishMentorNote": "7-24-25 triplet se $\\cot\\theta = 7/24$.",
+    "shortcutTrick": "7-24-25 triangle $\\implies 7/24$."
+  },
+  {
+    "id": "exemplar-12-math-02-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of the expression $\\tan\\left(\\frac{1}{2}\\cos^{-1}\\frac{2}{\\sqrt{5}}\\right)$ is:",
+    "options": [
+      "2 + √5",
+      "√5 - 2",
+      "(√5 + 2)/2",
+      "5 + √2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Let $\\cos\\theta = \\frac{2}{\\sqrt{5}}$. Then $\\tan\\frac{\\theta}{2} = \\sqrt{\\frac{1 - 2/\\sqrt{5}}{1 + 2/\\sqrt{5}}} = \\sqrt{\\frac{\\sqrt{5} - 2}{\\sqrt{5} + 2}} = \\sqrt{5} - 2$ (Option B)."
+    ],
+    "hinglishMentorNote": "Rationalize karne par $\\sqrt{(\\sqrt{5}-2)^2} = \\sqrt{5} - 2$ milta hai.",
+    "shortcutTrick": "$\\sqrt{\\frac{\\sqrt{5}-2}{\\sqrt{5}+2}} = \\sqrt{5} - 2$."
+  },
+  {
+    "id": "exemplar-12-math-02-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $|x| \\le 1$, then $2\\tan^{-1} x + \\sin^{-1}\\left(\\frac{2x}{1 + x^2}\\right)$ is equal to:",
+    "options": [
+      "4 tan⁻¹ x",
+      "0",
+      "π/2",
+      "π"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "For $|x| \\le 1$, $\\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right) = 2\\tan^{-1} x$, so sum $= 4\\tan^{-1} x$ (Option A)."
+    ],
+    "hinglishMentorNote": "$|x| \\le 1$ par $\\sin^{-1}(\\frac{2x}{1+x^2}) = 2\\tan^{-1} x$ direct valid hai.",
+    "shortcutTrick": "$2\\tan^{-1}x + 2\\tan^{-1}x = 4\\tan^{-1}x$."
+  },
+  {
+    "id": "exemplar-12-math-02-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\cos^{-1}\\alpha + \\cos^{-1}\\beta + \\cos^{-1}\\gamma = 3\\pi$, then $\\alpha(\\beta + \\gamma) + \\beta(\\gamma + \\alpha) + \\gamma(\\alpha + \\beta)$ equals:",
+    "options": [
+      "0",
+      "1",
+      "6",
+      "12"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Maximum value of each $\\cos^{-1}$ is $\\pi$, so $\\cos^{-1}\\alpha = \\cos^{-1}\\beta = \\cos^{-1}\\gamma = \\pi \\implies \\alpha = \\beta = \\gamma = -1$.",
+      "Expression $= (-1)(-2) + (-1)(-2) + (-1)(-2) = 6$ (Option C)."
+    ],
+    "hinglishMentorNote": "Teeno $\\cos^{-1}$ ki maximum value $\\pi$ hai, toh $\\alpha = \\beta = \\gamma = -1$ put karo.",
+    "shortcutTrick": "$\\alpha=\\beta=\\gamma=-1 \\implies 2 + 2 + 2 = 6$."
+  },
+  {
+    "id": "exemplar-12-math-02-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q36",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of real solutions of the equation $\\cos 2x + 2\\cos^{-1}(\\cos x) = 2$ in $\\left[\\frac{\\pi}{2}, \\pi\\right]$ is:",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "Infinite"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "On $[\\frac{\\pi}{2}, \\pi]$, $\\cos^{-1}(\\cos x) = x$, so $f(x) = \\cos 2x + 2x - 2$.",
+      "$f'(x) = -2\\sin 2x + 2 \\ge 0$ (strictly increasing), and $f(\\pi/2) = -1 + \\pi - 2 = \\pi - 3 > 0$.",
+      "Thus $f(x) > 0$ on $[\\pi/2, \\pi]$, giving $0$ solutions (Option A)."
+    ],
+    "hinglishMentorNote": "$\\pi/2$ par hi value $\\pi - 3 > 0$ hai aur function increasing hai, toh $0$ roots!",
+    "shortcutTrick": "$f(\\pi/2) = \\pi - 3 > 0$ and $f'(x) \\ge 0 \\implies 0$ roots."
+  },
+  {
+    "id": "exemplar-12-math-02-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q37",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\cos^{-1} x > \\sin^{-1} x$, then:",
+    "options": [
+      "1/√2 < x ≤ 1",
+      "0 ≤ x < 1/√2",
+      "-1 ≤ x < 1/√2",
+      "x > 0"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$\\frac{\\pi}{2} - \\sin^{-1} x > \\sin^{-1} x \\implies \\sin^{-1} x < \\frac{\\pi}{4} \\implies -1 \\le x < \\frac{1}{\\sqrt{2}}$ (Option C)."
+    ],
+    "hinglishMentorNote": "Domain $-1$ se start hota hai, isliye $-1 \\le x < 1/\\sqrt{2}$ hoga!",
+    "shortcutTrick": "$\\sin^{-1} x < \\frac{\\pi}{4} \\implies -1 \\le x < \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The principal value of $\\cos^{-1}\\left(-\\frac{1}{2}\\right)$ is ______________.",
+    "numericalAnswer": "2π/3",
+    "solutionSteps": [
+      "$\\pi - \\cos^{-1}(1/2) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$."
+    ],
+    "hinglishMentorNote": "$\\pi - \\pi/3 = 2\\pi/3$.",
+    "shortcutTrick": "$2\\pi/3$."
+  },
+  {
+    "id": "exemplar-12-math-02-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The value of $\\sin^{-1}\\left(\\sin\\frac{3\\pi}{5}\\right)$ is ______________.",
+    "numericalAnswer": "2π/5",
+    "solutionSteps": [
+      "$\\sin\\frac{3\\pi}{5} = \\sin\\left(\\pi - \\frac{2\\pi}{5}\\right) = \\sin\\frac{2\\pi}{5}$, and $\\frac{2\\pi}{5} \\in [-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$."
+    ],
+    "hinglishMentorNote": "$\\pi - 3\\pi/5 = 2\\pi/5$.",
+    "shortcutTrick": "$\\pi - \\frac{3\\pi}{5} = \\frac{2\\pi}{5}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $\\cos(\\tan^{-1} x + \\cot^{-1}\\sqrt{3}) = 0$, then value of $x$ is ______________.",
+    "numericalAnswer": "√3",
+    "solutionSteps": [
+      "$\\tan^{-1} x + \\cot^{-1}\\sqrt{3} = \\frac{\\pi}{2} \\implies x = \\sqrt{3}$."
+    ],
+    "hinglishMentorNote": "$\\tan^{-1} x + \\cot^{-1} x = \\pi/2 \\implies x = \\sqrt{3}$.",
+    "shortcutTrick": "$x = \\sqrt{3}$."
+  },
+  {
+    "id": "exemplar-12-math-02-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The set of values of $\\sec^{-1}\\left(\\frac{1}{2}\\right)$ is ______________.",
+    "numericalAnswer": "φ (empty set)",
+    "solutionSteps": [
+      "Domain of $\\sec^{-1} x$ is $|x| \\ge 1$, so $\\sec^{-1}(1/2)$ is undefined (empty set $\\phi$)."
+    ],
+    "hinglishMentorNote": "$1/2$ domain $(-\\infty, -1] \\cup [1, \\infty)$ mein nahi hai, isliye $\\phi$.",
+    "shortcutTrick": "$|1/2| < 1 \\implies \\phi$."
+  },
+  {
+    "id": "exemplar-12-math-02-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The principal value of $\\tan^{-1}\\sqrt{3}$ is ______________.",
+    "numericalAnswer": "π/3",
+    "solutionSteps": [
+      "$\\tan(\\pi/3) = \\sqrt{3}$, so $\\pi/3$."
+    ],
+    "hinglishMentorNote": "$\\pi/3$.",
+    "shortcutTrick": "$\\pi/3$."
+  },
+  {
+    "id": "exemplar-12-math-02-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The value of $\\cos^{-1}\\left(\\cos\\frac{14\\pi}{3}\\right)$ is ______________.",
+    "numericalAnswer": "2π/3",
+    "solutionSteps": [
+      "$\\frac{14\\pi}{3} = 4\\pi + \\frac{2\\pi}{3}$, and $\\frac{2\\pi}{3} \\in [0, \\pi]$, so $\\frac{2\\pi}{3}$."
+    ],
+    "hinglishMentorNote": "$4\\pi$ subtract karne par $2\\pi/3 \\in [0, \\pi]$ bachta hai.",
+    "shortcutTrick": "$14\\pi/3 - 4\\pi = 2\\pi/3$."
+  },
+  {
+    "id": "exemplar-12-math-02-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The value of $\\cos(\\sin^{-1} x + \\cos^{-1} x)$, $|x| \\le 1$, is ______________.",
+    "numericalAnswer": "0",
+    "solutionSteps": [
+      "$\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2} \\implies \\cos\\frac{\\pi}{2} = 0$."
+    ],
+    "hinglishMentorNote": "$\\cos(\\pi/2) = 0$.",
+    "shortcutTrick": "$\\cos(\\pi/2) = 0$."
+  },
+  {
+    "id": "exemplar-12-math-02-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The value of $\\tan\\left(\\frac{\\sin^{-1} x + \\cos^{-1} x}{2}\\right)$ when $x = \\frac{\\sqrt{3}}{2}$ is ______________.",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "$\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2} \\implies \\tan\\frac{\\pi}{4} = 1$."
+    ],
+    "hinglishMentorNote": "$\\tan(\\pi/4) = 1$ (independent of $x \\in [-1, 1]$).",
+    "shortcutTrick": "$\\tan(\\pi/4) = 1$."
+  },
+  {
+    "id": "exemplar-12-math-02-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blanks: If $y = 2\\tan^{-1} x + \\sin^{-1}\\left(\\frac{2x}{1 + x^2}\\right)$ for all $x \\in \\mathbb{R}$, then ________ $< y <$ ________.",
+    "numericalAnswer": "-π, π (or -2π, 2π if written as 2·π)",
+    "solutionSteps": [
+      "For $x > 1$: $y = 2\\tan^{-1} x + (\\pi - 2\\tan^{-1} x) = \\pi$. For $x < -1$: $y = 2\\tan^{-1} x + (-\\pi - 2\\tan^{-1} x) = -\\pi$.",
+      "For $|x| \\le 1$: $y = 4\\tan^{-1} x \\in [-\\pi, \\pi]$. Wait: at $x = \\pm 1$, $y = \\pm \\pi$, so strictly $-\\pi \\le y \\le \\pi$ (NCERT Exemplar prints $-\\pi, \\pi$)."
+    ],
+    "hinglishMentorNote": "$|x| > 1$ par constant $\\pm \\pi$ aur $|x| \\le 1$ par $[-\\pi, \\pi]$ hota hai.",
+    "shortcutTrick": "Range is $[-\\pi, \\pi]$."
+  },
+  {
+    "id": "exemplar-12-math-02-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The result $\\tan^{-1} x - \\tan^{-1} y = \\tan^{-1}\\left(\\frac{x - y}{1 + xy}\\right)$ is true when $xy$ satisfies ______________.",
+    "numericalAnswer": "xy > -1",
+    "solutionSteps": [
+      "The standard difference formula holds without $\\pm \\pi$ adjustment iff $xy > -1$."
+    ],
+    "hinglishMentorNote": "$xy > -1$.",
+    "shortcutTrick": "$xy > -1$."
+  },
+  {
+    "id": "exemplar-12-math-02-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The value of $\\cot^{-1}(-x)$ for all $x \\in \\mathbb{R}$ in terms of $\\cot^{-1} x$ is ______________.",
+    "numericalAnswer": "π - cot⁻¹ x",
+    "solutionSteps": [
+      "$\\cot^{-1}(-x) = \\pi - \\cot^{-1} x$ for all $x \\in \\mathbb{R}$."
+    ],
+    "hinglishMentorNote": "$\\cos^{-1}, \\sec^{-1}, \\cot^{-1}$ mein negative par $\\pi -$ lagta hai.",
+    "shortcutTrick": "$\\pi - \\cot^{-1} x$."
+  },
+  {
+    "id": "exemplar-12-math-02-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: All trigonometric functions have inverses over their respective domains.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "Trigonometric functions are periodic (many-one) on their full domains; domains must be restricted to make them bijective (False)."
+    ],
+    "hinglishMentorNote": "Domain restrict kiye bina trig functions many-one hote hain, isliye invertible nahi.",
+    "shortcutTrick": "Periodic $\\implies$ not 1-1 on full domain."
+  },
+  {
+    "id": "exemplar-12-math-02-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q50",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The value of $(\\cos^{-1} x)^2$ is equal to $\\sec^2 x$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "$\\cos^{-1} x$ is the inverse cosine function, NOT $(\\cos x)^{-1} = \\sec x$ (False)."
+    ],
+    "hinglishMentorNote": "$\\cos^{-1} x$ matlab $\\arccos x$, na ki $1/\\cos x$!",
+    "shortcutTrick": "$\\cos^{-1} x \\neq \\sec x$."
+  },
+  {
+    "id": "exemplar-12-math-02-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q51",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The domain of trigonometric functions can be restricted to any one of their branches (not necessarily principal value) in order to obtain their inverse functions.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Any interval on which the trig function is one-one and onto its range defines an inverse (True)."
+    ],
+    "hinglishMentorNote": "Haan, kisi bhi bijective branch par inverse define ho sakta hai.",
+    "shortcutTrick": "Any bijective branch works."
+  },
+  {
+    "id": "exemplar-12-math-02-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q52",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The least numerical value, either positive or negative, of angle $\\theta$ is called the principal value of the inverse trigonometric function.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "By NCERT definition, the principal value is the angle with the smallest absolute value (taking positive over negative when tied, as in $\\cos^{-1}$) (True)."
+    ],
+    "hinglishMentorNote": "True (NCERT textbook definition).",
+    "shortcutTrick": "Standard NCERT definition."
+  },
+  {
+    "id": "exemplar-12-math-02-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q53",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The graph of an inverse trigonometric function can be obtained from the graph of its corresponding trigonometric function by interchanging $x$ and $y$ axes.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Reflecting the graph across $y = x$ swaps $x$ and $y$ axes, giving the inverse function graph (True)."
+    ],
+    "hinglishMentorNote": "$x$ aur $y$ axes interchange karna matlab $y = x$ ke about reflection.",
+    "shortcutTrick": "Inverse graph = reflection in $y = x$."
+  },
+  {
+    "id": "exemplar-12-math-02-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q54",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The minimum value of $n$ for which $\\tan^{-1}\\frac{n}{\\pi} > \\frac{\\pi}{4}$, $n \\in \\mathbb{N}$, is valid is $5$.",
+    "numericalAnswer": "False (minimum n is 4)",
+    "solutionSteps": [
+      "$\\frac{n}{\\pi} > \\tan\\frac{\\pi}{4} = 1 \\implies n > \\pi \\approx 3.14$. Since $n \\in \\mathbb{N}$, minimum $n = 4 \\neq 5$ (False)."
+    ],
+    "hinglishMentorNote": "$n > \\pi \\approx 3.14$ ke liye least natural number $4$ hai, $5$ nahi!",
+    "shortcutTrick": "$n > 3.14 \\implies n_{\\min} = 4$."
+  },
+  {
+    "id": "exemplar-12-math-02-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-02",
+    "chapterName": "Inverse Trigonometric Functions",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 2 · Q55",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: The principal value of $\\sin^{-1}\\left[\\cos\\left(\\sin^{-1}\\frac{1}{2}\\right)\\right]$ is $\\frac{\\pi}{3}$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$\\sin^{-1}\\frac{1}{2} = \\frac{\\pi}{6} \\implies \\cos\\frac{\\pi}{6} = \\frac{\\sqrt{3}}{2} \\implies \\sin^{-1}\\frac{\\sqrt{3}}{2} = \\frac{\\pi}{3}$ (True)."
+    ],
+    "hinglishMentorNote": "$\\sin^{-1}(1/2) = 30^\\circ \\implies \\cos 30^\\circ = \\sqrt{3}/2 \\implies \\sin^{-1}(\\sqrt{3}/2) = 60^\\circ = \\pi/3$.",
+    "shortcutTrick": "$\\sin^{-1}(\\cos(\\pi/6)) = \\pi/3$."
+  }
+]

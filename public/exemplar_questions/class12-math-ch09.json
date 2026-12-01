@@ -1,0 +1,1740 @@
+[
+  {
+    "id": "exemplar-12-math-09-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the solution of $\\frac{dy}{dx} = 2^{y - x}$.",
+    "numericalAnswer": "$2^{-x} - 2^{-y} = k$",
+    "solutionSteps": [
+      "Separate variables: $2^{-y}\\,dy = 2^{-x}\\,dx$.",
+      "Integrate both sides: $-\\frac{2^{-y}}{\\log 2} = -\\frac{2^{-x}}{\\log 2} + C \\implies 2^{-x} - 2^{-y} = k$."
+    ],
+    "hinglishMentorNote": "$2^{y-x} = 2^y / 2^x$ likhkar variables separate karo.",
+    "shortcutTrick": "$\\int 2^{-y}dy = \\int 2^{-x}dx$."
+  },
+  {
+    "id": "exemplar-12-math-09-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the differential equation of all non-vertical lines in a plane.",
+    "numericalAnswer": "$\\frac{d^2 y}{dx^2} = 0$",
+    "solutionSteps": [
+      "Equation of any non-vertical line is $y = mx + c$ (two arbitrary constants $m, c$).",
+      "Differentiating twice w.r.t. $x$ gives $\\frac{dy}{dx} = m \\implies \\frac{d^2 y}{dx^2} = 0$."
+    ],
+    "hinglishMentorNote": "Straight line mein 2 arbitrary constants hain, isliye order 2 ki D.E. banegi.",
+    "shortcutTrick": "$(mx + c)'' = 0$."
+  },
+  {
+    "id": "exemplar-12-math-09-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Given that $\\frac{dy}{dx} = e^{-2y}$ and $y = 0$ when $x = 5$. Find the value of $x$ when $y = 3$.",
+    "numericalAnswer": "$x = \\frac{e^6 + 9}{2}$",
+    "solutionSteps": [
+      "Separate variables: $e^{2y}\\,dy = dx \\implies \\frac{1}{2}e^{2y} = x + C$.",
+      "At $x = 5, y = 0$: $\\frac{1}{2} = 5 + C \\implies C = -\\frac{9}{2}$.",
+      "When $y = 3$: $x = \\frac{1}{2}e^6 + \\frac{9}{2} = \\frac{e^6 + 9}{2}$."
+    ],
+    "hinglishMentorNote": "Initial condition $y(5)=0$ se constant $C$ nikalkar $y=3$ put karo.",
+    "shortcutTrick": "$\\frac{e^{2y} - 1}{2} = x - 5$."
+  },
+  {
+    "id": "exemplar-12-math-09-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the differential equation $(x^2 - 1)\\frac{dy}{dx} + 2xy = \\frac{1}{x^2 - 1}$.",
+    "numericalAnswer": "$y(x^2 - 1) = \\frac{1}{2}\\log\\left|\\frac{x - 1}{x + 1}\\right| + k$",
+    "solutionSteps": [
+      "Notice the LHS is the exact derivative $\\frac{d}{dx}[y(x^2 - 1)]$.",
+      "Integrating both sides w.r.t. $x$: $y(x^2 - 1) = \\int \\frac{1}{x^2 - 1}\\,dx = \\frac{1}{2}\\log\\left|\\frac{x - 1}{x + 1}\\right| + k$."
+    ],
+    "hinglishMentorNote": "LHS seedha $\\frac{d}{dx}[y(x^2 - 1)]$ hai, isliye direct integrate ho jaata hai.",
+    "shortcutTrick": "LHS $= (y(x^2-1))' = \\frac{1}{x^2-1}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the differential equation $\\frac{dy}{dx} + 2xy = y$.",
+    "numericalAnswer": "$y = c\\,e^{x - x^2}$",
+    "solutionSteps": [
+      "Rewrite as $\\frac{dy}{dx} = y(1 - 2x) \\implies \\frac{dy}{y} = (1 - 2x)\\,dx$.",
+      "Integrating: $\\log|y| = x - x^2 + C \\implies y = c\\,e^{x - x^2}$."
+    ],
+    "hinglishMentorNote": "Variables separable form mein $\\frac{dy}{y} = (1 - 2x)dx$ milta hai.",
+    "shortcutTrick": "$y = c\\,e^{x - x^2}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the general solution of $\\frac{dy}{dx} + ay = e^{mx}$.",
+    "numericalAnswer": "$(a + m)y = e^{mx} + c\\,e^{-ax}$",
+    "solutionSteps": [
+      "Linear D.E. with $P = a, Q = e^{mx}$, so I.F. $= e^{ax}$.",
+      "Solution: $y e^{ax} = \\int e^{(a+m)x}\\,dx = \\frac{e^{(a+m)x}}{a + m} + C$ (for $a + m \\neq 0$).",
+      "Multiply by $(a + m)e^{-ax}$: $(a + m)y = e^{mx} + c\\,e^{-ax}$."
+    ],
+    "hinglishMentorNote": "Linear D.E. mein I.F. $= e^{ax}$ se multiply karke integrate karo.",
+    "shortcutTrick": "Particular integral of $e^{mx}$ in $(D + a)y = e^{mx}$ is $\\frac{e^{mx}}{a + m}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the differential equation $\\frac{dy}{dx} + 1 = e^{x + y}$.",
+    "numericalAnswer": "$(x - c)e^{x + y} + 1 = 0$",
+    "solutionSteps": [
+      "Put $z = x + y \\implies \\frac{dz}{dx} = 1 + \\frac{dy}{dx} = e^z$.",
+      "Separate variables: $e^{-z}\\,dz = dx \\implies -e^{-z} = x - c \\implies (x - c)e^{x + y} + 1 = 0$."
+    ],
+    "hinglishMentorNote": "$x + y = z$ substitute karte hi variables separate ho jaate hain.",
+    "shortcutTrick": "$z = x + y \\implies e^{-z}dz = dx$."
+  },
+  {
+    "id": "exemplar-12-math-09-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve: $y\\,dx - x\\,dy = x^2 y\\,dx$.",
+    "numericalAnswer": "$y = k x e^{-x^2/2}$",
+    "solutionSteps": [
+      "Rearrange: $y(1 - x^2)\\,dx = x\\,dy \\implies \\frac{dy}{y} = \\left(\\frac{1}{x} - x\\right)dx$.",
+      "Integrate: $\\log|y| = \\log|x| - \\frac{x^2}{2} + C \\implies y = k x e^{-x^2/2}$."
+    ],
+    "hinglishMentorNote": "$xy$ se divide karte hi variables separate ho jaate hain.",
+    "shortcutTrick": "$\\frac{dy}{y} = (\\frac{1}{x} - x)dx$."
+  },
+  {
+    "id": "exemplar-12-math-09-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the differential equation $\\frac{dy}{dx} = 1 + x + y^2 + xy^2$, when $y = 0, x = 0$.",
+    "numericalAnswer": "$y = \\tan\\left(x + \\frac{x^2}{2}\\right)$",
+    "solutionSteps": [
+      "Factor RHS: $\\frac{dy}{dx} = (1 + x)(1 + y^2) \\implies \\frac{dy}{1 + y^2} = (1 + x)\\,dx$.",
+      "Integrate: $\\tan^{-1} y = x + \\frac{x^2}{2} + C$.",
+      "Using $y(0) = 0$: $C = 0$, so $y = \\tan\\left(x + \\frac{x^2}{2}\\right)$."
+    ],
+    "hinglishMentorNote": "RHS ko $(1+x)(1+y^2)$ mein factorize karo.",
+    "shortcutTrick": "$\\tan^{-1} y = x + x^2/2$."
+  },
+  {
+    "id": "exemplar-12-math-09-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the general solution of $(x + 2y^3)\\frac{dy}{dx} = y$.",
+    "numericalAnswer": "$x = y(y^2 + c)$",
+    "solutionSteps": [
+      "Rewrite as $\\frac{dx}{dy} - \\frac{1}{y}x = 2y^2$ (linear in $x$).",
+      "I.F. $= e^{-\\int \\frac{1}{y}dy} = \\frac{1}{y}$.",
+      "Solution: $\\frac{x}{y} = \\int 2y\\,dy = y^2 + c \\implies x = y(y^2 + c)$."
+    ],
+    "hinglishMentorNote": "Yeh $x$ mein linear D.E. hai, $y$ mein nahi!",
+    "shortcutTrick": "I.F. $= 1/y \\implies x/y = y^2 + c$."
+  },
+  {
+    "id": "exemplar-12-math-09-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $y(x)$ is a solution of $\\left(\\frac{2 + \\sin x}{1 + y}\\right)\\frac{dy}{dx} = -\\cos x$ and $y(0) = 1$, then find the value of $y\\left(\\frac{\\pi}{2}\\right)$.",
+    "numericalAnswer": "$\\frac{1}{3}$",
+    "solutionSteps": [
+      "Separate variables: $\\frac{dy}{1 + y} = -\\frac{\\cos x}{2 + \\sin x}\\,dx$.",
+      "Integrate: $\\log|1 + y| = -\\log(2 + \\sin x) + C \\implies (1 + y)(2 + \\sin x) = k$.",
+      "At $x = 0, y = 1$: $(1 + 1)(2 + 0) = 4 \\implies k = 4$.",
+      "At $x = \\frac{\\pi}{2}$: $(1 + y)(2 + 1) = 4 \\implies y\\left(\\frac{\\pi}{2}\\right) = \\frac{1}{3}$."
+    ],
+    "hinglishMentorNote": "$(1 + y)(2 + \\sin x) = 4$ milne ke baad $x = \\pi/2$ put karo.",
+    "shortcutTrick": "$(1+y)(2+\\sin x) = \\text{const} = 4$."
+  },
+  {
+    "id": "exemplar-12-math-09-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $y(t)$ is a solution of $(1 + t)\\frac{dy}{dt} - ty = 1$ and $y(0) = -1$, then show that $y(1) = -\\frac{1}{2}$.",
+    "numericalAnswer": "Proven: $y(1) = -\\frac{1}{2}$.",
+    "solutionSteps": [
+      "Linear D.E.: $\\frac{dy}{dt} - \\frac{t}{1 + t}y = \\frac{1}{1 + t}$.",
+      "I.F. $= e^{-\\int \\frac{t}{1+t}dt} = e^{-\\int (1 - \\frac{1}{1+t})dt} = e^{-t}(1 + t)$.",
+      "Solution: $y e^{-t}(1 + t) = \\int e^{-t}\\,dt = -e^{-t} + C \\implies y(1 + t) = -1 + C e^t$.",
+      "At $t = 0, y = -1$: $-1 = -1 + C \\implies C = 0$, so $y = -\\frac{1}{1 + t} \\implies y(1) = -\\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "$y(t) = -\\frac{1}{1+t}$ is D.E. ko directly satisfy karta hai!",
+    "shortcutTrick": "I.F. $= (1 + t)e^{-t}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Form the differential equation having $y = (\\sin^{-1} x)^2 + A\\cos^{-1} x + B$, where $A$ and $B$ are arbitrary constants, as its general solution.",
+    "numericalAnswer": "$(1 - x^2)\\frac{d^2 y}{dx^2} - x\\frac{dy}{dx} - 2 = 0$",
+    "solutionSteps": [
+      "Differentiate w.r.t. $x$: $\\frac{dy}{dx} = \\frac{2\\sin^{-1} x - A}{\\sqrt{1 - x^2}} \\implies \\sqrt{1 - x^2}\\frac{dy}{dx} = 2\\sin^{-1} x - A$.",
+      "Differentiate again w.r.t. $x$: $\\sqrt{1 - x^2}\\frac{d^2 y}{dx^2} - \\frac{x}{\\sqrt{1 - x^2}}\\frac{dy}{dx} = \\frac{2}{\\sqrt{1 - x^2}}$.",
+      "Multiply by $\\sqrt{1 - x^2}$: $(1 - x^2)\\frac{d^2 y}{dx^2} - x\\frac{dy}{dx} - 2 = 0$."
+    ],
+    "hinglishMentorNote": "Pehle $\\sqrt{1-x^2}$ ko LHS par multiply karke dubara differentiate karne se $A$ aur $B$ dono eliminate ho jaate hain.",
+    "shortcutTrick": "$\\sqrt{1-x^2} y' = 2\\sin^{-1} x - A$, differentiate again."
+  },
+  {
+    "id": "exemplar-12-math-09-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Form the differential equation of all circles which pass through origin and whose centres lie on $y$-axis.",
+    "numericalAnswer": "$(x^2 - y^2)\\frac{dy}{dx} - 2xy = 0$",
+    "solutionSteps": [
+      "Circle with centre $(0, a)$ passing through $(0, 0)$: $x^2 + (y - a)^2 = a^2 \\implies x^2 + y^2 = 2ay$.",
+      "Differentiate w.r.t. $x$: $2x + 2y\\frac{dy}{dx} = 2a\\frac{dy}{dx}$.",
+      "Substitute $2a = \\frac{x^2 + y^2}{y}$: $(x^2 + y^2)\\frac{dy}{dx} = 2y(x + y\\frac{dy}{dx}) \\implies (x^2 - y^2)\\frac{dy}{dx} - 2xy = 0$."
+    ],
+    "hinglishMentorNote": "1 arbitrary constant $a$ hai, isliye first-order D.E. banegi.",
+    "shortcutTrick": "$2a = \\frac{x^2 + y^2}{y}$; differentiate $\\frac{x^2+y^2}{y} = 2a$."
+  },
+  {
+    "id": "exemplar-12-math-09-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a curve passing through origin and satisfying the differential equation $(1 + x^2)\\frac{dy}{dx} + 2xy = 4x^2$.",
+    "numericalAnswer": "$3(1 + x^2)y = 4x^3$",
+    "solutionSteps": [
+      "LHS $= \\frac{d}{dx}[y(1 + x^2)] = 4x^2$.",
+      "Integrate: $y(1 + x^2) = \\frac{4x^3}{3} + C$.",
+      "Passing through $(0, 0)$ gives $C = 0$, so $3(1 + x^2)y = 4x^3$."
+    ],
+    "hinglishMentorNote": "LHS exact derivative $\\frac{d}{dx}[y(1+x^2)]$ hai.",
+    "shortcutTrick": "$y(1+x^2) = \\int 4x^2\\,dx = \\frac{4x^3}{3}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve: $x^2\\frac{dy}{dx} = x^2 + xy + y^2$.",
+    "numericalAnswer": "$\\tan^{-1}\\left(\\frac{y}{x}\\right) = \\log|x| + c$",
+    "solutionSteps": [
+      "Homogeneous D.E.: $\\frac{dy}{dx} = 1 + \\frac{y}{x} + \\left(\\frac{y}{x}\\right)^2$. Put $y = vx \\implies v + x\\frac{dv}{dx} = 1 + v + v^2$.",
+      "$\\frac{dv}{1 + v^2} = \\frac{dx}{x} \\implies \\tan^{-1} v = \\log|x| + c \\implies \\tan^{-1}\\left(\\frac{y}{x}\\right) = \\log|x| + c$."
+    ],
+    "hinglishMentorNote": "Homogeneous D.E. mein $y = vx$ put karne par $v$ cancel ho jaata hai.",
+    "shortcutTrick": "$x\\frac{dv}{dx} = 1 + v^2 \\implies \\tan^{-1}(y/x) = \\log|x| + c$."
+  },
+  {
+    "id": "exemplar-12-math-09-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the general solution of the differential equation $(1 + y^2) + (x - e^{\\tan^{-1} y})\\frac{dy}{dx} = 0$.",
+    "numericalAnswer": "$x\\,e^{\\tan^{-1} y} = \\frac{1}{2}e^{2\\tan^{-1} y} + c$",
+    "solutionSteps": [
+      "Rewrite as $\\frac{dx}{dy} + \\frac{1}{1 + y^2}x = \\frac{e^{\\tan^{-1} y}}{1 + y^2}$ (linear in $x$).",
+      "I.F. $= e^{\\int \\frac{dy}{1+y^2}} = e^{\\tan^{-1} y}$.",
+      "Solution: $x\\,e^{\\tan^{-1} y} = \\int \\frac{e^{2\\tan^{-1} y}}{1 + y^2}\\,dy = \\frac{1}{2}e^{2\\tan^{-1} y} + c$."
+    ],
+    "hinglishMentorNote": "$x$ mein linear D.E. banakar $t = \\tan^{-1} y$ se integrate karo.",
+    "shortcutTrick": "I.F. $= e^{\\tan^{-1} y}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the general solution of $y^2\\,dx + (x^2 - xy + y^2)\\,dy = 0$.",
+    "numericalAnswer": "$\\tan^{-1}\\left(\\frac{x}{y}\\right) + \\log|y| = c$",
+    "solutionSteps": [
+      "Write $\\frac{dx}{dy} = -\\frac{x^2 - xy + y^2}{y^2}$. Put $x = vy \\implies v + y\\frac{dv}{dy} = -v^2 + v - 1$.",
+      "$y\\frac{dv}{dy} = -(v^2 + 1) \\implies \\frac{dv}{v^2 + 1} + \\frac{dy}{y} = 0$.",
+      "Integrating: $\\tan^{-1}\\left(\\frac{x}{y}\\right) + \\log|y| = c$."
+    ],
+    "hinglishMentorNote": "$dx$ ka coefficient simple ($y^2$) hai, isliye $x = vy$ substitution best hai.",
+    "shortcutTrick": "$y\\frac{dv}{dy} = -(1 + v^2)$."
+  },
+  {
+    "id": "exemplar-12-math-09-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve: $(x + y)(dx - dy) = dx + dy$. (Hint: Substitute $x + y = z$ after separating $dx$ and $dy$.)",
+    "numericalAnswer": "$x + y = k\\,e^{x - y}$",
+    "solutionSteps": [
+      "Rearrange: $(x + y - 1)\\,dx = (x + y + 1)\\,dy \\implies \\frac{dy}{dx} = \\frac{x + y - 1}{x + y + 1}$.",
+      "Put $z = x + y \\implies \\frac{dz}{dx} = 1 + \\frac{z - 1}{z + 1} = \\frac{2z}{z + 1}$.",
+      "Separate variables: $\\left(1 + \\frac{1}{z}\\right)dz = 2\\,dx \\implies z + \\log|z| = 2x + C$.",
+      "Substitute $z = x + y$: $\\log|x + y| = x - y + C \\implies x + y = k\\,e^{x - y}$."
+    ],
+    "hinglishMentorNote": "$z = x + y$ rakhne par $\\frac{dz}{dx} = \\frac{2z}{z+1}$ ban jaata hai.",
+    "shortcutTrick": "$(1 + 1/z)dz = 2\\,dx \\implies \\log|z| = 2x - z + C = x - y + C$."
+  },
+  {
+    "id": "exemplar-12-math-09-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve: $2(y + 3) - xy\\frac{dy}{dx} = 0$, given that $y(1) = -2$.",
+    "numericalAnswer": "$x^2(y + 3)^3 = e^{y + 2}$",
+    "solutionSteps": [
+      "Separate variables: $\\frac{y}{y + 3}\\,dy = \\frac{2}{x}\\,dx \\implies \\left(1 - \\frac{3}{y + 3}\\right)dy = \\frac{2}{x}\\,dx$.",
+      "Integrate: $y - 3\\log|y + 3| = 2\\log|x| + C$.",
+      "At $x = 1, y = -2$: $-2 - 3\\log 1 = 0 + C \\implies C = -2$.",
+      "Thus $y + 2 = \\log[x^2(y + 3)^3] \\implies x^2(y + 3)^3 = e^{y + 2}$."
+    ],
+    "hinglishMentorNote": "$\\frac{y}{y+3} = 1 - \\frac{3}{y+3}$ likhkar integrate karo.",
+    "shortcutTrick": "$y - \\log(y+3)^3 = \\log x^2 - 2$."
+  },
+  {
+    "id": "exemplar-12-math-09-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the differential equation $dy = \\cos x(2 - y\\operatorname{cosec} x)\\,dx$ given that $y = 2$ when $x = \\frac{\\pi}{2}$.",
+    "numericalAnswer": "$y\\sin x = \\sin^2 x + 1$",
+    "solutionSteps": [
+      "Rewrite as $\\frac{dy}{dx} + (\\cot x)y = 2\\cos x$.",
+      "I.F. $= e^{\\int \\cot x\\,dx} = \\sin x$.",
+      "Solution: $y\\sin x = \\int 2\\sin x\\cos x\\,dx = \\sin^2 x + C$.",
+      "At $x = \\frac{\\pi}{2}, y = 2$: $2(1) = 1 + C \\implies C = 1$, so $y\\sin x = \\sin^2 x + 1$."
+    ],
+    "hinglishMentorNote": "I.F. $= \\sin x$ milte hi RHS $2\\sin x\\cos x = \\sin 2x$ ban jaata hai.",
+    "shortcutTrick": "I.F. $= \\sin x \\implies y\\sin x = \\sin^2 x + C$."
+  },
+  {
+    "id": "exemplar-12-math-09-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Form the differential equation by eliminating $A$ and $B$ in $Ax^2 + By^2 = 1$.",
+    "numericalAnswer": "$x y y'' + x(y')^2 - y y' = 0$",
+    "solutionSteps": [
+      "Differentiate w.r.t. $x$: $2Ax + 2By y' = 0 \\implies \\frac{y y'}{x} = -\\frac{A}{B}$ (constant).",
+      "Differentiate again: $\\frac{x(y y'' + (y')^2) - y y'}{x^2} = 0 \\implies x y y'' + x(y')^2 - y y' = 0$."
+    ],
+    "hinglishMentorNote": "Pehli differentiation se $-A/B = y y' / x$ ko constant maan kar dubara differentiate karna sabse fast hai.",
+    "shortcutTrick": "$\\frac{d}{dx}\\left(\\frac{y y'}{x}\\right) = 0$."
+  },
+  {
+    "id": "exemplar-12-math-09-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve the differential equation $(1 + y^2)\\tan^{-1} x\\,dx + 2y(1 + x^2)\\,dy = 0$.",
+    "numericalAnswer": "$\\frac{1}{2}(\\tan^{-1} x)^2 + \\log(1 + y^2) = c$",
+    "solutionSteps": [
+      "Separate variables: $\\frac{\\tan^{-1} x}{1 + x^2}\\,dx + \\frac{2y}{1 + y^2}\\,dy = 0$.",
+      "Integrate: $\\frac{1}{2}(\\tan^{-1} x)^2 + \\log(1 + y^2) = c$."
+    ],
+    "hinglishMentorNote": "Dono terms direct $f(x)f'(x)$ aur $g'(y)/g(y)$ form mein hain.",
+    "shortcutTrick": "$\\int \\frac{\\tan^{-1} x}{1+x^2}dx = \\frac{1}{2}(\\tan^{-1} x)^2$."
+  },
+  {
+    "id": "exemplar-12-math-09-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the differential equation of system of concentric circles with centre $(1, 2)$.",
+    "numericalAnswer": "$(x - 1) + (y - 2)\\frac{dy}{dx} = 0$",
+    "solutionSteps": [
+      "Family of circles: $(x - 1)^2 + (y - 2)^2 = r^2$ (1 parameter $r$).",
+      "Differentiate w.r.t. $x$: $2(x - 1) + 2(y - 2)\\frac{dy}{dx} = 0 \\implies (x - 1) + (y - 2)\\frac{dy}{dx} = 0$."
+    ],
+    "hinglishMentorNote": "Sirf radius $r$ arbitrary hai, isliye ek baar differentiate karne par hi D.E. mil jaati hai.",
+    "shortcutTrick": "Differentiate $(x-1)^2 + (y-2)^2 = r^2$."
+  },
+  {
+    "id": "exemplar-12-math-09-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve: $x\\frac{dy}{dx} + 2y = x(\\sin x + \\log x)$.",
+    "numericalAnswer": "$y = -\\cos x + \\frac{2\\sin x}{x} + \\frac{2\\cos x}{x^2} + \\frac{x}{3}\\log x - \\frac{x}{9} + c x^{-2}$",
+    "solutionSteps": [
+      "Divide by $x$: $\\frac{dy}{dx} + \\frac{2}{x}y = \\sin x + \\log x$.",
+      "I.F. $= e^{\\int \\frac{2}{x}dx} = x^2$.",
+      "Multiply by $x^2$: $\\frac{d}{dx}(x^2 y) = x^2\\sin x + x^2\\log x$.",
+      "Integrating by parts: $x^2 y = (-x^2\\cos x + 2x\\sin x + 2\\cos x) + \\left(\\frac{x^3}{3}\\log x - \\frac{x^3}{9}\\right) + c$.",
+      "Divide by $x^2$ to get $y = -\\cos x + \\frac{2\\sin x}{x} + \\frac{2\\cos x}{x^2} + \\frac{x}{3}\\log x - \\frac{x}{9} + c x^{-2}$."
+    ],
+    "hinglishMentorNote": "I.F. $= x^2$ se multiply karne par dono integrals by parts se solve hote hain.",
+    "shortcutTrick": "I.F. $= x^2 \\implies x^2 y = \\int x^2(\\sin x + \\log x)\\,dx$."
+  },
+  {
+    "id": "exemplar-12-math-09-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q26",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the general solution of $(1 + \\tan y)(dx - dy) + 2x\\,dy = 0$.",
+    "numericalAnswer": "$x(\\sin y + \\cos y) = \\sin y + c\\,e^{-y}$",
+    "solutionSteps": [
+      "Rewrite as $\\frac{dx}{dy} + \\frac{2}{1 + \\tan y}x = 1$.",
+      "Note $\\frac{2}{1 + \\tan y} = \\frac{2\\cos y}{\\sin y + \\cos y} = 1 + \\frac{\\cos y - \\sin y}{\\sin y + \\cos y}$.",
+      "I.F. $= e^{\\int (1 + \\frac{\\cos y - \\sin y}{\\sin y + \\cos y})dy} = e^y (\\sin y + \\cos y)$.",
+      "Solution: $x e^y(\\sin y + \\cos y) = \\int e^y(\\sin y + \\cos y)\\,dy = e^y\\sin y + c \\implies x(\\sin y + \\cos y) = \\sin y + c\\,e^{-y}$."
+    ],
+    "hinglishMentorNote": "$\\frac{2\\cos y}{\\sin y + \\cos y} = 1 + \\frac{\\cos y - \\sin y}{\\sin y + \\cos y}$ split karne se I.F. $e^y(\\sin y + \\cos y)$ aata hai!",
+    "shortcutTrick": "$\\int e^y(\\sin y + \\cos y)\\,dy = e^y\\sin y$."
+  },
+  {
+    "id": "exemplar-12-math-09-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q27",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve: $\\frac{dy}{dx} = \\cos(x + y) + \\sin(x + y)$. (Hint: Substitute $x + y = z$.)",
+    "numericalAnswer": "$\\log\\left|1 + \\tan\\left(\\frac{x + y}{2}\\right)\\right| = x + c$",
+    "solutionSteps": [
+      "Put $z = x + y \\implies \\frac{dz}{dx} = 1 + \\cos z + \\sin z$.",
+      "Use half-angle formulas: $1 + \\cos z + \\sin z = 2\\cos^2(z/2) + 2\\sin(z/2)\\cos(z/2) = 2\\cos^2(z/2)[1 + \\tan(z/2)]$.",
+      "Thus $\\frac{\\frac{1}{2}\\sec^2(z/2)}{1 + \\tan(z/2)}dz = dx \\implies \\log\\left|1 + \\tan\\left(\\frac{x + y}{2}\\right)\\right| = x + c$."
+    ],
+    "hinglishMentorNote": "$1 + \\cos z + \\sin z$ ko $\\tan(z/2)$ aur $\\sec^2(z/2)$ mein convert karo.",
+    "shortcutTrick": "$\\frac{d}{dz}\\log|1 + \\tan(z/2)| = \\frac{1}{1 + \\cos z + \\sin z}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q28",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the general solution of $\\frac{dy}{dx} - 3y = \\sin 2x$.",
+    "numericalAnswer": "$y = c\\,e^{3x} - \\frac{3\\sin 2x + 2\\cos 2x}{13}$",
+    "solutionSteps": [
+      "Linear D.E. with I.F. $= e^{-3x}$.",
+      "$y e^{-3x} = \\int e^{-3x}\\sin 2x\\,dx = \\frac{e^{-3x}}{9 + 4}(-3\\sin 2x - 2\\cos 2x) + c$.",
+      "Multiply by $e^{3x}$: $y = c\\,e^{3x} - \\frac{3\\sin 2x + 2\\cos 2x}{13}$."
+    ],
+    "hinglishMentorNote": "Standard formula $\\int e^{ax}\\sin bx\\,dx = \\frac{e^{ax}}{a^2+b^2}(a\\sin bx - b\\cos bx)$ lagao.",
+    "shortcutTrick": "I.F. $= e^{-3x}$, $a^2 + b^2 = 9 + 4 = 13$."
+  },
+  {
+    "id": "exemplar-12-math-09-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q29",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a curve passing through $(2, 1)$ if the slope of the tangent to the curve at any point $(x, y)$ is $\\frac{x^2 + y^2}{2xy}$.",
+    "numericalAnswer": "$2(x^2 - y^2) = 3x$",
+    "solutionSteps": [
+      "Homogeneous D.E.: $\\frac{dy}{dx} = \\frac{x^2 + y^2}{2xy}$. Put $y = vx \\implies v + x\\frac{dv}{dx} = \\frac{1 + v^2}{2v}$.",
+      "$x\\frac{dv}{dx} = \\frac{1 - v^2}{2v} \\implies \\frac{2v}{1 - v^2}dv = \\frac{dx}{x}$.",
+      "Integrate: $-\\log|1 - v^2| = \\log|x| + C \\implies x(1 - v^2) = k \\implies \\frac{x^2 - y^2}{x} = k$.",
+      "At $(2, 1)$: $k = \\frac{4 - 1}{2} = \\frac{3}{2}$, so $2(x^2 - y^2) = 3x$."
+    ],
+    "hinglishMentorNote": "Homogeneous D.E. mein $y = vx$ rakhne par variables separate ho jaate hain.",
+    "shortcutTrick": "$x^2 - y^2 = kx$, plug $(2, 1) \\implies k = 3/2$."
+  },
+  {
+    "id": "exemplar-12-math-09-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q30",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of the curve through the point $(1, 0)$ if the slope of the tangent to the curve at any point $(x, y)$ is $\\frac{y - 1}{x^2 + x}$.",
+    "numericalAnswer": "$(y - 1)(x + 1) + 2x = 0$",
+    "solutionSteps": [
+      "Separate variables: $\\frac{dy}{y - 1} = \\frac{dx}{x(x + 1)} = \\left(\\frac{1}{x} - \\frac{1}{x + 1}\\right)dx$.",
+      "Integrate: $\\log|y - 1| = \\log\\left|\\frac{x}{x + 1}\\right| + C \\implies y - 1 = k\\frac{x}{x + 1}$.",
+      "At $(1, 0)$: $-1 = \\frac{k}{2} \\implies k = -2$, so $(y - 1)(x + 1) + 2x = 0$."
+    ],
+    "hinglishMentorNote": "$\\frac{1}{x(x+1)} = \\frac{1}{x} - \\frac{1}{x+1}$ partial fraction use karo.",
+    "shortcutTrick": "$y - 1 = \\frac{-2x}{x + 1}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q31",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a curve passing through origin if the slope of the tangent to the curve at any point $(x, y)$ is equal to the square of the difference of the abscissa and ordinate of the point.",
+    "numericalAnswer": "$e^{2x}(1 - x + y) = 1 + x - y$",
+    "solutionSteps": [
+      "Given $\\frac{dy}{dx} = (x - y)^2$. Put $z = x - y \\implies \\frac{dz}{dx} = 1 - \\frac{dy}{dx} = 1 - z^2$.",
+      "Separate: $\\frac{dz}{1 - z^2} = dx \\implies \\frac{1}{2}\\log\\left|\\frac{1 + z}{1 - z}\\right| = x + C$.",
+      "At $(0, 0)$, $z = 0 \\implies C = 0$. Thus $\\frac{1 + x - y}{1 - x + y} = e^{2x}$."
+    ],
+    "hinglishMentorNote": "$z = x - y$ put karte hi $\\frac{dz}{1 - z^2} = dx$ ban jaata hai.",
+    "shortcutTrick": "$z = x - y \\implies \\frac{1+z}{1-z} = e^{2x}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q32",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the equation of a curve passing through the point $(1, 1)$ if the tangent drawn at any point $P(x, y)$ on the curve meets the coordinate axes at $A$ and $B$ such that $P$ is the mid-point of $AB$.",
+    "numericalAnswer": "$xy = 1$",
+    "solutionSteps": [
+      "If $P(x, y)$ is the midpoint of $AB$ with $A(a, 0)$ and $B(0, b)$, then $a = 2x$ and $b = 2y$.",
+      "Slope of tangent $AB$ is $\\frac{dy}{dx} = \\frac{0 - 2y}{2x - 0} = -\\frac{y}{x}$.",
+      "Integrate: $\\frac{dy}{y} + \\frac{dx}{x} = 0 \\implies xy = c$. Passing through $(1, 1)$ gives $c = 1$, so $xy = 1$."
+    ],
+    "hinglishMentorNote": "Rectangular hyperbola $xy = c$ ki yeh famous property hai ki tangent ka axes ke beech ka hissa contact point par bisect hota hai.",
+    "shortcutTrick": "Intercepts are $2x, 2y \\implies \\frac{dy}{dx} = -\\frac{y}{x} \\implies xy = 1$."
+  },
+  {
+    "id": "exemplar-12-math-09-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q33",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Solve: $x\\frac{dy}{dx} = y(\\log y - \\log x + 1)$.",
+    "numericalAnswer": "$\\log\\left(\\frac{y}{x}\\right) = cx$",
+    "solutionSteps": [
+      "Rewrite as $\\frac{dy}{dx} = \\frac{y}{x}\\left(\\log\\frac{y}{x} + 1\\right)$. Put $y = vx \\implies v + x\\frac{dv}{dx} = v(\\log v + 1)$.",
+      "$x\\frac{dv}{dx} = v\\log v \\implies \\frac{dv}{v\\log v} = \\frac{dx}{x}$.",
+      "Integrate: $\\log|\\log v| = \\log|x| + C \\implies \\log\\left(\\frac{y}{x}\\right) = cx$."
+    ],
+    "hinglishMentorNote": "$\\log y - \\log x = \\log(y/x)$ dekhkar homogeneous substitution $y = vx$ lagao.",
+    "shortcutTrick": "$\\frac{dv}{v\\log v} = \\frac{dx}{x} \\implies \\log(y/x) = cx$."
+  },
+  {
+    "id": "exemplar-12-math-09-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The degree of the differential equation $\\left(\\frac{d^2 y}{dx^2}\\right)^2 + \\left(\\frac{dy}{dx}\\right)^2 = x\\sin\\left(\\frac{dy}{dx}\\right)$ is:",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "not defined"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Because $\\frac{dy}{dx}$ appears inside the transcendental function $\\sin\\left(\\frac{dy}{dx}\\right)$, the equation is not a polynomial in derivatives, so its degree is not defined."
+    ],
+    "hinglishMentorNote": "Derivative $\\sin, \\cos, e^{(\\cdot)}, \\log$ ke andar ho toh degree not defined hoti hai.",
+    "shortcutTrick": "$\\sin(y')$ makes it non-polynomial in derivatives $\\implies$ not defined."
+  },
+  {
+    "id": "exemplar-12-math-09-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The degree of the differential equation $\\left[1 + \\left(\\frac{dy}{dx}\\right)^2\\right]^{3/2} = \\frac{d^2 y}{dx^2}$ is:",
+    "options": [
+      "$4$",
+      "$\\frac{3}{2}$",
+      "not defined",
+      "$2$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Squaring both sides to clear the fractional power: $\\left[1 + \\left(\\frac{dy}{dx}\\right)^2\\right]^3 = \\left(\\frac{d^2 y}{dx^2}\\right)^2$.",
+      "Highest-order derivative is $\\frac{d^2 y}{dx^2}$ with power $2$, so degree $= 2$."
+    ],
+    "hinglishMentorNote": "Fractional power $3/2$ hatane ke liye dono taraf square karo.",
+    "shortcutTrick": "Square both sides $\\implies (y'')^2 \\implies$ degree $2$."
+  },
+  {
+    "id": "exemplar-12-math-09-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q36",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The order and degree of the differential equation $\\frac{d^2 y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^{1/4} + x^{1/5} = 0$, respectively, are",
+    "options": [
+      "$2$ and not defined",
+      "$2$ and $2$",
+      "$2$ and $3$",
+      "$2$ and $4$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Isolate the radical: $\\left(\\frac{dy}{dx}\\right)^{1/4} = -\\left(\\frac{d^2 y}{dx^2} + x^{1/5}\\right)$.",
+      "Raise both sides to power $4$: $\\frac{dy}{dx} = \\left(\\frac{d^2 y}{dx^2} + x^{1/5}\\right)^4$.",
+      "The highest derivative $\\frac{d^2 y}{dx^2}$ has order $2$ and power $4$, so order $= 2$, degree $= 4$."
+    ],
+    "hinglishMentorNote": "Degree ke liye sirf derivatives polynomial form mein hone chahiye, $x^{1/5}$ se koi problem nahi hoti.",
+    "shortcutTrick": "Raise to power $4 \\implies (y'')^4 \\implies$ order $2$, degree $4$."
+  },
+  {
+    "id": "exemplar-12-math-09-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q37",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $y = e^{-x}(A\\cos x + B\\sin x)$, then $y$ is a solution of",
+    "options": [
+      "$\\frac{d^2 y}{dx^2} + 2\\frac{dy}{dx} = 0$",
+      "$\\frac{d^2 y}{dx^2} - 2\\frac{dy}{dx} + 2y = 0$",
+      "$\\frac{d^2 y}{dx^2} + 2\\frac{dy}{dx} + 2y = 0$",
+      "$\\frac{d^2 y}{dx^2} + 2y = 0$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "The roots of the characteristic equation for $e^{-x}(A\\cos x + B\\sin x)$ are $m = -1 \\pm i$.",
+      "Quadratic with these roots: $(m + 1)^2 + 1 = m^2 + 2m + 2 = 0$, giving $\\frac{d^2 y}{dx^2} + 2\\frac{dy}{dx} + 2y = 0$."
+    ],
+    "hinglishMentorNote": "Roots $-1 \\pm i$ se seedha characteristic equation $m^2 + 2m + 2 = 0$ likho.",
+    "shortcutTrick": "Roots $-1 \\pm i \\implies m^2 + 2m + 2 = 0$."
+  },
+  {
+    "id": "exemplar-12-math-09-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q38",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The differential equation for $y = A\\cos\\alpha x + B\\sin\\alpha x$, where $A$ and $B$ are arbitrary constants is",
+    "options": [
+      "$\\frac{d^2 y}{dx^2} - \\alpha^2 y = 0$",
+      "$\\frac{d^2 y}{dx^2} + \\alpha^2 y = 0$",
+      "$\\frac{d^2 y}{dx^2} + \\alpha y = 0$",
+      "$\\frac{d^2 y}{dx^2} - \\alpha y = 0$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$y' = -A\\alpha\\sin\\alpha x + B\\alpha\\cos\\alpha x$.",
+      "$y'' = -\\alpha^2(A\\cos\\alpha x + B\\sin\\alpha x) = -\\alpha^2 y \\implies \\frac{d^2 y}{dx^2} + \\alpha^2 y = 0$."
+    ],
+    "hinglishMentorNote": "SHM ki standard differential equation: $y'' + \\alpha^2 y = 0$.",
+    "shortcutTrick": "Roots $\\pm i\\alpha \\implies m^2 + \\alpha^2 = 0$."
+  },
+  {
+    "id": "exemplar-12-math-09-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q39",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Solution of differential equation $x\\,dy - y\\,dx = 0$ represents:",
+    "options": [
+      "a rectangular hyperbola",
+      "parabola whose vertex is at origin",
+      "straight line passing through origin",
+      "a circle whose centre is at origin"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$\\frac{dy}{y} = \\frac{dx}{x} \\implies \\log|y| = \\log|x| + \\log|c| \\implies y = cx$, a straight line passing through the origin."
+    ],
+    "hinglishMentorNote": "$x\\,dy = y\\,dx \\implies y = cx$ (origin se jaane wali line).",
+    "shortcutTrick": "$y/x = c \\implies y = cx$."
+  },
+  {
+    "id": "exemplar-12-math-09-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q40",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Integrating factor of the differential equation $\\cos x\\frac{dy}{dx} + y\\sin x = 1$ is:",
+    "options": [
+      "$\\cos x$",
+      "$\\tan x$",
+      "$\\sec x$",
+      "$\\sin x$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Standard form: $\\frac{dy}{dx} + (\\tan x)y = \\sec x$.",
+      "I.F. $= e^{\\int \\tan x\\,dx} = e^{\\log|\\sec x|} = \\sec x$."
+    ],
+    "hinglishMentorNote": "Pehle $\\cos x$ se divide karke standard linear form mein laana zaroori hai.",
+    "shortcutTrick": "$e^{\\int \\tan x\\,dx} = \\sec x$."
+  },
+  {
+    "id": "exemplar-12-math-09-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q41",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Solution of the differential equation $\\tan y\\sec^2 x\\,dx + \\tan x\\sec^2 y\\,dy = 0$ is:",
+    "options": [
+      "$\\tan x + \\tan y = k$",
+      "$\\tan x - \\tan y = k$",
+      "$\\frac{\\tan x}{\\tan y} = k$",
+      "$\\tan x \\cdot \\tan y = k$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Divide by $\\tan x \\tan y$: $\\frac{\\sec^2 x}{\\tan x}\\,dx + \\frac{\\sec^2 y}{\\tan y}\\,dy = 0$.",
+      "Integrate: $\\log|\\tan x| + \\log|\\tan y| = \\log k \\implies \\tan x \\cdot \\tan y = k$."
+    ],
+    "hinglishMentorNote": "LHS exact differential $d(\\tan x \\tan y) = 0$ hai!",
+    "shortcutTrick": "$d(\\tan x \\tan y) = 0 \\implies \\tan x \\tan y = k$."
+  },
+  {
+    "id": "exemplar-12-math-09-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q42",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Family $y = Ax + A^3$ of curves is represented by the differential equation of degree:",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Differentiate w.r.t. $x$: $\\frac{dy}{dx} = A$.",
+      "Eliminate $A$: $y = x\\frac{dy}{dx} + \\left(\\frac{dy}{dx}\\right)^3$, which has degree $3$."
+    ],
+    "hinglishMentorNote": "$A = \\frac{dy}{dx}$ put karne par $(y')^3$ aata hai, isliye degree $3$ hai.",
+    "shortcutTrick": "Degree of $y = x y' + (y')^3$ is $3$."
+  },
+  {
+    "id": "exemplar-12-math-09-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q43",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Integrating factor of $x\\frac{dy}{dx} - y = x^4 - 3x$ is:",
+    "options": [
+      "$x$",
+      "$\\log x$",
+      "$\\frac{1}{x}$",
+      "$-x$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Divide by $x$: $\\frac{dy}{dx} - \\frac{1}{x}y = x^3 - 3$.",
+      "I.F. $= e^{-\\int \\frac{1}{x}dx} = e^{-\\log x} = \\frac{1}{x}$."
+    ],
+    "hinglishMentorNote": "$e^{-\\log x} = \\frac{1}{x}$ hota hai.",
+    "shortcutTrick": "$e^{\\int (-1/x)dx} = 1/x$."
+  },
+  {
+    "id": "exemplar-12-math-09-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q44",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Solution of $\\frac{dy}{dx} - y = 1$, $y(0) = 1$ is given by",
+    "options": [
+      "$xy = -e^x$",
+      "$xy = -e^{-x}$",
+      "$xy = -1$",
+      "$y = 2e^x - 1$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$\\frac{dy}{y + 1} = dx \\implies \\log|y + 1| = x + C \\implies y + 1 = k e^x$.",
+      "At $x = 0, y = 1$: $2 = k \\implies y = 2e^x - 1$."
+    ],
+    "hinglishMentorNote": "Options mein $x=0, y=1$ check karne par sirf $y = 2e^x - 1$ satisfy karta hai!",
+    "shortcutTrick": "Check $y(0) = 1$: only $2(1) - 1 = 1$ works."
+  },
+  {
+    "id": "exemplar-12-math-09-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q45",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of solutions of $\\frac{dy}{dx} = \\frac{y + 1}{x - 1}$ when $y(1) = 2$ is:",
+    "options": [
+      "none",
+      "one",
+      "two",
+      "infinite"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Separating variables gives $\\frac{dy}{y + 1} = \\frac{dx}{x - 1} \\implies y + 1 = C(x - 1)$.",
+      "Substituting $x = 1, y = 2$ gives $3 = C(0) = 0$, a contradiction (and $\\frac{dy}{dx}$ is undefined at $x = 1$). Hence there is no solution."
+    ],
+    "hinglishMentorNote": "$x = 1$ par denominator $0$ ho jaata hai aur $y+1 = c(x-1)$ mein $(1, 2)$ rakhne par $3 = 0$ aata hai — koi solution nahi!",
+    "shortcutTrick": "$y+1 = c(x-1)$ at $(1, 2) \\implies 3 = 0 \\implies$ no solution."
+  },
+  {
+    "id": "exemplar-12-math-09-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q46",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following is a second order differential equation?",
+    "options": [
+      "$(y')^2 + x = y^2$",
+      "$y' y' + y = \\sin x$",
+      "$y'' + (y')^2 + y = 0$",
+      "$y' = y^2$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Only $y'' + (y')^2 + y = 0$ contains a second-order derivative $y''$."
+    ],
+    "hinglishMentorNote": "Option (C) mein $y''$ (second derivative) present hai.",
+    "shortcutTrick": "Look for $y''$ or $\\frac{d^2 y}{dx^2}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q47",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Integrating factor of the differential equation $(1 - x^2)\\frac{dy}{dx} - xy = 1$ is",
+    "options": [
+      "$-x$",
+      "$\\frac{x}{1 + x^2}$",
+      "$\\sqrt{1 - x^2}$",
+      "$\\frac{1}{2}\\log(1 - x^2)$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Standard form: $\\frac{dy}{dx} - \\frac{x}{1 - x^2}y = \\frac{1}{1 - x^2}$.",
+      "I.F. $= e^{\\int \\frac{-x}{1 - x^2}dx} = e^{\\frac{1}{2}\\log|1 - x^2|} = \\sqrt{1 - x^2}$."
+    ],
+    "hinglishMentorNote": "$1 - x^2$ ka derivative $-2x$ hai, toh $\\frac{1}{2}\\log(1 - x^2)$ exponential mein jaakar $\\sqrt{1 - x^2}$ ban jaata hai.",
+    "shortcutTrick": "$e^{\\frac{1}{2}\\log(1-x^2)} = \\sqrt{1 - x^2}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q48",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$\\tan^{-1} x + \\tan^{-1} y = c$ is the general solution of the differential equation:",
+    "options": [
+      "$\\frac{dy}{dx} = \\frac{1 + y^2}{1 + x^2}$",
+      "$\\frac{dy}{dx} = \\frac{1 + x^2}{1 + y^2}$",
+      "$(1 + x^2)\\,dy + (1 + y^2)\\,dx = 0$",
+      "$(1 + x^2)\\,dx + (1 + y^2)\\,dy = 0$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Differentiate $\\tan^{-1} x + \\tan^{-1} y = c$: $\\frac{dx}{1 + x^2} + \\frac{dy}{1 + y^2} = 0$.",
+      "Multiply by $(1 + x^2)(1 + y^2)$: $(1 + y^2)\\,dx + (1 + x^2)\\,dy = 0$."
+    ],
+    "hinglishMentorNote": "Cross-multiply karte hi $(1+x^2)dy + (1+y^2)dx = 0$ mil jaata hai.",
+    "shortcutTrick": "$\\frac{dx}{1+x^2} + \\frac{dy}{1+y^2} = 0$."
+  },
+  {
+    "id": "exemplar-12-math-09-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q49",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The differential equation $y\\frac{dy}{dx} + x = c$ represents:",
+    "options": [
+      "Family of hyperbolas",
+      "Family of parabolas",
+      "Family of ellipses",
+      "Family of circles"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Integrate $y\\,dy + x\\,dx = c\\,dx$: $\\frac{y^2}{2} + \\frac{x^2}{2} = cx + k \\implies x^2 + y^2 - 2cx - 2k = 0$, which represents a family of circles (centred on the $x$-axis)."
+    ],
+    "hinglishMentorNote": "$x^2$ aur $y^2$ ke coefficients equal hain aur $xy$ term nahi hai $\\implies$ circle!",
+    "shortcutTrick": "$x^2 + y^2 - 2cx = K \\implies$ circles."
+  },
+  {
+    "id": "exemplar-12-math-09-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q50",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The general solution of $e^x \\cos y\\,dx - e^x \\sin y\\,dy = 0$ is:",
+    "options": [
+      "$e^x \\cos y = k$",
+      "$e^x \\sin y = k$",
+      "$e^x = k\\cos y$",
+      "$e^x = k\\sin y$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Notice the LHS is the exact differential $d(e^x \\cos y) = 0$.",
+      "Integrating gives $e^x \\cos y = k$."
+    ],
+    "hinglishMentorNote": "Product rule check karo: $d(e^x \\cos y) = e^x \\cos y\\,dx - e^x \\sin y\\,dy$.",
+    "shortcutTrick": "$d(e^x\\cos y) = 0 \\implies e^x\\cos y = k$."
+  },
+  {
+    "id": "exemplar-12-math-09-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q51",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The degree of the differential equation $\\frac{d^2 y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^3 + 6y^5 = 0$ is:",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$5$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "The highest-order derivative is $\\frac{d^2 y}{dx^2}$, and its exponent is $1$, so the degree is $1$."
+    ],
+    "hinglishMentorNote": "Degree hamesha highest-order derivative ki power hoti hai.",
+    "shortcutTrick": "Highest derivative $y''$ has power $1$."
+  },
+  {
+    "id": "exemplar-12-math-09-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q52",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of $\\frac{dy}{dx} + y = e^{-x}$, $y(0) = 0$ is:",
+    "options": [
+      "$y = e^x(x - 1)$",
+      "$y = x e^{-x}$",
+      "$y = x e^{-x} + 1$",
+      "$y = (x + 1)e^{-x}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "I.F. $= e^x \\implies y e^x = \\int 1\\,dx = x + C$.",
+      "At $x = 0, y = 0$: $C = 0 \\implies y = x e^{-x}$."
+    ],
+    "hinglishMentorNote": "I.F. $= e^x$ se multiply karne par RHS $1$ ho jaata hai.",
+    "shortcutTrick": "Check $y(0) = 0$: only $x e^{-x}$ gives $0$ at $x=0$."
+  },
+  {
+    "id": "exemplar-12-math-09-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q53",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Integrating factor of the differential equation $\\frac{dy}{dx} + y\\tan x - \\sec x = 0$ is:",
+    "options": [
+      "$\\cos x$",
+      "$\\sec x$",
+      "$e^{\\cos x}$",
+      "$e^{\\sec x}$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Here $P(x) = \\tan x$, so I.F. $= e^{\\int \\tan x\\,dx} = \\sec x$."
+    ],
+    "hinglishMentorNote": "$\\int \\tan x\\,dx = \\log|\\sec x|$.",
+    "shortcutTrick": "$e^{\\log|\\sec x|} = \\sec x$."
+  },
+  {
+    "id": "exemplar-12-math-09-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q54",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of the differential equation $\\frac{dy}{dx} = \\frac{1 + y^2}{1 + x^2}$ is:",
+    "options": [
+      "$y = \\tan^{-1} x$",
+      "$y - x = k(1 + xy)$",
+      "$x = \\tan^{-1} y$",
+      "$\\tan(xy) = k$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$\\frac{dy}{1 + y^2} = \\frac{dx}{1 + x^2} \\implies \\tan^{-1} y - \\tan^{-1} x = C$.",
+      "Taking $\\tan$: $\\frac{y - x}{1 + xy} = \\tan C = k \\implies y - x = k(1 + xy)$."
+    ],
+    "hinglishMentorNote": "$\\tan^{-1} y - \\tan^{-1} x = \\tan^{-1}\\left(\\frac{y-x}{1+xy}\\right) = C$.",
+    "shortcutTrick": "$\\tan(\\tan^{-1} y - \\tan^{-1} x) = k \\implies y - x = k(1 + xy)$."
+  },
+  {
+    "id": "exemplar-12-math-09-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q55",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The integrating factor of the differential equation $\\frac{dy}{dx} + y = \\frac{1 + y}{x}$ is:",
+    "options": [
+      "$x e^x$",
+      "$x e^{-x}$",
+      "$\\frac{e^x}{x}$",
+      "$e^x$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Rewrite as $\\frac{dy}{dx} + \\left(1 - \\frac{1}{x}\\right)y = \\frac{1}{x}$.",
+      "I.F. $= e^{\\int (1 - 1/x)dx} = e^{x - \\log x} = \\frac{e^x}{x}$."
+    ],
+    "hinglishMentorNote": "Pehle RHS ke $y/x$ ko LHS par laana zaroori hai!",
+    "shortcutTrick": "$P(x) = 1 - \\frac{1}{x} \\implies \\text{I.F.} = \\frac{e^x}{x}$."
+  },
+  {
+    "id": "exemplar-12-math-09-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q56",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$y = a e^{mx} + b e^{-mx}$ satisfies which of the following differential equation?",
+    "options": [
+      "$\\frac{dy}{dx} + my = 0$",
+      "$\\frac{dy}{dx} - my = 0$",
+      "$\\frac{d^2 y}{dx^2} - m^2 y = 0$",
+      "$\\frac{d^2 y}{dx^2} + m^2 y = 0$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$y' = am e^{mx} - bm e^{-mx}$, and $y'' = m^2(a e^{mx} + b e^{-mx}) = m^2 y \\implies \\frac{d^2 y}{dx^2} - m^2 y = 0$."
+    ],
+    "hinglishMentorNote": "Characteristic roots $\\pm m \\implies r^2 - m^2 = 0$.",
+    "shortcutTrick": "Do baar differentiate karne par $m^2 y$ wapas aata hai."
+  },
+  {
+    "id": "exemplar-12-math-09-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q57",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of the differential equation $\\cos x\\sin y\\,dx + \\sin x\\cos y\\,dy = 0$ is:",
+    "options": [
+      "$\\frac{\\sin x}{\\sin y} = c$",
+      "$\\sin x \\sin y = c$",
+      "$\\sin x + \\sin y = c$",
+      "$\\cos x \\cos y = c$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Notice the LHS is $d(\\sin x \\sin y) = 0$, so $\\sin x \\sin y = c$."
+    ],
+    "hinglishMentorNote": "Product rule: $d(\\sin x \\sin y) = \\cos x\\sin y\\,dx + \\sin x\\cos y\\,dy$.",
+    "shortcutTrick": "$d(\\sin x \\sin y) = 0$."
+  },
+  {
+    "id": "exemplar-12-math-09-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q58",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of $x\\frac{dy}{dx} + y = e^x$ is:",
+    "options": [
+      "$y = \\frac{e^x}{x} + \\frac{k}{x}$",
+      "$y = x e^x + cx$",
+      "$y = x e^x + k$",
+      "$x = \\frac{e^y}{y} + \\frac{k}{y}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "LHS $= \\frac{d}{dx}(xy) = e^x \\implies xy = e^x + k \\implies y = \\frac{e^x}{x} + \\frac{k}{x}$."
+    ],
+    "hinglishMentorNote": "LHS seedha $(xy)'$ hai!",
+    "shortcutTrick": "$xy = \\int e^x\\,dx = e^x + k$."
+  },
+  {
+    "id": "exemplar-12-math-09-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q59",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The differential equation of the family of curves $x^2 + y^2 - 2ay = 0$, where $a$ is arbitrary constant, is:",
+    "options": [
+      "$(x^2 - y^2)\\frac{dy}{dx} = 2xy$",
+      "$2(x^2 + y^2)\\frac{dy}{dx} = xy$",
+      "$2(x^2 - y^2)\\frac{dy}{dx} = xy$",
+      "$(x^2 + y^2)\\frac{dy}{dx} = 2xy$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "From Q14, differentiating $x^2 + y^2 = 2ay$ and eliminating $2a = \\frac{x^2 + y^2}{y}$ yields $(x^2 - y^2)\\frac{dy}{dx} = 2xy$."
+    ],
+    "hinglishMentorNote": "Yeh Q14 wali hi circles family hai.",
+    "shortcutTrick": "$(x^2 - y^2)y' = 2xy$."
+  },
+  {
+    "id": "exemplar-12-math-09-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q60",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Family $y = Ax + A^3$ of curves will correspond to a differential equation of order",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "not defined"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "There is only $1$ arbitrary constant ($A$), so the order of the differential equation is $1$."
+    ],
+    "hinglishMentorNote": "Order = number of independent arbitrary constants $= 1$.",
+    "shortcutTrick": "One parameter $A \\implies$ order $1$."
+  },
+  {
+    "id": "exemplar-12-math-09-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q61",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The general solution of $\\frac{dy}{dx} = 2x e^{x^2 - y}$ is:",
+    "options": [
+      "$e^{x^2 - y} = c$",
+      "$e^{-y} + e^{x^2} = c$",
+      "$e^y = e^{x^2} + c$",
+      "$e^{x^2} + y = c$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Separate variables: $e^y\\,dy = 2x e^{x^2}\\,dx$.",
+      "Integrate both sides (putting $t = x^2$ on RHS): $e^y = e^{x^2} + c$."
+    ],
+    "hinglishMentorNote": "$e^{x^2 - y} = e^{x^2} \\cdot e^{-y}$ likhkar variables separate karo.",
+    "shortcutTrick": "$\\int e^y\\,dy = \\int 2x e^{x^2}\\,dx \\implies e^y = e^{x^2} + c$."
+  },
+  {
+    "id": "exemplar-12-math-09-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q62",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The curve for which the slope of the tangent at any point is equal to the ratio of the abscissa to the ordinate of the point is:",
+    "options": [
+      "an ellipse",
+      "parabola",
+      "circle",
+      "rectangular hyperbola"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given $\\frac{dy}{dx} = \\frac{x}{y} \\implies y\\,dy = x\\,dx \\implies y^2 - x^2 = c$, which is a rectangular hyperbola."
+    ],
+    "hinglishMentorNote": "$y^2 - x^2 = c$ ek rectangular hyperbola hota hai (eccentricity $\\sqrt{2}$).",
+    "shortcutTrick": "$y\\,dy = x\\,dx \\implies x^2 - y^2 = k$ (rectangular hyperbola)."
+  },
+  {
+    "id": "exemplar-12-math-09-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q63",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The general solution of the differential equation $\\frac{dy}{dx} = e^{x^2/2} + xy$ is:",
+    "options": [
+      "$y = c e^{-x^2/2}$",
+      "$y = c e^{x^2/2}$",
+      "$y = (x + c)e^{x^2/2}$",
+      "$y = (c - x)e^{x^2/2}$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Linear D.E.: $\\frac{dy}{dx} - xy = e^{x^2/2}$.",
+      "I.F. $= e^{-\\int x\\,dx} = e^{-x^2/2}$.",
+      "Solution: $y e^{-x^2/2} = \\int e^{x^2/2} e^{-x^2/2}\\,dx = \\int 1\\,dx = x + c \\implies y = (x + c)e^{x^2/2}$."
+    ],
+    "hinglishMentorNote": "I.F. $= e^{-x^2/2}$ se multiply karne par RHS $1$ ho jaata hai.",
+    "shortcutTrick": "I.F. $= e^{-x^2/2} \\implies y e^{-x^2/2} = x + c$."
+  },
+  {
+    "id": "exemplar-12-math-09-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q64",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of the equation $(2y - 1)\\,dx - (2x + 3)\\,dy = 0$ is:",
+    "options": [
+      "$\\frac{2x - 1}{2y + 3} = k$",
+      "$\\frac{2y + 1}{2x - 3} = k$",
+      "$\\frac{2x + 3}{2y - 1} = k$",
+      "$\\frac{2x - 1}{2y - 1} = k$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Separate variables: $\\frac{dx}{2x + 3} = \\frac{dy}{2y - 1}$.",
+      "Integrate: $\\frac{1}{2}\\log|2x + 3| = \\frac{1}{2}\\log|2y - 1| + C \\implies \\frac{2x + 3}{2y - 1} = k$."
+    ],
+    "hinglishMentorNote": "Dono taraf $1/2$ factor cancel ho jaata hai.",
+    "shortcutTrick": "$\\log|2x+3| - \\log|2y-1| = \\log k$."
+  },
+  {
+    "id": "exemplar-12-math-09-q65",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q65",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The differential equation for which $y = a\\cos x + b\\sin x$ is a solution, is:",
+    "options": [
+      "$\\frac{d^2 y}{dx^2} + y = 0$",
+      "$\\frac{d^2 y}{dx^2} - y = 0$",
+      "$\\frac{d^2 y}{dx^2} + (a + b)y = 0$",
+      "$\\frac{d^2 y}{dx^2} + (a - b)y = 0$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Differentiating twice gives $\\frac{d^2 y}{dx^2} = -a\\cos x - b\\sin x = -y \\implies \\frac{d^2 y}{dx^2} + y = 0$."
+    ],
+    "hinglishMentorNote": "Differential equation mein arbitrary constants $a, b$ nahi rehne chahiye.",
+    "shortcutTrick": "$y'' = -y \\implies y'' + y = 0$."
+  },
+  {
+    "id": "exemplar-12-math-09-q66",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q66",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of $\\frac{dy}{dx} + y = e^{-x}$, $y(0) = 0$ is:",
+    "options": [
+      "$y = e^{-x}(x - 1)$",
+      "$y = x e^x$",
+      "$y = x e^{-x} + 1$",
+      "$y = x e^{-x}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "I.F. $= e^x \\implies y e^x = \\int 1\\,dx = x + C$. With $y(0) = 0$, $C = 0$, so $y = x e^{-x}$."
+    ],
+    "hinglishMentorNote": "Option (D) hi $y(0) = 0$ aur D.E. dono ko satisfy karta hai.",
+    "shortcutTrick": "I.F. $= e^x \\implies y e^x = x$."
+  },
+  {
+    "id": "exemplar-12-math-09-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q67",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The order and degree of the differential equation $\\left(\\frac{d^3 y}{dx^3}\\right)^2 - 3\\frac{d^2 y}{dx^2} + 2\\left(\\frac{dy}{dx}\\right)^4 = y^4$ are:",
+    "options": [
+      "$1, 4$",
+      "$3, 4$",
+      "$2, 4$",
+      "$3, 2$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Highest-order derivative is $\\frac{d^3 y}{dx^3}$ (order $3$), and its power is $2$ (degree $2$)."
+    ],
+    "hinglishMentorNote": "Order $3$ aur uski power $2$ hai.",
+    "shortcutTrick": "Order $= 3$, degree $= 2$."
+  },
+  {
+    "id": "exemplar-12-math-09-q68",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q68",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The order and degree of the differential equation $\\left[1 + \\left(\\frac{dy}{dx}\\right)^2\\right]^2 = \\frac{d^2 y}{dx^2}$ are:",
+    "options": [
+      "$2, \\frac{3}{2}$",
+      "$2, 3$",
+      "$2, 1$",
+      "$3, 4$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "The equation $\\left[1 + \\left(\\frac{dy}{dx}\\right)^2\\right]^2 = \\frac{d^2 y}{dx^2}$ is already a polynomial in derivatives.",
+      "The highest-order derivative $\\frac{d^2 y}{dx^2}$ has order $2$ and exponent $1$, so order $= 2$, degree $= 1$."
+    ],
+    "hinglishMentorNote": "Highest derivative $\\frac{d^2y}{dx^2}$ ki power $1$ hai, isliye degree $1$ hai.",
+    "shortcutTrick": "Order $= 2$, degree $= 1$."
+  },
+  {
+    "id": "exemplar-12-math-09-q69",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q69",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The differential equation of the family of curves $y^2 = 4a(x + a)$ is:",
+    "options": [
+      "$y^2 = 4\\frac{dy}{dx}\\left(x + \\frac{dy}{dx}\\right)$",
+      "$2y\\frac{dy}{dx} = 4a$",
+      "$y\\frac{d^2 y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^2 = 0$",
+      "$2x\\frac{dy}{dx} + y\\left(\\frac{dy}{dx}\\right)^2 - y = 0$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Differentiate $y^2 = 4a(x + a)$: $2y y' = 4a \\implies a = \\frac{y y'}{2}$.",
+      "Substitute into $y^2 = 4a(x + a)$: $y^2 = 2y y'\\left(x + \\frac{y y'}{2}\\right) \\implies y = 2x y' + y(y')^2 \\implies 2x\\frac{dy}{dx} + y\\left(\\frac{dy}{dx}\\right)^2 - y = 0$."
+    ],
+    "hinglishMentorNote": "$4a = 2y y'$ put karke $a$ ko eliminate karo.",
+    "shortcutTrick": "Substitute $2a = y y'$ into $y^2 = 4ax + 4a^2$."
+  },
+  {
+    "id": "exemplar-12-math-09-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q70",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following is the general solution of $\\frac{d^2 y}{dx^2} - 2\\frac{dy}{dx} + y = 0$?",
+    "options": [
+      "$y = (Ax + B)e^x$",
+      "$y = (Ax + B)e^{-x}$",
+      "$y = A e^x + B e^{-x}$",
+      "$y = A\\cos x + B\\sin x$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Characteristic equation: $m^2 - 2m + 1 = (m - 1)^2 = 0 \\implies m = 1, 1$ (repeated root).",
+      "Hence the general solution is $y = (Ax + B)e^x$."
+    ],
+    "hinglishMentorNote": "Repeated root $m = 1$ ke liye $(Ax + B)e^x$ solution hota hai.",
+    "shortcutTrick": "$(m - 1)^2 = 0 \\implies y = (Ax + B)e^x$."
+  },
+  {
+    "id": "exemplar-12-math-09-q71",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q71",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "General solution of $\\frac{dy}{dx} + y\\tan x = \\sec x$ is:",
+    "options": [
+      "$y\\sec x = \\tan x + c$",
+      "$y\\tan x = \\sec x + c$",
+      "$\\tan x = y\\tan x + c$",
+      "$x\\sec x = \\tan y + c$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "I.F. $= e^{\\int \\tan x\\,dx} = \\sec x$.",
+      "Solution: $y\\sec x = \\int \\sec^2 x\\,dx = \\tan x + c$."
+    ],
+    "hinglishMentorNote": "I.F. $= \\sec x$ se multiply karte hi RHS $\\sec^2 x$ ban jaata hai.",
+    "shortcutTrick": "$y\\sec x = \\int \\sec^2 x\\,dx = \\tan x + c$."
+  },
+  {
+    "id": "exemplar-12-math-09-q72",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q72",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Solution of the differential equation $\\frac{dy}{dx} + \\frac{y}{x} = \\sin x$ is:",
+    "options": [
+      "$x(y + \\cos x) = \\sin x + c$",
+      "$x(y - \\cos x) = \\sin x + c$",
+      "$xy\\cos x = \\sin x + c$",
+      "$x(y + \\cos x) = \\cos x + c$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Multiply by $x$ (I.F. $= x$): $\\frac{d}{dx}(xy) = x\\sin x$.",
+      "Integrate by parts: $xy = -x\\cos x + \\sin x + c \\implies x(y + \\cos x) = \\sin x + c$."
+    ],
+    "hinglishMentorNote": "$\\int x\\sin x\\,dx = -x\\cos x + \\sin x + c$.",
+    "shortcutTrick": "$xy = \\sin x - x\\cos x + c$."
+  },
+  {
+    "id": "exemplar-12-math-09-q73",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q73",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The general solution of the differential equation $(e^x + 1)y\\,dy = (y + 1)e^x\\,dx$ is:",
+    "options": [
+      "$(y + 1) = k(e^x + 1)$",
+      "$y + 1 = e^x + 1 + k$",
+      "$y = \\log\\{k(y + 1)(e^x + 1)\\}$",
+      "$y = \\log\\left\\{\\frac{e^x + 1}{y + 1}\\right\\} + k$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Separate variables: $\\frac{y}{y + 1}\\,dy = \\frac{e^x}{e^x + 1}\\,dx \\implies \\left(1 - \\frac{1}{y + 1}\\right)dy = \\frac{e^x}{e^x + 1}\\,dx$.",
+      "Integrate: $y - \\log|y + 1| = \\log(e^x + 1) + \\log k \\implies y = \\log\\{k(y + 1)(e^x + 1)\\}$."
+    ],
+    "hinglishMentorNote": "$\\frac{y}{y+1} = 1 - \\frac{1}{y+1}$ likhkar integrate karo.",
+    "shortcutTrick": "$y = \\log|y+1| + \\log(e^x+1) + \\log k$."
+  },
+  {
+    "id": "exemplar-12-math-09-q74",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q74",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of the differential equation $\\frac{dy}{dx} = e^{x - y} + x^2 e^{-y}$ is:",
+    "options": [
+      "$y = e^{x - y} - x^2 e^{-y} + c$",
+      "$e^y - e^x = \\frac{x^3}{3} + c$",
+      "$e^x + e^y = \\frac{x^3}{3} + c$",
+      "$e^x - e^y = \\frac{x^3}{3} + c$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Multiply by $e^y$: $e^y\\,dy = (e^x + x^2)\\,dx$.",
+      "Integrate: $e^y = e^x + \\frac{x^3}{3} + c \\implies e^y - e^x = \\frac{x^3}{3} + c$."
+    ],
+    "hinglishMentorNote": "$e^y$ se multiply karte hi variables separate ho jaate hain.",
+    "shortcutTrick": "$e^y = e^x + x^3/3 + c$."
+  },
+  {
+    "id": "exemplar-12-math-09-q75",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q75",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of the differential equation $\\frac{dy}{dx} + \\frac{2xy}{1 + x^2} = \\frac{1}{(1 + x^2)^2}$ is:",
+    "options": [
+      "$y(1 + x^2) = c + \\tan^{-1} x$",
+      "$\\frac{y}{1 + x^2} = c + \\tan^{-1} x$",
+      "$y\\log(1 + x^2) = c + \\tan^{-1} x$",
+      "$y(1 + x^2) = c + \\sin^{-1} x$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "I.F. $= e^{\\int \\frac{2x}{1+x^2}dx} = 1 + x^2$.",
+      "Solution: $y(1 + x^2) = \\int \\frac{1}{1 + x^2}\\,dx = \\tan^{-1} x + c$."
+    ],
+    "hinglishMentorNote": "I.F. $= 1 + x^2$ se multiply karne par RHS $\\frac{1}{1 + x^2}$ bachta hai.",
+    "shortcutTrick": "$y(1+x^2) = \\int \\frac{dx}{1+x^2} = \\tan^{-1} x + c$."
+  },
+  {
+    "id": "exemplar-12-math-09-q76",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q76",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blanks:\n(i) The degree of $\\frac{d^2 y}{dx^2} + e^{dy/dx} = 0$ is ______.\n(ii) The degree of $\\left(\\frac{dy}{dx}\\right)^2 + \\sin\\left(\\frac{dy}{dx}\\right) = x$ is ______.\n(iii) Number of arbitrary constants in general solution of 3rd-order D.E. is ______.\n(iv) $\\frac{dy}{dx} + \\frac{y}{x\\log x} = \\frac{1}{x}$ is of the type ______.\n(v) General solution of $\\frac{dx}{dy} + P_1 x = Q_1$ is ______.\n(vi) Solution of $x\\,dy + y\\,dx = x^2\\,dx$ is ______.\n(vii) Solution of $(1 + x^2)\\frac{dy}{dx} + 2xy - 4x^2 = 0$ is ______.\n(viii) Solution of $y\\,dx + (x + xy)\\,dy = 0$ is ______.\n(ix) General solution of $\\frac{dy}{dx} + y = \\sin x$ is ______.\n(x) Solution of $\\cot y\\,dx = x\\,dy$ is ______.\n(xi) Integrating factor of $\\frac{dy}{dx} + y = \\frac{1 + y}{x}$ is ______.",
+    "numericalAnswer": "(i) not defined, (ii) not defined, (iii) $3$, (iv) $\\frac{dy}{dx} + Py = Q$, (v) $x\\,e^{\\int P_1 dy} = \\int Q_1 e^{\\int P_1 dy}\\,dy + c$, (vi) $xy = \\frac{x^3}{3} + c$, (vii) $y(1 + x^2) = \\frac{4x^3}{3} + c$, (viii) $xy = A e^{-y}$, (ix) $y = c e^{-x} + \\frac{\\sin x - \\cos x}{2}$, (x) $x = c\\sec y$, (xi) $\\frac{e^x}{x}$",
+    "solutionSteps": [
+      "(i)-(ii) Equations with $e^{dy/dx}$ or transcendental functions of $y'$ have undefined degree.",
+      "(iii) Order $n$ D.E. has $n = 3$ arbitrary constants in its general solution.",
+      "(iv)-(v) Standard first-order linear D.E. forms.",
+      "(vi)-(xi) Solved by exact differentials, separation of variables, and integrating factors ($1+x^2$, $e^x/x$)."
+    ],
+    "hinglishMentorNote": "Yeh 11 fill-in-the-blanks poore chapter (order/degree, linear D.E., separable, I.F.) ka quick revision hain.",
+    "shortcutTrick": "Match each part with its standard D.E. type."
+  },
+  {
+    "id": "exemplar-12-math-09-q77",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-09",
+    "chapterName": "Differential Equations",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 9 · Q77",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False for each:\n(i) I.F. of $\\frac{dx}{dy} + P_1 x = Q_1$ is $e^{\\int P_1 dy}$.\n(ii) Solution of $\\frac{dx}{dy} + P_1 x = Q_1$ is $x(\\text{I.F.}) = \\int Q_1(\\text{I.F.})\\,dy + c$.\n(iii) Substitution for homogeneous $\\frac{dy}{dx} = f(x, y)$ is $y = vx$.\n(iv) Substitution for homogeneous $\\frac{dx}{dy} = g(x, y)$ is $x = vy$.\n(v) Number of arbitrary constants in the particular solution of a 2nd-order D.E. is two.\n(vi) D.E. of $x^2 + (y - a)^2 = a^2$ has order two.\n(vii) Solution of $\\frac{dy}{dx} = \\left(\\frac{y}{x}\\right)^{1/3}$ is $y^{2/3} - x^{2/3} = c$.\n(viii) D.E. of $y = e^x(A\\cos x + B\\sin x)$ is $\\frac{d^2 y}{dx^2} - 2\\frac{dy}{dx} + 2y = 0$.\n(ix) Solution of $\\frac{dy}{dx} = \\frac{x + 2y}{x}$ is $x + y = kx^2$.\n(x) Solution of $x\\,dy = y\\,dx + x\\tan\\left(\\frac{y}{x}\\right)dx$ is $\\sin\\left(\\frac{y}{x}\\right) = cx$.\n(xi) D.E. of all non-horizontal lines in a plane is $\\frac{d^2 x}{dy^2} = 0$.",
+    "numericalAnswer": "(i) True, (ii) True, (iii) True, (iv) True, (v) False, (vi) False, (vii) True, (viii) True, (ix) True, (x) True, (xi) True",
+    "solutionSteps": [
+      "(i)-(iv) Standard definitions for linear and homogeneous D.E.s: all True.",
+      "(v) Particular solution has $0$ arbitrary constants (False).",
+      "(vi) Only one arbitrary constant $a$, so order is $1$ (False).",
+      "(vii)-(xi) Direct integration / differentiation confirms all five are True."
+    ],
+    "hinglishMentorNote": "Part (v) aur (vi) traps hain: particular solution mein $0$ constants hote hain aur 1-parameter family ka order $1$ hota hai.",
+    "shortcutTrick": "(v) and (vi) are False; all remaining 9 statements are True."
+  }
+]

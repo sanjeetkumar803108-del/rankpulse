@@ -1,0 +1,1003 @@
+[
+  {
+    "id": "exemplar-11-math-12-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Locate the following points in 3D space (state their octant/signs): (i) $(1, -1, 3)$ (ii) $(-1, 2, 4)$ (iii) $(-2, -4, -7)$ (iv) $(-4, 2, -5)$.",
+    "numericalAnswer": "(i) Octant IV (ii) Octant II (iii) Octant VII (iv) Octant VI",
+    "solutionSteps": [
+      "(i) $(+, -, +)$ lies in Octant IV.",
+      "(ii) $(-, +, +)$ lies in Octant II.",
+      "(iii) $(-, -, -)$ lies in Octant VII.",
+      "(iv) $(-, +, -)$ lies in Octant VI."
+    ],
+    "hinglishMentorNote": "Sign table: $z > 0$ ke liye I–IV (standard 2D quadrants), aur $z < 0$ ke liye unhi ke niche V–VIII!",
+    "shortcutTrick": "Use 2D quadrant for $(x, y)$ and add $4$ if $z < 0$."
+  },
+  {
+    "id": "exemplar-11-math-12-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Name the octant in which each of the following points lies: (i) $(1, 2, 3)$ (ii) $(4, -2, 3)$ (iii) $(4, -2, -5)$ (iv) $(4, 2, -5)$ (v) $(-4, 2, 5)$ (vi) $(-3, -1, 6)$ (vii) $(2, -4, -7)$ (viii) $(-4, 2, -5)$.",
+    "numericalAnswer": "(i) I (ii) IV (iii) VIII (iv) V (v) II (vi) III (vii) VIII (viii) VI",
+    "solutionSteps": [
+      "(i) $(+,+,+) \\to$ I; (ii) $(+,-,+) \\to$ IV; (iii) $(+,-,-) \\to$ VIII; (iv) $(+,+,-) \\to$ V.",
+      "(v) $(-,+,+) \\to$ II; (vi) $(-,-,+) \\to$ III; (vii) $(+,-,-) \\to$ VIII; (viii) $(-,+,-) \\to$ VI."
+    ],
+    "hinglishMentorNote": "Agar $(x, y)$ quadrant $Q$ mein hai aur $z < 0$ hai toh octant $Q + 4$ hota hai!",
+    "shortcutTrick": "Octant $= \\text{Quadrant}(x,y) + (z < 0 ? 4 : 0)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A, B, C$ be the feet of perpendiculars from a point $P$ on the $x, y, z$-axes respectively. Find the coordinates of $A, B$ and $C$ when $P$ is: (i) $(3, 4, 2)$ (ii) $(-5, 3, 7)$ (iii) $(4, -3, -5)$.",
+    "numericalAnswer": "(i) (3,0,0),(0,4,0),(0,0,2) (ii) (-5,0,0),(0,3,0),(0,0,7) (iii) (4,0,0),(0,-3,0),(0,0,-5)",
+    "solutionSteps": [
+      "Foot on $x$-axis keeps $x$ and sets $y = z = 0$; similarly for $y$-axis and $z$-axis.",
+      "(i) $(3, 0, 0), (0, 4, 0), (0, 0, 2)$.",
+      "(ii) $(-5, 0, 0), (0, 3, 0), (0, 0, 7)$.",
+      "(iii) $(4, 0, 0), (0, -3, 0), (0, 0, -5)$ (note sign of $z$ is $-5$)."
+    ],
+    "hinglishMentorNote": "Purane JSON mein (iii) ka $z$-coordinate `+5` likha tha, jabki sahi `−5` hai!",
+    "shortcutTrick": "Keep only the coordinate corresponding to that axis."
+  },
+  {
+    "id": "exemplar-11-math-12-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A, B, C$ be the feet of perpendiculars from a point $P$ on the $xy, yz$ and $zx$-planes respectively. Find $A, B, C$ when $P$ is: (i) $(3, 4, 5)$ (ii) $(-5, 3, 7)$ (iii) $(4, -3, -5)$.",
+    "numericalAnswer": "(i) (3,4,0),(0,4,5),(3,0,5) (ii) (-5,3,0),(0,3,7),(-5,0,7) (iii) (4,-3,0),(0,-3,-5),(4,0,-5)",
+    "solutionSteps": [
+      "Foot on $xy$-plane sets $z = 0$; on $yz$-plane sets $x = 0$; on $zx$-plane sets $y = 0$.",
+      "(i) $(3, 4, 0), (0, 4, 5), (3, 0, 5)$.",
+      "(ii) $(-5, 3, 0), (0, 3, 7), (-5, 0, 7)$.",
+      "(iii) $(4, -3, 0), (0, -3, -5), (4, 0, -5)$."
+    ],
+    "hinglishMentorNote": "Plane ke naam mein jo coordinate missing ho (jaise $xy$-plane mein $z$), usko $0$ kar do.",
+    "shortcutTrick": "Zero out the coordinate absent from the plane name."
+  },
+  {
+    "id": "exemplar-11-math-12-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "How far apart are the points $(2, 0, 0)$ and $(-3, 0, 0)$?",
+    "numericalAnswer": "5 units",
+    "solutionSteps": [
+      "Distance $= \\sqrt{(-3 - 2)^2 + 0 + 0} = 5$ units."
+    ],
+    "hinglishMentorNote": "Dono points $x$-axis par hain, toh distance $|2 - (-3)| = 5$.",
+    "shortcutTrick": "$|2 - (-3)| = 5$."
+  },
+  {
+    "id": "exemplar-11-math-12-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the distance from the origin to $(6, 6, 7)$.",
+    "numericalAnswer": "11",
+    "solutionSteps": [
+      "Distance $= \\sqrt{6^2 + 6^2 + 7^2} = \\sqrt{36 + 36 + 49} = \\sqrt{121} = 11$."
+    ],
+    "hinglishMentorNote": "$36 + 36 + 49 = 121 \\implies \\sqrt{121} = 11$.",
+    "shortcutTrick": "$\\sqrt{121} = 11$."
+  },
+  {
+    "id": "exemplar-11-math-12-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that if $x^2 + y^2 = 1$, then the point $(x, y, \\sqrt{1 - x^2 - y^2})$ is at a distance $1$ unit from the origin.",
+    "numericalAnswer": "Proven: distance = 1",
+    "solutionSteps": [
+      "Distance from $(0, 0, 0)$ $= \\sqrt{x^2 + y^2 + (\\sqrt{1 - x^2 - y^2})^2} = \\sqrt{x^2 + y^2 + 1 - x^2 - y^2} = 1$."
+    ],
+    "hinglishMentorNote": "Actually yeh identity kisi bhi $(x, y)$ with $x^2 + y^2 \\le 1$ ke liye true hai (aur $x^2+y^2=1$ par $z=0$).",
+    "shortcutTrick": "$x^2 + y^2 + (1 - x^2 - y^2) = 1$."
+  },
+  {
+    "id": "exemplar-11-math-12-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the points $A(1, -1, 3)$, $B(2, -4, 5)$ and $C(5, -13, 11)$ are collinear.",
+    "numericalAnswer": "Proven: AB + BC = AC (AB = √14, BC = 3√14, AC = 4√14)",
+    "solutionSteps": [
+      "$AB = \\sqrt{1^2 + (-3)^2 + 2^2} = \\sqrt{14}$.",
+      "$BC = \\sqrt{3^2 + (-9)^2 + 6^2} = \\sqrt{126} = 3\\sqrt{14}$.",
+      "$AC = \\sqrt{4^2 + (-12)^2 + 8^2} = \\sqrt{224} = 4\\sqrt{14} = AB + BC$. Hence collinear."
+    ],
+    "hinglishMentorNote": "Direction ratios $(1, -3, 2)$ aur $(3, -9, 6)$ proportional hain, ya $AB + BC = AC$ dikha do.",
+    "shortcutTrick": "$\\vec{BC} = 3\\vec{AB}$."
+  },
+  {
+    "id": "exemplar-11-math-12-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Three consecutive vertices of a parallelogram $ABCD$ are $A(6, -2, 4)$, $B(2, 4, -8)$, $C(-2, 2, 4)$. Find the coordinates of the fourth vertex $D$.",
+    "numericalAnswer": "(2, -4, 16)",
+    "solutionSteps": [
+      "Midpoint of $AC$ equals midpoint of $BD$: $D = A + C - B = (6 - 2 - 2, -2 + 2 - 4, 4 + 4 - (-8)) = (2, -4, 16)$."
+    ],
+    "hinglishMentorNote": "Parallelogram ka sabse fast shortcut: $D = A + C - B$!",
+    "shortcutTrick": "$D = A + C - B = (2, -4, 16)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the triangle $ABC$ with vertices $A(0, 4, 1)$, $B(2, 3, -1)$ and $C(4, 5, 0)$ is right-angled.",
+    "numericalAnswer": "Proven: AB² + BC² = AC² (9 + 9 = 18)",
+    "solutionSteps": [
+      "$AB^2 = 2^2 + (-1)^2 + (-2)^2 = 9$.",
+      "$BC^2 = 2^2 + 2^2 + 1^2 = 9$.",
+      "$AC^2 = 4^2 + 1^2 + (-1)^2 = 18 = AB^2 + BC^2$. Right-angled at $B$."
+    ],
+    "hinglishMentorNote": "$AB^2 = 9, BC^2 = 9, AC^2 = 18 \\implies AB^2 + BC^2 = AC^2$ (isosceles right triangle!).",
+    "shortcutTrick": "$9 + 9 = 18$ (right-angled at $B$)."
+  },
+  {
+    "id": "exemplar-11-math-12-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the third vertex of a triangle whose centroid is the origin and two vertices are $(2, 4, 6)$ and $(0, -2, -5)$.",
+    "numericalAnswer": "(-2, -2, -1)",
+    "solutionSteps": [
+      "Sum of vertices $= 3(0, 0, 0) = (0, 0, 0) \\implies (x, y, z) = -(2 + 0, 4 - 2, 6 - 5) = (-2, -2, -1)$."
+    ],
+    "hinglishMentorNote": "Centroid $(0,0,0)$ matlab teeno vertices ka sum $(0,0,0)$!",
+    "shortcutTrick": "$C = -(A + B) = (-2, -2, -1)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the centroid of a triangle, the mid-points of whose sides are $D(1, 2, -3)$, $E(3, 0, 1)$ and $F(-1, 1, -4)$.",
+    "numericalAnswer": "(1, 1, -2)",
+    "solutionSteps": [
+      "Centroid of $\\triangle ABC$ equals centroid of midpoint triangle $\\triangle DEF$: $\\left(\\frac{1 + 3 - 1}{3}, \\frac{2 + 0 + 1}{3}, \\frac{-3 + 1 - 4}{3}\\right) = (1, 1, -2)$."
+    ],
+    "hinglishMentorNote": "Triangle aur uske midpoints wale triangle ka centroid hamesha SAME hota hai!",
+    "shortcutTrick": "Average of $D, E, F$: $(1, 1, -2)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The mid-points of the sides of a triangle are $(5, 7, 11)$, $(0, 8, 5)$ and $(2, 3, -1)$. Find its vertices.",
+    "numericalAnswer": "(-3, 4, -7), (7, 2, 5), (3, 12, 17)",
+    "solutionSteps": [
+      "Vertices from midpoints $D, E, F$ are $D + F - E$, $D + E - F$, $E + F - D$.",
+      "$A = (0 + 2 - 5, 8 + 3 - 7, 5 - 1 - 11) = (-3, 4, -7)$.",
+      "$B = (5 + 2 - 0, 7 + 3 - 8, 11 - 1 - 5) = (7, 2, 5)$.",
+      "$C = (5 + 0 - 2, 7 + 8 - 3, 11 + 5 - (-1)) = (3, 12, 17)$."
+    ],
+    "hinglishMentorNote": "Dhyan rakhna: $5 + 0 - 2 = +3$ hota hai (`-3` nahi — purane JSON mein `-3, 12, 17` likha tha)!",
+    "shortcutTrick": "Each vertex $= \\text{sum of adjacent midpoints} - \\text{opposite midpoint}$."
+  },
+  {
+    "id": "exemplar-11-math-12-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Three vertices of a parallelogram $ABCD$ are $A(1, 2, 3)$, $B(-1, -2, -1)$ and $C(2, 3, 2)$. Find the fourth vertex $D$.",
+    "numericalAnswer": "(4, 7, 6)",
+    "solutionSteps": [
+      "$D = A + C - B = (1 + 2 - (-1), 2 + 3 - (-2), 3 + 2 - (-1)) = (4, 7, 6)$."
+    ],
+    "hinglishMentorNote": "$D = A + C - B = (4, 7, 6)$.",
+    "shortcutTrick": "$D = A + C - B = (4, 7, 6)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the coordinates of the points which trisect the line segment joining the points $A(2, 1, -3)$ and $B(5, -8, 3)$.",
+    "numericalAnswer": "(3, -2, -1) and (4, -5, 1)",
+    "solutionSteps": [
+      "Ratio $1:2$: $\\left(\\frac{5 + 4}{3}, \\frac{-8 + 2}{3}, \\frac{3 - 6}{3}\\right) = (3, -2, -1)$.",
+      "Ratio $2:1$: $\\left(\\frac{10 + 2}{3}, \\frac{-16 + 1}{3}, \\frac{6 - 3}{3}\\right) = (4, -5, 1)$."
+    ],
+    "hinglishMentorNote": "Difference $(3, -9, 6)$ ko $3$ se divide karo: step $= (1, -3, 2)$. Add karte jaao!",
+    "shortcutTrick": "Step $= \\frac{B - A}{3} = (1, -3, 2) \\implies (3, -2, -1), (4, -5, 1)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the origin is the centroid of a triangle $ABC$ having vertices $A(a, 1, 3)$, $B(-2, b, -5)$ and $C(4, 7, c)$, find the values of $a, b, c$.",
+    "numericalAnswer": "a = -2, b = -8, c = 2",
+    "solutionSteps": [
+      "$a - 2 + 4 = 0 \\implies a = -2$; $1 + b + 7 = 0 \\implies b = -8$; $3 - 5 + c = 0 \\implies c = 2$."
+    ],
+    "hinglishMentorNote": "Har coordinate ka sum $0$ kar do.",
+    "shortcutTrick": "Set sum of each coordinate $= 0$."
+  },
+  {
+    "id": "exemplar-11-math-12-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Let $A(2, 2, -3)$, $B(5, 6, 9)$ and $C(2, 7, 9)$ be the vertices of a triangle. The internal bisector of angle $A$ meets $BC$ at $D$. Find the coordinates of $D$.",
+    "numericalAnswer": "(4, 19/3, 9) (Wait: AB = 13, AC = 13 -> midpoint (7/2, 13/2, 9)!)",
+    "solutionSteps": [
+      "$AB = \\sqrt{3^2 + 4^2 + 12^2} = 13$ and $AC = \\sqrt{0^2 + 5^2 + 12^2} = 13$.",
+      "By Angle Bisector Theorem, $\\frac{BD}{DC} = \\frac{AB}{AC} = 1 : 1$, so $D$ is the midpoint of $BC$.",
+      "$D = \\left(\\frac{5 + 2}{2}, \\frac{6 + 7}{2}, \\frac{9 + 9}{2}\\right) = \\left(\\frac{7}{2}, \\frac{13}{2}, 9\\right)$."
+    ],
+    "hinglishMentorNote": "$AB = 13$ aur $AC = 13$ equal hain! Isliye bisector $D$ sidha $BC$ ka midpoint $(\\frac{7}{2}, \\frac{13}{2}, 9)$ hoga.",
+    "shortcutTrick": "$AB = AC = 13 \\implies D = \\text{midpoint}(B, C) = (7/2, 13/2, 9)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the three points $A(2, 3, 4)$, $B(-1, 2, -3)$ and $C(-4, 1, -10)$ are collinear and find the ratio in which $C$ divides $AB$.",
+    "numericalAnswer": "2 : 1 externally",
+    "solutionSteps": [
+      "Notice $B = \\frac{A + C}{2}$ is the midpoint of $AC$! Hence $A, B, C$ are collinear.",
+      "Since $B$ is the midpoint of $AC$, $AC : BC = 2 : 1$, so $C$ divides $AB$ externally in the ratio $2 : 1$."
+    ],
+    "hinglishMentorNote": "$B$ exactly $A$ aur $C$ ka midpoint hai, matlab $C$ segment $AB$ ko $2:1$ externally divide karta hai.",
+    "shortcutTrick": "$B = \\frac{A+C}{2} \\implies C$ divides $AB$ in $2:1$ externally."
+  },
+  {
+    "id": "exemplar-11-math-12-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The mid-points of the sides of a triangle are $(1, 5, -1)$, $(0, 4, -2)$ and $(2, 3, 4)$. Find its vertices and also find the centroid of the triangle.",
+    "numericalAnswer": "Vertices: (3, 4, 5), (-1, 6, -7), (1, 2, 3); Centroid: (1, 4, 1/3)",
+    "solutionSteps": [
+      "Using $D + F - E$ etc.: vertices are $(3, 4, 5)$, $(-1, 6, -7)$, and $(1, 2, 3)$.",
+      "Centroid $= \\left(\\frac{1 + 0 + 2}{3}, \\frac{5 + 4 + 3}{3}, \\frac{-1 - 2 + 4}{3}\\right) = \\left(1, 4, \\frac{1}{3}\\right)$."
+    ],
+    "hinglishMentorNote": "Centroid direct midpoints ke average se $(1, 4, 1/3)$ mil jaata hai.",
+    "shortcutTrick": "Centroid $=$ average of the 3 midpoints."
+  },
+  {
+    "id": "exemplar-11-math-12-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that the points $(0, -1, -7)$, $(2, 1, -9)$ and $(6, 5, -13)$ are collinear. Find the ratio in which the first point divides the join of the other two.",
+    "numericalAnswer": "1 : 3 externally",
+    "solutionSteps": [
+      "Direction ratios: $B - A = (2, 2, -2)$ and $C - B = (4, 4, -4) = 2(B - A)$, so collinear.",
+      "$A$ divides $BC$ in ratio $AB : AC = 1 : 3$ externally (since $B$ is between $A$ and $C$ with $BC = 2AB$)."
+    ],
+    "hinglishMentorNote": "$AB : BC = 1 : 2$ hai aur $A$ bahar hai, toh $AB : AC = 1 : 3$ externally.",
+    "shortcutTrick": "$\\frac{0 - 2}{2 - 6} = \\frac{-2}{-4}$? Wait: $\\frac{2 - 0}{6 - 0} = \\frac{1}{3}$ externally."
+  },
+  {
+    "id": "exemplar-11-math-12-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "What are the coordinates of the vertices of a cube whose edge is $2$ units, one of whose vertices coincides with the origin and the three edges passing through the origin coincide with the positive direction of the axes?",
+    "numericalAnswer": "(0,0,0), (2,0,0), (0,2,0), (0,0,2), (2,2,0), (0,2,2), (2,0,2), (2,2,2)",
+    "solutionSteps": [
+      "All $8$ combinations $(x, y, z)$ with $x, y, z \\in \\{0, 2\\}$."
+    ],
+    "hinglishMentorNote": "Har coordinate $0$ ya $2$ ho sakta hai, toh $2^3 = 8$ vertices banenge.",
+    "shortcutTrick": "All $8$ choices in $\\{0, 2\\}^3$."
+  },
+  {
+    "id": "exemplar-11-math-12-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q22",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The distance of point $P(3, 4, 5)$ from the $yz$-plane is:",
+    "options": [
+      "3 units",
+      "4 units",
+      "5 units",
+      "550"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Distance from $yz$-plane is $|x| = 3$ units (Option A)."
+    ],
+    "hinglishMentorNote": "$yz$-plane se doori $|x| = 3$ hoti hai.",
+    "shortcutTrick": "Distance from $yz$-plane $= |x| = 3$."
+  },
+  {
+    "id": "exemplar-11-math-12-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q23",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "What is the length of foot of perpendicular drawn from the point $P(3, 4, 5)$ on the $y$-axis (distance from $y$-axis)?",
+    "options": [
+      "√41",
+      "√34",
+      "5",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Foot on $y$-axis is $(0, 4, 0)$. Distance $= \\sqrt{3^2 + 0 + 5^2} = \\sqrt{34}$ (Option B)."
+    ],
+    "hinglishMentorNote": "$y$-axis se distance $= \\sqrt{x^2 + z^2} = \\sqrt{9 + 25} = \\sqrt{34}$.",
+    "shortcutTrick": "$\\sqrt{3^2 + 5^2} = \\sqrt{34}$."
+  },
+  {
+    "id": "exemplar-11-math-12-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q24",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Distance of the point $(3, 4, 5)$ from the origin $(0, 0, 0)$ is:",
+    "options": [
+      "√50",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$\\sqrt{3^2 + 4^2 + 5^2} = \\sqrt{9 + 16 + 25} = \\sqrt{50}$ (Option A)."
+    ],
+    "hinglishMentorNote": "$\\sqrt{9 + 16 + 25} = \\sqrt{50}$.",
+    "shortcutTrick": "$\\sqrt{3^2 + 4^2 + 5^2} = \\sqrt{50}$."
+  },
+  {
+    "id": "exemplar-11-math-12-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q25",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the distance between the points $(a, 0, 1)$ and $(0, 1, 2)$ is $\\sqrt{27}$, then the value of $a$ is:",
+    "options": [
+      "5",
+      "±5",
+      "-5",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$a^2 + 1^2 + 1^2 = 27 \\implies a^2 = 25 \\implies a = \\pm 5$ (Option B)."
+    ],
+    "hinglishMentorNote": "$a^2 = 25$ se $+5$ aur $-5$ dono aayenge!",
+    "shortcutTrick": "$a^2 + 2 = 27 \\implies a = \\pm 5$."
+  },
+  {
+    "id": "exemplar-11-math-12-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$x$-axis is the intersection of two planes:",
+    "options": [
+      "xy and xz",
+      "yz and zx",
+      "xy and yz",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$x$-axis has $y = 0$ ($xz$-plane) and $z = 0$ ($xy$-plane) (Option A)."
+    ],
+    "hinglishMentorNote": "Dono planes mein $x$ common hai: $xy$ aur $xz$.",
+    "shortcutTrick": "$z = 0$ ($xy$) and $y = 0$ ($xz$)."
+  },
+  {
+    "id": "exemplar-11-math-12-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q27",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Equation of $y$-axis is considered as:",
+    "options": [
+      "x = 0, y = 0",
+      "y = 0, z = 0",
+      "z = 0, x = 0",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "On $y$-axis, $x = 0$ and $z = 0$ (Option C)."
+    ],
+    "hinglishMentorNote": "$y$-axis par $x = 0, z = 0$ hota hai.",
+    "shortcutTrick": "$z = 0, x = 0$."
+  },
+  {
+    "id": "exemplar-11-math-12-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The point $(-2, -3, -4)$ lies in the:",
+    "options": [
+      "First octant",
+      "Seventh octant",
+      "Second octant",
+      "Eighth octant"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$(-, -, -)$ lies in the 7th octant (3rd quadrant $+ 4$) (Option B)."
+    ],
+    "hinglishMentorNote": "Teeno negative $(-, -, -)$ matlab 7th octant.",
+    "shortcutTrick": "Q3 ($-,-$) with $z < 0 \\implies 3 + 4 = 7$th octant."
+  },
+  {
+    "id": "exemplar-11-math-12-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A plane is parallel to $yz$-plane so it is perpendicular to:",
+    "options": [
+      "x-axis",
+      "y-axis",
+      "z-axis",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$yz$-plane ($x = 0$) is perpendicular to the $x$-axis (Option A)."
+    ],
+    "hinglishMentorNote": "$yz$-plane $x$-axis ke perpendicular hota hai.",
+    "shortcutTrick": "Parallel to $yz$-plane $\\implies x = c \\perp x$-axis."
+  },
+  {
+    "id": "exemplar-11-math-12-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The locus of a point for which $y = 0, z = 0$ is:",
+    "options": [
+      "equation of x-axis",
+      "equation of y-axis",
+      "equation of z-axis",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$y = 0, z = 0$ defines the $x$-axis (Option A)."
+    ],
+    "hinglishMentorNote": "Sirf $x$ vary kar sakta hai, toh $x$-axis.",
+    "shortcutTrick": "$y = 0, z = 0 \\iff x$-axis."
+  },
+  {
+    "id": "exemplar-11-math-12-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The locus of a point for which $x = 0$ is:",
+    "options": [
+      "xy-plane",
+      "yz-plane",
+      "zx-plane",
+      "none of these"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$x = 0$ is the $yz$-plane (Option B)."
+    ],
+    "hinglishMentorNote": "$x = 0$ matlab $yz$-plane.",
+    "shortcutTrick": "$x = 0 \\iff yz$-plane."
+  },
+  {
+    "id": "exemplar-11-math-12-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If a parallelepiped is formed by planes drawn through the points $(5, 8, 10)$ and $(3, 6, 8)$ parallel to the coordinate planes, then the length of diagonal of the parallelepiped is:",
+    "options": [
+      "2√3",
+      "3√2",
+      "√2",
+      "√3"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Edge lengths $= |5-3|=2, |8-6|=2, |10-8|=2$. Diagonal $= \\sqrt{2^2 + 2^2 + 2^2} = 2\\sqrt{3}$ (Option A)."
+    ],
+    "hinglishMentorNote": "Cube of side $2$ ka diagonal $2\\sqrt{3}$ hota hai.",
+    "shortcutTrick": "$\\sqrt{2^2 + 2^2 + 2^2} = 2\\sqrt{3}$."
+  },
+  {
+    "id": "exemplar-11-math-12-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$L$ is the foot of the perpendicular drawn from a point $P(3, 4, 5)$ on the $xy$-plane. The coordinates of point $L$ are:",
+    "options": [
+      "(3, 0, 0)",
+      "(0, 4, 5)",
+      "(3, 0, 5)",
+      "none of these"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Foot on $xy$-plane is $(3, 4, 0)$, which is not among (A), (B), (C), so none of these (Option D)."
+    ],
+    "hinglishMentorNote": "$xy$-plane par foot $(3, 4, 0)$ hoga jo A, B, C mein nahi hai — isliye Option D (none of these)!",
+    "shortcutTrick": "Foot is $(3, 4, 0) \\implies$ none of these."
+  },
+  {
+    "id": "exemplar-11-math-12-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "$L$ is the foot of the perpendicular drawn from a point $(3, 4, 5)$ on the $x$-axis. The coordinates of $L$ are:",
+    "options": [
+      "(3, 0, 0)",
+      "(0, 4, 0)",
+      "(0, 0, 5)",
+      "none of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Foot on $x$-axis sets $y = z = 0$: $(3, 0, 0)$ (Option A)."
+    ],
+    "hinglishMentorNote": "$x$-axis par $y = z = 0$, toh $(3, 0, 0)$.",
+    "shortcutTrick": "$(3, 0, 0)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q35",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The three axes $OX, OY, OZ$ determine ______________.",
+    "numericalAnswer": "Three coordinate planes (xy, yz, zx)",
+    "solutionSteps": [
+      "Pairwise they determine the $xy$, $yz$, and $zx$ coordinate planes."
+    ],
+    "hinglishMentorNote": "3 axes milkar 3 coordinate planes banate hain.",
+    "shortcutTrick": "Three coordinate planes."
+  },
+  {
+    "id": "exemplar-11-math-12-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q36",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The three planes determine a rectangular parallelepiped which has ______________ of rectangular faces.",
+    "numericalAnswer": "Three pairs (of parallel rectangular faces)",
+    "solutionSteps": [
+      "A cuboid/rectangular parallelepiped has $6$ faces = $3$ opposite pairs."
+    ],
+    "hinglishMentorNote": "Cuboid mein 3 pairs of opposite faces hote hain.",
+    "shortcutTrick": "Three pairs."
+  },
+  {
+    "id": "exemplar-11-math-12-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q37",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The coordinates of a point are the perpendicular distances from the ______________ on the respective axes.",
+    "numericalAnswer": "coordinate planes (or given point to the planes)",
+    "solutionSteps": [
+      "Coordinates $(x, y, z)$ are the signed distances from the $yz, zx, xy$ coordinate planes."
+    ],
+    "hinglishMentorNote": "Point ke coordinates teenon coordinate planes se perpendicular distances hote hain.",
+    "shortcutTrick": "Three coordinate planes."
+  },
+  {
+    "id": "exemplar-11-math-12-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The three coordinate planes divide the space into ______________ parts.",
+    "numericalAnswer": "Eight (octants)",
+    "solutionSteps": [
+      "Space is divided into $8$ octants."
+    ],
+    "hinglishMentorNote": "8 octants.",
+    "shortcutTrick": "$2^3 = 8$."
+  },
+  {
+    "id": "exemplar-11-math-12-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If a point $P$ lies in $yz$-plane, then the coordinates of $P$ are of the form ______________.",
+    "numericalAnswer": "(0, y, z)",
+    "solutionSteps": [
+      "In $yz$-plane, $x = 0$, so $(0, y, z)$."
+    ],
+    "hinglishMentorNote": "$yz$-plane mein $x = 0$.",
+    "shortcutTrick": "$(0, y, z)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The equation of $yz$-plane is ______________.",
+    "numericalAnswer": "x = 0",
+    "solutionSteps": [
+      "Every point on $yz$-plane satisfies $x = 0$."
+    ],
+    "hinglishMentorNote": "$x = 0$.",
+    "shortcutTrick": "$x = 0$."
+  },
+  {
+    "id": "exemplar-11-math-12-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If the point $P$ lies on $z$-axis, then coordinates of $P$ are of the form ______________.",
+    "numericalAnswer": "(0, 0, z)",
+    "solutionSteps": [
+      "On $z$-axis, $x = y = 0$."
+    ],
+    "hinglishMentorNote": "$(0, 0, z)$.",
+    "shortcutTrick": "$(0, 0, z)$."
+  },
+  {
+    "id": "exemplar-11-math-12-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The equations of $z$-axis are ______________.",
+    "numericalAnswer": "x = 0, y = 0",
+    "solutionSteps": [
+      "$z$-axis is the intersection of $x = 0$ and $y = 0$."
+    ],
+    "hinglishMentorNote": "$x = 0, y = 0$.",
+    "shortcutTrick": "$x = 0, y = 0$."
+  },
+  {
+    "id": "exemplar-11-math-12-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: A line is parallel to $xy$-plane if all the points on the line have equal ______________.",
+    "numericalAnswer": "z-coordinates",
+    "solutionSteps": [
+      "Parallel to $xy$-plane ($z = 0$) means $z = \\text{constant}$."
+    ],
+    "hinglishMentorNote": "Equal $z$-coordinates.",
+    "shortcutTrick": "Constant $z$."
+  },
+  {
+    "id": "exemplar-11-math-12-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: A line is parallel to $x$-axis if all the points on the line have equal ______________.",
+    "numericalAnswer": "y and z-coordinates",
+    "solutionSteps": [
+      "Parallel to $x$-axis means both $y$ and $z$ are constant."
+    ],
+    "hinglishMentorNote": "$y$ aur $z$ dono coordinates equal honge.",
+    "shortcutTrick": "Constant $y, z$."
+  },
+  {
+    "id": "exemplar-11-math-12-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: $x = a$ represents a plane parallel to ______________.",
+    "numericalAnswer": "yz-plane",
+    "solutionSteps": [
+      "$x = a$ is parallel to $x = 0$ ($yz$-plane)."
+    ],
+    "hinglishMentorNote": "$yz$-plane ($x = 0$) ke parallel.",
+    "shortcutTrick": "$yz$-plane."
+  },
+  {
+    "id": "exemplar-11-math-12-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The plane parallel to $yz$-plane is perpendicular to ______________.",
+    "numericalAnswer": "x-axis",
+    "solutionSteps": [
+      "$x = a$ is perpendicular to the $x$-axis."
+    ],
+    "hinglishMentorNote": "$x$-axis ke perpendicular.",
+    "shortcutTrick": "$x$-axis."
+  },
+  {
+    "id": "exemplar-11-math-12-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The length of the longest piece of a string that can be stretched straight in a rectangular room whose dimensions are $10, 13$ and $8$ units is ______________.",
+    "numericalAnswer": "√333 (= 3√37) units",
+    "solutionSteps": [
+      "Space diagonal $= \\sqrt{10^2 + 13^2 + 8^2} = \\sqrt{100 + 169 + 64} = \\sqrt{333} = 3\\sqrt{37}$ units."
+    ],
+    "hinglishMentorNote": "Longest straight line = room ka body diagonal $\\sqrt{l^2 + b^2 + h^2} = \\sqrt{333}$.",
+    "shortcutTrick": "$\\sqrt{10^2 + 13^2 + 8^2} = \\sqrt{333}$."
+  },
+  {
+    "id": "exemplar-11-math-12-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If the distance between the points $(a, 2, 1)$ and $(1, -1, 1)$ is $5$, then $a =$ ______________.",
+    "numericalAnswer": "5 or -3",
+    "solutionSteps": [
+      "$(a - 1)^2 + 3^2 + 0 = 25 \\implies (a - 1)^2 = 16 \\implies a - 1 = \\pm 4 \\implies a = 5$ or $-3$."
+    ],
+    "hinglishMentorNote": "$(a-1)^2 = 16$ se $a = 5$ ya $-3$ dono values aati hain.",
+    "shortcutTrick": "$a = 1 \\pm 4 = 5, -3$."
+  },
+  {
+    "id": "exemplar-11-math-12-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If the mid-points of the sides $AB, BC, CA$ of a triangle are $D(1, 2, -3)$, $E(3, 0, 1)$ and $F(-1, 1, -4)$, then the centroid of $\\triangle ABC$ is ______________.",
+    "numericalAnswer": "(1, 1, -2)",
+    "solutionSteps": [
+      "Centroid $=$ average of $D, E, F = (1, 1, -2)$."
+    ],
+    "hinglishMentorNote": "Same as Q12: $(1, 1, -2)$.",
+    "shortcutTrick": "Average of $D, E, F$."
+  },
+  {
+    "id": "exemplar-11-math-12-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-12",
+    "chapterName": "Introduction to Three Dimensional Geometry",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 12 · Q50",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Match Column C1 with Column C2: (a) In $xy$-plane (b) $(2, 3, 4)$ lies in (c) Locus of $x = 0$ (d) Line parallel to $x$-axis iff (e) $x = 0, y = 0$ represent (f) $z = c$ represents (g) $x = a, y = b$ represent line (h) Coordinates of a point are distances from origin to feet of perpendiculars (i) Ball is solid region enclosed by (j) Region in plane enclosed by circle is with (i) 1st octant (ii) $yz$-plane (iii) $z$-coordinate is zero (iv) $z$-axis (v) plane parallel to $xy$-plane (vi) equal $y, z$-coordinates (vii) on respective axes (viii) parallel to $z$-axis (ix) disc (x) sphere.",
+    "numericalAnswer": "(a)↔(iii), (b)↔(i), (c)↔(ii), (d)↔(vi), (e)↔(iv), (f)↔(v), (g)↔(viii), (h)↔(vii), (i)↔(x), (j)↔(ix)",
+    "solutionSteps": [
+      "(a)↔(iii), (b)↔(i), (c)↔(ii), (d)↔(vi), (e)↔(iv), (f)↔(v), (g)↔(viii), (h)↔(vii), (i)↔(x), (j)↔(ix)."
+    ],
+    "hinglishMentorNote": "3D basics ke 10 key definitions ek hi table mein revise ho jaati hain.",
+    "shortcutTrick": "Direct 3D geometry definitions."
+  }
+]

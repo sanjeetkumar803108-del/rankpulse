@@ -1,5 +1,6 @@
 import React from 'react';
 import { Award, ChevronRight } from 'lucide-react';
+import { FEATURE_ICONS } from '../assets/featureIcons';
 import { ExamStreamType } from './ExamGoalViews';
 import { ExamAttempt, ExamTrack, LiveExamMeta, MistakeEntry, NavTab, PlanTier } from '../types';
 
@@ -23,9 +24,63 @@ interface HomeDashboardProps {
   onOpenProfile?: () => void;
   onOpenChapterwise?: () => void;
   onOpenSection: (
-    section: 'pyqs' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'settings'
+    section: 'pyqs' | 'exemplar' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'goals' | 'settings' | 'mega'
   ) => void;
 }
+
+interface FeatureCardProps {
+  title: string;
+  subtitle: string;
+  iconSrc: string;
+  iconAlt: string;
+  onClick: () => void;
+  featured?: boolean;
+}
+
+/**
+ * Tactile, elevated card box for each Home feature in both Light and AMOLED Dark mode.
+ */
+const FeatureCard: React.FC<FeatureCardProps> = ({
+  title,
+  subtitle,
+  iconSrc,
+  iconAlt,
+  onClick,
+  featured = false,
+}) => {
+  const surfaceClasses = featured
+    ? 'bg-gradient-to-br from-white via-white to-slate-50/90 dark:from-[#111622] dark:via-[#0D1017] dark:to-[#0A0D14] border-slate-200/95 dark:border-white/[0.12]'
+    : 'bg-white dark:bg-[#0D1017] border-slate-200/85 dark:border-white/[0.09] dark:hover:bg-[#121722]';
+
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className={`group relative w-full p-3.5 sm:p-4 rounded-[20px] border flex items-center justify-between gap-3.5 text-left transition-all duration-200 active:scale-[0.985] shadow-[0_2px_10px_-2px_rgba(15,23,42,0.06),0_1px_2px_rgba(15,23,42,0.04)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_6px_20px_-6px_rgba(0,0,0,0.75)] hover:border-slate-300 dark:hover:border-white/[0.16] hover:shadow-[0_6px_18px_-4px_rgba(15,23,42,0.10)] ${surfaceClasses}`}
+    >
+      <div className="w-[52px] h-[52px] rounded-2xl bg-slate-50 dark:bg-white/[0.04] p-0.5 ring-1 ring-slate-200/80 dark:ring-white/[0.10] shadow-sm shrink-0 overflow-hidden">
+        <img
+          src={iconSrc}
+          alt={iconAlt}
+          className="w-full h-full rounded-[14px] object-cover group-hover:scale-105 transition-transform duration-200"
+        />
+      </div>
+
+      <div className="flex-1 min-w-0">
+        <div className="font-display font-bold text-[15px] leading-snug text-slate-900 dark:text-white truncate">
+          {title}
+        </div>
+        <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 leading-relaxed line-clamp-2">
+          {subtitle}
+        </p>
+      </div>
+
+      <div className="w-7 h-7 rounded-full bg-slate-100/90 dark:bg-white/[0.05] border border-slate-200/60 dark:border-white/[0.06] flex items-center justify-center text-slate-400 dark:text-slate-500 group-hover:text-slate-700 dark:group-hover:text-white group-hover:bg-slate-200/80 dark:group-hover:bg-white/[0.12] group-hover:translate-x-0.5 transition-all shrink-0">
+        <ChevronRight className="w-4 h-4" />
+      </div>
+    </button>
+  );
+};
 
 export const HomeDashboard: React.FC<HomeDashboardProps> = ({
   activeStream,
@@ -35,241 +90,150 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
   onOpenPricing,
   onOpenSection,
 }) => {
-  const streamName =
-    activeStream === 'NEET'
-      ? 'NEET UG'
-      : activeStream === 'JEE_MAIN'
-        ? 'JEE Main'
-        : 'JEE Advanced';
+  const streamName = activeStream === 'NEET' ? 'NEET UG' : 'JEE Main';
 
   return (
-    <div className="space-y-6 pb-6">
-      {/* Top Dashboard Strip (Screenshot 2) */}
-      <button
-        type="button"
+    <div className="space-y-6 pb-8">
+      {/* Top Featured Dashboard Card */}
+      <FeatureCard
+        title="Dashboard"
+        subtitle="Your practice at a glance"
+        iconSrc={FEATURE_ICONS.dashboard}
+        iconAlt="Dashboard"
+        featured
         onClick={() => onOpenSection('today')}
-        className="w-full py-2 px-1 flex items-center gap-4 text-left hover:bg-slate-100/60 dark:hover:bg-white/[0.03] rounded-xl transition-colors"
-      >
-        <img
-          src="/feature_icons/dashboard.png"
-          alt="Dashboard"
-          className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
-        />
-        <div className="flex-1 min-w-0">
-          <div className="font-display font-bold text-base">Dashboard</div>
-          <p className="text-xs text-[#64748B] mt-0.5">Your practice at a glance</p>
-        </div>
-        <ChevronRight className="w-4 h-4 text-[#64748B]" />
-      </button>
+      />
 
-      {/* | Study Section */}
-      <section className="space-y-2">
-        <div className="flex items-center gap-2.5 px-1 mb-2">
-          <span className="w-1 h-5 rounded-full bg-slate-900 dark:bg-white" />
-          <h2 className="font-display font-bold text-lg">Study</h2>
+      {/* Study Section */}
+      <section className="space-y-3">
+        <div className="flex items-center justify-between px-1">
+          <div className="flex items-center gap-2.5">
+            <span className="w-1 h-5 rounded-full bg-slate-900 dark:bg-white" />
+            <h2 className="font-display font-bold text-lg text-slate-900 dark:text-white">Study</h2>
+          </div>
+          <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500">
+            5 Features
+          </span>
         </div>
 
-        <div className="space-y-1">
-          {/* Past Years Questions */}
-          <button
-            type="button"
+        <div className="space-y-3">
+          <FeatureCard
+            title="Past Years Questions"
+            subtitle={`${streamName} chapter & year-wise PYQs`}
+            iconSrc={FEATURE_ICONS.pyqs}
+            iconAlt="Past Years Questions"
             onClick={() => onOpenSection('pyqs')}
-            className="w-full py-3.5 px-2 flex items-center justify-between gap-3.5 rounded-2xl hover:bg-slate-100/70 dark:hover:bg-white/[0.03] active:scale-[0.99] transition-all text-left"
-          >
-            <div className="flex items-center gap-4 min-w-0">
-              <img
-                src="/feature_icons/pyqs.png"
-                alt="Past Years Questions"
-                className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
-              />
-              <div className="min-w-0">
-                <div className="font-display font-bold text-sm sm:text-base">
-                  Past Years Questions
-                </div>
-                <p className="text-xs text-[#64748B] mt-0.5 line-clamp-2">
-                  {streamName} Past Years Questions chapter and year wise practice or take test
-                </p>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-[#64748B] shrink-0" />
-          </button>
+          />
 
-          {/* Exam Syllabus */}
-          <button
-            type="button"
+          <FeatureCard
+            title="NCERT Exemplar"
+            subtitle="Class 11 & 12 MCQs & Subjective"
+            iconSrc={FEATURE_ICONS.exemplar}
+            iconAlt="NCERT Exemplar"
+            onClick={() => onOpenSection('exemplar')}
+          />
+
+          <FeatureCard
+            title="Exam Syllabus"
+            subtitle={`${streamName} chapter-wise syllabus`}
+            iconSrc={FEATURE_ICONS.syllabus}
+            iconAlt="Exam Syllabus"
             onClick={() => onOpenSection('syllabus')}
-            className="w-full py-3.5 px-2 flex items-center justify-between gap-3.5 rounded-2xl hover:bg-slate-100/70 dark:hover:bg-white/[0.03] active:scale-[0.99] transition-all text-left"
-          >
-            <div className="flex items-center gap-4 min-w-0">
-              <img
-                src="/feature_icons/syllabus.png"
-                alt="Exam Syllabus"
-                className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
-              />
-              <div className="min-w-0">
-                <div className="font-display font-bold text-sm sm:text-base">
-                  Exam Syllabus
-                </div>
-                <p className="text-xs text-[#64748B] mt-0.5">
-                  {streamName} Syllabus Subject and Chapter wise
-                </p>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-[#64748B] shrink-0" />
-          </button>
+          />
 
-          {/* My Tests History */}
-          <button
-            type="button"
+          <FeatureCard
+            title="My Tests History"
+            subtitle="View your past test results"
+            iconSrc={FEATURE_ICONS.history}
+            iconAlt="My Tests History"
             onClick={() => onOpenSection('history')}
-            className="w-full py-3.5 px-2 flex items-center justify-between gap-3.5 rounded-2xl hover:bg-slate-100/70 dark:hover:bg-white/[0.03] active:scale-[0.99] transition-all text-left"
-          >
-            <div className="flex items-center gap-4 min-w-0">
-              <img
-                src="/feature_icons/history.png"
-                alt="My Tests History"
-                className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
-              />
-              <div className="min-w-0">
-                <div className="font-display font-bold text-sm sm:text-base">
-                  My Tests History
-                </div>
-                <p className="text-xs text-[#64748B] mt-0.5">
-                  See Your Taken Tests History
-                </p>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-[#64748B] shrink-0" />
-          </button>
+          />
 
-          {/* Bookmark Questions */}
-          <button
-            type="button"
+          <FeatureCard
+            title="Bookmark Questions"
+            subtitle={`Saved favourite questions (${bookmarkCount})`}
+            iconSrc={FEATURE_ICONS.bookmarks}
+            iconAlt="Bookmark Questions"
             onClick={() => onOpenSection('bookmarks')}
-            className="w-full py-3.5 px-2 flex items-center justify-between gap-3.5 rounded-2xl hover:bg-slate-100/70 dark:hover:bg-white/[0.03] active:scale-[0.99] transition-all text-left"
-          >
-            <div className="flex items-center gap-4 min-w-0">
-              <img
-                src="/feature_icons/bookmarks.png"
-                alt="Bookmark Questions"
-                className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
-              />
-              <div className="min-w-0">
-                <div className="font-display font-bold text-sm sm:text-base">
-                  Bookmark Questions
-                </div>
-                <p className="text-xs text-[#64748B] mt-0.5">
-                  Keep organized your favourite questions ({bookmarkCount})
-                </p>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-[#64748B] shrink-0" />
-          </button>
+          />
         </div>
       </section>
 
-      {/* | Tools Section */}
-      <section className="space-y-2">
-        <div className="flex items-center gap-2.5 px-1 mb-2">
-          <span className="w-1 h-5 rounded-full bg-amber-400" />
-          <h2 className="font-display font-bold text-lg">Tools</h2>
+      {/* Tools Section */}
+      <section className="space-y-3">
+        <div className="flex items-center justify-between px-1">
+          <div className="flex items-center gap-2.5">
+            <span className="w-1 h-5 rounded-full bg-amber-400" />
+            <h2 className="font-display font-bold text-lg text-slate-900 dark:text-white">Tools</h2>
+          </div>
+          <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500">
+            4 Tools
+          </span>
         </div>
 
-        <div className="space-y-1">
-          <button
-            type="button"
+        <div className="space-y-3">
+          <FeatureCard
+            title="Sunday Mega Test"
+            subtitle="Free All-India test & prizes"
+            iconSrc={FEATURE_ICONS.sundayMegaTest}
+            iconAlt="Sunday Mega Test"
+            onClick={() => onOpenSection('mega')}
+          />
+
+          <FeatureCard
+            title="Preparation Tracker"
+            subtitle={`${streamName} chapter progress tracker`}
+            iconSrc={FEATURE_ICONS.tracker}
+            iconAlt="Preparation Tracker"
             onClick={() => onOpenSection('tracker')}
-            className="w-full py-3.5 px-2 flex items-center justify-between gap-3.5 rounded-2xl hover:bg-slate-100/70 dark:hover:bg-white/[0.03] active:scale-[0.99] transition-all text-left"
-          >
-            <div className="flex items-center gap-4 min-w-0">
-              <img
-                src="/feature_icons/tracker.png"
-                alt="Preparation Tracker"
-                className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
-              />
-              <div className="min-w-0">
-                <div className="font-display font-bold text-sm sm:text-base">
-                  Preparation Tracker
-                </div>
-                <p className="text-xs text-[#64748B] mt-0.5">
-                  {streamName} Preparation Tracker will help you to prepare more efficiently
-                </p>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-[#64748B] shrink-0" />
-          </button>
+          />
 
-          <button
-            type="button"
+          <FeatureCard
+            title="All-India Live Tests"
+            subtitle="15 NTA mocks & rank predictor"
+            iconSrc={FEATURE_ICONS.liveTests}
+            iconAlt="All-India Live Tests"
             onClick={() => onNavigateTab('exams')}
-            className="w-full py-3.5 px-2 flex items-center justify-between gap-3.5 rounded-2xl hover:bg-slate-100/70 dark:hover:bg-white/[0.03] active:scale-[0.99] transition-all text-left"
-          >
-            <div className="flex items-center gap-4 min-w-0">
-              <img
-                src="/feature_icons/live-tests.png"
-                alt="All-India Live Tests"
-                className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
-              />
-              <div className="min-w-0">
-                <div className="font-display font-bold text-sm sm:text-base">
-                  All-India Live Tests
-                </div>
-                <p className="text-xs text-[#64748B] mt-0.5">
-                  15 Real NTA Mock Tests with 24L / 14L Rank Predictor
-                </p>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-[#64748B] shrink-0" />
-          </button>
+          />
 
-          <button
-            type="button"
+          <FeatureCard
+            title="AI 3-Day Recovery Plan"
+            subtitle="Weak chapter & mistake fixer"
+            iconSrc={FEATURE_ICONS.aiPlan}
+            iconAlt="AI 3-Day Recovery Plan"
             onClick={() => onNavigateTab('plan')}
-            className="w-full py-3.5 px-2 flex items-center justify-between gap-3.5 rounded-2xl hover:bg-slate-100/70 dark:hover:bg-white/[0.03] active:scale-[0.99] transition-all text-left"
-          >
-            <div className="flex items-center gap-4 min-w-0">
-              <img
-                src="/feature_icons/ai-plan.png"
-                alt="AI 3-Day Recovery Plan"
-                className="w-12 h-12 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
-              />
-              <div className="min-w-0">
-                <div className="font-display font-bold text-sm sm:text-base">
-                  AI 3-Day Recovery Plan
-                </div>
-                <p className="text-xs text-[#64748B] mt-0.5">
-                  Weak chapter repair &amp; mistake fixer
-                </p>
-              </div>
-            </div>
-            <ChevronRight className="w-4 h-4 text-[#64748B] shrink-0" />
-          </button>
+          />
         </div>
       </section>
 
-      {/* | Help & Others Section (Screenshots 3–4) */}
+      {/* Help & Others Section */}
       <section className="space-y-3">
         <div className="flex items-center gap-2.5 px-1">
           <span className="w-1 h-5 rounded-full bg-emerald-400" />
-          <h2 className="font-display font-bold text-lg text-emerald-400">Help &amp; Others</h2>
+          <h2 className="font-display font-bold text-lg text-emerald-600 dark:text-emerald-400">
+            Help &amp; Others
+          </h2>
         </div>
 
-        <div className="p-4 rounded-2xl bg-slate-100/80 dark:bg-[#0A0C10] border border-slate-200 dark:border-white/10 flex items-center justify-between gap-4">
-          <div className="space-y-1 min-w-0">
-            <div className="flex items-center gap-2">
-              <Award className="w-4 h-4 text-yellow-400 shrink-0" />
-              <h3 className="font-display font-bold text-sm">
+        <div className="rounded-[20px] p-4 bg-gradient-to-br from-white via-amber-50/40 to-sky-50/40 dark:from-[#12151E] dark:via-[#0E1118] dark:to-[#0A0D14] border border-slate-200/90 dark:border-amber-400/20 shadow-[0_2px_12px_-2px_rgba(15,23,42,0.06)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.07),0_8px_24px_-6px_rgba(0,0,0,0.8)] flex items-center justify-between gap-3.5">
+          <div className="flex items-center gap-3.5 min-w-0">
+            <div className="w-12 h-12 rounded-2xl bg-amber-500/10 dark:bg-amber-400/15 border border-amber-500/25 dark:border-amber-400/30 flex items-center justify-center shrink-0 shadow-sm">
+              <Award className="w-6 h-6 text-amber-500 dark:text-amber-400" />
+            </div>
+            <div className="space-y-0.5 min-w-0">
+              <h3 className="font-display font-bold text-[15px] text-slate-900 dark:text-white truncate">
                 {planTier === 'FREE' ? 'RankPulse Pass' : `Active: ${planTier}`}
               </h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-2">
+                All PDFs, 15 mocks &amp; AI analytics
+              </p>
             </div>
-            <p className="text-xs text-[#64748B] leading-relaxed">
-              Unlock every chapter PDF, all 15 live mocks &amp; AI analytics starting ₹49.
-            </p>
           </div>
+
           <button
             type="button"
             onClick={onOpenPricing}
-            className="px-4 py-3 rounded-xl bg-[#E0F2FE] hover:bg-white text-slate-900 text-xs font-bold shrink-0 transition-colors"
+            className="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 dark:bg-[#E0F2FE] dark:hover:bg-white text-white dark:text-slate-900 text-xs font-bold shrink-0 shadow-sm transition-colors"
           >
             {planTier === 'FREE' ? 'Get Pass' : 'Manage'}
           </button>

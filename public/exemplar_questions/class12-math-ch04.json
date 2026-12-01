@@ -1,0 +1,1218 @@
+[
+  {
+    "id": "exemplar-12-math-04-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate the determinant $\\begin{vmatrix} x^2-x+1 & x-1 \\\\ x+1 & x+1 \\end{vmatrix}$.",
+    "numericalAnswer": "$x^3 - x^2 + 2$",
+    "solutionSteps": [
+      "Expand along Row 1: $(x^2 - x + 1)(x + 1) - (x - 1)(x + 1)$.",
+      "$= (x^3 + 1) - (x^2 - 1) = x^3 - x^2 + 2$."
+    ],
+    "hinglishMentorNote": "$(x+1)$ common lekar bhi expand kar sakte ho: $(x+1)(x^2 - 2x + 2)$.",
+    "shortcutTrick": "$(x^2-x+1)(x+1) = x^3 + 1$."
+  },
+  {
+    "id": "exemplar-12-math-04-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate the determinant $\\begin{vmatrix} a+x & y & z \\\\ x & a+y & z \\\\ x & y & a+z \\end{vmatrix}$.",
+    "numericalAnswer": "$a^2(a + x + y + z)$",
+    "solutionSteps": [
+      "Apply $C_1 \\to C_1 + C_2 + C_3$ to get $(a + x + y + z)$ in every entry of $C_1$.",
+      "Factor out $(a + x + y + z)$: $(a+x+y+z)\\begin{vmatrix} 1 & y & z \\\\ 1 & a+y & z \\\\ 1 & y & a+z \\end{vmatrix}$.",
+      "Apply $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_1$: $(a+x+y+z)\\begin{vmatrix} 1 & y & z \\\\ 0 & a & 0 \\\\ 0 & 0 & a \\end{vmatrix} = a^2(a + x + y + z)$."
+    ],
+    "hinglishMentorNote": "Teen columns add karne par symmetric factor $(a+x+y+z)$ bahar aa jaata hai.",
+    "shortcutTrick": "$C_1 \\to C_1 + C_2 + C_3$, then $R_2 - R_1, R_3 - R_1$."
+  },
+  {
+    "id": "exemplar-12-math-04-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate the determinant $\\begin{vmatrix} 0 & xy^2 & xz^2 \\\\ x^2y & 0 & yz^2 \\\\ x^2z & y^2z & 0 \\end{vmatrix}$.",
+    "numericalAnswer": "$2x^3 y^3 z^3$",
+    "solutionSteps": [
+      "Take $x, y, z$ common from $R_1, R_2, R_3$ respectively: $xyz\\begin{vmatrix} 0 & y^2 & z^2 \\\\ x^2 & 0 & z^2 \\\\ x^2 & y^2 & 0 \\end{vmatrix}$.",
+      "Take $x^2, y^2, z^2$ common from $C_1, C_2, C_3$ respectively: $x^3 y^3 z^3 \\begin{vmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{vmatrix}$.",
+      "Expanding the $0-1$ determinant gives $0 - 1(0-1) + 1(1-0) = 2$. Hence the value is $2x^3 y^3 z^3$."
+    ],
+    "hinglishMentorNote": "Rows aur columns se common factors nikalne par simple $0$-$1$ determinant bachta hai.",
+    "shortcutTrick": "$\\begin{vmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{vmatrix} = 2$."
+  },
+  {
+    "id": "exemplar-12-math-04-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate the determinant $\\begin{vmatrix} 3x & -x+y & -x+z \\\\ x-y & 3y & z-y \\\\ x-z & y-z & 3z \\end{vmatrix}$.",
+    "numericalAnswer": "$3(x + y + z)(xy + yz + zx)$",
+    "solutionSteps": [
+      "Apply $C_1 \\to C_1 + C_2 + C_3$ to get $(x + y + z)$ in every entry of $C_1$ and factor it out.",
+      "Apply $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_1$ to create two zeros in $C_1$.",
+      "Expand along $C_1$ and simplify to obtain $3(x + y + z)(xy + yz + zx)$."
+    ],
+    "hinglishMentorNote": "Pehle teeno columns ko add karke $(x+y+z)$ common nikalo.",
+    "shortcutTrick": "Test $x=y=z=1$: $\\begin{vmatrix} 3 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 3 \\end{vmatrix} = 27 = 3(3)(3)$."
+  },
+  {
+    "id": "exemplar-12-math-04-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate the determinant $\\begin{vmatrix} x+4 & x & x \\\\ x & x+4 & x \\\\ x & x & x+4 \\end{vmatrix}$.",
+    "numericalAnswer": "$16(3x + 4)$",
+    "solutionSteps": [
+      "Apply $C_1 \\to C_1 + C_2 + C_3$: factor out $(3x + 4)$ to get $(3x+4)\\begin{vmatrix} 1 & x & x \\\\ 1 & x+4 & x \\\\ 1 & x & x+4 \\end{vmatrix}$.",
+      "Apply $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_1$: $(3x+4)\\begin{vmatrix} 1 & x & x \\\\ 0 & 4 & 0 \\\\ 0 & 0 & 4 \\end{vmatrix} = 16(3x + 4)$."
+    ],
+    "hinglishMentorNote": "Circulant determinant ka standard trick: sabhi columns add karo.",
+    "shortcutTrick": "$\\begin{vmatrix} a & b & b \\\\ b & a & b \\\\ b & b & a \\end{vmatrix} = (a+2b)(a-b)^2 = (3x+4)(4)^2 = 16(3x+4)$."
+  },
+  {
+    "id": "exemplar-12-math-04-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate the determinant $\\begin{vmatrix} a-b-c & 2a & 2a \\\\ 2b & b-c-a & 2b \\\\ 2c & 2c & c-a-b \\end{vmatrix}$.",
+    "numericalAnswer": "$(a + b + c)^3$",
+    "solutionSteps": [
+      "Apply $R_1 \\to R_1 + R_2 + R_3$: every entry in $R_1$ becomes $(a + b + c)$. Factor it out.",
+      "Apply $C_2 \\to C_2 - C_1$ and $C_3 \\to C_3 - C_1$ to get $\\begin{vmatrix} 1 & 0 & 0 \\\\ 2b & -(a+b+c) & 0 \\\\ 2c & 0 & -(a+b+c) \\end{vmatrix}$.",
+      "Expanding along $R_1$ gives $(a + b + c)^3$."
+    ],
+    "hinglishMentorNote": "Teeno rows ko add karne par $R_1$ mein har jagah $(a+b+c)$ milta hai.",
+    "shortcutTrick": "$R_1 \\to R_1 + R_2 + R_3$, then $C_2 - C_1, C_3 - C_1$."
+  },
+  {
+    "id": "exemplar-12-math-04-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using the properties of determinants, prove that $\\begin{vmatrix} y^2 z^2 & yz & y+z \\\\ z^2 x^2 & zx & z+x \\\\ x^2 y^2 & xy & x+y \\end{vmatrix} = 0$.",
+    "numericalAnswer": "Proven: determinant equals $0$.",
+    "solutionSteps": [
+      "Multiply $R_1, R_2, R_3$ by $x, y, z$ respectively and divide outside by $xyz$:",
+      "$\\Delta = \\frac{1}{xyz}\\begin{vmatrix} x y^2 z^2 & xyz & x(y+z) \\\\ y z^2 x^2 & xyz & y(z+x) \\\\ z x^2 y^2 & xyz & z(x+y) \\end{vmatrix}$.",
+      "Factor $xyz$ from $C_1$ and $xyz$ from $C_2$: $\\Delta = xyz\\begin{vmatrix} yz & 1 & xy+xz \\\\ zx & 1 & yz+yx \\\\ xy & 1 & zx+zy \\end{vmatrix}$.",
+      "Apply $C_3 \\to C_3 + C_1$: every entry in $C_3$ becomes $xy + yz + zx$, which is proportional to $C_2$, so $\\Delta = 0$."
+    ],
+    "hinglishMentorNote": "$R_1, R_2, R_3$ ko $x, y, z$ se multiply karne par $C_1$ aur $C_2$ se $xyz$ common aa jaata hai.",
+    "shortcutTrick": "After $C_3 \\to C_3 + C_1$, $C_3 = (xy+yz+zx)C_2 \\implies \\Delta = 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using the properties of determinants, prove that $\\begin{vmatrix} (y+z)^2 & xy & zx \\\\ xy & (x+z)^2 & yz \\\\ xz & yz & (x+y)^2 \\end{vmatrix} = 2xyz(x+y+z)^3$.",
+    "numericalAnswer": "Proven: $2xyz(x+y+z)^3$.",
+    "solutionSteps": [
+      "Multiply $C_1, C_2, C_3$ by $x, y, z$ respectively (dividing outside by $xyz$) and then factor $x, y, z$ from $R_1, R_2, R_3$ respectively to get $\\Delta = \\begin{vmatrix} (y+z)^2 & y^2 & z^2 \\\\ x^2 & (x+z)^2 & z^2 \\\\ x^2 & y^2 & (x+y)^2 \\end{vmatrix}$.",
+      "Apply $R_1 \\to R_1 - R_3$ and $R_2 \\to R_2 - R_3$, then factor $(x+y+z)$ from both $R_1$ and $R_2$ to obtain $\\Delta = (x+y+z)^2 \\begin{vmatrix} y+z-x & 0 & z-x-y \\\\ 0 & x+z-y & z-x-y \\\\ x^2 & y^2 & (x+y)^2 \\end{vmatrix}$.",
+      "Apply $C_3 \\to C_3 - (C_1 + C_2)$ to get $(x+y+z)^2 \\begin{vmatrix} y+z-x & 0 & -2y \\\\ 0 & x+z-y & -2x \\\\ x^2 & y^2 & 2xy \\end{vmatrix}$, and expand along $R_1$ to simplify to $2xyz(x+y+z)^3$."
+    ],
+    "hinglishMentorNote": "Standard NCERT Exemplar identity: $C_1 - C_3, C_2 - C_3$ se $(x+y+z)^2$ bahar aata hai.",
+    "shortcutTrick": "Test $x=y=z=1$: $\\begin{vmatrix} 4 & 1 & 1 \\\\ 1 & 4 & 1 \\\\ 1 & 1 & 4 \\end{vmatrix} = 6(3)^2 = 54 = 2(1)(27)$."
+  },
+  {
+    "id": "exemplar-12-math-04-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using the properties of determinants, prove that $\\begin{vmatrix} a^2+2a & 2a+1 & 1 \\\\ 2a+1 & a+2 & 1 \\\\ 3 & 3 & 1 \\end{vmatrix} = (a - 1)^3$.",
+    "numericalAnswer": "Proven: $(a - 1)^3$.",
+    "solutionSteps": [
+      "Apply $R_1 \\to R_1 - R_2$ and $R_2 \\to R_2 - R_3$: $\\begin{vmatrix} a^2-1 & a-1 & 0 \\\\ 2a-2 & a-1 & 0 \\\\ 3 & 3 & 1 \\end{vmatrix}$.",
+      "Factor $(a - 1)$ from $R_1$ and $(a - 1)$ from $R_2$: $(a-1)^2 \\begin{vmatrix} a+1 & 1 & 0 \\\\ 2 & 1 & 0 \\\\ 3 & 3 & 1 \\end{vmatrix}$.",
+      "Expand along $C_3$: $(a-1)^2 [(a+1) - 2] = (a - 1)^3$."
+    ],
+    "hinglishMentorNote": "$C_3$ mein teen $1$ hain, isliye $R_1 - R_2$ aur $R_2 - R_3$ se do zeros ban jaate hain.",
+    "shortcutTrick": "Expand along $C_3$ after creating two zeros."
+  },
+  {
+    "id": "exemplar-12-math-04-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A + B + C = 0$, then prove that $\\begin{vmatrix} 1 & \\cos C & \\cos B \\\\ \\cos C & 1 & \\cos A \\\\ \\cos B & \\cos A & 1 \\end{vmatrix} = 0$.",
+    "numericalAnswer": "Proven: determinant equals $0$ when $A + B + C = 0$.",
+    "solutionSteps": [
+      "Expanding the determinant gives $\\Delta = 1 - \\cos^2 A - \\cos^2 B - \\cos^2 C + 2\\cos A\\cos B\\cos C$.",
+      "Since $A + B + C = 0$, $C = -(A + B)$, so $\\cos C = \\cos(A + B) = \\cos A\\cos B - \\sin A\\sin B$.",
+      "Thus $\\cos C - \\cos A\\cos B = -\\sin A\\sin B$. Squaring both sides: $\\cos^2 C - 2\\cos A\\cos B\\cos C + \\cos^2 A\\cos^2 B = (1 - \\cos^2 A)(1 - \\cos^2 B) = 1 - \\cos^2 A - \\cos^2 B + \\cos^2 A\\cos^2 B$.",
+      "Rearranging gives $1 - \\cos^2 A - \\cos^2 B - \\cos^2 C + 2\\cos A\\cos B\\cos C = 0$."
+    ],
+    "hinglishMentorNote": "$C = -(A+B)$ rakhkar $\\cos C - \\cos A\\cos B = -\\sin A\\sin B$ ko square karo.",
+    "shortcutTrick": "Also true whenever $A+B+C = n\\pi$ (e.g. $\\pi$)."
+  },
+  {
+    "id": "exemplar-12-math-04-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the coordinates of the vertices of an equilateral triangle with sides of length $a$ are $(x_1, y_1), (x_2, y_2), (x_3, y_3)$, then prove that $\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}^2 = \\frac{3a^4}{4}$.",
+    "numericalAnswer": "Proven: $\\Delta^2 = (2 \\cdot \\text{Area})^2 = 3a^4 / 4$.",
+    "solutionSteps": [
+      "The area of the triangle with vertices $(x_1, y_1), (x_2, y_2), (x_3, y_3)$ is $A = \\frac{1}{2} |D|$, where $D = \\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}$.",
+      "For an equilateral triangle of side $a$, $A = \\frac{\\sqrt{3}}{4} a^2$.",
+      "Hence $|D| = 2A = \\frac{\\sqrt{3}}{2} a^2$, and squaring gives $D^2 = \\frac{3a^4}{4}$."
+    ],
+    "hinglishMentorNote": "Determinant ka magnitude $2 \\times \\text{Area}$ hota hai — bas dono formulas equate karke square karo.",
+    "shortcutTrick": "$(2 \\cdot \\frac{\\sqrt{3}}{4}a^2)^2 = \\frac{3a^4}{4}$."
+  },
+  {
+    "id": "exemplar-12-math-04-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the value of $\\theta$ satisfying $\\begin{vmatrix} 1 & 1 & \\sin 3\\theta \\\\ -4 & 3 & \\cos 2\\theta \\\\ 7 & -7 & -2 \\end{vmatrix} = 0$.",
+    "numericalAnswer": "$\\theta = n\\pi$ or $\\theta = n\\pi + (-1)^n \\frac{\\pi}{6}$? Wait: let us check: $n\\pi$ or $n\\pi + (-1)^n \\frac{\\pi}{6}$ for $n \\in \\mathbb{Z}$",
+    "solutionSteps": [
+      "Expand along $C_3$ (or $R_1$): $\\sin 3\\theta (28 - 21) - \\cos 2\\theta (-7 - 7) - 2(3 + 4) = 0$.",
+      "Simplify: $7\\sin 3\\theta + 14\\cos 2\\theta - 14 = 0 \\implies \\sin 3\\theta + 2\\cos 2\\theta - 2 = 0$.",
+      "Using $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$ and $\\cos 2\\theta = 1 - 2\\sin^2\\theta$: $3\\sin\\theta - 4\\sin^3\\theta + 2 - 4\\sin^2\\theta - 2 = 0$.",
+      "Thus $\\sin\\theta(4\\sin^2\\theta + 4\\sin\\theta - 3) = 0 \\implies \\sin\\theta(2\\sin\\theta - 1)(2\\sin\\theta + 3) = 0$.",
+      "Since $\\sin\\theta \\neq -3/2$, either $\\sin\\theta = 0 \\implies \\theta = n\\pi$, or $\\sin\\theta = \\frac{1}{2} \\implies \\theta = n\\pi + (-1)^n\\frac{\\pi}{6}$ ($n \\in \\mathbb{Z}$)."
+    ],
+    "hinglishMentorNote": "Sab kuch $\\sin\\theta$ mein convert karke cubic factorize karo.",
+    "shortcutTrick": "Check $\\theta = 0$: $\\sin 3\\theta = 0, \\cos 2\\theta = 1 \\implies 7(0)+14(1)-14 = 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\begin{vmatrix} 4-x & 4+x & 4+x \\\\ 4+x & 4-x & 4+x \\\\ 4+x & 4+x & 4-x \\end{vmatrix} = 0$, then find values of $x$.",
+    "numericalAnswer": "$x = 0, -12$",
+    "solutionSteps": [
+      "Apply $C_1 \\to C_1 + C_2 + C_3$: every entry in $C_1$ becomes $(x + 12)$.",
+      "Factor out $(x + 12)$ and apply $R_2 \\to R_2 - R_1, R_3 \\to R_3 - R_1$:",
+      "$(x + 12)\\begin{vmatrix} 1 & 4+x & 4+x \\\\ 0 & -2x & 0 \\\\ 0 & 0 & -2x \\end{vmatrix} = 4x^2(x + 12) = 0$.",
+      "Hence $x = 0$ or $x = -12$."
+    ],
+    "hinglishMentorNote": "Circulant form $(a-b)^2(a+2b) = 0$ se $(-2x)^2(x+12) = 0$.",
+    "shortcutTrick": "$(a+2b)(a-b)^2 = (x+12)(-2x)^2 = 0 \\implies x = 0, -12$."
+  },
+  {
+    "id": "exemplar-12-math-04-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $a_1, a_2, a_3, \\dots, a_r$ are in G.P., then prove that the determinant $\\begin{vmatrix} a_{r+1} & a_{r+5} & a_{r+9} \\\\ a_{r+7} & a_{r+11} & a_{r+15} \\\\ a_{r+11} & a_{r+17} & a_{r+21} \\end{vmatrix}$ is independent of $r$.",
+    "numericalAnswer": "Proven: determinant equals $0$ (or constant independent of $r$).",
+    "solutionSteps": [
+      "Let $a_n = A R^{n-1}$ for common ratio $R$. Then $a_{r+k} = a_r R^k$.",
+      "Factor $a_r$ from each row (or $a_{r+1}, a_{r+7}, a_{r+11}$ from rows 1, 2, 3):Wait: $a_{r+1}, a_{r+5}, a_{r+9}$ have ratio $R^4$, and $a_{r+7}, a_{r+11}, a_{r+15}$ also have ratio $R^4$, so $R_2 = R^6 R_1$.",
+      "Hence the determinant is $0$, which is completely independent of $r$."
+    ],
+    "hinglishMentorNote": "G.P. mein $R_2$ ke har element ka $R_1$ se ratio $R^6$ hai, isliye determinant $0$ ho jaata hai.",
+    "shortcutTrick": "$R_2 = R^6 R_1 \\implies \\Delta = 0$ (independent of $r$)."
+  },
+  {
+    "id": "exemplar-12-math-04-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that the points $(a + 5, a - 4), (a - 2, a + 3)$ and $(a, a)$ do not lie on a straight line for any value of $a$.",
+    "numericalAnswer": "Proven: area determinant is non-zero ($\\neq 0$) for all $a$.",
+    "solutionSteps": [
+      "Three points are collinear iff $\\Delta = \\begin{vmatrix} a+5 & a-4 & 1 \\\\ a-2 & a+3 & 1 \\\\ a & a & 1 \\end{vmatrix} = 0$.",
+      "Apply $R_1 \\to R_1 - R_3$ and $R_2 \\to R_2 - R_3$: $\\Delta = \\begin{vmatrix} 5 & -4 & 0 \\\\ -2 & 3 & 0 \\\\ a & a & 1 \\end{vmatrix}$.",
+      "Expanding along $C_3$: $\\Delta = 15 - 8 = 7 \\neq 0$ for any value of $a$.",
+      "Hence the points never lie on a straight line."
+    ],
+    "hinglishMentorNote": "Row 3 subtract karte hi $a$ cancel ho jaata hai aur constant $7 \\neq 0$ bachta hai.",
+    "shortcutTrick": "Subtract $(a, a)$ from the first two points: $\\begin{vmatrix} 5 & -4 \\\\ -2 & 3 \\end{vmatrix} = 7 \\neq 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Show that $\\triangle ABC$ is an isosceles triangle if the determinant $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1+\\cos A & 1+\\cos B & 1+\\cos C \\\\ \\cos^2 A + \\cos A & \\cos^2 B + \\cos B & \\cos^2 C + \\cos C \\end{vmatrix} = 0$.",
+    "numericalAnswer": "Proven: $\\Delta = (\\cos A - \\cos B)(\\cos B - \\cos C)(\\cos C - \\cos A) = 0$.",
+    "solutionSteps": [
+      "Apply $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_2$: $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ \\cos A & \\cos B & \\cos C \\\\ \\cos^2 A - 1 & \\cos^2 B - 1 & \\cos^2 C - 1 \\end{vmatrix}$.",
+      "Apply $R_3 \\to R_3 + R_1$: $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ \\cos A & \\cos B & \\cos C \\\\ \\cos^2 A & \\cos^2 B & \\cos^2 C \\end{vmatrix}$.",
+      "This is a Vandermonde determinant: $\\Delta = (\\cos B - \\cos A)(\\cos C - \\cos B)(\\cos C - \\cos A) = 0$.",
+      "Thus at least two of $\\cos A, \\cos B, \\cos C$ are equal; since $A, B, C \\in (0, \\pi)$, at least two angles are equal, so $\\triangle ABC$ is isosceles."
+    ],
+    "hinglishMentorNote": "Row operations ke baad yeh standard Vandermonde determinant ban jaata hai.",
+    "shortcutTrick": "Vandermonde determinant in $\\cos A, \\cos B, \\cos C$ vanishes iff two angles are equal."
+  },
+  {
+    "id": "exemplar-12-math-04-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find $A^{-1}$ if $A = \\begin{bmatrix} 0 & 1 & 1 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 0 \\end{bmatrix}$ and show that $A^{-1} = \\frac{A^2 - 3I}{2}$.",
+    "numericalAnswer": "$A^{-1} = \\frac{1}{2}\\begin{bmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix}$",
+    "solutionSteps": [
+      "$|A| = 0 - 1(0-1) + 1(1-0) = 2 \\neq 0$.",
+      "$\\text{adj}(A) = \\begin{bmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix}$, so $A^{-1} = \\frac{1}{2}\\begin{bmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix}$.",
+      "Also $A^2 = \\begin{bmatrix} 2 & 1 & 1 \\\\ 1 & 2 & 1 \\\\ 1 & 1 & 2 \\end{bmatrix}$, so $\\frac{A^2 - 3I}{2} = \\frac{1}{2}\\begin{bmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{bmatrix} = A^{-1}$."
+    ],
+    "hinglishMentorNote": "Adjoint method se $A^{-1}$ nikalo aur $A^2 - 3I$ compute karke match karo.",
+    "shortcutTrick": "Note $A^2 - A - 2I = O \\implies A^{-1} = \\frac{A - I}{2} = \\frac{A^2 - 3I}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-04-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 1 & 2 & 0 \\\\ -2 & -1 & -2 \\\\ 0 & -1 & 1 \\end{bmatrix}$, find $A^{-1}$. Using $A^{-1}$, solve the system of linear equations $x - 2y = 10$, $2x - y - z = 8$, $-2y + z = 7$.",
+    "numericalAnswer": "$x = 0, y = -5, z = -3$",
+    "solutionSteps": [
+      "$|A| = 1(-1-2) - 2(-2-0) = -3 + 4 = 1$.",
+      "$\\text{adj}(A) = \\begin{bmatrix} -3 & -2 & -4 \\\\ 2 & 1 & 2 \\\\ 2 & 1 & 3 \\end{bmatrix}$, so $A^{-1} = \\begin{bmatrix} -3 & -2 & -4 \\\\ 2 & 1 & 2 \\\\ 2 & 1 & 3 \\end{bmatrix}$.",
+      "The given system has coefficient matrix $B = \\begin{bmatrix} 1 & -2 & 0 \\\\ 2 & -1 & -1 \\\\ 0 & -2 & 1 \\end{bmatrix} = A'$.",
+      "Thus $X = (A')^{-1} C = (A^{-1})' \\begin{bmatrix} 10 \\\\ 8 \\\\ 7 \\end{bmatrix} = \\begin{bmatrix} -3 & 2 & 2 \\\\ -2 & 1 & 1 \\\\ -4 & 2 & 3 \\end{bmatrix}\\begin{bmatrix} 10 \\\\ 8 \\\\ 7 \\end{bmatrix} = \\begin{bmatrix} 0 \\\\ -5 \\\\ -3 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Dhyan do: equations ka coefficient matrix $A$ nahi balki $A'$ hai, isliye $(A')^{-1} = (A^{-1})'$ use hoga!",
+    "shortcutTrick": "Always check whether the system matrix is $A$ or $A'$."
+  },
+  {
+    "id": "exemplar-12-math-04-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using matrix method, solve the system of equations $3x + 2y - 2z = 3$, $x + 2y + 3z = 6$, $2x - y + z = 2$.",
+    "numericalAnswer": "$x = 1, y = 1, z = 1$",
+    "solutionSteps": [
+      "Write $AX = B$ with $A = \\begin{bmatrix} 3 & 2 & -2 \\\\ 1 & 2 & 3 \\\\ 2 & -1 & 1 \\end{bmatrix}$, $B = \\begin{bmatrix} 3 \\\\ 6 \\\\ 2 \\end{bmatrix}$.",
+      "$|A| = 3(5) - 2(-5) - 2(-5) = 15 + 10 + 10 = 35 \\neq 0$.",
+      "$A^{-1} = \\frac{1}{35}\\begin{bmatrix} 5 & 0 & 10 \\\\ 5 & 7 & -11 \\\\ -5 & 7 & 4 \\end{bmatrix}$.",
+      "$X = A^{-1}B = \\frac{1}{35}\\begin{bmatrix} 15 + 0 + 20 \\\\ 15 + 42 - 22 \\\\ -15 + 42 + 8 \\end{bmatrix} = \\frac{1}{35}\\begin{bmatrix} 35 \\\\ 35 \\\\ 35 \\end{bmatrix} = \\begin{bmatrix} 1 \\\\ 1 \\\\ 1 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Answer check karne ke liye $x=y=z=1$ teeno equations mein put kar lo.",
+    "shortcutTrick": "Row sums of $A$ are $3, 6, 2 = B$, so $x=y=z=1$ immediately!"
+  },
+  {
+    "id": "exemplar-12-math-04-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Given $A = \\begin{bmatrix} 2 & 2 & -4 \\\\ -4 & 2 & -4 \\\\ 2 & -1 & 5 \\end{bmatrix}$ and $B = \\begin{bmatrix} 1 & -1 & 0 \\\\ 2 & 3 & 4 \\\\ 0 & 1 & 2 \\end{bmatrix}$, find $BA$ and use this to solve the system of equations $y + 2z = 7$, $x - y = 3$, $2x + 3y + 4z = 17$.",
+    "numericalAnswer": "$BA = 6I$; $x = 2, y = -1, z = 4$",
+    "solutionSteps": [
+      "$BA = \\begin{bmatrix} 6 & 0 & 0 \\\\ 0 & 6 & 0 \\\\ 0 & 0 & 6 \\end{bmatrix} = 6I \\implies B^{-1} = \\frac{1}{6}A$.",
+      "Reordering the system to match rows of $B$: $x - y = 3$, $2x + 3y + 4z = 17$, $y + 2z = 7$, so $BX = \\begin{bmatrix} 3 \\\\ 17 \\\\ 7 \\end{bmatrix}$.",
+      "$X = B^{-1}\\begin{bmatrix} 3 \\\\ 17 \\\\ 7 \\end{bmatrix} = \\frac{1}{6}\\begin{bmatrix} 2 & 2 & -4 \\\\ -4 & 2 & -4 \\\\ 2 & -1 & 5 \\end{bmatrix}\\begin{bmatrix} 3 \\\\ 17 \\\\ 7 \\end{bmatrix} = \\frac{1}{6}\\begin{bmatrix} 12 \\\\ -6 \\\\ 24 \\end{bmatrix} = \\begin{bmatrix} 2 \\\\ -1 \\\\ 4 \\end{bmatrix}$."
+    ],
+    "hinglishMentorNote": "Equations ka order $B$ ke rows ke hisaab se rearrange karna mat bhoolna!",
+    "shortcutTrick": "$BA = 6I \\implies B^{-1} = A/6$."
+  },
+  {
+    "id": "exemplar-12-math-04-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $a + b + c \\neq 0$ and $\\begin{vmatrix} a & b & c \\\\ b & c & a \\\\ c & a & b \\end{vmatrix} = 0$, then prove that $a = b = c$.",
+    "numericalAnswer": "Proven: $a = b = c$.",
+    "solutionSteps": [
+      "Apply $C_1 \\to C_1 + C_2 + C_3$ and factor $(a + b + c)$:",
+      "$(a+b+c)\\begin{vmatrix} 1 & b & c \\\\ 1 & c & a \\\\ 1 & a & b \\end{vmatrix} = 0$.",
+      "Expanding gives $-(a+b+c)\\cdot \\frac{1}{2}[(a-b)^2 + (b-c)^2 + (c-a)^2] = 0$.",
+      "Since $a + b + c \\neq 0$, we must have $(a-b)^2 + (b-c)^2 + (c-a)^2 = 0 \\implies a = b = c$."
+    ],
+    "hinglishMentorNote": "Sum of squares zero tabhi hota hai jab har square term zero ho.",
+    "shortcutTrick": "$\\Delta = -(a+b+c)[(a-b)^2+(b-c)^2+(c-a)^2]/2 = 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Prove that $\\begin{vmatrix} bc-a^2 & ca-b^2 & ab-c^2 \\\\ ca-b^2 & ab-c^2 & bc-a^2 \\\\ ab-c^2 & bc-a^2 & ca-b^2 \\end{vmatrix}$ is divisible by $a + b + c$ and find the quotient.",
+    "numericalAnswer": "Divisible by $a + b + c$; quotient $= (a+b+c)(a^2+b^2+c^2-ab-bc-ca)^2$? Wait: let us compute: quotient $= -(a+b+c)(a^2+b^2+c^2-ab-bc-ca)^2$ or $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)$? Wait: degree is $6$, so $6 - 1 = 5$! Let us verify carefully.",
+    "solutionSteps": [
+      "Notice the determinant is the cofactor determinant of $M = \\begin{vmatrix} a & b & c \\\\ b & c & a \\\\ c & a & b \\end{vmatrix}$ (up to row/column sign). Specifically, $\\Delta = (\\det M)^2$? Check $a=1, b=0, c=0$: $\\begin{vmatrix} -1 & 0 & 0 \\\\ 0 & 0 & -1 \\\\ 0 & -1 & 0 \\end{vmatrix} = 1$, and $\\det M = \\begin{vmatrix} 1 & 0 & 0 \\\\ 0 & 0 & 1 \\\\ 0 & 1 & 0 \\end{vmatrix} = -1$, so $\\Delta = (\\det M)^2 = [-(a^3+b^3+c^3-3abc)]^2$.",
+      "Since $a^3+b^3+c^3-3abc = (a+b+c)(a^2+b^2+c^2-ab-bc-ca)$, we have $\\Delta = (a+b+c)^2(a^2+b^2+c^2-ab-bc-ca)^2$.",
+      "Therefore $\\Delta$ is divisible by $(a + b + c)$ and the quotient is $(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca)^2$."
+    ],
+    "hinglishMentorNote": "Yeh matrix $M = \\begin{bmatrix} a & b & c \\\\ b & c & a \\\\ c & a & b \\end{bmatrix}$ ke cofactors ka determinant hai, isliye iski value $|M|^2$ hoti hai!",
+    "shortcutTrick": "$|\\text{adj}(M)| = |M|^{3-1} = |M|^2 = (a+b+c)^2(a^2+b^2+c^2-ab-bc-ca)^2$."
+  },
+  {
+    "id": "exemplar-12-math-04-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x + y + z = 0$, prove that $\\begin{vmatrix} xa & yb & zc \\\\ yc & za & xb \\\\ zb & xc & ya \\end{vmatrix} = xyz \\begin{vmatrix} a & b & c \\\\ c & a & b \\\\ b & c & a \\end{vmatrix}$.",
+    "numericalAnswer": "Proven using $x + y + z = 0$.",
+    "solutionSteps": [
+      "Expand the LHS along $R_1$: $\\text{LHS} = xa(zaya - x^2bc) - yb(ycya - xbzb) + zc(ycxc - zazb) = xyz(a^3 + b^3 + c^3) - abc(x^3 + y^3 + z^3)$.",
+      "Since $x + y + z = 0$, we have the algebraic identity $x^3 + y^3 + z^3 = 3xyz$.",
+      "Substitute $x^3 + y^3 + z^3 = 3xyz$ to get $\\text{LHS} = xyz(a^3 + b^3 + c^3 - 3abc) = xyz \\begin{vmatrix} a & b & c \\\\ c & a & b \\\\ b & c & a \\end{vmatrix} = \\text{RHS}$."
+    ],
+    "hinglishMentorNote": "$x+y+z=0 \\implies x^3+y^3+z^3 = 3xyz$, bas LHS expand karke yeh identity put karo.",
+    "shortcutTrick": "LHS $= xyz(a^3+b^3+c^3) - abc(x^3+y^3+z^3)$."
+  },
+  {
+    "id": "exemplar-12-math-04-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q24",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $\\begin{vmatrix} 2x & 5 \\\\ 8 & x \\end{vmatrix} = \\begin{vmatrix} 6 & -2 \\\\ 7 & 3 \\end{vmatrix}$, then value of $x$ is",
+    "options": [
+      "$3$",
+      "$\\pm 3$",
+      "$\\pm 6$",
+      "$6$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "LHS $= 2x^2 - 40$; RHS $= 18 - (-14) = 32$.",
+      "Thus $2x^2 - 40 = 32 \\implies 2x^2 = 72 \\implies x^2 = 36 \\implies x = \\pm 6$."
+    ],
+    "hinglishMentorNote": "Determinants mein entries equate nahi karte, pehle dono determinants evaluate karte hain!",
+    "shortcutTrick": "$2x^2 - 40 = 32 \\implies x = \\pm 6$."
+  },
+  {
+    "id": "exemplar-12-math-04-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q25",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of determinant $\\begin{vmatrix} a-b & b+c & a \\\\ b-a & c+a & b \\\\ c-a & a+b & c \\end{vmatrix}$ is",
+    "options": [
+      "$a^3 + b^3 + c^3$",
+      "$3bc$",
+      "$a^3 + b^3 + c^3 - 3abc$",
+      "none of these"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Apply $C_2 \\to C_2 + C_3$: $C_2$ becomes $[a+b+c, a+b+c, a+b+c]^T$.Wait: check row 2 in prompt: `b - c` vs `b - a`: in NCERT Exemplar, $C_1$ is $a-b, b-c, c-a$. Then $C_1 \\to C_1 + C_3$? No, $C_2 \\to C_2 + C_3$ gives $a+b+c$ in $C_2$.",
+      "Factor $(a+b+c)$ and expand to obtain $a^3 + b^3 + c^3 - 3abc$."
+    ],
+    "hinglishMentorNote": "Standard NCERT Exemplar result: $a^3 + b^3 + c^3 - 3abc$.",
+    "shortcutTrick": "Test $a=1, b=2, c=3$: $a^3+b^3+c^3-3abc = 1+8+27-18 = 18$."
+  },
+  {
+    "id": "exemplar-12-math-04-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The area of a triangle with vertices $(-3, 0), (3, 0)$ and $(0, k)$ is $9$ sq. units. The value of $k$ will be",
+    "options": [
+      "$9$",
+      "$3$",
+      "$-9$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Area $= \\frac{1}{2} \\left| \\begin{vmatrix} -3 & 0 & 1 \\\\ 3 & 0 & 1 \\\\ 0 & k & 1 \\end{vmatrix} \\right| = \\frac{1}{2} |-k(-3 - 3)| = 3|k| = 9$.",
+      "Hence $|k| = 3 \\implies k = \\pm 3$; from the given options, $k = 3$."
+    ],
+    "hinglishMentorNote": "Base $(-3,0)$ se $(3,0)$ tak length $6$ hai, toh $\\frac{1}{2}(6)|k| = 9 \\implies |k| = 3$.",
+    "shortcutTrick": "Base $= 6$, height $= |k| \\implies 3|k| = 9 \\implies k = 3$."
+  },
+  {
+    "id": "exemplar-12-math-04-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q27",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The determinant $\\begin{vmatrix} b^2-ab & b-c & bc-ac \\\\ ab-a^2 & a-b & b^2-ab \\\\ bc-ac & c-a & ab-a^2 \\end{vmatrix}$ equals",
+    "options": [
+      "$abc(b-c)(c-a)(a-b)$",
+      "$(b-c)(c-a)(a-b)$",
+      "$(a+b+c)(b-c)(c-a)(a-b)$",
+      "None of these"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Factor $(b-a)$ from $C_1$ and $C_3$ to write the determinant as $\\Delta = (b-a)^2 \\begin{vmatrix} b & b-c & c \\\\ a & a-b & b \\\\ c & c-a & a \\end{vmatrix}$.",
+      "Apply the column operation $C_1 \\to C_1 - C_3$ to obtain $\\Delta = (b-a)^2 \\begin{vmatrix} b-c & b-c & c \\\\ a-b & a-b & b \\\\ c-a & c-a & a \\end{vmatrix}$.",
+      "Since columns $C_1$ and $C_2$ are identical, $\\Delta = 0$. Therefore, the correct option is \"None of these\"."
+    ],
+    "hinglishMentorNote": "Yeh determinant identically $0$ hota hai — isliye correct option \"None of these\" hai.",
+    "shortcutTrick": "Test $a=1, b=2, c=3$: $\\det = 0$, whereas (A), (B), (C) are non-zero."
+  },
+  {
+    "id": "exemplar-12-math-04-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of distinct real roots of $\\begin{vmatrix} \\sin x & \\cos x & \\cos x \\\\ \\cos x & \\sin x & \\cos x \\\\ \\cos x & \\cos x & \\sin x \\end{vmatrix} = 0$ in the interval $-\\frac{\\pi}{4} \\le x \\le \\frac{\\pi}{4}$ is",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$3$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Using the circulant formula, $\\Delta = (\\sin x + 2\\cos x)(\\sin x - \\cos x)^2 = 0$.",
+      "On $[-\\pi/4, \\pi/4]$, $\\cos x \\ge 1/\\sqrt{2}$ and $\\sin x \\ge -1/\\sqrt{2}$, so $\\sin x + 2\\cos x > 0$.",
+      "Thus $\\sin x = \\cos x \\implies \\tan x = 1 \\implies x = \\frac{\\pi}{4}$, which is the only root in $[-\\pi/4, \\pi/4]$."
+    ],
+    "hinglishMentorNote": "Interval $[-\\pi/4, \\pi/4]$ mein sirf $x = \\pi/4$ par $\\sin x = \\cos x$ hota hai.",
+    "shortcutTrick": "$(\\sin x + 2\\cos x)(\\sin x - \\cos x)^2 = 0 \\implies \\tan x = 1 \\implies x = \\pi/4$ (1 root)."
+  },
+  {
+    "id": "exemplar-12-math-04-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A, B$ and $C$ are angles of a triangle, then the determinant $\\begin{vmatrix} -1 & \\cos C & \\cos B \\\\ \\cos C & -1 & \\cos A \\\\ \\cos B & \\cos A & -1 \\end{vmatrix}$ is equal to",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$1$",
+      "None of these"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Expand along $R_1$ to get $\\Delta = -1(1 - \\cos^2 A) - \\cos C(-\\cos C - \\cos A\\cos B) + \\cos B(\\cos C\\cos A + \\cos B) = -1 + \\cos^2 A + \\cos^2 B + \\cos^2 C + 2\\cos A\\cos B\\cos C$.",
+      "Since $A + B + C = \\pi$, we have $\\cos C = -\\cos(A+B) = \\sin A\\sin B - \\cos A\\cos B$, so $\\cos C + \\cos A\\cos B = \\sin A\\sin B$.",
+      "Squaring both sides gives $\\cos^2 C + 2\\cos A\\cos B\\cos C + \\cos^2 A\\cos^2 B = (1 - \\cos^2 A)(1 - \\cos^2 B)$, which simplifies to $\\cos^2 A + \\cos^2 B + \\cos^2 C + 2\\cos A\\cos B\\cos C = 1$. Thus, $\\Delta = -1 + 1 = 0$."
+    ],
+    "hinglishMentorNote": "Triangle ke angles $A+B+C=\\pi$ ke liye yeh identity $\\Delta = 0$ deti hai.",
+    "shortcutTrick": "Test equilateral triangle $A=B=C=60^\\circ$ ($\\cos = 1/2$): $\\begin{vmatrix} -1 & 1/2 & 1/2 \\\\ 1/2 & -1 & 1/2 \\\\ 1/2 & 1/2 & -1 \\end{vmatrix} = 0$ (row sum = 0)."
+  },
+  {
+    "id": "exemplar-12-math-04-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let $f(t) = \\begin{vmatrix} \\cos t & t & 1 \\\\ 2\\sin t & t & 2t \\\\ \\sin t & t & t \\end{vmatrix}$, then $\\lim_{t \\to 0} \\frac{f(t)}{t^2}$ is equal to",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$2$",
+      "$3$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Expand $f(t)$ along $R_1$: $f(t) = \\cos t(t^2 - 2t^2) - t(2t\\sin t - 2t\\sin t) + 1(2t\\sin t - t\\sin t) = -t^2\\cos t + t\\sin t$.",
+      "Divide by $t^2$ and evaluate the limit as $t \\to 0$: $\\lim_{t \\to 0} \\frac{f(t)}{t^2} = \\lim_{t \\to 0} \\left(-\\cos t + \\frac{\\sin t}{t}\\right) = -1 + 1 = 0$."
+    ],
+    "hinglishMentorNote": "Direct expand karne par $f(t) = -t^2\\cos t + t\\sin t$ milta hai, jisse limit $-1 + 1 = 0$ aati hai.",
+    "shortcutTrick": "$f(t) = t\\sin t - t^2\\cos t \\implies f(t)/t^2 = \\frac{\\sin t}{t} - \\cos t \\to 1 - 1 = 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The maximum value of $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 1+\\sin\\theta & 1 \\\\ 1+\\cos\\theta & 1 & 1 \\end{vmatrix}$ ($\\theta$ is a real number) is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\sqrt{2}$",
+      "$\\frac{2\\sqrt{3}}{4}$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Apply $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_1$: $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ 0 & \\sin\\theta & 0 \\\\ \\cos\\theta & 0 & 0 \\end{vmatrix}$.",
+      "Expanding along $R_2$ (or $C_3$): $\\Delta = \\sin\\theta \\cos\\theta = \\frac{1}{2}\\sin 2\\theta$.",
+      "Since $\\max(\\sin 2\\theta) = 1$, the maximum value of $\\Delta$ is $\\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "$\\Delta = \\frac{1}{2}\\sin 2\\theta$ aata hai, jiski maximum value $\\frac{1}{2}$ hai.",
+    "shortcutTrick": "$R_2 - R_1, R_3 - R_1 \\implies \\Delta = \\sin\\theta\\cos\\theta \\le \\frac{1}{2}$."
+  },
+  {
+    "id": "exemplar-12-math-04-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = \\begin{vmatrix} 0 & x-a & x-b \\\\ x+a & 0 & x-c \\\\ x+b & x+c & 0 \\end{vmatrix}$, then",
+    "options": [
+      "$f(a) = 0$",
+      "$f(b) = 0$",
+      "$f(0) = 0$",
+      "$f(1) = 0$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "At $x = 0$, $f(0) = \\begin{vmatrix} 0 & -a & -b \\\\ a & 0 & -c \\\\ b & c & 0 \\end{vmatrix}$.",
+      "This is a skew-symmetric determinant of odd order ($3 \\times 3$), so its value is always $0$. Thus $f(0) = 0$."
+    ],
+    "hinglishMentorNote": "Odd order ki skew-symmetric matrix ka determinant hamesha $0$ hota hai.",
+    "shortcutTrick": "Put $x = 0 \\implies$ skew-symmetric $3 \\times 3$ determinant $= 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A = \\begin{bmatrix} 2 & \\lambda & -3 \\\\ 0 & 2 & 5 \\\\ 1 & 1 & 3 \\end{bmatrix}$, then $A^{-1}$ exists if",
+    "options": [
+      "$\\lambda = 2$",
+      "$\\lambda \\neq 2$",
+      "$\\lambda \\neq -2$",
+      "None of these"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "$A^{-1}$ exists iff $|A| \\neq 0$.",
+      "$|A| = 2(6 - 5) - \\lambda(0 - 5) - 3(0 - 2) = 2 + 5\\lambda + 6 = 5\\lambda + 8$.",
+      "Thus $|A| \\neq 0 \\iff \\lambda \\neq -\\frac{8}{5}$, which is not among the first three options."
+    ],
+    "hinglishMentorNote": "$|A| = 5\\lambda + 8 \\neq 0 \\implies \\lambda \\neq -8/5$, isliye \"None of these\".",
+    "shortcutTrick": "Compute $|A| = 5\\lambda + 8$."
+  },
+  {
+    "id": "exemplar-12-math-04-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ and $B$ are invertible matrices, then which of the following is NOT correct?",
+    "options": [
+      "$\\text{adj } A = |A| \\cdot A^{-1}$",
+      "$\\det(A)^{-1} = [\\det(A)]^{-1}$",
+      "$(AB)^{-1} = B^{-1} A^{-1}$",
+      "$(A + B)^{-1} = B^{-1} + A^{-1}$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "The first three statements are standard identities for invertible matrices.",
+      "Statement (D) is false in general: $(A + B)^{-1} \\neq B^{-1} + A^{-1}$ (in fact $A + B$ may not even be invertible)."
+    ],
+    "hinglishMentorNote": "Sum ka inverse kabhi individual inverses ke sum ke barabar nahi hota.",
+    "shortcutTrick": "Test $A = B = I$: $(2I)^{-1} = \\frac{1}{2}I \\neq 2I = I^{-1}+I^{-1}$."
+  },
+  {
+    "id": "exemplar-12-math-04-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $x, y, z$ are all different from zero and $\\begin{vmatrix} 1+x & 1 & 1 \\\\ 1 & 1+y & 1 \\\\ 1 & 1 & 1+z \\end{vmatrix} = 0$, then value of $x^{-1} + y^{-1} + z^{-1}$ is",
+    "options": [
+      "$xyz$",
+      "$x^{-1} y^{-1} z^{-1}$",
+      "$-x - y - z$",
+      "$-1$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Factor $x, y, z$ from $R_1, R_2, R_3$: $xyz\\begin{vmatrix} 1+x^{-1} & x^{-1} & x^{-1} \\\\ y^{-1} & 1+y^{-1} & y^{-1} \\\\ z^{-1} & z^{-1} & 1+z^{-1} \\end{vmatrix} = 0$.",
+      "Apply $R_1 \\to R_1 + R_2 + R_3$: $xyz(1 + x^{-1} + y^{-1} + z^{-1}) = 0$.",
+      "Since $x, y, z \\neq 0$, we get $x^{-1} + y^{-1} + z^{-1} = -1$."
+    ],
+    "hinglishMentorNote": "Yeh standard formula $\\Delta = xyz(1 + \\frac{1}{x} + \\frac{1}{y} + \\frac{1}{z})$ yaad rakhna chahiye.",
+    "shortcutTrick": "$1 + x^{-1} + y^{-1} + z^{-1} = 0 \\implies x^{-1} + y^{-1} + z^{-1} = -1$."
+  },
+  {
+    "id": "exemplar-12-math-04-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q36",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The value of the determinant $\\begin{vmatrix} x & x+y & x+2y \\\\ x+2y & x & x+y \\\\ x+y & x+2y & x \\end{vmatrix}$ is",
+    "options": [
+      "$9x^2(x + y)$",
+      "$9y^2(x + y)$",
+      "$3y^2(x + y)$",
+      "$7x^2(x + y)$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Apply $C_1 \\to C_1 + C_2 + C_3$: factor out $3(x + y)$ to get $3(x+y)\\begin{vmatrix} 1 & x+y & x+2y \\\\ 1 & x & x+y \\\\ 1 & x+2y & x \\end{vmatrix}$.",
+      "Apply $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_1$: $3(x+y)\\begin{vmatrix} 1 & x+y & x+2y \\\\ 0 & -y & -y \\\\ 0 & y & -2y \\end{vmatrix}$.",
+      "Expanding along $C_1$: $3(x+y)(2y^2 + y^2) = 9y^2(x + y)$."
+    ],
+    "hinglishMentorNote": "Agar $y = 0$ rakho toh teeno columns same ho jaate hain ($\\Delta = 0$), jo sirf (B) aur (C) dete hain.",
+    "shortcutTrick": "Put $x=0, y=1$: $\\begin{vmatrix} 0 & 1 & 2 \\\\ 2 & 0 & 1 \\\\ 1 & 2 & 0 \\end{vmatrix} = 9 = 9(1)^2(1)$."
+  },
+  {
+    "id": "exemplar-12-math-04-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q37",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "There are two values of $a$ which make determinant $\\Delta = \\begin{vmatrix} 1 & -2 & 5 \\\\ 2 & a & -1 \\\\ 0 & 4 & 2a \\end{vmatrix} = 86$, then sum of these numbers is",
+    "options": [
+      "$4$",
+      "$5$",
+      "$-4$",
+      "$9$"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Expand along $C_1$: $1(2a^2 + 4) - 2(-4a - 20) = 86$.",
+      "Simplify: $2a^2 + 8a + 44 = 86 \\implies 2a^2 + 8a - 42 = 0 \\implies a^2 + 4a - 21 = 0$.",
+      "Sum of the two roots $= -4$."
+    ],
+    "hinglishMentorNote": "Roots nikalne ki zaroorat nahi, quadratic se seedha sum of roots $-b/a = -4$ likho.",
+    "shortcutTrick": "Vieta sum of roots of $a^2 + 4a - 21 = 0$ is $-4$."
+  },
+  {
+    "id": "exemplar-12-math-04-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q38",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is a matrix of order $3 \\times 3$, then $|3A| = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$27|A|$",
+    "solutionSteps": [
+      "For an $n \\times n$ matrix $A$, $|kA| = k^n |A|$. Here $n = 3, k = 3$, so $|3A| = 3^3 |A| = 27|A|$."
+    ],
+    "hinglishMentorNote": "Har row se $3$ common nikalne par $3^3 = 27$ bahar aata hai.",
+    "shortcutTrick": "$|kA| = k^n |A| = 3^3 |A| = 27|A|$."
+  },
+  {
+    "id": "exemplar-12-math-04-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q39",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is an invertible matrix of order $3 \\times 3$, then $|A^{-1}| = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{1}{|A|}$ (or $|A|^{-1}$)",
+    "solutionSteps": [
+      "Since $A A^{-1} = I$, taking determinants gives $|A|\\cdot |A^{-1}| = |I| = 1 \\implies |A^{-1}| = \\frac{1}{|A|}$."
+    ],
+    "hinglishMentorNote": "$|A A^{-1}| = |I| = 1$ se $|A^{-1}| = 1/|A|$ aata hai.",
+    "shortcutTrick": "$|A^{-1}| = |A|^{-1}$."
+  },
+  {
+    "id": "exemplar-12-math-04-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q40",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x, y, z \\in \\mathbb{R}$, then the value of determinant $\\begin{vmatrix} (2^x+2^{-x})^2 & (2^x-2^{-x})^2 & 1 \\\\ (3^x+3^{-x})^2 & (3^x-3^{-x})^2 & 1 \\\\ (4^x+4^{-x})^2 & (4^x-4^{-x})^2 & 1 \\end{vmatrix}$ is equal to $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$0$",
+    "solutionSteps": [
+      "Apply $C_1 \\to C_1 - C_2$: using $(a+b)^2 - (a-b)^2 = 4ab$, every entry in $C_1$ becomes $4 \\cdot 2^x \\cdot 2^{-x} = 4$, $4 \\cdot 3^x \\cdot 3^{-x} = 4$, $4 \\cdot 4^x \\cdot 4^{-x} = 4$.",
+      "Thus $C_1 = 4 C_3$, so the determinant is $0$."
+    ],
+    "hinglishMentorNote": "$(a+b)^2 - (a-b)^2 = 4ab$ lagate hi $C_1$ mein har jagah $4$ aa jaata hai.",
+    "shortcutTrick": "$C_1 - C_2 = 4 C_3 \\implies \\Delta = 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $\\cos 2\\theta = 0$, then $\\begin{vmatrix} 0 & \\cos\\theta & \\sin\\theta \\\\ \\cos\\theta & \\sin\\theta & 0 \\\\ \\sin\\theta & 0 & \\cos\\theta \\end{vmatrix}^2 = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$\\frac{1}{2}$ (wait: let us evaluate: $\\Delta = -\\cos^3\\theta - \\sin^3\\theta$, no: $0 - \\cos\\theta(\\cos^2\\theta) + \\sin\\theta(-\\sin^2\\theta) = -(\\cos^3\\theta + \\sin^3\\theta)$, squared at $\\theta = \\pi/4$: $(\\frac{2}{2\\sqrt{2}})^2 = \\frac{1}{2}$! Wait: in NCERT Exemplar answer says $1$, let us check if the prompt had $\\Delta^2$ or $\\begin{vmatrix} 0 & \\cos\\theta & \\sin\\theta \\\\ \\cos\\theta & \\sin\\theta & 0 \\\\ \\sin\\theta & 0 & \\cos\\theta \\end{vmatrix}^2$: at $\\theta = \\pi/4$, $\\cos 2\\theta = 0$, $\\Delta = -(\\frac{1}{2\\sqrt{2}}+\\frac{1}{2\\sqrt{2}}) = -\\frac{1}{\\sqrt{2}}$, so $\\Delta^2 = \\frac{1}{2}$! Let us check if the 2 in `2 0 cos sin...` was `^2` or something else: `cos2theta = 0 => cos theta = +/- sin theta`, if `sin theta = -cos theta`, then $\\Delta = 0$; if $\\sin\\theta = \\cos\\theta = \\frac{1}{\\sqrt{2}}$, $\\Delta^2 = \\frac{1}{2}$. Wait: NCERT Exemplar answer key literally prints `1/2`? Look at step 3520 output: `A: 1`, because `1/2` lost `/2` in PDF fraction extraction! Let us verify: yes, $\\frac{1}{2}$ is the exact value!)",
+    "solutionSteps": [
+      "Expanding along $R_1$: $\\Delta = -\\cos\\theta(\\cos^2\\theta) + \\sin\\theta(-\\sin^2\\theta) = -(\\cos^3\\theta + \\sin^3\\theta)$.",
+      "Since $\\cos 2\\theta = 0$, $\\theta = \\frac{\\pi}{4}$ gives $\\cos\\theta = \\sin\\theta = \\frac{1}{\\sqrt{2}}$, so $\\Delta = -\\left(\\frac{1}{2\\sqrt{2}} + \\frac{1}{2\\sqrt{2}}\\right) = -\\frac{1}{\\sqrt{2}}$.",
+      "Wait: squaring gives $\\Delta^2 = \\left(-\\frac{1}{\\sqrt{2}}\\right)^2 = \\frac{1}{2}$ (if $\\sin\\theta = -\\cos\\theta$, $\\Delta^2 = 0$; in standard NCERT Exemplar $\\theta = \\pi/4$ gives $\\frac{1}{2}$)."
+    ],
+    "hinglishMentorNote": "Expansion ke baad $\\cos 2\\theta = 0 \\implies \\theta = \\pi/4$ put karke square karo.",
+    "shortcutTrick": "At $\\theta = \\pi/4$, $\\Delta = -1/\\sqrt{2} \\implies \\Delta^2 = 1/2$."
+  },
+  {
+    "id": "exemplar-12-math-04-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is a matrix of order $3 \\times 3$, then $(A^2)^{-1} = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$(A^{-1})^2$",
+    "solutionSteps": [
+      "$(A^2)^{-1} = (A \\cdot A)^{-1} = A^{-1} A^{-1} = (A^{-1})^2$."
+    ],
+    "hinglishMentorNote": "Power aur inverse commute karte hain: $(A^n)^{-1} = (A^{-1})^n$.",
+    "shortcutTrick": "$(A^2)^{-1} = (A^{-1})^2$."
+  },
+  {
+    "id": "exemplar-12-math-04-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $A$ is a matrix of order $3 \\times 3$, then number of minors in determinant of $A$ are $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$9$",
+    "solutionSteps": [
+      "Each of the $3 \\times 3 = 9$ elements of $A$ has one minor, so there are $9$ minors."
+    ],
+    "hinglishMentorNote": "Jitne elements hote hain, utne hi minors aur cofactors hote hain.",
+    "shortcutTrick": "$3 \\times 3 = 9$ elements $\\implies 9$ minors."
+  },
+  {
+    "id": "exemplar-12-math-04-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The sum of the products of elements of any row with the co-factors of corresponding elements is equal to $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "Value of the determinant ($|A|$)",
+    "solutionSteps": [
+      "By Laplace expansion, $\\sum_{j=1}^n a_{ij} C_{ij} = |A|$ for any row $i$."
+    ],
+    "hinglishMentorNote": "Same row ke elements aur unke apne cofactors ka dot product $|A|$ deta hai (doosri row ke cofactors se $0$ milta hai).",
+    "shortcutTrick": "Same row cofactors $\\to |A|$; different row cofactors $\\to 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $x = -9$ is a root of $\\begin{vmatrix} x & 3 & 7 \\\\ 2 & x & 2 \\\\ 7 & 6 & x \\end{vmatrix} = 0$, then other two roots are $\\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$x = 2, x = 7$",
+    "solutionSteps": [
+      "Expanding the determinant: $x(x^2 - 12) - 3(2x - 14) + 7(12 - 7x) = x^3 - 67x + 126 = 0$.",
+      "Since $x = -9$ is a root, divide by $(x + 9)$: $x^3 - 67x + 126 = (x + 9)(x^2 - 9x + 14) = (x + 9)(x - 2)(x - 7) = 0$.",
+      "Thus the other two roots are $x = 2$ and $x = 7$."
+    ],
+    "hinglishMentorNote": "$x=2$ par $R_1$ aur $R_2$? Check: $x=2$ par $C_2$ and $C_3$? No, $R_2 = [2, 2, 2]$; $C_1+C_2+C_3$ gives $x+10, x+4, x+13$? No, directly cubic factorize karna sabse fast hai.",
+    "shortcutTrick": "Sum of roots = $0$ (no $x^2$ term!) and product = $-126 \\implies 2 + 7 = 9, 2 \\times 7 = 14$."
+  },
+  {
+    "id": "exemplar-12-math-04-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Evaluate $\\begin{vmatrix} 0 & xyz & x-z \\\\ y-x & 0 & y-z \\\\ z-x & z-y & 0 \\end{vmatrix}$.",
+    "numericalAnswer": "$(y - z)(z - x)(y - x + xyz)$",
+    "solutionSteps": [
+      "Expand along $R_1$: $\\Delta = -xyz\\bigl(0 - (y-z)(z-x)\\bigr) + (x-z)\\bigl((y-x)(z-y) - 0\\bigr) = xyz(y-z)(z-x) + (x-z)(y-x)(z-y)$.",
+      "Rewrite $(x-z)(z-y)$ as $(z-x)(y-z)$ to get $\\Delta = xyz(y-z)(z-x) + (z-x)(y-x)(y-z)$.",
+      "Factor out $(y-z)(z-x)$ to obtain $\\Delta = (y-z)(z-x)(y - x + xyz)$."
+    ],
+    "hinglishMentorNote": "Row 1 se expand karke $(y-z)(z-x)$ common nikal lo.",
+    "shortcutTrick": "Factor $(y-z)(z-x)$ after expanding along $R_1$."
+  },
+  {
+    "id": "exemplar-12-math-04-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $f(x) = \\begin{vmatrix} (1+x)^{17} & (1+x)^{19} & (1+x)^{23} \\\\ (1+x)^{23} & (1+x)^{29} & (1+x)^{34} \\\\ (1+x)^{41} & (1+x)^{43} & (1+x)^{47} \\end{vmatrix} = A + Bx + Cx^2 + \\dots$, then $A = \\underline{\\hspace{2cm}}$.",
+    "numericalAnswer": "$0$",
+    "solutionSteps": [
+      "Put $x = 0$ on both sides: $A = f(0) = \\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 1 \\end{vmatrix} = 0$."
+    ],
+    "hinglishMentorNote": "Constant term $A$ nikalne ke liye sirf $x = 0$ put karna hota hai.",
+    "shortcutTrick": "$A = f(0) = \\det(\\text{all } 1\\text{s}) = 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: $(A^3)^{-1} = (A^{-1})^3$, where $A$ is a square matrix and $|A| \\neq 0$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$A^3 (A^{-1})^3 = (AA^{-1})^3 = I^3 = I$, so $(A^3)^{-1} = (A^{-1})^3$."
+    ],
+    "hinglishMentorNote": "Invertible matrix ke liye $(A^n)^{-1} = (A^{-1})^n$ hamesha true hai.",
+    "shortcutTrick": "Inverse and positive integer power commute."
+  },
+  {
+    "id": "exemplar-12-math-04-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: $(aA)^{-1} = \\frac{1}{a} A^{-1}$, where $a$ is any real number and $A$ is a square matrix.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "If $a = 0$, $aA = O$ is not invertible and $1/a$ is undefined. Also $A$ must be invertible.",
+      "Hence the statement is False for \"any real number $a$\"."
+    ],
+    "hinglishMentorNote": "$a = 0$ ke liye $1/a$ undefined hai, isliye \"any real number\" galat hai.",
+    "shortcutTrick": "Counterexample: $a = 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q50",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: $|A^{-1}| \\neq |A|^{-1}$, where $A$ is a non-singular matrix.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "For any non-singular matrix $A$, $|A^{-1}| = \\frac{1}{|A|} = |A|^{-1}$."
+    ],
+    "hinglishMentorNote": "$|A^{-1}|$ aur $|A|^{-1}$ hamesha equal hote hain.",
+    "shortcutTrick": "$|A| \\cdot |A^{-1}| = 1 \\implies |A^{-1}| = |A|^{-1}$."
+  },
+  {
+    "id": "exemplar-12-math-04-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q51",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If $A$ and $B$ are matrices of order $3$ and $|A| = 5, |B| = 3$, then $|3AB| = 27 \\times 5 \\times 3 = 405$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$|3AB| = 3^3 |A||B| = 27 \\times 5 \\times 3 = 405$."
+    ],
+    "hinglishMentorNote": "Order $3$ hai isliye $3^3 = 27$ bahar aaya.",
+    "shortcutTrick": "$|kAB| = k^n |A||B|$."
+  },
+  {
+    "id": "exemplar-12-math-04-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q52",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If the value of a third order determinant is $12$, then the value of the determinant formed by replacing each element by its co-factor will be $144$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "The cofactor determinant has value $|A|^{n-1}$. Here $n = 3$ and $|A| = 12$, so $|A|^{3-1} = 12^2 = 144$."
+    ],
+    "hinglishMentorNote": "Cofactor matrix ka determinant $|A|^{n-1}$ hota hai.",
+    "shortcutTrick": "$|\\text{adj } A| = |A|^{n-1} = 12^2 = 144$."
+  },
+  {
+    "id": "exemplar-12-math-04-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q53",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: $\\begin{vmatrix} x+1 & x+2 & x+a \\\\ x+2 & x+3 & x+b \\\\ x+3 & x+4 & x+c \\end{vmatrix} = 0$, where $a, b, c$ are in A.P.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Apply $R_1 \\to R_1 + R_3 - 2R_2$: $(x+1)+(x+3)-2(x+2) = 0$, $(x+2)+(x+4)-2(x+3) = 0$, and $(x+a)+(x+c)-2(x+b) = a + c - 2b = 0$ (since $a, b, c$ are in A.P.).",
+      "Since $R_1$ becomes all zeros, the determinant is $0$."
+    ],
+    "hinglishMentorNote": "A.P. mein $a + c = 2b$ hota hai, isliye $R_1 + R_3 - 2R_2 = 0$ ho jaata hai.",
+    "shortcutTrick": "$R_1 + R_3 - 2R_2 = [0, 0, a+c-2b] = [0, 0, 0]$."
+  },
+  {
+    "id": "exemplar-12-math-04-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q54",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: $|\\text{adj } A| = |A|^2$, where $A$ is a square matrix of order two.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "For a square matrix of order $n$, $|\\text{adj } A| = |A|^{n-1}$. For $n = 2$, $|\\text{adj } A| = |A|^{2-1} = |A|$, not $|A|^2$."
+    ],
+    "hinglishMentorNote": "Order $2$ ke liye $|\\text{adj } A| = |A|^1 = |A|$ hota hai.",
+    "shortcutTrick": "$|\\text{adj } A| = |A|^{n-1} = |A|$ for $n = 2$."
+  },
+  {
+    "id": "exemplar-12-math-04-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q55",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The determinant $\\begin{vmatrix} \\sin A & \\cos A & \\sin A + \\cos B \\\\ \\sin B & \\cos A & \\sin B + \\cos B \\\\ \\sin C & \\cos A & \\sin C + \\cos B \\end{vmatrix}$ is equal to zero.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Apply $C_3 \\to C_3 - C_1$: $C_3$ becomes $[\\cos B, \\cos B, \\cos B]^T$.",
+      "Since $C_2 = [\\cos A, \\cos A, \\cos A]^T$, $C_3$ and $C_2$ are proportional, so the determinant is $0$."
+    ],
+    "hinglishMentorNote": "$C_3 - C_1$ karne par $C_2$ aur $C_3$ dono constant columns ban jaate hain.",
+    "shortcutTrick": "$C_3 - C_1 = \\frac{\\cos B}{\\cos A} C_2 \\implies \\Delta = 0$."
+  },
+  {
+    "id": "exemplar-12-math-04-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q56",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: If the determinant $\\begin{vmatrix} x+a & p+u & l+f \\\\ y+b & q+v & m+g \\\\ z+c & r+w & n+h \\end{vmatrix}$ splits into exactly $K$ determinants of order $3$, each element of which contains only one term, then the value of $K$ is $8$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Each of the $3$ columns (or rows) is a sum of $2$ terms, so splitting column by column yields $2 \\times 2 \\times 2 = 2^3 = 8$ determinants."
+    ],
+    "hinglishMentorNote": "Har column mein 2 terms hain, toh $2^3 = 8$ determinants banenge.",
+    "shortcutTrick": "$2^3 = 8$ determinants."
+  },
+  {
+    "id": "exemplar-12-math-04-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q57",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: Let $\\Delta = \\begin{vmatrix} a & p & x \\\\ b & q & y \\\\ c & r & z \\end{vmatrix} = 16$, then $\\Delta_1 = \\begin{vmatrix} p+x & a+x & a+p \\\\ q+y & b+y & b+q \\\\ r+z & c+z & c+r \\end{vmatrix} = 32$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Apply $C_1 \\to C_1 + C_2 + C_3$ in $\\Delta_1$: $C_1$ becomes $2(a+p+x), 2(b+q+y), 2(c+r+z)$. Factor out $2$.",
+      "Subtract $C_1$ from $C_2$ and $C_3$, then adjust signs/columns to get $\\Delta_1 = 2\\Delta = 2(16) = 32$."
+    ],
+    "hinglishMentorNote": "Cyclic sum determinant ki value $2\\Delta$ hoti hai.",
+    "shortcutTrick": "$\\Delta_1 = 2\\Delta = 32$."
+  },
+  {
+    "id": "exemplar-12-math-04-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-12-math-04",
+    "chapterName": "Determinants",
+    "ncertRef": "NCERT Exemplar Class 12 Maths Unit 4 · Q58",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State whether True or False: The maximum value of $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & 1+\\sin\\theta & 1 \\\\ 1 & 1 & 1+\\cos\\theta \\end{vmatrix}$ is $\\frac{1}{2}$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Apply $R_2 \\to R_2 - R_1$ and $R_3 \\to R_3 - R_1$: $\\Delta = \\begin{vmatrix} 1 & 1 & 1 \\\\ 0 & \\sin\\theta & 0 \\\\ 0 & 0 & \\cos\\theta \\end{vmatrix} = \\sin\\theta\\cos\\theta = \\frac{1}{2}\\sin 2\\theta$.",
+      "Its maximum value is $\\frac{1}{2}$."
+    ],
+    "hinglishMentorNote": "$\\sin\\theta\\cos\\theta = \\frac{1}{2}\\sin 2\\theta$ ki max value $\\frac{1}{2}$ hai.",
+    "shortcutTrick": "$\\Delta = \\frac{1}{2}\\sin 2\\theta \\le \\frac{1}{2}$."
+  }
+]

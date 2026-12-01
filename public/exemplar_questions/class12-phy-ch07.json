@@ -1,0 +1,724 @@
+[
+  {
+    "id": "exemplar-12-phy-07-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "If the rms current in a 50 Hz ac circuit is 5 A, the value of the current 1/300 seconds after its value becomes zero is",
+    "options": [
+      "5 2 A",
+      "5 3/ 2 A",
+      "5/6 A",
+      "5/ 2 A"
+    ],
+    "solutionSteps": [
+      "7 10 SI unit) Cu ρ = ×"
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.1.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "An alternating current generator has an internal resistance Rg and an internal reactance Xg. It is used to supply power to a passive load consisting of a resistance Rg and a reactance XL. For maximum power to be delivered from the generator to the load, the value of XL is equal to",
+    "options": [
+      "zero.",
+      "Xg.",
+      "– Xg.",
+      "Rg."
+    ],
+    "solutionSteps": [
+      "In a series connection of the generator and load, the total circuit resistance is $R_{\\text{total}} = R_g + R_g = 2R_g$ and the total reactance is $X_{\\text{total}} = X_g + X_L$. Thus, the magnitude of total impedance is $Z = \\sqrt{(2R_g)^2 + (X_g + X_L)^2}$.",
+      "The rms current supplied to the circuit is $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{Z}$, so the average power delivered to the load resistance $R_g$ is $P = I_{\\text{rms}}^2 R_g = \\frac{V_{\\text{rms}}^2 R_g}{4R_g^2 + (X_g + X_L)^2}$.",
+      "For maximum power transfer at fixed $R_g$, the denominator must be minimized, which occurs when $(X_g + X_L)^2 = 0$. Therefore, $X_g + X_L = 0 \\implies X_L = -X_g$ (reactance cancellation, matching the maximum power transfer condition)."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.2.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "When a voltage measuring device is connected to AC mains, the meter shows the steady input voltage of 220V. This means",
+    "options": [
+      "input voltage cannot be AC voltage, but a DC voltage.",
+      "maximum input voltage is 220V.",
+      "the meter reads not v but <v2> and is calibrated to read 2 v < > .",
+      "the pointer of the meter is stuck by some mechanical defect."
+    ],
+    "solutionSteps": [
+      "An AC mains voltage varies sinusoidally as $v = V_0 \\sin(\\omega t)$, so its average value over a full cycle is zero ($\\langle v \\rangle = 0$). A meter measuring instantaneous or simple average voltage would read zero rather than a steady $220\\text{ V}$.",
+      "AC voltmeters measure a quantity proportional to the square of the voltage, i.e., its mean-square value $\\langle v^2 \\rangle = \\frac{V_0^2}{2}$, which remains positive and steady over time.",
+      "The scale of an AC voltmeter is calibrated to display the root-mean-square (rms) voltage $\\sqrt{\\langle v^2 \\rangle}$. Hence, a steady reading of $220\\text{ V}$ represents the rms value of the AC supply (with peak voltage $V_0 = 220\\sqrt{2} \\approx 311\\text{ V}$)."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.3.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "To reduce the reasonant frequency in an LCR series circuit with a generator",
+    "options": [
+      "the generator frequency should be reduced.",
+      "another capacitor should be added in parallel to the first.",
+      "the iron core of the inductor should be removed.",
+      "dielectric in the capacitor should be removed."
+    ],
+    "solutionSteps": [
+      "The resonant frequency of a series LCR circuit is an intrinsic property of the circuit given by $f_r = \\frac{1}{2\\pi\\sqrt{LC}}$; changing the generator frequency does not alter $f_r$.",
+      "To reduce $f_r$, the product $LC$ must be increased, which requires increasing either the inductance $L$ or the capacitance $C$.",
+      "Connecting another capacitor in parallel increases the net capacitance to $C_{\\text{eq}} = C_1 + C_2 > C_1$, thereby decreasing $f_r$. (Removing the iron core decreases $L$ and removing the dielectric decreases $C$, both of which would increase $f_r$.)"
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.4.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Which of the following combinations should be selected for better tuning of an LCR circuit used for communication?",
+    "options": [
+      "R = 20 Ω, L = 1.5 H, C = 35µF.",
+      "R = 25 Ω, L = 2.5 H, C = 45µF.",
+      "R = 15 Ω, L = 3.5 H, C = 30µF.",
+      "R = 25 Ω, L = 1.5 H, C = 45µF."
+    ],
+    "solutionSteps": [
+      "Sharpness of resonance (selectivity) for better tuning in a communication LCR circuit is measured by the quality factor $Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$.",
+      "To achieve the highest $Q$ factor and narrowest resonance peak, the circuit needs the smallest resistance $R$, largest inductance $L$, and smallest capacitance $C$.",
+      "Among the given options, $R = 15\\,\\Omega$, $L = 3.5\\text{ H}$, and $C = 30\\,\\mu\\text{F}$ has the lowest $R$, highest $L$, and lowest $C$, giving the maximum quality factor $Q = \\frac{1}{15}\\sqrt{\\frac{3.5}{30 \\times 10^{-6}}} \\approx 22.8$."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.5.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "An inductor of reactance 1 Ω and a resistor of 2 Ω are connected in series to the terminals of a 6 V (rms) a.c. source. The power dissipated in the circuit is",
+    "options": [
+      "8 W.",
+      "12 W.",
+      "14.4 W.",
+      "18 W."
+    ],
+    "solutionSteps": [
+      "For the series RL circuit with $R = 2\\,\\Omega$ and $X_L = 1\\,\\Omega$, the total impedance is $Z = \\sqrt{R^2 + X_L^2} = \\sqrt{2^2 + 1^2} = \\sqrt{5}\\,\\Omega$.",
+      "With an applied voltage $V_{\\text{rms}} = 6\\text{ V}$, the rms current in the circuit is $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{Z} = \\frac{6}{\\sqrt{5}}\\text{ A}$.",
+      "An ideal inductor dissipates zero average power, so all power is dissipated in the resistor: $P = I_{\\text{rms}}^2 R = \\left(\\frac{6}{\\sqrt{5}}\\right)^2 \\times 2 = \\frac{36}{5} \\times 2 = 14.4\\text{ W}$."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.6.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.7",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "The output of a step-down transformer is measured to be 24 V when connected to a 12 watt light bulb. The value of the peak current is",
+    "options": [
+      "$1/\\sqrt{2}\\text{ A}$.",
+      "$\\sqrt{2}\\text{ A}$.",
+      "$2\\text{ A}$.",
+      "$2\\sqrt{2}\\text{ A}$."
+    ],
+    "solutionSteps": [
+      "31 In the LCR circuit shown in Fig 7.7, the ac driving voltage is v = vm sin ωt.",
+      "(i) Write down the equation of motion for q (t).",
+      "(ii) At t = t0, the voltage source stops and R is short circuited.",
+      "Now write down how much energy is stored in each of L and C. (iii) Describe subsequent motion of charges. 21/04/2018"
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.7.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.8",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "As the frequency of an ac circuit increases, the current first increases and then decreases. What combination of circuit elements is most likely to comprise the circuit?",
+    "options": [
+      "Inductor and capacitor.",
+      "Resistor and inductor.",
+      "Resistor and capacitor.",
+      "Resistor, inductor and capacitor."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) Inductor and capacitor.; (D) Resistor, inductor and capacitor."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.8.",
+    "correctIndices": [
+      0,
+      3
+    ],
+    "answer": "Option (A, D)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.9",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "In an alternating current circuit consisting of elements in series, the current increases on increasing the frequency of supply. Which of the following elements are likely to constitute the circuit ?",
+    "options": [
+      "Only resistor.",
+      "Resistor and an inductor.",
+      "Resistor and a capacitor.",
+      "Only a capacitor."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (C) Resistor and a capacitor.; (D) Only a capacitor."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.9.",
+    "correctIndices": [
+      2,
+      3
+    ],
+    "answer": "Option (C, D)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.10",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Electrical energy is transmitted over large distances at high alternating voltages. Which of the following statements is (are) correct?",
+    "options": [
+      "For a given power level, there is a lower current.",
+      "Lower current implies less power loss.",
+      "Transmission lines can be made thinner.",
+      "It is easy to reduce the voltage at the receiving end using step-down transformers."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) For a given power level, there is a lower current.; (B) Lower current implies less power loss.; (D) It is easy to reduce the voltage at the receiving end using step-down transformers."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.10.",
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "answer": "Option (A, B, D)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.11",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "For an LCR circuit, the power transferred from the driving source to the driven oscillator is P = I2Z cos φ.",
+    "options": [
+      "Here, the power factor cos 0, 0. P φ ≥ ≥",
+      "The driving force can give no energy to the oscillator (P = 0) in some cases.",
+      "The driving force cannot syphon out (P < 0) the energy out of oscillator.",
+      "The driving force can take away energy out of the oscillator."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) Here, the power factor cos 0, 0. P φ ≥ ≥; (B) The driving force can give no energy to the oscillator (P = 0) in some cases.; (C) The driving force cannot syphon out (P < 0) the energy out of oscillator."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.11.",
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "answer": "Option (A, B, C)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.12",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "When an AC voltage of 220 V is applied to the capacitor C",
+    "options": [
+      "the maximum voltage between plates is 220 V.",
+      "the current is in phase with the applied voltage.",
+      "the charge on the plates is in phase with the applied voltage.",
+      "power delivered to the capacitor is zero."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (C) the charge on the plates is in phase with the applied voltage.; (D) power delivered to the capacitor is zero."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.12.",
+    "correctIndices": [
+      2,
+      3
+    ],
+    "answer": "Option (C, D)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.13",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The line that draws power supply to your house from street has",
+    "options": [
+      "zero average current.",
+      "220 V average voltage.",
+      "voltage and current out of phase by 90°.",
+      "voltage and current possibly differing in phase φ such that < 2 φ π ."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) zero average current.; (D) voltage and current possibly differing in phase φ such that < 2 φ π ."
+    ],
+    "shortcutTrick": "Apply core Alternating Current conservation/kinematic relation directly for Q7.13.",
+    "correctIndices": [
+      0,
+      3
+    ],
+    "answer": "Option (A, D)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.14",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If a LC circuit is considered analogous to a harmonically oscillating spring block system, which energy of the LC circuit would be analogous to potential energy and which one analogous to kinetic energy?",
+    "numericalAnswer": "Magnetic energy analogous to kinetic energy and electrical energy analogous to potential energy.",
+    "solutionSteps": [
+      "Magnetic energy analogous to kinetic energy and electrical energy analogous to potential energy."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.14): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.14 into independent components/steps before substituting values.",
+    "answer": "Magnetic energy analogous to kinetic energy and electrical energy analogous to potential energy."
+  },
+  {
+    "id": "exemplar-12-phy-07-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.15",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Draw the effective equivalent circuit of the circuit shown in Fig 7.1, at very high frequencies and find the effective impedance.",
+    "numericalAnswer": "At high frequencies, capacitor ≈ short circuit (low reactance) and inductor ≈ open circuit (high reactance). Therefore, the equivalent circuit Z R R ≈ + as shown in the Fig.",
+    "solutionSteps": [
+      "At high frequencies, capacitor ≈ short circuit (low reactance) and inductor ≈ open circuit (high reactance).",
+      "Therefore, the equivalent circuit Z R R ≈ + as shown in the Fig."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.15): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.15 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch07/fig_7_1.webp",
+    "hasDiagram": true,
+    "answer": "At high frequencies, capacitor ≈ short circuit (low reactance) and inductor ≈ open circuit (high reactance). Therefore, the equivalent circuit Z R R ≈ + as shown in the Fig."
+  },
+  {
+    "id": "exemplar-12-phy-07-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.16",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Study the circuits (a) and (b) shown in Fig 7.2 and answer the following questions. ~ R1 C1 L1 L2 R2 C2 R3 ~ R ~ R C L (a) (b) (a) Under which conditions would the rms currents in the two circuits be the same? (b) Can the rms current in circuit (b) be larger than that in (a)?",
+    "numericalAnswer": "(a) Yes, if rms voltage in the two circuits are same then at resonance, the rms current in LCR will be same as that in R circuit. (d) No, because a b ,so . R Z I I ≤ ≥",
+    "solutionSteps": [
+      "(a) Yes, if rms voltage in the two circuits are same then at resonance, the rms current in LCR will be same as that in R circuit.",
+      "(d) No, because a b ,so .",
+      "R Z I I ≤ ≥"
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.16): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.16 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch07/fig_7_2.webp",
+    "hasDiagram": true,
+    "answer": "(a) Yes, if rms voltage in the two circuits are same then at resonance, the rms current in LCR will be same as that in R circuit. (d) No, because a b ,so . R Z I I ≤ ≥"
+  },
+  {
+    "id": "exemplar-12-phy-07-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.17",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Can the instantaneous power output of an ac source ever be negative? Can the average power output be negative?",
+    "numericalAnswer": "Yes, No.",
+    "solutionSteps": [
+      "Yes, No."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.17): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.17 into independent components/steps before substituting values.",
+    "answer": "Yes, No."
+  },
+  {
+    "id": "exemplar-12-phy-07-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.18",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In series LCR circuit, the plot of Imax vs ω is shown in Fig 7.3. Find the bandwidth and mark in the figure. .5 1.0 1.5 2.0 0.5 1.0 0 (rad/s) I (A) m 44",
+    "numericalAnswer": "Bandwidth corresponds to frequencies at which m max I I = 0.7 max I ≈ . ⇒ ~ R1 R3 ~ R1 R2 R3 It is shown in the Fig. ∆ω = 1.2 – 0.8 = 0.4 rad/s",
+    "solutionSteps": [
+      "Bandwidth corresponds to frequencies at which m max I I ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.18): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.18 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch07/fig_7_3.webp",
+    "hasDiagram": true,
+    "answer": "Bandwidth corresponds to frequencies at which m max I I ="
+  },
+  {
+    "id": "exemplar-12-phy-07-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.19",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The alternating current in a circuit is described by the graph shown in Fig 7.4 . Show rms current in this graph. –3 1 0 2 –1 –2 3 T 2T t I A ( ) v, i, P A B C t",
+    "numericalAnswer": "Irms = 1.6A (shown in Fig. by dotted line) –3 –1 –2 T 2T t I A ( )",
+    "solutionSteps": [
+      "Irms = 1.6A (shown in Fig. by dotted line) –3 –1 –2 T 2T t I A ( )"
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.19 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch07/fig_7_4.webp",
+    "hasDiagram": true,
+    "answer": "Irms = 1.6A (shown in Fig. by dotted line) –3 –1 –2 T 2T t I A ( )"
+  },
+  {
+    "id": "exemplar-12-phy-07-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.22",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Both alternating current and direct current are measured in amperes. But how is the ampere defined for an alternating current?",
+    "numericalAnswer": "An a.c current changes direction with the source frequency and the attractive force would average to zero. Thus, the a.c ampere must be defined in terms of some property that is independent of the direction of current. Joule’s heating effec",
+    "solutionSteps": [
+      "An a.c current changes direction with the source frequency and the attractive force would average to zero.",
+      "Thus, the a.c ampere must be defined in terms of some property that is independent of the direction of current.",
+      "Joule’s heating effect is such property and hence it is used to define rms value of a.c."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.22 into independent components/steps before substituting values.",
+    "answer": "An a.c current changes direction with the source frequency and the attractive force would average to zero. Thus, the a.c ampere must be defined in terms of some property that is independent of the direction of current. J..."
+  },
+  {
+    "id": "exemplar-12-phy-07-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.23",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A coil of 0.01 henry inductance and 1 ohm resistance is connected to 200 volt, 50 Hz ac supply. Find the impedance of the circuit and time lag between max. alternating voltage and current.",
+    "numericalAnswer": "XL = ωL = 2pfL = 3.14Ω Z R L = + (3.14) (1) 10.86 = + = 3.3Ω  tan 3.14 L R ω φ = = –1 tan (3.14) φ = 72°  rad. π ×  Timelag t φ ω ∆= s π π × = = × × .5 1.0 1.5 2.0 0.5 1.0 \u0017w \u0018(rad/s) I (A) m",
+    "solutionSteps": [
+      "XL = ωL = 2pfL = 3.14Ω Z R L = + (3.14) (1)"
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.23 into independent components/steps before substituting values.",
+    "answer": "XL = ωL = 2pfL = 3.14Ω Z R L = + (3.14) (1)"
+  },
+  {
+    "id": "exemplar-12-phy-07-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.24",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A 60 W load is connected to the secondary of a transformer whose primary draws line voltage. If a current of 0.54 A flows in the",
+    "numericalAnswer": "PL = 60W, IL = 0.54A 110V. 0.54 L V = = The transformer is step-down and have 1 2 input voltage. Hence ip = 1 0.27A. 2I × =",
+    "solutionSteps": [
+      "PL = 60W, IL = 0.54A 110V."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.24 into independent components/steps before substituting values.",
+    "answer": "PL = 60W, IL = 0.54A 110V."
+  },
+  {
+    "id": "exemplar-12-phy-07-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.20",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "How does the sign of the phase angle φ, by which the supply voltage leads the current in an LCR series circuit, change as the supply frequency is gradually increased from very low to very high values.",
+    "numericalAnswer": "From negative to zero to positive; zero at resonant frequency.",
+    "solutionSteps": [
+      "From negative to zero to positive; zero at resonant frequency."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.20 into independent components/steps before substituting values.",
+    "answer": "From negative to zero to positive; zero at resonant frequency."
+  },
+  {
+    "id": "exemplar-12-phy-07-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.21",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A device ‘X’ is connected to an a.c source. The variation of voltage, current and power in one complete cycle is shown in Fig 7.5. (a) Which curve shows power consumption over a full cycle? (b) What is the average power consumption over a cycle? (c) Identify the device ‘X’. 45 load, what is the current in the primary coil? Comment on the type of transformer being used.",
+    "numericalAnswer": "(a) A (b) Zero (c) L or C or LC",
+    "solutionSteps": [
+      "(a) A (b) Zero (c) L or C or LC"
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.21 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch07/fig_7_5.webp",
+    "hasDiagram": true,
+    "answer": "(a) A (b) Zero (c) L or C or LC"
+  },
+  {
+    "id": "exemplar-12-phy-07-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.25",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Explain why the reactance provided by a capacitor to an alternating current decreases with increasing frequency.",
+    "numericalAnswer": "A capacitor does not allow flow of direct current through it as the resistance across the gap is infinite. When an alternating voltage is applied across the capacitor plates, the plates are alternately charged and discharged. The current th",
+    "solutionSteps": [
+      "A capacitor does not allow flow of direct current through it as the resistance across the gap is infinite.",
+      "When an alternating voltage is applied across the capacitor plates, the plates are alternately charged and discharged.",
+      "The current through the capacitor is a result of this changing voltage (or charge).",
+      "Thus, a capacitor will pass more current through it if the voltage is changing at a faster rate, i.e. if the frequency of supply is higher.",
+      "This implies that the reactance offered by a capacitor is less with increasing frequency; it is given by 1/ωC."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.25 into independent components/steps before substituting values.",
+    "answer": "A capacitor does not allow flow of direct current through it as the resistance across the gap is infinite. When an alternating voltage is applied across the capacitor plates, the plates are alternately charged and discha..."
+  },
+  {
+    "id": "exemplar-12-phy-07-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.26",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Explain why the reactance offered by an inductor increases with increasing frequency of an alternating voltage.",
+    "numericalAnswer": "An inductor opposes flow of current through it by developing a back emf according to Lenz’s law. The induced voltage has a polarity so as to maintain the current at its present value. If the current is decreasing, the polarity of the induce",
+    "solutionSteps": [
+      "An inductor opposes flow of current through it by developing a back emf according to Lenz’s law.",
+      "The induced voltage has a polarity so as to maintain the current at its present value.",
+      "If the current is decreasing, the polarity of the induced emf will be so as to increase the current and vice versa.",
+      "Since the induced emf is proportional to the rate of change of current, it will provide greater reactance to the flow of current if the rate of change is faster, i.e. if the frequency is higher.",
+      "The reactance of an inductor, therefore, is proportional to the frequency, being given by ωL."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.26 into independent components/steps before substituting values.",
+    "answer": "An inductor opposes flow of current through it by developing a back emf according to Lenz’s law. The induced voltage has a polarity so as to maintain the current at its present value. If the current is decreasing, the po..."
+  },
+  {
+    "id": "exemplar-12-phy-07-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.27",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "An electrical device draws $2\\text{ kW}$ power from AC mains (voltage $223\\text{ V (rms)} = \\sqrt{50,000}\\text{ V}$). The current differs (lags) in phase by $\\phi$ ($\\tan\\phi = -\\frac{3}{4}$) as compared to voltage. Find (i) $R$, (ii) $X_C - X_L$, and (iii) $I_M$. Another device has twice the values for $R, X_C$ and $X_L$. How are the answers affected?",
+    "numericalAnswer": "Power 50,000 V P Z Z =  = = Z2 = R2 + (XC – XL)2 = 625 C L – tan – X X R φ = = – R R   = + =     R2 = 400 ⇒ R = 20Ω XC– XL = –15Ω 9 A. 9=12.6 A. M V I Z I = = = ×  If R, XC, XL are all doubled, tan φ does not change. Z is doubled, c",
+    "solutionSteps": [
+      "Power 50,000 2000 V P Z Z = = = Z2 = R2 + (XC – XL)2 = 625 C L – tan – X X R φ = = – R R = + = R2 = 400 ⇒ R = 20Ω XC– XL = –15Ω 9 A. 9=12.6 A.",
+      "M V I Z I = = = × If R, XC, XL are all doubled, tan φ does not change.",
+      "Z is doubled, current is halfed.",
+      "Power drawn is halfed."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.27): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.27 into independent components/steps before substituting values.",
+    "answer": "Power 50,000 2000 V P Z Z = = = Z2 = R2 + (XC – XL)2 = 625 C L – tan – X X R φ = = – R R = + = R2 = 400 ⇒ R = 20Ω XC– XL = –15Ω 9 A. 9=12.6 A. M V I Z I = = = × If R, XC, XL are all doubled, tan φ does not change. Z is d..."
+  },
+  {
+    "id": "exemplar-12-phy-07-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.28",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "1MW power is to be delivered from a power station to a town 10 km away. One uses a pair of Cu wires of radius 0.5 cm for this purpose. Calculate the fraction of ohmic losses to power transmitted if (i) power is transmitted at 220V. Comment on the feasibility of doing this. (ii) a step-up transformer is used to boost the voltage to 11000 V, power transmitted, then a step-down transfomer is used to bring voltage to 220 V. –8 ( 1.7 10 SI unit) Cu ρ = ×",
+    "numericalAnswer": "(i) Resistance of Cu wires, R –8 –4 1.7×10 ×20000 × l A ρ π = = = Ω  ×     I at 220 V: VI = 106 W ; 0.45 10 I = = × A RI2 = Power loss = 4 × (0.45)2 × 108 W > 106 W This method cannot be used for transmission (ii) V′I′ = 106 W = 11000",
+    "solutionSteps": [
+      "(i) Resistance of Cu wires, R –8 –4 1.7×10 ×20000 × l A ρ π = = = Ω × I at 220 V: VI = 106 W ;"
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.28): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.28 into independent components/steps before substituting values.",
+    "answer": "(i) Resistance of Cu wires, R –8 –4 1.7×10 ×20000 × l A ρ π = = = Ω × I at 220 V: VI = 106 W ;"
+  },
+  {
+    "id": "exemplar-12-phy-07-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.29",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Consider the LCR circuit shown in Fig 7.6. Find the net current i and the phase of i. Show that v i Z = . Find the impedence Z for this circuit.",
+    "numericalAnswer": "Ri1 = vm sin ωt 1 sin m v t i R ω = sin m q dq L v t C dt ω + = Let q2 = qm sin (ωt + φ) 2 sin( ) sin – m m m q q t v t L C   ω + = ω ω     φ , 0; – 1 – m m v q L C L C = φ = ω > ω R , – – m v v L C Lw C = φ = π ω > cos( ) m dq i q t ",
+    "solutionSteps": [
+      "Ri1 = vm sin ωt 1 sin m v t i R ω = sin m q dq L v t C dt ω + = Let q2 = qm sin (ωt + φ) 2 sin( ) sin – m m m q q t v t L C ω + = ω ω φ , 0; – 1 – m m v q L C L C = φ = ω > ω R , – – m v v L C Lw C = φ = π ω > cos( ) m dq i q t dt φ = = ω ω + i1 and i2 are out of phase.",
+      "Let us assume 1 – L C ω > sin cos – m m v t v i i t R L c ω + = + ω ω ω Now A sin ωt + B cos ωt = C sin (ωt + φ ) C cos φ = A, C sin φ = B; C A B = + Therefore, sin( ) [ –1/ ] m m v v i i t R l C ω φ ω ω + = + + –1 tan – L C R X X φ = 1/2 ( –1/ ) R L C Z + = ω ω"
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.29): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.29 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch07/fig_7_6.webp",
+    "hasDiagram": true,
+    "answer": "Ri1 = vm sin ωt 1 sin m v t i R ω = sin m q dq L v t C dt ω + = Let q2 = qm sin (ωt + φ) 2 sin( ) sin – m m m q q t v t L C ω + = ω ω φ , 0; – 1 – m m v q L C L C = φ = ω > ω R , – – m v v L C Lw C = φ = π ω > cos( ) m d..."
+  },
+  {
+    "id": "exemplar-12-phy-07-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.30",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "For an LCR circuit driven at frequency ω, the equation reads sin i m di q L Ri v v t dt C + + = = ω (i) Multiply the equation by i and simplify where possible. (ii) Interpret each term physically. R L C i2 i1 i v sin t m C 46 C R L (iii) Cast the equation in the form of a conservation of energy statement. (iv) Intergrate the equation over one cycle to find that the phase difference between v and i must be acute.",
+    "numericalAnswer": "; di qi di d Li Ri vi Li Li dt c dt dt   + + = =     = rate of change of energy stored in an inductor. Ri2 = joule heating loss rate of change of energy stored in the capacitor. q d q i C dt C   = =     vi = rate at which drivin",
+    "solutionSteps": [
+      "; di qi di d Li Ri vi Li Li dt c dt dt + + = = = rate of change of energy stored in an inductor.",
+      "Ri2 = joule heating loss rate of change of energy stored in the capacitor. q d q i C dt C = = vi = rate at which driving force pours in energy.",
+      "It goes into (i) ohmic loss and (ii) increase of stored energy.",
+      "T T T d q dt Ri dt vidt i dt C + = + ( ) T ve vidt + + = T vidt > if phase difference, a constant is acute."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.30): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.30 into independent components/steps before substituting values.",
+    "answer": "; di qi di d Li Ri vi Li Li dt c dt dt + + = = = rate of change of energy stored in an inductor. Ri2 = joule heating loss rate of change of energy stored in the capacitor. q d q i C dt C = = vi = rate at which driving fo..."
+  },
+  {
+    "id": "exemplar-12-phy-07-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-12-phy-07",
+    "chapterName": "Alternating Current",
+    "ncertRef": "NCERT Exemplar Class 12 Physics Ch 7 · Q7.31",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "In the LCR circuit shown in Fig 7.7, the ac driving voltage is v = vm sin ωt. (i) Write down the equation of motion for q (t). (ii) At t = t0, the voltage source stops and R is short circuited. Now write down how much energy is stored in each of L and C. (iii) Describe subsequent motion of charges.",
+    "numericalAnswer": "(i) sin m d q dq q L R v t dt C dt + + = ω Let q = qm sin (ω t + φ) = – qm cos (ωt + φ ) i = imsin (ω t + φ ) = qm ω sin (wt + φ ) –1 – ; tan ( – ) m m C L m C L v v X X i Z R R X X φ   = = =     + (ii) sin ( ) – ) m L C L v U Li L t ",
+    "solutionSteps": [
+      "(i) sin m d q dq q L R v t dt C dt + + = ω Let q = qm sin (ω t + φ) = – qm cos (ωt + φ ) i = imsin (ω t + φ ) = qm ω sin (wt + φ ) –1 – ; tan ( – ) m m C L m C L v v X X i Z R R X X φ = = = + (ii) sin ( ) – ) m L C L v U Li L t R X X φ = = ω + + 1 cos ( ) ( – ) m C C L v q U t R X X C C φ = = ω + + ω (iii) Left to itself, it is an LC oscillator.",
+      "The capacitor will go on discharging and all energy will go to L and back and forth."
+    ],
+    "hinglishMentorNote": "Subjective tip (Alternating Current Q7.31): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Alternating Current Q7.31 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class12-phy-ch07/fig_7_7.webp",
+    "hasDiagram": true,
+    "answer": "(i) sin m d q dq q L R v t dt C dt + + = ω Let q = qm sin (ω t + φ) = – qm cos (ωt + φ ) i = imsin (ω t + φ ) = qm ω sin (wt + φ ) –1 – ; tan ( – ) m m C L m C L v v X X i Z R R X X φ = = = + (ii) sin ( ) – ) m L C L v U..."
+  }
+]

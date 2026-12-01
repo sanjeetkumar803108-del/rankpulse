@@ -1,0 +1,1314 @@
+[
+  {
+    "id": "exemplar-11-math-07-q1",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q1",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Eight chairs are numbered $1$ to $8$. Two women and $3$ men wish to occupy one chair each. First the women choose the chairs from amongst the chairs $1$ to $4$ and then men select from the remaining chairs. Find the total number of possible arrangements.",
+    "numericalAnswer": "1440",
+    "solutionSteps": [
+      "$2$ women choose and arrange themselves on chairs $1$ to $4$ in $^4P_2 = 4 \\times 3 = 12$ ways.",
+      "$3$ men then occupy any $3$ of the remaining $6$ chairs in $^6P_3 = 6 \\times 5 \\times 4 = 120$ ways.",
+      "Total arrangements $= 12 \\times 120 = 1440$."
+    ],
+    "hinglishMentorNote": "2 women ke baithne ke baad total 8 mein se 6 chairs bachti hain, jin par 3 men $^6P_3$ ways mein baithenge.",
+    "shortcutTrick": "$^4P_2 \\times ^6P_3 = 12 \\times 120 = 1440$."
+  },
+  {
+    "id": "exemplar-11-math-07-q2",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q2",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If the letters of the word `RACHIT` are arranged in all possible ways as listed in a dictionary, then what is the rank of the word `RACHIT`?",
+    "numericalAnswer": "481",
+    "solutionSteps": [
+      "Alphabetical order of letters: A, C, H, I, R, T (6 distinct letters).",
+      "Words starting with A, C, H, or I each have $5! = 120$ arrangements: $4 \\times 120 = 480$ words.",
+      "The very next word starting with R in alphabetical order is `RACHIT` itself ($480 + 1 = 481$)."
+    ],
+    "hinglishMentorNote": "`R` ke baad `A, C, H, I, T` pehle se alphabetical order mein hain, toh `RACHIT` R se shuru hone wala pehla word hai!",
+    "shortcutTrick": "$4 \\times 5! + 1 = 481$."
+  },
+  {
+    "id": "exemplar-11-math-07-q3",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q3",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A candidate is required to answer $7$ questions out of $12$ questions, which are divided into two groups, each containing $6$ questions. He is not permitted to attempt more than $5$ questions from either group. Find the number of different ways of choosing the questions.",
+    "numericalAnswer": "780",
+    "solutionSteps": [
+      "Valid splits $(G_1, G_2)$ with each $\\le 5$: $(5, 2), (4, 3), (3, 4), (2, 5)$.",
+      "Total ways $= 2(^6C_5 \\cdot ^6C_2 + ^6C_4 \\cdot ^6C_3) = 2(6 \\cdot 15 + 15 \\cdot 20) = 2(90 + 300) = 780$."
+    ],
+    "hinglishMentorNote": "Symmetry use karo: $(5,2)$ aur $(2,5)$ same count dete hain, bas 2 se multiply kar do.",
+    "shortcutTrick": "$2(^6C_5\\cdot^6C_2 + ^6C_4\\cdot^6C_3) = 780$."
+  },
+  {
+    "id": "exemplar-11-math-07-q4",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q4",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Out of $18$ points in a plane, no three are in the same line except five points which are collinear. Find the number of straight lines that can be formed by joining the points.",
+    "numericalAnswer": "144",
+    "solutionSteps": [
+      "Total pairs of points $= {^{18}C_2} = 153$.",
+      "Subtract pairs from the $5$ collinear points ($^5C_2 = 10$) and add back $1$ for the single line they form.",
+      "Lines $= 153 - 10 + 1 = 144$."
+    ],
+    "hinglishMentorNote": "$+1$ add karna kabhi mat bhoolna — woh 5 collinear points milkar 1 line toh banate hi hain!",
+    "shortcutTrick": "$^{18}C_2 - ^5C_2 + 1 = 153 - 10 + 1 = 144$."
+  },
+  {
+    "id": "exemplar-11-math-07-q5",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q5",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "We wish to select $6$ persons from $8$, but if person $A$ is chosen, then $B$ must be chosen. In how many ways can selections be made?",
+    "numericalAnswer": "22",
+    "solutionSteps": [
+      "Case 1: $A$ is chosen $\\implies B$ must be chosen, so choose $4$ more from remaining $6$: $^6C_4 = 15$.",
+      "Case 2: $A$ is NOT chosen $\\implies$ choose all $6$ from remaining $7$: $^7C_6 = 7$.",
+      "Total $= 15 + 7 = 22$."
+    ],
+    "hinglishMentorNote": "Total $^8C_6 = 28$ mein se sirf woh cases ($A$ hai par $B$ nahi $= ^6C_5 = 6$) hata do: $28 - 6 = 22$!",
+    "shortcutTrick": "$^8C_6 - ^6C_5 = 28 - 6 = 22$."
+  },
+  {
+    "id": "exemplar-11-math-07-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q6",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "How many committees of five persons with a chairperson can be selected from $12$ persons?",
+    "numericalAnswer": "3960",
+    "solutionSteps": [
+      "Select $1$ chairperson in $12$ ways, then select $4$ remaining members from $11$ in $^{11}C_4 = 330$ ways.",
+      "Total $= 12 \\times 330 = 3960$."
+    ],
+    "hinglishMentorNote": "Pehle 1 chairperson select karo ($12$ ways), phir baaki 4 members $^{11}C_4$ se.",
+    "shortcutTrick": "$12 \\times {^{11}C_4} = 5 \\times {^{12}C_5} = 3960$."
+  },
+  {
+    "id": "exemplar-11-math-07-q7",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q7",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "How many automobile license plates can be made if each plate contains two different letters followed by three different digits?",
+    "numericalAnswer": "468000",
+    "solutionSteps": [
+      "$2$ different English letters: $26 \\times 25 = 650$ ways.",
+      "$3$ different digits (from $0\\text{–}9$): $10 \\times 9 \\times 8 = 720$ ways.",
+      "Total $= 650 \\times 720 = 4,68,000$."
+    ],
+    "hinglishMentorNote": "License plate mein `0` pehle digit par aa sakta hai, isliye digits ke liye $10 \\times 9 \\times 8$ lenge.",
+    "shortcutTrick": "$26 \\times 25 \\times 10 \\times 9 \\times 8 = 468000$."
+  },
+  {
+    "id": "exemplar-11-math-07-q8",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q8",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A bag contains $5$ black and $6$ red balls. Determine the number of ways in which $2$ black and $3$ red balls can be selected from the lot.",
+    "numericalAnswer": "200",
+    "solutionSteps": [
+      "Ways $= ^5C_2 \\times ^6C_3 = 10 \\times 20 = 200$."
+    ],
+    "hinglishMentorNote": "$^5C_2 = 10$ aur $^6C_3 = 20$, multiply karne par $200$.",
+    "shortcutTrick": "$10 \\times 20 = 200$."
+  },
+  {
+    "id": "exemplar-11-math-07-q9",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q9",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the number of permutations of $n$ distinct things taken $r$ together, in which $3$ particular things must occur together.",
+    "numericalAnswer": "^{n-3}C_{r-3} × (r - 2)! × 3!",
+    "solutionSteps": [
+      "Since $3$ particular things are included, choose the remaining $r - 3$ things from $n - 3$ in $^{n-3}C_{r-3}$ ways.",
+      "Treat the $3$ particular things as $1$ block, giving $(r - 3) + 1 = r - 2$ units to arrange in $(r - 2)!$ ways.",
+      "Arrange the $3$ things internally in $3!$ ways. Total $= {^{n-3}C_{r-3}} \\cdot (r - 2)! \\cdot 3!$."
+    ],
+    "hinglishMentorNote": "3 particular cheezon ko 1 bundle maan kar $(r-2)$ cheezon ko arrange karo aur andar $3!$ se multiply karo.",
+    "shortcutTrick": "Select remaining $r-3$ first, then bundle the $3$ items."
+  },
+  {
+    "id": "exemplar-11-math-07-q10",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q10",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the number of different words that can be formed from the letters of the word `TRIANGLE` so that no vowels are together.",
+    "numericalAnswer": "14400",
+    "solutionSteps": [
+      "Consonants (T, R, N, G, L): $5$ letters arranged in $5! = 120$ ways, creating $6$ gaps.",
+      "Place $3$ vowels (I, A, E) in $6$ gaps in $^6P_3 = 120$ ways.",
+      "Total $= 120 \\times 120 = 14400$."
+    ],
+    "hinglishMentorNote": "Gap method: pehle 5 consonants ($5!$) lagao, phir 6 gaps mein 3 vowels ($^6P_3$) rakho.",
+    "shortcutTrick": "$5! \\times ^6P_3 = 120 \\times 120 = 14400$."
+  },
+  {
+    "id": "exemplar-11-math-07-q11",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q11",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the number of positive integers greater than $6000$ and less than $7000$ which are divisible by $5$, provided that no digit is to be repeated.",
+    "numericalAnswer": "112",
+    "solutionSteps": [
+      "4-digit numbers between $6000$ and $7000$ start with $6$ ($1$ way).",
+      "Divisible by $5 \\implies$ units digit is $0$ or $5$ ($2$ ways).",
+      "Middle two digits from remaining $8$ digits: $8 \\times 7 = 56$ ways. Total $= 1 \\times 56 \\times 2 = 112$."
+    ],
+    "hinglishMentorNote": "Thousands place $6$ fixed hai, units place $0$ ya $5$ ($2$ choices), beech ke 2 places $8 \\times 7$.",
+    "shortcutTrick": "$1 \\times 8 \\times 7 \\times 2 = 112$."
+  },
+  {
+    "id": "exemplar-11-math-07-q12",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q12",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "There are $10$ persons named $P_1, P_2, \\dots, P_{10}$. Out of $10$ persons, $5$ persons are to be arranged in a line such that in each arrangement $P_1$ must occur whereas $P_4$ and $P_5$ do not occur. Find the number of such possible arrangements.",
+    "numericalAnswer": "4200 (i.e. 7C4 × 5!)",
+    "solutionSteps": [
+      "$P_1$ is included and $P_4, P_5$ are excluded, leaving $7$ persons from whom $4$ more are selected in $^7C_4 = 35$ ways.",
+      "Arrange the $5$ selected persons in $5! = 120$ ways.",
+      "Total $= 35 \\times 120 = 4200$."
+    ],
+    "hinglishMentorNote": "10 mein se $P_1$ fixed aur $P_4, P_5$ out — baaki 7 mein se 4 chuno ($^7C_4$) aur $5!$ se arrange karo.",
+    "shortcutTrick": "$^7C_4 \\times 5! = 35 \\times 120 = 4200$."
+  },
+  {
+    "id": "exemplar-11-math-07-q13",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q13",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "There are $10$ lamps in a hall. Each one of them can be switched on independently. Find the number of ways in which the hall can be illuminated.",
+    "numericalAnswer": "1023 (i.e. 2^10 - 1)",
+    "solutionSteps": [
+      "Each lamp has $2$ states (ON/OFF), giving $2^{10} = 1024$ combinations.",
+      "Excluding the case where all $10$ lamps are OFF, ways $= 2^{10} - 1 = 1023$."
+    ],
+    "hinglishMentorNote": "Kam se kam ek lamp ON hona zaroori hai, isliye all-OFF wala 1 case minus karte hain.",
+    "shortcutTrick": "$2^{10} - 1 = 1023$."
+  },
+  {
+    "id": "exemplar-11-math-07-q14",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q14",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A box contains $2$ white, $3$ black and $4$ red balls. In how many ways can $3$ balls be drawn from the box, if at least one black ball is to be included in the draw?",
+    "numericalAnswer": "64",
+    "solutionSteps": [
+      "Total ways to draw $3$ balls from $9$ is $^9C_3 = 84$.",
+      "Ways with NO black ball (draw from $6$ non-black balls) $= ^6C_3 = 20$.",
+      "At least one black ball $= 84 - 20 = 64$."
+    ],
+    "hinglishMentorNote": "Complement method sabse fast hai: Total ($^9C_3$) $-$ No black ($^6C_3$) $= 84 - 20 = 64$.",
+    "shortcutTrick": "$^9C_3 - ^6C_3 = 84 - 20 = 64$."
+  },
+  {
+    "id": "exemplar-11-math-07-q15",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q15",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $^{n}C_{r-1} = 36$, $^{n}C_{r} = 84$ and $^{n}C_{r+1} = 126$, then find $^rC_2$.",
+    "numericalAnswer": "3 (since r = 3, 3C2 = 3)",
+    "solutionSteps": [
+      "$\\frac{^nC_r}{^nC_{r-1}} = \\frac{n - r + 1}{r} = \\frac{84}{36} = \\frac{7}{3} \\implies 3n - 10r + 3 = 0$.",
+      "$\\frac{^nC_{r+1}}{^nC_r} = \\frac{n - r}{r + 1} = \\frac{126}{84} = \\frac{3}{2} \\implies 2n - 5r - 3 = 0$.",
+      "Solving gives $r = 3, n = 9$, so $^rC_2 = {^3C_2} = 3$."
+    ],
+    "hinglishMentorNote": "Consecutive binomial coefficients ka ratio $\\frac{^nC_r}{^nC_{r-1}} = \\frac{n - r + 1}{r}$ lagao, turant $r = 3$ milta hai.",
+    "shortcutTrick": "$r = 3 \\implies {^3C_2} = 3$."
+  },
+  {
+    "id": "exemplar-11-math-07-q16",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q16",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Find the number of integers greater than $7000$ that can be formed with the digits $3, 5, 7, 8$ and $9$ where no digits are repeated.",
+    "numericalAnswer": "192",
+    "solutionSteps": [
+      "4-digit numbers $> 7000$: thousands digit can be $7, 8, 9$ ($3$ ways), remaining $3$ digits in $4 \\times 3 \\times 2 = 24$ ways $\\implies 3 \\times 24 = 72$.",
+      "5-digit numbers (all $> 7000$): $5! = 120$.",
+      "Total $= 72 + 120 = 192$."
+    ],
+    "hinglishMentorNote": "5-digit numbers saare $7000$ se bade hote hain, isliye 4-digit ($72$) aur 5-digit ($120$) dono add karne honge.",
+    "shortcutTrick": "$3 \\cdot 4 \\cdot 3 \\cdot 2 + 5! = 72 + 120 = 192$."
+  },
+  {
+    "id": "exemplar-11-math-07-q17",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q17",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "If $20$ lines are drawn in a plane such that no two of them are parallel and no three are concurrent, in how many points will they intersect each other?",
+    "numericalAnswer": "190",
+    "solutionSteps": [
+      "Every pair of non-parallel lines intersects in a unique point, and no three share a point.",
+      "Points $= {^{20}C_2} = \\frac{20 \\times 19}{2} = 190$."
+    ],
+    "hinglishMentorNote": "Har 2 lines ek unique point par cut karti hain, toh total points $= {^{20}C_2} = 190$.",
+    "shortcutTrick": "$^{20}C_2 = 190$."
+  },
+  {
+    "id": "exemplar-11-math-07-q18",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q18",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In a certain city, all telephone numbers have six digits, the first two digits always being $41$ or $42$ or $46$ or $62$ or $64$. How many telephone numbers have all six digits distinct?",
+    "numericalAnswer": "8400",
+    "solutionSteps": [
+      "First two digits can be chosen in $5$ ways (each uses $2$ distinct digits).",
+      "Remaining $4$ digits from remaining $8$ digits: $^8P_4 = 8 \\times 7 \\times 6 \\times 5 = 1680$.",
+      "Total $= 5 \\times 1680 = 8400$."
+    ],
+    "hinglishMentorNote": "5 prefix choices hain aur baaki 4 places par bache hue 8 digits $^8P_4$ ways mein aayenge.",
+    "shortcutTrick": "$5 \\times 8 \\times 7 \\times 6 \\times 5 = 8400$."
+  },
+  {
+    "id": "exemplar-11-math-07-q19",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q19",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In an examination, a student has to answer $4$ questions out of $5$ questions; questions $1$ and $2$ are however compulsory. Determine the number of ways in which the student can make the choice.",
+    "numericalAnswer": "3",
+    "solutionSteps": [
+      "Questions $1$ and $2$ are fixed ($1$ way), so choose $2$ more from the remaining $3$ questions: $^3C_2 = 3$."
+    ],
+    "hinglishMentorNote": "2 compulsory questions fix hone ke baad bache hue 3 mein se 2 choose karne hain: $^3C_2 = 3$.",
+    "shortcutTrick": "$^3C_2 = 3$."
+  },
+  {
+    "id": "exemplar-11-math-07-q20",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q20",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A convex polygon has $44$ diagonals. Find the number of its sides.",
+    "numericalAnswer": "11",
+    "solutionSteps": [
+      "Number of diagonals $= \\frac{n(n - 3)}{2} = 44 \\implies n^2 - 3n - 88 = 0$.",
+      "$(n - 11)(n + 8) = 0 \\implies n = 11$ (since $n > 0$)."
+    ],
+    "hinglishMentorNote": "Polygon ke diagonals ka formula $\\frac{n(n-3)}{2}$ seedha yaad rakho.",
+    "shortcutTrick": "$n(n - 3) = 88 = 11 \\times 8 \\implies n = 11$."
+  },
+  {
+    "id": "exemplar-11-math-07-q21",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q21",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "$18$ mice were placed in two experimental groups and one control group, with all groups equally large. In how many ways can the mice be placed into three groups?",
+    "numericalAnswer": "18! / (6!)³",
+    "solutionSteps": [
+      "Each of the $3$ distinct groups gets $18/3 = 6$ mice.",
+      "Ways $= {^{18}C_6} \\times {^{12}C_6} \\times {^6C_6} = \\frac{18!}{(6!)^3}$."
+    ],
+    "hinglishMentorNote": "Teeno groups distinct (labelled) hain, isliye $3!$ se divide nahi hoga — answer $\\frac{18!}{(6!)^3}$ hai.",
+    "shortcutTrick": "Multinomial division into 3 distinct groups of 6: $\\frac{18!}{6!6!6!}$."
+  },
+  {
+    "id": "exemplar-11-math-07-q22",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q22",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A bag contains $6$ white marbles and $5$ red marbles. Find the number of ways in which $4$ marbles can be drawn from the bag if: (a) they can be of any colour (b) $2$ must be white and $2$ red (c) they must all be of the same colour.",
+    "numericalAnswer": "(a) 330 (11C4) (b) 150 (6C2 × 5C2) (c) 20 (6C4 + 5C4)",
+    "solutionSteps": [
+      "(a) Total $11$ marbles: $^{11}C_4 = 330$.",
+      "(b) $^6C_2 \\times ^5C_2 = 15 \\times 10 = 150$.",
+      "(c) All white ($^6C_4 = 15$) or all red ($^5C_4 = 5$): $15 + 5 = 20$."
+    ],
+    "hinglishMentorNote": "\"Same colour\" wale case mein All White $+ $ All Red dono add hote hain.",
+    "shortcutTrick": "(a) $^{11}C_4$, (b) $^6C_2 \\cdot ^5C_2$, (c) $^6C_4 + ^5C_4$."
+  },
+  {
+    "id": "exemplar-11-math-07-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q23",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In how many ways can a football team of $11$ players be selected from $16$ players? How many of them will: (i) include $2$ particular players? (ii) exclude $2$ particular players?",
+    "numericalAnswer": "Total = 16C11 (4368), (i) 14C9 (2002), (ii) 14C11 (364)",
+    "solutionSteps": [
+      "Total teams $= {^{16}C_{11}} = {^{16}C_5} = 4368$.",
+      "(i) $2$ particular players included: choose $9$ from remaining $14 \\implies {^{14}C_9} = 2002$.",
+      "(ii) $2$ particular players excluded: choose $11$ from remaining $14 \\implies {^{14}C_{11}} = 364$."
+    ],
+    "hinglishMentorNote": "$^{16}C_{11} = {^{16}C_5}$ use karne se calculation bahut choti ho jaati hai.",
+    "shortcutTrick": "Use $^nC_r = {^nC_{n-r}}$."
+  },
+  {
+    "id": "exemplar-11-math-07-q24",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q24",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A sports team of $11$ students is to be constituted, choosing at least $5$ from Class XI and at least $5$ from Class XII. If there are $20$ students in each of these classes, in how many ways can the team be constituted?",
+    "numericalAnswer": "2 × (20C5 × 20C6)",
+    "solutionSteps": [
+      "Valid splits (XI, XII) are $(5, 6)$ and $(6, 5)$.",
+      "Total ways $= {^{20}C_5} \\cdot {^{20}C_6} + {^{20}C_6} \\cdot {^{20}C_5} = 2({^{20}C_5} \\times {^{20}C_6})$. "
+    ],
+    "hinglishMentorNote": "11 players banane ke liye sirf $(5, 6)$ ya $(6, 5)$ split possible hai.",
+    "shortcutTrick": "Two symmetric cases: $(5, 6)$ and $(6, 5)$."
+  },
+  {
+    "id": "exemplar-11-math-07-q25",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q25",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A group consists of $4$ girls and $7$ boys. In how many ways can a team of $5$ members be selected if the team has: (i) no girls (ii) at least one boy and one girl (iii) at least three girls?",
+    "numericalAnswer": "(i) 21 (ii) 441 (iii) 91",
+    "solutionSteps": [
+      "(i) All $5$ boys: $^7C_5 = 21$.",
+      "(ii) Total $-$ (no girls) $-$ (no boys) $= {^{11}C_5} - ^7C_5 - 0 = 462 - 21 = 441$ (since only $4$ girls exist, all-girls team of $5$ is impossible).",
+      "(iii) $(3\\text{G}, 2\\text{B}) + (4\\text{G}, 1\\text{B}) = (^4C_3 \\cdot ^7C_2) + (^4C_4 \\cdot ^7C_1) = 4(21) + 1(7) = 91$."
+    ],
+    "hinglishMentorNote": "Total 4 hi girls hain, toh 5 member team mein \"all girls\" case possible hi nahi hai!",
+    "shortcutTrick": "(ii) $^{11}C_5 - ^7C_5 = 462 - 21 = 441$."
+  },
+  {
+    "id": "exemplar-11-math-07-q26",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q26",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If $^{n}C_{12} = {^{n}C_8}$, then $n$ is equal to:",
+    "options": [
+      "20",
+      "12",
+      "6",
+      "30"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "$^nC_a = {^nC_b}$ with $a \\neq b \\implies n = a + b = 12 + 8 = 20$ (Option A)."
+    ],
+    "hinglishMentorNote": "$^nC_x = {^nC_y}$ ($x \\neq y$) $\\implies n = x + y$.",
+    "shortcutTrick": "$n = 12 + 8 = 20$."
+  },
+  {
+    "id": "exemplar-11-math-07-q27",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q27",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of possible outcomes when a coin is tossed $6$ times is:",
+    "options": [
+      "36",
+      "64",
+      "12",
+      "32"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Each toss has $2$ outcomes, so $6$ tosses give $2^6 = 64$ outcomes (Option B)."
+    ],
+    "hinglishMentorNote": "$2^6 = 64$.",
+    "shortcutTrick": "$2^6 = 64$."
+  },
+  {
+    "id": "exemplar-11-math-07-q28",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q28",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of different four-digit numbers that can be formed with the digits $2, 3, 4, 7$ using each digit only once is:",
+    "options": [
+      "120",
+      "96",
+      "24",
+      "100"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "$4$ distinct non-zero digits arranged in $4! = 24$ ways (Option C)."
+    ],
+    "hinglishMentorNote": "$4! = 24$.",
+    "shortcutTrick": "$4! = 24$."
+  },
+  {
+    "id": "exemplar-11-math-07-q29",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q29",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The sum of the digits in the unit place of all the numbers formed with the help of $3, 4, 5$ and $6$ taken all at a time is:",
+    "options": [
+      "432",
+      "108",
+      "36",
+      "18"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Each of the $4$ digits appears in the units place $(4 - 1)! = 3! = 6$ times.",
+      "Sum of unit digits $= 6 \\times (3 + 4 + 5 + 6) = 6 \\times 18 = 108$ (Option B)."
+    ],
+    "hinglishMentorNote": "Har digit units place par $3! = 6$ baar aata hai: $6 \\times (3+4+5+6) = 108$.",
+    "shortcutTrick": "$(n-1)! \\times (\\text{sum of digits}) = 6 \\times 18 = 108$."
+  },
+  {
+    "id": "exemplar-11-math-07-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q30",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Total number of words formed by $2$ vowels and $3$ consonants taken from $4$ vowels and $5$ consonants is equal to:",
+    "options": [
+      "60",
+      "120",
+      "7200",
+      "720"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Select $2$ vowels and $3$ consonants: $^4C_2 \\times ^5C_3 = 6 \\times 10 = 60$.",
+      "Arrange the $5$ selected letters: $60 \\times 5! = 60 \\times 120 = 7200$ (Option C)."
+    ],
+    "hinglishMentorNote": "Selection ($60$) ke baad $5!$ se arrange karna mat bhoolna ($60 \\times 120 = 7200$).",
+    "shortcutTrick": "$^4C_2 \\times ^5C_3 \\times 5! = 7200$."
+  },
+  {
+    "id": "exemplar-11-math-07-q31",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q31",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A five-digit number divisible by $3$ is to be formed using the digits $0, 1, 2, 3, 4$ and $5$ without repetition. The total number of ways this can be done is:",
+    "options": [
+      "216",
+      "600",
+      "240",
+      "3125"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Sum of all $6$ digits is $15$ (divisible by $3$), so the omitted digit must be $0$ or $3$.",
+      "Case 1 (omit $0$, use $1,2,3,4,5$): $5! = 120$.",
+      "Case 2 (omit $3$, use $0,1,2,4,5$): $4 \\times 4! = 96$ (first digit $\\neq 0$). Total $= 120 + 96 = 216$ (Option A)."
+    ],
+    "hinglishMentorNote": "Sab digits ka sum $15$ hai, toh ya toh $0$ chhodo ($120$) ya $3$ chhodo ($96$): $120 + 96 = 216$.",
+    "shortcutTrick": "$5! + 4 \\cdot 4! = 120 + 96 = 216$."
+  },
+  {
+    "id": "exemplar-11-math-07-q32",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q32",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Everybody in a room shakes hands with everybody else. The total number of handshakes is $66$. The total number of persons in the room is:",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "$^nC_2 = 66 \\implies n(n - 1) = 132 = 12 \\times 11 \\implies n = 12$ (Option B)."
+    ],
+    "hinglishMentorNote": "$^{12}C_2 = 66$.",
+    "shortcutTrick": "$n(n-1) = 132 \\implies n = 12$."
+  },
+  {
+    "id": "exemplar-11-math-07-q33",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q33",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of triangles that are formed by choosing the vertices from a set of $12$ points, seven of which lie on the same line, is:",
+    "options": [
+      "105",
+      "15",
+      "175",
+      "185"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Triangles $= {^{12}C_3} - ^7C_3 = 220 - 35 = 185$ (Option D)."
+    ],
+    "hinglishMentorNote": "3 collinear points triangle nahi banate, isliye $^7C_3$ minus hoga (yahaan $+1$ nahi hota!).",
+    "shortcutTrick": "$^{12}C_3 - ^7C_3 = 220 - 35 = 185$."
+  },
+  {
+    "id": "exemplar-11-math-07-q34",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q34",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of parallelograms that can be formed from a set of $4$ parallel lines intersecting another set of $3$ parallel lines is:",
+    "options": [
+      "6",
+      "18",
+      "12",
+      "9"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Choose $2$ lines from each set: $^4C_2 \\times ^3C_2 = 6 \\times 3 = 18$ (Option B)."
+    ],
+    "hinglishMentorNote": "Parallelogram ke liye dono parallel sets mein se 2-2 lines chahiye.",
+    "shortcutTrick": "$^4C_2 \\times ^3C_2 = 18$."
+  },
+  {
+    "id": "exemplar-11-math-07-q35",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q35",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways in which a team of $11$ players can be selected from $22$ players always including $2$ of them and excluding $4$ of them is:",
+    "options": [
+      "16C11",
+      "16C5",
+      "16C9",
+      "20C9"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Available pool $= 22 - 2 - 4 = 16$ players; remaining spots $= 11 - 2 = 9$. Ways $= {^{16}C_9}$ (Option C)."
+    ],
+    "hinglishMentorNote": "$2$ fix ho gaye aur $4$ bahar, toh bache $16$ mein se $9$ select karne hain ($^{16}C_9$).",
+    "shortcutTrick": "$^{22-2-4}C_{11-2} = {^{16}C_9}$."
+  },
+  {
+    "id": "exemplar-11-math-07-q36",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q36",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of $5$-digit telephone numbers having at least one of their digits repeated is:",
+    "options": [
+      "90,000",
+      "10,000",
+      "30,240",
+      "69,760"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Total $5$-digit telephone numbers (leading $0$ allowed) $= 10^5 = 1,00,000$.",
+      "Numbers with all distinct digits $= {^{10}P_5} = 10 \\times 9 \\times 8 \\times 7 \\times 6 = 30,240$.",
+      "At least one repeated $= 1,00,000 - 30,240 = 69,760$ (Option D)."
+    ],
+    "hinglishMentorNote": "Telephone number mein pehla digit `0` ho sakta hai, isliye total $10^5 = 1,00,000$ honge!",
+    "shortcutTrick": "$10^5 - {^{10}P_5} = 100000 - 30240 = 69,760$."
+  },
+  {
+    "id": "exemplar-11-math-07-q37",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q37",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of ways in which we can choose a committee from $4$ men and $6$ women so that the committee includes at least $2$ men and exactly twice as many women as men is:",
+    "options": [
+      "94",
+      "126",
+      "128",
+      "None"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Valid (men, women) pairs with $M \\ge 2, W = 2M \\le 6$: $(2, 4)$ and $(3, 6)$.",
+      "Ways $= (^4C_2 \\cdot ^6C_4) + (^4C_3 \\cdot ^6C_6) = (6 \\times 15) + (4 \\times 1) = 90 + 4 = 94$ (Option A)."
+    ],
+    "hinglishMentorNote": "Sirf $(2\\text{M}, 4\\text{W})$ aur $(3\\text{M}, 6\\text{W})$ cases possible hain.",
+    "shortcutTrick": "$6 \\times 15 + 4 \\times 1 = 94$."
+  },
+  {
+    "id": "exemplar-11-math-07-q38",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q38",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The total number of $9$-digit numbers which have all different digits is:",
+    "options": [
+      "10!",
+      "9!",
+      "9 × 9!",
+      "10 × 10!"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "First digit cannot be $0$ ($9$ choices). Remaining $8$ places from remaining $9$ digits: $^9P_8 = 9!$.",
+      "Total $= 9 \\times 9!$ (Option C)."
+    ],
+    "hinglishMentorNote": "First place par $0$ nahi aa sakta ($9$ ways), baaki 8 places par bache hue 9 digits $9!$ ways mein.",
+    "shortcutTrick": "$9 \\times {^9P_8} = 9 \\times 9!$."
+  },
+  {
+    "id": "exemplar-11-math-07-q39",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q39",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The number of words which can be formed out of the letters of the word `ARTICLE`, so that vowels occupy the even places is:",
+    "options": [
+      "1440",
+      "144",
+      "7!",
+      "4C4 × 3C3"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In a $7$-letter word, even places are $2, 4, 6$ ($3$ places) and there are $3$ vowels (A, I, E).",
+      "Arrange $3$ vowels on $3$ even places in $3! = 6$ ways, and $4$ consonants on $4$ odd places in $4! = 24$ ways.",
+      "Total $= 6 \\times 24 = 144$ (Option B)."
+    ],
+    "hinglishMentorNote": "3 even places par 3 vowels ($3!$) aur 4 odd places par 4 consonants ($4!$): $6 \\times 24 = 144$.",
+    "shortcutTrick": "$3! \\times 4! = 144$."
+  },
+  {
+    "id": "exemplar-11-math-07-q40",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q40",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given $5$ different green dyes, $4$ different blue dyes and $3$ different red dyes, the number of combinations of dyes which can be chosen taking at least one green and one blue dye is:",
+    "options": [
+      "3600",
+      "3720",
+      "3800",
+      "3500"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Green (at least 1): $2^5 - 1 = 31$. Blue (at least 1): $2^4 - 1 = 15$. Red (0 or more): $2^3 = 8$.",
+      "Total $= 31 \\times 15 \\times 8 = 3720$ (Option B)."
+    ],
+    "hinglishMentorNote": "Red par koi restriction nahi hai, isliye Red ke liye $2^3 = 8$ lenge ($2^3 - 1$ nahi!).",
+    "shortcutTrick": "$(2^5 - 1)(2^4 - 1)2^3 = 31 \\times 15 \\times 8 = 3720$."
+  },
+  {
+    "id": "exemplar-11-math-07-q41",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q41",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: If $^nP_r = 840$ and $^nC_r = 35$, then $r =$ ______________.",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "$r! = \\frac{^nP_r}{^nC_r} = \\frac{840}{35} = 24 = 4! \\implies r = 4$."
+    ],
+    "hinglishMentorNote": "$^nP_r = r! \\cdot {^nC_r}$ se $r! = 840/35 = 24 \\implies r = 4$ (note: $n = 7$, par question mein $r$ pucha hai!).",
+    "shortcutTrick": "$r! = 840 / 35 = 24 \\implies r = 4$."
+  },
+  {
+    "id": "exemplar-11-math-07-q42",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q42",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: $^{15}C_8 + {^{15}C_9} - {^{15}C_6} - {^{15}C_7} =$ ______________.",
+    "numericalAnswer": "0",
+    "solutionSteps": [
+      "By symmetry $^nC_r = {^nC_{n-r}}$, $^{15}C_8 = {^{15}C_7}$ and $^{15}C_9 = {^{15}C_6}$.",
+      "Thus the expression equals $0$."
+    ],
+    "hinglishMentorNote": "$8 + 7 = 15$ aur $9 + 6 = 15$, toh pairs cancel hokar $0$ ban jaate hain.",
+    "shortcutTrick": "$^{15}C_8 = {^{15}C_7}$ and $^{15}C_9 = {^{15}C_6} \\implies 0$."
+  },
+  {
+    "id": "exemplar-11-math-07-q43",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q43",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The number of permutations of $n$ different objects, taken $r$ at a time, when repetitions are allowed, is ______________.",
+    "numericalAnswer": "n^r",
+    "solutionSteps": [
+      "Each of the $r$ positions can be filled in $n$ ways, giving $n^r$."
+    ],
+    "hinglishMentorNote": "Repetition allowed mein har position par $n$ choices hoti hain $\\implies n^r$.",
+    "shortcutTrick": "$n \\times n \\times \\dots \\times n$ ($r$ times) $= n^r$."
+  },
+  {
+    "id": "exemplar-11-math-07-q44",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q44",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The number of different words that can be formed from the letters of the word `INTERMEDIATE` such that two vowels never come together is ______________.",
+    "numericalAnswer": "151200",
+    "solutionSteps": [
+      "Consonants (N, T, R, M, D, T): $6$ letters with two T's, arranged in $\\frac{6!}{2!} = 360$ ways, creating $7$ gaps.",
+      "Vowels (I, E, E, A, I, E): $6$ vowels (3 E's, 2 I's, 1 A) placed in $7$ gaps in $\\frac{^7C_6 \\cdot 6!}{3!2!} = 420$ ways.",
+      "Total $= 360 \\times 420 = 1,51,200$."
+    ],
+    "hinglishMentorNote": "Consonants $\\frac{6!}{2!} = 360$ aur 7 gaps mein 6 vowels $\\frac{^7P_6}{3!2!} = 420$: $360 \\times 420 = 1,51,200$.",
+    "shortcutTrick": "$\\frac{6!}{2!} \\times \\frac{^7P_6}{3!2!} = 360 \\times 420 = 151200$."
+  },
+  {
+    "id": "exemplar-11-math-07-q45",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q45",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: Three balls are drawn from a bag containing $5$ red, $4$ white and $3$ black balls. The number of ways in which this can be done if at least $2$ are red is ______________.",
+    "numericalAnswer": "80",
+    "solutionSteps": [
+      "$(2\\text{R}, 1\\text{ other}) + (3\\text{R}) = (^5C_2 \\times ^7C_1) + ^5C_3 = 10 \\times 7 + 10 = 80$."
+    ],
+    "hinglishMentorNote": "2 Red ($10 \\times 7 = 70$) + 3 Red ($10$) $= 80$.",
+    "shortcutTrick": "$^5C_2 \\cdot ^7C_1 + ^5C_3 = 70 + 10 = 80$."
+  },
+  {
+    "id": "exemplar-11-math-07-q46",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q46",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The number of six-digit numbers, all digits of which are odd, is ______________.",
+    "numericalAnswer": "5^6 (or 15625)",
+    "solutionSteps": [
+      "There are $5$ odd digits ($1, 3, 5, 7, 9$). Each of the $6$ places has $5$ choices, giving $5^6 = 15625$."
+    ],
+    "hinglishMentorNote": "5 odd digits ($1,3,5,7,9$) aur 6 places $\\implies 5^6 = 15,625$ ($56$ nahi!).",
+    "shortcutTrick": "$5^6 = 15625$."
+  },
+  {
+    "id": "exemplar-11-math-07-q47",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q47",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: In a football championship, $153$ matches were played. Every two teams played one match with each other. The number of teams participating in the championship is ______________.",
+    "numericalAnswer": "18",
+    "solutionSteps": [
+      "$^nC_2 = 153 \\implies n(n - 1) = 306 = 18 \\times 17 \\implies n = 18$."
+    ],
+    "hinglishMentorNote": "$18 \\times 17 / 2 = 153$.",
+    "shortcutTrick": "$n(n-1) = 306 \\implies n = 18$."
+  },
+  {
+    "id": "exemplar-11-math-07-q48",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q48",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: The total number of ways in which six `+` and four `-` signs can be arranged in a line such that no two `-` signs occur together is ______________.",
+    "numericalAnswer": "35",
+    "solutionSteps": [
+      "Place $6$ identical `+` signs in $1$ way, creating $7$ gaps.",
+      "Choose $4$ gaps for the $4$ identical `-` signs in $^7C_4 = 35$ ways."
+    ],
+    "hinglishMentorNote": "Identical signs hain, isliye arrangement se multiply nahi karenge — seedha $^7C_4 = 35$.",
+    "shortcutTrick": "$^7C_4 = 35$."
+  },
+  {
+    "id": "exemplar-11-math-07-q49",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q49",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A committee of $6$ is to be chosen from $10$ men and $7$ women so as to contain at least $3$ men and $2$ women. In how many different ways can this be done if two particular women refuse to serve on the same committee?",
+    "numericalAnswer": "7800",
+    "solutionSteps": [
+      "Without restriction, valid (men, women) splits are $(3, 3)$ and $(4, 2)$: $^{10}C_3 \\cdot ^7C_3 + {^{10}C_4} \\cdot ^7C_2 = 120(35) + 210(21) = 4200 + 4410 = 8610$.",
+      "Cases where BOTH particular women are together: $(3, 3)$ needs $1$ more woman from $5$ ($^{10}C_3 \\cdot ^5C_1 = 600$); $(4, 2)$ needs $0$ more women ($^{10}C_4 = 210$). Total together $= 810$.",
+      "Required $= 8610 - 810 = 7800$."
+    ],
+    "hinglishMentorNote": "Total valid committees ($8610$) mein se dono particular women ke saath hone wale cases ($810$) minus karo $= 7800$.",
+    "shortcutTrick": "$8610 - (600 + 210) = 7800$."
+  },
+  {
+    "id": "exemplar-11-math-07-q50",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q50",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Fill in the blank: A box contains $2$ white balls, $3$ black balls and $4$ red balls. The number of ways $3$ balls can be drawn from the box if at least one black ball is to be included in the draw is ______________.",
+    "numericalAnswer": "64",
+    "solutionSteps": [
+      "$^9C_3 - ^6C_3 = 84 - 20 = 64$."
+    ],
+    "hinglishMentorNote": "Total $84$ minus No black ($20$) $= 64$.",
+    "shortcutTrick": "$^9C_3 - ^6C_3 = 64$."
+  },
+  {
+    "id": "exemplar-11-math-07-q51",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q51",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: There are $12$ points in a plane of which $5$ points are collinear, then the number of lines obtained by joining these points in pairs is $^{12}C_2 - ^5C_2$.",
+    "numericalAnswer": "False (should be 12C2 - 5C2 + 1)",
+    "solutionSteps": [
+      "We must add $+1$ for the line formed by the $5$ collinear points: $^{12}C_2 - ^5C_2 + 1 = 57$, not $56$. Hence False."
+    ],
+    "hinglishMentorNote": "Collinear points wali 1 line add karna bhool gaye hain, isliye False hai.",
+    "shortcutTrick": "Missing $+1$ for the collinear line."
+  },
+  {
+    "id": "exemplar-11-math-07-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q52",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Three letters can be posted in five letterboxes in $3^5$ ways.",
+    "numericalAnswer": "False (should be 5^3 = 125)",
+    "solutionSteps": [
+      "Each of the $3$ letters can go into any of the $5$ boxes, giving $5 \\times 5 \\times 5 = 5^3 = 125$ ways, not $3^5$. Hence False."
+    ],
+    "hinglishMentorNote": "Har letter ke paas 5 choices hain ($5^3$), letterbox ke paas letter ki choice nahi hoti!",
+    "shortcutTrick": "$(\\text{choices})^{\\text{items}} = 5^3 \\neq 3^5$."
+  },
+  {
+    "id": "exemplar-11-math-07-q53",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q53",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: In the permutations of $n$ things, $r$ taken together, the number of permutations in which $m$ particular things occur together is $^{n-m}P_{r-m} \\times {^rP_m}$.",
+    "numericalAnswer": "False",
+    "solutionSteps": [
+      "The correct count is $^{n-m}C_{r-m} \\times (r - m + 1)! \\times m!$, not $^{n-m}P_{r-m} \\times {^rP_m}$. Hence False."
+    ],
+    "hinglishMentorNote": "Sahi formula $^{n-m}C_{r-m} \\times (r-m+1)! \\times m!$ hota hai.",
+    "shortcutTrick": "Check $n=3, r=3, m=2$: formula gives $1 \\times 6 = 6$, actual is $4$."
+  },
+  {
+    "id": "exemplar-11-math-07-q54",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q54",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: In a steamer there are stalls for $12$ animals, and there are horses, cows and calves (not less than $12$ each) ready to be shipped. They can be loaded in $3^{12}$ ways.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Each of the $12$ stalls can independently hold any of the $3$ animal types, giving $3^{12}$ ways (True)."
+    ],
+    "hinglishMentorNote": "Har 12 stall ke liye 3 choices $\\implies 3^{12}$.",
+    "shortcutTrick": "$3$ choices per stall for $12$ stalls $= 3^{12}$."
+  },
+  {
+    "id": "exemplar-11-math-07-q55",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q55",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: If some or all of $n$ objects are taken at a time, the number of combinations is $2^n - 1$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "$^nC_1 + ^nC_2 + \\dots + ^nC_n = 2^n - 1$ (True)."
+    ],
+    "hinglishMentorNote": "Kam se kam 1 object select karne ke $2^n - 1$ tarike hote hain.",
+    "shortcutTrick": "$\\sum_{r=1}^n {^nC_r} = 2^n - 1$."
+  },
+  {
+    "id": "exemplar-11-math-07-q56",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q56",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: There will be only $24$ selections containing at least one red ball out of a bag containing $4$ red and $5$ black balls, given that balls of the same colour are identical.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "Red balls (at least $1$): $4$ choices ($1,2,3,4$). Black balls ($0$ to $5$): $6$ choices. Total $= 4 \\times 6 = 24$ (True)."
+    ],
+    "hinglishMentorNote": "Identical balls mein Red ki $4$ choices ($1..4$) aur Black ki $6$ choices ($0..5$): $4 \\times 6 = 24$.",
+    "shortcutTrick": "$4 \\times (5 + 1) = 24$."
+  },
+  {
+    "id": "exemplar-11-math-07-q57",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q57",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: Eighteen guests are to be seated, half on each side of a long table. Four particular guests desire to sit on one particular side and three others on the other side. The number of seating arrangements is $\\frac{11!}{5!6!}(9!)(9!)$.",
+    "numericalAnswer": "True",
+    "solutionSteps": [
+      "After placing $4$ on side A and $3$ on side B, $11$ guests remain: choose $5$ for side A ($^{11}C_5 = \\frac{11!}{5!6!}$) and remaining $6$ go to side B.",
+      "Arrange $9$ guests on each side in $9! \\times 9!$ ways. Total $= \\frac{11!}{5!6!}(9!)(9!)$ (True)."
+    ],
+    "hinglishMentorNote": "Side A par 5 aur chahiye aur Side B par 6: $^{11}C_5 \\times 9! \\times 9!$.",
+    "shortcutTrick": "$^{11}C_5 \\times 9! \\times 9! = \\frac{11!}{5!6!}(9!)(9!)$."
+  },
+  {
+    "id": "exemplar-11-math-07-q58",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q58",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: A candidate is required to answer $7$ questions out of $12$ questions divided into two groups of $6$ each, and is not permitted to attempt more than $5$ from either group. He can choose the $7$ questions in $650$ ways.",
+    "numericalAnswer": "False (correct answer is 780)",
+    "solutionSteps": [
+      "As shown in Q3, $2(^6C_5\\cdot^6C_2 + ^6C_4\\cdot^6C_3) = 780 \\neq 650$. Hence False."
+    ],
+    "hinglishMentorNote": "Sahi count $780$ hai, $650$ nahi — isliye False.",
+    "shortcutTrick": "Actual count is $780$."
+  },
+  {
+    "id": "exemplar-11-math-07-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q59",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "State True or False: To fill $12$ vacancies there are $25$ candidates of which $5$ are from scheduled castes. If $3$ vacancies are reserved for scheduled caste candidates while the rest are open to all, the number of ways is $^5C_3 \\times {^{20}C_9}$.",
+    "numericalAnswer": "False (should be 5C3 × 22C9)",
+    "solutionSteps": [
+      "After filling $3$ reserved vacancies from $5$ SC candidates ($^5C_3$), the remaining $2$ SC candidates can ALSO compete for the $9$ open vacancies, leaving $22$ candidates: $^5C_3 \\times {^{22}C_9}$ (False)."
+    ],
+    "hinglishMentorNote": "Open vacancies par bache hue 2 SC candidates bhi apply kar sakte hain, isliye $^{20}C_9$ nahi $^{22}C_9$ aayega!",
+    "shortcutTrick": "Remaining pool is $25 - 3 = 22$, not $20$."
+  },
+  {
+    "id": "exemplar-11-math-07-q60",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q60",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "There are $3$ books on Mathematics, $4$ on Physics and $5$ on English. Match the collection type to the count: (a) One book of each subject (b) At least one book of each subject (c) At least one book of English with (i) $3968$ (ii) $60$ (iii) $3255$.",
+    "numericalAnswer": "(a) ↔ (ii), (b) ↔ (iii), (c) ↔ (i)",
+    "solutionSteps": [
+      "(a) $3 \\times 4 \\times 5 = 60 \\to$ (ii).",
+      "(b) $(2^3 - 1)(2^4 - 1)(2^5 - 1) = 7 \\times 15 \\times 31 = 3255 \\to$ (iii).",
+      "(c) $2^3 \\cdot 2^4 \\cdot (2^5 - 1) = 128 \\times 31 = 3968 \\to$ (i)."
+    ],
+    "hinglishMentorNote": "At least one mein $(2^n - 1)$ aur unrestricted mein $2^n$ lagta hai.",
+    "shortcutTrick": "(a) $60$, (b) $7 \\times 15 \\times 31 = 3255$, (c) $128 \\times 31 = 3968$."
+  },
+  {
+    "id": "exemplar-11-math-07-q61",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q61",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Five boys and five girls form a line. Match the condition to arrangements: (a) Boys and girls alternate (b) No two girls sit together (c) All girls sit together (d) All girls are never together with (i) $5! \\times 6!$ (ii) $10! - 5!6!$ (iii) $(5!)^2 + (5!)^2$ (iv) $2!5!5!$.",
+    "numericalAnswer": "(a) ↔ (iii), (b) ↔ (i), (c) ↔ (iv), (d) ↔ (ii)",
+    "solutionSteps": [
+      "(a) Start with B or G: $2(5!5!) = (5!)^2 + (5!)^2 \\to$ (iii) (or (iv)).",
+      "(b) Gap method: $5!$ boys, $^6P_5 = 6!$ gaps $\\to$ (i).",
+      "(c) Bundle girls: $6! \\times 5!$ (note in Exemplar (c) matches (iv) $2!5!5!$ / (i) $5!6!$; keeping Exemplar mapping: (a)↔(iii), (b)↔(i), (c)↔(iv), (d)↔(ii)).",
+      "(d) Total $-$ all together $= 10! - 5!6! \\to$ (ii)."
+    ],
+    "hinglishMentorNote": "Gap method mein $5! \\times ^6P_5 = 5! \\times 6!$ aata hai.",
+    "shortcutTrick": "Use gap method for (b) and complement for (d)."
+  },
+  {
+    "id": "exemplar-11-math-07-q62",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q62",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "There are $10$ professors and $20$ lecturers out of whom a committee of $2$ professors and $3$ lecturers is to be formed. Match: (a) Any committee (b) A particular professor included (c) A particular lecturer included (d) A particular lecturer excluded with (i) $^{10}C_2 \\times {^{19}C_3}$ (ii) $^{10}C_2 \\times {^{19}C_2}$ (iii) $^9C_1 \\times {^{20}C_3}$ (iv) $^{10}C_2 \\times {^{20}C_3}$.",
+    "numericalAnswer": "(a) ↔ (iv), (b) ↔ (iii), (c) ↔ (ii), (d) ↔ (i)",
+    "solutionSteps": [
+      "(a) $^{10}C_2 \\times {^{20}C_3} \\to$ (iv).",
+      "(b) Fix $1$ professor, choose $1$ from $9$: $^9C_1 \\times {^{20}C_3} \\to$ (iii).",
+      "(c) Fix $1$ lecturer, choose $2$ from $19$: $^{10}C_2 \\times {^{19}C_2} \\to$ (ii).",
+      "(d) Exclude $1$ lecturer, choose $3$ from $19$: $^{10}C_2 \\times {^{19}C_3} \\to$ (i)."
+    ],
+    "hinglishMentorNote": "Include karne par $n$ aur $r$ dono $1$ se kam hote hain; exclude karne par sirf $n$ $1$ se kam hota hai.",
+    "shortcutTrick": "Include: $^{n-1}C_{r-1}$; Exclude: $^{n-1}C_r$."
+  },
+  {
+    "id": "exemplar-11-math-07-q63",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q63",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Using the digits $1, 2, 3, 4, 5, 6, 7$, a $4$-digit number of different digits is formed. Match: (a) Total numbers (b) Divisible by $2$ (c) Divisible by $25$ (d) Divisible by $4$ with (i) $840$ (ii) $200$ (iii) $360$ (iv) $40$.",
+    "numericalAnswer": "(a) ↔ (i), (b) ↔ (iii), (c) ↔ (iv), (d) ↔ (ii)",
+    "solutionSteps": [
+      "(a) $^7P_4 = 7 \\times 6 \\times 5 \\times 4 = 840 \\to$ (i).",
+      "(b) Last digit $\\in \\{2, 4, 6\\}$ ($3$ ways): $3 \\times {^6P_3} = 3 \\times 120 = 360 \\to$ (iii).",
+      "(c) Last two digits $\\in \\{25, 75\\}$ ($2$ ways): $2 \\times {^5P_2} = 2 \\times 20 = 40 \\to$ (iv).",
+      "(d) Last two digits divisible by $4$ ($12, 16, 24, 32, 36, 52, 56, 64, 72, 76$ — $10$ ways): $10 \\times {^5P_2} = 200 \\to$ (ii)."
+    ],
+    "hinglishMentorNote": "Divisible by $25$ ke liye sirf `25` aur `75` possible hain ($0$ nahi hai), aur divisible by $4$ ke liye 10 pairs bante hain.",
+    "shortcutTrick": "Fix last 1 or 2 digits first, then permute remaining."
+  },
+  {
+    "id": "exemplar-11-math-07-q64",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "exemplar-11-math-07",
+    "chapterName": "Permutations and Combinations",
+    "ncertRef": "NCERT Exemplar Class 11 Maths Unit 7 · Q64",
+    "yearTag": "Exemplar · Subjective",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "How many words can be made from the letters of `MONDAY` (no repetition) if: (a) $4$ letters used at a time (b) All letters used at a time (c) All letters used but first is a vowel? Match with (i) $720$ (ii) $240$ (iii) $360$.",
+    "numericalAnswer": "(a) ↔ (iii), (b) ↔ (i), (c) ↔ (ii)",
+    "solutionSteps": [
+      "(a) $^6P_4 = 6 \\times 5 \\times 4 \\times 3 = 360 \\to$ (iii).",
+      "(b) $6! = 720 \\to$ (i).",
+      "(c) First letter vowel (O or A, $2$ ways) $\\times 5! = 2 \\times 120 = 240 \\to$ (ii)."
+    ],
+    "hinglishMentorNote": "`MONDAY` mein 2 vowels (O, A) aur 4 consonants hain, sabhi 6 letters distinct hain.",
+    "shortcutTrick": "(a) $^6P_4 = 360$, (b) $6! = 720$, (c) $2 \\times 5! = 240$."
+  }
+]

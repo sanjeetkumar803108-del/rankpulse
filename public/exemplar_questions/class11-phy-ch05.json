@@ -1,0 +1,956 @@
+[
+  {
+    "id": "exemplar-11-phy-05-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.1",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A ball is travelling with uniform translatory motion. This means that",
+    "options": [
+      "it is at rest.",
+      "the path can be a straight line or circular and the ball travels with uniform speed.",
+      "all parts of the ball have the same velocity (magnitude and direction) and the velocity is constant.",
+      "the centre of the ball moves with constant velocity and the ball spins about its centre uniformly."
+    ],
+    "solutionSteps": [
+      "In translatory motion of a rigid body, every particle undergoes the exact same displacement in any given time interval, meaning there is no rotation and all parts share the same instantaneous velocity vector.",
+      "The term 'uniform' specifies that this velocity is constant over time—both its magnitude (speed) and direction remain unchanged (zero acceleration, straight-line motion).",
+      "Options (A), (B), and (D) describe rest, curved paths with changing velocity direction, and spinning motion respectively; therefore, Option (C) accurately defines uniform translatory motion."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.1.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q2",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.2",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A metre scale is moving with uniform velocity. This implies",
+    "options": [
+      "the force acting on the scale is zero, but a torque about the centre of mass can act on the scale.",
+      "the force acting on the scale is zero and the torque acting about centre of mass of the scale is also zero.",
+      "the total force acting on it need not be zero but the torque on it is zero.",
+      "neither the force nor the torque need to be zero."
+    ],
+    "solutionSteps": [
+      "When a metre scale moves with uniform velocity, every point on the scale has constant velocity, so its linear acceleration ($\\vec{a} = 0$) and angular acceleration ($\\vec{\\alpha} = 0$) are both zero.",
+      "By Newton's second law for translation, the net external force on the scale is $\\vec{F}_{\\text{net}} = m\\vec{a} = 0$.",
+      "For rotational motion about the centre of mass, net torque $\\vec{\\tau}_{\\text{cm}} = I\\vec{\\alpha} = 0$; any non-zero torque would cause the scale to rotate, violating uniform velocity. Hence, Option (B) is correct."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.2.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.3",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A cricket ball of mass 150 g has an initial velocity 1 ˆ ˆ (3 4 )m s− = + u i j and a final velocity 1 ˆ ˆ (3 4 )m s− = − + v i j after being hit. The change in momentum (final momentum-initial momentum) is (in kg m s1)",
+    "options": [
+      "zero",
+      "– ˆ ˆ (0.45 0.6 ) + i j",
+      "– ˆ ˆ (0.9 1.2 ) + i j",
+      "– ˆ ˆ 5( ) + i j ."
+    ],
+    "solutionSteps": [
+      "Convert the mass of the ball to SI units: $m = 150\\text{ g} = 0.15\\text{ kg}$. The initial velocity is $\\vec{u} = (3\\hat{i} + 4\\hat{j})\\text{ m s}^{-1}$ and the final velocity is $\\vec{v} = -(3\\hat{i} + 4\\hat{j})\\text{ m s}^{-1}$.",
+      "Compute the change in velocity: $\\Delta\\vec{v} = \\vec{v} - \\vec{u} = -(3\\hat{i} + 4\\hat{j}) - (3\\hat{i} + 4\\hat{j}) = -(6\\hat{i} + 8\\hat{j})\\text{ m s}^{-1}$.",
+      "Multiply by mass to find the change in momentum: $\\Delta\\vec{p} = m\\Delta\\vec{v} = 0.15 \\times [-(6\\hat{i} + 8\\hat{j})] = -(0.9\\hat{i} + 1.2\\hat{j})\\text{ kg m s}^{-1}$, which matches Option (C)."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.3.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q4",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.4",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "In the previous problem (5.3), the magnitude of the momentum transferred during the hit is",
+    "options": [
+      "Zero",
+      "0.75 kg m s–1",
+      "1.5 kg m s–1",
+      "14 kg m s–1."
+    ],
+    "solutionSteps": [
+      "From the previous problem, the momentum transferred (impulse) vector is $\\Delta\\vec{p} = -(0.9\\hat{i} + 1.2\\hat{j})\\text{ kg m s}^{-1}$.",
+      "The magnitude of this vector is $|\\Delta\\vec{p}| = \\sqrt{(-0.9)^2 + (-1.2)^2} = \\sqrt{0.81 + 1.44} = \\sqrt{2.25}$.",
+      "Taking the square root gives $|\\Delta\\vec{p}| = 1.5\\text{ kg m s}^{-1}$, so Option (C) is correct."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.4.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q5",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.5",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "Conservation of momentum in a collision between particles can be understood from",
+    "options": [
+      "conservation of energy.",
+      "Newton’s first law only.",
+      "Newton’s second law only.",
+      "both Newton’s second and third law."
+    ],
+    "solutionSteps": [
+      "During a collision between two particles in an isolated system, Newton's third law states that the internal action-reaction forces are equal and opposite: $\\vec{F}_{12} = -\\vec{F}_{21}$.",
+      "By Newton's second law ($\\vec{F} = \\Delta\\vec{p}/\\Delta t$), these forces produce impulses $\\Delta\\vec{p}_1 = \\vec{F}_{12}\\Delta t$ and $\\Delta\\vec{p}_2 = \\vec{F}_{21}\\Delta t$ over the collision time $\\Delta t$.",
+      "Adding both changes yields $\\Delta\\vec{p}_1 + \\Delta\\vec{p}_2 = (\\vec{F}_{12} + \\vec{F}_{21})\\Delta t = 0$, proving total momentum conservation requires both Newton's second and third laws (Option D)."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.5.",
+    "correctIndex": 3,
+    "answer": "Option (D)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.6",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A hockey player is moving northward and suddenly turns westward with the same speed to avoid an opponent. The force that acts on the player is",
+    "options": [
+      "frictional force along westward.",
+      "muscle force along southward.",
+      "frictional force along south-west.",
+      "muscle force along south-west."
+    ],
+    "solutionSteps": [
+      "Take East as $+\\hat{i}$ and North as $+\\hat{j}$. The player's initial velocity is $\\vec{v}_i = v\\hat{j}$ (northward) and final velocity is $\\vec{v}_f = -v\\hat{i}$ (westward).",
+      "The change in velocity is $\\Delta\\vec{v} = \\vec{v}_f - \\vec{v}_i = -v\\hat{i} - v\\hat{j}$, which is directed along the south-west direction, so the required net force $\\vec{F}_{\\text{net}} = m(\\Delta\\vec{v}/\\Delta t)$ must act south-west.",
+      "Internal muscle forces cannot change the momentum of the player's centre of mass; the external horizontal force responsible for the turn is the ground's frictional force acting along south-west (Option C)."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.6.",
+    "correctIndex": 2,
+    "answer": "Option (C)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q7",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.7",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A body of mass 2kg travels according to the law 2 3 ( ) x t pt qt rt = + + where 1 3m s p − = , 2 4 m s q − = and 3 5ms r − = . The force acting on the body at t = 2 seconds is",
+    "options": [
+      "136 N",
+      "134 N",
+      "158 N",
+      "68 N"
+    ],
+    "solutionSteps": [
+      "Given position $x(t) = pt + qt^2 + rt^3$, differentiate once with respect to time to get velocity: $v(t) = \\frac{dx}{dt} = p + 2qt + 3rt^2$.",
+      "Differentiate velocity to get acceleration: $a(t) = \\frac{dv}{dt} = 2q + 6rt$. Substituting $q = 4\\text{ m s}^{-2}$, $r = 5\\text{ m s}^{-3}$, and $t = 2\\text{ s}$ gives $a(2) = 2(4) + 6(5)(2) = 8 + 60 = 68\\text{ m s}^{-2}$.",
+      "By Newton's second law, the force at $t = 2\\text{ s}$ is $F = ma = 2\\text{ kg} \\times 68\\text{ m s}^{-2} = 136\\text{ N}$, matching Option (A)."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.7.",
+    "correctIndex": 0,
+    "answer": "Option (A)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.8",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A body with mass 5 kg is acted upon by a force ( ) ˆ ˆ = N. –3 + 4 F i j If its initial velocity at t = 0 is ( ) –1 ˆ ˆ m s , 6 -12 = i j v the time at which it will just have a velocity along the y-axis is",
+    "options": [
+      "never",
+      "10 s",
+      "2 s",
+      "15 s"
+    ],
+    "solutionSteps": [
+      "Find the constant acceleration using $\\vec{a} = \\frac{\\vec{F}}{m} = \\frac{-3\\hat{i} + 4\\hat{j}}{5} = (-0.6\\hat{i} + 0.8\\hat{j})\\text{ m s}^{-2}$.",
+      "For the velocity $\\vec{v}(t)$ to lie purely along the y-axis, its x-component must vanish: $v_x(t) = u_x + a_x t = 0$.",
+      "Substituting $u_x = 6\\text{ m s}^{-1}$ and $a_x = -0.6\\text{ m s}^{-2}$ gives $0 = 6 - 0.6t \\implies t = 10\\text{ s}$ (at which $v_y = -12 + 0.8(10) = -4\\text{ m s}^{-1} \\neq 0$), so Option (B) is correct."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.8.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.9",
+    "yearTag": "Exemplar · MCQ",
+    "format": "MCQ",
+    "difficulty": "Easy",
+    "prompt": "A car of mass m starts from rest and acquires a velocity along east ( ) ˆ v v > 0 = i v in two seconds. Assuming the car moves with uniform acceleration, the force exerted on the car is",
+    "options": [
+      "2 mv eastward and is exerted by the car engine.",
+      "2 mv eastward and is due to the friction on the tyres exerted by the road.",
+      "more than 2 mv eastward exerted due to the engine and overcomes the friction of the road.",
+      "2 mv exerted by the engine ."
+    ],
+    "solutionSteps": [
+      "Starting from rest ($u = 0$) and reaching $\\vec{v} = v\\hat{i}$ (eastward) in $t = 2\\text{ s}$ with uniform acceleration gives $\\vec{a} = \\frac{\\vec{v} - \\vec{u}}{t} = \\frac{v}{2}\\hat{i}$.",
+      "By Newton's second law, the net external force on the car is $\\vec{F} = m\\vec{a} = \\frac{mv}{2}$ directed eastward.",
+      "The engine only produces internal torque to rotate the wheels; the actual external force propelling the car eastward is the static friction exerted forward by the road on the tyres, making Option (B) correct."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.9.",
+    "correctIndex": 1,
+    "answer": "Option (B)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.10",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "The motion of a particle of mass m is given by x = 0 for t < 0 s, x(t) = A sin4p t for 0 < t <(1/4) s (A > o), and x = 0 for t >(1/4) s. Which of the following statements is true?",
+    "options": [
+      "The force at $t = (1/8)\\text{ s}$ on the particle is $-16\\pi^2 A m$.",
+      "The particle is acted upon by an impulse of magnitude $4\\pi^2 A m$ at $t = 0\\text{ s}$ and $t = (1/4)\\text{ s}$.",
+      "The particle is not acted upon by any force.",
+      "The particle is not acted upon by a constant force.",
+      "There is no impulse acting on the particle."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) The force at $t = (1/8)\\text{ s}$ on the particle is $-16\\pi^2 A m$.; (B) The particle is acted upon by an impulse of magnitude $4\\pi^2 A m$ at $t = 0\\text{ s}$ and $t = (1/4)\\text{ s}$.; (D) The particle is not acted upon by a constant force."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.10.",
+    "correctIndices": [
+      0,
+      1,
+      3
+    ],
+    "answer": "Option (A, B, D)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q11",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.11",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "In Fig. 5.1, the co-efficient of friction between the floor and the body B is 0.1. The co-efficient of friction between the bodies B and A is 0.2. A force F is applied as shown on B. The mass of A is m/2 and of B is m. Which of the following statements are true?",
+    "options": [
+      "The bodies will move together if $F = 0.25\\,mg$.",
+      "The body $A$ will slip with respect to $B$ if $F = 0.5\\,mg$.",
+      "The bodies will move together if $F = 0.5\\,mg$.",
+      "The bodies will be at rest if $F = 0.1\\,mg$.",
+      "The maximum value of $F$ for which the two bodies will move together is $0.45\\,mg$."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) The bodies will move together if $F = 0.25\\,mg$.; (B) The body $A$ will slip with respect to $B$ if $F = 0.5\\,mg$.; (D) The bodies will be at rest if $F = 0.1\\,mg$.; (E) The maximum value of $F$ for which the two bodies will move together is $0.45\\,mg$."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.11.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_1.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "answer": "Option (A, B, D, E)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.12",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Mass m1 moves on a slope making an angle θ with the horizontal and is attached to mass m2 by a string passing over a frictionless pulley as shown in Fig. 5.2. The co-efficient of friction between m1 and the sloping surface is µ. Which of the following statements are true?",
+    "options": [
+      "If 2 1 sin m m θ > , the body will move up the plane.",
+      "If ( ) 2 1 sin cos m m θ µ θ > + , the body will move up the plane.",
+      "If ( ) 2 1 sin cos m m θ µ θ < + , the body will move up the plane.",
+      "If ( ) 2 1 sin cos m m θ µ θ < − , the body will move down the plane."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) If ( ) 2 1 sin cos m m θ µ θ > + , the body will move up the plane.; (D) If ( ) 2 1 sin cos m m θ µ θ < − , the body will move down the plane."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.12.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_2.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      1,
+      3
+    ],
+    "answer": "Option (B, D)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q13",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.13",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "In Fig. 5.3, a body A of mass m slides on plane inclined at angle 1 θ to the horizontal and 1 µ is the coefficent of friction between A and the plane. A is connected by a light string passing over a frictionless pulley to another body B, also of mass m, sliding on a frictionless plane inclined at angle 2 θ to the horizontal. Which of the following statements are true?",
+    "options": [
+      "A will never move up the plane.",
+      "A will just start moving up the plane when 2 1 1 sin sin cos θ θ µ θ − = .",
+      "For A to move up the plane, 2 θ must always be greater than 1 θ .",
+      "B will always slide down with constant speed."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (B) A will just start moving up the plane when 2 1 1 sin sin cos θ θ µ θ − = .; (C) For A to move up the plane, 2 θ must always be greater than 1 θ ."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.13.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_3.webp",
+    "hasDiagram": true,
+    "correctIndices": [
+      1,
+      2
+    ],
+    "answer": "Option (B, C)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.14",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "Two billiard balls A and B, each of mass 50g and moving in opposite directions with speed of 5m s–1 each, collide and rebound with the same speed. If the collision lasts for 10–3 s, which of the following statements are true?",
+    "options": [
+      "The impulse imparted to each ball is 0.25 kg m s–1 and the force on each ball is 250 N. m1 m2 B q",
+      "The impulse imparted to each ball is 0.25 kg m s–1 and the force exerted on each ball is 25 × 10–5 N.",
+      "The impulse imparted to each ball is 0.5 Ns.",
+      "The impulse and the force on each ball are equal in magnitude and opposite in direction."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (C) The impulse imparted to each ball is 0.5 Ns.; (D) The impulse and the force on each ball are equal in magnitude and opposite in direction."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.14.",
+    "correctIndices": [
+      2,
+      3
+    ],
+    "answer": "Option (C, D)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.15",
+    "yearTag": "Exemplar · MCQ Multiple",
+    "format": "MCQ Multiple",
+    "difficulty": "Moderate",
+    "prompt": "A body of mass 10kg is acted upon by two perpendicular forces, 6N and 8N. The resultant acceleration of the body is",
+    "options": [
+      "$1\\text{ m s}^{-2}$ at an angle of $\\tan^{-1}\\left(\\frac{4}{3}\\right)$ w.r.t. $6\\text{ N}$ force.",
+      "$0.2\\text{ m s}^{-2}$ at an angle of $\\tan^{-1}\\left(\\frac{4}{3}\\right)$ w.r.t. $6\\text{ N}$ force.",
+      "$1\\text{ m s}^{-2}$ at an angle of $\\tan^{-1}\\left(\\frac{3}{4}\\right)$ w.r.t. $8\\text{ N}$ force.",
+      "$0.2\\text{ m s}^{-2}$ at an angle of $\\tan^{-1}\\left(\\frac{3}{4}\\right)$ w.r.t. $8\\text{ N}$ force."
+    ],
+    "solutionSteps": [
+      "Correct Choices: (A) $1\\text{ m s}^{-2}$ at an angle of $\\tan^{-1}\\left(\\frac{4}{3}\\right)$ w.r.t. $6\\text{ N}$ force.; (C) $1\\text{ m s}^{-2}$ at an angle of $\\tan^{-1}\\left(\\frac{3}{4}\\right)$ w.r.t. $8\\text{ N}$ force."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.15.",
+    "correctIndices": [
+      0,
+      2
+    ],
+    "answer": "Option (A, C)"
+  },
+  {
+    "id": "exemplar-11-phy-05-q16",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.16",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A girl riding a bicycle along a straight road with a speed of 5 m s–1 throws a stone of mass 0.5 kg which has a speed of 15 m s–1 with respect to the ground along her direction of motion. The mass of the girl and bicycle is 50 kg. Does the speed of the bicycle change after the stone is thrown? What is the change in speed, if so?",
+    "solutionSteps": [
+      "Yes, due to the principle of conservation of momentum.",
+      "Initial momentum = 50.5 × 5 kg m s–1 f F Final momentum = (50 v + 0.5 × 15) kg m s–1 v = 4.9 m s-1, change in speed = 0.1 m s–1"
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.16.",
+    "answer": "Yes, due to the principle of conservation of momentum. Initial momentum = 50.5 × 5 kg m s–1 f F Final momentum = (50 v + 0.5 × 15) kg m s–1 v = 4.9 m s-1, change in speed = 0.1 m s–1"
+  },
+  {
+    "id": "exemplar-11-phy-05-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.17",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A person of mass 50 kg stands on a weighing scale on a lift. If the lift is descending with a downward acceleration of 9 m s–2, what would be the reading of the weighing scale? (g = 10 m s–2)",
+    "solutionSteps": [
+      "Let R be the reading of the scale, in newtons.",
+      "Effective downward acceleration g R g − = = R = 5g = 50N.",
+      "(The weighing scale will show 5 kg)."
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.17.",
+    "answer": "Let R be the reading of the scale, in newtons. Effective downward acceleration g R g − = = R = 5g = 50N. (The weighing scale will show 5 kg)."
+  },
+  {
+    "id": "exemplar-11-phy-05-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.18",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The position time graph of a body of mass 2 kg is as given in Fig. 5.4. What is the impulse on the body at t = 0 s and t = 4 s.",
+    "solutionSteps": [
+      "Zero; − kg m s-1"
+    ],
+    "shortcutTrick": "Apply core Laws of Motion conservation/kinematic relation directly for Q5.18.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_4.webp",
+    "hasDiagram": true,
+    "answer": "Zero; − kg m s-1"
+  },
+  {
+    "id": "exemplar-11-phy-05-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.19",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A person driving a car suddenly applies the brakes on seeing a child on the road ahead. If he is not wearing seat belt, he falls forward and hits his head against the steering wheel. Why?",
+    "numericalAnswer": "The only retarding force that acts on him, if he is not using a seat belt comes from the friction exerted by the seat. This is not enough to prevent him from moving forward when the vehicle is brought to a sudden halt.",
+    "solutionSteps": [
+      "The only retarding force that acts on him, if he is not using a seat belt comes from the friction exerted by the seat.",
+      "This is not enough to prevent him from moving forward when the vehicle is brought to a sudden halt."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.19 into independent components/steps before substituting values.",
+    "answer": "The only retarding force that acts on him, if he is not using a seat belt comes from the friction exerted by the seat. This is not enough to prevent him from moving forward when the vehicle is brought to a sudden halt."
+  },
+  {
+    "id": "exemplar-11-phy-05-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.20",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "The velocity of a body of mass 2 kg as a function of t is given by 2 ˆ ˆ ( ) 2 t t t = + v i j . Find the momentum and the force acting on it, at time t= 2s.",
+    "numericalAnswer": "ˆ ˆ ˆ ˆ 8 , (4 8 )N = + = + p i j F i j",
+    "solutionSteps": [
+      "ˆ ˆ ˆ ˆ 8 , (4 8 )N = + = + p i j F i j"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.20): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.20 into independent components/steps before substituting values.",
+    "answer": "ˆ ˆ ˆ ˆ 8 , (4 8 )N = + = + p i j F i j"
+  },
+  {
+    "id": "exemplar-11-phy-05-q21",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.21",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A block placed on a rough horizontal surface is pulled by a horizontal force F. Let f be the force applied by the rough surface on the block. Plot a graph of f versus F.",
+    "numericalAnswer": "f = F until the block is stationary. f remains constant if F increases beyond this point and the block starts moving.",
+    "solutionSteps": [
+      "f = F until the block is stationary. f remains constant if F increases beyond this point and the block starts moving."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.21): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.21 into independent components/steps before substituting values.",
+    "answer": "f = F until the block is stationary. f remains constant if F increases beyond this point and the block starts moving."
+  },
+  {
+    "id": "exemplar-11-phy-05-q22",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.22",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why are porcelain objects wrapped in paper or straw before packing for transportation?",
+    "numericalAnswer": "In transportation, the vehicle say a truck, may need to halt suddenly. To bring a fragile material, like porcelain object to a sudden halt means applying a large force and this is likely to damage the object. If it is wrapped up in say, str",
+    "solutionSteps": [
+      "In transportation, the vehicle say a truck, may need to halt suddenly.",
+      "To bring a fragile material, like porcelain object to a sudden halt means applying a large force and this is likely to damage the object.",
+      "If it is wrapped up in say, straw, the object can travel some distance as the straw is soft before coming to a halt.",
+      "The force needed to achieve this is less, thus reducing the possibility of damage."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.22): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.22 into independent components/steps before substituting values.",
+    "answer": "In transportation, the vehicle say a truck, may need to halt suddenly. To bring a fragile material, like porcelain object to a sudden halt means applying a large force and this is likely to damage the object. If it is wr..."
+  },
+  {
+    "id": "exemplar-11-phy-05-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.23",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why does a child feel more pain when she falls down on a hard cement floor, than when she falls on the soft muddy ground in the garden?",
+    "numericalAnswer": "The body of the child is brought to a sudden halt when she/he falls on a cement floor. The mud floor yields and the body travels some distance before it comes to rest , which takes some time. This means the force which brings the child to r",
+    "solutionSteps": [
+      "The body of the child is brought to a sudden halt when she/he falls on a cement floor.",
+      "The mud floor yields and the body travels some distance before it comes to rest , which takes some time.",
+      "This means the force which brings the child to rest is less for the fall on a mud floor, as the change in momentum is brought about over a longer period."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.23): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.23 into independent components/steps before substituting values.",
+    "answer": "The body of the child is brought to a sudden halt when she/he falls on a cement floor. The mud floor yields and the body travels some distance before it comes to rest , which takes some time. This means the force which b..."
+  },
+  {
+    "id": "exemplar-11-phy-05-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.24",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A woman throws an object of mass 500 g with a speed of 25 m s1. (a) What is the impulse imparted to the object? (b) If the object hits a wall and rebounds with half the original speed, what is the change in momentum of the object?",
+    "numericalAnswer": "(a) 12.5 N s (b) 18.75 kg m s–1",
+    "solutionSteps": [
+      "(a) 12.5 N s (b) 18.75 kg m s–1"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.24): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.24 into independent components/steps before substituting values.",
+    "answer": "(a) 12.5 N s (b) 18.75 kg m s–1"
+  },
+  {
+    "id": "exemplar-11-phy-05-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.25",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Why are mountain roads generally made winding upwards rather than going straight up?",
+    "numericalAnswer": "f = µ R = µ mg cosθ is the force of friction, if θ is angle made by the slope. If θ is small, force of friction is high and there is less chance of skidding. The road straight up would have a larger slope.",
+    "solutionSteps": [
+      "f = µ R = µ mg cosθ is the force of friction, if θ is angle made by the slope.",
+      "If θ is small, force of friction is high and there is less chance of skidding.",
+      "The road straight up would have a larger slope."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.25): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.25 into independent components/steps before substituting values.",
+    "answer": "f = µ R = µ mg cosθ is the force of friction, if θ is angle made by the slope. If θ is small, force of friction is high and there is less chance of skidding. The road straight up would have a larger slope."
+  },
+  {
+    "id": "exemplar-11-phy-05-q26",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.26",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A mass of 2kg is suspended with thread AB (Fig. 5.5). Thread CD of the same type is attached to the other end of 2 kg mass. Lower thread is pulled gradually, harder and harder in the downward directon so as to apply force on AB. Which of the threads will break and why?",
+    "numericalAnswer": "AB, because force on the upper thread will be equal to sum of the weight of the body and the applied force.",
+    "solutionSteps": [
+      "AB, because force on the upper thread will be equal to sum of the weight of the body and the applied force."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.26): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.26 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_5.webp",
+    "hasDiagram": true,
+    "answer": "AB, because force on the upper thread will be equal to sum of the weight of the body and the applied force."
+  },
+  {
+    "id": "exemplar-11-phy-05-q27",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.27",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "In the above given problem if the lower thread is pulled with a jerk, what happens?",
+    "numericalAnswer": "If the force is large and sudden, thread CD breaks because as CD is jerked, the pull is not transmitted to AB instantaneously (transmission depends on the elastic properties of the body). Therefore, before the mass moves, CD breaks.",
+    "solutionSteps": [
+      "If the force is large and sudden, thread CD breaks because as CD is jerked, the pull is not transmitted to AB instantaneously (transmission depends on the elastic properties of the body).",
+      "Therefore, before the mass moves, CD breaks."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.27): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.27 into independent components/steps before substituting values.",
+    "answer": "If the force is large and sudden, thread CD breaks because as CD is jerked, the pull is not transmitted to AB instantaneously (transmission depends on the elastic properties of the body). Therefore, before the mass moves..."
+  },
+  {
+    "id": "exemplar-11-phy-05-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.28",
+    "yearTag": "Exemplar · Subjective (VSA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Two masses of 5 kg and 3 kg are suspended with help of massless inextensible strings as shown in Fig. 5.6. Calculate T1 and T2 when whole system is going upwards with acceleration = 2 m s2 (use g = 9.8 m s–2).",
+    "numericalAnswer": "T1 = 94.4 N, T2 = 35.4 N",
+    "solutionSteps": [
+      "T1 = 94.4 N, T2 = 35.4 N"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.28): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.28 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_6.webp",
+    "hasDiagram": true,
+    "answer": "T1 = 94.4 N, T2 = 35.4 N"
+  },
+  {
+    "id": "exemplar-11-phy-05-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.29",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Block A of weight 100 N rests on a frictionless inclined plane of slope angle 30° (Fig. 5.7). A flexible cord attached to A passes over a frictonless pulley and is connected to block B of weight W. Find the weight W for which the system is in equilibrium.",
+    "numericalAnswer": "W = 50 N",
+    "solutionSteps": [
+      "W = 50 N"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.29): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.29 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_7.webp",
+    "hasDiagram": true,
+    "answer": "W = 50 N"
+  },
+  {
+    "id": "exemplar-11-phy-05-q30",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.30",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A block of mass M is held against a rough vertical wall by pressing it with a finger. If the coefficient of friction between the block and the wall is µ and the acceleration due to gravity is g, calculate the minimum force required to be applied by the finger to hold the block against the wall ?",
+    "numericalAnswer": "If F is the force of the finger on the book, F = N, the normal reaction of the wall on the book. The minimum upward frictional force needed to ensure that the book does not fall is Mg. The frictional force = µN. Thus, minimum value of Mg F ",
+    "solutionSteps": [
+      "If F is the force of the finger on the book, F = N, the normal reaction of the wall on the book.",
+      "The minimum upward frictional force needed to ensure that the book does not fall is Mg.",
+      "The frictional force = µN.",
+      "Thus, minimum value of Mg F µ = ."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.30): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.30 into independent components/steps before substituting values.",
+    "answer": "If F is the force of the finger on the book, F = N, the normal reaction of the wall on the book. The minimum upward frictional force needed to ensure that the book does not fall is Mg. The frictional force = µN. Thus, mi..."
+  },
+  {
+    "id": "exemplar-11-phy-05-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.31",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A 100 kg gun fires a ball of 1kg horizontally from a cliff of height 500m. It falls on the ground at a distance of 400m from the bottom of the cliff. Find the recoil velocity of the gun. (acceleration due to gravity = 10 m s–2)",
+    "numericalAnswer": "0.4 m s–1",
+    "solutionSteps": [
+      "Find the time of flight of the horizontally fired ball falling from cliff height $h = 500\\text{ m}$ ($u_y = 0$, $g = 10\\text{ m s}^{-2}$): $h = \\frac{1}{2}gt^2 \\implies 500 = 5t^2 \\implies t = 10\\text{ s}$.",
+      "Determine the ball's horizontal launch speed using the horizontal range $R = 400\\text{ m}$: $v_b = \\frac{R}{t} = \\frac{400}{10} = 40\\text{ m s}^{-1}$.",
+      "Apply conservation of linear momentum horizontally (initial momentum is zero, $m_g = 100\\text{ kg}$, $m_b = 1\\text{ kg}$): $m_g v_g + m_b v_b = 0 \\implies 100\\,v_g + 1(40) = 0 \\implies v_g = -0.4\\text{ m s}^{-1}$.",
+      "Thus, the gun recoils with a speed of $0.4\\text{ m s}^{-1}$ in the direction opposite to the motion of the ball."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.31): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.31 into independent components/steps before substituting values."
+  },
+  {
+    "id": "exemplar-11-phy-05-q32",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.32",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "Figure 5.8 shows (x, t), (y, t ) diagram of a particle moving in 2-dimensions. x t 1s 2s 3s If the particle has a mass of 500 g, find the force (direction and magnitude) acting on the particle.",
+    "numericalAnswer": ", x t y t = = 0, 2 m s x y a a − = = F = 0.5×2 = 1N. along y-axis.",
+    "solutionSteps": [
+      ", x t y t = = 0, 2 m s x y a a − = = F = 0.5×2 = 1N. along y-axis."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.32): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.32 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_8.webp",
+    "hasDiagram": true,
+    "answer": ", x t y t = = 0, 2 m s x y a a − = = F = 0.5×2 = 1N. along y-axis."
+  },
+  {
+    "id": "exemplar-11-phy-05-q33",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.33",
+    "yearTag": "Exemplar · Subjective (SA)",
+    "format": "Subjective",
+    "difficulty": "Moderate",
+    "prompt": "A person in an elevator accelerating upwards with an acceleration of 2 m s–2, tosses a coin vertically upwards with a speed of 20 m s1. After how much time will the coin fall back into his hand? ( g = 10 m s–2)",
+    "numericalAnswer": "2 × 20 = = = = = 3.33s. + 10 + 2 V t g a",
+    "solutionSteps": [
+      "2 × 20 = = = = = 3.33s. + 10 + 2 V t g a"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.33): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.33 into independent components/steps before substituting values.",
+    "answer": "2 × 20 = = = = = 3.33s. + 10 + 2 V t g a"
+  },
+  {
+    "id": "exemplar-11-phy-05-q34",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.34",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "There are three forces F1, F2 and F3 acting on a body, all acting on a point P on the body. The body is found to move with uniform speed. (a) Show that the forces are coplanar. (b) Show that the torque acting on the body about any point due to these three forces is zero. (a) (b) f NA B F w mg mg sin 30° mg cos 30° 30°",
+    "numericalAnswer": "(a) Since the body is moving with no acceleration, the sum of the forces is zero = 0 F + F + F . Let , , F F F be the three forces passing through a point. Let F and F be in the plane A (one can always draw a plane having two intersecting l",
+    "solutionSteps": [
+      "(a) Since the body is moving with no acceleration, the sum of the forces is zero = 0 F + F + F .",
+      "Let , , F F F be the three forces passing through a point. Let F and F be in the plane A (one can always draw a plane having two intersecting lines such that the two lines lie on the plane).",
+      "Then + F F must be in the plane A. Since ( ) – = F F + F , F is also in the plane A. (b) Consider the torque of the forces about P.",
+      "Since all the forces pass through P, the torque is zero. Now consider torque about another point 0.",
+      "Then torque about 0 is Torque ( ) = × F + F + F OP Since = F + F + F , torque = 0"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.34): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.34 into independent components/steps before substituting values.",
+    "answer": "(a) Since the body is moving with no acceleration, the sum of the forces is zero = 0 F + F + F . Let , , F F F be the three forces passing through a point. Let F and F be in the plane A (one can always draw a plane havin..."
+  },
+  {
+    "id": "exemplar-11-phy-05-q35",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.35",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "When a body slides down from rest along a smooth inclined plane making an angle of 45° with the horizontal, it takes time T. When the same body slides down from rest along a rough inclined plane making the same angle and through the same distance, it is seen to take time pT, where p is some number greater than 1. Calculate the co-efficient of friction between the body and the rough plane.",
+    "numericalAnswer": "General case 2 / s at t s a = ⇒ = Smooth case Acceleration sin g a g θ = = ∴ = 2 2 / t s g P F3 O F1 F2 Rough case Acceleration sin cos a g g θ µ θ = − (1 ) / 2 g µ = − 2 2 2 2 (1 ) s s t pt p g g µ ∴ = = = − p p µ µ ⇒ = ⇒ = − −",
+    "solutionSteps": [
+      "General case 2 / s at t s a = ⇒ = Smooth case Acceleration sin g a g θ = = ∴ = 2 2 / t s g P F3 O F1 F2 Rough case Acceleration sin cos a g g θ µ θ = − (1 ) / 2 g µ = − 2 2 2 2 (1 ) s s t pt p g g µ ∴ = = = − p p µ µ ⇒ = ⇒ = − −"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.35): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.35 into independent components/steps before substituting values.",
+    "answer": "General case 2 / s at t s a = ⇒ = Smooth case Acceleration sin g a g θ = = ∴ = 2 2 / t s g P F3 O F1 F2 Rough case Acceleration sin cos a g g θ µ θ = − (1 ) / 2 g µ = − 2 2 2 2 (1 ) s s t pt p g g µ ∴ = = = − p p µ µ ⇒ =..."
+  },
+  {
+    "id": "exemplar-11-phy-05-q36",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.36",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "Figure 5.9 shows ( , ),and( , ) x y v t v t diagrams for a body of unit mass. Find the force as a function of time. vx (m s ) –1 2 2s 1s t 1 vy (m s ) –1 2 2s 3s 1s t 1 O A F E D C R R 90° B 2R O",
+    "numericalAnswer": "= < ≤ x v t t 1s y v t t = < < = − < < 2 (2 ) 1 t t = < t = 0 2 < t 2; 0 x F t = < < 1s = < < y F t 2; 1s 2s t = − < < 1s t = < = 0 ; 2s < t ˆ ˆ = + F i j t < < s ˆ = − i 1s < t < 2s = 0 2s < t",
+    "solutionSteps": [
+      "= < ≤ x v t t 1s y v t t = < < = − < < 2 (2 ) 1 t t = < t = 0 2 < t 2; 0 x F t = < < 1s = < < y F t 2; 1s 2s t = − < < 1s t = < = 0 ; 2s < t ˆ ˆ = + F i j t < < s ˆ = − i 1s < t < 2s = 0 2s < t"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.36): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.36 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_9.webp",
+    "hasDiagram": true,
+    "answer": "= < ≤ x v t t 1s y v t t = < < = − < < 2 (2 ) 1 t t = < t = 0 2 < t 2; 0 x F t = < < 1s = < < y F t 2; 1s 2s t = − < < 1s t = < = 0 ; 2s < t ˆ ˆ = + F i j t < < s ˆ = − i 1s < t < 2s = 0 2s < t"
+  },
+  {
+    "id": "exemplar-11-phy-05-q37",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.37",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A racing car travels on a track (without banking) ABCDEFA (Fig. 5.10). ABC is a circular arc of radius 2 R. CD and FA are straight paths of length R and DEF is a circular arc of radius R = 100 m. The co-effecient of friction on the road is µ = 0.1. The maximum speed of the car is 50 m s–1. Find the minimum time for completing one round. (a) (b)",
+    "numericalAnswer": "For DEF m v m R = gµ µ − = = = max 10 m s v g R For ABC µ − = = = , 14.14 m s v g v R Time for DEF = 5 s π π × = Time for ABC = 3 s 2 14.14 14.14 π π = For FA and DC = 4s × = Total time = 4 = 86.3s 14.14 π π + +",
+    "solutionSteps": [
+      "For DEF m v m R = gµ µ − = = = max 10 m s v g R For ABC µ − = = = ,"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.37): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.37 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_10.webp",
+    "hasDiagram": true,
+    "answer": "For DEF m v m R = gµ µ − = = = max 10 m s v g R For ABC µ − = = = ,"
+  },
+  {
+    "id": "exemplar-11-phy-05-q38",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.38",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "The displacement vector of a particle of mass m is given by ˆ ˆ ( ) cos sin . t A t B t ω ω = + r i j (a) Show that the trajectory is an ellipse. (b) Show that 2 . mω = − F r",
+    "numericalAnswer": "ˆ ˆ sin cos d A t B t dt ω ω ω ω = = − + r v i j ; d m dt ω ω = = − = − v a r F r cos , sin x y x A t y B t A B ω ω = = ⇒ + =",
+    "solutionSteps": [
+      "ˆ ˆ sin cos d A t B t dt ω ω ω ω = = − + r v i j ; d m dt ω ω = = − = − v a r F r cos , sin x y x A t y B t A B ω ω = = ⇒ + ="
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.38): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.38 into independent components/steps before substituting values.",
+    "answer": "ˆ ˆ sin cos d A t B t dt ω ω ω ω = = − + r v i j ; d m dt ω ω = = − = − v a r F r cos , sin x y x A t y B t A B ω ω = = ⇒ + ="
+  },
+  {
+    "id": "exemplar-11-phy-05-q39",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.39",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A cricket bowler releases the ball in two different ways (a) giving it only horizontal velocity, and (b) giving it horizontal velocity and a small downward velocity. The speed vs at the time of release is the same. Both are released at a height H from the ground. Which one will have greater speed when the ball hits the ground? Neglect air resistance.",
+    "numericalAnswer": "For (a) z v gH = z v gH = Speed at ground = s z s v v v gH + = + For (b) also s mv mgH   +     is the total energy of the ball when it hits the ground. So the speed would be the same for both (a) and (b).",
+    "solutionSteps": [
+      "For (a) z v gH = z v gH = Speed at ground = s z s v v v gH + = + For (b) also s mv mgH [ ] + ] ] is the total energy of the ball when it hits the ground.",
+      "So the speed would be the same for both (a) and (b)."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.39): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.39 into independent components/steps before substituting values.",
+    "answer": "For (a) z v gH = z v gH = Speed at ground = s z s v v v gH + = + For (b) also s mv mgH [ ] + ] ] is the total energy of the ball when it hits the ground. So the speed would be the same for both (a) and (b)."
+  },
+  {
+    "id": "exemplar-11-phy-05-q40",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.40",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "There are four forces acting at a point P produced by strings as shown in Fig. 5.11, which is at rest. Find the forces F1 and F2 . 2N 45° 45° 1N 45° F1 90° F2",
+    "numericalAnswer": "F F F + + = = = N F F F + = F F F − = = N",
+    "solutionSteps": [
+      "F F F + + = = = N F F F + = F F F − = = N"
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.40): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.40 into independent components/steps before substituting values.",
+    "promptImage": "/exemplar_imgs/class11-phy-ch05/fig_5_11.webp",
+    "hasDiagram": true,
+    "answer": "F F F + + = = = N F F F + = F F F − = = N"
+  },
+  {
+    "id": "exemplar-11-phy-05-q41",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.41",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A rectangular box lies on a rough inclined surface. The co-efficient of friction between the surface and the box is µ. Let the mass of the box be m. (a) At what angle of inclination θ of the plane to the horizontal will the box just start to slide down the plane? (b) What is the force acting on the box down the plane, if the angle of inclination of the plane is increased to α θ > ? (c) What is the force needed to be applied upwards along the plane to make the box either remain stationary or just move up with uniform speed? (d) What is the force needed to be applied upwards along the plane to make the box move up the plane with acceleration a?",
+    "numericalAnswer": "(a) tan θ µ − = (b) mg sin cos mg α µ α − (c) mg( ) sin cos α µ α + (d) mg ( ) sin cos θ µ θ + + ma.",
+    "solutionSteps": [
+      "(a) tan θ µ − = (b) mg sin cos mg α µ α − (c) mg( ) sin cos α µ α + (d) mg ( ) sin cos θ µ θ + + ma."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.41): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.41 into independent components/steps before substituting values.",
+    "answer": "(a) tan θ µ − = (b) mg sin cos mg α µ α − (c) mg( ) sin cos α µ α + (d) mg ( ) sin cos θ µ θ + + ma."
+  },
+  {
+    "id": "exemplar-11-phy-05-q42",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "exemplar-11-phy-05",
+    "chapterName": "Laws of Motion",
+    "ncertRef": "NCERT Exemplar Class 11 Physics Ch 5 · Q5.42",
+    "yearTag": "Exemplar · Subjective (LA)",
+    "format": "Subjective",
+    "difficulty": "Tough",
+    "prompt": "A helicopter of mass 2000kg rises with a vertical acceleration of 15 m s–2. The total mass of the crew and passengers is 500 kg. Give the magnitude and direction of the (g = 10 m s–2) (a) force on the floor of the helicopter by the crew and passengers. (b) action of the rotor of the helicopter on the surrounding air. (c) force on the helicopter due to the surrounding air.",
+    "numericalAnswer": "(a) F - (500 ×10) = (500 × 15) or F = 12.5 × 103 N, where F is the upward reaction of the floor and is equal to the force downwards on the floor, by Newton’s 3rd law of motion (b) R - (2500 × 10) = (2500 × 15) or R = 6.25 × 104 N, action of",
+    "solutionSteps": [
+      "(a) F - (500 ×10) = (500 × 15) or F = 12.5 × 103 N, where F is the upward reaction of the floor and is equal to the force downwards on the floor, by Newton’s 3rd law of motion (b) R - (2500 × 10) = (2500 × 15) or R = 6.25 × 104 N, action of the air on the system, upwards.",
+      "The action of the rotor on the surrounding air is 6.25 × 104 N downwards.",
+      "(c) Force on the helicopter due to the air = 6.25 × 104 N upwards."
+    ],
+    "hinglishMentorNote": "Subjective tip (Laws of Motion Q5.42): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
+    "shortcutTrick": "Break Laws of Motion Q5.42 into independent components/steps before substituting values.",
+    "answer": "(a) F - (500 ×10) = (500 × 15) or F = 12.5 × 103 N, where F is the upward reaction of the floor and is equal to the force downwards on the floor, by Newton’s 3rd law of motion (b) R - (2500 × 10) = (2500 × 15) or R = 6.2..."
+  }
+]

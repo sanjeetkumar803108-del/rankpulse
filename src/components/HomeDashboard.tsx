@@ -24,7 +24,7 @@ interface HomeDashboardProps {
   onOpenProfile?: () => void;
   onOpenChapterwise?: () => void;
   onOpenSection: (
-    section: 'pyqs' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'goals' | 'settings'
+    section: 'pyqs' | 'exemplar' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'goals' | 'settings' | 'mega'
   ) => void;
 }
 
@@ -90,12 +90,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
   onOpenPricing,
   onOpenSection,
 }) => {
-  const streamName =
-    activeStream === 'NEET'
-      ? 'NEET UG'
-      : activeStream === 'JEE_MAIN'
-        ? 'JEE Main'
-        : 'JEE Advanced';
+  const streamName = activeStream === 'NEET' ? 'NEET UG' : 'JEE Main';
 
   return (
     <div className="space-y-6 pb-8">
@@ -117,22 +112,30 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
             <h2 className="font-display font-bold text-lg text-slate-900 dark:text-white">Study</h2>
           </div>
           <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500">
-            4 Features
+            5 Features
           </span>
         </div>
 
         <div className="space-y-3">
           <FeatureCard
             title="Past Years Questions"
-            subtitle={`${streamName} Past Years Questions chapter and year wise practice or take test`}
+            subtitle={`${streamName} chapter & year-wise PYQs`}
             iconSrc={FEATURE_ICONS.pyqs}
             iconAlt="Past Years Questions"
             onClick={() => onOpenSection('pyqs')}
           />
 
           <FeatureCard
+            title="NCERT Exemplar"
+            subtitle="Class 11 & 12 MCQs & Subjective"
+            iconSrc={FEATURE_ICONS.exemplar}
+            iconAlt="NCERT Exemplar"
+            onClick={() => onOpenSection('exemplar')}
+          />
+
+          <FeatureCard
             title="Exam Syllabus"
-            subtitle={`${streamName} Syllabus Subject and Chapter wise`}
+            subtitle={`${streamName} chapter-wise syllabus`}
             iconSrc={FEATURE_ICONS.syllabus}
             iconAlt="Exam Syllabus"
             onClick={() => onOpenSection('syllabus')}
@@ -140,7 +143,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
 
           <FeatureCard
             title="My Tests History"
-            subtitle="See Your Taken Tests History"
+            subtitle="View your past test results"
             iconSrc={FEATURE_ICONS.history}
             iconAlt="My Tests History"
             onClick={() => onOpenSection('history')}
@@ -148,7 +151,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
 
           <FeatureCard
             title="Bookmark Questions"
-            subtitle={`Keep organized your favourite questions (${bookmarkCount})`}
+            subtitle={`Saved favourite questions (${bookmarkCount})`}
             iconSrc={FEATURE_ICONS.bookmarks}
             iconAlt="Bookmark Questions"
             onClick={() => onOpenSection('bookmarks')}
@@ -164,14 +167,22 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
             <h2 className="font-display font-bold text-lg text-slate-900 dark:text-white">Tools</h2>
           </div>
           <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500">
-            3 Tools
+            4 Tools
           </span>
         </div>
 
         <div className="space-y-3">
           <FeatureCard
+            title="Sunday Mega Test"
+            subtitle="Free All-India test & prizes"
+            iconSrc={FEATURE_ICONS.sundayMegaTest}
+            iconAlt="Sunday Mega Test"
+            onClick={() => onOpenSection('mega')}
+          />
+
+          <FeatureCard
             title="Preparation Tracker"
-            subtitle={`${streamName} Preparation Tracker will help you to prepare more efficiently`}
+            subtitle={`${streamName} chapter progress tracker`}
             iconSrc={FEATURE_ICONS.tracker}
             iconAlt="Preparation Tracker"
             onClick={() => onOpenSection('tracker')}
@@ -179,7 +190,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
 
           <FeatureCard
             title="All-India Live Tests"
-            subtitle="15 Real NTA Mock Tests with 24L / 14L Rank Predictor"
+            subtitle="15 NTA mocks & rank predictor"
             iconSrc={FEATURE_ICONS.liveTests}
             iconAlt="All-India Live Tests"
             onClick={() => onNavigateTab('exams')}
@@ -187,7 +198,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
 
           <FeatureCard
             title="AI 3-Day Recovery Plan"
-            subtitle="Weak chapter repair & mistake fixer"
+            subtitle="Weak chapter & mistake fixer"
             iconSrc={FEATURE_ICONS.aiPlan}
             iconAlt="AI 3-Day Recovery Plan"
             onClick={() => onNavigateTab('plan')}
@@ -214,7 +225,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
                 {planTier === 'FREE' ? 'RankPulse Pass' : `Active: ${planTier}`}
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400 leading-relaxed line-clamp-2">
-                Unlock every chapter PDF, all 15 live mocks &amp; AI analytics starting ₹49.
+                All PDFs, 15 mocks &amp; AI analytics
               </p>
             </div>
           </div>

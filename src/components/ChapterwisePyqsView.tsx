@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { MathText } from './MathText';
+import { resolvePdfUrl } from '../utils/cdnUrl';
 import {
   ArrowLeft,
   Bookmark,
@@ -42,7 +43,7 @@ interface ChapterwisePyqsViewProps {
   bookmarks?: string[];
   onToggleBookmark?: (qId: string, question?: Question) => void;
   onLaunchPractice?: (title: string, questions: Question[], initialIndex?: number) => void;
-  onTakeTest?: (title: string, questions: Question[]) => void;
+  onTakeTest?: (title: string, questions: Question[], durationMin?: number) => void;
   onStartOfficialPaper?: (paper: OfficialPaper) => void;
   onStartJeePaper?: (paper: {
     id: string;
@@ -115,8 +116,7 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
   const streamChapters = useMemo(() => {
     return CHAPTERS.filter((c) => {
       if (activeStream === 'NEET') return c.track === 'NEET';
-      if (activeStream === 'JEE_MAIN') return c.track === 'JEE' && c.examType !== 'ADVANCED';
-      return c.track === 'JEE' && c.examType === 'ADVANCED';
+      return c.track === 'JEE' && c.examType !== 'ADVANCED';
     });
   }, [activeStream]);
 
@@ -217,7 +217,7 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
       marks: p.marks,
       url: p.url,
       fileName: p.fileName,
-      isAdvanced: activeStream === 'JEE_ADV',
+      isAdvanced: false,
     }));
   }, [activeStream]);
 
@@ -246,7 +246,7 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
           year: paper.year,
           qCount: paper.qCount,
           marks: paper.marks,
-          isAdvanced: activeStream === 'JEE_ADV',
+          isAdvanced: false,
         });
         return;
       }
@@ -256,12 +256,7 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
     setLoadingId(`${paper.id}-practice`);
     let qs: Question[] = [];
     try {
-      const folder =
-        activeStream === 'NEET'
-          ? 'neet_pyqs_json'
-          : activeStream === 'JEE_MAIN'
-            ? 'jee_main_pyqs_json'
-            : 'jee_adv_pyqs_json';
+      const folder = activeStream === 'NEET' ? 'neet_pyqs_json' : 'jee_main_pyqs_json';
       const res = await fetch(`/${folder}/${paper.id}.json`);
       if (res.ok) {
         const data = await res.json();
@@ -283,28 +278,46 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
   const streamMocks = useMemo(() => {
     return MIXED_SETS.filter((m) => {
       if (activeStream === 'NEET') return m.track === 'NEET';
-      if (activeStream === 'JEE_MAIN') return m.track === 'JEE' && !m.id.includes('adv');
-      return m.track === 'JEE' && m.id.includes('adv');
+      return m.track === 'JEE' && !m.id.includes('adv');
     });
   }, [activeStream]);
 
-  const handleStartMock = (set: MixedSet) => {
-    let qs = questions.filter((q) => q.track === set.track);
-    if (set.id.startsWith('jee-adv-practice-set-')) {
-      const num = parseInt(set.id.replace('jee-adv-practice-set-', ''), 10);
-      const match = qs.filter((q) => q.id.startsWith(`jee-adv-ps${num}-`));
-      if (match.length) qs = match;
-    } else if (set.id.startsWith('jee-practice-set-')) {
+  const resolveMockSetQuestions = (set: MixedSet): Question[] => {
+    const trackQs = questions.filter((q) => q.track === set.track);
+    if (set.id.startsWith('jee-practice-set-')) {
       const num = parseInt(set.id.replace('jee-practice-set-', ''), 10);
-      const match = qs.filter((q) => q.id.startsWith(`jee-ps${num}-`));
-      if (match.length) qs = match;
+      const match = trackQs.filter((q) => q.id.startsWith(`jee-ps${num}-`));
+      if (match.length) return match;
     } else if (set.id.startsWith('neet-practice-set-')) {
       const num = parseInt(set.id.replace('neet-practice-set-', ''), 10);
-      const match = qs.filter((q) => q.id.startsWith(`neet-s${num}-`) || q.id.startsWith(`neet-ps${num}-`));
-      if (match.length) qs = match;
+      const match = trackQs.filter(
+        (q) => q.id.startsWith(`neet-s${num}-`) || q.id.startsWith(`neet-ps${num}-`)
+      );
+      if (match.length) return match;
     }
-    if (onTakeTest) {
-      onTakeTest(set.title, qs);
+
+    let qs = trackQs;
+    if (set.filterSubject && set.filterSubject !== 'ALL') {
+      qs = qs.filter((q) => q.subject === set.filterSubject);
+    }
+    if (set.filterFormat && set.filterFormat !== 'ALL') {
+      qs = qs.filter((q) => q.format === set.filterFormat);
+    }
+    if (qs.length === 0) {
+      qs = trackQs;
+    }
+    if (set.questionCount > 0 && qs.length > set.questionCount) {
+      qs = qs.slice(0, set.questionCount);
+    }
+    return qs;
+  };
+
+  const handleMockAction = (set: MixedSet, mode: 'test' | 'practice') => {
+    const qs = resolveMockSetQuestions(set);
+    if (mode === 'test') {
+      onTakeTest?.(set.title, qs, set.durationMin);
+    } else {
+      onLaunchPractice?.(`${set.title} · Practice`, qs);
     }
   };
 
@@ -454,7 +467,7 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
                 </button>
                 {selectedChapter.pdfUrl && (
                   <a
-                    href={selectedChapter.pdfUrl}
+                    href={resolvePdfUrl(selectedChapter.pdfUrl)}
                     download={selectedChapter.pdfFileName}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -564,7 +577,7 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
           <div className="divide-y divide-slate-200 dark:divide-white/10 pt-1">
             {selectedChapter.pdfUrl && (
               <a
-                href={selectedChapter.pdfUrl}
+                href={resolvePdfUrl(selectedChapter.pdfUrl)}
                 download={selectedChapter.pdfFileName}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -892,7 +905,7 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
                         </div>
                       </div>
                       <a
-                        href={paper.url}
+                        href={resolvePdfUrl(paper.url)}
                         download={paper.fileName}
                         target="_blank"
                         rel="noopener noreferrer"
@@ -931,42 +944,57 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
       {/* TAB 3: MOCK TESTS (Screenshots 16–17) */}
       {mainTab === 'mocks' && (
         <div className="space-y-4 pt-1">
-          {streamMocks.map((set) => (
-            <div
-              key={set.id}
-              className="py-4 px-1 border-b border-slate-200/70 dark:border-white/[0.07] space-y-3"
-            >
-              <div className="flex items-start justify-between gap-2">
-                <div>
-                  <h3 className="font-display font-bold text-sm">{set.title}</h3>
-                  <p className="text-xs text-[#64748B] mt-1">
-                    {set.questionCount} questions · {Math.round(set.durationMin / 60)} hours ·{' '}
-                    <span className="text-emerald-400 font-semibold">English</span>
-                  </p>
-                </div>
-                {set.pdfUrl && (
-                  <a
-                    href={set.pdfUrl}
-                    download={set.pdfFileName}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10 text-[#64748B]"
-                    title="Download Mock PDF"
-                  >
-                    <Download className="w-4 h-4" />
-                  </a>
-                )}
-              </div>
-
-              <button
-                type="button"
-                onClick={() => handleStartMock(set)}
-                className="w-full py-3 rounded-xl bg-[#E0F2FE] hover:bg-white text-slate-900 font-bold text-xs transition-colors"
+          {streamMocks.map((set) => {
+            const durationText =
+              set.durationMin >= 60
+                ? `${set.durationMin % 60 === 0 ? set.durationMin / 60 : (set.durationMin / 60).toFixed(1)} hrs`
+                : `${set.durationMin} mins`;
+            return (
+              <div
+                key={set.id}
+                className="py-4 px-1 border-b border-slate-200/70 dark:border-white/[0.07] space-y-3"
               >
-                Start Test
-              </button>
-            </div>
-          ))}
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <h3 className="font-display font-bold text-sm">{set.title}</h3>
+                    <p className="text-xs text-[#64748B] mt-1">
+                      {set.questionCount} questions · {durationText} ·{' '}
+                      <span className="text-emerald-400 font-semibold">English</span>
+                    </p>
+                  </div>
+                  {set.pdfUrl && (
+                    <a
+                      href={resolvePdfUrl(set.pdfUrl)}
+                      download={set.pdfFileName}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-white/10 text-[#64748B]"
+                      title="Download Mock PDF"
+                    >
+                      <Download className="w-4 h-4" />
+                    </a>
+                  )}
+                </div>
+
+                <div className="grid grid-cols-2 gap-3">
+                  <button
+                    type="button"
+                    onClick={() => handleMockAction(set, 'test')}
+                    className="py-2.5 rounded-xl bg-[#00E676] hover:bg-[#00C853] text-black font-bold text-xs transition-colors"
+                  >
+                    Take Test
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleMockAction(set, 'practice')}
+                    className="py-2.5 rounded-xl border border-rose-500/80 text-rose-400 hover:bg-rose-500/10 font-bold text-xs transition-colors"
+                  >
+                    Practice
+                  </button>
+                </div>
+              </div>
+            );
+          })}
         </div>
       )}
     </div>

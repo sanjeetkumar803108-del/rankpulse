@@ -7,13 +7,16 @@ import {
   Share2,
   Sparkles,
   TrendingUp,
+  Trophy,
   X,
 } from 'lucide-react';
 import { formatIndianNumber, predictRank } from '../data/rankPredictor';
 import { ExamAttempt, LiveExamMeta } from '../types';
+import { LeaderboardSheet } from './LeaderboardSheet';
 
 interface ExamResultViewProps {
   studentName: string;
+  userEmail?: string;
   attempt: ExamAttempt;
   examMeta?: LiveExamMeta | undefined;
   showPredictedPercentile?: boolean;
@@ -24,6 +27,7 @@ interface ExamResultViewProps {
 
 export const ExamResultView: React.FC<ExamResultViewProps> = ({
   studentName,
+  userEmail,
   attempt,
   showPredictedPercentile = true,
   onBack,
@@ -31,6 +35,7 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
   onShowToast,
 }) => {
   const [shareModalOpen, setShareModalOpen] = useState(false);
+  const [leaderboardOpen, setLeaderboardOpen] = useState(false);
   const [extraBoost, setExtraBoost] = useState(
     attempt.track === 'NEET' ? 44 : 24
   );
@@ -69,14 +74,25 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
           <ArrowLeft className="w-4 h-4" /> Back
         </button>
 
-        <button
-          type="button"
-          onClick={() => setShareModalOpen(true)}
-          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] text-xs font-semibold hover:border-accent-solid"
-        >
-          <Share2 className="w-3.5 h-3.5 text-accent" />
-          Share Rank Card
-        </button>
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setLeaderboardOpen(true)}
+            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-500 text-xs font-semibold hover:bg-amber-500/15"
+          >
+            <Trophy className="w-3.5 h-3.5" />
+            Leaderboard
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setShareModalOpen(true)}
+            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] text-xs font-semibold hover:border-accent-solid"
+          >
+            <Share2 className="w-3.5 h-3.5 text-accent" />
+            Share
+          </button>
+        </div>
       </div>
 
       {/* Hero Score Ring Card (Mobile-First Stack) */}
@@ -304,6 +320,15 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
             </button>
           </div>
         </div>
+      )}
+      {leaderboardOpen && (
+        <LeaderboardSheet
+          examId={attempt.examId}
+          examTitle={attempt.examTitle}
+          maxScore={attempt.maxScore}
+          userEmail={userEmail}
+          onClose={() => setLeaderboardOpen(false)}
+        />
       )}
     </div>
   );

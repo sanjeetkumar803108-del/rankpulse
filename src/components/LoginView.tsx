@@ -1,5 +1,9 @@
-import React, { useState } from 'react';
+import React, { lazy, Suspense, useState } from 'react';
 import { ArrowLeft, Eye, EyeOff, Lock, Mail, User, X } from 'lucide-react';
+
+const LegalDocsView = lazy(() =>
+  import('./LegalDocsView').then((m) => ({ default: m.LegalDocsView }))
+);
 
 interface LoginViewProps {
   onAuthSuccess: (payload: {
@@ -18,6 +22,22 @@ interface StoredAccount {
 }
 
 const ACCOUNTS_KEY = 'rankpulse_accounts_v1';
+const CONSENT_KEY = 'rankpulse_consent_v1';
+
+function recordConsent() {
+  try {
+    localStorage.setItem(
+      CONSENT_KEY,
+      JSON.stringify({
+        accepted: true,
+        parentalOrAdult: true,
+        acceptedAt: new Date().toISOString(),
+      })
+    );
+  } catch {
+    // Ignore storage errors
+  }
+}
 
 function loadAccounts(): StoredAccount[] {
   try {
@@ -51,6 +71,7 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
+  const [consentChecked, setConsentChecked] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [infoMsg, setInfoMsg] = useState<string | null>(null);
 
@@ -115,6 +136,11 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
         setError('Please enter your full name.');
         return;
       }
+      if (!consentChecked) {
+        setError('Please confirm the Parent/Guardian consent & Privacy/Terms checkbox to continue.');
+        return;
+      }
+      recordConsent();
       saveAccount({
         email: trimmedEmail,
         password,
@@ -133,6 +159,10 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
     if (existing && existing.provider === 'email' && existing.password && existing.password !== password) {
       setError('Incorrect password. Please try again or tap Forgot Password.');
       return;
+    }
+
+    if (consentChecked) {
+      recordConsent();
     }
 
     const resolvedName = existing?.name || trimmedEmail.split('@')[0] || 'Student';
@@ -159,6 +189,7 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
       return;
     }
     const resolvedName = googleName.trim() || trimmedEmail.split('@')[0] || 'Student';
+    recordConsent();
     saveAccount({
       email: trimmedEmail,
       name: resolvedName,
@@ -245,6 +276,12 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
               <button
                 type="button"
                 onClick={() => {
+                  setError(null);
+                  setInfoMsg(null);
+                  if (!consentChecked) {
+                    setError('Please confirm the Parent/Guardian consent & Privacy/Terms checkbox to continue.');
+                    return;
+                  }
                   setGoogleError(null);
                   setGoogleModalOpen(true);
                 }}
@@ -349,6 +386,49 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
               </div>
             )}
 
+            {mode !== 'forgot' && (
+              <label className="flex items-start gap-2.5 p-3 rounded-xl bg-[#12151C] border border-[#262B36] cursor-pointer select-none">
+                <input
+                  type="checkbox"
+                  checked={consentChecked}
+                  onChange={(e) => {
+                    setConsentChecked(e.target.checked);
+                    if (e.target.checked && error?.includes('Parent/Guardian consent')) {
+                      setError(null);
+                    }
+                  }}
+                  className="mt-0.5 w-4 h-4 rounded border-[#3A4152] bg-[#0F1117] accent-[#F97316] shrink-0 cursor-pointer"
+                />
+                <span className="text-[12px] leading-relaxed text-[#CBD5E1]">
+                  I confirm that I am 18+ or have my Parent/Guardian&apos;s permission to use RankPulse, and I agree to the{' '}
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      e.stopPropagation();
+                      setLegalModal('privacy');
+                    }}
+                    className="underline text-[#8AB4F8] hover:text-white font-medium"
+                  >
+                    Privacy Policy
+                  </button>{' '}
+                  &amp;{' '}
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      e.stopPropagation();
+                      setLegalModal('terms');
+                    }}
+                    className="underline text-[#8AB4F8] hover:text-white font-medium"
+                  >
+                    Terms of Service
+                  </button>
+                  .
+                </span>
+              </label>
+            )}
+
             <button
               type="submit"
               className={`w-full h-[52px] rounded-xl font-semibold text-[15px] transition-all active:scale-[0.99] ${
@@ -399,17 +479,17 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
           <button
             type="button"
             onClick={() => setLegalModal('privacy')}
-            className="underline text-[#CBD5E1] hover:text-white"
+            className="underline text-[#CBD5E1] hover:text-white font-medium"
           >
-            privacy policy
+            Privacy Policy
           </button>{' '}
           and{' '}
           <button
             type="button"
             onClick={() => setLegalModal('terms')}
-            className="underline text-[#CBD5E1] hover:text-white"
+            className="underline text-[#CBD5E1] hover:text-white font-medium"
           >
-            terms of service
+            Terms of Service
           </button>
         </div>
       </div>
@@ -461,6 +541,7 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
                     key={acc.email}
                     type="button"
                     onClick={() => {
+                      recordConsent();
                       setGoogleModalOpen(false);
                       onAuthSuccess({
                         email: acc.email,
@@ -511,35 +592,17 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
         </div>
       )}
 
-      {/* Privacy Policy / Terms Modal */}
+      {/* Full Official Privacy Policy / Terms of Service View */}
       {legalModal && (
-        <div className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="w-full max-w-sm rounded-2xl bg-[#151820] border border-[#2C313D] p-5 space-y-3 shadow-2xl">
-            <div className="flex items-center justify-between">
-              <h2 className="font-display font-bold text-base text-white">
-                {legalModal === 'privacy' ? 'Privacy Policy' : 'Terms of Service'}
-              </h2>
-              <button
-                type="button"
-                onClick={() => setLegalModal(null)}
-                className="p-1.5 rounded-lg text-[#9CA3AF] hover:text-white hover:bg-white/10"
-                aria-label="Close"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-            <p className="text-xs text-[#CBD5E1] leading-relaxed">
-              {legalModal === 'privacy'
-                ? 'RankPulse is built in line with India’s IT Act, 2000 and DPDP Act, 2023. Your study progress, bookmarks, test history, and account info are stored locally on your device with zero third-party ads or data selling. Under-18 aspirants should use RankPulse with parent/guardian consent. Grievance desk: support@rankpulse.in.'
-                : 'RankPulse is an independent NEET & JEE study companion governed by Indian law and is NOT affiliated with NTA, IITs, NMC, or NCERT. Estimated ranks, AI study plans, and solutions are educational aids only; verify official exam notices directly with NTA/NCERT.'}
-            </p>
-            <button
-              type="button"
-              onClick={() => setLegalModal(null)}
-              className="w-full h-10 rounded-xl bg-[#252932] hover:bg-[#2F3542] text-white text-xs font-semibold transition-colors"
-            >
-              Got it
-            </button>
+        <div className="fixed inset-0 z-50 bg-[#FAFAFB] dark:bg-[#0B0D10] text-[#0F172A] dark:text-[#F8FAFC] overflow-y-auto">
+          <div className="max-w-md mx-auto px-4 py-3">
+            <Suspense fallback={<div className="py-12 text-center text-xs text-slate-400">Loading document...</div>}>
+              <LegalDocsView
+                doc={legalModal}
+                onSwitchDoc={(doc) => setLegalModal(doc)}
+                onBack={() => setLegalModal(null)}
+              />
+            </Suspense>
           </div>
         </div>
       )}

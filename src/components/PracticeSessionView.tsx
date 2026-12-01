@@ -13,24 +13,29 @@ import {
   FileSpreadsheet,
   Flag,
   LayoutGrid,
+  Lightbulb,
   Maximize2,
   Sparkles,
   X,
   XCircle,
   Zap,
 } from 'lucide-react';
-import { MistakeEntry, MistakeReason, Question } from '../types';
+import { MistakeEntry, MistakeReason, PlanTier, Question } from '../types';
 import { checkNumericalAnswer, extractExpectedUnit } from '../utils/numericalAnswer';
+import { AskAiMentorSheet } from './AskAiMentorSheet';
 
 interface PracticeSessionViewProps {
   title: string;
   questions: Question[];
   initialIndex?: number;
+  isExemplar?: boolean;
+  planTier?: PlanTier;
   bookmarks: string[];
   mistakes: Record<string, MistakeEntry>;
   onToggleBookmark: (qId: string, question?: Question) => void;
   onRecordAnswer: (q: Question, isCorrect: boolean, timeSpentSec?: number) => void;
   onTagMistakeReason: (q: Question, reason: MistakeReason) => void;
+  onOpenPricing?: () => void;
   onExit: () => void;
 }
 
@@ -45,26 +50,32 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
   title,
   questions,
   initialIndex = 0,
+  isExemplar = false,
+  planTier = 'FREE',
   bookmarks,
   mistakes,
   onToggleBookmark,
   onRecordAnswer,
   onTagMistakeReason,
+  onOpenPricing,
   onExit,
 }) => {
   const [index, setIndex] = useState(() =>
     Math.min(Math.max(0, initialIndex), Math.max(0, questions.length - 1))
   );
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
+  const [selectedOptions, setSelectedOptions] = useState<number[]>([]);
   const [numericInput, setNumericInput] = useState('');
-  const [responses, setResponses] = useState<Record<string, string | number>>({});
+  const [responses, setResponses] = useState<Record<string, string | number | number[]>>({});
   const [submittedMap, setSubmittedMap] = useState<Record<string, boolean>>({});
   const [resultMap, setResultMap] = useState<Record<string, boolean>>({});
+  const [revealedSolutionMap, setRevealedSolutionMap] = useState<Record<string, boolean>>({});
   const [markedReview, setMarkedReview] = useState<Record<string, boolean>>({});
   const [visited, setVisited] = useState<Record<string, boolean>>(() =>
     questions[0] ? { [questions[0].id]: true } : {}
   );
   const [showMentor, setShowMentor] = useState(false);
+  const [aiSheetOpen, setAiSheetOpen] = useState(false);
   const [finished, setFinished] = useState(false);
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [omrOpen, setOmrOpen] = useState(false);
@@ -120,6 +131,7 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
 
   useEffect(() => {
     questionStartRef.current = Date.now();
+    setAiSheetOpen(false);
   }, [currentQ?.id]);
 
   useEffect(() => {
@@ -127,12 +139,19 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
       setVisited((v) => (v[currentQ.id] ? v : { ...v, [currentQ.id]: true }));
       // Restore previous response if exists
       const existing = responses[currentQ.id];
-      if (typeof existing === 'number') {
+      if (Array.isArray(existing)) {
+        setSelectedOptions(existing);
+        setSelectedOption(null);
+      } else if (typeof existing === 'number') {
         setSelectedOption(existing);
+        setSelectedOptions([]);
       } else if (typeof existing === 'string') {
         setNumericInput(existing);
+        setSelectedOption(null);
+        setSelectedOptions([]);
       } else {
         setSelectedOption(null);
+        setSelectedOptions([]);
         setNumericInput('');
       }
     }
@@ -156,19 +175,40 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
   const isSubmitted = Boolean(submittedMap[currentQ.id]);
   const isCorrect = Boolean(resultMap[currentQ.id]);
   const isMarked = Boolean(markedReview[currentQ.id]);
+  const isSolutionRevealed = Boolean(revealedSolutionMap[currentQ.id]);
   const taggedReason = mistakes[currentQ.id]?.reason;
 
+  const isMultipleChoice = currentQ.format === 'MCQ Multiple';
+  const isSubjective = currentQ.format === 'Subjective';
   const isTypingMode =
     currentQ.format === 'Numerical' ||
-    !currentQ.options ||
-    currentQ.options.length === 0;
+    (!isSubjective && (!currentQ.options || currentQ.options.length === 0));
   const expectedUnit = isTypingMode ? extractExpectedUnit(currentQ.numericalAnswer) : null;
 
-  const canCheck = isTypingMode
-    ? numericInput.trim().length > 0
-    : selectedOption !== null;
+  const canCheck = isSubjective
+    ? false
+    : isTypingMode
+      ? numericInput.trim().length > 0
+      : isMultipleChoice
+        ? selectedOptions.length > 0
+        : selectedOption !== null;
 
   const handleSelectOption = (idx: number) => {
+    if (isMultipleChoice) {
+      const next = selectedOptions.includes(idx)
+        ? selectedOptions.filter((i) => i !== idx)
+        : [...selectedOptions, idx].sort((a, b) => a - b);
+      setSelectedOptions(next);
+      setResponses((prev) => {
+        if (next.length === 0) {
+          const copy = { ...prev };
+          delete copy[currentQ.id];
+          return copy;
+        }
+        return { ...prev, [currentQ.id]: next };
+      });
+      return;
+    }
     setSelectedOption(idx);
     setResponses((prev) => ({ ...prev, [currentQ.id]: idx }));
   };
@@ -179,6 +219,13 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
       let right = false;
       if (isTypingMode) {
         right = checkNumericalAnswer(numericInput, currentQ.numericalAnswer);
+      } else if (isMultipleChoice) {
+        const expected = [...(currentQ.correctIndices ?? [])].sort((a, b) => a - b);
+        const chosen = [...selectedOptions].sort((a, b) => a - b);
+        right =
+          expected.length > 0 &&
+          expected.length === chosen.length &&
+          expected.every((v, i) => v === chosen[i]);
       } else {
         right = selectedOption === currentQ.correctIndex;
       }
@@ -214,6 +261,7 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
 
   const handleClear = () => {
     setSelectedOption(null);
+    setSelectedOptions([]);
     setNumericInput('');
     setResponses((prev) => {
       const copy = { ...prev };
@@ -297,14 +345,16 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
 
         {/* Right Action Buttons: OMR, Palette (1/138), Submit */}
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-          <button
-            type="button"
-            onClick={() => setOmrOpen(true)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-accent/40 bg-accent/10 text-accent text-xs font-bold whitespace-nowrap active:scale-95 transition-all"
-          >
-            <FileSpreadsheet className="w-3.5 h-3.5 shrink-0" />
-            <span>OMR</span>
-          </button>
+          {!isExemplar && (
+            <button
+              type="button"
+              onClick={() => setOmrOpen(true)}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-accent/40 bg-accent/10 text-accent text-xs font-bold whitespace-nowrap active:scale-95 transition-all"
+            >
+              <FileSpreadsheet className="w-3.5 h-3.5 shrink-0" />
+              <span>OMR</span>
+            </button>
+          )}
 
           <button
             type="button"
@@ -317,13 +367,15 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
             </span>
           </button>
 
-          <button
-            type="button"
-            onClick={() => setConfirmSubmitOpen(true)}
-            className="px-3.5 py-1.5 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs font-bold whitespace-nowrap shadow-sm active:scale-95 transition-all"
-          >
-            Submit
-          </button>
+          {!isExemplar && (
+            <button
+              type="button"
+              onClick={() => setConfirmSubmitOpen(true)}
+              className="px-3.5 py-1.5 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs font-bold whitespace-nowrap shadow-sm active:scale-95 transition-all"
+            >
+              Submit
+            </button>
+          )}
         </div>
       </header>
 
@@ -385,15 +437,21 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
             </div>
           </div>
 
-          {/* Question Text / Prompt */}
-          {currentQ.promptImage && !failedImgs[currentQ.promptImage] ? (
+          {/* Question Text / Prompt + Optional Cropped Diagram */}
+          {currentQ.prompt && !currentQ.prompt.startsWith('Refer to the official question') && (
+            <div className="text-[16px] sm:text-[17px] leading-[1.65] font-medium whitespace-pre-line text-[#0F172A] dark:text-white">
+              <MathText text={currentQ.prompt} />
+            </div>
+          )}
+
+          {currentQ.promptImage && !failedImgs[currentQ.promptImage] && (
             <div className="relative rounded-xl overflow-hidden bg-white p-3 border border-[#E5E7EB] dark:border-[#222834] shadow-sm group">
               <img
                 src={encodeURI(currentQ.promptImage)}
-                alt={`Question ${index + 1}`}
+                alt={`Question ${index + 1} figure`}
                 onClick={() => setZoomedImage(encodeURI(currentQ.promptImage!))}
                 onError={() => setFailedImgs((prev) => ({ ...prev, [currentQ.promptImage!]: true }))}
-                className="w-full h-auto max-h-[360px] object-contain mx-auto select-none cursor-zoom-in"
+                className="w-full h-auto max-h-[340px] object-contain mx-auto select-none cursor-zoom-in"
                 draggable={false}
               />
               <button
@@ -406,14 +464,10 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
                 <Maximize2 className="w-4 h-4" />
               </button>
             </div>
-          ) : (
-            <div className="text-[16px] sm:text-[17px] leading-[1.65] font-medium whitespace-pre-line text-[#0F172A] dark:text-white">
-              <MathText text={currentQ.prompt} />
-            </div>
           )}
 
-          {/* Options / Numerical Input Area */}
-          {isTypingMode ? (
+          {/* Options / Numerical Input / Subjective Area */}
+          {isSubjective ? null : isTypingMode ? (
             <div className="space-y-2.5 pt-2">
               <label
                 htmlFor="practice-answer-typing-box"
@@ -463,15 +517,23 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
             </div>
           ) : (
             <div className="space-y-3">
-              {(['A', 'B', 'C', 'D'] as const).map((letter, idx) => {
-                const optText = currentQ.options?.[idx] || '';
+              {(currentQ.options && currentQ.options.length > 0
+                ? currentQ.options
+                : ['', '', '', '']
+              ).map((optText, idx) => {
+                const letter = String.fromCharCode(65 + idx);
                 const optImg = currentQ.optionImages?.[idx];
-                const isSelected = selectedOption === idx;
-                const isCorrectOption = currentQ.correctIndex === idx;
+                const isSelected = isMultipleChoice
+                  ? selectedOptions.includes(idx)
+                  : selectedOption === idx;
+                const isCorrectOption = isMultipleChoice
+                  ? Boolean(currentQ.correctIndices?.includes(idx))
+                  : currentQ.correctIndex === idx;
+                const revealAnswers = isSubmitted || isSolutionRevealed;
 
                 let cardCls =
                   'border-[#E5E7EB] dark:border-[#222834] bg-white dark:bg-[#14181F] hover:border-accent/60';
-                if (isSubmitted) {
+                if (revealAnswers) {
                   if (isCorrectOption) {
                     cardCls = 'border-emerald-500 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300';
                   } else if (isSelected && !isCorrectOption) {
@@ -523,39 +585,88 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
             </div>
           )}
 
-          {/* Post-Submit Review & Explanations Strip */}
-          {isSubmitted && (
-            <div className="w-full space-y-4 pt-2">
-              {/* Verdict Strip */}
-              <div
-                className={`p-3.5 rounded-xl border flex items-center justify-between ${
-                  isCorrect
-                    ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
-                    : 'bg-rose-500/10 border-rose-500/30 text-rose-700 dark:text-rose-300'
-                }`}
+          {/* View Solution Button (Answers & Solution Hidden Until Tapped) */}
+          {!isSubmitted && !isSolutionRevealed && (
+            <div className="pt-2 space-y-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setRevealedSolutionMap((m) => ({ ...m, [currentQ.id]: true }));
+                  setShowMentor(true);
+                }}
+                className="w-full py-3 rounded-2xl border-2 border-accent/70 bg-accent/5 hover:bg-accent/10 text-accent text-sm font-bold inline-flex items-center justify-center gap-2 transition-all active:scale-[0.99]"
               >
-                <div className="flex items-center gap-2 text-sm font-semibold">
-                  {isCorrect ? (
-                    <>
-                      <CheckCircle2 className="w-4 h-4 text-emerald-500" />
-                      <span>Sahi Jawaab! (+4 Marks)</span>
-                    </>
-                  ) : (
-                    <>
-                      <XCircle className="w-4 h-4 text-rose-500" />
-                      <span>
-                        Galat (-1 Mark) · Correct:{' '}
-                        {isTypingMode
-                          ? currentQ.numericalAnswer
-                          : ['A', 'B', 'C', 'D'][currentQ.correctIndex ?? 0]}
-                      </span>
-                    </>
-                  )}
+                <Lightbulb className="w-4 h-4" />
+                <span>View Solution</span>
+              </button>
+              {!isSubjective && (
+                <p className="text-center text-[11px] text-[#64748B]">
+                  {isMultipleChoice
+                    ? 'Select one or more options, or tap View Solution to check the explanation.'
+                    : 'Select an option to check your answer, or tap View Solution.'}
+                </p>
+              )}
+            </div>
+          )}
+
+          {/* Post-Submit / Revealed Review & Explanations Strip */}
+          {(isSubmitted || isSolutionRevealed) && (
+            <div className="w-full space-y-4 pt-2">
+              {/* Verdict Strip (only when user actually submitted an MCQ/Numerical) */}
+              {isSubmitted && (
+                <div
+                  className={`p-3.5 rounded-xl border flex items-center justify-between ${
+                    isCorrect
+                      ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
+                      : 'bg-rose-500/10 border-rose-500/30 text-rose-700 dark:text-rose-300'
+                  }`}
+                >
+                  <div className="flex items-center gap-2 text-sm font-semibold">
+                    {isCorrect ? (
+                      <>
+                        <CheckCircle2 className="w-4 h-4 text-emerald-500" />
+                        <span>Sahi Jawaab! (+4 Marks)</span>
+                      </>
+                    ) : (
+                      <>
+                        <XCircle className="w-4 h-4 text-rose-500" />
+                        <span>
+                          Galat (-1 Mark) · Correct:{' '}
+                          {isTypingMode
+                            ? currentQ.numericalAnswer
+                            : isMultipleChoice
+                              ? (currentQ.correctIndices ?? [])
+                                  .map((i) => String.fromCharCode(65 + i))
+                                  .join(', ')
+                              : String.fromCharCode(65 + (currentQ.correctIndex ?? 0))}
+                        </span>
+                      </>
+                    )}
+                  </div>
                 </div>
-              </div>
+              )}
+
+              {/* Official Final Answer Strip (MCQs & Numerical only — hidden for Subjective) */}
+              {!isSubmitted && isSolutionRevealed && !isSubjective && (
+                <div className="p-3.5 rounded-xl border bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300 flex items-start gap-2 text-sm font-semibold">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" />
+                  <span>
+                    Answer:{' '}
+                    {currentQ.numericalAnswer ? (
+                      <MathText text={currentQ.numericalAnswer} />
+                    ) : isMultipleChoice ? (
+                      (currentQ.correctIndices ?? [])
+                        .map((i) => String.fromCharCode(65 + i))
+                        .join(', ')
+                    ) : (
+                      String.fromCharCode(65 + (currentQ.correctIndex ?? 0))
+                    )}
+                  </span>
+                </div>
+              )}
 
               {/* Mistake Tagger if Wrong */}
-              {!isCorrect && (
+              {isSubmitted && !isCorrect && (
                 <div className="p-4 rounded-xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834]">
                   <div className="text-xs font-semibold mb-2">
                     Galti kyun hui? (AI Plan isko track karega):
@@ -580,17 +691,45 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
               )}
 
               {/* Step-by-step Solution */}
-              <div className="p-4 rounded-xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834] space-y-2">
+              <div className="p-4 rounded-xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834] space-y-3">
                 <div className="text-xs font-semibold uppercase tracking-wider text-[#64748B]">
                   Step-by-Step Solution
                 </div>
-                <ol className="list-decimal list-inside space-y-1.5 text-sm leading-relaxed">
+                {currentQ.solutionImage && !failedImgs[currentQ.solutionImage] && (
+                  <div className="relative rounded-xl overflow-hidden bg-white p-2.5 border border-[#E5E7EB] dark:border-[#222834]">
+                    <img
+                      src={encodeURI(currentQ.solutionImage)}
+                      alt={`Solution diagram for Question ${index + 1}`}
+                      onClick={() => setZoomedImage(encodeURI(currentQ.solutionImage!))}
+                      onError={() =>
+                        setFailedImgs((prev) => ({ ...prev, [currentQ.solutionImage!]: true }))
+                      }
+                      className="w-full h-auto max-h-[280px] object-contain mx-auto select-none cursor-zoom-in"
+                      draggable={false}
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setZoomedImage(encodeURI(currentQ.solutionImage!))}
+                      aria-label="Open solution diagram in full screen"
+                      title="Full Screen Zoom"
+                      className="absolute bottom-2 right-2 w-8 h-8 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white backdrop-blur-sm flex items-center justify-center shadow-md active:scale-95 transition-all"
+                    >
+                      <Maximize2 className="w-4 h-4" />
+                    </button>
+                  </div>
+                )}
+                <div className="space-y-3">
                   {currentQ.solutionSteps.map((step, i) => (
-                    <li key={i}>
-                      <MathText text={step} />
-                    </li>
+                    <div key={i} className="flex items-start gap-3">
+                      <span className="w-6 h-6 rounded-lg bg-accent/10 text-accent font-mono text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
+                        {i + 1}
+                      </span>
+                      <div className="flex-1 text-sm leading-[1.7] text-[#1E293B] dark:text-slate-200">
+                        <MathText text={step} />
+                      </div>
+                    </div>
                   ))}
-                </ol>
+                </div>
               </div>
 
               {/* Expandable AI Hinglish Mentor */}
@@ -624,6 +763,33 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
                   </div>
                 )}
               </div>
+
+              {/* Interactive Gemini AI Doubt Solver Button & Inline Output */}
+              <button
+                type="button"
+                onClick={() => setAiSheetOpen((o) => !o)}
+                className="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-[#2563EB] to-[#7C3AED] hover:opacity-95 text-white text-xs font-bold inline-flex items-center justify-between shadow-md active:scale-[0.99] transition-all"
+              >
+                <span className="inline-flex items-center gap-2">
+                  <Sparkles className="w-4 h-4" />
+                  <span>Ask Doubt in Hinglish</span>
+                </span>
+                {aiSheetOpen ? (
+                  <ChevronUp className="w-4 h-4" />
+                ) : (
+                  <ChevronDown className="w-4 h-4" />
+                )}
+              </button>
+
+              {aiSheetOpen && currentQ && (
+                <AskAiMentorSheet
+                  key={currentQ.id}
+                  question={currentQ}
+                  planTier={planTier}
+                  onOpenPricing={onOpenPricing}
+                  onClose={() => setAiSheetOpen(false)}
+                />
+              )}
             </div>
           )}
         </div>
@@ -658,7 +824,11 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
             onClick={handleCheckOrSaveNext}
             className="h-10 px-5 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs sm:text-sm font-bold whitespace-nowrap inline-flex items-center justify-center flex-1 sm:flex-initial transition-all shadow-md active:scale-95"
           >
-            {index < questions.length - 1 ? 'Save & Next →' : 'Review & Submit →'}
+            {index < questions.length - 1
+              ? 'Save & Next →'
+              : isExemplar
+                ? 'Finish →'
+                : 'Review & Submit →'}
           </button>
         </div>
       </footer>
@@ -729,22 +899,24 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
               </div>
             </div>
 
-            <button
-              type="button"
-              onClick={() => {
-                setPaletteOpen(false);
-                setConfirmSubmitOpen(true);
-              }}
-              className="shrink-0 mt-4 w-full py-3 rounded-xl bg-accent hover:bg-accent-hover text-white text-sm font-semibold transition-colors"
-            >
-              Submit Practice
-            </button>
+            {!isExemplar && (
+              <button
+                type="button"
+                onClick={() => {
+                  setPaletteOpen(false);
+                  setConfirmSubmitOpen(true);
+                }}
+                className="shrink-0 mt-4 w-full py-3 rounded-xl bg-accent hover:bg-accent-hover text-white text-sm font-semibold transition-colors"
+              >
+                Submit Practice
+              </button>
+            )}
           </div>
         </div>
       )}
 
       {/* Interactive Digital OMR Sheet Drawer */}
-      {omrOpen && (
+      {!isExemplar && omrOpen && (
         <div className="fixed inset-0 z-40 bg-black/50 flex justify-end">
           <div className="w-80 max-w-full bg-white dark:bg-[#14181F] h-full p-5 flex flex-col border-l border-[#E5E7EB] dark:border-[#222834]">
             <div className="flex items-center justify-between mb-2">
@@ -803,7 +975,7 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
       )}
 
       {/* Final Submit Confirmation Modal */}
-      {confirmSubmitOpen && (
+      {!isExemplar && confirmSubmitOpen && (
         <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
           <div className="w-full max-w-sm p-6 rounded-3xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] space-y-5 shadow-2xl">
             <div>

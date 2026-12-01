@@ -793,14 +793,17 @@ export const OwnerAdminPortal: React.FC<OwnerAdminPortalProps> = ({
 
               <div>
                 <label className="block text-xs font-semibold mb-1 text-[#64748B]">Syllabus Covered</label>
-                <input
-                  type="text"
+                <textarea
+                  rows={4}
                   value={examSyllabus}
                   onChange={(e) => setExamSyllabus(e.target.value)}
-                  placeholder="e.g. Full Syllabus + Assertion-Reason NCERT Special"
-                  className="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] text-xs"
+                  placeholder={'Physics: Kinematics, Laws of Motion, Work Power Energy\nChemistry: Atomic Structure, Chemical Bonding\nBiology: Cell Biology, Human Physiology'}
+                  className="w-full px-3 py-2 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] text-xs leading-relaxed resize-y"
                   required
                 />
+                <p className="text-[11px] text-[#64748B] mt-1">
+                  Tip: Subject-wise lines (e.g. Physics: Ch1, Ch2) automatically Exam Instructions page par colourful badges &amp; topic chips mein design ho jayengi.
+                </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">

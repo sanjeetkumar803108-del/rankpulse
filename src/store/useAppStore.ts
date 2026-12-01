@@ -1,4 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { onAuthStateChanged, signOut } from 'firebase/auth';
+import { auth } from '../lib/firebase';
+import {
+  deleteCloudState,
+  getCloudUserKey,
+  loadCloudState,
+  mergeCloudAndLocalState,
+  saveCloudState,
+} from '../lib/cloudSync';
+import { submitLeaderboardEntry } from '../lib/leaderboard';
+import { AntiCheatReport, evaluateAntiCheatFlags } from '../utils/antiCheat';
 import {
   AppSettings,
   AppState,
@@ -153,7 +164,7 @@ function loadInitialState(): AppState {
       solvedQuestionIds: (parsed.solvedQuestionIds ?? []).filter(
         (id) => !['nq2', 'nq3', 'nq7', 'nq10', 'nq11', 'jq1', 'jq3', 'jq5', 'jq12'].includes(id)
       ),
-      completedTaskIds: (parsed.completedTaskIds ?? []).filter((t) => t !== 'neet-d1-t1'),
+      completedTaskIds: parsed.completedTaskIds ?? [],
       ownerContent: parsed.ownerContent ?? ownerContent,
       dailyGoals: parsed.dailyGoals ?? DEFAULT_STATE.dailyGoals,
       settings: {
@@ -170,8 +181,61 @@ export function useAppStore() {
   const [state, setState] = useState<AppState>(loadInitialState);
   const vibrationRef = useRef(state.settings?.vibrationOnWrong ?? DEFAULT_SETTINGS.vibrationOnWrong);
   vibrationRef.current = state.settings?.vibrationOnWrong ?? DEFAULT_SETTINGS.vibrationOnWrong;
+  const studentNameRef = useRef(state.studentName);
+  studentNameRef.current = state.studentName;
+  const userEmailRef = useRef(state.userEmail);
+  userEmailRef.current = state.userEmail;
+  const skipNextPersistRef = useRef(false);
+  const cloudHydratedForRef = useRef<string | null>(null);
+  const cloudSaveTimerRef = useRef<number | null>(null);
 
   useEffect(() => {
+    const unsub = onAuthStateChanged(auth, (fbUser) => {
+      if (!fbUser?.email) return;
+      const key = getCloudUserKey(fbUser.email);
+      if (!key || cloudHydratedForRef.current === key) return;
+      cloudHydratedForRef.current = key;
+      loadCloudState(key).then((remote) => {
+        if (!remote) return;
+        setState((prev) => mergeCloudAndLocalState(prev, remote));
+      });
+    });
+    return () => unsub();
+  }, []);
+
+  useEffect(() => {
+    if (!state.isAuthenticated || !state.userEmail) return;
+    const key = getCloudUserKey(state.userEmail);
+    if (!key) return;
+    if (cloudHydratedForRef.current !== key) {
+      cloudHydratedForRef.current = key;
+      loadCloudState(key).then((remote) => {
+        if (remote) {
+          setState((prev) => mergeCloudAndLocalState(prev, remote));
+        } else {
+          saveCloudState(key, state);
+        }
+      });
+      return;
+    }
+    if (cloudSaveTimerRef.current) {
+      window.clearTimeout(cloudSaveTimerRef.current);
+    }
+    cloudSaveTimerRef.current = window.setTimeout(() => {
+      saveCloudState(key, state);
+    }, 1200);
+    return () => {
+      if (cloudSaveTimerRef.current) {
+        window.clearTimeout(cloudSaveTimerRef.current);
+      }
+    };
+  }, [state]);
+
+  useEffect(() => {
+    if (skipNextPersistRef.current) {
+      skipNextPersistRef.current = false;
+      return;
+    }
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
       localStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify(state.ownerContent));
@@ -395,7 +459,8 @@ export function useAppStore() {
       track: ExamTrack,
       questions: Question[],
       responses: Record<string, string | number>,
-      timeSpentMin: number
+      timeSpentMin: number,
+      antiCheat?: AntiCheatReport
     ): ExamAttempt => {
       const isNeet = track === 'NEET';
       const maxScore = isNeet ? 720 : 300;
@@ -520,7 +585,7 @@ export function useAppStore() {
         solvedQuestionIds: Array.from(new Set([...prev.solvedQuestionIds, ...newSolved])),
         attempts: [...prev.attempts.filter((a) => a.examId !== examId), attempt],
         completedTaskIds: prev.completedTaskIds.filter(
-          (id) => !id.startsWith(`${track.toLowerCase()}-d`)
+          (id) => !id.startsWith(`${track.toLowerCase()}-d`) && !id.startsWith(`${examId}::`)
         ),
         dailyProgress: accumulateDailyProgress(
           prev.dailyProgress,
@@ -530,6 +595,26 @@ export function useAppStore() {
           1
         ),
       }));
+
+      const finalAntiCheat = evaluateAntiCheatFlags(
+        antiCheat?.tabSwitches ?? 0,
+        antiCheat?.devtoolsAttempts ?? 0,
+        questions.length,
+        Math.max(1, timeSpentMin),
+        attempt.accuracyPercent,
+        antiCheat?.autoSubmitted ?? false
+      );
+
+      const userKey = getCloudUserKey(userEmailRef.current);
+      if (userKey) {
+        void submitLeaderboardEntry(
+          examId,
+          userKey,
+          studentNameRef.current,
+          attempt,
+          finalAntiCheat
+        );
+      }
 
       return attempt;
     },
@@ -695,7 +780,66 @@ export function useAppStore() {
     localStorage.removeItem(STORAGE_KEY);
     localStorage.removeItem(OWNER_STORAGE_KEY);
     setState(DEFAULT_STATE);
-  }, []);
+  }, [state.userEmail]);
+
+  const deleteAllUserData = useCallback(async () => {
+    skipNextPersistRef.current = true;
+    const cloudKey = getCloudUserKey(state.userEmail);
+    if (cloudKey) {
+      await deleteCloudState(cloudKey);
+    }
+    try {
+      await signOut(auth);
+    } catch {
+      // Ignore signOut errors
+    }
+    cloudHydratedForRef.current = null;
+    try {
+      localStorage.clear();
+    } catch {
+      // Ignore storage errors
+    }
+    try {
+      sessionStorage.clear();
+    } catch {
+      // Ignore session storage errors
+    }
+    try {
+      if (typeof window !== 'undefined' && 'indexedDB' in window) {
+        const idbWithDatabases = window.indexedDB as IDBFactory & {
+          databases?: () => Promise<Array<{ name?: string }>>;
+        };
+        if (typeof idbWithDatabases.databases === 'function') {
+          const dbs = await idbWithDatabases.databases();
+          await Promise.all(
+            dbs
+              .map((db) => db.name)
+              .filter((name): name is string => Boolean(name))
+              .map(
+                (name) =>
+                  new Promise<void>((resolve) => {
+                    const req = window.indexedDB.deleteDatabase(name);
+                    req.onsuccess = () => resolve();
+                    req.onerror = () => resolve();
+                    req.onblocked = () => resolve();
+                  })
+              )
+          );
+        }
+      }
+    } catch {
+      // Ignore IndexedDB cleanup errors
+    }
+    try {
+      if (typeof window !== 'undefined' && 'caches' in window) {
+        const keys = await window.caches.keys();
+        await Promise.all(keys.map((key) => window.caches.delete(key)));
+      }
+    } catch {
+      // Ignore Cache Storage cleanup errors
+    }
+    setState(DEFAULT_STATE);
+  }, [state.userEmail]);
 
   return {
     state,
@@ -717,6 +861,7 @@ export function useAppStore() {
     setDailyGoals,
     updateSettings,
     resetAllDemoData,
+    deleteAllUserData,
     // Owner Actions
     addCustomQuestion,
     addBulkQuestions,

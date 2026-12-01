@@ -55,7 +55,7 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
   const minSlider = state.track === 'NEET' ? 400 : 120;
   const targetPct = Math.min(100, Math.max(8, Math.round((state.targetScore / maxScore) * 100)));
   const streamLogo = '/feature_icons/nta-logo.svg';
-  const streamLabel = state.track === 'NEET' ? 'NEET UG' : 'JEE Main / Adv';
+  const streamLabel = state.track === 'NEET' ? 'NEET UG' : 'JEE Main';
 
   const handleToggleEdit = () => {
     setEditing((prev) => {

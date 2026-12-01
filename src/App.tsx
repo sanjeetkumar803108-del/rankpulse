@@ -10,12 +10,18 @@ import { ProfileView } from './components/ProfileView';
 import { RankPulseLoader } from './components/RankPulseLoader';
 import { RankPulseSplash } from './components/RankPulseSplash';
 import { MIXED_SETS } from './data/chapters';
-import { LIVE_EXAMS } from './data/liveExams';
+import { getSundayMegaExamMeta, LIVE_EXAMS } from './data/liveExams';
 import { OfficialPaper } from './data/officialPapers';
 import { getQuestionsForExam, loadQuestionsForExamAsync } from './data/officialPaperQuestions';
 import { loadFullQuestionBank, QUESTIONS } from './data/questions';
 import { DEFAULT_SETTINGS, useAppStore } from './store/useAppStore';
 import { ExamAttempt, LiveExamMeta, NavTab, Question, StudyTask } from './types';
+import { getCloudUserKey } from './lib/cloudSync';
+import {
+  extractUnitMap,
+  shuffleExamQuestions,
+  stripQuestionAnswers,
+} from './utils/antiCheat';
 
 const AiStudyPlanView = lazy(() =>
   import('./components/AiStudyPlanView').then((m) => ({ default: m.AiStudyPlanView }))
@@ -65,6 +71,12 @@ const PricingModal = lazy(() =>
 const PyqHubView = lazy(() =>
   import('./components/PyqHubView').then((m) => ({ default: m.PyqHubView }))
 );
+const SundayMegaTestView = lazy(() =>
+  import('./components/SundayMegaTestView').then((m) => ({ default: m.SundayMegaTestView }))
+);
+const ExemplarHubView = lazy(() =>
+  import('./components/ExemplarHubView').then((m) => ({ default: m.ExemplarHubView }))
+);
 const LegalDocsView = lazy(() =>
   import('./components/LegalDocsView').then((m) => ({ default: m.LegalDocsView }))
 );
@@ -90,6 +102,7 @@ export function App() {
     setDailyGoals,
     updateSettings,
     resetAllDemoData,
+    deleteAllUserData,
     addCustomQuestion,
     addBulkQuestions,
     deleteCustomQuestion,
@@ -105,14 +118,20 @@ export function App() {
   const [activeStream, setActiveStream] = useState<ExamStreamType>(() =>
     state.track === 'NEET' ? 'NEET' : 'JEE_MAIN'
   );
+
+  useEffect(() => {
+    setActiveStream(state.track === 'NEET' ? 'NEET' : 'JEE_MAIN');
+  }, [state.track]);
   const [activeSection, setActiveSection] = useState<
     | 'pyqs'
+    | 'exemplar'
     | 'syllabus'
     | 'history'
     | 'bookmarks'
     | 'tracker'
     | 'today'
     | 'goals'
+    | 'mega'
     | 'settings'
     | 'privacy'
     | 'terms'
@@ -133,6 +152,7 @@ export function App() {
     title: string;
     questions: Question[];
     initialIndex?: number;
+    isExemplar?: boolean;
   } | null>(null);
   const [activeExam, setActiveExam] = useState<LiveExamMeta | null>(null);
   const [activeExamQuestionsOverride, setActiveExamQuestionsOverride] = useState<Question[] | null>(null);
@@ -148,6 +168,8 @@ export function App() {
   });
   const [toast, setToast] = useState<string | null>(null);
   const [loadingOverlay, setLoadingOverlay] = useState<{ label: string; sublabel?: string } | null>(null);
+  const [activePlanTaskId, setActivePlanTaskId] = useState<string | null>(null);
+  const planTaskSolvedRef = useRef(false);
   const mainRef = useRef<HTMLElement>(null);
   const savedScrollRef = useRef<number>(0);
 
@@ -178,7 +200,12 @@ export function App() {
     [state.settings]
   );
 
-  const openPracticeSession = (title: string, questions: Question[], initialIndex = 0) => {
+  const openPracticeSession = (
+    title: string,
+    questions: Question[],
+    initialIndex = 0,
+    options?: { isExemplar?: boolean }
+  ) => {
     if (mainRef.current) {
       savedScrollRef.current = mainRef.current.scrollTop;
       mainRef.current.scrollTop = 0;
@@ -195,10 +222,21 @@ export function App() {
         }
       }
     }
-    setActivePractice({ title, questions: orderedQuestions, initialIndex });
+    const isExemplar = Boolean(options?.isExemplar || title.includes('(Exemplar)'));
+    setActivePractice({ title, questions: orderedQuestions, initialIndex, isExemplar });
   };
 
   const closePracticeSession = () => {
+    if (
+      activePlanTaskId &&
+      planTaskSolvedRef.current &&
+      !state.completedTaskIds.includes(activePlanTaskId)
+    ) {
+      toggleTaskComplete(activePlanTaskId);
+      showToast('Recovery task completed!');
+    }
+    setActivePlanTaskId(null);
+    planTaskSolvedRef.current = false;
     setActivePractice(null);
     window.requestAnimationFrame(() => {
       if (mainRef.current) {
@@ -278,11 +316,48 @@ export function App() {
 
   const latestAttempt = trackAttempts[trackAttempts.length - 1];
 
+  const sundayMegaExam = useMemo(() => getSundayMegaExamMeta(state.track), [state.track]);
+  const sundayMegaAttempt = useMemo(
+    () => state.attempts.find((a) => a.examId === sundayMegaExam.id),
+    [state.attempts, sundayMegaExam.id]
+  );
+
+  const activeExamRawQuestions = useMemo(() => {
+    if (!activeExam) return [];
+    return activeExamQuestionsOverride && activeExamQuestionsOverride.length > 0
+      ? activeExamQuestionsOverride
+      : getQuestionsForExam(activeExam, allQuestions);
+  }, [activeExam, activeExamQuestionsOverride, allQuestions]);
+
+  const activeExamShuffledQuestions = useMemo(() => {
+    if (!activeExam || activeExamRawQuestions.length === 0) return [];
+    const seed = `${activeExam.id}:${getCloudUserKey(state.userEmail) ?? 'guest'}`;
+    return shuffleExamQuestions(activeExamRawQuestions, seed);
+  }, [activeExam, activeExamRawQuestions, state.userEmail]);
+
+  const activeExamStrippedQuestions = useMemo(
+    () => stripQuestionAnswers(activeExamShuffledQuestions),
+    [activeExamShuffledQuestions]
+  );
+
+  const activeExamUnitHints = useMemo(
+    () => extractUnitMap(activeExamShuffledQuestions),
+    [activeExamShuffledQuestions]
+  );
+
   const liveExam = useMemo(
     () =>
       allLiveExams.find((e) => e.track === state.track && e.status === 'live') ||
       allLiveExams.find((e) => e.track === state.track),
     [allLiveExams, state.track]
+  );
+
+  const nextRecoveryExam = useMemo(
+    () =>
+      allLiveExams.find(
+        (e) => e.track === state.track && !state.attempts.some((a) => a.examId === e.id)
+      ) ?? liveExam,
+    [allLiveExams, state.track, state.attempts, liveExam]
   );
 
   const trackQuestions = useMemo(
@@ -407,12 +482,11 @@ export function App() {
     setActiveResult(null);
     await runWithLoader(
       `Loading ${paper.title}`,
-      `Preparing ${paper.isAdvanced ? 'IIT JEE Advanced' : 'NTA JEE Main'} CBT Hall...`,
+      'Preparing NTA JEE Main CBT Hall...',
       async () => {
         let loadedQuestions: Question[] | null = null;
         try {
-          const folder = paper.isAdvanced ? 'jee_adv_pyqs_json' : 'jee_main_pyqs_json';
-          const res = await fetch(`/${folder}/${paper.id}.json`);
+          const res = await fetch(`/jee_main_pyqs_json/${paper.id}.json`);
           if (res.ok) {
             const data = await res.json();
             if (Array.isArray(data) && data.length > 0) {
@@ -448,6 +522,9 @@ export function App() {
   };
 
   const handleExecutePlanTask = async (task: StudyTask) => {
+    setActivePlanTaskId(task.id);
+    planTaskSolvedRef.current = false;
+
     await runWithLoader('Preparing Drill', task.title, async () => {
       const bank = await ensureQuestionBankLoaded();
       const merged = [...(state.ownerContent?.customQuestions ?? []), ...bank];
@@ -459,20 +536,49 @@ export function App() {
           .map((m) => trQs.find((q) => q.id === m.questionId) ?? m.question)
           .filter((q): q is Question => Boolean(q))
           .filter((q) => q.track === state.track);
-        openPracticeSession('Mistake Bank Recovery Drill', mQs.length ? mQs : trQs.slice(0, 4));
+        openPracticeSession('Mistake Bank Recovery Drill', mQs.length ? mQs : trQs.slice(0, 6));
         return;
       }
 
       if (task.actionType === 'booster_quiz') {
-        openPracticeSession(`${state.track} Pre-Exam Mixed Booster`, trQs.slice(0, 10));
+        const shuffled = [...trQs];
+        for (let i = shuffled.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+        }
+        openPracticeSession(`${state.track} Mixed Booster Drill`, shuffled.slice(0, 15));
         return;
       }
 
-      // Weak Chapter PYQs
-      const chQs = trQs.filter((q) => q.chapterId === task.chapterId);
+      // Weak Chapter PYQs: load exact chapter JSON first
+      let chapterQs: Question[] = [];
+      if (task.chapterId) {
+        try {
+          const res = await fetch(`/chapter_questions/${task.chapterId}.json`);
+          const isJson = res.headers.get('content-type')?.includes('application/json');
+          if (res.ok && isJson) {
+            const data = await res.json();
+            if (Array.isArray(data) && data.length > 0) {
+              chapterQs = data.slice(0, 20);
+            }
+          }
+        } catch {
+          // fallback to in-memory bank below
+        }
+      }
+      if (chapterQs.length === 0) {
+        chapterQs = trQs.filter((q) => q.chapterId === task.chapterId).slice(0, 20);
+      }
+      if (chapterQs.length === 0 && task.chapterName) {
+        const targetName = task.chapterName.toLowerCase();
+        chapterQs = trQs
+          .filter((q) => q.chapterName?.toLowerCase() === targetName)
+          .slice(0, 20);
+      }
+
       openPracticeSession(
         `Targeted Repair: ${task.chapterName ?? 'High-Yield PYQs'}`,
-        chQs.length ? chQs : trQs.slice(0, 6)
+        chapterQs.length ? chapterQs : trQs.slice(0, 6)
       );
     });
   };
@@ -520,6 +626,7 @@ export function App() {
           defaultName={state.studentName}
           onComplete={(track, name, year, score) => {
             completeOnboarding(track, name, year, score);
+            setActiveStream(track === 'NEET' ? 'NEET' : 'JEE_MAIN');
             showToast(`Welcome ${name}! ${track} workspace ready.`);
           }}
         />
@@ -549,9 +656,7 @@ export function App() {
           setPracticeSetsOpen(false);
           setActivePractice(null);
           setActiveResult(null);
-          showToast(
-            `Switched to ${s === 'NEET' ? 'NEET' : s === 'JEE_MAIN' ? 'JEE Main' : 'JEE Advanced'}`
-          );
+          showToast(`Switched to ${s === 'NEET' ? 'NEET' : 'JEE Main'}`);
         }}
         theme={state.theme}
         onToggleTheme={toggleTheme}
@@ -576,6 +681,7 @@ export function App() {
           <Suspense fallback={<RankPulseLoader visible label="Loading Result..." />}>
             <ExamResultView
               studentName={state.studentName}
+              userEmail={state.userEmail}
               attempt={activeResult}
               examMeta={allLiveExams.find((e) => e.id === activeResult.examId)}
               showPredictedPercentile={appSettings.showPredictedPercentile}
@@ -618,6 +724,25 @@ export function App() {
                 setActiveSection(null);
                 setActiveTab('home');
               }}
+            />
+          ) : activeSection === 'exemplar' ? (
+            <ExemplarHubView
+              onLaunchPractice={(title, qs, initialIndex = 0) =>
+                runWithLoader('Launching Exemplar', `${title} · ${qs.length} Questions`, () =>
+                  openPracticeSession(title, qs, initialIndex, { isExemplar: true })
+                )
+              }
+              onBack={() => setActiveSection(null)}
+            />
+          ) : activeSection === 'mega' ? (
+            <SundayMegaTestView
+              track={state.track}
+              exam={sundayMegaExam}
+              attempt={sundayMegaAttempt}
+              userEmail={state.userEmail}
+              onBack={() => setActiveSection(null)}
+              onStartExam={handleStartLiveExam}
+              onOpenResult={openResultView}
             />
           ) : activeSection === 'syllabus' ? (
             <ExamSyllabusView
@@ -677,6 +802,13 @@ export function App() {
               settings={appSettings}
               onToggleTheme={toggleTheme}
               onUpdateSettings={updateSettings}
+              onDeleteAllData={async () => {
+                await deleteAllUserData();
+                setActiveSection(null);
+                setActiveTab('home');
+                setLoginSkipped(false);
+                showToast('All your RankPulse data has been permanently deleted.');
+              }}
               onShowToast={showToast}
               onBack={() => setActiveSection(null)}
             />
@@ -738,6 +870,7 @@ export function App() {
                   exams={allLiveExams}
                   attempts={trackAttempts}
                   planTier={state.planTier}
+                  userEmail={state.userEmail}
                   onBack={() => setActiveTab('home')}
                   onStartExam={handleStartLiveExam}
                   onOpenResult={openResultView}
@@ -752,8 +885,11 @@ export function App() {
                   latestAttempt={latestAttempt}
                   mistakes={state.mistakes}
                   completedTaskIds={state.completedTaskIds}
+                  nextExam={nextRecoveryExam}
                   onToggleTask={toggleTaskComplete}
                   onExecuteTask={handleExecutePlanTask}
+                  onStartNextExam={handleStartLiveExam}
+                  onBack={() => setActiveTab('home')}
                 />
               )}
 
@@ -787,11 +923,19 @@ export function App() {
                 title={activePractice.title}
                 questions={activePractice.questions}
                 initialIndex={activePractice.initialIndex}
+                isExemplar={activePractice.isExemplar}
+                planTier={state.planTier}
                 bookmarks={state.bookmarks}
                 mistakes={state.mistakes}
                 onToggleBookmark={toggleBookmark}
-                onRecordAnswer={recordAnswer}
+                onRecordAnswer={(q, isCorrect, timeSpentSec) => {
+                  if (activePlanTaskId) {
+                    planTaskSolvedRef.current = true;
+                  }
+                  recordAnswer(q, isCorrect, timeSpentSec);
+                }}
                 onTagMistakeReason={tagMistakeReason}
+                onOpenPricing={() => setPricingOpen(true)}
                 onExit={closePracticeSession}
               />
             </Suspense>
@@ -807,28 +951,27 @@ export function App() {
               <ExamHallView
                 exam={activeExam}
                 timeFormat={appSettings.timeFormat}
-                questions={
-                  activeExamQuestionsOverride && activeExamQuestionsOverride.length > 0
-                    ? activeExamQuestionsOverride
-                    : getQuestionsForExam(activeExam, allQuestions)
-                }
-                onFinishExam={(responses, spentMin) => {
-                  const currentExamQuestions =
-                    activeExamQuestionsOverride && activeExamQuestionsOverride.length > 0
-                      ? activeExamQuestionsOverride
-                      : getQuestionsForExam(activeExam, allQuestions);
+                proctored
+                unitHints={activeExamUnitHints}
+                questions={activeExamStrippedQuestions}
+                onFinishExam={(responses, spentMin, antiCheat) => {
                   const newAttempt = submitLiveExam(
                     activeExam.id,
                     activeExam.title,
                     activeExam.track,
-                    currentExamQuestions,
+                    activeExamRawQuestions,
                     responses,
-                    spentMin
+                    spentMin,
+                    antiCheat
                   );
                   setActiveExam(null);
                   setActiveExamQuestionsOverride(null);
                   openResultView(newAttempt);
-                  showToast('Copy evaluated! Rank & 3-Day Plan updated.');
+                  showToast(
+                    antiCheat?.flagged
+                      ? 'Submitted (flagged by proctor — excluded from prize leaderboard).'
+                      : 'Copy evaluated! Rank & 3-Day Plan updated.'
+                  );
                 }}
                 onExitExam={() => {
                   setActiveExam(null);

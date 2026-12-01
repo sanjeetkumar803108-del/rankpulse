@@ -34,14 +34,14 @@ const PRIVACY_CLAUSES: ClauseItem[] = [
     icon: <Scale className="w-4 h-4 text-sky-500" />,
     points: [
       'This Privacy Policy applies to the RankPulse web and mobile application and is drafted in accordance with the Information Technology Act, 2000, the IT (Reasonable Security Practices and Procedures) Rules, 2011, and India’s Digital Personal Data Protection (DPDP) Act, 2023.',
-      'RankPulse is built for NEET UG, JEE Main, and JEE Advanced preparation with a zero-ads, student-first design.',
+      'RankPulse is built for NEET UG and JEE Main preparation with a zero-ads, student-first design.',
     ],
   },
   {
     title: '2. Information You Provide & Study Data',
     icon: <Database className="w-4 h-4 text-indigo-500" />,
     points: [
-      'Account & Profile Details: Your display name, email address (when signing in or creating an account), target exam stream (NEET UG / JEE Main / JEE Advanced), target exam year (2027 / 2028), and target score.',
+      'Account & Profile Details: Your display name, email address (when signing in or creating an account), target exam stream (NEET UG / JEE Main), target exam year (2027 / 2028), and target score.',
       'Preparation Activity: Solved PYQs, practice session responses, mistake tags, bookmarked questions & custom tags, mock test attempts, daily study progress/goals, and app settings (Theme, Question Order, Test Timer Format, Vibration, Rank Predictor toggle, Study Reminder preference).',
     ],
   },
@@ -75,7 +75,7 @@ const PRIVACY_CLAUSES: ClauseItem[] = [
     icon: <Trash2 className="w-4 h-4 text-rose-500" />,
     points: [
       'Right to Correction: Update your name, exam stream, target year, or target score anytime via Profile → Edit.',
-      'Right to Erasure: Tap Profile → Reset Local Progress (with confirmation) or clear your browser/app storage at any time to permanently delete all locally saved progress and preferences.',
+      'Right to Erasure: Tap Profile → Settings → Delete All Data (with confirmation) at any time to permanently erase all locally saved accounts, progress, test history, and preferences.',
     ],
   },
   {
@@ -98,11 +98,12 @@ const TERMS_CLAUSES: ClauseItem[] = [
     ],
   },
   {
-    title: '2. Independent Platform & Non-Affiliation Disclaimer',
+    title: '2. No Official Affiliation Claim (NTA / NMC / IITs / NCERT)',
     icon: <AlertTriangle className="w-4 h-4 text-amber-500" />,
     points: [
-      'RankPulse is a private, independent educational practice platform. It is NOT affiliated with, sponsored by, endorsed by, or officially connected to the National Testing Agency (NTA), IITs / Joint Admission Board (JAB), National Medical Commission (NMC), NCERT, or any Government authority.',
-      'References to NEET UG, JEE Main, JEE Advanced, NCERT, and Past Year Questions (PYQs) are strictly for educational identification and exam practice purposes.',
+      'RankPulse is a private, independent educational practice platform. It is NOT affiliated with, sponsored by, endorsed by, or officially connected to NTA (National Testing Agency), NMC (National Medical Commission), IITs / Joint Admission Board (JAB), NCERT, or any Government authority.',
+      'All exam names (NEET UG, JEE Main), syllabus references, NCERT Exemplar mentions, and Past Year Questions (PYQs) are used strictly for educational identification and student practice.',
+      'For official exam notices, registration, admit cards, syllabi, and final answer keys, always rely exclusively on official NTA, NMC, IIT, and NCERT portals.',
     ],
   },
   {
@@ -211,7 +212,7 @@ export const LegalDocsView: React.FC<LegalDocsViewProps> = ({ doc, onSwitchDoc, 
         <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
           {isPrivacy
             ? 'RankPulse runs local-first on your device with zero third-party ads and zero personal data selling. You stay in complete control of your preparation history.'
-            : 'RankPulse is an independent NEET & JEE study companion — not affiliated with NTA, IITs, or any Government body. Estimates & AI plans are practice aids only.'}
+            : 'RankPulse is an independent NEET & JEE study companion — NOT affiliated with NTA, NMC, IITs, NCERT, or any Government body. Estimates & AI plans are practice aids only.'}
         </p>
       </div>
 

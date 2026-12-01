@@ -1,4 +1,4 @@
-import { ExamAttempt, LiveExamMeta } from '../types';
+import { ExamAttempt, ExamTrack, LiveExamMeta } from '../types';
 
 const NEET_TEACHER_NOTES = [
   {
@@ -260,6 +260,51 @@ export const LIVE_EXAMS: LiveExamMeta[] = [
   ...buildExamsForTrack('NEET'),
   ...buildExamsForTrack('JEE'),
 ];
+
+/**
+ * Computes the upcoming Sunday 2:00 PM target date for the Sunday Mega Test countdown.
+ */
+export function getNextSundayTarget(now = new Date()): Date {
+  const target = new Date(now);
+  const day = target.getDay(); // 0 = Sunday
+  const daysUntilSunday = day === 0 && target.getHours() < 17 ? 0 : (7 - day) % 7 || 7;
+  target.setDate(target.getDate() + daysUntilSunday);
+  target.setHours(14, 0, 0, 0);
+  return target;
+}
+
+/**
+ * Returns metadata for the free Sunday Mega Test (tracked separately from the 15 paid mocks).
+ */
+export function getSundayMegaExamMeta(track: ExamTrack): LiveExamMeta {
+  const isNeet = track === 'NEET';
+  const nextSun = getNextSundayTarget();
+  const dateStr = nextSun.toLocaleDateString('en-IN', {
+    day: '2-digit',
+    month: 'short',
+  });
+
+  const note = isNeet ? NEET_TEACHER_NOTES[0] : JEE_TEACHER_NOTES[0];
+
+  return {
+    id: isNeet ? 'neet-sunday-mega' : 'jee-sunday-mega',
+    track,
+    number: 10,
+    title: isNeet ? 'Sunday Mega Test · NEET UG' : 'Sunday Mega Test · JEE Main',
+    dateLabel: `Sunday · ${dateStr} · 2:00 PM`,
+    gapLabel: 'Weekly Mega Event',
+    durationMin: isNeet ? 200 : 180,
+    totalMarks: isNeet ? 720 : 300,
+    status: 'live',
+    aspirantsLive: 0,
+    teacherNoteTitle: note.title,
+    teacherNoteDuration: note.duration,
+    teacherNoteSummary: note.summary,
+    syllabus: isNeet
+      ? 'Full Syllabus · Physics, Chemistry & Biology'
+      : 'Full Syllabus · Physics, Chemistry & Mathematics',
+  };
+}
 
 // Pure zero attempts initial state - Real attempts only created when student actually takes the test!
 export const INITIAL_ATTEMPTS: ExamAttempt[] = [];

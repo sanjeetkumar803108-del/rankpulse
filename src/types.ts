@@ -2,7 +2,14 @@ export type ExamTrack = 'NEET' | 'JEE';
 
 export type Subject = 'Physics' | 'Chemistry' | 'Biology' | 'Mathematics';
 
-export type QuestionFormat = 'MCQ' | 'Assertion-Reason' | 'Statement' | 'Match' | 'Numerical';
+export type QuestionFormat =
+  | 'MCQ'
+  | 'MCQ Multiple'
+  | 'Subjective'
+  | 'Assertion-Reason'
+  | 'Statement'
+  | 'Match'
+  | 'Numerical';
 
 export type MistakeReason =
   | 'Silly Mistake'
@@ -29,10 +36,12 @@ export interface Question {
   options?: string[];
   optionImages?: string[];
   correctIndex?: number;
+  correctIndices?: number[];
   numericalAnswer?: string;
   solutionSteps: string[];
   hinglishMentorNote: string;
   shortcutTrick: string;
+  solutionImage?: string;
   pdfUrl?: string;
   pdfPage?: number;
   hasDiagram?: boolean;

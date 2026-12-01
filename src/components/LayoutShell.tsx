@@ -3,14 +3,20 @@ import {
   ArrowRight,
   Award,
   Bookmark,
+  BookMarked,
   BookOpen,
   ClipboardList,
   Database,
   FileText,
   Home,
+  LayoutDashboard,
   Menu,
   Moon,
+  Plus,
   Settings,
+  Sparkles,
+  TrendingUp,
+  Trophy,
   User,
   X,
 } from 'lucide-react';
@@ -32,7 +38,7 @@ interface LayoutShellProps {
   onOpenProfile: () => void;
   onOpenOwnerPortal: () => void;
   onOpenSection: (
-    section: 'pyqs' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'goals' | 'settings'
+    section: 'pyqs' | 'exemplar' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'goals' | 'settings'
   ) => void;
   showHeader?: boolean;
   showBottomNav?: boolean;
@@ -56,6 +62,13 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
   children,
 }) => {
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const [streamPickerOpen, setStreamPickerOpen] = useState(false);
+
+  const allStreams: { id: ExamStreamType; label: string; subtitle: string }[] = [
+    { id: 'NEET', label: 'NEET UG', subtitle: 'Medical · Physics, Chemistry, Biology' },
+    { id: 'JEE_MAIN', label: 'JEE Main', subtitle: 'Engineering · Physics, Chemistry, Maths' },
+  ];
+  const otherStreams = allStreams.filter((s) => s.id !== activeStream);
 
   const initials = (studentName || 'S')
     .split(' ')
@@ -64,12 +77,7 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
     .slice(0, 2)
     .toUpperCase();
 
-  const streamLabel =
-    activeStream === 'NEET'
-      ? 'NEET UG'
-      : activeStream === 'JEE_MAIN'
-        ? 'JEE Main'
-        : 'JEE Advanced';
+  const streamLabel = activeStream === 'NEET' ? 'NEET UG' : 'JEE Main';
 
   return (
     <div className="fixed inset-0 h-[100dvh] w-screen overflow-hidden bg-[#000000] flex items-center justify-center p-0 sm:p-3 select-none">
@@ -111,20 +119,6 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
 
                 <button
                   type="button"
-                  onClick={() => onOpenSection('history')}
-                  title="My Tests History"
-                  aria-label="My Tests History"
-                  className="rounded-xl overflow-hidden active:scale-95 transition-transform shadow-sm border border-slate-200/80 dark:border-white/10"
-                >
-                  <img
-                    src={FEATURE_ICONS.topbarGrid}
-                    alt="My Tests History"
-                    className="w-8 h-8 object-cover block"
-                  />
-                </button>
-
-                <button
-                  type="button"
                   onClick={onToggleTheme}
                   title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
                   aria-label="Toggle Theme"
@@ -146,35 +140,74 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
               </div>
             </div>
 
-            {/* Row 2: Exam Selector Pills [NEET] [JEE Main] */}
-            <div className="flex items-center gap-2 overflow-x-auto scrollbar-none pb-0.5">
-              {(
-                [
-                  { id: 'NEET', label: 'NEET', icon: FEATURE_ICONS.ntaLogo },
-                  { id: 'JEE_MAIN', label: 'JEE Main', icon: FEATURE_ICONS.ntaLogo },
-                ] as { id: ExamStreamType; label: string; icon: string }[]
-              ).map((item) => {
-                const active = activeStream === item.id;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    onClick={() => onChangeStream(item.id)}
-                    className={`inline-flex items-center gap-2 pl-2 pr-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition-all border ${
-                      active
-                        ? 'bg-[#0F172A] text-white border-[#0F172A] dark:bg-white dark:text-[#1E3A8A] dark:border-white shadow-sm'
-                        : 'bg-white text-[#0F172A] border-slate-200 dark:bg-[#0D1117] dark:text-slate-200 dark:border-white/10 hover:border-slate-400'
-                    }`}
-                  >
-                    <img
-                      src={item.icon}
-                      alt={item.label}
-                      className="w-5 h-5 rounded-full object-cover shrink-0 shadow-sm ring-1 ring-black/10 dark:ring-white/20"
-                    />
-                    <span>{item.label}</span>
-                  </button>
-                );
-              })}
+            {/* Row 2: Active Selected Stream Pill + Plus Switcher Button */}
+            <div className="flex items-center gap-2 pb-0.5 relative">
+              <div className="inline-flex items-center gap-2 pl-2 pr-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap bg-[#0F172A] text-white border border-[#0F172A] dark:bg-white dark:text-[#1E3A8A] dark:border-white shadow-sm">
+                <img
+                  src={FEATURE_ICONS.ntaLogo}
+                  alt={streamLabel}
+                  className="w-5 h-5 rounded-full object-cover shrink-0 shadow-sm ring-1 ring-black/10 dark:ring-white/20"
+                />
+                <span>{streamLabel}</span>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setStreamPickerOpen((prev) => !prev)}
+                aria-label="Switch Exam Stream"
+                title="Switch Exam Stream"
+                className={`w-8 h-8 rounded-xl border flex items-center justify-center transition-all active:scale-95 shadow-sm ${
+                  streamPickerOpen
+                    ? 'bg-[#0F172A] text-white border-[#0F172A] dark:bg-white dark:text-[#0F172A] dark:border-white'
+                    : 'bg-white dark:bg-[#111622] text-slate-700 dark:text-slate-200 border-slate-200 dark:border-white/15 hover:bg-slate-100 dark:hover:bg-white/10'
+                }`}
+              >
+                <Plus
+                  className={`w-4 h-4 transition-transform duration-200 ${
+                    streamPickerOpen ? 'rotate-45' : ''
+                  }`}
+                />
+              </button>
+
+              {streamPickerOpen && (
+                <>
+                  <div
+                    className="fixed inset-0 z-20"
+                    onClick={() => setStreamPickerOpen(false)}
+                  />
+                  <div className="absolute left-0 top-full mt-2 z-30 w-64 rounded-2xl bg-white dark:bg-[#111622] border border-slate-200 dark:border-white/15 shadow-xl p-2 space-y-1">
+                    <div className="px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                      Switch Exam Stream
+                    </div>
+                    {otherStreams.map((stream) => (
+                      <button
+                        key={stream.id}
+                        type="button"
+                        onClick={() => {
+                          setStreamPickerOpen(false);
+                          onChangeStream(stream.id);
+                        }}
+                        className="w-full px-2.5 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.06] flex items-center gap-2.5 text-left transition-colors"
+                      >
+                        <img
+                          src={FEATURE_ICONS.ntaLogo}
+                          alt={stream.label}
+                          className="w-6 h-6 rounded-full object-cover shrink-0 ring-1 ring-black/10 dark:ring-white/20"
+                        />
+                        <div className="min-w-0 flex-1">
+                          <div className="font-display font-bold text-xs text-slate-900 dark:text-white">
+                            {stream.label}
+                          </div>
+                          <div className="text-[10px] text-slate-500 dark:text-slate-400 truncate">
+                            {stream.subtitle}
+                          </div>
+                        </div>
+                        <ArrowRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                      </button>
+                    ))}
+                  </div>
+                </>
+              )}
             </div>
           </header>
         )}
@@ -290,15 +323,27 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                 </button>
               </div>
 
-              {/* Study Menu Items */}
+              {/* Study & Tools Menu Items */}
               <div className="p-3 space-y-1">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDrawerOpen(false);
+                    onOpenSection('today');
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                >
+                  <LayoutDashboard className="w-4 h-4 text-indigo-400" />
+                  <span>Dashboard</span>
+                </button>
+
                 <button
                   type="button"
                   onClick={() => {
                     setDrawerOpen(false);
                     onOpenSection('pyqs');
                   }}
-                  className="w-full px-3 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
                 >
                   <BookOpen className="w-4 h-4 text-sky-400" />
                   <span>Past Years Questions</span>
@@ -308,9 +353,21 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                   type="button"
                   onClick={() => {
                     setDrawerOpen(false);
+                    onOpenSection('exemplar');
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                >
+                  <BookMarked className="w-4 h-4 text-violet-400" />
+                  <span>NCERT Exemplar</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDrawerOpen(false);
                     onOpenSection('syllabus');
                   }}
-                  className="w-full px-3 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
                 >
                   <ClipboardList className="w-4 h-4 text-amber-400" />
                   <span>Exam Syllabus</span>
@@ -322,7 +379,7 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                     setDrawerOpen(false);
                     onOpenSection('history');
                   }}
-                  className="w-full px-3 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
                 >
                   <FileText className="w-4 h-4 text-emerald-400" />
                   <span>My Tests History</span>
@@ -334,7 +391,7 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                     setDrawerOpen(false);
                     onOpenSection('bookmarks');
                   }}
-                  className="w-full px-3 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
                 >
                   <Bookmark className="w-4 h-4 text-sky-400" />
                   <span>Bookmark Questions</span>
@@ -346,9 +403,47 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                   type="button"
                   onClick={() => {
                     setDrawerOpen(false);
+                    onOpenSection('tracker');
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                >
+                  <TrendingUp className="w-4 h-4 text-teal-400" />
+                  <span>Preparation Tracker</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDrawerOpen(false);
+                    onSelectTab('exams');
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                >
+                  <Trophy className="w-4 h-4 text-orange-400" />
+                  <span>All-India Live Tests</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDrawerOpen(false);
+                    onSelectTab('plan');
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                >
+                  <Sparkles className="w-4 h-4 text-pink-400" />
+                  <span>AI 3-Day Recovery Plan</span>
+                </button>
+
+                <div className="my-2 border-t border-slate-200 dark:border-white/10" />
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDrawerOpen(false);
                     onOpenPricing();
                   }}
-                  className="w-full px-3 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
                 >
                   <Award className="w-4 h-4 text-yellow-400" />
                   <span>RankPulse Pass</span>
@@ -360,7 +455,7 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                     setDrawerOpen(false);
                     onOpenSection('settings');
                   }}
-                  className="w-full px-3 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
                 >
                   <Settings className="w-4 h-4 text-sky-400" />
                   <span>Settings</span>
@@ -372,7 +467,7 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                     setDrawerOpen(false);
                     onOpenOwnerPortal();
                   }}
-                  className="w-full px-3 py-3 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
                 >
                   <Database className="w-4 h-4 text-purple-400" />
                   <span>Owner Content Studio</span>

@@ -30,6 +30,8 @@ if (isCapacitorNative && 'serviceWorker' in navigator) {
     .catch(() => {});
 }
 
+(window as any).__rpBooted = true;
+
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <ErrorBoundary>

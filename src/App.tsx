@@ -1,15 +1,36 @@
-import React, { ComponentType, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { AiStudyPlanView } from './components/AiStudyPlanView';
+import { ChapterwisePyqsView } from './components/ChapterwisePyqsView';
+import { DailyGoalsView } from './components/DailyGoalsView';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import type { ExamStreamType } from './components/ExamGoalViews';
+import {
+  BookmarksView,
+  ExamSyllabusView,
+  MyTestsHistoryView,
+  PreparationTrackerView,
+  SettingsView,
+  TodaysProgressView,
+} from './components/ExamGoalViews';
+import { ExamHallView } from './components/ExamHallView';
+import { ExamResultView } from './components/ExamResultView';
+import { ExemplarHubView } from './components/ExemplarHubView';
 import { HomeDashboard } from './components/HomeDashboard';
 import { LayoutShell } from './components/LayoutShell';
+import { LegalDocsView } from './components/LegalDocsView';
+import { LiveExamsView } from './components/LiveExamsView';
 import { LoginRequiredView } from './components/LoginRequiredView';
 import { LoginView } from './components/LoginView';
 import { OnboardingView } from './components/OnboardingView';
+import { OwnerAdminPortal } from './components/OwnerAdminPortal';
+import { PracticeSessionView } from './components/PracticeSessionView';
+import { PricingModal } from './components/PricingModal';
 import { ProfileDrawer } from './components/ProfileDrawer';
 import { ProfileView } from './components/ProfileView';
+import { PyqHubView } from './components/PyqHubView';
 import { RankPulseLoader } from './components/RankPulseLoader';
 import { RankPulseSplash } from './components/RankPulseSplash';
+import { SundayMegaTestView } from './components/SundayMegaTestView';
 import { MIXED_SETS } from './data/chapters';
 import { getSundayMegaExamMeta, LIVE_EXAMS } from './data/liveExams';
 import { OfficialPaper } from './data/officialPapers';
@@ -23,77 +44,6 @@ import {
   shuffleExamQuestions,
   stripQuestionAnswers,
 } from './utils/antiCheat';
-
-function lazyWithRetry<T extends ComponentType<any>>(
-  factory: () => Promise<{ default: T }>
-) {
-  return lazy(async () => {
-    try {
-      return await factory();
-    } catch {
-      await new Promise((r) => setTimeout(r, 250));
-      return await factory();
-    }
-  });
-}
-
-const AiStudyPlanView = lazyWithRetry(() =>
-  import('./components/AiStudyPlanView').then((m) => ({ default: m.AiStudyPlanView }))
-);
-const ChapterwisePyqsView = lazyWithRetry(() =>
-  import('./components/ChapterwisePyqsView').then((m) => ({ default: m.ChapterwisePyqsView }))
-);
-const DailyGoalsView = lazyWithRetry(() =>
-  import('./components/DailyGoalsView').then((m) => ({ default: m.DailyGoalsView }))
-);
-const BookmarksView = lazyWithRetry(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.BookmarksView }))
-);
-const ExamSyllabusView = lazyWithRetry(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.ExamSyllabusView }))
-);
-const MyTestsHistoryView = lazyWithRetry(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.MyTestsHistoryView }))
-);
-const PreparationTrackerView = lazyWithRetry(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.PreparationTrackerView }))
-);
-const SettingsView = lazyWithRetry(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.SettingsView }))
-);
-const TodaysProgressView = lazyWithRetry(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.TodaysProgressView }))
-);
-const ExamHallView = lazyWithRetry(() =>
-  import('./components/ExamHallView').then((m) => ({ default: m.ExamHallView }))
-);
-const ExamResultView = lazyWithRetry(() =>
-  import('./components/ExamResultView').then((m) => ({ default: m.ExamResultView }))
-);
-const LiveExamsView = lazyWithRetry(() =>
-  import('./components/LiveExamsView').then((m) => ({ default: m.LiveExamsView }))
-);
-const OwnerAdminPortal = lazyWithRetry(() =>
-  import('./components/OwnerAdminPortal').then((m) => ({ default: m.OwnerAdminPortal }))
-);
-const PracticeSessionView = lazyWithRetry(() =>
-  import('./components/PracticeSessionView').then((m) => ({ default: m.PracticeSessionView }))
-);
-const PricingModal = lazyWithRetry(() =>
-  import('./components/PricingModal').then((m) => ({ default: m.PricingModal }))
-);
-const PyqHubView = lazyWithRetry(() =>
-  import('./components/PyqHubView').then((m) => ({ default: m.PyqHubView }))
-);
-const SundayMegaTestView = lazyWithRetry(() =>
-  import('./components/SundayMegaTestView').then((m) => ({ default: m.SundayMegaTestView }))
-);
-const ExemplarHubView = lazyWithRetry(() =>
-  import('./components/ExemplarHubView').then((m) => ({ default: m.ExemplarHubView }))
-);
-const LegalDocsView = lazyWithRetry(() =>
-  import('./components/LegalDocsView').then((m) => ({ default: m.LegalDocsView }))
-);
 
 export function App() {
   const {

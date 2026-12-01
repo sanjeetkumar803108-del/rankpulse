@@ -11,16 +11,23 @@ const isCapacitorNative = Boolean(
 );
 
 if (isCapacitorNative && 'serviceWorker' in navigator) {
-  navigator.serviceWorker
-    .getRegistrations()
-    .then((regs) => Promise.all(regs.map((r) => r.unregister())))
+  const hadController = Boolean(navigator.serviceWorker.controller);
+  Promise.all([
+    navigator.serviceWorker
+      .getRegistrations()
+      .then((regs) => Promise.all(regs.map((r) => r.unregister()))),
+    'caches' in window
+      ? caches.keys().then((keys) => Promise.all(keys.map((k) => caches.delete(k))))
+      : Promise.resolve([]),
+  ])
+    .then(([unregResults]) => {
+      const unregisteredAny = Array.isArray(unregResults) && unregResults.some(Boolean);
+      if ((hadController || unregisteredAny) && !sessionStorage.getItem('rp_sw_cleared')) {
+        sessionStorage.setItem('rp_sw_cleared', '1');
+        window.location.reload();
+      }
+    })
     .catch(() => {});
-  if ('caches' in window) {
-    caches
-      .keys()
-      .then((keys) => Promise.all(keys.map((k) => caches.delete(k))))
-      .catch(() => {});
-  }
 }
 
 ReactDOM.createRoot(document.getElementById('root')!).render(

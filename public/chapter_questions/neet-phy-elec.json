@@ -63,10 +63,10 @@
     "difficulty": "Moderate",
     "prompt": "An electromagnetic wave travelling in a lossless dielectric medium having a dielectric constant, , has the electric field, where is the amplitude and is the wave vector. Among the following options, the incorrect choice is",
     "options": [
-      "The direction of propagation of the",
-      "The speed of the electromagnetic wave",
-      "The wavelength of the electromagnetic",
-      "The magnetic field is given by the"
+      "The direction of propagation of the electromagnetic wave is along",
+      "The speed of the electromagnetic wave inside the medium is",
+      "The wavelength of the electromagnetic wave inside the medium is 300 m",
+      "The magnetic field is given by the relation where is the speed of the electromagnetic wave inside the medium"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -123,7 +123,14 @@
       "Final Answer: E_A ≠ 0, E_B = E_C."
     ],
     "hinglishMentorNote": "Conducting sphere ke bahar electric field cavity ke andar charge ki position par depend nahi karta — bas centre par +q maano!",
-    "shortcutTrick": "Outside a conducting shell, E depends only on total enclosed charge at centre."
+    "shortcutTrick": "Outside a conducting shell, E depends only on total enclosed charge at centre.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q176_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q176_A.webp",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q176_B.webp",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q176_C.webp",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q176_D.webp"
+    ]
   },
   {
     "id": "neet-phy-elec-q6",
@@ -150,7 +157,13 @@
     ],
     "hinglishMentorNote": "Series LCR mein pehle net reactance (X_L - X_C) nikaalo, phir Z se I = V/Z aur tan(φ) = (X_L - X_C)/R. Isliye Option (D) bilkul sahi answer hai.",
     "shortcutTrick": "Z = √(R^2 + (X_L - X_C)^2), I = V/Z, cos φ = R/Z",
-    "promptImage": "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q156_prompt.webp"
+    "promptImage": "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q156_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q156_A.webp",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q156_B.webp",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q156_C.webp",
+      "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q156_D.webp"
+    ]
   },
   {
     "id": "neet-phy-elec-q7",
@@ -166,8 +179,8 @@
     "options": [
       "is parallel to and its magnitude is",
       "is parallel to and its magnitude is",
-      "is perpendicular to and its magnitude",
-      "is perpendicular to and its magnitude"
+      "is perpendicular to and its magnitude is",
+      "is perpendicular to and its magnitude is"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -272,8 +285,8 @@
     "options": [
       "both and",
       "the geometry of the capacitor",
-      "Option C",
-      "Option D"
+      "only",
+      "only"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -309,34 +322,12 @@
       "Final Answer: 60π : 1."
     ],
     "hinglishMentorNote": "Medium mein E/H wave impedance hota hai: Z = √(μ/ε) = Z_0 √(μ_r/ε_r), jahan Z_0 = 377 Ω.",
-    "shortcutTrick": "E / H = √(μ/ε) = 120π √(μ_r/ε_r)"
-  },
-  {
-    "id": "neet-phy-elec-q13",
-    "track": "NEET",
-    "subject": "Physics",
-    "chapterId": "neet-phy-elec",
-    "chapterName": "Electrostatics & Capacitance",
-    "ncertRef": "Official NEET 2024 (Re-Examination) · Q13",
-    "yearTag": "NEET 2024 (Re-Examination)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "A beam of unpolarized light of intensity I0 is passed through a polaroid A, then through another polaroid B, oriented at and finally through another polaroid C, oriented at 45 relative to B as shown. The intensity of emergent light is:",
-    "numericalAnswer": "I₀ / 16",
-    "solutionSteps": [
-      "After polaroid A, unpolarized light intensity becomes I₁ = I₀ / 2.",
-      "Through polaroid B at 60°, I₂ = I₁ cos²(60°) = (I₀ / 2)(1/4) = I₀ / 8.",
-      "Through polaroid C at 45° relative to B, I₃ = I₂ cos²(45°) = (I₀ / 8)(1/2) = I₀ / 16.",
-      "Final Answer: I₀ / 16."
-    ],
-    "hinglishMentorNote": "Pehle polaroid se intensity hamesha aadhi (I0/2) hoti hai, uske baad har polaroid par cos^2(θ) multiply karo.",
-    "shortcutTrick": "I_out = (I0 / 2) × cos^2(θ1) × cos^2(θ2)",
-    "promptImage": "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_prompt.webp",
+    "shortcutTrick": "E / H = √(μ/ε) = 120π √(μ_r/ε_r)",
     "optionImages": [
-      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_A.webp",
-      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_B.png",
-      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_C.png",
-      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_D.webp"
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q186_A.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q186_B.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q186_C.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q186_D.webp"
     ]
   },
   {
@@ -379,9 +370,9 @@
     "prompt": "The property which is not of an electromagnetic wave travelling in free space is that:",
     "options": [
       "They are transverse in nature",
-      "The energy density in electric field",
+      "The energy density in electric field is equal to energy density in magnetic field",
       "They travel with a speed equal to",
-      "They originate from charges moving"
+      "They originate from charges moving with uniform speed"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -390,7 +381,13 @@
       "Therefore Option D is NOT a property of EM waves."
     ],
     "hinglishMentorNote": "Ruka hua ya constant velocity wala charge EM wave nahi banata — sirf accelerated charge EM wave emit karta hai. Isliye Option (D) bilkul sahi answer hai.",
-    "shortcutTrick": "EM waves are produced ONLY by accelerated charges."
+    "shortcutTrick": "EM waves are produced ONLY by accelerated charges.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q187_A.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q187_B.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q187_C.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q187_D.webp"
+    ]
   },
   {
     "id": "neet-phy-elec-q16",
@@ -455,7 +452,7 @@
     "yearTag": "NEET 2023 Manipur",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "If a conducting sphere of radius is charged. Then the electric field at a distance from the centre of the sphere would be, potential on the surface of the sphere) , . P Y Q P D F",
+    "prompt": "If a conducting sphere of radius is charged. Then the electric field at a distance from the\ncentre of the sphere would be, potential on the surface of the sphere)",
     "numericalAnswer": "RV / r²",
     "solutionSteps": [
       "Surface potential V = kQ / R ⇒ kQ = RV.",
@@ -463,7 +460,13 @@
       "Final Answer: RV / r²."
     ],
     "hinglishMentorNote": "Charge Q ko surface potential V ke terms mein likho (kQ = VR) aur bahar wale field E = kQ/r^2 mein put kar do.",
-    "shortcutTrick": "Outside conducting sphere (r > R): E = V_surface · R / r^2"
+    "shortcutTrick": "Outside conducting sphere (r > R): E = V_surface · R / r^2",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q158_A.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q158_B.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q158_C.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q158_D.png"
+    ]
   },
   {
     "id": "neet-phy-elec-q19",
@@ -483,7 +486,14 @@
       "Final Answer: 500 V/s."
     ],
     "hinglishMentorNote": "Capacitor ke plates ke beech displacement current conduction current ke barabar hota hai: I_d = C dV/dt.",
-    "shortcutTrick": "I_d = C (dV / dt) ⇒ dV/dt = I_d / C"
+    "shortcutTrick": "I_d = C (dV / dt) ⇒ dV/dt = I_d / C",
+    "promptImage": "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q161_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q161_A.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q161_B.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q161_C.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Manipur_Question_Paper_with_Answer_Key_pdf/q161_D.webp"
+    ]
   },
   {
     "id": "neet-phy-elec-q22",
@@ -677,7 +687,7 @@
     "yearTag": "NEET 2020 Phase 1",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "A 40 F capacitor is connected to a 200 V, 50 Hz ac supply. The rms value of the current in the circuit is, nearly : , . P Y Q P D F",
+    "prompt": "A 40 Fcapacitor is connected to a 200 V, 50 Hz ac supply. The rms value of the current in the\ncircuit is, nearly :",
     "numericalAnswer": "2.5 A",
     "solutionSteps": [
       "X_C = 1 / (2πfC) = 1 / (2π × 50 × 40×10⁻⁶) ≈ 79.6 Ω.",
@@ -685,7 +695,8 @@
       "Final Answer: 2.5 A."
     ],
     "hinglishMentorNote": "Seedha I_rms = V_rms * 2π f C lagao — π ko 3.14 rakhne par calculation bahut fast ho jaati hai.",
-    "shortcutTrick": "I_rms = 2π f C V_rms"
+    "shortcutTrick": "I_rms = 2π f C V_rms",
+    "promptImage": "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q151_prompt.webp"
   },
   {
     "id": "neet-phy-elec-q35",
@@ -706,7 +717,14 @@
       "Final Answer: ¹⁴⁴₅₆Ba."
     ],
     "hinglishMentorNote": "Nuclear reaction mein bas upar (mass number A) aur neeche (atomic number Z) dono side balance kar lo.",
-    "shortcutTrick": "Conserve ΣA and ΣZ on both sides of the reaction."
+    "shortcutTrick": "Conserve ΣA and ΣZ on both sides of the reaction.",
+    "promptImage": "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q178_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q178_A.webp",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q178_B.webp",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q178_C.webp",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q178_D.webp"
+    ]
   },
   {
     "id": "neet-phy-elec-q36",
@@ -880,10 +898,10 @@
     "difficulty": "Moderate",
     "prompt": "Two parallel infinite line charges with linear charge densities + C/m and - C/m are placed at a distance of 2R in free space. What is the electric field mid-way between the two line charges?",
     "options": [
-      "N/C",
+      "2λ/(πε₀R) N/C",
       "zero",
-      "N/C",
-      "N/C"
+      "λ/(πε₀R) N/C",
+      "λ/(2πε₀R) N/C"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -928,10 +946,10 @@
     "difficulty": "Moderate",
     "prompt": "Physics In the circuit shown in the figure, the input voltage Vi is 20 V, VBE = 0 and VCE = 0. The values of IB , IC and are given by",
     "options": [
-      "IB = 40 A, IC = 10 mA, = 250",
-      "IB = 25 A, IC = 5 mA, = 200",
-      "IB = 20 A, IC = 5 mA, = 250",
-      "IB = 40 A, IC = 5 mA, = 125 , . P Y Q"
+      "IB= 40 A,IC= 10 mA, = 250",
+      "IB= 25 A,IC= 5 mA, = 200",
+      "IB= 20 A,IC= 5 mA, = 250",
+      "IB= 40 A,IC= 5 mA, = 125"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1052,7 +1070,7 @@
     "yearTag": "NEET 2016 Phase 1",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "An inductor 20 mH, a capacitor 50 and a resistor 40 are connected in series across a source of emf V = 10 sin 340t. The power loss in A.C. circuit is , . P Y Q P D F",
+    "prompt": "An inductor 20 mH, a capacitor 50 and a resistor 40 are connected in series across a source\nof emf V = 10 sin 340t. The power loss in A.C. circuit is",
     "numericalAnswer": "0.51 W",
     "solutionSteps": [
       "Given ω = 340 rad/s, V₀ = 10 V, R = 40 Ω, L = 20 mH, C = 50 μF.",
@@ -1061,7 +1079,8 @@
       "Final Answer: 0.51 W."
     ],
     "hinglishMentorNote": "Pehle X_L aur X_C se impedance Z nikaalo, phir average power P = (V_0^2 R) / (2 Z^2) laga do.",
-    "shortcutTrick": "P_avg = V_0^2 R / (2 Z^2)"
+    "shortcutTrick": "P_avg = V_0^2 R / (2 Z^2)",
+    "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q142_prompt.webp"
   },
   {
     "id": "neet-phy-elec-q59",
@@ -1077,8 +1096,8 @@
     "options": [
       "Current is in phase with voltage .",
       "Current leads voltage V(t) by 180o",
-      "Current , lags voltage by 90o.",
-      "Over a full cycle the capacitor C does"
+      "Current ,lags voltage by 90o.",
+      "Over a full cycle the capacitor C does not consume any energy from the voltage source."
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1099,7 +1118,7 @@
     "yearTag": "NEET 2016 Phase 2",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "An electric dipole is placed at an angle of 30o with an electric field intensity 2 105 N C 1. It experiences a torque equal to 4 N m. The charge on the dipole, if the dipole length is 2 cm, is , . P Y Q P D F",
+    "prompt": "An electric dipole is placed at an angle of 30owith an electric field intensity 2 105N C 1. It\nexperiences a torque equal to 4 N m. The charge on the dipole, if the dipole length is 2 cm, is",
     "numericalAnswer": "2 mC",
     "solutionSteps": [
       "Torque τ = pE sin θ = qdE sin θ.",
@@ -1121,8 +1140,8 @@
     "difficulty": "Moderate",
     "prompt": "A parallel-plate capacitor of area A, plate separation d and capacitance C is filled with four dielectric materials having dielectric constants k1, k2, k3 and k4 as shown in the figure. If a single dielectric material is to be used to have the same capacitance C in this capacitor, then its dielectric constant k is given by",
     "options": [
-      "k = k1 + k2 + k3 + 3k4",
-      "k = (k1 + k2 + k3) + 2k4",
+      "k = k1+ k2+ k3+ 3k4",
+      "k = (k1+ k2+ k3) + 2k4",
       "=",
       "="
     ],
@@ -1202,9 +1221,9 @@
     "prompt": "A parallel plate air capacitor of capacitance C is connected to a cell of emf V and then disconnected from it. A dielectric slab of dieletric constant K, which can just fill the air gap of the capacitor, is now inserted in it . Which of the following is incorrect ?",
     "options": [
       "The change in energy stored is",
-      "The charge on the capacitor is not",
-      "The potential difference between the",
-      "The energy stored in the capaciotor"
+      "The charge on the capacitor is not conserved.",
+      "The potential difference between the plates decreases K times.",
+      "The energy stored in the capaciotor decreases K times."
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -1295,7 +1314,13 @@
       "Hence V = Q / (4π ε0 R) and E = 0 (Option B)."
     ],
     "hinglishMentorNote": "Conducting sphere ke andar electric field zero hota hai, par potential zero nahi hota — surface ke barabar (kQ/R) rehta hai. Isliye Option (B) bilkul sahi answer hai.",
-    "shortcutTrick": "Inside conducting sphere: V = kQ/R, E = 0"
+    "shortcutTrick": "Inside conducting sphere: V = kQ/R, E = 0",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q143_A.webp",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q143_B.webp",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q143_C.webp",
+      "/neet_pyqs_imgs/paper-2014-AIPMT_2014_Question_Paper_with_Answer_Key_pdf/q143_D.webp"
+    ]
   },
   {
     "id": "neet-phy-elec-q76",
@@ -1309,10 +1334,10 @@
     "difficulty": "Moderate",
     "prompt": "In a region, the potential is represented by V(x, y, z) = 6x 8xy 8y + 6yz, where is in volts and x, y, z are in metres. The electric force experienced by a charge of 2 coulomb situated at point (1, 1, 1) is",
     "options": [
-      "N",
+      "6√5 N",
       "30 N",
       "24 N",
-      "N"
+      "4√35 N"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1336,7 +1361,7 @@
     "prompt": "A, B and C are three points in a uniform electric field. The electric potential is",
     "options": [
       "maximum at C",
-      "same at all the three points A, B and",
+      "same at all the three points A, B and C",
       "maximum at A",
       "maximum at B"
     ],
@@ -1364,7 +1389,7 @@
     "options": [
       "pEsin , pEcos",
       "pEsin , 2pEcos",
-      "pEsin , 2pEcos",
+      "pEsin ,2pEcos",
       "pEcos , pEsin"
     ],
     "correctIndex": 0,
@@ -1465,7 +1490,7 @@
     "yearTag": "AIPMT 2011 Prelims",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "In the ac circuit an alternating voltage e = sin100t volts is connected to a capacitor of capacity 1 F. The r.m.s. value of the current in the circuit is , . P Y Q P D F",
+    "prompt": "In the ac circuit an alternating voltage e = sin100tvolts is connected to a capacitor of\ncapacity 1 F.The r.m.s. value of the current in the circuit is",
     "numericalAnswer": "20 mA",
     "solutionSteps": [
       "From e = 200√2 sin(100t) V, ω = 100 rad/s and E_rms = 200√2 / √2 = 200 V.",
@@ -1474,7 +1499,8 @@
       "Final Answer: 20 mA."
     ],
     "hinglishMentorNote": "Equation se ω = 100 aur E_rms nikaalo, phir I_rms = E_rms × ωC laga do.",
-    "shortcutTrick": "I_rms = ω C (E_0 / √2)"
+    "shortcutTrick": "I_rms = ω C (E_0 / √2)",
+    "promptImage": "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q150_prompt.webp"
   },
   {
     "id": "neet-phy-elec-q89",
@@ -1628,10 +1654,10 @@
     "difficulty": "Moderate",
     "prompt": "The electric potential at a point in free space due to charge Q coulomb is Q 1011 volts. The electric field at that point is",
     "options": [
-      "volt/m",
-      "12 0Q 1022 volt/m",
-      "volt/m",
-      "volt/m"
+      "4πε₀ Q × 10¹¹ volt/m",
+      "12πε₀ Q × 10²² volt/m",
+      "4πε₀ Q × 10²² volt/m",
+      "12πε₀ Q × 10¹¹ volt/m"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1652,7 +1678,7 @@
     "yearTag": "AIPMT 2008",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The energy required to charge a parallel plate condenser of plate separation and plate area of cross-section such that the uniform electric field between the plates is , is Out of syllabus 29 questions These questions are on topics no longer in the current syllabus. They are kept for practice, after everything else.",
+    "prompt": "The energy required to charge a parallel plate condenser of plate separation and plate area of cross-section such that the uniform electric field between the plates is , is",
     "numericalAnswer": "½ ε₀E²Ad",
     "solutionSteps": [
       "Energy density u = ½ ε₀E² and volume between plates is A·d.",
@@ -1660,7 +1686,14 @@
       "Final Answer: ½ ε₀E²Ad."
     ],
     "hinglishMentorNote": "Capacitor ko charge karne ki energy plates ke beech electric field mein store hoti hai: U = 1/2 ε0 E^2 A d.",
-    "shortcutTrick": "U = (1/2) ε0 E^2 A d"
+    "shortcutTrick": "U = (1/2) ε0 E^2 A d",
+    "promptImage": "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q171_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q171_A.webp",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q171_B.webp",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q171_C.webp",
+      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q171_D.webp"
+    ]
   },
   {
     "id": "neet-phy-elec-q101",

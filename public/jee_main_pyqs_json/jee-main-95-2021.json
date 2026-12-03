@@ -113,7 +113,7 @@
     "prompt": "Angular momentum of a single particle moving with constant speed along circular path :",
     "options": [
       "remains same in magnitude but changes in the",
-      "remains same in magnitude and direction direction",
+      "remains same in magnitude and direction",
       "is zero",
       "changes in magnitude but remains same in the direction"
     ],
@@ -1601,7 +1601,7 @@
       "( x , y ) ∈ R ⇔ | x | − | y | ≤ 1 is reflexive but not",
       "( x , y ) ∈ R ⇔ | x − y | ≤ 1 is reflexive and symmetric. symmetric.",
       "( x , y ) ∈ R ⇔ 0 < | x − y | ≤ 1 is symmetric and",
-      "( x , y ) ∈ R ⇔ 0 < | x | − | y | ≤ 1 is not transitive transitive. but symmetric."
+      "( x , y ) ∈ R ⇔ 0 < | x | − | y | ≤ 1 is not transitive. but symmetric."
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1647,17 +1647,20 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "If the following system of linear equations 2 x + y + z = 5 x − y + z = 3 x + y + a z = b has no solution, then :",
+    "prompt": "If the following system of linear equations $2x + y + z = 5$, $x - y + z = 3$, $x + y + az = b$ has no solution, then:",
     "options": [
-      "a = − 1 , b ≠ 7",
-      "a ≠ 1 , b = 7 3 3 3 3 1 7 1 7",
-      "a ≠ − 3 , b = 3",
-      "a = 3 , b ≠ 3 2 9 x 2 −12 x +4"
+      "$a = -\\frac{1}{3},\\; b \\neq \\frac{7}{3}$",
+      "$a \\neq \\frac{1}{3},\\; b = \\frac{7}{3}$",
+      "$a \\neq -\\frac{1}{3},\\; b = \\frac{7}{3}$",
+      "$a = \\frac{1}{3},\\; b \\neq \\frac{7}{3}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (31 Aug Shift 1) (Question 72).",
-      "Verified NTA Answer Key: Option (4)."
+      "Coefficient determinant $\\Delta = \\begin{vmatrix} 2 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & a \\end{vmatrix} = 2(-a - 1) - (a - 1) + 2 = 1 - 3a$.",
+      "For no solution, $\\Delta = 0 \\implies a = \\frac{1}{3}$.",
+      "Adding the first two equations gives $3x + 2z = 8$. Adding the last two gives $2x + (1+a)z = 3 + b$; at $a = \\frac{1}{3}$, multiplying by $\\frac{3}{2}$ gives $3x + 2z = \\frac{3}{2}(3 + b)$.",
+      "For inconsistency, $\\frac{3}{2}(3 + b) \\neq 8 \\implies b \\neq \\frac{7}{3}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (31 Aug Shift 1) ka authentic Official CBT Question #72 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -1749,7 +1752,7 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The integral ∫ 1 d x is equal to : (where C is a constant of integration) √ 4 ( x −1) 3 ( x +2) 5 5 1",
+    "prompt": "The integral ∫ 1 d x is equal to : (where C is a constant of integration) √ 4 ( x −1) 3 ( x +2)",
     "options": [
       "3 ( x +2 ) 4 + C",
       "4 ( x −1 ) 4 + C 4 x −1 3 x +2 5 1",

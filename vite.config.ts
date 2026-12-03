@@ -386,17 +386,8 @@ function apiAskDoubtPlugin() {
 export default defineConfig({
   plugins: [react(), serveJeePdfsPlugin(), apiAskDoubtPlugin()],
   build: {
-    emptyOutDir: false,
-    chunkSizeWarningLimit: 850,
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          'react-vendor': ['react', 'react-dom'],
-          katex: ['katex'],
-          icons: ['lucide-react'],
-        },
-      },
-    },
+    emptyOutDir: true,
+    chunkSizeWarningLimit: 2500,
   },
   server: {
     port: 5175,

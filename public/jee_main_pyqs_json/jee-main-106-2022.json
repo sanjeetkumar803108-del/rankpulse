@@ -1763,17 +1763,19 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If y = y ( x ) is the solution of the differential equation x dx + 2 y = xe , y",
+    "prompt": "If $y = y(x)$ is the solution of the differential equation $x\\frac{dy}{dx} + 2y = x e^x$, $y(1) = 0$, then the local maximum value of the function $z(x) = x^2 y(x) - e^x$, $x \\in \\mathbb{R}$ is:",
     "options": [
-      "= 0 then the local maximum value of the function z ( x ) = x 2 y ( x ) − e x , x ∈ R is (1) 1 − e",
-      "0",
-      "1",
-      "4 − e 2 e dy x 2 2 2 2 x"
+      "$1 - e$",
+      "$0$",
+      "$1$",
+      "$\\frac{4}{e} - e$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2022 (26 Jun Shift 2) (Question 76).",
-      "Verified NTA Answer Key: Option (4)."
+      "Multiplying the differential equation by $x$ gives $\\frac{d}{dx}(x^2 y) = x^2 e^x$.",
+      "Integrating by parts: $x^2 y = (x^2 - 2x + 2)e^x + C$. Using $y(1) = 0$ yields $0 = e + C \\implies C = -e$.",
+      "Hence $z(x) = x^2 y(x) - e^x = (x^2 - 2x + 1)e^x - e = (x - 1)^2 e^x - e$.",
+      "Differentiating gives $z'(x) = (x^2 - 1)e^x$, which changes sign from $+$ to $-$ at $x = -1$. Thus the local maximum value is $z(-1) = (-2)^2 e^{-1} - e = \\frac{4}{e} - e$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2022 (26 Jun Shift 2) ka authentic Official CBT Question #76 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"

@@ -12,6 +12,7 @@ import {
   Target,
 } from 'lucide-react';
 import { AppState, ExamTrack } from '../types';
+import { useBackHandler } from '../lib/backNavigation';
 
 interface ProfileViewProps {
   state: AppState;
@@ -42,6 +43,22 @@ export const ProfileView: React.FC<ProfileViewProps> = ({
   const [editing, setEditing] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
   const [name, setName] = useState(state.studentName);
+
+  useBackHandler(
+    confirmReset || editing,
+    () => {
+      if (confirmReset) {
+        setConfirmReset(false);
+        return true;
+      }
+      if (editing) {
+        setEditing(false);
+        return true;
+      }
+      return false;
+    },
+    20
+  );
 
   const initials = (state.studentName || 'S')
     .split(' ')

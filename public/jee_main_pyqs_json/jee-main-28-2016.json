@@ -193,17 +193,18 @@
     "yearTag": "JEE Main 2016",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "n moles of an ideal gas undergoes a process A → B as shown in the figure. The maximum temperature of the gas during the process will be: 9 P 0 V 0 9 P 0 V 0",
+    "prompt": "$n$ moles of an ideal gas undergoes a process $A \\to B$ as shown in the figure (a straight line from $(V_0, 2P_0)$ to $(2V_0, P_0)$ on the $P$-$V$ diagram). The maximum temperature of the gas during the process will be :",
     "options": [
-      "2nR",
-      "nR 9 P 0 V 0 3 P 0 V 0",
-      "4nR",
-      "2nR"
+      "$\\frac{9P_0 V_0}{2nR}$",
+      "$\\frac{9P_0 V_0}{nR}$",
+      "$\\frac{9P_0 V_0}{4nR}$",
+      "$\\frac{3P_0 V_0}{2nR}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2016 (03 Apr Offline) (Question 8).",
-      "Verified NTA Answer Key: Option (3)."
+      "The linear $P$-$V$ relation passing through $(V_0, 2P_0)$ and $(2V_0, P_0)$ is $P = -\\frac{P_0}{V_0}V + 3P_0$.",
+      "Since $T = \\frac{PV}{nR} = \\frac{1}{nR}\\left(3P_0 V - \\frac{P_0}{V_0}V^2\\right)$, setting $\\frac{dT}{dV} = 0$ gives $3P_0 - \\frac{2P_0}{V_0}V = 0 \\implies V = \\frac{3}{2}V_0$.",
+      "At $V = \\frac{3}{2}V_0$, $P = \\frac{3}{2}P_0$, so $T_{\\max} = \\frac{9P_0 V_0}{4nR}$ (Option C)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2016 (03 Apr Offline) ka authentic Official CBT Question #8 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)",
@@ -574,7 +575,7 @@
     "yearTag": "JEE Main 2016",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Radiation of wavelength λ is incident on a photocell. The fastest emitted photoelectron has a speed v . If the 3 λ wavelength is changed to 4 , the speed of the fastest emitted photoelectron will be 1 1",
+    "prompt": "Radiation of wavelength λ is incident on a photocell. The fastest emitted photoelectron has a speed v . If the 3 λ wavelength is changed to 4 , the speed of the fastest emitted photoelectron will be:",
     "options": [
       "= v ( 4 ) 2",
       "= v ( 3 ) 2 3 4 1 1",
@@ -705,7 +706,7 @@
       "Solar cell, Light dependent resistance, Zener",
       "Zener diode, Solar cell, Simple diode, Light diode, Simple diode dependent resistance",
       "Simple diode, Zener diode, Solar cell, Light",
-      "Zener diode, Simple diode, Light dependent dependent resistance resistance, Solar cell"
+      "Zener diode, Simple diode, Light dependent resistance, Solar cell"
     ],
     "correctIndex": 2,
     "solutionSteps": [

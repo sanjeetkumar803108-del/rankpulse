@@ -260,7 +260,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "→ ˆ → ˆ Two identical electric point dipoles have dipole have dipole moments p 1 = p i and p 2 = −p i and are held on the x -axis at distance ' a ' from each other. When released, they move along the x -axis with the direction of their dipole moments remaining unchanged. If the mass of each dipole is ' m ', their speed when they are infinitely far apart is :",
+    "prompt": "→ ˆ → ˆ Two identical electric point dipoles have dipole moments p 1 = p i and p 2 = −p i and are held on the x -axis at distance ' a ' from each other. When released, they move along the x -axis with the direction of their dipole moments remaining unchanged. If the mass of each dipole is ' m ', their speed when they are infinitely far apart is :",
     "options": [
       "P 1",
       "P 1 a √ πε ma a √ 2 πε ma 0 0",
@@ -285,17 +285,18 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Consider the force F on a charge ' q ' due to a uniformly charged spherical shell of radius R carrying charge Q distributed uniformly over it. Which one of the following statements is true for F , if ' q ' is placed at distance r from the centre of the shell? 1 Qq 1 qQ",
+    "prompt": "Consider the force $F$ on a charge $q$ due to a uniformly charged spherical shell of radius $R$ carrying charge $Q$ distributed uniformly over it. Which one of the following statements is true for $F$, if $q$ is placed at distance $r$ from the centre of the shell?",
     "options": [
-      "F = 4 π ∈ R 2 for r < R",
-      "4 π ∈ R 2 > F > 0 for r < R 0 0 1 Qq 1 Qq",
-      "F = 4 π ∈ r 2 for r > R",
-      "F = 4 π ∈ r 2 for all r 0 0"
+      "$F = \\frac{1}{4\\pi\\varepsilon_0} \\frac{Qq}{R^2}$ for $r < R$",
+      "$\\frac{1}{4\\pi\\varepsilon_0} \\frac{Qq}{R^2} > F > 0$ for $r < R$",
+      "$F = \\frac{1}{4\\pi\\varepsilon_0} \\frac{Qq}{r^2}$ for $r > R$",
+      "$F = \\frac{1}{4\\pi\\varepsilon_0} \\frac{Qq}{r^2}$ for all $r$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
       "Official Paper: JEE Main 2020 (06 Sep Shift 2) (Question 12).",
-      "Verified NTA Answer Key: Option (3)."
+      "By Gauss's law, the electric field inside a uniformly charged spherical shell ($r < R$) is zero, so $F = 0$ for $r < R$.",
+      "Outside the shell ($r > R$), the shell behaves as if its entire charge $Q$ is concentrated at the centre, giving $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Qq}{r^2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (06 Sep Shift 2) ka authentic Official CBT Question #12 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"
@@ -662,7 +663,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of K c us 64 at 800 K for the reaction N 2 (g) + 3H 2 (g) → 2 NH 3 (g) The value of K c for the following reaction is : NH (g) → 1 N (g) + 3 H ( g ) 3 2 2 2 2",
+    "prompt": "The value of K c us 64 at 800 K for the reaction N 2 (g) + 3H 2 (g) → 2 NH 3 (g) The value of K c for the following reaction is : NH (g) → 1 N (g) + 3 H ( g )",
     "options": [
       "1/64",
       "8",

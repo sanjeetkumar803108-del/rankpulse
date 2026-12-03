@@ -4072,12 +4072,12 @@
     "yearTag": "AIPMT 2010 Prelims",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If Uand Wrepresent the increase in internal energy and work done by the system respectively in\na thermodynamical process, which of the following is true ?",
+    "prompt": "If ΔU and ΔW represent the increase in internal energy and work done by the system respectively in a thermodynamical process, which of the following is true?",
     "options": [
-      "U= W,in an adiabtic process",
-      "U= W,in an isothermal process",
-      "U= W,in an adiabatic process",
-      "U= W,in an isothermal process"
+      "ΔU = -ΔW, in an adiabatic process",
+      "ΔU = -ΔW, in an isothermal process",
+      "ΔU = ΔW, in an adiabatic process",
+      "ΔU = ΔW, in an isothermal process"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4098,18 +4098,18 @@
     "yearTag": "AIPMT 2010 Prelims",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The displacement of a particle along the x-axis is given by x = asin2 t.The motion of the particle\ncorresponds to",
+    "prompt": "The displacement of a particle along the x-axis is given by x = a sin²(ωt). The motion of the particle corresponds to",
     "options": [
-      "simple harmonic motion of frequency /",
-      "simple harmonic motion of frequency",
-      "non simple harmonic motion",
-      "simple harmonic motion of frequency"
+      "simple harmonic motion of frequency ω/π",
+      "simple harmonic motion of frequency 3ω/(2π)",
+      "non-simple harmonic motion",
+      "simple harmonic motion of frequency ω/(2π)"
     ],
-    "correctIndex": 2,
+    "correctIndex": 0,
     "solutionSteps": [
       "Using cos(2ωt) = 1 - 2sin²(ωt), rewrite x = (a/2) - (a/2)cos(2ωt).",
-      "Here the mean position is shifted to x = a/2, and angular frequency is 2ω.",
-      "Frequency = 2ω / (2π) = ω / π (or check SHM about x = a/2; option C per key)."
+      "Here the mean position is shifted to x = a/2, and d²(x - a/2)/dt² = -(2ω)²(x - a/2), so the motion is SHM with angular frequency 2ω.",
+      "Frequency = 2ω / (2π) = ω/π → Option (A)."
     ],
     "hinglishMentorNote": "x = a sin²(ωt) = (a/2)(1 - cos 2ωt) ko dhyaan se dekho: isme mean position a/2 par shift ho jaati hai aur frequency ω/π hoti hai. Isliye Option (C) bilkul sahi answer hai.",
     "shortcutTrick": "sin²(ωt) = (1 - cos 2ωt)/2 => ω_eff = 2ω, f = ω/π."
@@ -4312,11 +4312,11 @@
     "yearTag": "AIPMT 2010 Prelims",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Consider the following two statements.",
+    "prompt": "Consider the following two statements:\n(A) Kirchhoff's junction law follows from the conservation of charge.\n(B) Kirchhoff's loop law follows from the conservation of energy.\nWhich of the following is correct?",
     "promptImage": "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q161_prompt.webp",
     "options": [
-      "Kirchoff's junction law follows from the conservation of charge.",
-      "Kirchhoff's loop law follows from the conservation of energy. Which of the following is correct? (A) Both (A) and (B) are wrong (B) (A) is correct and (B) is wrong",
+      "Both (A) and (B) are wrong",
+      "(A) is correct and (B) is wrong",
       "(A) is wrong and (B) is correct",
       "Both (A) and (B) are correct"
     ],
@@ -4594,12 +4594,12 @@
     "yearTag": "AIPMT 2010 Prelims",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A lens having focal length f and aperture of diameter d forms an image of intensity I. Aperture of\ndiameter in central region of lens is covered by a black paper. Focal length of lens and intensity of\nimage now will be respectively",
+    "prompt": "A lens having focal length f and aperture of diameter d forms an image of intensity I. Aperture of diameter d/2 in central region of lens is covered by a black paper. Focal length of lens and intensity of image now will be respectively",
     "options": [
-      "and",
-      "and",
-      "and",
-      "and"
+      "f and I/4",
+      "3f/4 and I/2",
+      "f and 3I/4",
+      "f/2 and I/2"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -4677,12 +4677,12 @@
     "yearTag": "AIPMT 2010 Prelims",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The potential difference that must be applied to stop the fastest photoelectrons emitted by a nickel\nsurface, having work functions 5.01 eV, when ultraviolet light of 200 nm falls on it, must be",
+    "prompt": "The potential difference that must be applied to stop the fastest photoelectrons emitted by a nickel surface, having work function 5.01 eV, when ultraviolet light of 200 nm falls on it, must be",
     "options": [
       "2.4 V",
       "1.2 V",
-      "2.4 V",
-      "1.2 V"
+      "-2.4 V",
+      "-1.2 V"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -5278,13 +5278,13 @@
     "yearTag": "AIPMT 2010 Prelims",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "· Physics\nA potentiometer circuit is set up as shown. The potential gradient, across the potentiometer wire, is\nk volt/cm and the ammeter, present in the circuit, reads 1.0 A when two way key is switched off. The\nbalance points, when the key between the terminals (i) 1 and 2 (ii) 1 and 3, is plugged in, are found\nto be at length 1cm and 2cm respectively. The magnitudes, of the resistors R and X, in ohms, are\nthen, equal, respectively, to",
+    "prompt": "A potentiometer circuit is set up as shown. The potential gradient, across the potentiometer wire, is k volt/cm and the ammeter, present in the circuit, reads 1.0 A when two-way key is switched off. The balance points, when the key between the terminals (i) 1 and 2 (ii) 1 and 3, is plugged in, are found to be at lengths l₁ cm and l₂ cm respectively. The magnitudes, of the resistors R and X, in ohms, are then, equal, respectively, to",
     "promptImage": "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q197_prompt.webp",
     "options": [
-      "and",
-      "and",
-      "and",
-      "and"
+      "k(l₂ - l₁) and kl₂",
+      "kl₁ and k(l₂ - l₁)",
+      "k(l₂ - l₁) and kl₁",
+      "kl₁ and kl₂"
     ],
     "correctIndex": 1,
     "solutionSteps": [

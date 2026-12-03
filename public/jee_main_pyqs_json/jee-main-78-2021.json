@@ -1753,17 +1753,19 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let a be a real number such that the function f ( x ) = ax + 6 x − 15, x ∈ R is increasing in ( −∞, 4 ) and decreasing in ( 3 , ∞ ) . Then the function g ( x ) = ax 2 − 6 x + 15, x ∈ R has a 4",
+    "prompt": "Let $a$ be a real number such that the function $f(x) = ax^2 + 6x - 15$, $x \\in \\mathbb{R}$ is increasing in $\\left(-\\infty, \\frac{3}{4}\\right)$ and decreasing in $\\left(\\frac{3}{4}, \\infty\\right)$. Then the function $g(x) = ax^2 - 6x + 15$, $x \\in \\mathbb{R}$ has a:",
     "options": [
-      "local maximum at x = − 3",
-      "local minimum at x = − 3 4 4",
-      "local maximum at x = 3",
-      "local minimum at x = 3 4 4 a x −[ x ]"
+      "local maximum at $x = -\\frac{3}{4}$",
+      "local minimum at $x = -\\frac{3}{4}$",
+      "local maximum at $x = \\frac{3}{4}$",
+      "local minimum at $x = \\frac{3}{4}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (20 Jul Shift 1) (Question 74).",
-      "Verified NTA Answer Key: Option (1)."
+      "Since $f(x) = ax^2 + 6x - 15$ changes from increasing to decreasing at $x = \\frac{3}{4}$, we have $f'\\left(\\frac{3}{4}\\right) = 2a\\left(\\frac{3}{4}\\right) + 6 = 0 \\implies a = -4$.",
+      "Then $g(x) = -4x^2 - 6x + 15$, so $g'(x) = -8x - 6 = 0 \\implies x = -\\frac{3}{4}$ and $g''(x) = -8 < 0$.",
+      "Hence $g(x)$ has a local maximum at $x = -\\frac{3}{4}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (20 Jul Shift 1) ka authentic Official CBT Question #74 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"
@@ -1905,17 +1907,18 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Words with or without meaning are to be formed using all the letters of the word EXAMINATION . The probability that the letter M appears at the fourth position in any such word is:",
+    "prompt": "Words with or without meaning are to be formed using all the letters of the word $\\text{EXAMINATION}$. The probability that the letter $\\text{M}$ appears at the fourth position in any such word is:",
     "options": [
-      "1",
-      "1 66 11",
-      "1",
-      "2 9 11"
+      "$\\frac{1}{66}$",
+      "$\\frac{1}{11}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{2}{11}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (20 Jul Shift 1) (Question 80).",
-      "Verified NTA Answer Key: Option (2)."
+      "Total letters in $\\text{EXAMINATION}$ is $11$ (with A, I, N each occurring twice, and M occurring once).",
+      "By symmetry, M is equally likely to occupy any of the $11$ positions, so the required probability is $\\frac{1}{11}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (20 Jul Shift 1) ka authentic Official CBT Question #80 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"

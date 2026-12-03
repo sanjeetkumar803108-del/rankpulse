@@ -1,0 +1,16 @@
+# Mobile native, heavy CDN PDFs & scratch work excluded from Vercel builds
+android/
+cdn_pdfs/
+ncert_exemplar_pdfs/
+scratch/
+.git/
+
+# Root helper/generator scripts & intermediate dumps
+*.cjs
+*.txt
+rebranded_page1.png
+rebranded_page2.png
+batch*.json
+find_missing.json
+to_upgrade.json
+used_questions_*.json

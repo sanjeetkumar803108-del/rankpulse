@@ -1571,17 +1571,19 @@
     "yearTag": "JEE Main 2024",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Consider a hyperbola H having centre at the origin and foci on the x -axis. Let C 1 be the circle touching the hyperbola H and having the centre at the origin. Let C 2 be the circle touching the hyperbola H at its vertex and having the centre at one of its foci. If areas (in sq units) of C 1 and C 2 are 36 π and 4 π , respectively, then the length (in units) of latus rectum of H is",
+    "prompt": "Consider a hyperbola $H$ having centre at the origin and foci on the $x$-axis. Let $C_1$ be the circle touching the hyperbola $H$ and having the centre at the origin. Let $C_2$ be the circle touching the hyperbola $H$ at its vertex and having the centre at one of its foci. If areas (in sq. units) of $C_1$ and $C_2$ are $36\\pi$ and $4\\pi$, respectively, then the length (in units) of latus rectum of $H$ is :",
     "options": [
-      "14",
-      "28 3 3",
-      "11",
-      "10 3 3 x ′ f ( x )"
+      "$\\frac{14}{3}$",
+      "$\\frac{28}{3}$",
+      "$\\frac{11}{3}$",
+      "$\\frac{10}{3}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2024 (04 Apr Shift 2) (Question 67).",
-      "Verified NTA Answer Key: Option (2)."
+      "Let the hyperbola be $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$. Since $C_1$ is centred at the origin and touches $H$, its radius is $a$. Thus $\\pi a^2 = 36\\pi \\implies a = 6$.",
+      "Since $C_2$ is centred at a focus $(ae, 0)$ and touches $H$ at the vertex $(a, 0)$, its radius is $ae - a$. Thus $\\pi(ae - a)^2 = 4\\pi \\implies a(e - 1) = 2 \\implies 6(e - 1) = 2 \\implies e = \\frac{4}{3}$.",
+      "Then $b^2 = a^2(e^2 - 1) = 36\\left(\\frac{16}{9} - 1\\right) = 28$.",
+      "The length of the latus rectum is $\\frac{2b^2}{a} = \\frac{2 \\times 28}{6} = \\frac{28}{3}$ (Option B)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2024 (04 Apr Shift 2) ka authentic Official CBT Question #67 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"
@@ -1698,17 +1700,19 @@
     "yearTag": "JEE Main 2024",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Given that the inverse trigonometric function assumes principal values only. Let x y , be any two real numbers −1 −1 − π in [−1, 1] such that cos x − sin y = α , 2 ≤ α ≤ π . Then, the minimum value of x 2 + y 2 + 2 xy sin α is",
+    "prompt": "Given that the inverse trigonometric functions assume principal values only. Let $x, y$ be any two real numbers in $[-1, 1]$ such that $\\cos^{-1} x - \\sin^{-1} y = \\alpha$, $-\\frac{\\pi}{2} \\le \\alpha \\le \\pi$. Then, the minimum value of $x^2 + y^2 + 2xy\\sin\\alpha$ is :",
     "options": [
-      "0",
-      "-1",
-      "1",
-      "− 1 2 2 72 x −9 x −8 x +1"
+      "$0$",
+      "$-1$",
+      "$1$",
+      "$-\\frac{1}{2}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2024 (04 Apr Shift 2) (Question 72).",
-      "Verified NTA Answer Key: Option (1)."
+      "Let $\\cos^{-1} x = A \\in [0, \\pi]$ and $\\sin^{-1} y = B \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, so $x = \\cos A$, $y = \\sin B$, and $A - B = \\alpha$.",
+      "Then $x^2 + y^2 + 2xy\\sin\\alpha = \\cos^2 A + \\sin^2 B + 2\\cos A \\sin B \\sin(A - B)$.",
+      "Using $\\cos^2 A + \\sin^2 B = 1 - \\sin(A - B)\\sin(A + B)$ and $2\\cos A \\sin B = \\sin(A + B) - \\sin(A - B)$, this simplifies to $1 - \\sin^2(A - B) = \\cos^2\\alpha$.",
+      "Since $-\\frac{\\pi}{2} \\le \\alpha \\le \\pi$, the minimum value of $\\cos^2\\alpha$ is $0$ (achieved at $\\alpha = \\pm\\frac{\\pi}{2}$), giving Option (A)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2024 (04 Apr Shift 2) ka authentic Official CBT Question #72 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"
@@ -2039,17 +2043,19 @@
     "yearTag": "JEE Main 2024",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let f : R → R be a thrice differentiable function such that f (0) = 0, f",
+    "prompt": "Let $f : \\mathbb{R} \\to \\mathbb{R}$ be a thrice differentiable function such that $f(0) = 0$, $f(1) = 1$, $f(2) = -1$, $f(3) = 2$ and $f(4) = -2$. Then, the minimum number of zeros of $(3f'f'' + ff''')(x)$ in $(0, 4)$ is :",
     "options": [
-      "= 1, f",
-      "= −1, f",
-      "= 2 and f",
-      "= −2 . Then, the minimum number of zeros of (3 f ′ f ′′ + ff ′′′ )( x ) is _______ 5 2 3 x"
+      "$5$",
+      "$4$",
+      "$3$",
+      "$6$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2024 (04 Apr Shift 2) (Question 86).",
-      "Verified NTA Answer Key: Option (5)."
+      "Since $f(0) = 0$, $f(1) = 1 > 0$, $f(2) = -1 < 0$, $f(3) = 2 > 0$, and $f(4) = -2 < 0$, by the Intermediate Value Theorem $f(x)$ has at least $4$ distinct zeros: $x_0 = 0$, $x_1 \\in (1, 2)$, $x_2 \\in (2, 3)$, and $x_3 \\in (3, 4)$.",
+      "By Rolle's Theorem, $f'(x)$ has at least $3$ zeros strictly between consecutive zeros of $f$: one in $(0, x_1)$, one in $(x_1, x_2)$, and one in $(x_2, x_3)$.",
+      "Consider $g(x) = f(x)f'(x)$. Then $g(x)$ has at least $4 + 3 = 7$ distinct zeros in $[0, 4]$.",
+      "By Rolle's Theorem, $g'(x) = (f'(x))^2 + f(x)f''(x)$ has at least $6$ zeros, and hence $g''(x) = 3f'(x)f''(x) + f(x)f'''(x)$ has at least $5$ zeros (Option A)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2024 (04 Apr Shift 2) ka authentic Official CBT Question #86 hai. Verified Answer Key: Option (5).",
     "shortcutTrick": "Official Key: (5)"

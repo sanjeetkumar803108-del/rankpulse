@@ -111,17 +111,18 @@
     "yearTag": "JEE Main 2017",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Moment of inertia of an equilateral triangular lamina ABC , about the axis passing through its centre O and perpendicular to its plane is I 0 as shown in the figure. A cavity DEF is cut out from the lamina, where D , E , F are the mid points of the sides. Moment of inertia of the remaining part of lamina about the same axis is:",
+    "prompt": "Moment of inertia of an equilateral triangular lamina $ABC$, about the axis passing through its centre $O$ and perpendicular to its plane is $I_0$ as shown in the figure. A cavity $DEF$ is cut out from the lamina, where $D, E, F$ are the mid-points of the sides. Moment of inertia of the remaining part of lamina about the same axis is :",
     "options": [
-      "7 I",
-      "15 I 8 0 16 0 3 31 I 0",
-      "4 I 0",
-      "32"
+      "$\\frac{7}{8}I_0$",
+      "$\\frac{15}{16}I_0$",
+      "$\\frac{3}{4}I_0$",
+      "$\\frac{31}{32}I_0$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2017 (08 Apr Online) (Question 5).",
-      "Verified NTA Answer Key: Option (2)."
+      "The equilateral triangle $DEF$ formed by joining midpoints has side length half of $ABC$, so its mass is $\\frac{M}{4}$ and both share the same centroid $O$.",
+      "Since moment of inertia scales as $(\\text{mass}) \\times (\\text{length})^2$, $I_{DEF} = \\left(\\frac{1}{4}\\right)\\left(\\frac{1}{2}\\right)^2 I_0 = \\frac{I_0}{16}$.",
+      "Therefore, the moment of inertia of the remaining part is $I_0 - \\frac{I_0}{16} = \\frac{15}{16}I_0$ (Option B)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2017 (08 Apr Online) ka authentic Official CBT Question #5 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)",
@@ -447,17 +448,18 @@
     "yearTag": "JEE Main 2017",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "A potentiometer P Q is set up to compare two resistances, as shown in the figure. The ammeter A in the circuit reads 1. 0 A when the two-way key K 3 is open. The balance point is at a length l 1 cm from P when the two- way key K 3 is plugged in between 2 and 1 , while the balance point is at a length l 2 cm from P when the key R 1 K 3 is plugged in between 3 and 1 . The ratio of two resistances R 2 , is found to be l 1 l 2",
+    "prompt": "A potentiometer $PQ$ is set up to compare two resistances, as shown in the figure. The ammeter $A$ in the circuit reads $1.0\\text{ A}$ when the two-way key $K_3$ is open. The balance point is at a length $l_1\\text{ cm}$ from $P$ when the two-way key $K_3$ is plugged in between $2$ and $1$, while the balance point is at a length $l_2\\text{ cm}$ from $P$ when the key $K_3$ is plugged in between $3$ and $1$. The ratio of two resistances $\\frac{R_1}{R_2}$ is found to be :",
     "options": [
-      "l − l",
-      "l − l 1 2 2 1 l 1 l 1",
-      "l 1 + l 2",
-      "l 2 − l 1"
+      "$\\frac{l_1 - l_2}{l_1}$",
+      "$\\frac{l_2 - l_1}{l_1}$",
+      "$\\frac{l_1}{l_1 + l_2}$",
+      "$\\frac{l_1}{l_2 - l_1}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2017 (08 Apr Online) (Question 18).",
-      "Verified NTA Answer Key: Option (4)."
+      "When $K_3$ is plugged between $2$ and $1$, the potentiometer balances the potential drop across $R_1$, so $I R_1 = k l_1$.",
+      "When $K_3$ is plugged between $3$ and $1$, it balances the potential drop across $R_1 + R_2$, so $I(R_1 + R_2) = k l_2$.",
+      "Dividing gives $\\frac{R_1 + R_2}{R_1} = \\frac{l_2}{l_1} \\implies \\frac{R_2}{R_1} = \\frac{l_2 - l_1}{l_1} \\implies \\frac{R_1}{R_2} = \\frac{l_1}{l_2 - l_1}$ (Option D)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2017 (08 Apr Online) ka authentic Official CBT Question #18 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)",
@@ -476,7 +478,7 @@
     "prompt": "A magnetic dipole in a uniform magnetic field has: (Take zero potential energy when magnetic dipole is perpendicular to magnetic field)",
     "options": [
       "Maximum potential energy when the torque is",
-      "Zero potential energy when the torque is maximum maximum",
+      "Zero potential energy when the torque is maximum",
       "Zero potential energy when the torque is",
       "Minimum potential energy when the torque is minimum maximum"
     ],
@@ -736,7 +738,7 @@
     "yearTag": "JEE Main 2017",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The conductivity of a semiconductor sample having electron concentration of 5 × 10 18 electrons m −3 , hole concentration of 5 × 10 19 holes m −3 , electron mobility of 2 .0 m 2 V −1 s −1 and hole mobility of 0. 01 m 2 V −1 s −1 is (Take charge of an electron as 1 .6 ×10 −19 C ) −1 −1",
+    "prompt": "The conductivity of a semiconductor sample having electron concentration of 5 × 10 18 electrons m −3 , hole concentration of 5 × 10 19 holes m −3 , electron mobility of 2 .0 m 2 V −1 s −1 and hole mobility of 0. 01 m 2 V −1 s −1 is (Take charge of an electron as 1 .6 ×10 −19 C )",
     "options": [
       "1 .83 (Ω m)",
       "1 .65 (Ω m) −1 −1",
@@ -1884,7 +1886,7 @@
     "yearTag": "JEE Main 2017",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Let A be any 3 × 3 invertible matrix. Then which one of the following is not always true? 2 −1 −1",
+    "prompt": "Let A be any 3 × 3 invertible matrix. Then which one of the following is not always true?",
     "options": [
       "adj ( adj (A)) = | A | . ( adj (A))",
       "adj ( adj (A)) = | A |. ( adj (A))",
@@ -1984,17 +1986,18 @@
     "yearTag": "JEE Main 2017",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Let f ( x ) = 2 10 x + 1 and g ( x ) = 3 10 x − 1. If ( fog )( x ) = x , then x is equal to: 2 10 −1 1−2 −10",
+    "prompt": "Let $f(x) = 2^{10}x + 1$ and $g(x) = 3^{10}x - 1$. If $(f \\circ g)(x) = x$, then $x$ is equal to :",
     "options": [
-      "2 10 −3 −10",
-      "3 10 −2 −10 3 10 −1 1−3 −10",
-      "3 10 −2 −10",
-      "2 10 −3 −10 15 15 d 2 y dy"
+      "$\\frac{2^{10} - 1}{2^{10} - 3^{-10}}$",
+      "$\\frac{1 - 2^{-10}}{3^{10} - 2^{-10}}$",
+      "$\\frac{3^{10} - 1}{3^{10} - 2^{-10}}$",
+      "$\\frac{1 - 3^{-10}}{2^{10} - 3^{-10}}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2017 (08 Apr Online) (Question 79).",
-      "Verified NTA Answer Key: Option (2)."
+      "From $(f \\circ g)(x) = x$, we have $f(g(x)) = 2^{10}(3^{10}x - 1) + 1 = x$.",
+      "Rearranging gives $x(2^{10}\\cdot 3^{10} - 1) = 2^{10} - 1 \\implies x = \\frac{2^{10} - 1}{2^{10}\\cdot 3^{10} - 1}$.",
+      "Dividing numerator and denominator by $2^{10}$ yields $x = \\frac{1 - 2^{-10}}{3^{10} - 2^{-10}}$ (Option B)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2017 (08 Apr Online) ka authentic Official CBT Question #79 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"
@@ -2270,7 +2273,7 @@
     "yearTag": "JEE Main 2017",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Three persons P, Q and R independently try to hit a target. If the probabilities of their hitting the target are 3 , 1 and 5 respectively, then the probability that the target is hit by P or Q but not by R is: 4 2 8 39 21",
+    "prompt": "Three persons P, Q and R independently try to hit a target. If the probabilities of their hitting the target are 3 , 1 and 5 respectively, then the probability that the target is hit by P or Q but not by R is:",
     "options": [
       "64",
       "64",

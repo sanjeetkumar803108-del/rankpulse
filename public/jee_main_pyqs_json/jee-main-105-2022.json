@@ -39,7 +39,7 @@
       "When the elevator moves upward with constant",
       "When the elevator moves downward with acceleration constant acceleration",
       "When the elevator moves upward with uniform",
-      "When the elevator moves downward with uniform velocity velocity"
+      "When the elevator moves downward with uniform velocity"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -753,7 +753,7 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Consider the ions/molecule O + , O , O − , O 2− . For increasing bond order the correct option is 2 2 2 2",
+    "prompt": "Consider the ions/molecule O + , O , O − , O 2− . For increasing bond order the correct option is:",
     "options": [
       "O − < O 2− < O < O +",
       "O − < O 2− < O + < O 2 2 2 2 2 2 2 2",
@@ -1645,17 +1645,18 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Let f ( x ) = x −1 , x ∈ R − { 0, −1, 1 ) . If f n +1 ( x ) = f ( f n ( x )) for all n ∈ N , then f 6 (6) + f 7 (7) is equal to x +1",
+    "prompt": "Let $f(x) = \\frac{x - 1}{x + 1}$, $x \\in \\mathbb{R} - \\{0, -1, 1\\}$. If $f^{n+1}(x) = f(f^n(x))$ for all $n \\in \\mathbb{N}$, then $f^6(6) + f^7(7)$ is equal to:",
     "options": [
-      "7",
-      "− 3 6 2",
-      "7",
-      "− 11 12 12"
+      "$\\frac{7}{6}$",
+      "$-\\frac{3}{2}$",
+      "$\\frac{7}{12}$",
+      "$-\\frac{11}{12}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2022 (26 Jun Shift 1) (Question 71).",
-      "Verified NTA Answer Key: Option (2)."
+      "Computing iterates: $f^1(x) = \\frac{x-1}{x+1}$, $f^2(x) = \\frac{\\frac{x-1}{x+1}-1}{\\frac{x-1}{x+1}+1} = -\\frac{1}{x}$, $f^3(x) = -\\frac{x+1}{x-1}$, and $f^4(x) = x$.",
+      "Because $f$ has period $4$ under composition, $f^6(6) = f^2(6) = -\\frac{1}{6}$ and $f^7(7) = f^3(7) = -\\frac{7+1}{7-1} = -\\frac{4}{3}$.",
+      "Therefore, $f^6(6) + f^7(7) = -\\frac{1}{6} - \\frac{4}{3} = -\\frac{3}{2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2022 (26 Jun Shift 1) ka authentic Official CBT Question #71 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"
@@ -1925,7 +1926,7 @@
     "yearTag": "JEE Main 2022",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "There are ten boys B 1 , B 2 , … . , B 10 and five girls G 1 , G 2 , … . G 5 in a class. Then the number of ways of forming a group consisting of three boys and three girls, if both B 1 and B 2 together should not be the members of a group, is _____. 10 10 10 10",
+    "prompt": "There are ten boys B 1 , B 2 , … . , B 10 and five girls G 1 , G 2 , … . G 5 in a class. Then the number of ways of forming a group consisting of three boys and three girls, if both B 1 and B 2 together should not be the members of a group, is _____.",
     "numericalAnswer": "1120",
     "solutionSteps": [
       "Combinatorial distribution into groups.",

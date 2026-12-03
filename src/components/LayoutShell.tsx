@@ -21,6 +21,7 @@ import {
   X,
 } from 'lucide-react';
 import { FEATURE_ICONS } from '../assets/featureIcons';
+import { useBackHandler } from '../lib/backNavigation';
 import { ExamStreamType } from './ExamGoalViews';
 import { ExamTrack, NavTab, PlanTier } from '../types';
 
@@ -38,10 +39,11 @@ interface LayoutShellProps {
   onOpenProfile: () => void;
   onOpenOwnerPortal: () => void;
   onOpenSection: (
-    section: 'pyqs' | 'exemplar' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'goals' | 'settings'
+    section: 'pyqs' | 'exemplar' | 'syllabus' | 'history' | 'bookmarks' | 'mistakes' | 'formulas' | 'custom-test' | 'tracker' | 'today' | 'goals' | 'settings'
   ) => void;
   showHeader?: boolean;
   showBottomNav?: boolean;
+  mainRef?: React.RefObject<HTMLElement>;
   children: React.ReactNode;
 }
 
@@ -59,10 +61,27 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
   onOpenSection,
   showHeader = true,
   showBottomNav = true,
+  mainRef,
   children,
 }) => {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [streamPickerOpen, setStreamPickerOpen] = useState(false);
+
+  useBackHandler(
+    drawerOpen || streamPickerOpen,
+    () => {
+      if (streamPickerOpen) {
+        setStreamPickerOpen(false);
+        return true;
+      }
+      if (drawerOpen) {
+        setDrawerOpen(false);
+        return true;
+      }
+      return false;
+    },
+    40
+  );
 
   const allStreams: { id: ExamStreamType; label: string; subtitle: string }[] = [
     { id: 'NEET', label: 'NEET UG', subtitle: 'Medical · Physics, Chemistry, Biology' },
@@ -214,6 +233,7 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
 
         {/* Scrollable Content Workspace */}
         <main
+          ref={mainRef}
           className={`flex-1 w-full overflow-y-auto overscroll-contain px-3.5 ${
             showHeader ? 'pt-3' : 'pt-3'
           } ${showBottomNav ? 'pb-24' : 'pb-8'}`}
@@ -397,7 +417,43 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
                   <span>Bookmark Questions</span>
                 </button>
 
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDrawerOpen(false);
+                    onOpenSection('mistakes');
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                >
+                  <ClipboardList className="w-4 h-4 text-rose-400" />
+                  <span>Mistake Bank</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDrawerOpen(false);
+                    onOpenSection('formulas');
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                >
+                  <BookMarked className="w-4 h-4 text-emerald-400" />
+                  <span>Formula &amp; Revision Sheets</span>
+                </button>
+
                 <div className="my-2 border-t border-slate-200 dark:border-white/10" />
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDrawerOpen(false);
+                    onOpenSection('custom-test');
+                  }}
+                  className="w-full px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-white/[0.05] flex items-center gap-3.5 text-sm font-semibold"
+                >
+                  <Sparkles className="w-4 h-4 text-indigo-400" />
+                  <span>Custom Test Builder</span>
+                </button>
 
                 <button
                   type="button"

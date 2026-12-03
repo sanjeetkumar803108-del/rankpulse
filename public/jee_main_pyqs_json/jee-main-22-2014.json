@@ -1804,17 +1804,18 @@
     "yearTag": "JEE Main 2014",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Let P(3 sec θ , 2 tan θ ) and Q(3 sec ϕ , 2 tan ϕ ) where θ + ϕ = π , be two distinct points on the hyperbola 2 2 x 2 y 9 − 4 = 1 . Then the ordinate of the point of intersection of the normals at P and Q is:",
+    "prompt": "Let $P(3\\sec\\theta, 2\\tan\\theta)$ and $Q(3\\sec\\phi, 2\\tan\\phi)$, where $\\theta + \\phi = \\frac{\\pi}{2}$, be two distinct points on the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$. Then the ordinate of the point of intersection of the normals at $P$ and $Q$ is :",
     "options": [
-      "11",
-      "− 11 3 3",
-      "13",
-      "− 13 2 2 tan ( x −2 { x 2 + k +2 x −2 k }"
+      "$\\frac{11}{3}$",
+      "$-\\frac{11}{3}$",
+      "$\\frac{13}{2}$",
+      "$-\\frac{13}{2}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2014 (11 Apr Online) (Question 72).",
-      "Verified NTA Answer Key: Option (4)."
+      "The normal to $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ at $(a\\sec\\theta, b\\tan\\theta)$ is $ax\\sin\\theta + by = (a^2 + b^2)\\tan\\theta$. Here $a = 3, b = 2$, so $a^2 + b^2 = 13$.",
+      "For $P(\\theta)$: $3x\\sin\\theta + 2y = 13\\tan\\theta$. For $Q\\left(\\frac{\\pi}{2} - \\theta\\right)$: $3x\\cos\\theta + 2y = 13\\cot\\theta$.",
+      "Multiplying the first by $\\cos\\theta$, the second by $\\sin\\theta$, and subtracting eliminates $x$: $2y(\\cos\\theta - \\sin\\theta) = 13(\\sin\\theta - \\cos\\theta) \\implies y = -\\frac{13}{2}$ (Option D)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2014 (11 Apr Online) ka authentic Official CBT Question #72 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"

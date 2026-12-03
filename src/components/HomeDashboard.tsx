@@ -24,15 +24,16 @@ interface HomeDashboardProps {
   onOpenProfile?: () => void;
   onOpenChapterwise?: () => void;
   onOpenSection: (
-    section: 'pyqs' | 'exemplar' | 'syllabus' | 'history' | 'bookmarks' | 'tracker' | 'today' | 'goals' | 'settings' | 'mega'
+    section: 'pyqs' | 'exemplar' | 'syllabus' | 'history' | 'bookmarks' | 'mistakes' | 'formulas' | 'custom-test' | 'tracker' | 'today' | 'goals' | 'settings' | 'mega'
   ) => void;
 }
 
 interface FeatureCardProps {
   title: string;
   subtitle: string;
-  iconSrc: string;
-  iconAlt: string;
+  iconSrc?: string;
+  iconAlt?: string;
+  iconNode?: React.ReactNode;
   onClick: () => void;
   featured?: boolean;
 }
@@ -44,7 +45,8 @@ const FeatureCard: React.FC<FeatureCardProps> = ({
   title,
   subtitle,
   iconSrc,
-  iconAlt,
+  iconAlt = '',
+  iconNode,
   onClick,
   featured = false,
 }) => {
@@ -59,11 +61,15 @@ const FeatureCard: React.FC<FeatureCardProps> = ({
       className={`group relative w-full p-3.5 sm:p-4 rounded-[20px] border flex items-center justify-between gap-3.5 text-left transition-all duration-200 active:scale-[0.985] shadow-[0_2px_10px_-2px_rgba(15,23,42,0.06),0_1px_2px_rgba(15,23,42,0.04)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_6px_20px_-6px_rgba(0,0,0,0.75)] hover:border-slate-300 dark:hover:border-white/[0.16] hover:shadow-[0_6px_18px_-4px_rgba(15,23,42,0.10)] ${surfaceClasses}`}
     >
       <div className="w-[52px] h-[52px] rounded-2xl bg-slate-50 dark:bg-white/[0.04] p-0.5 ring-1 ring-slate-200/80 dark:ring-white/[0.10] shadow-sm shrink-0 overflow-hidden">
-        <img
-          src={iconSrc}
-          alt={iconAlt}
-          className="w-full h-full rounded-[14px] object-cover group-hover:scale-105 transition-transform duration-200"
-        />
+        {iconNode ? (
+          iconNode
+        ) : (
+          <img
+            src={iconSrc}
+            alt={iconAlt}
+            className="w-full h-full rounded-[14px] object-cover group-hover:scale-105 transition-transform duration-200"
+          />
+        )}
       </div>
 
       <div className="flex-1 min-w-0">
@@ -85,12 +91,14 @@ const FeatureCard: React.FC<FeatureCardProps> = ({
 export const HomeDashboard: React.FC<HomeDashboardProps> = ({
   activeStream,
   planTier,
+  mistakes,
   bookmarkCount,
   onNavigateTab,
   onOpenPricing,
   onOpenSection,
 }) => {
   const streamName = activeStream === 'NEET' ? 'NEET UG' : 'JEE Main';
+  const mistakeCount = Object.keys(mistakes).length;
 
   return (
     <div className="space-y-6 pb-8">
@@ -112,7 +120,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
             <h2 className="font-display font-bold text-lg text-slate-900 dark:text-white">Study</h2>
           </div>
           <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500">
-            5 Features
+            7 Features
           </span>
         </div>
 
@@ -156,6 +164,26 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
             iconAlt="Bookmark Questions"
             onClick={() => onOpenSection('bookmarks')}
           />
+
+          <FeatureCard
+            title="Mistake Bank (Error Log)"
+            subtitle={
+              mistakeCount > 0
+                ? `${mistakeCount} wrong ${mistakeCount === 1 ? 'question' : 'questions'} · Reason-wise retry`
+                : 'Auto-saved wrong questions & retry'
+            }
+            iconSrc={FEATURE_ICONS.mistakeBank}
+            iconAlt="Mistake Bank"
+            onClick={() => onOpenSection('mistakes')}
+          />
+
+          <FeatureCard
+            title="Formula & Revision Sheets"
+            subtitle="Verified 1-page formulas + AI mistake flashcards"
+            iconSrc={FEATURE_ICONS.formulaSheets}
+            iconAlt="Formula & Revision Sheets"
+            onClick={() => onOpenSection('formulas')}
+          />
         </div>
       </section>
 
@@ -167,11 +195,19 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
             <h2 className="font-display font-bold text-lg text-slate-900 dark:text-white">Tools</h2>
           </div>
           <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500">
-            4 Tools
+            5 Tools
           </span>
         </div>
 
         <div className="space-y-3">
+          <FeatureCard
+            title="Custom Test Builder"
+            subtitle={`Mix any ${streamName} chapters · Set Qs & timer`}
+            iconSrc={FEATURE_ICONS.customTest}
+            iconAlt="Custom Test Builder"
+            onClick={() => onOpenSection('custom-test')}
+          />
+
           <FeatureCard
             title="Sunday Mega Test"
             subtitle="Free All-India test & prizes"

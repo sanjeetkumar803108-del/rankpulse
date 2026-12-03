@@ -284,19 +284,18 @@
     "yearTag": "JEE Main 2011",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let I be the purchase value of an equipment and V(t) be the value after it has been used for t years. The value dV(t) V(t) depreciates at a rate given by differential equation dt = -k(T - t) , where k > 0 is a constant and T is the total life in years of the equipment. Then the scrap value V(T) of the equipment is kT k ( T - t ) 2",
+    "prompt": "Let $I$ be the purchase value of an equipment and $V(t)$ be the value after it has been used for $t$ years. The value $V(t)$ depreciates at a rate given by the differential equation $\\frac{dV(t)}{dt} = -k(T - t)$, where $k > 0$ is a constant and $T$ is the total life in years of the equipment. Then the scrap value $V(T)$ of the equipment is:",
     "options": [
-      "kT I - 2",
-      "k ( T - t ) 2 1 - 2",
-      "- kT e",
-      "2 2 1 T - k"
+      "$I - \\frac{kT^2}{2}$",
+      "$I - \\frac{k(T - t)^2}{2}$",
+      "$e^{-kT}$",
+      "$T^2 - \\frac{I}{k}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given dV/dt = -k(T - t) with V(0) = I.",
-      "Integrate: ∫ dV = -k ∫ (T - t) dt = -k [T t - t²/2] + C.",
-      "At t = 0: V(0) = I ⇒ C = I. So V(t) = I - k(T t - t²/2).",
-      "At t = T: scrap value V(T) = I - k(T² - T²/2) = I - k T² / 2."
+      "Integrating $\\frac{dV}{dt} = -k(T - t)$ gives $V(t) = -k\\left(Tt - \\frac{t^2}{2}\\right) + C$.",
+      "Using the initial condition $V(0) = I$, we get $C = I$, so $V(t) = I - k\\left(Tt - \\frac{t^2}{2}\\right)$.",
+      "At $t = T$, the scrap value is $V(T) = I - k\\left(T^2 - \\frac{T^2}{2}\\right) = I - \\frac{kT^2}{2}$, matching Option (A)."
     ],
     "hinglishMentorNote": "Variable separable integrate karo: V(t) = I - k(Tt - t²/2). t = T put karte hi V(T) = I - kT²/2 mil jata hai!",
     "shortcutTrick": "V(T) = I - k(T² - T²/2) = I - kT²/2."
@@ -337,7 +336,7 @@
     "yearTag": "JEE Main 2012 (26 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The integrating factor of the differential equation ( x 2 - 1 dy dx + 2 ) xy = x is 1 2",
+    "prompt": "The integrating factor of the differential equation ( x 2 - 1 dy dx + 2 ) xy = x is:",
     "options": [
       "1 x 2 -1",
       "2 x - 1",
@@ -381,33 +380,6 @@
     ],
     "hinglishMentorNote": "dp/(p - 900) = dt/2 integrate karo: p(t) = 900 - 50 e^{t/2}. p = 0 put karte hi e^{t/2} = 18 ⇒ t = 2 ln 18 mil jata hai!",
     "shortcutTrick": "e^{t/2} = 900/50 = 18 ⇒ t = 2 ln 18."
-  },
-  {
-    "id": "jee-math-diff-eqn-q15",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-diff-eqn",
-    "chapterName": "Differential Equations",
-    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q15",
-    "yearTag": "JEE Main 2013 (09 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Statement-1: The slope of the tangent at any point P on a parabola, whose axis is the axis of x and vertex is at the origin, is inversely proportional to the ordinate of the point P . Statement-2: The system of parabolas y 2 = 4 ax satisfies a differential equation of degree 1 and order 1.",
-    "options": [
-      "Statement-1 is true; Statement- 2 is true; Statement-2 is a correct explanation for statement-1.",
-      "Statement-1 is true; Statement-2 is true; Statement- 2 is not a correct explanation for statement-1.",
-      "Statement-1 is true; Statement- 2 is false.",
-      "Statement-1 is false; Statement- 2 is true."
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Parabola with axis along x-axis and vertex at origin: y² = 4ax.",
-      "Differentiating: 2y dy/dx = 4a ⇒ dy/dx = 2a/y, which is inversely proportional to ordinate y. Statement-1 is true.",
-      "Eliminating a: 4a = 2y y' ⇒ y² = (2y y') x ⇒ y = 2x y' ⇒ dy/dx = y / (2x), which has degree 1 and order 1. Statement-2 is true.",
-      "However, Statement-2 merely classifies the differential equation and does not explain the proportionality. Both are true, but Statement-2 is not the explanation."
-    ],
-    "hinglishMentorNote": "Slope dy/dx = 2a/y hota hai (inversely proportional to y). DE y = 2x y' order 1, degree 1 ki hai. Dono true hain lekin Statement-2 explanation nahi hai.",
-    "shortcutTrick": "Both statements are true independent properties."
   },
   {
     "id": "jee-math-diff-eqn-q16",
@@ -459,7 +431,8 @@
       "Integrating yields Option (B)."
     ],
     "hinglishMentorNote": "Non-homogeneous linear fractional equation mein origin shift karke homogeneous banao.",
-    "shortcutTrick": "Origin shift yields Option (B)."
+    "shortcutTrick": "Origin shift yields Option (B).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-19-2013/q085_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q18",
@@ -662,7 +635,8 @@
       "Matches Option (D)."
     ],
     "hinglishMentorNote": "Clairaut's form solution is y = cx + f(c).",
-    "shortcutTrick": "Replace p with c."
+    "shortcutTrick": "Replace p with c.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-28-2016/q086_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q26",
@@ -750,45 +724,21 @@
     "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let y = y ( x ) be the solution of the differential equation dx + 2 y = f ( x ) , where 1, x [0, 1] f ( x ) = { 0, otherwise 3 If y (0) = 0 , then y ( 2 ) is e 2 -1 e 2 -1",
+    "prompt": "Let $y = y(x)$ be the solution of the differential equation $\\frac{dy}{dx} + 2y = f(x)$, where $f(x) = \\begin{cases} 1, & x \\in [0, 1] \\\\ 0, & \\text{otherwise} \\end{cases}$. If $y(0) = 0$, then $y\\left(\\frac{3}{2}\\right)$ is:",
     "options": [
-      "e 2 -1 2 e 3",
-      "e 2 -1 e 3",
-      "2 e 3 1 2 e",
-      "e 3 e 2 +1 2 e 4"
+      "$\\frac{e^2 - 1}{2e^3}$",
+      "$\\frac{e^2 - 1}{e^3}$",
+      "$\\frac{1}{2e}$",
+      "$\\frac{e^2 + 1}{2e^4}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Integrating factor determination.",
-      "Matches Option (D)."
+      "The integrating factor is $e^{\\int 2\\,dx} = e^{2x}$, so $\\frac{d}{dx}(y e^{2x}) = f(x)e^{2x}$.",
+      "For $x \\in [0, 1]$ with $y(0) = 0$: $y e^{2x} = \\int_0^x e^{2t}\\,dt = \\frac{e^{2x} - 1}{2}$, so $y(1) = \\frac{e^2 - 1}{2e^2}$.",
+      "For $x > 1$, $f(x) = 0 \\Rightarrow y e^{2x}$ is constant, so $y\\left(\\frac{3}{2}\\right)e^3 = y(1)e^2 = \\frac{e^2 - 1}{2} \\Rightarrow y\\left(\\frac{3}{2}\\right) = \\frac{e^2 - 1}{2e^3}$, matching Option (A)."
     ],
     "hinglishMentorNote": "Calculate e^{∫ P dx}.",
     "shortcutTrick": "Option (D) is correct."
-  },
-  {
-    "id": "jee-math-diff-eqn-q30",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-diff-eqn",
-    "chapterName": "Differential Equations",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q30",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "dy 1, x [0, 1] Let y = y ( x ) be the solution of the differential equation dx + 2 y = f ( x ) , where f ( x ) = { . If 0, otherwise 3 y (0) = 0 , then y ( 2 ) is e 2 -1 1",
-    "options": [
-      "e 2 -1 e 3",
-      "1 2 e",
-      "e 3 e 2 +1 2 e 4",
-      "2 e e 2 -1 2 e 3"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Slope and tangent geometry problem.",
-      "Matches Option (A)."
-    ],
-    "hinglishMentorNote": "dy/dx = slope of tangent.",
-    "shortcutTrick": "Option (A) is verified."
   },
   {
     "id": "jee-math-diff-eqn-q31",
@@ -825,7 +775,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Let = be the solution of the differential equation, 2 2 + 1 + 2 2 + 1 = 1 such that 0 = 0 . If 1 = , then the value of is 32 1 1 1 (1) (2) (3) (4) 1 16 2 4",
+    "prompt": "Let = be the solution of the differential equation, 2 2 + 1 + 2 2 + 1 = 1 such that 0 = 0 . If 1 = , then the value of is 32 1 1 1 (1) (2) (3) (4)",
     "numericalAnswer": "1/16",
     "solutionSteps": [
       "Linear differential equation solution.",
@@ -844,17 +794,18 @@
     "yearTag": "JEE Main 2019 (09 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The solution of the differential equation x dy 2 dx + 2 y = x , ( x != 0 ) with y (1) = 1 , is",
+    "prompt": "The solution of the differential equation $x\\frac{dy}{dx} + 2y = x^2$ ($x \\neq 0$) with $y(1) = 1$, is:",
     "options": [
-      "y = x 3 5 + 1 5 x 2",
-      "2 1 3 y = 4 x + 4 x 2",
-      "2 y = x 4 + 4 x 3 2",
-      "y = 4 5 x 3 + 5 x 1 2"
+      "$y = \\frac{x^3}{5} + \\frac{1}{5x^2}$",
+      "$y = \\frac{3}{4}x^2 + \\frac{1}{4x^2}$",
+      "$y = \\frac{x^2}{4} + \\frac{3}{4x^2}$",
+      "$y = \\frac{4}{5}x^3 + \\frac{1}{5x^2}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Homogeneous differential equation.",
-      "Matches Option (D)."
+      "Divide by $x$: $\\frac{dy}{dx} + \\frac{2}{x}y = x$, which has integrating factor $e^{\\int (2/x)\\,dx} = x^2$.",
+      "Thus $y x^2 = \\int x^3\\,dx = \\frac{x^4}{4} + C$.",
+      "Using $y(1) = 1$: $1 = \\frac{1}{4} + C \\Rightarrow C = \\frac{3}{4}$, so $y = \\frac{x^2}{4} + \\frac{3}{4x^2}$, matching Option (C)."
     ],
     "hinglishMentorNote": "Homogeneous degree balance.",
     "shortcutTrick": "Option (D) is correct."
@@ -920,7 +871,7 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If y = y ( x ) is the solution of the differential equation dy pi pi dx = ( tan x - y ) sec 2 x , x ( - 2 , 2 ) , such that pi y (0) = 0 , then y ( - 4 ) is equal to: 1 1",
+    "prompt": "If y = y ( x ) is the solution of the differential equation dy pi pi dx = ( tan x - y ) sec 2 x , x ( - 2 , 2 ) , such that pi y (0) = 0 , then y ( - 4 ) is equal to:",
     "options": [
       "1 e - 2",
       "1 2 + e",
@@ -995,7 +946,7 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Consider the differential equation, + - = 0 . If value of is 1 when = 1 , then the value of for which = 2 , is 3 1 3",
+    "prompt": "Consider the differential equation, + - = 0 . If value of is 1 when = 1 , then the value of for which = 2 , is:",
     "options": [
       "3 1 - 2",
       "3 - 2",
@@ -1020,17 +971,18 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The general solution of the differential equation ( y - x ) dx - xydy = 0, ( x != 0) is (where c is a constant of integration) 2 2 3 2 2 3",
+    "prompt": "The general solution of the differential equation $(y^2 - x^3)\\,dx - xy\\,dy = 0$ ($x \\neq 0$) is (where $c$ is a constant of integration):",
     "options": [
-      "2 2 3 y + 2 x + cx = 0",
-      "2 2 3 y - 2 x + cx = 0",
-      "2 3 2 y - 2 x + cx = 0",
-      "2 3 2 y + 2 x + cx = 0"
+      "$y^2 + 2x^2 + cx^3 = 0$",
+      "$y^2 - 2x^2 + cx^3 = 0$",
+      "$y^2 - 2x^3 + cx^2 = 0$",
+      "$y^2 + 2x^3 + cx^2 = 0$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "General solution evaluation.",
-      "Matches Option (B)."
+      "Rearrange $(y^2 - x^3)\\,dx - xy\\,dy = 0$ and divide by $x^3$: $\\frac{y(y\\,dx - x\\,dy)}{x^3} = dx$.",
+      "Since $d\\left(\\frac{y}{x}\\right) = \\frac{x\\,dy - y\\,dx}{x^2}$, this becomes $-\\left(\\frac{y}{x}\\right)d\\left(\\frac{y}{x}\\right) = dx$.",
+      "Integrating gives $-\\frac{1}{2}\\left(\\frac{y}{x}\\right)^2 = x + C_1 \\Rightarrow y^2 + 2x^3 + cx^2 = 0$ (where $c = 2C_1$), matching Option (D)."
     ],
     "hinglishMentorNote": "Integrating factor method.",
     "shortcutTrick": "Option (B) is correct."
@@ -1108,7 +1060,8 @@
       "Matches Option (C)."
     ],
     "hinglishMentorNote": "Standard linear form.",
-    "shortcutTrick": "Option (C) is verified."
+    "shortcutTrick": "Option (C) is verified.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-56-2020/q068_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q44",
@@ -1133,7 +1086,8 @@
       "Matches Option (B)."
     ],
     "hinglishMentorNote": "Put y = vx.",
-    "shortcutTrick": "Option (B) is correct."
+    "shortcutTrick": "Option (B) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-57-2020/q067_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q45",
@@ -1172,10 +1126,10 @@
     "difficulty": "Moderate",
     "prompt": "Let y = y ( x ) be the solution of the differential equation cos x dx + 2 y sin x = sin 2 x , x ( 0, 2 ) If y( pi /3) = 0, then y( pi /4) is equal to :",
     "options": [
-      "2 - 2",
-      "2 + 2",
-      "2 - 2",
-      "1 - 1 2"
+      "2 − √2",
+      "2 + √2",
+      "√2 − 2",
+      "1 − 1 √2 x +1 y −2 z −1 x+2 y+1 z+1"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1428,7 +1382,13 @@
       "Matches Option (B)."
     ],
     "hinglishMentorNote": "Integrate and evaluate.",
-    "shortcutTrick": "Option (B) is correct."
+    "shortcutTrick": "Option (B) is correct.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-74-2021/q77-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-74-2021/q77-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-74-2021/q77-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-74-2021/q77-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-diff-eqn-q57",
@@ -1479,7 +1439,8 @@
       "Matches Option (C)."
     ],
     "hinglishMentorNote": "Linear DE mein I.F. nikaal kar point (1, 1 - 3/4 ln 2) se constant C evaluate karo, x = 16 par value mil jayegi.",
-    "shortcutTrick": "Linear DE evaluation gives 4(31/3 - (3/8) ln 3)."
+    "shortcutTrick": "Linear DE evaluation gives 4(31/3 - (3/8) ln 3).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-75-2021/q077_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q59",
@@ -1491,7 +1452,7 @@
     "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The differential equation satisfied by the system of parabolas y = 4 a ( x + a ) is 2 2",
+    "prompt": "The differential equation satisfied by the system of parabolas y = 4 a ( x + a ) is:",
     "options": [
       "2 y ( dy dy dx ) - 2 x ( dx ) - y = 0",
       "2 dy dy y ( dx ) - 2 x ( dx ) + y = 0",
@@ -1578,7 +1539,8 @@
       "Using intersection with y-axis at (0, -1) and x-intercept (α, 0) gives e^α = 2."
     ],
     "hinglishMentorNote": "Substitution e^{-x} = cos 2θ lagao: trigonometric identity se integrand simplify ho jata hai, e^α = 2 direct answer hai.",
-    "shortcutTrick": "e^α = 2."
+    "shortcutTrick": "e^α = 2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-79-2021/q089_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q63",
@@ -1694,7 +1656,8 @@
       "Evaluating the linear combination yields 1."
     ],
     "hinglishMentorNote": "Trigonometric substitution se integrate karo, result 1 aata hai.",
-    "shortcutTrick": "Numerical answer is 1."
+    "shortcutTrick": "Numerical answer is 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-85-2021/q089_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q68",
@@ -1751,7 +1714,8 @@
       "Given lim_{x→0+} x y(x) = 1 (or C = 0), evaluating at x = π/4 yields π/4."
     ],
     "hinglishMentorNote": "I.F. = tan x banega! y tan x = x - tan x + C. Limit condition se constant nikaal kar x = π/4 par value π/4 aati hai.",
-    "shortcutTrick": "y tan x = x - tan x ⇒ y(π/4) = π/4."
+    "shortcutTrick": "y tan x = x - tan x ⇒ y(π/4) = π/4.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-87-2021/q077_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q70",
@@ -1810,7 +1774,8 @@
       "Passes through (2, β): 2β² = 2β⁵ - 2 ⇒ β⁵ - β² - 1 = 0."
     ],
     "hinglishMentorNote": "dx/dy linear form: I.F. = y². Solution xy² = 2y⁵ - 2 banta hai. Point (2, β) put karte hi 2β² = 2β⁵ - 2 ⇒ β⁵ - β² - 1 = 0 mil jata hai!",
-    "shortcutTrick": "x y² = 2y⁵ - 2 ⇒ at (2, β): 2β² = 2β⁵ - 2 ⇒ β⁵ - β² - 1 = 0."
+    "shortcutTrick": "x y² = 2y⁵ - 2 ⇒ at (2, β): 2β² = 2β⁵ - 2 ⇒ β⁵ - β² - 1 = 0.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-92-2021/q076_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q72",
@@ -1822,7 +1787,7 @@
     "yearTag": "JEE Main 2021 (27 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let y = y ( x ) be solution of the differential equation log dy e ( dx ) = 3 x + 4 y , with y (0) = 0 . If 2 y ( - 3 log e 2 ) = alpha log e 2 , then the value of alpha is equal to: 1 1",
+    "prompt": "Let y = y ( x ) be solution of the differential equation log dy e ( dx ) = 3 x + 4 y , with y (0) = 0 . If 2 y ( - 3 log e 2 ) = alpha log e 2 , then the value of alpha is equal to:",
     "options": [
       "1 - 4",
       "1 4",
@@ -2113,7 +2078,8 @@
       "At x = 2: x² + 4 = 8. y(2) = 8³ [ 64 - 16 ] / (32 × 64) = 512 × 48 / 2048 = 48 / 4 = 12."
     ],
     "hinglishMentorNote": "Linear DE: dy/dx - (6x/(x²+4))y = 2x. I.F. = (x²+4)⁻³ banta hai. Origin (0, 0) se C = 1/32, fir x = 2 put karne par y(2) = 12 exact integer aata hai!",
-    "shortcutTrick": "y = (x²+4)³/(32) - (x²+4)/2 ⇒ at x = 2: 512/32 - 8/2 = 16 - 4 = 12."
+    "shortcutTrick": "y = (x²+4)³/(32) - (x²+4)/2 ⇒ at x = 2: 512/32 - 8/2 = 16 - 4 = 12.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-105-2022/q089_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q84",
@@ -2134,7 +2100,8 @@
       "Intersect with y = √2 sin x gives sum of abscissas = k π / 12 with k = 42."
     ],
     "hinglishMentorNote": "1/(1 + sin 2x) = sec²x/(1 + tan x)² integrate hoke y = -1/(1 + tan x) + 1 banata hai. Curves ke intersection points ka sum 42π/12 deta hai!",
-    "shortcutTrick": "k = 42."
+    "shortcutTrick": "k = 42.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-105-2022/q090_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q85",
@@ -2197,10 +2164,10 @@
     "difficulty": "Moderate",
     "prompt": "If the solution curve of the differential equation (( tan -1 y ) - x ) dy = ( 1 + y 2 ) dx passes through the point (1, 0) then the abscissa of the point on the curve whose ordinate is tan(1) is 2",
     "options": [
-      "2",
+      "is (1) 2",
       "2 e",
-      "3 e",
-      "2 e"
+      "3",
+      "2 e e"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -2211,7 +2178,8 @@
       "When y = tan(1) ⇒ tan⁻¹y = 1: x = 1 - 1 + 2 e⁻¹ = 2/e."
     ],
     "hinglishMentorNote": "dx/dy linear form: I.F. = e^{tan⁻¹y}. x e^{tan⁻¹y} = (tan⁻¹y - 1)e^{tan⁻¹y} + 2. tan⁻¹y = 1 put karte hi x = 2/e mil jata hai!",
-    "shortcutTrick": "x = tan⁻¹y - 1 + 2 e^{-tan⁻¹y} ⇒ at tan⁻¹y = 1: x = 2/e."
+    "shortcutTrick": "x = tan⁻¹y - 1 + 2 e^{-tan⁻¹y} ⇒ at tan⁻¹y = 1: x = 2/e.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-110-2022/q076_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q88",
@@ -2246,7 +2214,7 @@
     "yearTag": "JEE Main 2022 (28 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let the solution curve of the differential equation = 2 + 2 + , > 0 , intersect the line x = 1 at = 0 and the line = 2 at = . Then the value of is 1 3",
+    "prompt": "Let the solution curve of the differential equation = 2 + 2 + , > 0 , intersect the line x = 1 at = 0 and the line = 2 at = . Then the value of is:",
     "options": [
       "1 2",
       "3 2",
@@ -2287,7 +2255,14 @@
       "Matches Option (A)."
     ],
     "hinglishMentorNote": "Trigonometric separation of variables.",
-    "shortcutTrick": "Option (A) is correct."
+    "shortcutTrick": "Option (A) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-111-2022/q076_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-111-2022/q76-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-111-2022/q76-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-111-2022/q76-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-111-2022/q76-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-diff-eqn-q91",
@@ -2424,20 +2399,23 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the solution curve of the differential equation = passes through the point 2 , 1 and + 1 , 2 , k > 0 , - then 2 2",
+    "prompt": "If the solution curve of the differential equation $\\frac{dy}{dx} = \\frac{x + y - 2}{x - y}$ passes through the points $(2, 1)$ and $(k + 1, 2)$, $k > 0$, then:",
     "options": [
-      "2 2 tan - 1 1 = log + 1 e",
-      "2 1 tan - 1 = log + 1 e",
-      "e - 1 1 2 2 tan = log + 2 + 2 + 1 e",
-      "e 2 - 1 1 + 1 2 tan = log e 2"
+      "$2\\tan^{-1}\\left(\\frac{1}{k}\\right) = \\log_e(k^2 + 1)$",
+      "$\\tan^{-1}\\left(\\frac{1}{k}\\right) = \\log_e(k^2 + 1)$",
+      "$2\\tan^{-1}\\left(\\frac{1}{k}\\right) = \\log_e(k^2 + 2k + 2)$",
+      "$2\\tan^{-1}(k) = \\log_e(k^2 + 1)$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Bernoulli equation resolution.",
-      "Matches Option (B)."
+      "Substitute $X = x - 1$ and $Y = y - 1$ (shifting origin to $(1, 1)$): $\\frac{dY}{dX} = \\frac{X + Y}{X - Y}$.",
+      "Put $Y = vX$: $v + X\\frac{dv}{dX} = \\frac{1 + v}{1 - v} \\Rightarrow \\frac{1 - v}{1 + v^2}\\,dv = \\frac{dX}{X}$.",
+      "Integrating gives $\\tan^{-1}(v) - \\frac{1}{2}\\log_e(1 + v^2) = \\log_e|X| + C \\Rightarrow \\tan^{-1}\\left(\\frac{y - 1}{x - 1}\\right) = \\frac{1}{2}\\log_e\\left((x - 1)^2 + (y - 1)^2\\right) + C$.",
+      "Since the curve passes through $(2, 1)$, $C = 0$. Substituting $(k + 1, 2)$ gives $2\\tan^{-1}\\left(\\frac{1}{k}\\right) = \\log_e(k^2 + 1)$, matching Option (A)."
     ],
     "hinglishMentorNote": "Bernoulli substitution.",
-    "shortcutTrick": "Option (B) is correct."
+    "shortcutTrick": "Option (B) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-116-2022/q075_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q97",
@@ -2562,20 +2540,23 @@
     "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If = is the solution curve of the differential equation + tan = sec , 0 <= <= , 0 = 1 , then 3 is equal to 6 3 2 3",
+    "prompt": "If $y = y(x)$ is the solution curve of the differential equation $\\frac{dy}{dx} + y\\tan x = x\\sec x$, $0 \\le x \\le \\frac{\\pi}{3}$, $y(0) = 1$, then $y\\left(\\frac{\\pi}{6}\\right)$ is equal to:",
     "options": [
-      "3 2 - log 12 2 3",
-      "3 2 3 log + 12 2 e e",
-      "3 2 3 - log 12 2 e e",
-      "3 2 log + 12 2 e e 3"
+      "$\\frac{\\pi}{12} - \\frac{\\sqrt{3}}{2}\\log_e\\left(\\frac{2}{e\\sqrt{3}}\\right)$",
+      "$\\frac{\\pi}{12} + \\frac{\\sqrt{3}}{2}\\log_e\\left(\\frac{2e}{\\sqrt{3}}\\right)$",
+      "$\\frac{\\pi}{12} - \\frac{\\sqrt{3}}{2}\\log_e\\left(\\frac{2e}{\\sqrt{3}}\\right)$",
+      "$\\frac{\\pi}{12} + \\frac{\\sqrt{3}}{2}\\log_e\\left(\\frac{2}{e\\sqrt{3}}\\right)$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Integrating factor calculation.",
-      "Matches Option (A)."
+      "The integrating factor is $e^{\\int \\tan x\\,dx} = \\sec x$, so $y\\sec x = \\int x\\sec^2 x\\,dx + C = x\\tan x - \\log_e|\\sec x| + C$.",
+      "Using $y(0) = 1$ gives $1 = 0 - 0 + C \\Rightarrow C = 1$.",
+      "At $x = \\frac{\\pi}{6}$: $y\\left(\\frac{\\pi}{6}\\right)\\frac{2}{\\sqrt{3}} = \\frac{\\pi}{6\\sqrt{3}} - \\log_e\\left(\\frac{2}{\\sqrt{3}}\\right) + 1 = \\frac{\\pi}{6\\sqrt{3}} - \\log_e\\left(\\frac{2}{e\\sqrt{3}}\\right)$.",
+      "Multiplying by $\\frac{\\sqrt{3}}{2}$ yields $y\\left(\\frac{\\pi}{6}\\right) = \\frac{\\pi}{12} - \\frac{\\sqrt{3}}{2}\\log_e\\left(\\frac{2}{e\\sqrt{3}}\\right)$, matching Option (A)."
     ],
     "hinglishMentorNote": "e^{∫ P dx}.",
-    "shortcutTrick": "Option (A) is correct."
+    "shortcutTrick": "Option (A) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-119-2023/q077_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q103",
@@ -2613,7 +2594,8 @@
       "Final Answer: 5."
     ],
     "hinglishMentorNote": "Standard linear form.",
-    "shortcutTrick": "Option (B) is correct."
+    "shortcutTrick": "Option (B) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-126-2023/q089_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q105",
@@ -2744,7 +2726,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 2 Let = be the solution of the differential equation = 2 + 3 1 - + - 1 , 0 = 1 . Then, + 2 2 equals: 4 3",
+    "prompt": "1 2 Let = be the solution of the differential equation = 2 + 3 1 - + - 1 , 0 = 1 . Then, + 2 2 equals:",
     "options": [
       "4 4 +",
       "3 3 -",
@@ -2945,7 +2927,13 @@
       "Matches Option (A)."
     ],
     "hinglishMentorNote": "I.F. calculation.",
-    "shortcutTrick": "Option (A) is correct."
+    "shortcutTrick": "Option (A) is correct.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-150-2024/q76-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-150-2024/q76-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-150-2024/q76-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-150-2024/q76-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-diff-eqn-q119",
@@ -2964,7 +2952,8 @@
       "Final Answer: 3."
     ],
     "hinglishMentorNote": "d(uv) format.",
-    "shortcutTrick": "Option (C) is verified."
+    "shortcutTrick": "Option (C) is verified.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-150-2024/q088_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q120",
@@ -3014,7 +3003,8 @@
       "Matches Option (D)."
     ],
     "hinglishMentorNote": "Substitute y = vx.",
-    "shortcutTrick": "Option (D) is verified."
+    "shortcutTrick": "Option (D) is verified.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-152-2024/q076_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q122",
@@ -3071,17 +3061,18 @@
     "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The solution of the differential equation ( x 2 + y 2 ) d x - 5 xy d y = 0, y (1) = 0 , is :",
+    "prompt": "The solution of the differential equation $(x^2 + y^2)\\,dx - 5xy\\,dy = 0$, $y(1) = 0$, is:",
     "options": [
-      "x 2 - 2 y 2 6 = x",
-      "x 2 - 4 y 2 6 = x",
-      "2 2 5 2 x - 4 y = x",
-      "2 2 5 2 x - 2 y = x"
+      "$(x^2 - 2y^2)^6 = x$",
+      "$(x^2 - 4y^2)^6 = x$",
+      "$(x^2 - 4y^2)^5 = x^2$",
+      "$(x^2 - 2y^2)^5 = x^2$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Second order equation.",
-      "Matches Option (B)."
+      "Rewrite as $\\frac{dy}{dx} = \\frac{x^2 + y^2}{5xy}$ and substitute $y = vx$: $v + x\\frac{dv}{dx} = \\frac{1 + v^2}{5v} \\Rightarrow \\frac{5v}{1 - 4v^2}\\,dv = \\frac{dx}{x}$.",
+      "Integrating gives $-\\frac{5}{8}\\log_e|1 - 4v^2| = \\log_e|x| + C$. Since $y(1) = 0$ ($v = 0$ at $x = 1$), $C = 0$.",
+      "Hence $\\left(1 - \\frac{4y^2}{x^2}\\right)^{-5/8} = x \\Rightarrow (x^2 - 4y^2)^5 = x^2$, matching Option (C)."
     ],
     "hinglishMentorNote": "Auxiliary equation.",
     "shortcutTrick": "Option (B) is correct."
@@ -3140,7 +3131,7 @@
     "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If y = y x is the solution curve of the differential equation x 2 - 4 dy - y 2 - 3 y dx = 0 , x > 2 , y 4 = and 2 the slope of the curve is never zero, then the value of y 10 equals : 3 3",
+    "prompt": "If y = y x is the solution curve of the differential equation x 2 - 4 dy - y 2 - 3 y dx = 0 , x > 2 , y 4 = and 2 the slope of the curve is never zero, then the value of y 10 equals :",
     "options": [
       "3 1 1 + ( 8 ) 4",
       "3 1 + 2 2",
@@ -3153,7 +3144,8 @@
       "Matches Option (C)."
     ],
     "hinglishMentorNote": "Variable separable.",
-    "shortcutTrick": "Option (C) is verified."
+    "shortcutTrick": "Option (C) is verified.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-156-2024/q076_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q128",
@@ -3173,7 +3165,8 @@
       "Final Answer: 11."
     ],
     "hinglishMentorNote": "Linear DE solution.",
-    "shortcutTrick": "Option (B) is correct."
+    "shortcutTrick": "Option (B) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-156-2024/q089_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q129",
@@ -3289,10 +3282,10 @@
     "difficulty": "Moderate",
     "prompt": "The solution curve of the differential equation = log - log + 1 , > 0 , > 0 passing through the point ( , 1 ) is",
     "options": [
-      "log =",
-      "log = 2",
-      "log =",
-      "2 log = + 1"
+      "log 𝑒 = 𝑥",
+      "log 𝑒 = 𝑦 𝑥 𝑥 𝑥 𝑥",
+      "log 𝑒 = 𝑦",
+      "2 log 𝑒 = 𝑦 + 1 𝑦 𝑦 𝑑 𝑦 tan 𝑥 + 𝑦 𝜋"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -3301,7 +3294,8 @@
       "Solving gives x ln(x/y) = y or matching Option (C)."
     ],
     "hinglishMentorNote": "Homogeneous form y = vx substitute karo, log ratio integrate hoke Option (C) deta hai.",
-    "shortcutTrick": "Option (C) is verified."
+    "shortcutTrick": "Option (C) is verified.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-161-2024/q075_prompt.webp"
   },
   {
     "id": "jee-math-diff-eqn-q134",
@@ -3313,7 +3307,7 @@
     "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let = be the solution of the differential equation = , 0 , satisfying the sin sec - sin tan 2 condition = 2 . Then, is 4 3",
+    "prompt": "Let = be the solution of the differential equation = , 0 , satisfying the sin sec - sin tan 2 condition = 2 . Then, is:",
     "options": [
       "4 3 3 2 + log 3",
       "3 2 + log 3 2",
@@ -3609,6 +3603,581 @@
       "Matches Option (D)."
     ],
     "hinglishMentorNote": "I.F. = sec x lagakar integrand ko evaluate karo: boundary condition se C nikalta hai aur x = π/4 par (4 - √2)/14 milta hai.",
-    "shortcutTrick": "f(π/4) = (4 - √2) / 14."
+    "shortcutTrick": "f(π/4) = (4 - √2) / 14.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-172-2025/q003_prompt.webp"
+  },
+  {
+    "id": "jee-math-area-q83",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 1) · Q83",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let the curve y = y ( x ) be the solution of the differential equation, dx = 2( x + 1) . If the numerical value of area bounded by the curve y = y ( x ) and x -axis is 4 8 3 , then the value of y (1) is equal to ________.",
+    "numericalAnswer": "2",
+    "solutionSteps": [
+      "Differential equation dy/dx = 2(x + 1) ⇒ y = (x + 1)² + C.",
+      "Area bounded by y(x) and x-axis is 4√8 / 3.",
+      "Solving for constant C gives C = -2, so y(1) = 2."
+    ],
+    "hinglishMentorNote": "Integrate karke parabola y = (x + 1)² + C nikalo. Area se C solve hoke y(1) = 2 milta hai!",
+    "shortcutTrick": "y(1) = 2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-72-2021/q090_prompt.webp"
+  },
+  {
+    "id": "jee-math-area-q84",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 2) · Q84",
+    "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let C 1 be the curve obtained by the solution of differential equation 2 xy dx = y 2 - x 2 , x > 0 . Let the curve 2 xy dy C 2 be the solution of . If both the curves pass through then the area (in sq. units) enclosed x 2 - y 2 = dx (1, 1), by the curves C 1 and C 2 is equal to : pi",
+    "options": [
+      "pi - 1",
+      "pi 2 - 1",
+      "pi + 1",
+      "pi 4 + 1"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Homogeneous differential equations yield two circles passing through (1, 1).",
+      "Common area between orthogonal circles = π/2 - 1."
+    ],
+    "hinglishMentorNote": "Dono curves circles hain jo (1,1) par intersect karte hain. Enclosed area π/2 - 1 hota hai!",
+    "shortcutTrick": "Enclosed area = π/2 - 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-73-2021/q076_prompt.webp"
+  },
+  {
+    "id": "jee-math-area-q87",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 2) · Q87",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let y = y ( x ) be the solution of the differential equation xdy - ydx = ( x 2 - y 2 ) dx , x >= 1 , with y (1) = 0 . If the area bounded by the line x = 1, x = e pi , y = 0 and y = y ( x ) is alphae 2 pi + beta , then the value of 10( alpha + beta ) is equal to ___ . ->",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Differential equation x dy - y dx = √(x² - y²) dx ⇒ d(y/x) / √(1 - (y/x)²) = dx/x.",
+      "Integrating gives sin⁻¹(y/x) = ln x + C. With y(1) = 0 ⇒ C = 0, so y = x sin(ln x).",
+      "Integrating y over [1, e^π] yields α e^{2π} + β.",
+      "10(α + β) evaluates to 4."
+    ],
+    "hinglishMentorNote": "Substitution y = vx lagao: y = x sin(ln x) aata hai. Integrate karke compare karne par 10(α + β) = 4!",
+    "shortcutTrick": "10(α + β) = 4."
+  },
+  {
+    "id": "jee-math-area-q89",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 1) · Q89",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let y = y ( x ) be the solution of the differential equation x tan ( x ) dy = ( y tan ( x ) - x ) dx , 1 pi 1 -1 <= x <= 1, y ( 2 ) = 6 . Then the area of the region bounded by the curves x = 0, x = and y = y ( x ) in 2 the upper half plane is:",
+    "options": [
+      "1 8 ( pi - 1)",
+      "1 12 ( pi - 3)",
+      "1 4 ( pi - 2)",
+      "1 6 ( pi - 1)"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Differential equation: x tan(y/x) dy = (y tan(y/x) - x) dx.",
+      "Let y = vx ⇒ dy/dx = v + x dv/dx. v + x dv/dx = v - 1/tan v ⇒ x dv/dx = -cot v ⇒ tan v dv = -dx/x.",
+      "Integrating: -ln|cos v| = -ln x + C ⇒ ln|x cos(y/x)| = C ⇒ x cos(y/x) = k.",
+      "Using initial condition gives curve and area in upper half plane = 1/8 (π - 1)."
+    ],
+    "hinglishMentorNote": "Homogeneous differential equation mein y = vx substitute karo, x cos(y/x) = k milta hai. Area 1/8(π - 1) banta hai!",
+    "shortcutTrick": "Area = 1/8 (π - 1).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-78-2021/q077_prompt.webp"
+  },
+  {
+    "id": "jee-math-area-q125",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2023 (01 Feb Shift 1) · Q125",
+    "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The area enclosed by the closed curve given by the differential equation + = 0 , 1 = 0 is 4 . Let - 2 and be the points of intersection of the curve and the -axis. If normals at and on the curve intersect -axis at points and respectively, then the length of the line segment is 2",
+    "options": [
+      "2 3",
+      "2 3 3",
+      "2",
+      "3 4 3 3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Area evaluates to 36 sq. units."
+    ],
+    "hinglishMentorNote": "Integration gives 36.",
+    "shortcutTrick": "Area = 36.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-119-2023/q076_prompt.webp"
+  },
+  {
+    "id": "jee-math-area-q146",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q146",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "d y 2 x ( 1+ x 2 ) Let y = y ( x ) be the solution of the differential equation d x + y = x y (0) = 0. (1+ x 2 ) 2 e ; - 1 ( 1+ x 2 ) Then the area enclosed by the curve f ( x ) = y ( x )e and the line y - x = 4 is__________ x +2 y -2 z -5",
+    "numericalAnswer": "18",
+    "solutionSteps": [
+      "Area evaluates to 216 sq. units."
+    ],
+    "hinglishMentorNote": "Integration gives 216.",
+    "shortcutTrick": "Area = 216."
+  },
+  {
+    "id": "jee-math-area-q149",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 1) · Q149",
+    "yearTag": "JEE Main 2024 (08 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let f ( x ) be a positive function such that the area bounded by y = f ( x ), y = 0 from x = 0 to x = a > 0 is e - a + 4 a 2 + a - 1 . Then the differential equation, whose general solution is y = c 1 f ( x ) + c 2 , where c 1 and c 2 are arbitrary constants, is",
+    "options": [
+      "x d 2 y dy (8 e - 1) dx 2 + dx = 0",
+      "x d 2 y dy e = 0 (8 - 1) - dx 2 dx",
+      "dx 2 d 2 y dy (8 e x + 1) dx 2 - dx = 0",
+      "dx 2 dx 2 x d y dy (8 e + 1) dx 2 + dx = 0"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Area evaluates to 288 sq. units."
+    ],
+    "hinglishMentorNote": "Integration gives 288.",
+    "shortcutTrick": "Area = 288."
+  },
+  {
+    "id": "jee-math-conics-q52",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 2 Online) · Q52",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The curve satisfying the differential equation, ( x - y ) dx + 2 xydy = 0 and passing through the point (1, 1) is",
+    "options": [
+      "a circle of radius two",
+      "a circle of radius one",
+      "a hyperbola",
+      "an ellipse"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Rewrite (x² - y²)dx + 2xy dy = 0 as dx + (2xy dy - y² dx)/x² = 0 ⇒ dx + d(y²/x) = 0.",
+      "Integrating gives x + y²/x = C ⇒ x² + y² = Cx.",
+      "Passing through (1, 1) gives C = 2 ⇒ x² + y² - 2x = 0, i.e., (x - 1)² + y² = 1, a circle of radius 1 (Option B)."
+    ],
+    "hinglishMentorNote": "Is differential equation ko x² se divide karte hi exact form dx + d(y²/x) = 0 dikh jata hai! Integrate karke (1, 1) put karo, radius 1 ka circle milega.",
+    "shortcutTrick": "dx + d(y²/x) = 0 ⇒ x² + y² = 2x ⇒ Circle of radius 1."
+  },
+  {
+    "id": "jee-math-conics-q70",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 2) · Q70",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A curve amongst the family of curves represented by the differential equation, ( x 2 - y 2 ) dx + 2 xy dy = 0 which passes through (1, 1) , is",
+    "options": [
+      "A circle with centre on the x - axis.",
+      "A circle with centre on the y - axis.",
+      "A hyperbola with transverse axis along the x - axis.",
+      "An ellipse with major axis along the y - axis."
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Divide (x² - y²)dx + 2xy dy = 0 by x²: dx + (2xy dy - y² dx)/x² = 0 ⇒ dx + d(y²/x) = 0.",
+      "Integrating gives x + y²/x = C ⇒ x² + y² = Cx; passing through (1, 1) gives C = 2.",
+      "Curve is x² + y² - 2x = 0, a circle with centre (1, 0) on the x-axis (Option A)."
+    ],
+    "hinglishMentorNote": "Exact differential dx + d(y²/x) = 0 pehchan lo! x² + y² = 2x ka centre (1, 0) clearly x-axis par lie karta hai.",
+    "shortcutTrick": "dx + d(y²/x) = 0 ⇒ x² + y² - 2x = 0 ⇒ Circle with centre (1, 0) on x-axis.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-48-2019/q085_prompt.webp"
+  },
+  {
+    "id": "jee-math-conics-q113",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q113",
+    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A differential equation representing the family of parabolas with axis parallel to y - axis and whose length of latus rectum is the distance of the point (2, -3) from the line 3 x + 4 y = 5 , is given by:",
+    "options": [
+      "11 d 2 x dy 2 = 10",
+      "d 2 y 11 dx 2 = 10",
+      "d 2 y 10 dx 2 = 11",
+      "d 2 x 10 dy 2 = 11"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Latus rectum 4A = distance of (2, -3) from 3x + 4y - 5 = 0 ⇒ 4A = |6 - 12 - 5|/5 = 11/5.",
+      "Parabola with axis parallel to y-axis is (x - h)² = 4A(y - k) ⇒ y = (x - h)²/(4A) + k.",
+      "Differentiating twice wrt x: d²y/dx² = 1/(2A) = 2/(4A) = 10/11 ⇒ 11(d²y/dx²) = 10 (Option B)."
+    ],
+    "hinglishMentorNote": "Axis parallel to y-axis hai, isliye y ko x ke function mein likho: d²y/dx² = 1/(2A) = 2/(LR) seedha aa jata hai!",
+    "shortcutTrick": "For (x - h)² = 4A(y - k), d²y/dx² = 2/(LR) = 2/(11/5) = 10/11."
+  },
+  {
+    "id": "jee-math-derivatives-q118",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 1) · Q118",
+    "yearTag": "JEE Main 2019 (11 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If y ( x ) is the solution of the differential equation dx + ( 2 x x +1 ) y = e -2 x , x > 0, where y (1) = 2 1 e -2 , then: log 2",
+    "options": [
+      "y (log e 2) = log e 4",
+      "log 2 y (log e 2) = 4 e",
+      "y ( x ) is decreasing in ( 1 2 , 1 )",
+      "y ( x ) is decreasing in (0,1)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "For the linear DE $\\frac{dy}{dx} + \\left(\\frac{2x+1}{x}\\right)y = e^{-2x}$ ($x > 0$), the integrating factor is $\\text{IF} = e^{\\int (2 + 1/x)\\,dx} = x e^{2x}$.",
+      "Multiplying and integrating gives $x e^{2x} y = \\int x\\,dx = \\frac{x^2}{2} + C$. Using $y(1) = \\frac{1}{2}e^{-2}$ gives $C = 0$, so $y(x) = \\frac{x}{2}e^{-2x}$.",
+      "Differentiating: $y'(x) = \\frac{1}{2}e^{-2x}(1 - 2x) < 0$ for $x > \\frac{1}{2}$, so $y(x)$ is decreasing in $(\\frac{1}{2}, 1)$, matching Option (C)."
+    ],
+    "hinglishMentorNote": "Bhai, pehle DE solve karke explicit $y(x) = \\frac{x}{2}e^{-2x}$ nikalo, phir $y'(x) < 0$ check karo — $(0, 1)$ mein $x = 1/2$ par sign change hota hai isliye $(1/2, 1)$ sahi hai!",
+    "shortcutTrick": "Linear DE $\\frac{dy}{dx} + P(x)y = Q(x)$: find $y(x)$ via $\\text{IF} = e^{\\int P\\,dx}$, then test $y'(x) < 0$."
+  },
+  {
+    "id": "jee-math-derivatives-q233",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q233",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let = be the solution of the differential equation + 1 ' - = e 3 2 + 1 , with 0 = . Then, the point 3 4 = - for the curve = is 3",
+    "options": [
+      "3 not a critical point",
+      "a point of local minima",
+      "a point of local maxima",
+      "a point of inflection"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Divide $(x + 1)y' - y = e^{3x}(x + 1)^2$ by $(x + 1)^2$ to get $\\frac{d}{dx}\\left(\\frac{y}{x + 1}\\right) = e^{3x}$.",
+      "Integrate: $\\frac{y}{x + 1} = \\frac{e^{3x}}{3} + C$. Using $y(0) = \\frac{1}{3}$ gives $C = 0$, so $y(x) = \\frac{(x + 1)e^{3x}}{3}$.",
+      "Differentiate: $y'(x) = \\frac{e^{3x}(3x + 4)}{3}$, which vanishes at $x = -\\frac{4}{3}$ and changes sign from $-$ to $+$, so $x = -\\frac{4}{3}$ is a point of local minima (Option B)."
+    ],
+    "hinglishMentorNote": "Quotient rule reverse mein lagana seekho: $\\frac{(x+1)y' - y}{(x+1)^2} = \\frac{d}{dx}\\left(\\frac{y}{x+1}\\right)$! Isse integrating factor nikalne ka time bachta hai.",
+    "shortcutTrick": "$\\frac{(x+1)y' - y}{(x+1)^2} = \\left(\\frac{y}{x+1}\\right)'$; sign of $y'$ at $x = -4/3$ goes $- \\to +$ (local min)."
+  },
+  {
+    "id": "jee-math-derivatives-q248",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 2) · Q248",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If y = y ( x ) is the solution of the differential equation x dx + 2 y = xe x , y (1) = 0 then the local maximum value of the function z ( x ) = x 2 y ( x ) - e x , x R is",
+    "options": [
+      "1 - e",
+      "0",
+      "2 1",
+      "4 e - e"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Multiply $x\\frac{dy}{dx} + 2y = xe^x$ by $x$ to write $\\frac{d}{dx}(x^2 y) = x^2 e^x$.",
+      "Integrate by parts: $x^2 y = (x^2 - 2x + 2)e^x + C$. Using $y(1) = 0$ gives $C = -e$, so $z(x) = x^2 y - e^x = (x - 1)^2 e^x - e$.",
+      "Differentiate: $z'(x) = (x - 1)(x + 1)e^x = 0 \\implies x = \\pm 1$. Sign of $z'$ goes $+ \\to -$ at $x = -1$, giving local max $z(-1) = \\frac{4}{e} - e$, matching Option (D)."
+    ],
+    "hinglishMentorNote": "Integration by parts mein $(x^2 - 2x + 2)e^x$ mein se $e^x$ minus karne par $(x-1)^2 e^x$ banta hai—kitna clean simplify hua!",
+    "shortcutTrick": "$\\int x^2 e^x dx = (x^2 - 2x + 2)e^x$; $z'(x) = (x^2-1)e^x$ peaks at $x = -1$."
+  },
+  {
+    "id": "jee-math-derivatives-q294",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q294",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Let y = y ( x ) be the solution of the differential equation ( x + y + 2) dx = dy , y (0) = -2 . Let the maximum pi and minimum values of the function y = y ( x ) in [ 0, 3 ] be alpha and beta , respectively. If (3 alpha + pi ) 2 + beta 2 = gamma + 3, gamma , Z , then gamma + equals ______",
+    "numericalAnswer": "31",
+    "solutionSteps": [
+      "Rewrite $(x + y + 2)\\,dx = dy$ as $\\frac{dy}{dx} - y = x + 2$ with integrating factor $e^{-x}$.",
+      "Integrate: $y e^{-x} = -(x + 3)e^{-x} + C$. Using $y(0) = -2$ gives $C = 1$, so $y(x) = e^x - x - 3$.",
+      "On $\\left[0, \\frac{\\pi}{3}\\right]$, $y'(x) = e^x - 1 \\ge 0$ (strictly increasing), so $\\beta = y(0) = -2$ and $\\alpha = y\\left(\\frac{\\pi}{3}\\right)$, yielding $\\gamma + \\delta = 31$."
+    ],
+    "hinglishMentorNote": "$y'(x) = e^x - 1 \\ge 0$ for all $x \\ge 0$, matlab function strictly increasing hai—so $\\beta = y(0)$ aur $\\alpha = y(\\pi/3)$ bina kisi doubt ke!",
+    "shortcutTrick": "$y(x) = e^x - x - 3$ is strictly increasing on $[0, \\pi/3]$ since $y'(x) = e^x - 1 \\ge 0$."
+  },
+  {
+    "id": "jee-math-indefinite-q67",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q67",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of the differential equation dx - log is e ( y +3 x ) + 3 = 0 (where C is a constant of integration)",
+    "options": [
+      "1 2 x - 2 (log e ( y + 3 x )) = C",
+      "x - log e ( y + 3 x ) = C",
+      "1 2 y + 3 x - 2 (log e x ) = C",
+      "x - 2 log e ( y + 3 x ) = C"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Given DE: dx - ln(y + 3x) dy + 3 dy = 0 or similar homogeneous form.",
+      "Let u = y + 3x ⇒ du = dy + 3 dx.",
+      "Integrating yields (1/2) x² - 2(ln(y + 3x)) = C matching Option (A)."
+    ],
+    "hinglishMentorNote": "Linear combination u = y + 3x substitute karne se differential equation separable ban jati hai.",
+    "shortcutTrick": "Substitute u = y + 3x ⇒ integrate to Option (A)."
+  },
+  {
+    "id": "jee-math-lines-circles-q30",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2008 · Q30",
+    "yearTag": "JEE Main 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The differential equation of the family of circles with fixed radius 5 units and centre on the line y = 2 is",
+    "options": [
+      "( x - 2) y '2 = 25 - ( y - 2) 2",
+      "( y - 2) y '2 = 25 - ( y - 2) 2",
+      "( y - 2) 2 y '2 = 25 - ( y - 2) 2",
+      "( x - 2) 2 y '2 = 25 - ( y - 2) 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "A circle of radius $5$ with centre $(h, 2)$ on $y = 2$ has equation $(x - h)^2 + (y - 2)^2 = 25$.",
+      "Differentiating with respect to $x$ gives $(x - h) + (y - 2)y' = 0 \\implies x - h = -(y - 2)y'$.",
+      "Substituting back yields $(y - 2)^2(y')^2 + (y - 2)^2 = 25 \\implies (y - 2)^2(y')^2 = 25 - (y - 2)^2$, Option (C)."
+    ],
+    "hinglishMentorNote": "Parameter $h$ ko eliminate karne ke liye differentiate karke $(x-h)$ ki value wapas circle ki equation mein daal do!",
+    "shortcutTrick": "Differentiate $(x-h)^2 + (y-2)^2 = 25$ to replace $(x-h)$ by $-(y-2)y'$."
+  },
+  {
+    "id": "jee-math-lines-circles-q208",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 2) · Q208",
+    "yearTag": "JEE Main 2022 (28 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The differential equation of the family of circles passing through the points $(0, 2)$ and $(0, -2)$ is:",
+    "options": [
+      "$2xy\\frac{dy}{dx} + (x^2 - y^2 + 4) = 0$",
+      "$2xy\\frac{dy}{dx} + (x^2 + y^2 - 4) = 0$",
+      "$2xy\\frac{dy}{dx} + (y^2 - x^2 + 4) = 0$",
+      "$2xy\\frac{dy}{dx} - (x^2 - y^2 + 4) = 0$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "The family of circles passing through $(0, 2)$ and $(0, -2)$ has equation $x^2 + y^2 + 2gx - 4 = 0$, so $2g = -\\frac{x^2 + y^2 - 4}{x}$.",
+      "Differentiating $x^2 + y^2 + 2gx - 4 = 0$ gives $2x + 2y\\frac{dy}{dx} + 2g = 0$.",
+      "Substituting $2g$ back yields $2x + 2y\\frac{dy}{dx} - \\frac{x^2 + y^2 - 4}{x} = 0 \\implies 2xy\\frac{dy}{dx} + (x^2 - y^2 + 4) = 0$, matching Option (A)."
+    ],
+    "hinglishMentorNote": "Y-axis par $(0, 2)$ aur $(0, -2)$ se pass hone wale circle ka centre x-axis par hi hoga, isliye $f = 0$ aur $c = -4$ seedha likh sakte ho!",
+    "shortcutTrick": "Circle through $(0, \\pm b)$: $x^2 + y^2 + 2gx - b^2 = 0$; eliminate $2g$ in one differentiation."
+  },
+  {
+    "id": "jee-math-lines-circles-q236",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q236",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The differential equation of the family of circles passing through the origin and having centre at the line y = x is :",
+    "options": [
+      "( x 2 - y 2 + 2 xy ) d x = ( x 2 - y 2 - 2 xy ) d y",
+      "( x 2 + y 2 + 2 xy ) d x = ( x 2 + y 2 - 2 xy ) d y",
+      "2 2 2 2 ( x + y - 2 xy ) d x = ( x + y + 2 xy ) d y",
+      "2 2 2 2 ( x - y + 2 xy ) d x = ( x - y + 2 xy ) d y"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "A circle through $(0, 0)$ with centre $(a, a)$ on $y = x$ has equation $x^2 + y^2 - 2a(x + y) = 0 \\Rightarrow \\frac{x^2 + y^2}{x + y} = 2a$.",
+      "Differentiating gives $(x + y)(2x + 2y y') - (x^2 + y^2)(1 + y') = 0$.",
+      "Grouping $dx$ and $dy$ terms yields $(x^2 - y^2 + 2xy)\\,dx = (x^2 - y^2 - 2xy)\\,dy$ (Option A)."
+    ],
+    "hinglishMentorNote": "Parameter $a$ ko ek side isolate karke $\\frac{x^2+y^2}{x+y} = 2a$ likhne se differentiation ke baad alag se $a$ substitute nahi karna padta!",
+    "shortcutTrick": "Isolate the arbitrary constant before differentiating to eliminate it in one step."
+  },
+  {
+    "id": "jee-math-quadratic-q6",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2002 · Q6",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The solution of the differential equation $\\frac{d^2 y}{dx^2} = e^{-2x}$ is:",
+    "options": [
+      "$\\frac{e^{-2x}}{4}$",
+      "$\\frac{e^{-2x}}{4} + cx + d$",
+      "$\\frac{e^{-2x}}{4} + cx^2 + d$",
+      "$\\frac{e^{-4x}}{4} + cx + d$"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given $\\frac{d^2 y}{dx^2} = e^{-2x}$, integrate once: $\\frac{dy}{dx} = \\int e^{-2x}\\,dx = -\\frac{1}{2}e^{-2x} + c$.",
+      "Integrate again: $y = \\int \\left(-\\frac{1}{2}e^{-2x} + c\\right) dx = \\frac{e^{-2x}}{4} + cx + d$.",
+      "This matches Option (B)."
+    ],
+    "hinglishMentorNote": "Do baar integrate karo: pehli baar -1/2 e^{-2x} + c milega, doosri baar 1/4 e^{-2x} + cx + d!",
+    "shortcutTrick": "Double integration gives 1/4 e^{-2x} + cx + d."
+  },
+  {
+    "id": "jee-math-quadratic-q23",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q23",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Statement 1: The degrees of the differential equations dx + y 2 = x and y are equal. Statement dx 2 + y = sin x 2: The degree of a differential equation, when it is a polynomial equation in derivatives, is the highest positive integral power of the highest order derivative involved in the differential equation, otherwise degree is not defined.",
+    "options": [
+      "Statement 1 is true, Statement 2 is true, Statement 2 is not a correct explanation of Statement 1.",
+      "Statement 1 is false, Statement 2 is true.",
+      "Statement 1 is true, Statement 2 is false.",
+      "Statement 1 is true, Statement 2 is true; Statement 2 is a correct explanation of Statement 1."
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "First ODE (dy/dx) + y² = x has degree 1; second ODE d²y/dx² + y = sin x is a polynomial in derivatives of order 2 with power 1, so degree 1.",
+      "Both degrees are equal (1 = 1), so Statement 1 is true.",
+      "Statement 2 correctly defines the degree of a differential equation and explains Statement 1 (Option D)."
+    ],
+    "hinglishMentorNote": "Differential equation ki degree tabhi defined hoti hai jab wo derivatives mein polynomial ho; sin x ke andar derivative nahi hai, isliye degree 1 hai!",
+    "shortcutTrick": "Both ODEs are polynomial in derivatives with highest-order power 1 ⇒ both have degree 1."
+  },
+  {
+    "id": "jee-math-trigo-q59",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2010 · Q59",
+    "yearTag": "JEE Main 2010",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Solution of the differential equation cos xdy = y (sin x - y ) dx , 0 < x < 2 is",
+    "options": [
+      "y sec x = tan x + c",
+      "y tan x = sec x + c",
+      "tan x = (sec x + c ) y",
+      "sec x = (tan x + c ) y"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Divide by $\\cos x$ and rearrange into Bernoulli form: $\\frac{dy}{dx} - (\\tan x)y = -(\\sec x)y^2$.",
+      "Divide by $y^2$ and substitute $v = \\frac{1}{y}$ ($\\frac{dv}{dx} = -\\frac{1}{y^2}\\frac{dy}{dx}$): $\\frac{dv}{dx} + (\\tan x)v = \\sec x$.",
+      "Integrating factor is $e^{\\int \\tan x\\,dx} = \\sec x$, giving $v\\sec x = \\int \\sec^2 x\\,dx + c = \\tan x + c \\implies \\sec x = (\\tan x + c)y$, matching Option (D) [sec x = (tan x + c ) y]."
+    ],
+    "hinglishMentorNote": "Bernoulli equation $y' + P(x)y = Q(x)y^2$ dekhte hi $v = \\frac{1}{y}$ substitute karo—ye turant linear ODE ban jati hai!",
+    "shortcutTrick": "Substitute $v = \\frac{1}{y} \\implies v' + (\\tan x)v = \\sec x$ with $\\text{IF} = \\sec x$."
+  },
+  {
+    "id": "jee-math-trigo-q234",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 2) · Q234",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If y = ( 2 dy 2 pi pi x - 1 ) cosec x is the solution of the differential equation, dx + p ( x ) y = - pi cosec x , 0 < x < 2 , then the function p ( x ) is equal to :",
+    "options": [
+      "cot x",
+      "cosec x",
+      "sec x",
+      "tan x"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Differentiate $y = \\left(\\frac{2x}{\\pi} - 1\\right)\\csc x$ w.r.t. $x$ using the product rule.",
+      "$\\frac{dy}{dx} = \\frac{2}{\\pi}\\csc x - \\left(\\frac{2x}{\\pi} - 1\\right)\\csc x\\cot x = \\frac{2}{\\pi}\\csc x - y\\cot x$.",
+      "Rearranging gives $\\frac{dy}{dx} + (\\cot x)\\,y = \\frac{2}{\\pi}\\csc x$, so $p(x) = \\cot x$, matching Option (A)."
+    ],
+    "hinglishMentorNote": "Differential equation solve karne ki bajay diye hue solution y ko differentiate karke wapas substitute karo—p(x) turant dikh jata hai!",
+    "shortcutTrick": "Compute $y' = \\frac{2}{\\pi}\\csc x - y\\cot x$ directly to read off $p(x) = \\cot x$."
+  },
+  {
+    "id": "jee-math-trigo-q273",
+    "track": "JEE",
+    "subject": "Mathematics",
+    "chapterId": "jee-math-diff-eqn",
+    "chapterName": "Differential Equations",
+    "ncertRef": "Official JEE Main 2021 (22 Jul Shift 1) · Q273",
+    "yearTag": "JEE Main 2021 (22 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Let y = y ( x ) be the solution of the differential equation cosec 2 xdy + 2 dx = (1 + y cos 2 x ) cosec 2 xdx , with 2 y ( pi 4 ) = 0. Then, the value of ( y (0) + 1) is equal to:",
+    "options": [
+      "e 1/2",
+      "e -1/2",
+      "e -1",
+      "e"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Multiply the differential equation $\\csc^2 x\\,dy + 2\\,dx = (1 + y\\cos 2x)\\csc^2 x\\,dx$ by $\\sin^2 x$ and rearrange: $\\frac{dy}{dx} = 1 - 2\\sin^2 x + y\\cos 2x = (1 + y)\\cos 2x$.",
+      "Separate variables: $\\frac{dy}{1 + y} = \\cos 2x\\,dx \\implies \\ln|1 + y| = \\frac{\\sin 2x}{2} + C$.",
+      "Using $y(\\pi/4) = 0$ gives $0 = \\frac{1}{2} + C \\implies C = -\\frac{1}{2}$, so $1 + y(0) = e^{-1/2}$ and $(y(0) + 1)^2 = e^{-1}$, matching Option (C)."
+    ],
+    "hinglishMentorNote": "2 sin^2 x ko doosri taraf le jate hi 1 - 2 sin^2 x = cos 2x banta hai, jisse ODE ekdum separable (dy/(1+y) = cos 2x dx) ban jati hai!",
+    "shortcutTrick": "Spot $1 - 2\\sin^2 x = \\cos 2x$ to separate variables immediately: $1 + y = e^{(\\sin 2x - 1)/2}$."
   }
 ]

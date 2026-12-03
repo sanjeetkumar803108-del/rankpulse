@@ -198,7 +198,7 @@
     "yearTag": "JEE Main 2004",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The coefficient of the middle term in the binomial expansion in powers of x of (1 + alphax ) 4 and of (1 - alphax ) 6 is the same if alpha equals 5 3",
+    "prompt": "The coefficient of the middle term in the binomial expansion in powers of x of (1 + alphax ) 4 and of (1 - alphax ) 6 is the same if alpha equals:",
     "options": [
       "5 - 3",
       "3 5",
@@ -305,7 +305,7 @@
     "yearTag": "JEE Main 2007",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In the binomial expansion of ( a - b ) n , n >= 5 , the sum of 5 th and 6 th a terms is zero, then b equals 5 6",
+    "prompt": "In the binomial expansion of ( a - b ) n , n >= 5 , the sum of 5 th and 6 th a terms is zero, then b equals:",
     "options": [
       "5 n -4",
       "6 n -5",
@@ -550,19 +550,18 @@
     "yearTag": "JEE Main 2013 (22 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the 7th term in the binomial expansion of ( 3 + 3 ln ) , is equal to 729 , then can be: 84 3 x , x > 0 x",
+    "prompt": "If the $7\\text{th}$ term in the binomial expansion of $\\left(\\frac{3}{\\sqrt[3]{84}} + \\sqrt{3}\\ln x\\right)^9$, $x > 0$, is equal to $729$, then $x$ can be:",
     "options": [
-      "e 2",
-      "e",
-      "e 2",
-      "2 e"
+      "$e^2$",
+      "$e$",
+      "$\\frac{e}{2}$",
+      "$2e$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "T₇ in the expansion is ⁸C₆ a² b⁶ = 729 = 3⁶.",
-      "Given the base has 3^{something} and ln x.",
-      "Equating exponents and taking log leads to ln x = 1 ⇒ x = e.",
-      "Matches Option (B): e."
+      "The $7\\text{th}$ term is $T_7 = \\binom{9}{6}\\left(\\frac{3}{84^{1/3}}\\right)^3 (\\sqrt{3}\\ln x)^6$.",
+      "Simplifying gives $T_7 = 84 \\cdot \\frac{27}{84} \\cdot 27 (\\ln x)^6 = 729(\\ln x)^6$.",
+      "Setting $729(\\ln x)^6 = 729$ gives $(\\ln x)^6 = 1 \\Rightarrow \\ln x = \\pm 1 \\Rightarrow x = e$ or $e^{-1}$. Thus $x = e$ matches Option (B)."
     ],
     "hinglishMentorNote": "7th term ko 729 = 3⁶ se equate karo. Power solve karne par ln x = 1 milta hai, isliye x = e bilkul sahi hai!",
     "shortcutTrick": "T₇ = 729 = 3⁶ ⇒ ln x = 1 ⇒ x = e."
@@ -635,10 +634,10 @@
     "difficulty": "Moderate",
     "prompt": "Three positive numbers form an increasing G . P . If the middle term in this G . P . is doubled, the new numbers are in A . P . Then the common ratio of the G . P . is :",
     "options": [
-      "2 - 3",
-      "2 + 3",
-      "2 + 3",
-      "3 + 2"
+      "2 − √3",
+      "2 + √3",
+      "√2 + √3",
+      "3 + √2 3 4 2 18"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -797,7 +796,7 @@
     "yearTag": "JEE Main 2015 (04 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of coefficients of integral powers of x in the binomial expansion of ( 1 - 2 x ) is 1 50 1 50",
+    "prompt": "The sum of coefficients of integral powers of x in the binomial expansion of ( 1 - 2 x ) is:",
     "options": [
       "1 50 2 ( 2 + 1 )",
       "1 50 2 ( 3 + 1 )",
@@ -1097,7 +1096,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The sum of the co-efficient of all even degree terms in in the expansion of 6 6 + 3 - 1 + - 3 - 1 , > 1 is equal to (1) 2 6 (2) 32 (3) 24 (4) 29 20 20 20 20 20",
+    "prompt": "The sum of the co-efficient of all even degree terms in in the expansion of 6 6 + 3 - 1 + - 3 - 1 , > 1 is equal to (1) 2 6 (2) 32 (3) 24 (4)",
     "numericalAnswer": "3",
     "solutionSteps": [
       "In (x + √(x³ - 1))⁶ + (x - √(x³ - 1))⁶, sum of coefficients of even degree terms is required.",
@@ -1477,7 +1476,7 @@
     "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A ratio of the 5 th term from the beginning to the 5 th term from the end in the binomial expansion of 10 1 1 ( 2 3 + 1 ) is 2(3) 3 1 1",
+    "prompt": "A ratio of the 5 th term from the beginning to the 5 th term from the end in the binomial expansion of 10 1 1 ( 2 3 + 1 ) is 2(3)",
     "options": [
       "1 1 : 4(16) 3",
       "1 4(36) 3 : 1",
@@ -1881,7 +1880,7 @@
     "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let A denote the event that a 6 -digit integer formed by 0, 1, 2, 3, 4, 5, 6 without repetitions, be divisible by 3 . Then probability of event A is equal to : 9 4",
+    "prompt": "Let A denote the event that a 6 -digit integer formed by 0, 1, 2, 3, 4, 5, 6 without repetitions, be divisible by 3 . Then probability of event A is equal to :",
     "options": [
       "9 56",
       "4 9",
@@ -2303,7 +2302,7 @@
     "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A seven digit number is formed using digits 3, 3, 4, 4, 4, 5, 5 . The probability, that number so formed is divisible by 2 , is 4 3",
+    "prompt": "A seven digit number is formed using digits 3, 3, 4, 4, 4, 5, 5 . The probability, that number so formed is divisible by 2 , is:",
     "options": [
       "4 7",
       "3 7",
@@ -2471,7 +2470,7 @@
     "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The remainder on dividing 1 + 3 + 3 2 + 3 3 + + 3 2021 by 50 is _____. 2 2",
+    "prompt": "The remainder on dividing 1 + 3 + 3 2 + 3 3 + + 3 2021 by 50 is _____.",
     "numericalAnswer": "4",
     "solutionSteps": [
       "Sum of GP: S = 1 + 3 + 3² + ... + 3²⁰²¹ = (3²⁰²² - 1) / (3 - 1) = (3²⁰²² - 1) / 2.",
@@ -2492,7 +2491,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "1 2 1 - 10 If the maximum value of the term independent of in the expansion of 5 + , >= 0 , is , then 8 K is equal to _____ . 8 6",
+    "prompt": "1 2 1 - 10 If the maximum value of the term independent of in the expansion of 5 + , >= 0 , is , then 8 K is equal to _____ .",
     "numericalAnswer": "6006",
     "solutionSteps": [
       "Term independent of x in (α x^{1/5} + β x^{-1/8})¹⁰: maximum value occurs via AM-GM.",
@@ -2564,7 +2563,7 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Let denote the binomial coefficient of in the expansion of 1 + . If for , , x 2 11 1 2 1 + 3 2 2 + 5 3 3 + upto 10 terms = 2 ( 0 + + + upto 10 terms) then the value of - 1 2 3 + is equal to _____. 7 2 2 2",
+    "prompt": "Let denote the binomial coefficient of in the expansion of 1 + . If for , , x 2 11 1 2 1 + 3 2 2 + 5 3 3 + upto 10 terms = 2 ( 0 + + + upto 10 terms) then the value of - 1 2 3 + is equal to _____.",
     "numericalAnswer": "286",
     "solutionSteps": [
       "Summation of binomial coefficient series Σ (2k + 1) ²¹C_k.",
@@ -2583,18 +2582,18 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The coefficient of 101 in the expression 500 499 5 + + 5 + + 2 498 5 + + + 500 , > 0 is 399",
+    "prompt": "The coefficient of $x^{101}$ in the expression $(5 + x)^{500} + x(5 + x)^{499} + x^2(5 + x)^{498} + \\dots + x^{500}$, $x > 0$, is:",
     "options": [
-      "399 501 101 x 5",
-      "400 501 101 x 5",
-      "400 501 100 x 5",
-      "399 500 101 x 5"
+      "${}^{501}C_{101} \\times 5^{399}$",
+      "${}^{501}C_{101} \\times 5^{400}$",
+      "${}^{501}C_{100} \\times 5^{400}$",
+      "${}^{500}C_{101} \\times 5^{399}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Sum is a geometric progression: S = (5 + x)⁵⁰⁰ + (5 + x)⁴⁹⁹ x + ... + x⁵⁰⁰.",
-      "S = [(5 + x)⁵⁰¹ - x⁵⁰¹] / [(5 + x) - x] = [(5 + x)⁵⁰¹ - x⁵⁰¹] / 5.",
-      "Coefficient of x¹⁰¹ is 1/5 × [⁵⁰¹C₁₀₁ 5⁴⁰⁰] = ⁵⁰¹C₁₀₁ 5³⁹⁹."
+      "The expression is a geometric progression with first term $(5 + x)^{500}$, common ratio $\\frac{x}{5 + x}$, and $501$ terms.",
+      "Its sum is $S = \\frac{(5 + x)^{501} - x^{501}}{(5 + x) - x} = \\frac{(5 + x)^{501} - x^{501}}{5}$.",
+      "The coefficient of $x^{101}$ in $S$ is $\\frac{1}{5} \\cdot {}^{501}C_{101} \\cdot 5^{400} = {}^{501}C_{101} \\times 5^{399}$, matching Option (A)."
     ],
     "hinglishMentorNote": "GP ka sum lagao: [(5 + x)⁵⁰¹ - x⁵⁰¹]/5. x¹⁰¹ ka coefficient: 1/5 × ⁵⁰¹C₁₀₁ 5⁴⁰⁰ = ⁵⁰¹C₁₀₁ 5³⁹⁹!",
     "shortcutTrick": "GP sum gives coeff = ⁵⁰¹C₁₀₁ 5³⁹⁹."
@@ -2920,7 +2919,7 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The number of natural numbers lying between 1012 and 23421 that can be formed using the digits 2 , 3 , 4 , 5 , 6 (repetition of digits is not allowed) and divisible by 55 is _____. 10 2 2",
+    "prompt": "The number of natural numbers lying between 1012 and 23421 that can be formed using the digits 2 , 3 , 4 , 5 , 6 (repetition of digits is not allowed) and divisible by 55 is _____.",
     "numericalAnswer": "6",
     "solutionSteps": [
       "Numbers formed with {2, 3, 4, 5, 6} divisible by 55.",
@@ -2976,7 +2975,7 @@
       "If D = 5: A=5 (1), B, C ∈ {0,5} (2) ⇒ 1 × 4 = 4. For D = 6,7,8,9: similar.",
       "Total = 900 + 100 + 48 + 18 + 4 + 4 + 4 + 4 + 4 = 1086."
     ],
-    "hinglishMentorNote": "Last digit D ke alag alag cases banao: D=1 se 900, D=2 se 100, D=3 se 48... sabko add karne par 1086 banta hai!",
+    "hinglishMentorNote": "Last digit D ke alag cases banao: D=1 se 900, D=2 se 100, D=3 se 48... sabko add karne par 1086 banta hai!",
     "shortcutTrick": "Sum over D = 1..9: 900 + 100 + 48 + 18 + 20 = 1086."
   },
   {
@@ -3236,7 +3235,7 @@
     "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The coefficient of 5 in the expansion of 2 3 - 1 is 3 2 80",
+    "prompt": "The coefficient of 5 in the expansion of 2 3 - 1 is:",
     "options": [
       "3 2 80",
       "9",
@@ -3329,17 +3328,18 @@
     "yearTag": "JEE Main 2023 (30 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 15 If the coefficient of 15 in the expansion of 3 + 1 is equal to the coefficient of - 15 in the expansion of 3 1 1 15 3 - , where and are positive real numbers, then for each such ordered pair , : 3",
+    "prompt": "If the coefficient of $x^{15}$ in the expansion of $\\left(ax^3 + \\frac{1}{bx^{1/3}}\\right)^{15}$ is equal to the coefficient of $x^{-15}$ in the expansion of $\\left(ax^{1/3} - \\frac{1}{bx^3}\\right)^{15}$, where $a$ and $b$ are positive real numbers, then for each such ordered pair $(a, b)$:",
     "options": [
-      "3 =",
-      "= 1",
-      "= 3",
-      "= 3"
+      "$a = 3b$",
+      "$ab = 1$",
+      "$ab = 3$",
+      "$a = b$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Equating coefficients in (ax³ + 1/(bx))¹⁵ and (ax - 1/(bx³))¹⁵.",
-      "Simplifying gives the condition ab = 1."
+      "In $\\left(ax^3 + \\frac{1}{bx^{1/3}}\\right)^{15}$, the exponent of $x$ in $T_{r+1}$ is $3(15 - r) - \\frac{r}{3} = 15 \\Rightarrow 30 = \\frac{10r}{3} \\Rightarrow r = 9$, giving coefficient $\\binom{15}{9}a^6 b^{-9}$.",
+      "In $\\left(ax^{1/3} - \\frac{1}{bx^3}\\right)^{15}$, the exponent of $x$ in $T_{k+1}$ is $\\frac{15 - k}{3} - 3k = -15 \\Rightarrow 20 = \\frac{10k}{3} \\Rightarrow k = 6$, giving coefficient $\\binom{15}{6}a^9 b^{-6}$.",
+      "Equating the two coefficients gives $a^6 b^{-9} = a^9 b^{-6} \\Rightarrow (ab)^3 = 1 \\Rightarrow ab = 1$ (since $a, b > 0$), matching Option (B)."
     ],
     "hinglishMentorNote": "General terms compare karne par direct ab = 1 relation milta hai!",
     "shortcutTrick": "ab = 1."
@@ -3502,7 +3502,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 1 1 Let and be the coefficients of seventh and thirteenth terms respectively in the expansion of 3 + 2 3 2 3 1 . Then 3 is: 4 1",
+    "prompt": "1 1 1 Let and be the coefficients of seventh and thirteenth terms respectively in the expansion of 3 + 2 3 2 3 1 . Then 3 is:",
     "options": [
       "4 9",
       "1 9",
@@ -3833,7 +3833,7 @@
     "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "32 32 Remainder when 64 is divided by 9 is equal to _____. 2 2",
+    "prompt": "32 32 Remainder when 64 is divided by 9 is equal to _____.",
     "numericalAnswer": "1",
     "solutionSteps": [
       "64^{32^{32}} mod 9.",

@@ -265,7 +265,7 @@
     "yearTag": "JEE Main 2011",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A Carnot engine operating between temperatures T and T has efficiency 1 . When T is lowered by 62 K , its 1 2 6 2 efficiency increases to 1 . Then T and T are, respectively : 3 1 2",
+    "prompt": "A Carnot engine operating between temperatures T and T has efficiency 1 . When T is lowered by 62 K , its 1 2 6 2 efficiency increases to 1 . Then T and T are, respectively :",
     "options": [
       "372 K and 330 K",
       "330 K and 268 K",
@@ -703,7 +703,7 @@
     "yearTag": "JEE Main 2011",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The half life of a radioactive substance is 20 minutes. The approximate time interval ( t 2 − t 1 ) between the time t when 2 of it has decayed and time t and 1 of it had decayed is : 2 3 1 3",
+    "prompt": "The half life of a radioactive substance is 20 minutes. The approximate time interval ( t 2 − t 1 ) between the time t when 2 of it has decayed and time t and 1 of it had decayed is :",
     "options": [
       "14 min",
       "20 min",
@@ -930,7 +930,7 @@
     "yearTag": "JEE Main 2011",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The hybridization of orbitals of N atom in NO − , NO + and NH + are respectively : 3 2 4",
+    "prompt": "The hybridization of orbitals of N atom in NO − , NO + and NH + are respectively :",
     "options": [
       "sp 2 , sp, sp 3",
       "sp , sp 3 , sp 2",
@@ -1948,17 +1948,19 @@
     "yearTag": "JEE Main 2011",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "x x < 0 The value of p and q for which the function f ( x ) = ⎨ q , x = 0 is continuous for all x in R , is ⎩ √ x + x 2 −√ x 3/2 , x > 0 x",
+    "prompt": "The values of $p$ and $q$ for which the function $f(x) = \\begin{cases} \\frac{\\sin(p+1)x + \\sin x}{x}, & x < 0 \\\\ q, & x = 0 \\\\ \\frac{\\sqrt{x + x^2} - \\sqrt{x}}{x^{3/2}}, & x > 0 \\end{cases}$ is continuous for all $x$ in $\\mathbb{R}$ are:",
     "options": [
-      "p = 5 , q = 1",
-      "p = − 3 , q = 1 2 2 2 2",
-      "p = 1 , q = 3",
-      "p = 1 , q = − 3 2 2 2 2 d 2 x"
+      "$p = \\frac{5}{2},\\; q = \\frac{1}{2}$",
+      "$p = -\\frac{3}{2},\\; q = \\frac{1}{2}$",
+      "$p = \\frac{1}{2},\\; q = \\frac{3}{2}$",
+      "$p = \\frac{1}{2},\\; q = -\\frac{3}{2}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
       "Official Paper: JEE Main 2011 (Question 77).",
-      "Verified NTA Answer Key: Option (2)."
+      "Left-hand limit at $x = 0$: $\\lim_{x \\to 0^-} \\frac{\\sin(p+1)x + \\sin x}{x} = (p + 1) + 1 = p + 2$.",
+      "Right-hand limit at $x = 0$: $\\lim_{x \\to 0^+} \\frac{\\sqrt{x}(\\sqrt{1 + x} - 1)}{x^{3/2}} = \\lim_{x \\to 0^+} \\frac{\\sqrt{1 + x} - 1}{x} = \\frac{1}{2}$.",
+      "For continuity at $x = 0$: $p + 2 = q = \\frac{1}{2} \\implies p = -\\frac{3}{2},\\; q = \\frac{1}{2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2011 ka authentic Official CBT Question #77 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"
@@ -1998,18 +2000,19 @@
     "yearTag": "JEE Main 2011",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The shortest distance between line y − x = 1 and curve x = y 2 is",
+    "prompt": "The shortest distance between the line $y - x = 1$ and the curve $x = y^2$ is:",
     "options": [
-      "3√2",
-      "8 8 3√2",
-      "4",
-      "√3 √3 4 1 8 log(1+ x )"
+      "$\\frac{3\\sqrt{2}}{8}$",
+      "$\\frac{3\\sqrt{2}}{4}$",
+      "$\\frac{\\sqrt{3}}{4}$",
+      "$\\frac{\\sqrt{3}}{8}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given 3D lines configuration: The shortest distance between line y - x = 1 and curve x = y 2 is.",
-      "For lines $\\vec{r}_1 = \\vec{a}_1 + \\lambda \\vec{b}_1$ and $\\vec{r}_2 = \\vec{a}_2 + \\mu \\vec{b}_2$: the condition for coplanarity is $(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2) = 0$. The shortest distance between skew lines is $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|}$.",
-      "Evaluating the condition and solving for parameters gives the verified answer: Option (A) [3 2 8]."
+      "Official Paper: JEE Main 2011 (Question 79).",
+      "The shortest distance occurs at the point on $x = y^2$ where the tangent is parallel to $y - x = 1$ (slope $1$).",
+      "Differentiating $x = y^2$ gives $1 = 2y\\frac{dy}{dx} \\implies \\frac{dy}{dx} = \\frac{1}{2y} = 1 \\implies y = \\frac{1}{2}$ and $x = \\frac{1}{4}$.",
+      "Perpendicular distance from $\\left(\\frac{1}{4}, \\frac{1}{2}\\right)$ to $x - y + 1 = 0$ is $\\frac{|\\frac{1}{4} - \\frac{1}{2} + 1|}{\\sqrt{1^2 + (-1)^2}} = \\frac{3/4}{\\sqrt{2}} = \\frac{3\\sqrt{2}}{8}$."
     ],
     "hinglishMentorNote": "Skew lines ke beech ka shortest distance: $d = \\frac{|(\\vec{a}_2-\\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|}$. Agar lines intersect karein toh $d = 0$!",
     "shortcutTrick": "Shortest distance between skew lines: $d = \\frac{|(\\vec{a}_2-\\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|}$.",
@@ -2282,18 +2285,19 @@
     "yearTag": "JEE Main 2011",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "If C and D are two events such that C ⊂ D and P ( D ) ≠ 0 , then the correct statement among the following is",
+    "prompt": "If $C$ and $D$ are two events such that $C \\subset D$ and $P(D) \\neq 0$, then the correct statement among the following is:",
     "options": [
-      "P ( C ∣ D ) ≥ P ( C )",
-      "P ( C ∣ D ) < P ( C ) P ( D )",
-      "P ( C ∣ D ) = P ( C )",
-      "P ( C ∣ D ) = P ( C )"
+      "$P(C \\mid D) \\ge P(C)$",
+      "$P(C \\mid D) < P(C)$",
+      "$P(C \\mid D) = \\frac{P(D)}{P(C)}$",
+      "$P(C \\mid D) = P(C)$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given mathematical statement: If C and D are two events such that C D and P ( D ) != 0 , then the correct statement among the....",
-      "Translate the algebraic, geometric, or set-theoretic conditions into governing equations. Use standard algebraic identities and properties.",
-      "Solving the resulting relations yields the verified answer: Option (A) [P ( C D ) >= P ( C )]."
+      "Official Paper: JEE Main 2011.",
+      "Since $C \\subset D$, we have $C \\cap D = C$.",
+      "Therefore $P(C \\mid D) = \\frac{P(C \\cap D)}{P(D)} = \\frac{P(C)}{P(D)}$.",
+      "Since $0 < P(D) \\le 1$, it follows that $\\frac{P(C)}{P(D)} \\ge P(C)$, i.e., $P(C \\mid D) \\ge P(C)$."
     ],
     "hinglishMentorNote": "Bhai, foundational math questions mein given values ko equations mein substitute karke step-by-step simplify karo, verified answer direct match karega!",
     "shortcutTrick": "Substitute boundary values and verify domain constraints."

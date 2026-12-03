@@ -237,10 +237,10 @@
     "hinglishMentorNote": "Yeh classic result hai: a = 1/(mn) aur d = 1/(mn) dono barabar aate hain. Isliye a - d = 0!",
     "shortcutTrick": "Classic property: T_m = 1/n, T_n = 1/m ⇒ a = d = 1/(mn) ⇒ a - d = 0.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-2-2004/q160-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q160-opt0.webp",
       "/jee_main_pyqs_imgs/jee-main-2-2004/q160-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-2-2004/q160-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-2-2004/q160-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q160-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q160-opt3.webp"
     ]
   },
   {
@@ -479,7 +479,7 @@
     ],
     "hinglishMentorNote": "Protein ki secondary structure regular local hydrogen bonding se banti hai jaise α-helix aur β-sheet, isliye Option (A) α-helical backbone correct hai!",
     "shortcutTrick": "Secondary structure = α-helix and β-pleated sheet.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-5-2007/q082_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-5-2007/q082_prompt.webp"
   },
   {
     "id": "jee-math-sequences-q19",
@@ -491,7 +491,7 @@
     "yearTag": "JEE Main 2007",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In a geometric progression consisting of positive terms, each term equals the sum of the next two terms. Then the common ratio of this progression equals 1 1",
+    "prompt": "In a geometric progression consisting of positive terms, each term equals the sum of the next two terms. Then the common ratio of this progression equals:",
     "options": [
       "1 2 (1 - 5)",
       "1 2 5",
@@ -545,18 +545,18 @@
     "yearTag": "JEE Main 2007",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of the series 20 C 0 - 20 C 1 + 20 C 2 - 20 C 3 + - + 20 C 10 is 1",
+    "prompt": "The sum of the series ${}^{20}C_0 - {}^{20}C_1 + {}^{20}C_2 - {}^{20}C_3 + \\dots + {}^{20}C_{10}$ is:",
     "options": [
-      "- 20 C 10",
-      "1 2 20 C 10",
-      "0",
-      "20 C 10"
+      "$-{}^{20}C_{10}$",
+      "$\\frac{1}{2}\\,{}^{20}C_{10}$",
+      "$0$",
+      "${}^{20}C_{10}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "From (1 - 1)²⁰ = 0: ²⁰C₀ - ²⁰C₁ + ²⁰C₂ - ... + ²⁰C₂₀ = 0.",
-      "Using symmetry ²⁰C_r = ²⁰C_{20-r}, we get 2(²⁰C₀ - ²⁰C₁ + ... - ²⁰C₉) + ²⁰C₁₀ = 0.",
-      "Adding ²⁰C₁₀ to both sides: 2(²⁰C₀ - ²⁰C₁ + ... + ²⁰C₁₀) = ²⁰C₁₀ ⇒ required sum = (1/2) ²⁰C₁₀, matching Option (B)."
+      "From $(1 - 1)^{20} = 0$, we have ${}^{20}C_0 - {}^{20}C_1 + {}^{20}C_2 - \\dots + {}^{20}C_{20} = 0$.",
+      "Using symmetry ${}^{20}C_r = {}^{20}C_{20-r}$, $2({}^{20}C_0 - {}^{20}C_1 + \\dots - {}^{20}C_9) + {}^{20}C_{10} = 0$.",
+      "Adding ${}^{20}C_{10}$ to both sides gives $2({}^{20}C_0 - {}^{20}C_1 + \\dots + {}^{20}C_{10}) = {}^{20}C_{10}$, so the required sum is $\\frac{1}{2}\\,{}^{20}C_{10}$, matching Option (B)."
     ],
     "hinglishMentorNote": "(1 - 1)²⁰ = 0 expansion use karo. Symmetry se pehle 10 terms aur aakhri 10 terms pair ho jate hain, aur middle term ²⁰C₁₀ single rehta hai. Sum = 1/2 ²⁰C₁₀!",
     "shortcutTrick": "Symmetry gives Sum = 1/2 ²⁰C₁₀."
@@ -758,19 +758,20 @@
     "yearTag": "JEE Main 2012 (19 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of the series 1 + 3 + 9 + 27 + upto n terms is 7 1 2 5 7 1",
+    "prompt": "The sum of the series $1 + \\frac{4}{3} + \\frac{10}{9} + \\frac{28}{27} + \\dots$ up to $n$ terms is:",
     "options": [
-      "7 1 2 6 n + 6 - 3.2 n -1",
-      "5 7 1 3 n - 6 + 2.3 n -1",
-      "3.2 n -1 1 1 n + 2 - 2.3 n",
-      "3 2.3 n -1 1 1 n - 3 - 3.2 n -1"
+      "$\\frac{7}{6}n + \\frac{1}{6} - \\frac{2}{3 \\cdot 2^{n-1}}$",
+      "$\\frac{5}{3}n - \\frac{7}{6} + \\frac{1}{2 \\cdot 3^{n-1}}$",
+      "$n + \\frac{1}{2} - \\frac{1}{2 \\cdot 3^{n-1}}$",
+      "$n - \\frac{1}{3} - \\frac{1}{3 \\cdot 2^{n-1}}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Series sum involves powers of 2 and 3.",
-      "Evaluating using standard summation of two geometric progressions yields Option (C)."
+      "Note the terms follow $T_1 = 1$, $T_2 = 1 + \\frac{1}{3}$, $T_3 = 1 + \\frac{1}{9}$, $T_4 = 1 + \\frac{1}{27}$, so $T_r = 1 + \\frac{1}{3^{r-1}}$ for $r \\ge 2$.",
+      "Summing up to $n$ terms gives $S_n = n + \\left(\\frac{1}{3} + \\frac{1}{3^2} + \\dots + \\frac{1}{3^{n-1}}\\right)$.",
+      "Using the G.P. sum formula: $S_n = n + \\frac{\\frac{1}{3}\\left(1 - \\frac{1}{3^{n-1}}\\right)}{1 - \\frac{1}{3}} = n + \\frac{1}{2} - \\frac{1}{2 \\cdot 3^{n-1}}$, matching Option (C)."
     ],
-    "hinglishMentorNote": "Dono geometric progressions ko alag alag sum karke Option (C) match hota hai.",
+    "hinglishMentorNote": "Dono geometric progressions ko alag sum karke Option (C) match hota hai.",
     "shortcutTrick": "Sum of geometric components matches Option (C)."
   },
   {
@@ -915,7 +916,7 @@
     "yearTag": "JEE Main 2013 (07 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of first 20 terms of the sequence 0. 7, 0. 77, 0. 777, . . . . . . , is : 7 -20 7 -20",
+    "prompt": "The sum of first 20 terms of the sequence 0. 7, 0. 77, 0. 777, . . . . . . , is :",
     "options": [
       "7 -20 81 ( 179 + 10 )",
       "7 -20 9 ( 99 + 10 )",
@@ -942,7 +943,7 @@
     "yearTag": "JEE Main 2013 (09 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of the series: 1 + 1+2 + 1+2+3 + . upto 10 terms, is: 18 22",
+    "prompt": "The sum of the series: 1 + 1+2 + 1+2+3 + . upto 10 terms, is:",
     "options": [
       "18 11",
       "22 13",
@@ -1335,10 +1336,10 @@
     "difficulty": "Moderate",
     "prompt": "For any three positive real numbers , and . If 9 25 + + 25 - 3 = 15 3 + . Then",
     "options": [
-      ", and are in G.P.",
-      ", and are in A.P.",
-      ", and are in A.P.",
-      ", and are in G.P."
+      "𝑏 , 𝑐 and 𝑎 are in G.P.",
+      "𝑏 , 𝑐 and 𝑎 are in A.P.",
+      "𝑎 , 𝑏 and 𝑐 are in A.P.",
+      "𝑎 , 𝑏 and 𝑐 are in G.P."
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -1438,7 +1439,7 @@
     "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If a , b , c are in A.P. and a 2 , b 2 , c 2 are in G.P. such that a < b < c and a + b + c = 4 , then the value of a is 1 1 1 1",
+    "prompt": "If a , b , c are in A.P. and a 2 , b 2 , c 2 are in G.P. such that a < b < c and a + b + c = 4 , then the value of a is:",
     "options": [
       "1 1 4 - 3 2",
       "1 1 - 4 4 2",
@@ -1544,7 +1545,7 @@
     "yearTag": "JEE Main 2018 (16 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of the first 20 terms of the series 1 + 2 + 4 + 8 + 16 + is 1 1",
+    "prompt": "The sum of the first 20 terms of the series 1 + 2 + 4 + 8 + 16 + is:",
     "options": [
       "1 39 + 2 19",
       "1 38 + 2 20",
@@ -1570,7 +1571,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The sum of the series 2 . 0 + 5 . 1 + 8 . 2 + 11 . 3 + . . . . . . . + 62 . 20 is equal to 26 25 24 23 (1) 2 (2) 2 (3) 2 (4) 2 3 5",
+    "prompt": "The sum of the series 2 . 0 + 5 . 1 + 8 . 2 + 11 . 3 + . . . . . . . + 62 . 20 is equal to 26 25 24 23 (1) 2 (2) 2 (3) 2 (4)",
     "numericalAnswer": "2",
     "solutionSteps": [
       "The series S = Σ_{k=0}^{20} (3k + 2)2^k is an A.G.P. with a = 2, d = 3, r = 2.",
@@ -1590,7 +1591,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 1 1 Let the numbers 2 , , be in an A.P. and = 2 . If d e t ( ) [ 2,16 ] , then lies in the interval: 2 4 2",
+    "prompt": "1 1 1 Let the numbers 2 , , be in an A.P. and = 2 . If d e t ( ) [ 2,16 ] , then lies in the interval:",
     "options": [
       "2,3",
       "4,6",
@@ -1746,7 +1747,7 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let 1 , 2 , 3 . . . be an . . with 6 = 2 . Then, the common difference of this . . , which maximise the product 1 4 5 , is : 2 3",
+    "prompt": "Let 1 , 2 , 3 . . . be an . . with 6 = 2 . Then, the common difference of this . . , which maximise the product 1 4 5 , is :",
     "options": [
       "2 3",
       "3 2",
@@ -1773,18 +1774,18 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let , and be in . . with common ratio , where != 0 and 0 < <= . If 3 , 7 and 15 are the 2 first three terms of an . . , then the 4 term of this . . is : 7",
+    "prompt": "Let $a, b$ and $c$ be in G.P. with common ratio $r$, where $a \\neq 0$ and $0 < r \\le \\frac{1}{2}$. If $3a, 7b$ and $15c$ are the first three terms of an A.P., then the $4^{\\text{th}}$ term of this A.P. is:",
     "options": [
-      "Option A",
-      "7 3",
-      "5",
-      "3 2 3"
+      "$a$",
+      "$\\frac{7}{3}a$",
+      "$5a$",
+      "$\\frac{2}{3}a$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "G.P. terms are a, ar, ar². Since 3a, 7ar, 15ar² are in A.P., 14ar = 3a + 15ar² ⇒ 15r² - 14r + 3 = 0.",
-      "Factoring gives (5r - 3)(3r - 1) = 0; since 0 < r ≤ 1/2, we get r = 1/3.",
-      "The A.P. starts as 3a, 7a/3, 5a/3 (common difference -2a/3), so the 4th term is 5a/3 - 2a/3 = a, matching Option (A)."
+      "The G.P. terms are $a, ar, ar^2$. Since $3a, 7ar, 15ar^2$ are in A.P., $14ar = 3a + 15ar^2 \\implies 15r^2 - 14r + 3 = 0$.",
+      "Factoring gives $(5r - 3)(3r - 1) = 0$; since $0 < r \\le \\frac{1}{2}$, we get $r = \\frac{1}{3}$.",
+      "The A.P. starts as $3a, \\frac{7}{3}a, \\frac{5}{3}a$ (common difference $-\\frac{2}{3}a$), so the $4^{\\text{th}}$ term is $\\frac{5}{3}a - \\frac{2}{3}a = a$, matching Option (A)."
     ],
     "hinglishMentorNote": "Range 0 < r ≤ 1/2 di hai isliye r = 3/5 reject hoga aur r = 1/3 select hoga. Phir A.P. ka common difference -2a/3 lagao!",
     "shortcutTrick": "15r² - 14r + 3 = 0 (r ≤ 1/2) ⇒ r = 1/3 ⇒ A.P. is 3a, 7a/3, 5a/3, a."
@@ -1998,10 +1999,10 @@
     "hinglishMentorNote": "(x - y) se multiply-divide karne par symmetric series turant do alag infinite G.P.s mein toot jaati hai!",
     "shortcutTrick": "Multiply by (x - y) ⇒ [x²/(1-x) - y²/(1-y)]/(x - y) = (x + y - xy)/[(1-x)(1-y)].",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-55-2020/q54-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-55-2020/q54-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-55-2020/q54-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-55-2020/q54-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-55-2020/q54-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-55-2020/q54-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-55-2020/q54-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-55-2020/q54-opt3.webp"
     ]
   },
   {
@@ -2086,7 +2087,7 @@
     "yearTag": "JEE Main 2020 (03 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the first term of an A . P . is 3 and the sum of its first 25 terms is equal to the sum of its next 15 terms, then the common difference of this A . P . is 1 1",
+    "prompt": "If the first term of an A . P . is 3 and the sum of its first 25 terms is equal to the sum of its next 15 terms, then the common difference of this A . P . is:",
     "options": [
       "1 6",
       "1 5",
@@ -2100,7 +2101,13 @@
       "150 + 600d = 120 + 780d ⇒ 180d = 30 ⇒ d = 1/6, matching Option (A)."
     ],
     "hinglishMentorNote": "Next 15 terms ka sum matlab S₄₀ - S₂₅, S₁₅ nahi! Bas 2S₂₅ = S₄₀ likhte hi d = 1/6 aa jayega.",
-    "shortcutTrick": "2S₂₅ = S₄₀ ⇒ 25(6 + 24d) = 20(6 + 39d) ⇒ d = 1/6."
+    "shortcutTrick": "2S₂₅ = S₄₀ ⇒ 25(6 + 24d) = 20(6 + 39d) ⇒ d = 1/6.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q53-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q53-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q53-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q53-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sequences-q81",
@@ -2210,7 +2217,7 @@
     "yearTag": "JEE Main 2020 (05 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the sum of the second, third and fourth terms of a positive term G.P. is 3 and the sum of its sixth, seventh and eighth terms is 243 , then the sum of the first 50 terms of this G.P. is : 1 1",
+    "prompt": "If the sum of the second, third and fourth terms of a positive term G.P. is 3 and the sum of its sixth, seventh and eighth terms is 243 , then the sum of the first 50 terms of this G.P. is :",
     "options": [
       "1 26 ( 3 49 - 1 )",
       "1 26 ( 3 50 - 1 )",
@@ -2262,7 +2269,7 @@
     "yearTag": "JEE Main 2020 (06 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Out of 11 consecutive natural number if three numbers are selected at random (without repetition), then the probability that they are in A.P. with positive common difference is : 15 5",
+    "prompt": "Out of 11 consecutive natural number if three numbers are selected at random (without repetition), then the probability that they are in A.P. with positive common difference is :",
     "options": [
       "15 101",
       "5 101",
@@ -2393,7 +2400,7 @@
     "yearTag": "JEE Main 2020 (09 Jan Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The number of terms common to the two A.P.'s 3, 7, 11, , 407 and 2, 9, 16, , 709 is ____________. 25 25",
+    "prompt": "The number of terms common to the two A.P.'s 3, 7, 11, , 407 and 2, 9, 16, , 709 is ____________.",
     "numericalAnswer": "14",
     "solutionSteps": [
       "AP₁ (3, 7, 11, ..., 407) has d₁ = 4; AP₂ (2, 9, 16, ..., 709) has d₂ = 7.",
@@ -2443,33 +2450,6 @@
     ],
     "hinglishMentorNote": "Dhyan rakho bhai, positive terms ke liye negative root (a = -1/4) turant reject karna hai, warna calculation galat ho jayegi!",
     "shortcutTrick": "For x, y, z in GP use y^2 = xz, and for 1/a, 1/b, c in AP use 2/b = 1/a + c."
-  },
-  {
-    "id": "jee-math-sequences-q95",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sequences",
-    "chapterName": "Sequences & Series (AP, GP, HP)",
-    "ncertRef": "Official JEE Main 2021 (17 Mar Shift 2) · Q95",
-    "yearTag": "JEE Main 2021 (17 Mar Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If x , y , z are in arithmetic progression with common difference d , x != 3 d , and the determinant of the matrix 3 4 2 x 4 5 2 y is zero, then the value of k 2 is 5 k z",
-    "options": [
-      "72",
-      "12",
-      "36",
-      "6"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Since x, y, z are in A.P. with common difference d, we have x - 2y + z = 0.",
-      "For the 3x3 matrix [[3, 4*sqrt(2), x], [4, 5*sqrt(2), y], [5, k, z]], apply row operation R3 -> R3 - 2R2 + R1.",
-      "This transforms R3 into [5 - 8 + 3, k - 10*sqrt(2) + 4*sqrt(2), z - 2y + x] = [0, k - 6*sqrt(2), 0].",
-      "Setting the determinant to 0 gives k - 6*sqrt(2) = 0 => k^2 = 72, matching Option A."
-    ],
-    "hinglishMentorNote": "Determinant ko direct expand karne ke bajay R3 - 2R2 + R1 lagao, AP ki property x - 2y + z = 0 se 2 second me solve ho jayega!",
-    "shortcutTrick": "If a column is in AP, R3 - 2R2 + R1 makes that column entry 0."
   },
   {
     "id": "jee-math-sequences-q96",
@@ -2624,7 +2604,7 @@
     "yearTag": "JEE Main 2021 (24 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let a , b , c be in arithmetic progression. Let the centroid of the triangle with vertices ( a , c ), (2, b ) and ( a , b ) be 10 7 ( 3 , 3 ) . If alpha , beta are the roots of the equation ax 2 + bx + 1 = 0, then the value of alpha 2 + beta 2 - alphabeta is: 71 69",
+    "prompt": "Let a , b , c be in arithmetic progression. Let the centroid of the triangle with vertices ( a , c ), (2, b ) and ( a , b ) be 10 7 ( 3 , 3 ) . If alpha , beta are the roots of the equation ax 2 + bx + 1 = 0, then the value of alpha 2 + beta 2 - alphabeta is:",
     "options": [
       "71 - 256",
       "69 256",
@@ -2699,7 +2679,7 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A function f ( x ) is given by f ( x ) = 5 x +5 , then the sum of the series 1 2 3 39 f ( 20 ) + f ( 20 ) + f ( 20 ) + + f ( 20 ) is equal to: 19 49",
+    "prompt": "A function f ( x ) is given by f ( x ) = 5 x +5 , then the sum of the series 1 2 3 39 f ( 20 ) + f ( 20 ) + f ( 20 ) + + f ( 20 ) is equal to:",
     "options": [
       "19 2",
       "49 2",
@@ -2801,19 +2781,19 @@
     "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of the series n =1 is equal to (2 n +1)! 41 19",
+    "prompt": "The sum of the series $\\sum_{n=1}^{\\infty} \\frac{n^2 + 6n + 10}{(2n + 1)!}$ is equal to:",
     "options": [
-      "41 19 -1 8 e + 8 e + 10",
-      "41 19 8 e + 8 e -1 - 10",
-      "41 19 -1 - 8 e + 8 e - 10",
-      "41 19 -1 8 e - 8 e - 10"
+      "$\\frac{41}{8}e + \\frac{19}{8}e^{-1} + 10$",
+      "$\\frac{41}{8}e + \\frac{19}{8}e^{-1} - 10$",
+      "$-\\frac{41}{8}e + \\frac{19}{8}e^{-1} - 10$",
+      "$\\frac{41}{8}e - \\frac{19}{8}e^{-1} - 10$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Identify the general term in the series over (2n + 1)! and split the numerator polynomial in terms of (2n + 1), 2n, and constants.",
-      "Express the series as a linear combination of sum_{n=1}^{inf} 1/(2n+1)!, sum_{n=1}^{inf} 1/(2n)!, and sum_{n=1}^{inf} 1/(2n-1)!.",
-      "Use e = sum_{k=0}^{inf} 1/k! and e^{-1} = sum_{k=0}^{inf} (-1)^k/k! so odd/even reciprocal factorials give (e - e^{-1})/2 and (e + e^{-1})/2.",
-      "Combining coefficients and subtracting the n = 0 terms yields (41/8)e - (19/8)e^{-1} - 10, matching Option D."
+      "Multiply numerator and denominator by $4$: $4(n^2 + 6n + 10) = (2n + 1)(2n) + 11(2n + 1) + 29$.",
+      "Divide by $(2n + 1)!$ to get $4T_n = \\frac{1}{(2n - 1)!} + \\frac{11}{(2n)!} + \\frac{29}{(2n + 1)!}$.",
+      "Summing from $n = 1$ to $\\infty$ using $\\sum_{n=1}^\\infty \\frac{1}{(2n-1)!} = \\frac{e - e^{-1}}{2}$, $\\sum_{n=1}^\\infty \\frac{1}{(2n)!} = \\frac{e + e^{-1}}{2} - 1$, and $\\sum_{n=1}^\\infty \\frac{1}{(2n+1)!} = \\frac{e - e^{-1}}{2} - 1$ gives $4S = \\frac{41}{2}e - \\frac{19}{2}e^{-1} - 40$.",
+      "Dividing by $4$ yields $S = \\frac{41}{8}e - \\frac{19}{8}e^{-1} - 10$, matching Option (D)."
     ],
     "hinglishMentorNote": "e aur e^{-1} wali series me n = 0 wala term subtract karna sabse common silly mistake hoti hai — constant term (-10) dhyan se nikalna!",
     "shortcutTrick": "sum_{n=0}^inf 1/(2n)! = (e + e^{-1})/2 and sum_{n=0}^inf 1/(2n+1)! = (e - e^{-1})/2."
@@ -2828,7 +2808,7 @@
     "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "If the arithmetic mean and the geometric mean of the p th and q th terms of the sequence -16, 8, -4, 2, satisfy the equation 4 x 2 - 9 x + 5 = 0 , then p + q is equal to _______. 2 2",
+    "prompt": "If the arithmetic mean and the geometric mean of the p th and q th terms of the sequence -16, 8, -4, 2, satisfy the equation 4 x 2 - 9 x + 5 = 0 , then p + q is equal to _______.",
     "numericalAnswer": "10",
     "solutionSteps": [
       "The sequence -16, 8, -4, 2, ... is a G.P. with a = -16 and r = -1/2, so T_n = (-16)(-1/2)^{n-1}.",
@@ -2897,19 +2877,18 @@
     "yearTag": "JEE Main 2021 (31 Aug Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of 10 terms of the series + 1 2 x2 2 + 2 2 + x3 2 3 2 x4 2 is : 143 99",
+    "prompt": "The sum of $10$ terms of the series $\\frac{3}{1^2 \\times 2^2} + \\frac{5}{2^2 \\times 3^2} + \\frac{7}{3^2 \\times 4^2} + \\dots$ is:",
     "options": [
-      "1 2 x2 2 2 2 x3 2 143 144",
-      "2 99 100",
-      "1",
-      "120 121"
+      "$\\frac{143}{144}$",
+      "$\\frac{99}{100}$",
+      "$1$",
+      "$\\frac{120}{121}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "The r-th term of the series is T_r = r / (1 + r^2 + r^4).",
-      "Factor the denominator: 1 + r^2 + r^4 = (r^2 + r + 1)(r^2 - r + 1).",
-      "Split into partial fractions: T_r = (1/2) * [1/(r^2 - r + 1) - 1/(r^2 + r + 1)], which telescopes.",
-      "Summing up to the upper limit yields 120/121, matching Option D."
+      "The $r$-th term of the series is $T_r = \\frac{2r + 1}{r^2(r + 1)^2}$.",
+      "Rewrite the numerator as $(r + 1)^2 - r^2$ to get $T_r = \\frac{1}{r^2} - \\frac{1}{(r + 1)^2}$.",
+      "Summing from $r = 1$ to $10$ telescopes to $S_{10} = \\frac{1}{1^2} - \\frac{1}{11^2} = 1 - \\frac{1}{121} = \\frac{120}{121}$, matching Option (D)."
     ],
     "hinglishMentorNote": "1 + r^2 + r^4 ko (r^2 + r + 1)(r^2 - r + 1) me factor karna JEE ka sabse favorite telescoping trick hai!",
     "shortcutTrick": "r/(1 + r^2 + r^4) = 0.5 * [1/(r^2 - r + 1) - 1/(r^2 + r + 1)] telescopes immediately."
@@ -3080,7 +3059,7 @@
     "yearTag": "JEE Main 2022 (26 Jul Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Different A.P.'s are constructed with the first term 100 , the last term 199 , And integral common differences. The sum of the common differences of all such, A.P's having at least 3 terms and at most 33 terms is. 2 2",
+    "prompt": "Different A.P.'s are constructed with the first term 100 , the last term 199 , And integral common differences. The sum of the common differences of all such, A.P's having at least 3 terms and at most 33 terms is.",
     "numericalAnswer": "53",
     "solutionSteps": [
       "Let the A.P. have first term 100, last term 199, n terms, and integral common difference d. Then 199 = 100 + (n - 1)d => (n - 1)d = 99.",
@@ -3422,7 +3401,7 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Let a 1 , a 2 , a 3 , be an A.P. If r =1 2 r = 4 , then 4 a 2 is equal to ______. 1 1 1",
+    "prompt": "Let a 1 , a 2 , a 3 , be an A.P. If r =1 2 r = 4 , then 4 a 2 is equal to ______.",
     "numericalAnswer": "16",
     "solutionSteps": [
       "The series sum_{r=1}^{inf} a_r / 2^r = 4 is an infinite A.G.P. with common ratio 1/2.",
@@ -3620,19 +3599,18 @@
     "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let 1 , 2 , 3 , . . . . , be n positive consecutive terms of an arithmetic progression. If > 0 is its common 1 1 1 difference, then lim -> + + + is 1 + 2 2 + 3 - 1 + 1",
+    "prompt": "Let $a_1, a_2, a_3, \\dots, a_n$ be $n$ positive consecutive terms of an arithmetic progression. If $d > 0$ is its common difference, then $\\lim_{n \\to \\infty} \\frac{1}{\\sqrt{n}}\\left(\\frac{1}{\\sqrt{a_1} + \\sqrt{a_2}} + \\frac{1}{\\sqrt{a_2} + \\sqrt{a_3}} + \\dots + \\frac{1}{\\sqrt{a_{n-1}} + \\sqrt{a_n}}\\right)$ is:",
     "options": [
-      "1",
-      "Option B",
-      "1",
-      "2"
+      "$\\frac{1}{d}$",
+      "$\\sqrt{d}$",
+      "$\\frac{1}{\\sqrt{d}}$",
+      "$2\\sqrt{d}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Rationalize each denominator: 1/(sqrt(a_k) + sqrt(a_{k+1})) = (sqrt(a_{k+1}) - sqrt(a_k)) / d, where d > 0 is the common difference.",
-      "Summing from k = 1 to n - 1 telescopes all middle terms to give (sqrt(a_n) - sqrt(a_1)) / d.",
-      "Substitute a_n = a_1 + (n - 1)d and divide by sqrt(n) before taking the limit n -> inf.",
-      "The limit evaluates to sqrt(d)/d = 1/sqrt(d), matching Option C."
+      "Rationalize each denominator: $\\frac{1}{\\sqrt{a_k} + \\sqrt{a_{k+1}}} = \\frac{\\sqrt{a_{k+1}} - \\sqrt{a_k}}{d}$, where $d > 0$ is the common difference.",
+      "Summing from $k = 1$ to $n - 1$ telescopes all middle terms to give $\\frac{\\sqrt{a_n} - \\sqrt{a_1}}{d}$.",
+      "Substitute $a_n = a_1 + (n - 1)d$ and divide by $\\sqrt{n}$: $\\lim_{n \\to \\infty} \\frac{\\sqrt{a_1 + (n-1)d} - \\sqrt{a_1}}{d\\sqrt{n}} = \\frac{\\sqrt{d}}{d} = \\frac{1}{\\sqrt{d}}$, matching Option (C)."
     ],
     "hinglishMentorNote": "Square-root wale AP denominator ko rationalize karte hi telescoping series ban jati hai, bas last me limit n -> inf lena hota hai!",
     "shortcutTrick": "sum_{k=1}^{n-1} 1/(sqrt(a_k) + sqrt(a_{k+1})) = (sqrt(a_n) - sqrt(a_1)) / d."
@@ -4439,7 +4417,7 @@
     "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of the series 1 - 3 1 2 + 1 4 + + 1 - 3 2 2 + 2 4 1 - 3 3 2 + 3 4 + . ... up to 10 terms is 45 45",
+    "prompt": "The sum of the series 1 - 3 1 2 + 1 4 + + 1 - 3 2 2 + 2 4 1 - 3 3 2 + 3 4 + . ... up to 10 terms is:",
     "options": [
       "1 - 3 1 2 + 1 4 1 - 3 2 2 + 2 4 1 - 45 109",
       "2 + 3 4 45 - 109",

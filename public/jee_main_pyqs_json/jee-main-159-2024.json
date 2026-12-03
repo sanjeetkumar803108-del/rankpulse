@@ -1700,17 +1700,18 @@
     "yearTag": "JEE Main 2024",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Let g : R → R be a non constant twice differentiable such that g ′ ( 1 ) = g ′ ( 3 ) . If a real valued function f is 2 2 defined as f ( x ) = 1 [ g ( x ) + g ( 2 − x )] , then 2",
+    "prompt": "Let $g : \\mathbb{R} \\to \\mathbb{R}$ be a non-constant twice differentiable function such that $g'\\left(\\frac{1}{2}\\right) = g'\\left(\\frac{3}{2}\\right)$. If a real-valued function $f$ is defined as $f(x) = \\frac{1}{2}[g(x) + g(2 - x)]$, then :",
     "options": [
-      "f ′′ ( x ) = 0 for atleast two x in (0, 2)",
-      "f ′′ ( x ) = 0 for exactly one x in (0, 1)",
-      "f ′′ ( x ) = 0 for no x in (0, 1)",
-      "f ′ ( 3 ) + f ′ ( 1 ) = 1 2 2 n n 3"
+      "$f''(x) = 0$ for at least two $x$ in $(0, 2)$",
+      "$f''(x) = 0$ for exactly one $x$ in $(0, 1)$",
+      "$f''(x) = 0$ for no $x$ in $(0, 1)$",
+      "$f'\\left(\\frac{3}{2}\\right) + f'\\left(\\frac{1}{2}\\right) = 1$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2024 (30 Jan Shift 1) (Question 73).",
-      "Verified NTA Answer Key: Option (1)."
+      "Differentiating $f(x) = \\frac{1}{2}[g(x) + g(2 - x)]$ gives $f'(x) = \\frac{1}{2}[g'(x) - g'(2 - x)]$.",
+      "Evaluating at $x = \\frac{1}{2}, 1, \\frac{3}{2}$: $f'(1) = 0$, $f'\\left(\\frac{1}{2}\\right) = \\frac{1}{2}\\left[g'\\left(\\frac{1}{2}\\right) - g'\\left(\\frac{3}{2}\\right)\\right] = 0$, and $f'\\left(\\frac{3}{2}\\right) = 0$.",
+      "Applying Rolle's Theorem to $f'(x)$ on $\\left[\\frac{1}{2}, 1\\right]$ and $\\left[1, \\frac{3}{2}\\right]$, there exist at least two values of $x \\in (0, 2)$ where $f''(x) = 0$ (Option A)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2024 (30 Jan Shift 1) ka authentic Official CBT Question #73 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"
@@ -1901,7 +1902,7 @@
     "yearTag": "JEE Main 2024",
     "format": "Numerical",
     "difficulty": "Tough",
-    "prompt": "Let α , β ∈ be roots of equation x 2 − 70 x + λ = 0 , where λ , λ ∉ . If λ assumes the minimum possible value, 2 3 (√ α −1+ √ β −1)( λ +35) then | α − β | is equal to : 2 2 2 2 2 2 10 4",
+    "prompt": "Let α , β ∈ be roots of equation x 2 − 70 x + λ = 0 , where λ , λ ∉ . If λ assumes the minimum possible value, 2 3 (√ α −1+ √ β −1)( λ +35) then | α − β | is equal to :",
     "numericalAnswer": "60",
     "solutionSteps": [
       "Official Paper: JEE Main 2024 (30 Jan Shift 1) (Question 81).",

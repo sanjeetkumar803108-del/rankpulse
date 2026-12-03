@@ -1445,17 +1445,19 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "If the sum of an infinite GP , a , ar , ar 2 , ar 3 , … is 15 and the sum of the squares of its each term is 150, then the sum of ar 2 , ar 4 , ar 6 , … is:",
+    "prompt": "If the sum of an infinite GP $a, ar, ar^2, ar^3, \\dots$ is $15$ and the sum of the squares of each of its terms is $150$, then the sum of $ar^2, ar^4, ar^6, \\dots$ is:",
     "options": [
-      "25",
-      "9 2 2",
-      "1",
-      "5 2 2 20 r 20 20 2 20"
+      "$\\frac{25}{2}$",
+      "$\\frac{9}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{2}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (26 Aug Shift 1) (Question 63).",
-      "Verified NTA Answer Key: Option (3)."
+      "Given $\\frac{a}{1 - r} = 15$ and $\\frac{a^2}{1 - r^2} = 150$. Dividing gives $\\frac{a}{1 + r} = 10$.",
+      "Thus $15(1 - r) = 10(1 + r) \\implies 5 = 25r \\implies r = \\frac{1}{5}$ and $a = 12$.",
+      "Required sum $= \\frac{ar^2}{1 - r^2} = \\frac{12 \\cdot \\frac{1}{25}}{1 - \\frac{1}{25}} = \\frac{12}{24} = \\frac{1}{2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (26 Aug Shift 1) ka authentic Official CBT Question #63 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"
@@ -1732,17 +1734,19 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let f ( x ) = cos ( 2 tan −1 sin ( cot −1 √ 1− x )) , 0 < x < 1 . Then: x",
+    "prompt": "Let $f(x) = \\cos\\left(2\\tan^{-1}\\sin\\left(\\cot^{-1}\\sqrt{\\frac{1 - x}{x}}\\right)\\right)$, $0 < x < 1$. Then:",
     "options": [
-      "(1 − x ) 2 f ′ ( x ) + 2( f ( x )) 2 = 0",
-      "(1 + x ) 2 f ′ ( x ) + 2( f ( x )) 2 = 0",
-      "(1 − x ) 2 f ′ ( x ) − 2( f ( x )) 2 = 0",
-      "(1 + x ) 2 f ′ ( x ) − 2( f ( x )) 2 = 0 1 2 n −1 n 2"
+      "$(1 - x)^2 f'(x) + 2(f(x))^2 = 0$",
+      "$(1 + x)^2 f'(x) + 2(f(x))^2 = 0$",
+      "$(1 - x)^2 f'(x) - 2(f(x))^2 = 0$",
+      "$(1 + x)^2 f'(x) - 2(f(x))^2 = 0$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (26 Aug Shift 1) (Question 74).",
-      "Verified NTA Answer Key: Option (1)."
+      "Let $\\theta = \\cot^{-1}\\sqrt{\\frac{1-x}{x}}$, so $\\cot\\theta = \\sqrt{\\frac{1-x}{x}}$ and $\\sin\\theta = \\frac{1}{\\sqrt{1 + \\cot^2\\theta}} = \\sqrt{x}$.",
+      "Using $\\cos(2\\tan^{-1} t) = \\frac{1 - t^2}{1 + t^2}$, we get $f(x) = \\frac{1 - x}{1 + x}$.",
+      "Differentiating gives $f'(x) = \\frac{-2}{(1 + x)^2}$. Therefore $(1 - x)^2 f'(x) + 2(f(x))^2 = \\frac{-2(1 - x)^2}{(1 + x)^2} + 2\\left(\\frac{1 - x}{1 + x}\\right)^2 = 0$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (26 Aug Shift 1) ka authentic Official CBT Question #74 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"

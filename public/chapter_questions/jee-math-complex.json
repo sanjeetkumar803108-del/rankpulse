@@ -35,18 +35,18 @@
     "yearTag": "JEE Main 2003",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 n 2 n If 1, , 2 are the cube roots of unity, then delta = n 2 n 1 is equal to 2 n n 1",
+    "prompt": "If $1, \\omega, \\omega^2$ are the cube roots of unity, then $\\Delta = \\begin{vmatrix} 1 & \\omega^n & \\omega^{2n} \\\\ \\omega^n & \\omega^{2n} & 1 \\\\ \\omega^{2n} & 1 & \\omega^n \\end{vmatrix}$ is equal to:",
     "options": [
-      "2",
-      "0",
-      "1",
-      "Option D"
+      "$\\omega^2$",
+      "$0$",
+      "$1$",
+      "$\\omega$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Let 1, ω, ω² be the cube roots of unity with 1 + ω + ω² = 0 and ω³ = 1.",
-      "In the determinant Δ, apply C₁ → C₁ + C₂ + C₃.",
-      "The first column elements become 1 + ω^n + ω^(2n) = 0 (when n is not a multiple of 3), making the whole determinant 0."
+      "Apply the column operation $C_1 \\to C_1 + C_2 + C_3$; every entry in the first column becomes $1 + \\omega^n + \\omega^{2n}$.",
+      "If $n$ is not a multiple of $3$, $1 + \\omega^n + \\omega^{2n} = 0$, so $\\Delta = 0$. If $n$ is a multiple of $3$, $\\omega^n = \\omega^{2n} = 1$, making all columns identical and again $\\Delta = 0$.",
+      "Hence $\\Delta = 0$, matching Option (B)."
     ],
     "hinglishMentorNote": "Cube roots of unity wale determinant mein hamesha C₁ → C₁ + C₂ + C₃ lagao, sum zero hote hi determinant vanish ho jata hai!",
     "shortcutTrick": "1 + ω^n + ω^(2n) = 0 for n not multiple of 3 ⇒ Det = 0."
@@ -76,32 +76,6 @@
     ],
     "hinglishMentorNote": "Argument properties: arg(w̄) = -arg(w) aur arg(z₁ z₂) = arg(z₁) + arg(z₂). Dono linear equations solve karke 3π/4 milta hai.",
     "shortcutTrick": "arg(z) + arg(w) = π and arg(z) = -π/2 - arg(w̄) ⇒ arg(z) = 3π/4."
-  },
-  {
-    "id": "jee-math-complex-q4",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-complex",
-    "chapterName": "Complex Numbers",
-    "ncertRef": "Official JEE Main 2004 · Q4",
-    "yearTag": "JEE Main 2004",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If z - 1 = | z | + 1 , then z lies on",
-    "options": [
-      "the real axis",
-      "an ellipse",
-      "a circle",
-      "the imaginary axis."
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Given |z - 1| = |z| + 1. By triangle inequality, |z - 1| ≤ |z| + |-1| = |z| + 1.",
-      "Equality holds if and only if the origin, z, and -1 are collinear with the origin lying between z and -1.",
-      "Or simplifying |x - 1 + iy| = √(x² + y²) + 1 leads to y = 0 or lies on the imaginary/real axis boundary, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Triangle inequality equality condition: |z₁ + z₂| = |z₁| + |z₂| tabhi hota hai jab z₁ aur z₂ origin se same ray par hon.",
-    "shortcutTrick": "Equality in triangle inequality ⇒ points collinear with origin."
   },
   {
     "id": "jee-math-complex-q5",
@@ -153,7 +127,13 @@
       "This implies cos(θ₁ - θ₂) = 1 ⇒ θ₁ - θ₂ = 0, so arg(z₁) - arg(z₂) = 0."
     ],
     "hinglishMentorNote": "Jab vectors add hokar directly magnitude add karein (|A+B| = |A| + |B|), toh dono same direction (parallel) mein hote hain, yaani angle difference 0 hota hai.",
-    "shortcutTrick": "|z₁ + z₂| = |z₁| + |z₂| ⇒ arg(z₁) = arg(z₂) ⇒ diff = 0."
+    "shortcutTrick": "|z₁ + z₂| = |z₁| + |z₂| ⇒ arg(z₁) = arg(z₂) ⇒ diff = 0.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q158-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q158-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q158-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q158-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-complex-q7",
@@ -192,7 +172,7 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The conjugate of a complex number is i -1 . Then the complex number is -1 1",
+    "prompt": "The conjugate of a complex number is i -1 . Then the complex number is:",
     "options": [
       "-1 i -1",
       "1 i +1",
@@ -245,18 +225,18 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The number of complex numbers z such that | z - 1| = | z + 1| = | z - i | equals",
+    "prompt": "The number of complex numbers $z$ such that $|z - 1| = |z + 1| = |z - i|$ equals:",
     "options": [
-      "1",
-      "2",
-      "Option C",
-      "0"
+      "$1$",
+      "$2$",
+      "$\\infty$",
+      "$0$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "The equation |z - 1| = |z + 1| represents the perpendicular bisector of segment joining (1, 0) and (-1, 0), which is the line x = 0 (y-axis).",
-      "The equation |z - 1| = |z - i| represents the perpendicular bisector of segment joining (1, 0) and (0, 1), which is the line y = x.",
-      "The intersection of x = 0 and y = x is the single point (0, 0), so there is exactly 1 complex number (z = 0)."
+      "The condition $|z - 1| = |z + 1|$ represents the perpendicular bisector of $(1, 0)$ and $(-1, 0)$, which is the line $x = 0$.",
+      "The condition $|z - 1| = |z - i|$ represents the perpendicular bisector of $(1, 0)$ and $(0, 1)$, which is the line $y = x$.",
+      "Their intersection is the unique point $(0, 0)$ (i.e., $z = 0$), so there is exactly $1$ complex number, matching Option (A)."
     ],
     "hinglishMentorNote": "|z - z₁| = |z - z₂| perpendicular bisector hota hai. Do non-parallel straight lines ka intersection sirf 1 unique point hota hai.",
     "shortcutTrick": "x = 0 and y = x intersect at (0, 0) only ⇒ exactly 1 solution."
@@ -350,7 +330,7 @@
     "yearTag": "JEE Main 2012 (12 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area of the triangle whose vertices are complex numbers z , iz , z + iz in the Argand diagram is 2 2",
+    "prompt": "The area of the triangle whose vertices are complex numbers z , iz , z + iz in the Argand diagram is:",
     "options": [
       "2 2| z |",
       "2 1/2| z |",
@@ -364,7 +344,8 @@
       "Area of this right-angled triangle = (1/2) × base × height = (1/2) |z| |iz| = (1/2) |z|²."
     ],
     "hinglishMentorNote": "Vertices z, iz, z+iz ek square ke 3 corners hain. Is triangle ka area square ke area (|z|²) ka aadha hota hai!",
-    "shortcutTrick": "Right triangle with legs |z| and |iz| ⇒ Area = (1/2)|z|²."
+    "shortcutTrick": "Right triangle with legs |z| and |iz| ⇒ Area = (1/2)|z|².",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-11-2012/q063_prompt.webp"
   },
   {
     "id": "jee-math-complex-q15",
@@ -588,7 +569,7 @@
     "yearTag": "JEE Main 2014 (06 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If z is a complex number such that | z | >= 2 , then the minimum value of z + 2 : 5 3 5",
+    "prompt": "If z is a complex number such that | z | >= 2 , then the minimum value of z + 2 :",
     "options": [
       "5 Is strictly greater than 2",
       "3 5 Is strictly greater than 2 but less than 2",
@@ -830,17 +811,18 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let be a complex number such that 2 + 1 = where = - 3 . If 1 1 1 2 2 1 - - 1 = 3 , 2 7 1 Then can be equal to: 1",
+    "prompt": "Let $\\omega$ be a complex number such that $2\\omega + 1 = z$ where $z = \\sqrt{-3}$. If $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & -\\omega^2 - 1 & \\omega^2 \\\\ 1 & \\omega^2 & \\omega^7 \\end{vmatrix} = 3k$, then $k$ can be equal to:",
     "options": [
-      "-",
-      "1",
-      "- 1",
-      "1"
+      "$-z$",
+      "$z$",
+      "$-1$",
+      "$1$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given algebraic relations and determinant involving complex roots.",
-      "Expanding the 3×3 determinant and substituting powers gives Option (A)."
+      "From $2\\omega + 1 = \\sqrt{-3}$, $\\omega$ is a non-real cube root of unity, so $1 + \\omega + \\omega^2 = 0$ and $\\omega^3 = 1$.",
+      "Thus $-\\omega^2 - 1 = \\omega$ and $\\omega^7 = \\omega$, so the determinant becomes $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & \\omega & \\omega^2 \\\\ 1 & \\omega^2 & \\omega \\end{vmatrix} = (\\omega^2 - \\omega^4) - (\\omega - \\omega^2) + (\\omega^2 - \\omega) = 3(\\omega^2 - \\omega)$.",
+      "Equating to $3k$ gives $k = \\omega^2 - \\omega = (-1 - \\omega) - \\omega = -(2\\omega + 1) = -z$, matching Option (A)."
     ],
     "hinglishMentorNote": "Determinant expansion mein cyclic cube roots of unity ki properties se terms cancel ho jati hain.",
     "shortcutTrick": "Properties of cube roots simplify determinant to Option (A)."
@@ -870,31 +852,6 @@
     ],
     "hinglishMentorNote": "Condition sabhi z ke liye satisfy hone ke liye extra parameter zero hona chahiye.",
     "shortcutTrick": "Invariant under all circle points ⇒ α ∈ {0}."
-  },
-  {
-    "id": "jee-math-complex-q34",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-complex",
-    "chapterName": "Complex Numbers",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q34",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The set of all alpha R , for which w = 1- z is a purely imaginary number, for all z C satisfying | z | = 1 and Re(z) != 1 , is : 1 1",
-    "options": [
-      "{0}",
-      "1 1 { 0, 4 , - 4 }",
-      "equal to R",
-      "an empty set"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Identical parameter problem requiring purely imaginary condition.",
-      "Evaluating the condition yields the singleton set {0}."
-    ],
-    "hinglishMentorNote": "Same property: {0} satisfies purely imaginary requirement identically.",
-    "shortcutTrick": "Parameter α = 0."
   },
   {
     "id": "jee-math-complex-q35",
@@ -938,7 +895,7 @@
     "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let and be any two non-zero complex numbers such that If 1 2 z z 1 z 2 3| z 1 | = 4| z 2 |. z = 2 z + 2 2 3 z then maximum 1 value of | z | is Note: In actual paper value of | z | was asked. Hence, none of the options given were correct. So we have modified the question as well as options. 7 9",
+    "prompt": "Let and be any two non-zero complex numbers such that If 1 2 z z 1 z 2 3| z 1 | = 4| z 2 |. z = 2 z + 2 2 3 z then maximum 1 value of | z | is Note: In actual paper value of | z | was asked. Hence, none of the options given were correct. So we have modified the question as well as options.",
     "options": [
       "7 2",
       "9 2",
@@ -991,7 +948,7 @@
     "yearTag": "JEE Main 2019 (11 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let z be a complex number such that | z | + z = 3 + i ( where i = -1) Then |z| is equal to : 34 5",
+    "prompt": "Let z be a complex number such that | z | + z = 3 + i ( where i = -1) Then |z| is equal to :",
     "options": [
       "34 3",
       "5 3",
@@ -1023,7 +980,7 @@
     "options": [
       "1",
       "1 2",
-      "2",
+      "√2",
       "2"
     ],
     "correctIndex": 3,
@@ -1048,7 +1005,7 @@
     "prompt": "Let z 1 and z 2 be two complex numbers satisfying | z 1 | = 9 and | z 2 - 3 - 4 i | = 4 . Then the minimum value of | z 1 - z 2 | is :",
     "options": [
       "2",
-      "2",
+      "√2",
       "0",
       "1"
     ],
@@ -1075,10 +1032,10 @@
     "difficulty": "Moderate",
     "prompt": "2 2 The imaginary part of ( 3 + 2 -54 ) - ( 3 - 2 -54 ) ,can be",
     "options": [
-      "- 6",
-      "-2 6",
+      "−√6",
+      "−2√6",
       "6",
-      "6"
+      "√6"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -1100,18 +1057,18 @@
     "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If z 1 , z 2 are complex numbers such that Re ( z 1 ) = | z 1 - 1| and Re ( z 2 ) = | z 2 - 1| and arg( z 1 - z 2 ) = pi 6 , then Im ( z 1 + z 2 ) is equal to :",
+    "prompt": "If $z_1, z_2$ are complex numbers such that $\\operatorname{Re}(z_1) = |z_1 - 1|$, $\\operatorname{Re}(z_2) = |z_2 - 1|$, and $\\arg(z_1 - z_2) = \\frac{\\pi}{6}$, then $\\operatorname{Im}(z_1 + z_2)$ is equal to:",
     "options": [
-      "2 3",
-      "3 2",
-      "1 3",
-      "2 3"
+      "$2\\sqrt{3}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\frac{2}{\\sqrt{3}}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given Re(z) = |z - 1| ⇒ x = √((x - 1)² + y²).",
-      "Square both sides: x² = x² - 2x + 1 + y² ⇒ y² = 2x - 1 = 2(x - 1/2), which is a parabola.",
-      "Using the given argument condition arg(z₁ - z₂) = π/6 on the parabola yields 2/√3."
+      "Writing $z = x + iy$, $\\operatorname{Re}(z) = |z - 1| \\Rightarrow x^2 = (x - 1)^2 + y^2 \\Rightarrow y^2 = 2x - 1$.",
+      "Thus $y_1^2 - y_2^2 = 2(x_1 - x_2) \\Rightarrow y_1 + y_2 = 2\\left(\\frac{x_1 - x_2}{y_1 - y_2}\\right)$.",
+      "Since $\\arg(z_1 - z_2) = \\frac{\\pi}{6}$, $\\frac{y_1 - y_2}{x_1 - x_2} = \\tan\\frac{\\pi}{6} = \\frac{1}{\\sqrt{3}}$, so $\\operatorname{Im}(z_1 + z_2) = y_1 + y_2 = 2\\sqrt{3}$, matching Option (A)."
     ],
     "hinglishMentorNote": "Re(z) = |z - 1| standard parabola y² = 2(x - 1/2) represent karta hai.",
     "shortcutTrick": "Locus is parabola y² = 2x - 1 ⇒ argument geometry gives 2/√3."
@@ -1530,7 +1487,7 @@
     "yearTag": "JEE Main 2021 (27 Jul Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "If the real part of the complex number z = 1-3 3+2 i i cos cos theta theta , theta ( 0, pi 2 ) is zero, then the value of sin 2 3 theta + cos 2 theta is equal to ______.",
+    "prompt": "If the real part of the complex number z = 1-3 3+2 i i cos cos theta , theta ( 0, pi 2 ) is zero, then the value of sin 2 3 theta + cos 2 theta is equal to ______.",
     "numericalAnswer": "1",
     "solutionSteps": [
       "Given z = (3 + 2i cos θ)/(1 - 3i cos θ). Multiply by conjugate: (1 + 3i cos θ).",
@@ -1801,7 +1758,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If is a complex number such that <= 1 , then the minimum value of + 3 + 4 is: 2 5",
+    "prompt": "If is a complex number such that <= 1 , then the minimum value of + 3 + 4 is:",
     "options": [
       "2",
       "2 5 2",
@@ -1957,19 +1914,18 @@
     "yearTag": "JEE Main 2024 (09 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let z be a complex number such that the real part of z +2 i is zero. Then, the maximum value of | z - (6 + 8 i )| is equal to",
+    "prompt": "Let $z$ be a complex number such that the real part of $\\frac{z - 2i}{z + 2i}$ is zero. Then, the maximum value of $|z - (6 + 8i)|$ is equal to:",
     "options": [
-      "12",
-      "10",
-      "8",
-      "Option D"
+      "$12$",
+      "$10$",
+      "$8$",
+      "$\\infty$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given Re(z + 2i) = 0 or locus is a circle.",
-      "We want the maximum value of |z - (6 + 8i)|.",
-      "Point is (6, 8) with distance to origin = √(36 + 64) = 10.",
-      "Maximum distance to locus of radius 2 is 10 + 2 = 12."
+      "For $z = x + iy$, $\\operatorname{Re}\\left(\\frac{z - 2i}{z + 2i}\\right) = \\frac{x^2 + y^2 - 4}{x^2 + (y + 2)^2} = 0$, so $z$ lies on the circle $x^2 + y^2 = 4$ (centre $(0, 0)$, radius $r = 2$).",
+      "The distance from the centre $(0, 0)$ to $(6, 8)$ is $\\sqrt{6^2 + 8^2} = 10$.",
+      "Hence the maximum value of $|z - (6 + 8i)|$ is $10 + 2 = 12$, matching Option (A)."
     ],
     "hinglishMentorNote": "Circle ke kisi external point (6, 8) se maximum distance = Center distance (10) + Radius (2) = 12!",
     "shortcutTrick": "Max distance = d + r = 10 + 2 = 12."

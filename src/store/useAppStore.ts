@@ -452,6 +452,25 @@ export function useAppStore() {
     }));
   }, []);
 
+  const removeMistake = useCallback((questionId: string) => {
+    setState((prev) => {
+      if (!prev.mistakes[questionId]) return prev;
+      const nextMistakes = { ...prev.mistakes };
+      delete nextMistakes[questionId];
+      return {
+        ...prev,
+        mistakes: nextMistakes,
+      };
+    });
+  }, []);
+
+  const clearAllMistakes = useCallback(() => {
+    setState((prev) => ({
+      ...prev,
+      mistakes: {},
+    }));
+  }, []);
+
   const submitLiveExam = useCallback(
     (
       examId: string,
@@ -483,6 +502,7 @@ export function useAppStore() {
 
       const newMistakes: Record<string, AppState['mistakes'][string]> = {};
       const newSolved: string[] = [];
+      const mistakeSummaries: NonNullable<ExamAttempt['mistakeSummaries']> = [];
 
       questions.forEach((q) => {
         const resp = responses[q.id];
@@ -495,6 +515,15 @@ export function useAppStore() {
             name: q.chapterName,
             misses: (prevW?.misses ?? 0) + 1,
           });
+          if (mistakeSummaries.length < 18) {
+            mistakeSummaries.push({
+              subject: q.subject,
+              chapterId: q.chapterId,
+              chapterName: q.chapterName,
+              promptSnippet: q.prompt.replace(/\s+/g, ' ').trim().slice(0, 140),
+              status: 'skipped',
+            });
+          }
           return;
         }
 
@@ -516,6 +545,14 @@ export function useAppStore() {
           weakChapterMap.set(q.chapterId, {
             name: q.chapterName,
             misses: (prevW?.misses ?? 0) + 2,
+          });
+          // Prioritize actual wrong answers at the front of mistakeSummaries
+          mistakeSummaries.unshift({
+            subject: q.subject,
+            chapterId: q.chapterId,
+            chapterName: q.chapterName,
+            promptSnippet: q.prompt.replace(/\s+/g, ' ').trim().slice(0, 140),
+            status: 'wrong',
           });
           newMistakes[q.id] = {
             questionId: q.id,
@@ -575,6 +612,7 @@ export function useAppStore() {
         subjectBreakdown,
         weakChapterIds: weakSorted.map(([id]) => id),
         weakChapterNames: weakSorted.map(([, val]) => val.name),
+        mistakeSummaries: mistakeSummaries.slice(0, 18),
         timeSpentMin: Math.max(1, timeSpentMin),
       };
 
@@ -855,6 +893,8 @@ export function useAppStore() {
     toggleBookmarkMastered,
     recordAnswer,
     tagMistakeReason,
+    removeMistake,
+    clearAllMistakes,
     submitLiveExam,
     toggleTaskComplete,
     updateProfile,

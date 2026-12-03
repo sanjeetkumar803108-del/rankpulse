@@ -256,17 +256,18 @@
     "yearTag": "JEE Main 2012",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A square hole of side length ℓ is made at a depth of h and a circular hole of radius r is made at a depth of 4 h from the surface of water in a water tank kept on a horizontal surface. If ℓ << h , r << h and the rate of water flow from the holes is the same, then r is equal to",
+    "prompt": "A square hole of side length $l$ is made at a depth of $h$ and a circular hole of radius $r$ is made at a depth of $4h$ from the surface of water in a water tank kept on a horizontal surface. If $l \\ll h$, $r \\ll h$, and the rate of water flow from the holes is the same, then $r$ is equal to:",
     "options": [
-      "ℓ",
-      "ℓ √2 π √3 π",
-      "ℓ",
-      "ℓ 3 π 2 π"
+      "$\\frac{l}{\\sqrt{2\\pi}}$",
+      "$\\frac{l}{\\sqrt{3\\pi}}$",
+      "$\\frac{l}{3\\pi}$",
+      "$\\frac{l}{2\\pi}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2012 (07 May Online) (Question 11).",
-      "Verified NTA Answer Key: Option (1)."
+      "By Torricelli's theorem, the volume flow rate is $Q = A\\sqrt{2g(\\text{depth})}$.",
+      "Equating the flow rates from both holes gives $l^2\\sqrt{2gh} = \\pi r^2\\sqrt{2g(4h)} \\implies l^2 = 2\\pi r^2$.",
+      "Solving for $r$ gives $r = \\frac{l}{\\sqrt{2\\pi}}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2012 (07 May Online) ka authentic Official CBT Question #11 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"
@@ -1220,7 +1221,7 @@
     "yearTag": "JEE Main 2012",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A battery is constructed of Cr and Na 2 Cr 2 O 7 . The unbalanced chemical equation when such a battery discharges is following: Na Cr O + Cr + H + → Cr 3+ + H O + Na + 2 2 7 2 3+ If one Faraday of electricity is passed through the battery during the charging, the number of moles of Cr removed from the solution is 4 1",
+    "prompt": "A battery is constructed of Cr and Na 2 Cr 2 O 7 . The unbalanced chemical equation when such a battery discharges is following: Na Cr O + Cr + H + → Cr 3+ + H O + Na + 2 2 7 2 3+ If one Faraday of electricity is passed through the battery during the charging, the number of moles of Cr removed from the solution is:",
     "options": [
       "3",
       "3",
@@ -1251,17 +1252,18 @@
     "yearTag": "JEE Main 2012",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "K 1 , K 2 and K 3 are the equilibrium constants of the following reactions (I), (II) and (III) respectively: (I) N + 2O ⇌ 2NO (II) 2NO ⇌ N + 2O (III) NO ⇌ 1 N + O The correct relation from the following 2 2 2 2 2 2 2 2 2 2 is",
+    "prompt": "$K_1$, $K_2$ and $K_3$ are the equilibrium constants of the following reactions (I), (II) and (III) respectively: (I) $\\mathrm{N_2 + 2O_2 \\rightleftharpoons 2NO_2}$, (II) $\\mathrm{2NO_2 \\rightleftharpoons N_2 + 2O_2}$, (III) $\\mathrm{NO_2 \\rightleftharpoons \\frac{1}{2}N_2 + O_2}$. The correct relation from the following is:",
     "options": [
-      "K = 1 = 1",
-      "K = 1 = 1 1 K 2 K 3 1 K 2 ( K ) 2 3",
-      "K = √ K = K",
-      "K = 1 = K 1 2 3 1 K 2 3"
+      "$K_1 = \\frac{1}{K_2} = \\frac{1}{K_3}$",
+      "$K_1 = \\frac{1}{K_2} = \\frac{1}{K_3^2}$",
+      "$K_1 = \\sqrt{K_2} = K_3$",
+      "$K_1 = \\frac{1}{K_2} = K_3$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2012 (07 May Online) (Question 50).",
-      "Verified NTA Answer Key: Option (2)."
+      "Reaction (II) is the reverse of reaction (I), so $K_2 = \\frac{1}{K_1}$, i.e., $K_1 = \\frac{1}{K_2}$.",
+      "Reaction (III) is half of reaction (II), so $K_3 = K_2^{1/2} \\implies K_2 = K_3^2$.",
+      "Combining these relations gives $K_1 = \\frac{1}{K_2} = \\frac{1}{K_3^2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2012 (07 May Online) ka authentic Official CBT Question #50 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)",

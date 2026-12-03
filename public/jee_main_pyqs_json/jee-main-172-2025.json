@@ -226,17 +226,18 @@
     "yearTag": "JEE Main 2025",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Let A = [a ij ] be a 2 × 2 matrix such that a ij ∈ {0, 1} for all i and j . Let the random variable X denote the possible values of the determinant of the matrix A . Then, the variance of X is :",
+    "prompt": "Let $A = [a_{ij}]$ be a $2 \\times 2$ matrix such that $a_{ij} \\in \\{0, 1\\}$ for all $i$ and $j$. Let the random variable $X$ denote the possible values of the determinant of the matrix $A$. Then, the variance of $X$ is :",
     "options": [
-      "3",
-      "5 4 8",
-      "3",
-      "1 8 4"
+      "$\\frac{3}{4}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{4}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2025 (29 Jan Shift 2) (Question 9).",
-      "Verified NTA Answer Key: Option (3)."
+      "Among the $16$ matrices with entries in $\\{0, 1\\}$, $X = \\det(A) = a_{11}a_{22} - a_{12}a_{21}$ takes values $1$, $-1$, and $0$ with probabilities $\\frac{3}{16}$, $\\frac{3}{16}$, and $\\frac{10}{16}$ respectively.",
+      "Thus $E[X] = 1\\left(\\frac{3}{16}\\right) + (-1)\\left(\\frac{3}{16}\\right) + 0 = 0$, and $E[X^2] = 1^2\\left(\\frac{3}{16}\\right) + (-1)^2\\left(\\frac{3}{16}\\right) = \\frac{3}{8}$.",
+      "Hence $\\text{Var}(X) = E[X^2] - (E[X])^2 = \\frac{3}{8}$ (Option C)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2025 (29 Jan Shift 2) ka authentic Official CBT Question #9 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"
@@ -755,9 +756,9 @@
     "prompt": "The difference of temperature in a material can convert heat energy into electrical energy. To harvest the heat energy, the material should have",
     "options": [
       "high thermal conductivity and high electrical",
-      "low thermal conductivity and low electrical conductivity conductivity",
+      "low thermal conductivity and low electrical conductivity",
       "high thermal conductivity and low electrical",
-      "low thermal conductivity and high electrical conductivity conductivity"
+      "low thermal conductivity and high electrical conductivity"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -906,7 +907,7 @@
     "prompt": "In an experiment with photoelectric effect, the stopping potential,",
     "options": [
       "increases with increase in the intensity of the",
-      "decreases with increase in the intensity of the incident light incident light",
+      "decreases with increase in the intensity of the incident light",
       "increases with increase in the wavelength of the",
       "is ( 1 ) times the maximum kinetic energy of the e incident light emitted photoelectrons"
     ],

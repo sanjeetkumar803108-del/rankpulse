@@ -22,6 +22,8 @@ import {
 import { LiveExamMeta, Question, Subject } from '../types';
 import { AntiCheatReport, evaluateAntiCheatFlags } from '../utils/antiCheat';
 import { extractExpectedUnit } from '../utils/numericalAnswer';
+import { isOmrQuestion } from '../utils/omr';
+import { useBackHandler } from '../lib/backNavigation';
 import { MathText } from './MathText';
 
 interface SyllabusSection {
@@ -215,6 +217,44 @@ export const ExamHallView: React.FC<ExamHallViewProps> = ({
     onExitExam();
   };
 
+  useBackHandler(
+    true,
+    () => {
+      if (isExitingRef.current) return false;
+      if (fullscreenImg) {
+        setFullscreenImg(null);
+        return true;
+      }
+      if (violationModalMsg) {
+        setViolationModalMsg(null);
+        return true;
+      }
+      if (exitConfirmOpen) {
+        setExitConfirmOpen(false);
+        return true;
+      }
+      if (confirmOpen) {
+        setConfirmOpen(false);
+        return true;
+      }
+      if (paletteOpen) {
+        setPaletteOpen(false);
+        return true;
+      }
+      if (omrOpen) {
+        setOmrOpen(false);
+        return true;
+      }
+      if (!hasStartedRef.current) {
+        handleConfirmedExit();
+        return true;
+      }
+      setExitConfirmOpen(true);
+      return true;
+    },
+    30
+  );
+
   const totalSeconds = exam.durationMin * 60;
   const [secondsLeft, setSecondsLeft] = useState(totalSeconds);
 
@@ -308,9 +348,17 @@ export const ExamHallView: React.FC<ExamHallViewProps> = ({
     setViolationModalMsg(null);
     setEvaluating(true);
     setEvalStep(1);
-    window.setTimeout(() => setEvalStep(2), 650);
-    window.setTimeout(() => setEvalStep(3), 1300);
   };
+
+  useEffect(() => {
+    if (!evaluating) return;
+    const t1 = window.setTimeout(() => setEvalStep(2), 650);
+    const t2 = window.setTimeout(() => handleViewResultNow(), 1100);
+    return () => {
+      window.clearTimeout(t1);
+      window.clearTimeout(t2);
+    };
+  }, [evaluating]);
 
   useEffect(() => {
     if (hasStarted && secondsLeft === 0 && !evaluating) {
@@ -395,54 +443,36 @@ export const ExamHallView: React.FC<ExamHallViewProps> = ({
     onFinishExam(responses, spentMin, report);
   };
 
-  // Post-Submit Mentor & AI Evaluation Screen
+  // Post-Submit Clean Auto-Transition Screen
   if (evaluating) {
+    const isReady = evalStep >= 2;
+    const answeredCount = Object.keys(responses).length;
     return (
-      <div className="min-h-screen bg-[#FAFAFB] dark:bg-[#0B0D10] text-[#0F172A] dark:text-[#F8FAFC] flex items-center justify-center p-4">
-        <div className="w-full max-w-md p-6 sm:p-8 rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] space-y-6">
-          <div className="text-center">
-            <div className="w-12 h-12 rounded-2xl bg-accent-soft text-accent flex items-center justify-center mx-auto mb-3">
-              <Sparkles className="w-6 h-6" />
-            </div>
-            <h2 className="font-display text-xl font-bold">Copy Submitted! Evaluating...</h2>
-            <p className="text-xs text-[#64748B] mt-1">
-              Real exam mein full All-India Rank aur teacher copy review 2 hours ke andar aata hai.
+      <div className="min-h-screen bg-[#F8FAFC] dark:bg-[#0B0D10] text-[#0F172A] dark:text-[#F8FAFC] flex items-center justify-center p-6">
+        <div className="w-full max-w-xs flex flex-col items-center text-center space-y-5">
+          <div className="relative w-16 h-16 flex items-center justify-center">
+            {isReady ? (
+              <div className="w-16 h-16 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-lg shadow-emerald-500/25 transition-all duration-300 scale-100">
+                <CheckCircle2 className="w-8 h-8" />
+              </div>
+            ) : (
+              <>
+                <div className="w-16 h-16 rounded-full border-[3px] border-blue-600/15 dark:border-blue-400/20 border-t-blue-600 dark:border-t-blue-400 animate-spin" />
+                <div className="absolute inset-2 rounded-full bg-blue-50 dark:bg-blue-500/10 flex items-center justify-center">
+                  <Sparkles className="w-5 h-5 text-blue-600 dark:text-blue-400" />
+                </div>
+              </>
+            )}
+          </div>
+
+          <div className="space-y-1.5">
+            <h2 className="font-display text-lg font-semibold tracking-tight text-slate-900 dark:text-white">
+              {isReady ? 'Analysis ready!' : 'Preparing your analysis...'}
+            </h2>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              {answeredCount} of {questions.length} answered
             </p>
           </div>
-
-          <div className="space-y-3">
-            {[
-              { step: 1, text: 'Scanning OMR / CBT responses & negative markings' },
-              {
-                step: 2,
-                text: `Mapping All-India Rank in ${exam.track === 'NEET' ? '24 Lakh' : '14 Lakh'} curve`,
-              },
-              { step: 3, text: 'AI building your personalized 3-Day Recovery Plan' },
-            ].map((item) => {
-              const done = evalStep >= item.step;
-              return (
-                <div
-                  key={item.step}
-                  className={`p-3.5 rounded-xl border flex items-center gap-3 text-xs font-medium transition-colors ${
-                    done
-                      ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
-                      : 'bg-[#FAFAFB] dark:bg-[#0B0D10] border-[#E5E7EB] dark:border-[#222834] text-[#64748B]'
-                  }`}
-                >
-                  <CheckCircle2 className="w-4 h-4 shrink-0" />
-                  <span>{item.text}</span>
-                </div>
-              );
-            })}
-          </div>
-
-          <button
-            type="button"
-            onClick={handleViewResultNow}
-            className="w-full py-3 rounded-xl bg-accent hover:bg-accent-hover text-white text-sm font-semibold transition-colors"
-          >
-            View Result &amp; Rank Now (Demo Preview) →
-          </button>
         </div>
       </div>
     );
@@ -1119,42 +1149,49 @@ export const ExamHallView: React.FC<ExamHallViewProps> = ({
             </div>
 
             <div className="flex-1 overflow-y-auto divide-y divide-[#E5E7EB] dark:divide-[#222834] mt-3">
-              {questions.map((q, idx) => {
-                const chosen = responses[q.id];
-                return (
-                  <div key={q.id} className="py-2.5 flex items-center justify-between">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setCurrentIdx(idx);
-                        setOmrOpen(false);
-                      }}
-                      className="font-mono text-xs font-bold w-8 text-left hover:text-accent"
-                    >
-                      Q.{idx + 1}
-                    </button>
-                    <div className="flex items-center gap-2.5">
-                      {['A', 'B', 'C', 'D'].map((lbl, optIdx) => {
-                        const filled = chosen === optIdx;
-                        return (
-                          <button
-                            key={lbl}
-                            type="button"
-                            onClick={() => handleSelectOption(q.id, optIdx)}
-                            className={`w-8 h-8 rounded-full font-mono text-xs font-bold border-2 transition-all ${
-                              filled
-                                ? 'bg-[#0F172A] dark:bg-emerald-500 text-white border-[#0F172A] dark:border-emerald-500'
-                                : 'border-[#CBD5E1] dark:border-[#334155] text-[#64748B] hover:border-accent-solid'
-                            }`}
-                          >
-                            {lbl}
-                          </button>
-                        );
-                      })}
+              {questions.some(isOmrQuestion) ? (
+                questions.map((q, idx) => {
+                  if (!isOmrQuestion(q)) return null;
+                  const chosen = responses[q.id];
+                  return (
+                    <div key={q.id} className="py-2.5 flex items-center justify-between">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setCurrentIdx(idx);
+                          setOmrOpen(false);
+                        }}
+                        className="font-mono text-xs font-bold w-8 text-left hover:text-accent"
+                      >
+                        Q.{idx + 1}
+                      </button>
+                      <div className="flex items-center gap-2.5">
+                        {['A', 'B', 'C', 'D'].map((lbl, optIdx) => {
+                          const filled = chosen === optIdx;
+                          return (
+                            <button
+                              key={lbl}
+                              type="button"
+                              onClick={() => handleSelectOption(q.id, optIdx)}
+                              className={`w-8 h-8 rounded-full font-mono text-xs font-bold border-2 transition-all ${
+                                filled
+                                  ? 'bg-[#0F172A] dark:bg-emerald-500 text-white border-[#0F172A] dark:border-emerald-500'
+                                  : 'border-[#CBD5E1] dark:border-[#334155] text-[#64748B] hover:border-accent-solid'
+                              }`}
+                            >
+                              {lbl}
+                            </button>
+                          );
+                        })}
+                      </div>
                     </div>
-                  </div>
-                );
-              })}
+                  );
+                })
+              ) : (
+                <div className="py-10 text-center text-xs text-[#64748B]">
+                  Is exam mein koi MCQ option-based question nahi hai.
+                </div>
+              )}
             </div>
           </div>
         </div>

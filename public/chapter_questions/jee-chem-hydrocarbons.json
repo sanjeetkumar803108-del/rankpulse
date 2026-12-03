@@ -189,18 +189,18 @@
     "yearTag": "JEE Main 2007",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Equal masses of methane and oxygen are mixed in an empty container at 25 C . The fraction of the total pressure exerted by oxygen is 2 1 273",
+    "prompt": "Equal masses of methane and oxygen are mixed in an empty container at $25^\\circ\\text{C}$. The fraction of the total pressure exerted by oxygen is:",
     "options": [
-      "2 3",
-      "1 273 3 x 298",
-      "1 3",
-      "1 2"
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3} \\times \\frac{273}{298}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Let equal mass = w g. Moles of CH₄ = w/16; moles of O₂ = w/32.",
-      "Mole fraction of O₂ = (w/32) / (w/16 + w/32) = (1/32) / (3/32) = 1/3.",
-      "By Dalton's law, partial pressure fraction = mole fraction = 1/3."
+      "Let the equal mass of each gas be $w\\text{ g}$. Moles of $\\text{CH}_4 = \\frac{w}{16}$ and moles of $\\text{O}_2 = \\frac{w}{32}$.",
+      "Mole fraction of $\\text{O}_2$: $x_{\\text{O}_2} = \\frac{w/32}{w/16 + w/32} = \\frac{1/32}{3/32} = \\frac{1}{3}$.",
+      "By Dalton's law of partial pressures, the fraction of total pressure exerted by $\\text{O}_2$ equals its mole fraction, $\\frac{1}{3}$."
     ],
     "hinglishMentorNote": "Equal mass mein moles molar mass ke inverse hote hain: CH₄ (16) ke 2 moles, O₂ (32) ka 1 mole → fraction = 1/(2+1) = 1/3!",
     "shortcutTrick": "P_O₂ / P_total = X_O₂ = 1/3."
@@ -393,17 +393,17 @@
     "yearTag": "JEE Main 2012 (19 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The product of the reaction between ethyl benzene and N-bromosuccinamide is",
+    "prompt": "The product of the reaction between ethyl benzene and $N$-bromosuccinimide is:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "$2$-bromo-$1$-phenylethane",
+      "$p$-bromoethylbenzene",
+      "$o$-bromoethylbenzene",
+      "$1$-bromo-$1$-phenylethane"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "NBS (N-bromosuccinimide) performs free-radical bromination at the benzylic/allylic position.",
-      "In ethylbenzene (C₆H₅-CH₂-CH₃), the benzylic -CH₂- radical is resonance-stabilized, giving 1-bromo-1-phenylethane (Option D)."
+      "NBS ($N$-bromosuccinimide) performs free-radical bromination selectively at the benzylic position.",
+      "In ethylbenzene ($\\text{C}_6\\text{H}_5-\\text{CH}_2-\\text{CH}_3$), abstraction at the benzylic $-\\text{CH}_2-$ carbon gives a resonance-stabilized benzylic radical, yielding $1$-bromo-$1$-phenylethane."
     ],
     "hinglishMentorNote": "NBS hamesha benzylic ya allylic carbon par Br lagata hai kyunki wahan ka free radical sabse stable hota hai!",
     "shortcutTrick": "NBS = Benzylic bromination → Ph-CH(Br)-CH₃."
@@ -482,32 +482,6 @@
     ],
     "hinglishMentorNote": "Peroxide effect sirf HBr dikhata hai! HI mein I• radical itna bada aur kam reactive hota hai ki double bond par attack hi nahi kar pata (endothermic step).",
     "shortcutTrick": "Peroxide effect = HBr only (I• radical too unreactive)."
-  },
-  {
-    "id": "jee-chem-hydrocarbons-q20",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q20",
-    "yearTag": "JEE Main 2013 (22 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "For which of the following compounds Kjeldahl method can be used to determine the percentage of Nitrogen?",
-    "options": [
-      "Nitrobenzene",
-      "Pyridine",
-      "Alanine",
-      "Diazomethane"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Kjeldahl method fails for compounds with N in a ring (Pyridine), nitro groups (-NO₂, Nitrobenzene), or azo/diazo groups (Diazomethane).",
-      "Alanine is a simple α-amino acid (-NH₂), so Kjeldahl method works cleanly on it."
-    ],
-    "hinglishMentorNote": "Kjeldahl method Nitro, Azo/Diazo aur Ring-N (Pyridine) par kaam nahi karta — sirf simple amine/amino acid (Alanine) par kaam karta hai!",
-    "shortcutTrick": "Kjeldahl works on Alanine (fails for -NO₂, -N₂, Pyridine).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-17-2013/q041_prompt.webp"
   },
   {
     "id": "jee-chem-hydrocarbons-q21",
@@ -664,31 +638,6 @@
     "hinglishMentorNote": "Alkyne → Trans-alkene = Na/Li in liq. NH₃ (Birch)! Cis chahiye hota toh Lindlar catalyst lete.",
     "shortcutTrick": "Alkyne → Trans-alkene = Li/NH₃.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-22-2014/q043_prompt.webp"
-  },
-  {
-    "id": "jee-chem-hydrocarbons-q27",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2014 (11 Apr Online) · Q27",
-    "yearTag": "JEE Main 2014 (11 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The gas liberated by the electrolysis of Dipotassium succinate solution is:",
-    "options": [
-      "Ethane",
-      "Ethyne",
-      "Ethene",
-      "Propene"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Kolbe's electrolysis of dipotassium succinate (KOOC-CH₂-CH₂-COOK) removes 2 CO₂ at the anode.",
-      "The resulting •CH₂-CH₂• diradical forms a C=C double bond, liberating Ethene (C₂H₄)."
-    ],
-    "hinglishMentorNote": "Succinate ion se dono -COO⁻ CO₂ bankar nikal jate hain aur CH₂=CH₂ (Ethene) gas milti hai!",
-    "shortcutTrick": "Electrolysis of succinate → Ethene (C₂H₄)."
   },
   {
     "id": "jee-chem-hydrocarbons-q28",
@@ -947,32 +896,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q047_prompt.webp"
   },
   {
-    "id": "jee-chem-hydrocarbons-q38",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 1 Online) · Q38",
-    "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The increasing order of nitration of the following compounds is :",
-    "options": [
-      "<",
-      "< (D) <",
-      "(B) < (B) < (C) <",
-      "(C) < (A) < (C) < (D) (D) < (A) < (D) < (C)"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Rate of nitration (electrophilic aromatic substitution) increases with electron-donating groups (+M, +I) and decreases with electron-withdrawing groups (-M, -I).",
-      "Ordering from most deactivated to most activated gives Option (A)."
-    ],
-    "hinglishMentorNote": "EAS (Nitration) rate ∝ +M/+I groups (activating) and ∝ 1 / (-M/-I groups). Bas electron density compare kar lo!",
-    "shortcutTrick": "EAS rate: EWG < Benzene < EDG → Option (A).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q049_prompt.webp"
-  },
-  {
     "id": "jee-chem-hydrocarbons-q39",
     "track": "JEE",
     "subject": "Chemistry",
@@ -997,32 +920,6 @@
     "hinglishMentorNote": "Acidic medium mein amine protonate hokar deactivating ban jata hai, jabki -OH / -OR / -CH₃ ring ko activate karte hain!",
     "shortcutTrick": "Acidic nitration order: (a) < (b) < (d) < (c).",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-37-2018/q046_prompt.webp"
-  },
-  {
-    "id": "jee-chem-hydrocarbons-q40",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q40",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of the following will most readily give the dehydrohalogenation product?",
-    "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Dehydrohalogenation rate is highest when the leaving group forms a stable conjugated alkene.",
-      "Option (A) gives the most stabilized alkene product most readily."
-    ],
-    "hinglishMentorNote": "Jitna zyada conjugated/stable alkene product banega, dehydrohalogenation utni tez hogi → Option (A).",
-    "shortcutTrick": "Most stable alkene product → Fastest E2/E1 (A).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q047_prompt.webp"
   },
   {
     "id": "jee-chem-hydrocarbons-q41",
@@ -1161,17 +1058,17 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "But-2-ene on reaction with alkaline K M n O 4 at elevated temperature followed by acidification will give:",
+    "prompt": "But-$2$-ene on reaction with alkaline $\\text{KMnO}_4$ at elevated temperature followed by acidification will give:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "$2\\text{ molecules of } \\text{CH}_3\\text{COOH}$",
+      "$1\\text{ molecule of } \\text{CH}_3\\text{CHO}\\text{ and } 1\\text{ molecule of } \\text{CH}_3\\text{COOH}$",
+      "$2\\text{ molecules of } \\text{CH}_3\\text{CHO}$",
+      "$1\\text{ molecule of } \\text{CH}_3\\text{OH}\\text{ and } 1\\text{ molecule of } \\text{HCOOH}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Hot alkaline KMnO₄ followed by acidification cleaves C=C completely and oxidizes CH₃-CH= carbons to carboxylic acids (-COOH).",
-      "But-2-ene (CH₃-CH=CH-CH₃) gives 2 moles of acetic acid (CH₃COOH)."
+      "Hot alkaline $\\text{KMnO}_4$ followed by acidification cleaves the $\\text{C}=\\text{C}$ bond completely and oxidizes each $\\text{CH}_3-\\text{CH}=$ unit to a carboxylic acid ($-\\text{COOH}$).",
+      "Hence, but-$2$-ene ($\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_3$) gives $2$ molecules of acetic acid ($\\text{CH}_3\\text{COOH}$)."
     ],
     "hinglishMentorNote": "Hot KMnO₄ double bond ko poori tarah tod kar '=CH-' ko '-COOH' mein badal deta hai → 2 Acetic acid!",
     "shortcutTrick": "CH₃-CH=CH-CH₃ + hot KMnO₄/H⁺ → 2 CH₃COOH."
@@ -1238,14 +1135,15 @@
     "difficulty": "Moderate",
     "prompt": "An ionic micelle is formed on the addition of:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "liquid diethyl ether to aqueous $\\text{NaCl}$ solution",
+      "sodium stearate to pure toluene",
+      "excess water to sodium stearate (above CMC)",
+      "urea to aqueous $\\text{NaCl}$ solution"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Ionic micelles (e.g., soap/detergent) are formed by amphiphilic salts having a long hydrophobic hydrocarbon tail and an ionic hydrophilic head (like sodium stearate / lauryl sulphate) above CMC."
+      "Ionic micelles are formed by amphiphilic surfactants (such as sodium stearate, $\\text{CH}_3(\\text{CH}_2)_{16}\\text{COO}^-\\text{Na}^+$) in a polar medium like excess water above the critical micelle concentration (CMC).",
+      "In water, the hydrophobic hydrocarbon tails aggregate inward while the ionic carboxylate heads face outward toward water."
     ],
     "hinglishMentorNote": "Long hydrocarbon chain + ionic head group (soap/detergent) paani mein CMC ke upar ionic micelle banate hain → Option (C).",
     "shortcutTrick": "Long hydrophobic tail + ionic head = Micelle (C)."
@@ -1260,17 +1158,17 @@
     "yearTag": "JEE Main 2020 (04 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "When neopentyl alcohol is heated with an acid, it slowly converted into an 85 : 15 mixture of alkenes A and B, respectively. What are these alkenes?",
+    "prompt": "When neopentyl alcohol is heated with an acid, it is slowly converted into an $85 : 15$ mixture of alkenes $\\text{A}$ and $\\text{B}$, respectively. What are these alkenes?",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "$2$-methylbut-$1$-ene and $2$-methylbut-$2$-ene",
+      "$2$-methylbut-$2$-ene and $2$-methylbut-$1$-ene",
+      "$3$-methylbut-$1$-ene and $2$-methylbut-$2$-ene",
+      "$2$-methylbut-$2$-ene and pent-$2$-ene"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Neopentyl alcohol ((CH₃)₃C-CH₂OH) on protonation loses H₂O to form a 1° carbocation, which immediately undergoes methyl shift to form a stable 3° carbocation.",
-      "Deprotonation gives major 2-methylbut-2-ene (Saytzeff, 85%) and minor 2-methylbut-1-ene (Hofmann, 15%)."
+      "Protonation of neopentyl alcohol, $(\\text{CH}_3)_3\\text{C}-\\text{CH}_2\\text{OH}$, followed by loss of $\\text{H}_2\\text{O}$ forms a $1^\\circ$ carbocation that rapidly undergoes a $1,2$-methyl shift to the stable $3^\\circ$ carbocation $(\\text{CH}_3)_2\\text{C}^+-\\text{CH}_2\\text{CH}_3$.",
+      "Deprotonation gives the more substituted Saytzeff alkene $2$-methylbut-$2$-ene ($85\\%$, $\\text{A}$) and the less substituted Hofmann alkene $2$-methylbut-$1$-ene ($15\\%$, $\\text{B}$)."
     ],
     "hinglishMentorNote": "Neopentyl carbocation mein turant methyl shift hota hai! Fir 3° carbocation se Saytzeff alkene (85%) aur Hofmann (15%) bante hain.",
     "shortcutTrick": "Neopentyl → Methyl shift → 2-methylbut-2-ene (85%) + 2-methylbut-1-ene (15%)."
@@ -1350,7 +1248,8 @@
       "Ozonolysis followed by Tollens' oxidation [Ag(NH₃)₂]⁺ gives 3-oxohexanedioic acid (HOOC-CH₂-CO-CH₂-CH₂-COOH), matching Option (C)."
     ],
     "hinglishMentorNote": "2 H₂ absorb matlab 2 double bonds! Ozonolysis + oxidation se 3-oxohexanedicarboxylic acid tabhi milega jab Option (C) wala cyclic diene ho.",
-    "shortcutTrick": "Work backwards from 3-oxohexanedioic acid → Option (C)."
+    "shortcutTrick": "Work backwards from 3-oxohexanedioic acid → Option (C).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-68-2020/q035_prompt.webp"
   },
   {
     "id": "jee-chem-hydrocarbons-q54",
@@ -1395,32 +1294,8 @@
       "6 ring C + 5 ring H + 1 methyl C + 1 methyl H (in ring plane) = 13 atoms in one plane."
     ],
     "hinglishMentorNote": "Acetylene → Benzene → Toluene! Benzene ke 12 atoms + methyl ka C (1) + methyl ke 3 H mein se max 1 H ek plane mein aa sakta hai = 13!",
-    "shortcutTrick": "Toluene max planar atoms = 12 (ring) + 1 (C) + 0? Wait: 6C+5H+1C+1H = 13."
-  },
-  {
-    "id": "jee-chem-hydrocarbons-q56",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q56",
-    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of these will produce the highest yield Friedel Crafts reaction?",
-    "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Friedel-Crafts reaction gives highest yield with activated aromatic rings (electron-donating groups like -CH₃ / -OCH₃) and unhindered/stable electrophiles.",
-      "Deactivated rings (-NO₂, -NR₃⁺) or -NH₂ fail; hence Option (B) gives highest yield."
-    ],
-    "hinglishMentorNote": "Friedel-Crafts mein jitni electron-rich ring aur kam steric hindrance hogi, yield utna zyada hoga → Option (B).",
-    "shortcutTrick": "Activated ring without -NH₂/-NO₂ → Highest FC yield (B)."
+    "shortcutTrick": "Toluene max planar atoms = 12 (ring) + 1 (C) + 0? Wait: 6C+5H+1C+1H = 13.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-68-2020/q048_prompt.webp"
   },
   {
     "id": "jee-chem-hydrocarbons-q57",
@@ -1542,31 +1417,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-75-2021/q038_prompt.webp"
   },
   {
-    "id": "jee-chem-hydrocarbons-q62",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2021 (17 Mar Shift 2) · Q62",
-    "yearTag": "JEE Main 2021 (17 Mar Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Primary, secondary and tertiary amines can be separated using:",
-    "options": [
-      "Para-Toluene sulphonyl chloride",
-      "Chloroform and KOH",
-      "Benzene sulphonic acid",
-      "Acetyl amide"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "p-Toluenesulphonyl chloride (or benzenesulphonyl chloride) is Hinsberg's reagent.",
-      "1° amine gives alkali-soluble sulphonamide; 2° amine gives alkali-insoluble sulphonamide; 3° amine does not react."
-    ],
-    "hinglishMentorNote": "1°, 2°, 3° amines ko separate karne ke liye Hinsberg reagent (p-TsCl / PhSO₂Cl) use hota hai!",
-    "shortcutTrick": "1°/2°/3° amine separation = Hinsberg reagent (p-TsCl)."
-  },
-  {
     "id": "jee-chem-hydrocarbons-q63",
     "track": "JEE",
     "subject": "Chemistry",
@@ -1576,17 +1426,20 @@
     "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The satements that are TRUE: (A) Methane leads to both global warming and photochemical smog (B) Methane is generated from paddy fields (C) Methane is a stronger global warming gas than CO 2 (D) Methane is a part of reducing smog Choose the most appropriate answer from the options given below:",
+    "prompt": "The statements that are TRUE:\n(A) Methane leads to both global warming and photochemical smog.\n(B) Methane is generated from paddy fields.\n(C) Methane is a stronger global warming gas than $\\text{CO}_2$.\n(D) Methane is a part of reducing smog.\nChoose the most appropriate answer from the options given below:",
     "options": [
-      "(A),",
-      ",",
-      "only (B) (A) and (B) only (C) (B), (C),",
-      "only (D) (A), (B), (D) only"
+      "(A), (B) and (C) only",
+      "(A) and (B) only",
+      "(B), (C) and (D) only",
+      "(A), (B) and (D) only"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Methane (CH₄) is emitted from paddy fields/wetlands (B), is a stronger greenhouse gas per molecule than CO₂ (C), and participates in photochemical smog & global warming (A).",
-      "Reducing smog is SO₂ + particulates (classical smog), NOT methane."
+      "(A) True: Methane is a greenhouse gas that also participates in atmospheric hydrocarbon oxidation contributing to photochemical smog.",
+      "(B) True: Anaerobic decomposition in paddy fields generates methane.",
+      "(C) True: Per molecule, methane has a higher global warming potential than $\\text{CO}_2$.",
+      "(D) False: Classical (reducing) smog consists of smoke, fog, and $\\text{SO}_2$, not methane.",
+      "Hence, (A), (B) and (C) only are true."
     ],
     "hinglishMentorNote": "Reducing smog SO₂ se banta hai, methane se nahi! Baaki teeno (A), (B), (C) methane ke liye bilkul sahi hain.",
     "shortcutTrick": "Reducing smog = SO₂ (not CH₄) → (A), (B), (C) only.",
@@ -1616,7 +1469,8 @@
       "BHC (C₆H₆Cl₆) is obtained by Cl₂ addition to benzene: c → ii; Polyacetylene is used as electrodes in batteries: d → i."
     ],
     "hinglishMentorNote": "Alc. KOH = β-elimination aur Pd/BaSO₄ = Lindlar catalyst — bas a-iii, b-iv milte hi Option (B) confirm!",
-    "shortcutTrick": "Alc. KOH → β-elimination; Pd/BaSO₄ → Lindlar → (B)."
+    "shortcutTrick": "Alc. KOH → β-elimination; Pd/BaSO₄ → Lindlar → (B).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-76-2021/q045_prompt.webp"
   },
   {
     "id": "jee-chem-hydrocarbons-q65",
@@ -1635,7 +1489,8 @@
       "23 g = 0.1 mol product, which requires 3 × 0.1 = 0.3 mol = 3 × 10⁻¹ mol of CH₃Br ⇒ n = 3."
     ],
     "hinglishMentorNote": "-NH₂ ko -N⁺(CH₃)₃ banane ke liye 3 CH₃Br lagte hain! 0.1 mol ke liye 0.3 = 3 × 10⁻¹ mol chahiye.",
-    "shortcutTrick": "1° amine → 4° ammonium salt needs 3 eq CH₃Br → n = 3."
+    "shortcutTrick": "1° amine → 4° ammonium salt needs 3 eq CH₃Br → n = 3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-76-2021/q060_prompt.webp"
   },
   {
     "id": "jee-chem-hydrocarbons-q66",
@@ -1899,7 +1754,8 @@
       "Mass = n × 16 g = 2.57 × 10⁸ g ≈ 26 × 10⁷ g (26 × 10⁷ / x = 26)."
     ],
     "hinglishMentorNote": "n = PV/RT se moles nikalo aur 16 (CH₄ ka MW) se multiply karo → 2.57 × 10⁸ g ≈ 26 × 10⁷ g!",
-    "shortcutTrick": "Mass = (PV/RT) × 16 ≈ 26 × 10⁷ g → x = 26."
+    "shortcutTrick": "Mass = (PV/RT) × 16 ≈ 26 × 10⁷ g → x = 26.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-85-2021/q053_prompt.webp"
   },
   {
     "id": "jee-chem-hydrocarbons-q77",
@@ -1911,7 +1767,7 @@
     "yearTag": "JEE Main 2021 (25 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Maleic anhydride Maleic anhydride can be prepared by :",
+    "prompt": "Maleic anhydride can be prepared by :",
     "options": [
       "Heating trans-but-2-enedioic ac +/-d",
       "Heating cis-but-2-enedioic acid",
@@ -2045,7 +1901,8 @@
       "Statement II is correct: A C=C double bond (σ + π, ~614 kJ/mol) is stronger overall than a C-C single bond (σ only, ~348 kJ/mol)."
     ],
     "hinglishMentorNote": "π bond akela weak hota hai isliye alkene reactive hota hai, lekin σ + π milkar double bond ko single bond se strong banate hain! Dono sahi hain.",
-    "shortcutTrick": "C=C (σ+π) > C-C (σ), but π alone is weak → Both correct."
+    "shortcutTrick": "C=C (σ+π) > C-C (σ), but π alone is weak → Both correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-98-2022/q038_prompt.webp"
   },
   {
     "id": "jee-chem-hydrocarbons-q83",
@@ -2072,31 +1929,6 @@
     "hinglishMentorNote": "Staggered form mein maximum dihedral angle 180° (Anti position) hota hai — bas opposite side wale groups (Option B) dekh lo!",
     "shortcutTrick": "Max dihedral angle in staggered = 180° (Anti) → (B).",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-101-2022/q036_prompt.webp"
-  },
-  {
-    "id": "jee-chem-hydrocarbons-q84",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 2) · Q84",
-    "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "At 25 deg C and 1 atm pressure, the enthalpy of combustion of benzene 1 and acetylene g are - 1 - 1 - 3268 kJ mol and - 1300 kJ mol , respectively. The change in enthalpy for the reaction 3 C 2 H 2 g -> C 6 H 6 l , is - 1 - 1",
-    "options": [
-      "- 1 + 324 kJ mol",
-      "- 1 + 632 kJ mol",
-      "- 1 - 632 kJ mol",
-      "- 1 - 732 kJ mol"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "ΔH_rxn = 3 × ΔHc(C₂H₂) - ΔHc(C₆H₆).",
-      "ΔH_rxn = 3(-1300) - (-3268) = -3900 + 3268 = -632 kJ/mol."
-    ],
-    "hinglishMentorNote": "Combustion data diya ho toh formula hai: ΔH = ΣΔHc(reactants) - ΣΔHc(products) = 3(-1300) - (-3268) = -632!",
-    "shortcutTrick": "ΔH = Reactants - Products (using ΔHc) = -632 kJ/mol."
   },
   {
     "id": "jee-chem-hydrocarbons-q85",
@@ -2246,32 +2078,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-112-2022/q039_prompt.webp"
   },
   {
-    "id": "jee-chem-hydrocarbons-q91",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 2) · Q91",
-    "yearTag": "JEE Main 2022 (28 Jul Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Given below are two statements : one is labelled as Assertion A and the other is labelled as Reason R Assertion A : Aniline on nitration yields ortho, meta & para nitro derivatives of aniline. Reason R : Nitrating mixture is a strong acidic mixture. In the light of the above statements, choose the correct answer from the options given below",
-    "options": [
-      "Both A and R are true and R is the correct explanation of A",
-      "Both A and R are true but R is NOT the correct explanation of A",
-      "A is true but R is false",
-      "A is false but R is true"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Assertion is true: Nitration of aniline gives ortho (2%), meta (47%), and para (51%) nitroanilines.",
-      "Reason is true and explains A: In strongly acidic nitrating mixture, aniline is protonated to anilinium ion (-NH₃⁺), which is meta-directing."
-    ],
-    "hinglishMentorNote": "Strong acidic mixture mein aniline -NH₃⁺ ban jata hai, isi wajah se 47% meta product milta hai — Reason bilkul sahi explain karta hai!",
-    "shortcutTrick": "Aniline + H⁺ → -NH₃⁺ (meta-directing) → Both true, R explains A.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-112-2022/q047_prompt.webp"
-  },
-  {
     "id": "jee-chem-hydrocarbons-q92",
     "track": "JEE",
     "subject": "Chemistry",
@@ -2296,31 +2102,6 @@
     "hinglishMentorNote": "Jab double bonds rigid (delocalized nahi) maane jayein, toh alag position par C=C hone se ozonolysis ke products bhi alag milenge → Option (C)!",
     "shortcutTrick": "Different C=C positions (rigid) = Different ozonolysis products (C).",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-115-2022/q037_prompt.webp"
-  },
-  {
-    "id": "jee-chem-hydrocarbons-q93",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 2) · Q93",
-    "yearTag": "JEE Main 2022 (29 Jun Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "In Friedel-Crafts alkylation of aniline, one gets:",
-    "options": [
-      "alkylated product with ortho and para substitution.",
-      "secondary amine after acidic treatment.",
-      "an amide product.",
-      "positively charged nitrogen at benzene ring."
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Aniline (-NH₂) is a Lewis base and AlCl₃ is a Lewis acid.",
-      "Instead of Friedel-Crafts alkylation, they form an acid-base salt/complex (C₆H₅NH₂⁺-AlCl₃⁻), placing a positive charge on nitrogen and deactivating the ring."
-    ],
-    "hinglishMentorNote": "Aniline aur AlCl₃ aapas mein acid-base reaction karke salt bana lete hain — nitrogen par +ve charge aa jata hai aur Friedel-Crafts ruk jata hai!",
-    "shortcutTrick": "Aniline + AlCl₃ → Positively charged N complex (no FC)."
   },
   {
     "id": "jee-chem-hydrocarbons-q94",
@@ -2451,32 +2232,6 @@
     "shortcutTrick": "Polar amino acid (Arginine) = Insoluble in benzene."
   },
   {
-    "id": "jee-chem-hydrocarbons-q99",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 1) · Q99",
-    "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Given below are two statements: Statement (I) : Aminobenzene and aniline are same organic compounds. Statement (II) : Aminobenzene and aniline are different organic compounds. In the light of the above statements, choose the most appropriate answer from the options given below:",
-    "options": [
-      "Both Statement I and Statement II are correct",
-      "Statement I is correct but Statement II is incorrect",
-      "Statement I is incorrect but Statement II is correct",
-      "Both Statement I and Statement II are incorrect"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Aniline is the accepted IUPAC/common name for aminobenzene (C₆H₅NH₂).",
-      "Hence Statement I is correct and Statement II is incorrect."
-    ],
-    "hinglishMentorNote": "Aminobenzene aur Aniline ek hi compound (C₆H₅NH₂) ke do naam hain — Statement I sahi, II galat!",
-    "shortcutTrick": "Aminobenzene = Aniline.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-143-2024/q039_prompt.webp"
-  },
-  {
     "id": "jee-chem-hydrocarbons-q100",
     "track": "JEE",
     "subject": "Chemistry",
@@ -2577,27 +2332,6 @@
     ],
     "hinglishMentorNote": "Triple bond (C≡C) double bond (C=C) se chhota bhi hota hai aur zyada strong bhi! Weak bolna galat statement hai.",
     "shortcutTrick": "Bond strength: C≡C > C=C > C-C."
-  },
-  {
-    "id": "jee-chem-hydrocarbons-q104",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 2) · Q104",
-    "yearTag": "JEE Main 2024 (09 Apr Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Number of compounds from the following which cannot undergo Friedel-Crafts reactions is: ________. toluene, nitrobenzene, xylene, cumene, aniline, chlorobenzene, m -nitroaniline, m -dinitrobenzene",
-    "numericalAnswer": "4",
-    "solutionSteps": [
-      "Friedel-Crafts reaction fails with strongly deactivated rings (-NO₂) and -NH₂ (forms salt with AlCl₃).",
-      "Failing compounds (4): nitrobenzene, aniline, m-nitroaniline, and m-dinitrobenzene.",
-      "Toluene, xylene, cumene, and chlorobenzene (weakly deactivated) undergo Friedel-Crafts reaction."
-    ],
-    "hinglishMentorNote": "Bas -NO₂ aur -NH₂ wale gino: nitrobenzene, aniline, m-nitroaniline, m-dinitrobenzene = total 4!",
-    "shortcutTrick": "-NO₂ or -NH₂ present ⇒ No Friedel-Crafts (Count = 4).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-154-2024/q055_prompt.webp"
   },
   {
     "id": "jee-chem-hydrocarbons-q105",
@@ -2703,32 +2437,6 @@
     "shortcutTrick": "One -CH₂- group = 2 secondary H → 2,2,3,3-tetramethylpentane."
   },
   {
-    "id": "jee-chem-hydrocarbons-q109",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-hydrocarbons",
-    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
-    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 1) · Q109",
-    "yearTag": "JEE Main 2025 (24 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Aman has been asked to synthesise the molecule (x).He thought of preparing the molecule using an aldol condensation reaction. He found a few cyclic alkenes in his laboratory. He thought of performing ozonolysis reaction on alkene to produce a dicarbonyl compound followed by aldol reaction to prepare \" x \". Predict the suitable alkene that can lead to the formation of \" x \".",
-    "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Ozonolysis of a cyclic alkene opens the ring to give an acyclic dicarbonyl compound.",
-      "Intramolecular aldol condensation closes it back to the α,β-unsaturated cyclic ketone/aldehyde 'x' (matching Option C)."
-    ],
-    "hinglishMentorNote": "Cyclic alkene → Ozonolysis (ring open) → Aldol condensation (ring close)! Carbon count aur substituent position match karke Option (C) milta hai.",
-    "shortcutTrick": "Ozonolysis + Intramolecular Aldol → match ring size & methyls (C).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-167-2025/q054_prompt.webp"
-  },
-  {
     "id": "jee-chem-hydrocarbons-q110",
     "track": "JEE",
     "subject": "Chemistry",
@@ -2779,5 +2487,186 @@
     "hinglishMentorNote": "m-Xylene mein dono methyl C4 position ko activate karte hain, fir oxidation se dono -CH₃ -COOH ban jate hain — dono statements bilkul sahi hain!",
     "shortcutTrick": "Both -CH₃ direct to C4 in m-xylene → Both statements true.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-172-2025/q065_prompt.webp"
+  },
+  {
+    "id": "jee-chem-bonding-q82",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-hydrocarbons",
+    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 2 Online) · Q82",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When 2-butyne is treated with H 2 /Lindlar's catalyst, compound X is produced as the major product and when treated with Na /liq. NH 3 it produces Y as the major product. Which of the following statements is correct?",
+    "options": [
+      "Y will have higher dipole moment and higher boiling point than X Y",
+      "Y will have higher dipole moment and lower boiling point than X",
+      "X will have lower dipole moment and lower boiling point than Y",
+      "X will have higher dipole moment and higher boiling point than Y"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "2-butyne + H2/Lindlar -> cis-2-butene (X, polar, non-zero dipole moment, higher BP).",
+      "2-butyne + Na/liq. NH3 -> trans-2-butene (Y, non-polar, zero dipole moment, lower BP)."
+    ],
+    "hinglishMentorNote": "Lindlar se cis-2-butene (X, polar, high BP) aur Birch se trans-2-butene (Y, non-polar, low BP) banta hai!",
+    "shortcutTrick": "cis (X) has higher dipole moment & higher BP than trans (Y).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-36-2018/q044_prompt.webp"
+  },
+  {
+    "id": "jee-chem-equilibrium-q180",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-hydrocarbons",
+    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 2) · Q180",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A chloro compound \"A\". (i) forms aldehydes on ozonolysis followed by the hydrolysis. (ii) when vaporized completely 1. 53 g of A , gives 448 mL of vapour at STP. The number of carbon atoms in a molecule of compound A is",
+    "numericalAnswer": "3",
+    "solutionSteps": [
+      "At standard temperature and pressure (STP), 1 mole of any ideal gas occupies 22400 mL.",
+      "Moles of compound A vaporized = $\\frac{448\\text{ mL}}{22400\\text{ mL mol}^{-1}} = 0.02\\text{ mol}$.",
+      "Molar mass of compound A = $\\frac{\\text{mass}}{\\text{moles}} = \\frac{1.53\\text{ g}}{0.02\\text{ mol}} = 76.5\\text{ g mol}^{-1}$.",
+      "Compound A undergoes ozonolysis to form aldehydes, meaning it is an alkene containing one chlorine atom ($C_n H_{2n-1} Cl$). Molar mass: $12n + (2n - 1) + 35.5 = 76.5 \\implies 14n + 34.5 = 76.5 \\implies 14n = 42 \\implies n = 3$. Thus, the number of carbon atoms in compound A is 3."
+    ],
+    "hinglishMentorNote": "Moles at STP $= 448 / 22400 = 0.02\\text{ mol}$. Molar mass $= 1.53 / 0.02 = 76.5\\text{ g/mol}$. Chloroalkene $C_n H_{2n-1} Cl$ ka mass $14n + 34.5 = 76.5 \\implies 14n = 42 \\implies n = 3$ carbons!",
+    "shortcutTrick": "Molar mass $= \\frac{1.53 \\times 22400}{448} = 76.5\\text{ g/mol} \\implies 14n + 34.5 = 76.5 \\implies n = 3$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-88-2021/q056_prompt.webp"
+  },
+  {
+    "id": "jee-chem-equilibrium-q191",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-hydrocarbons",
+    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
+    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 2) · Q191",
+    "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following reagents / reactions will convert ' A ' to ' B '?",
+    "options": [
+      "PCC oxidation",
+      "Ozonolysis",
+      "BH 3 , H 2 O 2 / - OH followed by PCC oxidation",
+      "HBr , hydrolysis followed by oxidation by K 2 Cr 2 O 7 ."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "The reaction requires converting an exocyclic terminal alkene (A, 4-methylmethylenecyclohexane) into an aldehyde with the same carbon framework (B, 4-methylcyclohexanecarbaldehyde).",
+      "Step 1: Hydroboration-oxidation using $BH_3 \\cdot THF$ followed by alkaline hydrogen peroxide ($H_2O_2 / OH^-$) adds water across the double bond with anti-Markovnikov regioselectivity, transforming the exocyclic $=CH_2$ into a primary alcohol ($-CH_2OH$).",
+      "Step 2: Selective mild oxidation of the resulting primary alcohol to an aldehyde ($-CHO$) requires Pyridinium Chlorochromate (PCC), which prevents over-oxidation to the carboxylic acid.",
+      "Reagents such as ozonolysis would cleave the double bond to give a ketone, while strong oxidants ($K_2Cr_2O_7$) over-oxidize to carboxylic acids. Thus, Option (C) [$BH_3, H_2O_2 / OH^-$ followed by PCC oxidation] is the correct reagent sequence."
+    ],
+    "hinglishMentorNote": "Terminal alkene ($=CH_2$) ko aldehyde ($-CHO$) mein convert karna hai bina carbon loss ke: Pehle Hydroboration-Oxidation ($BH_3, H_2O_2/OH^-$) se anti-Markovnikov $1^\\circ$ alcohol ($-CH_2OH$) banao, phir PCC se oxidize karke aldehyde par rok lo!",
+    "shortcutTrick": "Alkene $=CH_2 [\\to BH_3, H_2O_2/OH^-] -> -CH_2OH [\\to PCC] -> -CHO$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-98-2022/q039_prompt.webp"
+  },
+  {
+    "id": "jee-chem-haloalkanes-q155",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-hydrocarbons",
+    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
+    "ncertRef": "Official JEE Main 2021 (26 Feb Shift 2) · Q155",
+    "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Match List- I with List- II . List- I List- II (a) (i) Wurtz reaction (b) (ii) Sandmeyer reaction Ether (c) 2 CH 3 CH 2 Cl + 2Na -> C 2 H 5 - C 2 H 5 + 2 NaCl (iii) Fittig reaction Ether (d) 2C 6 H 5 Cl + 2Na -> C 6 H 5 - C 6 H 5 + 2 NaCl (iv) Gatterman reaction Choose the correct answer from the options given below:",
+    "options": [
+      "(a) -> (iii), (b) -> (iv), (c) -> (i), (d) -> (ii)",
+      "(a) -> (ii), (b) -> (i), (c) -> (iv), (d) -> (iii)",
+      "(a) -> (iii), (b) -> (i), (c) -> (iv), (d) -> (ii)",
+      "(a) -> (ii), (b) -> (iv), (c) -> (i), (d) -> (iii)"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "2 CH3CH2Cl + 2Na (dry ether) -> C2H5-C2H5 + 2NaCl is Wurtz reaction (i).",
+      "Match ArN2+ + CuX -> Sandmeyer (ii), 2 ArX + 2Na -> Fittig (iii), ArX + RX + 2Na -> Wurtz-Fittig (iv)."
+    ],
+    "hinglishMentorNote": "Named reactions match karo: 2 RX = Wurtz, 2 ArX = Fittig, ArX+RX = Wurtz-Fittig, ArN2+ + CuX = Sandmeyer!",
+    "shortcutTrick": "2RX=Wurtz; 2ArX=Fittig; ArX+RX=Wurtz-Fittig; ArN2+=Sandmeyer.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-90-2021/q041_prompt.webp"
+  },
+  {
+    "id": "jee-chem-mole-q1391",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-hydrocarbons",
+    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 2) · Q1391",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Match List - I (Isomers of $\\text{C}_{10}\\text{H}_{14}$) with List - II (Ozonolysis product) shown in the figure and choose the correct answer from the options given below:",
+    "options": [
+      "(A)-(I), (B)-(IV), (C)-(III), (D)-(II)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Reductive ozonolysis cleaves both double bonds of each $\\text{C}_{10}\\text{H}_{14}$ bicyclic diene into carbonyls: in (A), cleaving the bridgehead $\\text{C}=\\text{C}$ and the ring $\\text{CH}=\\text{CH}$ adjacent to it produces $\\text{OHC–CH}_2\\text{CH}_2\\text{–CO–CH}_2\\text{CH(CH}_3\\text{)CH}_2\\text{–CO–CHO}$, matching (III).",
+      "In (B), the 5-membered ring $\\text{CH}=\\text{C(CH}_3\\text{)}$ places a $-\\text{CHO}$ next to the upper bridgehead carbonyl and a $-\\text{CH}_2\\text{COCH}_3$ next to the lower bridgehead carbonyl separated by $-(\\text{CH}_2)_4-$, matching (IV); analogously, (D) swaps the methyl position to give $\\text{CH}_3\\text{CO–CO–}(\\text{CH}_2)_4\\text{–CO–CH}_2\\text{CHO}$, matching (II).",
+      "In (C), the unsubstituted 5-membered ring leaves a $-(\\text{CH}_2)_3-$ bridge between the two bridgehead carbonyls while the 6-membered ring diene cleavage forms (I), giving (A)-(III), (B)-(IV), (C)-(I), (D)-(II) $\\rightarrow$ Option (C)."
+    ],
+    "hinglishMentorNote": "Badi structures dekh ke ghabrao mat—bas $-(\\text{CH}_2)_n-$ chain ki length gino! (B) aur (D) mein $-(\\text{CH}_2)_4-$ hai (so II ya IV), phir check karo ki aldehyde ke paas $\\text{CH}_2$ hai ya $\\alpha$-diketone ke paas $\\text{CH}_3\\text{CO}$—ek second mein match pakda jayega.",
+    "shortcutTrick": "Check the methylene spacer length ($-(\\text{CH}_2)_3-$ in C $\\implies$ I) and terminal carbonyl ($\\text{H–CO–CO}$ in B $\\implies$ IV vs $\\text{CH}_3\\text{CO–CO}$ in D $\\implies$ II).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-166-2025/q067_prompt.webp"
+  },
+  {
+    "id": "jee-chem-nitrogen-bio-q12",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-hydrocarbons",
+    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
+    "ncertRef": "Official JEE Main 2005 · Q12",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which one of the following methods is neither meant for the synthesis nor for separation of amines?",
+    "options": [
+      "Hinsberg method",
+      "Hofmann method",
+      "Wurtz reaction",
+      "Curtius reaction"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Evaluate the listed reactions in relation to the organic chemistry of amines:",
+      "Hinsberg method uses $C_6H_5SO_2Cl$ to separate and distinguish $1^\\circ, 2^\\circ, 3^\\circ$ amines; Hofmann method synthesizes amines from amides ($Br_2/KOH$) or alkyl halides ($NH_3$); Curtius reaction converts acyl azides to primary amines via isocyanates ($RCON_3 \\xrightarrow{\\Delta} RNCO \\xrightarrow{H_2O} RNH_2$).",
+      "In contrast, the Wurtz reaction involves coupling two alkyl halides in the presence of sodium metal in dry ether to synthesize symmetrical alkanes ($2RX + 2Na \\to R-R + 2NaX$), completely unrelated to amine synthesis or separation. This matches Option (C)."
+    ],
+    "hinglishMentorNote": "Wurtz reaction alkanes banane ke liye hoti hai, iska amines se koi relation nahi hai!",
+    "shortcutTrick": "Wurtz reaction = Alkane coupling; Hinsberg/Hofmann/Curtius = Amine chemistry."
+  },
+  {
+    "id": "jee-chem-oxygen2-q13",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-hydrocarbons",
+    "chapterName": "Hydrocarbons (Alkanes, Alkenes, Alkynes & Arenes)",
+    "ncertRef": "Official JEE Main 2011 · Q13",
+    "yearTag": "JEE Main 2011",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Ozonolysis of an organic compound gives formaldehyde as one of the products. This confirms the presence of :",
+    "options": [
+      "a vinyl group",
+      "an isopropyl group",
+      "an acetylenic triple bond",
+      "two ethylenic double bonds"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Formaldehyde (HCHO) on reductive ozonolysis is produced only from a terminal =CH₂ group (R-CH=CH₂).",
+      "A vinyl group (-CH=CH₂) contains a terminal =CH₂, confirming its presence."
+    ],
+    "hinglishMentorNote": "Ozonolysis mein HCHO tabhi banta hai jab kinare par '=CH₂' (vinyl group) ho!",
+    "shortcutTrick": "HCHO on ozonolysis ⇒ Terminal =CH₂ (Vinyl group).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-9-2011/q045_prompt.webp"
   }
 ]

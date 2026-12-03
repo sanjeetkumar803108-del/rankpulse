@@ -9,7 +9,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "If momentum (P) , area (A) and time (T) are taken to be the fundamental quantities then the dimensional formula for energy is : 2 −2 −1 −1",
+    "prompt": "If momentum (P) , area (A) and time (T) are taken to be the fundamental quantities then the dimensional formula for energy is :",
     "options": [
       "[ P AT ]",
       "[ PA T ]",
@@ -1027,7 +1027,7 @@
     "yearTag": "JEE Main 2020",
     "format": "Numerical",
     "difficulty": "Easy",
-    "prompt": "Two compounds A and B with same molecular formula (C 3 H 6 O) undergo Grignard reaction with methylmagnesium bromide to give products C and D . Products C and D show following chemical tests. Test C D Ceric Positive Positive ammonium nitrate Test Turbidity obtained after Turbidity obtained Lucas Test five minutes Immediately Iodoform Test Positive Negative C and D respectively are",
+    "prompt": "Two compounds A and B with same molecular formula (C 3 H 6 O) undergo Grignard reaction with methylmagnesium bromide to give products C and D . Products C and D show following chemical tests. Test C D Ceric Positive ammonium nitrate Test Turbidity obtained after Turbidity obtained Lucas Test five minutes Immediately Iodoform Test Positive Negative C and D respectively are",
     "numericalAnswer": "1",
     "solutionSteps": [
       "Official Paper: JEE Main 2020 (02 Sep Shift 2) (Question 43).",
@@ -1681,17 +1681,17 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let E C denote the complement of an event E . Let E , E and E be any pairwise independent events with 1 2 3 P ( E ) > 0 and P ( E ∩ E ∩ E ) = 0 then P (( E C ∩ E C ) / E ) is equal to 1 1 2 3 2 3 1",
+    "prompt": "Let $E^c$ denote the complement of an event $E$. Let $E_1, E_2$ and $E_3$ be any pairwise independent events with $P(E_1) > 0$ and $P(E_1 \\cap E_2 \\cap E_3) = 0$. Then $P((E_2^c \\cap E_3^c) / E_1)$ is equal to:",
     "options": [
-      "P ( E C ) + P ( E )",
-      "P ( E C ) − P ( E C ) 2 3 3 2",
-      "P ( E ) − P ( E C )",
-      "P ( E C ) − P ( E ) 3 2 3 2 1 n"
+      "$P(E_2^c) + P(E_3)$",
+      "$P(E_3^c) - P(E_2^c)$",
+      "$P(E_3) - P(E_2^c)$",
+      "$P(E_3^c) - P(E_2)$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2020 (02 Sep Shift 2) (Question 70).",
-      "Verified NTA Answer Key: Option (4)."
+      "By definition of conditional probability, $P((E_2^c \\cap E_3^c)/E_1) = \\frac{P(E_1 \\cap E_2^c \\cap E_3^c)}{P(E_1)} = \\frac{P(E_1) - P(E_1 \\cap E_2) - P(E_1 \\cap E_3) + P(E_1 \\cap E_2 \\cap E_3)}{P(E_1)}$.",
+      "Using pairwise independence and $P(E_1 \\cap E_2 \\cap E_3) = 0$, this simplifies to $\\frac{P(E_1)(1 - P(E_2) - P(E_3))}{P(E_1)} = 1 - P(E_3) - P(E_2) = P(E_3^c) - P(E_2)$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (02 Sep Shift 2) ka authentic Official CBT Question #70 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"

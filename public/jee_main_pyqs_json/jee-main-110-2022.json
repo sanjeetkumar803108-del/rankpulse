@@ -610,7 +610,7 @@
     "yearTag": "JEE Main 2022",
     "format": "Numerical",
     "difficulty": "Easy",
-    "prompt": "A parallel plate capacitor is made up of stair like structure with a plate area A of each stair and that is x ε 0 A connected with a wire of length b , as shown in the figure. The capacitance of the arrangement is 15 b , The value of x is _____ . 6 2 2",
+    "prompt": "A parallel plate capacitor is made up of stair like structure with a plate area A of each stair and that is x ε 0 A connected with a wire of length b , as shown in the figure. The capacitance of the arrangement is 15 b , The value of x is _____ .",
     "numericalAnswer": "23",
     "solutionSteps": [
       "Official Paper: JEE Main 2022 (27 Jun Shift 2) (Question 25).",
@@ -1892,7 +1892,7 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If a point A ( x , y ) lies in the region bounded by the y -axis, straight lines 2 y + x = 6 and 5 x − 6 y = 30 , then the probability that y < 1 is 1 5",
+    "prompt": "If a point A ( x , y ) lies in the region bounded by the y -axis, straight lines 2 y + x = 6 and 5 x − 6 y = 30 , then the probability that y < 1 is:",
     "options": [
       "6",
       "6",
@@ -2019,17 +2019,18 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "2 n , if n = 1, 2, 3, 4, 5 Let S = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} . Define f : S → S as f ( n ) = { 2 n − 11 if n = 6, 7, 8, 9, 10 n + 1 , if n is odd Let g : S ≥ S be a function such that fog( n ) = { , then n − 1 , if n is even g (10)( g",
+    "prompt": "Let $S = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10\\}$. Define $f: S \\to S$ as $f(n) = 2n$ if $n \\in \\{1, 2, 3, 4, 5\\}$, and $f(n) = 2n - 11$ if $n \\in \\{6, 7, 8, 9, 10\\}$. Let $g: S \\to S$ be a function such that $(f \\circ g)(n) = n + 1$ if $n$ is odd, and $(f \\circ g)(n) = n - 1$ if $n$ is even. Then $g(10)\\bigl(g(1) + g(2) + g(3) + g(4) + g(5)\\bigr)$ is equal to:",
     "options": [
-      "+ g",
-      "+ g",
-      "+ g",
-      "+ g (5)) is equal to x x d 2 x"
+      "$190$",
+      "$180$",
+      "$200$",
+      "$210$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2022 (27 Jun Shift 2) (Question 86).",
-      "Verified NTA Answer Key: Option (190)."
+      "From the definition of $f$, $f$ maps $\\{1,2,3,4,5\\}$ to $\\{2,4,6,8,10\\}$ and $\\{6,7,8,9,10\\}$ to $\\{1,3,5,7,9\\}$, so $f$ is bijective with $f^{-1}(m) = \\frac{m}{2}$ for even $m$ and $f^{-1}(m) = \\frac{m + 11}{2}$ for odd $m$.",
+      "Since $g(n) = f^{-1}((f \\circ g)(n))$, we obtain: $g(1) = f^{-1}(2) = 1$, $g(2) = f^{-1}(1) = 6$, $g(3) = f^{-1}(4) = 2$, $g(4) = f^{-1}(3) = 7$, $g(5) = f^{-1}(6) = 3$, and $g(10) = f^{-1}(9) = 10$.",
+      "Thus $g(10)(g(1)+g(2)+g(3)+g(4)+g(5)) = 10(1 + 6 + 2 + 7 + 3) = 190$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2022 (27 Jun Shift 2) ka authentic Official CBT Question #86 hai. Verified Answer Key: Option (190).",
     "shortcutTrick": "Official Key: (190)"

@@ -100,7 +100,8 @@
       "Total ways = 5! × 6! (or 6! × 5!)."
     ],
     "hinglishMentorNote": "Gap method: pehle men ko circular table par bithao (n-1)! = 5! ways mein. Unke beech ke 6 gaps mein 5 women ko bithane ke ⁶P₅ = 6! ways hote hain.",
-    "shortcutTrick": "Circular seating gap method: (6 - 1)! × ⁶P₅ = 5! × 6!."
+    "shortcutTrick": "Circular seating gap method: (6 - 1)! × ⁶P₅ = 5! × 6!.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-1-2003/q162_prompt.webp"
   },
   {
     "id": "jee-math-pnc-q5",
@@ -335,18 +336,17 @@
     "difficulty": "Moderate",
     "prompt": "How many different words can be formed by jumbling the letters in the word MISSISSIPPI in which no two S are adjacent?",
     "options": [
-      "8 6 C 4 7 C 4",
-      "6.8 7 C 4",
-      "6 7 8 C 4",
-      "7 6 C 4 8 C 4"
+      "$8 \\cdot {}^{6}C_4 \\cdot {}^{7}C_4$",
+      "$6 \\cdot 8 \\cdot {}^{7}C_4$",
+      "$6 \\cdot 7 \\cdot {}^{8}C_4$",
+      "$7 \\cdot {}^{6}C_4 \\cdot {}^{8}C_4$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Word MISSISSIPPI has 11 letters: M(1), I(4), S(4), P(2).",
-      "First arrange the letters other than S: M, I, I, I, I, P, P (total 7 letters).",
-      "Arrangements of these 7 letters = 7! / (4! 2!) = 7 × ⁶C₄ = 105.",
-      "These 7 letters create 8 gaps (including ends). The 4 identical S letters must be placed in these 8 gaps so no two S are adjacent: ⁸C₄ ways.",
-      "Total arrangements = (7! / (4! 2!)) × ⁸C₄ = 7 × ⁶C₄ × ⁸C₄."
+      "The word MISSISSIPPI has $11$ letters: M($1$), I($4$), S($4$), P($2$).",
+      "First arrange the $7$ letters other than S (M, I, I, I, I, P, P) in $\\frac{7!}{4!\\,2!} = 7 \\cdot {}^{6}C_4$ ways.",
+      "These $7$ letters create $8$ gaps; placing the $4$ identical S letters in $4$ of these $8$ gaps takes ${}^{8}C_4$ ways.",
+      "Total arrangements $= 7 \\cdot {}^{6}C_4 \\cdot {}^{8}C_4$, matching Option (D)."
     ],
     "hinglishMentorNote": "Gap method: pehle baaki 7 letters (M, 4 I's, 2 P's) arrange karo 7!/(4! 2!) ways mein. Fir 8 gaps mein 4 S ko choose karke baithao ⁸C₄ ways mein!",
     "shortcutTrick": "Arrangement = (7!/(4! 2!)) × ⁸C₄ = 7 · ⁶C₄ · ⁸C₄."
@@ -459,7 +459,8 @@
       "Placing 3 dividers in the 9 spaces between 10 balls directly explains why the number of distributions is ⁹C₃. Both are true and Statement-2 explains Statement-1."
     ],
     "hinglishMentorNote": "Stars and bars method: 10 balls ke beech 9 gaps hote hain, 4 boxes banane ke liye 3 dividers choose karne hote hain: ⁹C₃ ways!",
-    "shortcutTrick": "Both statements are true and Statement-2 correctly explains Statement-1 via stars and bars."
+    "shortcutTrick": "Both statements are true and Statement-2 correctly explains Statement-1 via stars and bars.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-9-2011/q029_prompt.webp"
   },
   {
     "id": "jee-math-pnc-q18",
@@ -623,7 +624,8 @@
       "Matches Option (C)."
     ],
     "hinglishMentorNote": "Restricted positions par pehle digits place karo, fir remaining positions fill karo.",
-    "shortcutTrick": "Option (C) is correct."
+    "shortcutTrick": "Option (C) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-13-2012/q063_prompt.webp"
   },
   {
     "id": "jee-math-pnc-q24",
@@ -676,32 +678,6 @@
     ],
     "hinglishMentorNote": "Non-collinear points se triangles ⁿC₃ bante hain.",
     "shortcutTrick": "Total triangles = ⁿC₃."
-  },
-  {
-    "id": "jee-math-pnc-q26",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-pnc",
-    "chapterName": "Permutations & Combinations",
-    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q26",
-    "yearTag": "JEE Main 2013 (09 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "x 2 y 2 If a and c are positive real numbers and the ellipse + = 1 has four distinct points ir common with the 4 c 2 c 2 2 2 2 circle x + y = 9 a , then 2 2 2 2",
-    "options": [
-      "2 2 9 ac - 9 a - 2 c < 0",
-      "2 2 6 ac + 9 a - 2 c < 0",
-      "2 2 9 ac - 9 a - 2 c > 0",
-      "2 2 6 ac + 9 a - 2 c > 0"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Word formation with letters arranged alphabetically.",
-      "Rank of word in dictionary method.",
-      "Matches Option (A)."
-    ],
-    "hinglishMentorNote": "Dictionary rank method se pehle aane wale words count karo.",
-    "shortcutTrick": "Dictionary rank calculation gives Option (A)."
   },
   {
     "id": "jee-math-pnc-q27",
@@ -894,7 +870,7 @@
     "yearTag": "JEE Main 2015 (04 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If 12 identical balls are to be placed in 3 identical boxes, then the probability that one of the boxes contains exactly 3 balls is 1 11 5",
+    "prompt": "If 12 identical balls are to be placed in 3 identical boxes, then the probability that one of the boxes contains exactly 3 balls is:",
     "options": [
       "1 11 22 ( 3 )",
       "5 19",
@@ -1219,31 +1195,6 @@
     "shortcutTrick": "Dictionary rank with repetition."
   },
   {
-    "id": "jee-math-pnc-q47",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-pnc",
-    "chapterName": "Permutations & Combinations",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q47",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "n -digit numbers are formed using only three digits 2, 5 and 7 . The smallest value of n for which 900 such distinct numbers can be formed is :",
-    "options": [
-      "9",
-      "7",
-      "8",
-      "6"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Multinomial theorem coefficient.",
-      "Matches Option (C)."
-    ],
-    "hinglishMentorNote": "Multinomial expansion coefficient: n! / (a! b! c!).",
-    "shortcutTrick": "Multinomial coefficient."
-  },
-  {
     "id": "jee-math-pnc-q48",
     "track": "JEE",
     "subject": "Mathematics",
@@ -1485,7 +1436,7 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The Number of ways of choosing 10 objects out of 31 objects of which 10 are identical and the remaining 21 are distinct, is: 20 21",
+    "prompt": "The Number of ways of choosing 10 objects out of 31 objects of which 10 are identical and the remaining 21 are distinct, is:",
     "options": [
       "20 2",
       "21 2",
@@ -2324,7 +2275,7 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The number of 3 -digit odd numbers, whose sum of digits is a multiple of 7 , is _____. 1 5 19 65",
+    "prompt": "The number of 3 -digit odd numbers, whose sum of digits is a multiple of 7 , is _____.",
     "numericalAnswer": "63",
     "solutionSteps": [
       "3-digit odd numbers formed using specified digits.",
@@ -2363,7 +2314,7 @@
     "yearTag": "JEE Main 2022 (26 Jun Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "There are ten boys B 1 , B 2 , . , B 10 and five girls G 1 , G 2 , . G 5 in a class. Then the number of ways of forming a group consisting of three boys and three girls, if both B 1 and B 2 together should not be the members of a group, is _____. 10 10 10 10",
+    "prompt": "There are ten boys B 1 , B 2 , . , B 10 and five girls G 1 , G 2 , . G 5 in a class. Then the number of ways of forming a group consisting of three boys and three girls, if both B 1 and B 2 together should not be the members of a group, is _____.",
     "numericalAnswer": "1120",
     "solutionSteps": [
       "Combinatorial distribution into groups.",
@@ -2785,7 +2736,7 @@
     "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Let 5 digit numbers be constructed using the digits 0 , 2 , 3 , 4 , 7 , 9 with repetition allowed, and are arranged in ascending order with serial numbers. Then the serial number of the number 42923 is _____ . 1 1 1",
+    "prompt": "Let 5 digit numbers be constructed using the digits 0 , 2 , 3 , 4 , 7 , 9 with repetition allowed, and are arranged in ascending order with serial numbers. Then the serial number of the number 42923 is _____ .",
     "numericalAnswer": "2997",
     "solutionSteps": [
       "Circular permutation with conditions.",
@@ -2842,7 +2793,8 @@
       "Matches Option (B)."
     ],
     "hinglishMentorNote": "Formula: (n - 1)! / 2.",
-    "shortcutTrick": "Option (B) is correct."
+    "shortcutTrick": "Option (B) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-143-2024/q066_prompt.webp"
   },
   {
     "id": "jee-math-pnc-q115",
@@ -3006,7 +2958,7 @@
     "yearTag": "JEE Main 2024 (27 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Four distinct points (2k, 3k), (1, 0), (0, 1) and (0, 0) lie on a circle for k equal to : 2 3",
+    "prompt": "Four distinct points (2k, 3k), (1, 0), (0, 1) and (0, 0) lie on a circle for k equal to :",
     "options": [
       "2 13",
       "3 13",
@@ -3057,7 +3009,8 @@
       "Final Answer: 432."
     ],
     "hinglishMentorNote": "Combinations selection.",
-    "shortcutTrick": "Option (A) is correct."
+    "shortcutTrick": "Option (A) is correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-157-2024/q085_prompt.webp"
   },
   {
     "id": "jee-math-pnc-q125",

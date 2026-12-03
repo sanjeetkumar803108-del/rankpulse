@@ -619,17 +619,18 @@
     "yearTag": "JEE Main 2012",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A diatomic molecule is made of two masses m 1 and m 2 which are separated by a distance r . If we calculate its rotational energy by applying Bohr's rule of angular momentum quantization, its energy will be given by ( n is an integer) ( m 1 + m 2 ) 2 n 2 h 2 n 2 h 2",
+    "prompt": "A diatomic molecule is made of two masses $m_1$ and $m_2$ which are separated by a distance $r$. If we calculate its rotational energy by applying Bohr's rule of angular momentum quantization, its energy will be given by ($n$ is an integer):",
     "options": [
-      "2 2 2",
-      "2( m + m ) r 2 2 m 1 m 2 r 1 2 2 n 2 h 2 ( m 1 + m 2 ) n 2 h 2",
-      "( m + m ) r 2",
-      "2 1 2 2 m 1 m 2 r"
+      "$\\frac{(m_1 + m_2)^2 n^2 \\hbar^2}{2 m_1 m_2 r^2}$",
+      "$\\frac{n^2 \\hbar^2}{2(m_1 + m_2)r^2}$",
+      "$\\frac{n^2 \\hbar^2}{(m_1 + m_2)r^2}$",
+      "$\\frac{(m_1 + m_2) n^2 \\hbar^2}{2 m_1 m_2 r^2}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2012 (Offline) (Question 26).",
-      "Verified NTA Answer Key: Option (4)."
+      "The moment of inertia of the diatomic molecule about its centre of mass is $I = \\mu r^2 = \\frac{m_1 m_2}{m_1 + m_2}r^2$.",
+      "By Bohr's quantization rule, angular momentum is $L = n\\hbar$ (where $\\hbar = \\frac{h}{2\\pi}$).",
+      "Therefore, rotational energy is $E = \\frac{L^2}{2I} = \\frac{n^2 \\hbar^2}{2 \\left(\\frac{m_1 m_2}{m_1 + m_2} r^2\\right)} = \\frac{(m_1 + m_2)n^2 \\hbar^2}{2 m_1 m_2 r^2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2012 (Offline) ka authentic Official CBT Question #26 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -1115,7 +1116,7 @@
     "yearTag": "JEE Main 2012",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "K for water is 1.86 K kg mol −1 . If your automobile radiator holds 1.0 kg of water, how many grams of f ethylene glycol (C H O ) must you add to get the freezing point of the solution lowered to −2.8 ∘ C ? 2 6 2",
+    "prompt": "K for water is 1.86 K kg mol −1 . If your automobile radiator holds 1.0 kg of water, how many grams of f ethylene glycol (C H O ) must you add to get the freezing point of the solution lowered to −2.8 ∘ C ?",
     "options": [
       "72 g",
       "93 g",
@@ -1807,7 +1808,7 @@
       "I will become a teacher and I will not open a",
       "Either I will not become a teacher or I will not school open a school",
       "Neither I will become a teacher nor I will open a",
-      "I will not become a teacher or I will open a school school"
+      "I will not become a teacher or I will open a school"
     ],
     "correctIndex": 0,
     "solutionSteps": [

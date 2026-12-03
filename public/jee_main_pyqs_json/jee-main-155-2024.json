@@ -312,7 +312,7 @@
     "yearTag": "JEE Main 2024",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A proton moving with a constant velocity passes through a region of space without any change in its velocity. → → If E and B represent the electric and magnetic fields respectively, then the region of space may have : (A) E = 0, B = 0 ; (B) E = 0, B ≠ 0 ; (C) E ≠ 0, B = 0 ; (D) E ≠ 0, B ≠ 0 Choose the most appropriate answer from the options given below :",
+    "prompt": "A proton moving with a constant velocity passes through a region of space without any change in its velocity. If $\\vec{E}$ and $\\vec{B}$ represent the electric and magnetic fields respectively, then the region of space may have:\n(A) $E = 0, B = 0$\n(B) $E = 0, B \\neq 0$\n(C) $E \\neq 0, B = 0$\n(D) $E \\neq 0, B \\neq 0$\nChoose the most appropriate answer from the options given below:",
     "options": [
       "(A), (B) and (C) only",
       "(A), (C) and (D) only",
@@ -321,8 +321,9 @@
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2024 (27 Jan Shift 1) (Question 13).",
-      "Verified NTA Answer Key: Option (3)."
+      "Constant velocity requires net Lorentz force $\\vec{F} = q(\\vec{E} + \\vec{v} \\times \\vec{B}) = 0$.",
+      "This is possible if $E = 0, B = 0$ (A); $E = 0, B \\neq 0$ with $\\vec{v} \\parallel \\vec{B}$ (B); or $E \\neq 0, B \\neq 0$ with $\\vec{E} = -\\vec{v} \\times \\vec{B}$ (D).",
+      "Case (C) $E \\neq 0, B = 0$ always exerts a non-zero force $q\\vec{E}$ and accelerates the proton. Correct answer: (A), (B) and (D) only (Option C)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2024 (27 Jan Shift 1) ka authentic Official CBT Question #13 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)",
@@ -977,9 +978,9 @@
     "prompt": "A solution of two miscible liquids showing negative deviation from Raoult's law will have :",
     "options": [
       "increased vapour pressure, increased boiling",
-      "increased vapour pressure, decreased boiling point point",
+      "increased vapour pressure, decreased boiling point",
       "decreased vapour pressure, decreased boiling",
-      "decreased vapour pressure, increased boiling point point"
+      "decreased vapour pressure, increased boiling point"
     ],
     "correctIndex": 3,
     "solutionSteps": [

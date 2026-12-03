@@ -160,17 +160,18 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A body is moving in a low circular orbit about a planet of mass M and radius R . The radius of the orbit can be taken to be R itself. Then the ratio of the speed of this body in the orbit to the escape velocity from the planet is:",
+    "prompt": "A body is moving in a low circular orbit about a planet of mass $M$ and radius $R$. The radius of the orbit can be taken to be $R$ itself. Then the ratio of the speed of this body in the orbit to the escape velocity from the planet is:",
     "options": [
-      "1",
-      "2 √2",
-      "1",
-      "√2"
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\sqrt{2}$",
+      "$1$",
+      "$2$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2020 (04 Sep Shift 2) (Question 7).",
-      "Verified NTA Answer Key: Option (1)."
+      "The orbital speed in a low circular orbit of radius $R$ is $v_o = \\sqrt{\\frac{GM}{R}}$.",
+      "The escape velocity from the surface of the planet is $v_e = \\sqrt{\\frac{2GM}{R}}$.",
+      "Therefore, the ratio is $\\frac{v_o}{v_e} = \\frac{1}{\\sqrt{2}}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (04 Sep Shift 2) ka authentic Official CBT Question #7 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"
@@ -210,7 +211,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Two identical cylindrical vessels are kept on the ground and each contain the same liquid of density d . The area of the base of both vessels is S but the height of liquid in one vessel is x 1 and in the other x 2 . When both cylinders are connected through a pipe of negligible volume very close to the bottom, the liquid flows from one vessel to the other until it comes to equilibrium at a new height. The change in energy of the system in the process is : 2 2 2",
+    "prompt": "Two identical cylindrical vessels are kept on the ground and each contain the same liquid of density d . The area of the base of both vessels is S but the height of liquid in one vessel is x 1 and in the other x 2 . When both cylinders are connected through a pipe of negligible volume very close to the bottom, the liquid flows from one vessel to the other until it comes to equilibrium at a new height. The change in energy of the system in the process is :",
     "options": [
       "gdS ( x 2 + x 1 )",
       "gdS ( x 2 + x 1 ) 3 2 1 2",
@@ -1605,17 +1606,18 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The integral ∫ π 3 tan 3 x ⋅ sin 2 3 x ( 2 sec 2 x ⋅ sin 2 3 x + 3 tan x ⋅ sin 6 x ) dx is equal to: 6",
+    "prompt": "The integral $\\int_{\\pi/6}^{\\pi/3} \\tan^3 x \\cdot \\sin^2(3x)\\left(2\\sec^2 x \\cdot \\sin^2(3x) + 3\\tan x \\cdot \\sin(6x)\\right)dx$ is equal to:",
     "options": [
-      "7",
-      "− 1 18 9",
-      "− 1",
-      "9 18 2 dy y +3 x"
+      "$\\frac{7}{18}$",
+      "$-\\frac{1}{9}$",
+      "$-\\frac{1}{18}$",
+      "$\\frac{9}{2}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2020 (04 Sep Shift 2) (Question 67).",
-      "Verified NTA Answer Key: Option (3)."
+      "Let $u = \\tan^2 x \\sin^2(3x)$. Differentiating gives $\\frac{du}{dx} = 2\\tan x\\sec^2 x\\sin^2(3x) + 3\\tan^2 x\\sin(6x) = \\tan x\\left(2\\sec^2 x\\sin^2(3x) + 3\\tan x\\sin(6x)\\right)$.",
+      "Hence the integrand is simply $u \\cdot \\frac{du}{dx}$, with antiderivative $\\frac{u^2}{2} = \\frac{1}{2}\\tan^4 x \\sin^4(3x)$.",
+      "Evaluating from $x = \\frac{\\pi}{6}$ to $x = \\frac{\\pi}{3}$ gives $\\frac{1}{2}\\tan^4\\left(\\frac{\\pi}{3}\\right)\\sin^4(\\pi) - \\frac{1}{2}\\tan^4\\left(\\frac{\\pi}{6}\\right)\\sin^4\\left(\\frac{\\pi}{2}\\right) = 0 - \\frac{1}{2}\\left(\\frac{1}{9}\\right)(1) = -\\frac{1}{18}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (04 Sep Shift 2) ka authentic Official CBT Question #67 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"
@@ -1630,7 +1632,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The solution of the differential equation dx − log ( y +3 x ) + 3 = 0 is e (where C is a constant of integration) 1 2",
+    "prompt": "The solution of the differential equation dx − log ( y +3 x ) + 3 = 0 is e (where C is a constant of integration)",
     "options": [
       "x − 2 (log e ( y + 3 x )) = C",
       "x − log e ( y + 3 x ) = C 1 2",

@@ -31,8 +31,9 @@ import {
   XCircle,
 } from 'lucide-react';
 import { CHAPTERS } from '../data/chapters';
+import { useBackHandler } from '../lib/backNavigation';
 import { FEATURE_ICONS } from '../assets/featureIcons';
-import { OFFICIAL_SYLLABUS_2027 } from '../data/officialSyllabus2027';
+import { OFFICIAL_SYLLABUS_2027, SyllabusUnit } from '../data/officialSyllabus2027';
 import {
   AppSettings,
   BookmarkMeta,
@@ -47,7 +48,7 @@ import {
 export type ExamStreamType = 'NEET' | 'JEE_MAIN';
 
 /* ============================================================================
- * 1. EXAM SYLLABUS VIEW (Official 2027 NTA / NMC / IIT Delhi Syllabus)
+ * 1. EXAM SYLLABUS VIEW (Official 2027 Rationalized NTA / NMC Chapter-Wise)
  * ============================================================================ */
 type SyllabusClassFilter = 'ALL' | '11' | '12' | 'Practical';
 
@@ -65,11 +66,22 @@ export const ExamSyllabusView: React.FC<{
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
   const [classFilter, setClassFilter] = useState<SyllabusClassFilter>('ALL');
   const [search, setSearch] = useState('');
-  const [expandedId, setExpandedId] = useState<string | null>(null);
+  const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({});
+
+  useBackHandler(
+    true,
+    () => {
+      if (selectedSubject) {
+        setSelectedSubject(null);
+        return true;
+      }
+      onBack();
+      return true;
+    },
+    20
+  );
 
   const streamSubjects = OFFICIAL_SYLLABUS_2027[stream];
-  const streamTitle = stream === 'NEET' ? 'NEET UG 2027' : 'JEE Main 2027';
-  const streamAuthority = stream === 'NEET' ? 'NMC & NTA Official' : 'NTA Official';
 
   const subjectData = useMemo(
     () => streamSubjects.find((s) => s.subject === selectedSubject) ?? null,
@@ -81,7 +93,7 @@ export const ExamSyllabusView: React.FC<{
     [subjectData]
   );
 
-  const filteredUnits = useMemo(() => {
+  const filteredChapters = useMemo(() => {
     if (!subjectData) return [];
     const q = search.trim().toLowerCase();
     return subjectData.units.filter((u) => {
@@ -90,37 +102,45 @@ export const ExamSyllabusView: React.FC<{
       return (
         u.title.toLowerCase().includes(q) ||
         u.topics.some((t) => t.toLowerCase().includes(q)) ||
-        (u.section && u.section.toLowerCase().includes(q))
+        (u.section && u.section.toLowerCase().includes(q)) ||
+        (u.unitRef && u.unitRef.toLowerCase().includes(q))
       );
     });
   }, [subjectData, classFilter, search]);
 
+  const groupedSections = useMemo(() => {
+    const groups: { key: '11' | '12' | 'Practical'; label: string; badge: string; items: SyllabusUnit[] }[] = [
+      { key: '11', label: 'Class 11 Syllabus', badge: 'XI', items: [] },
+      { key: '12', label: 'Class 12 Syllabus', badge: 'XII', items: [] },
+      { key: 'Practical', label: 'Practical & Experimental Skills', badge: 'LAB', items: [] },
+    ];
+    for (const ch of filteredChapters) {
+      const grp = groups.find((g) => g.key === ch.classLevel);
+      if (grp) grp.items.push(ch);
+    }
+    return groups.filter((g) => g.items.length > 0);
+  }, [filteredChapters]);
+
+  const toggleChapter = (id: string) => {
+    setExpandedIds((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
+
   if (!selectedSubject || !subjectData) {
     return (
       <div className="space-y-4 pb-8">
-        <div className="flex items-center justify-between gap-3 pt-1">
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={onBack}
-              className="p-2 rounded-full hover:bg-slate-200/60 dark:hover:bg-white/10 transition-colors"
-              aria-label="Back"
-            >
-              <ArrowLeft className="w-5 h-5" />
-            </button>
-            <div>
-              <h1 className="font-display text-lg font-bold">Exam Syllabus</h1>
-              <p className="text-[11px] text-[#64748B]">
-                {streamTitle} · {streamAuthority}
-              </p>
-            </div>
-          </div>
-          <span className="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-400 text-[10px] font-bold">
-            2027 Latest
-          </span>
+        <div className="flex items-center gap-3 pt-1">
+          <button
+            type="button"
+            onClick={onBack}
+            className="p-2 rounded-full hover:bg-slate-200/60 dark:hover:bg-white/10 transition-colors"
+            aria-label="Back"
+          >
+            <ArrowLeft className="w-5 h-5" />
+          </button>
+          <h1 className="font-display text-lg font-bold">Exam Syllabus</h1>
         </div>
 
-        <div className="divide-y divide-slate-200/70 dark:divide-white/10">
+        <div className="space-y-3">
           {streamSubjects.map((sub) => {
             const totalTopics = sub.units.reduce((sum, u) => sum + u.topics.length, 0);
             return (
@@ -131,24 +151,30 @@ export const ExamSyllabusView: React.FC<{
                   setSelectedSubject(sub.subject);
                   setClassFilter('ALL');
                   setSearch('');
-                  setExpandedId(null);
+                  setExpandedIds({});
                 }}
-                className="w-full py-5 px-2 flex items-center justify-between hover:bg-slate-100/70 dark:hover:bg-white/[0.03] transition-colors text-left"
+                className="group w-full p-3.5 sm:p-4 rounded-[20px] bg-white dark:bg-[#0D1017] border border-slate-200/90 dark:border-white/[0.09] hover:border-slate-300 dark:hover:border-white/[0.16] shadow-[0_2px_10px_-2px_rgba(15,23,42,0.06)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.06),0_6px_20px_-6px_rgba(0,0,0,0.75)] flex items-center justify-between gap-3.5 text-left transition-all active:scale-[0.985]"
               >
-                <div className="flex items-center gap-4">
-                  <img
-                    src={SUBJECT_ICON_IMAGES[sub.subject]}
-                    alt={sub.subject}
-                    className="w-11 h-11 rounded-2xl object-cover shadow-sm border border-slate-200/70 dark:border-white/10 shrink-0"
-                  />
-                  <div>
-                    <div className="font-display font-bold text-base">{sub.subject}</div>
-                    <div className="text-xs text-[#64748B] mt-0.5">
-                      {sub.units.length} Official Units · {totalTopics} Topics
+                <div className="flex items-center gap-3.5 min-w-0">
+                  <div className="w-12 h-12 rounded-2xl bg-slate-50 dark:bg-white/[0.04] p-0.5 ring-1 ring-slate-200/80 dark:ring-white/[0.10] shadow-sm shrink-0 overflow-hidden">
+                    <img
+                      src={SUBJECT_ICON_IMAGES[sub.subject]}
+                      alt={sub.subject}
+                      className="w-full h-full rounded-[14px] object-cover group-hover:scale-105 transition-transform duration-200"
+                    />
+                  </div>
+                  <div className="min-w-0">
+                    <div className="font-display font-bold text-[15px] text-slate-900 dark:text-white">
+                      {sub.subject}
+                    </div>
+                    <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                      {sub.units.length} Chapters · {totalTopics} Official Topics
                     </div>
                   </div>
                 </div>
-                <ChevronRight className="w-4 h-4 text-[#64748B]" />
+                <div className="w-7 h-7 rounded-full bg-slate-100 dark:bg-white/[0.05] flex items-center justify-center text-slate-400 group-hover:text-slate-700 dark:group-hover:text-white shrink-0">
+                  <ChevronRight className="w-4 h-4" />
+                </div>
               </button>
             );
           })}
@@ -164,25 +190,20 @@ export const ExamSyllabusView: React.FC<{
     ...(hasPractical ? [{ id: 'Practical' as const, label: 'Practical' }] : []),
   ];
 
+  const activeQuery = search.trim().toLowerCase();
+
   return (
     <div className="space-y-3.5 pb-8">
-      <div className="flex items-center justify-between pt-1">
-        <div className="flex items-center gap-3">
-          <button
-            type="button"
-            onClick={() => setSelectedSubject(null)}
-            className="p-2 rounded-full hover:bg-slate-200/60 dark:hover:bg-white/10 transition-colors"
-            aria-label="Back to Subjects"
-          >
-            <ArrowLeft className="w-5 h-5" />
-          </button>
-          <div>
-            <h1 className="font-display text-lg font-bold">{selectedSubject}</h1>
-            <p className="text-[11px] text-[#64748B]">
-              {filteredUnits.length} Units · {subjectData.authority}
-            </p>
-          </div>
-        </div>
+      <div className="flex items-center gap-3 pt-1">
+        <button
+          type="button"
+          onClick={() => setSelectedSubject(null)}
+          className="p-2 rounded-full hover:bg-slate-200/60 dark:hover:bg-white/10 transition-colors shrink-0"
+          aria-label="Back to Subjects"
+        >
+          <ArrowLeft className="w-5 h-5" />
+        </button>
+        <h1 className="font-display text-lg font-bold truncate">{selectedSubject}</h1>
       </div>
 
       {/* Search */}
@@ -192,8 +213,8 @@ export const ExamSyllabusView: React.FC<{
           type="text"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
-          placeholder="Search unit or topic..."
-          className="w-full pl-9 pr-8 py-2.5 rounded-xl bg-white dark:bg-[#0A0C10] border border-slate-200 dark:border-white/15 text-xs focus:outline-none focus:border-accent"
+          placeholder="Search chapter or topic..."
+          className="w-full pl-9 pr-8 py-2.5 rounded-xl bg-white dark:bg-[#0D1017] border border-slate-200 dark:border-white/15 text-xs focus:outline-none focus:border-accent"
         />
         {search && (
           <button
@@ -225,10 +246,10 @@ export const ExamSyllabusView: React.FC<{
         ))}
       </div>
 
-      {/* Expandable Units Accordion */}
-      {filteredUnits.length === 0 ? (
-        <div className="p-8 rounded-2xl bg-white dark:bg-[#0A0C10] border border-slate-200 dark:border-white/15 text-center space-y-2">
-          <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">No units found</p>
+      {/* Grouped Chapter-Wise Syllabus */}
+      {groupedSections.length === 0 ? (
+        <div className="p-8 rounded-2xl bg-white dark:bg-[#0D1017] border border-slate-200 dark:border-white/15 text-center space-y-2">
+          <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">No chapters found</p>
           <button
             type="button"
             onClick={() => {
@@ -241,57 +262,111 @@ export const ExamSyllabusView: React.FC<{
           </button>
         </div>
       ) : (
-        <div className="divide-y divide-slate-200/70 dark:divide-white/10">
-          {filteredUnits.map((unit) => {
-            const isOpen = expandedId === unit.id;
-            return (
-              <div key={unit.id} className="py-3.5">
-                <button
-                  type="button"
-                  onClick={() => setExpandedId(isOpen ? null : unit.id)}
-                  className="w-full flex items-center justify-between gap-3 text-left"
-                >
-                  <div className="flex items-center gap-3.5 min-w-0">
-                    <span
-                      className={`w-7 h-7 rounded-full flex items-center justify-center font-mono text-xs font-bold shrink-0 ${
+        <div className="space-y-5">
+          {groupedSections.map((group) => (
+            <section key={group.key} className="space-y-2.5">
+              <div className="flex items-center justify-between px-1">
+                <div className="flex items-center gap-2">
+                  <span className="px-2 py-0.5 rounded-md bg-sky-500/15 text-sky-600 dark:text-sky-400 font-mono text-[10px] font-bold">
+                    {group.badge}
+                  </span>
+                  <h2 className="font-display font-bold text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                    {group.label}
+                  </h2>
+                </div>
+                <span className="text-[11px] font-semibold text-slate-400 dark:text-slate-500">
+                  {group.items.length} {group.items.length === 1 ? 'Chapter' : 'Chapters'}
+                </span>
+              </div>
+
+              <div className="space-y-2.5">
+                {group.items.map((chapter) => {
+                  const hasTopicMatch =
+                    Boolean(activeQuery) &&
+                    chapter.topics.some((t) => t.toLowerCase().includes(activeQuery));
+                  const isOpen = Boolean(expandedIds[chapter.id]) || hasTopicMatch;
+
+                  return (
+                    <div
+                      key={chapter.id}
+                      className={`rounded-2xl border transition-colors ${
                         isOpen
-                          ? 'bg-sky-100 text-sky-800 dark:bg-sky-200 dark:text-slate-900'
-                          : 'text-sky-600 dark:text-sky-400 bg-slate-100 dark:bg-white/[0.06]'
+                          ? 'bg-white dark:bg-[#0D1017] border-sky-200 dark:border-sky-500/30 shadow-sm'
+                          : 'bg-white dark:bg-[#0D1017] border-slate-200/85 dark:border-white/[0.08]'
                       }`}
                     >
-                      {unit.unitNumber}
-                    </span>
-                    <div className="min-w-0">
-                      <div className="font-display font-semibold text-sm leading-snug">
-                        {unit.title}
-                      </div>
-                      <div className="flex flex-wrap items-center gap-1.5 text-[11px] text-[#64748B] mt-0.5">
-                        <span>{unit.classLevel === 'Practical' ? 'Practical' : `Class ${unit.classLevel}`}</span>
-                        {unit.section && <span>· {unit.section}</span>}
-                        <span>· {unit.topics.length} topics</span>
-                      </div>
-                    </div>
-                  </div>
-                  {isOpen ? (
-                    <ChevronUp className="w-4 h-4 text-[#64748B] shrink-0" />
-                  ) : (
-                    <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
-                  )}
-                </button>
+                      <button
+                        type="button"
+                        onClick={() => toggleChapter(chapter.id)}
+                        className="w-full p-3.5 flex items-center justify-between gap-3 text-left"
+                      >
+                        <div className="flex items-center gap-3 min-w-0">
+                          <span
+                            className={`w-8 h-8 rounded-xl flex items-center justify-center font-mono text-xs font-bold shrink-0 ${
+                              isOpen
+                                ? 'bg-sky-600 text-white dark:bg-sky-400 dark:text-slate-950'
+                                : 'bg-slate-100 text-slate-700 dark:bg-white/[0.06] dark:text-sky-400'
+                            }`}
+                          >
+                            {String(chapter.unitNumber).padStart(2, '0')}
+                          </span>
+                          <div className="min-w-0">
+                            <div className="font-display font-bold text-[13.5px] leading-snug text-slate-900 dark:text-white">
+                              {chapter.title}
+                            </div>
+                            <div className="flex flex-wrap items-center gap-1.5 mt-1">
+                              {chapter.unitRef && (
+                                <span className="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-white/[0.06] text-[10px] font-semibold text-slate-600 dark:text-slate-300">
+                                  {chapter.unitRef}
+                                </span>
+                              )}
+                              {chapter.section && (
+                                <span className="text-[10.5px] font-medium text-slate-500 dark:text-slate-400">
+                                  {chapter.section}
+                                </span>
+                              )}
+                              <span className="text-[10.5px] text-slate-400 dark:text-slate-500">
+                                · {chapter.topics.length} topics
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+                        {isOpen ? (
+                          <ChevronUp className="w-4 h-4 text-sky-500 shrink-0" />
+                        ) : (
+                          <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />
+                        )}
+                      </button>
 
-                {isOpen && (
-                  <ul className="mt-3 pl-10 pr-2 space-y-2 text-xs text-slate-600 dark:text-slate-300">
-                    {unit.topics.map((topic, tIdx) => (
-                      <li key={tIdx} className="flex items-start gap-2 leading-relaxed">
-                        <span className="w-1.5 h-1.5 rounded-full bg-sky-500 dark:bg-sky-400 mt-1.5 shrink-0" />
-                        <span>{topic}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
+                      {isOpen && (
+                        <div className="px-3.5 pb-3.5 pt-2.5 border-t border-slate-100 dark:border-white/[0.06]">
+                          <div className="flex flex-wrap gap-1.5">
+                            {chapter.topics.map((topic, tIdx) => {
+                              const isHighlighted =
+                                Boolean(activeQuery) && topic.toLowerCase().includes(activeQuery);
+                              return (
+                                <span
+                                  key={tIdx}
+                                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl text-[11.5px] font-medium leading-snug border ${
+                                    isHighlighted
+                                      ? 'bg-sky-50 border-sky-300 text-sky-900 dark:bg-sky-500/20 dark:border-sky-400/50 dark:text-sky-200'
+                                      : 'bg-slate-50/90 border-slate-200/80 text-slate-700 dark:bg-white/[0.04] dark:border-white/[0.08] dark:text-slate-200'
+                                  }`}
+                                >
+                                  <span className="w-1.5 h-1.5 rounded-full bg-sky-500 dark:bg-sky-400 shrink-0" />
+                                  <span>{topic}</span>
+                                </span>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
-            );
-          })}
+            </section>
+          ))}
         </div>
       )}
     </div>
@@ -488,6 +563,19 @@ export const PreparationTrackerView: React.FC<{
   const [selectedSubject, setSelectedSubject] = useState<Subject | null>(null);
   const [filter, setFilter] = useState<TrackerFilter>('ALL');
   const [search, setSearch] = useState('');
+
+  useBackHandler(
+    true,
+    () => {
+      if (selectedSubject) {
+        setSelectedSubject(null);
+        return true;
+      }
+      onBack();
+      return true;
+    },
+    20
+  );
 
   const subjects: Subject[] =
     track === 'NEET' ? ['Physics', 'Chemistry', 'Biology'] : ['Physics', 'Chemistry', 'Mathematics'];
@@ -2093,6 +2181,19 @@ export const SettingsView: React.FC<{
 }) => {
   const [confirmDeleteOpen, setConfirmDeleteOpen] = useState(false);
   const [deletingData, setDeletingData] = useState(false);
+
+  useBackHandler(
+    true,
+    () => {
+      if (confirmDeleteOpen) {
+        setConfirmDeleteOpen(false);
+        return true;
+      }
+      onBack();
+      return true;
+    },
+    20
+  );
 
   const handleConfirmDelete = async () => {
     if (deletingData) return;

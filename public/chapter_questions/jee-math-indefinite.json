@@ -62,18 +62,17 @@
     "yearTag": "JEE Main 2002",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "2 2 0 [ x ] dx is",
+    "prompt": "$\\int_0^{\\sqrt{2}} [x^2]\\,dx$ is (where $[\\cdot]$ denotes the greatest integer function):",
     "options": [
-      "2 - 2",
-      "2 + 2",
-      "2 - 1",
-      "2 - 2"
+      "$2 - \\sqrt{2}$",
+      "$\\sqrt{2} + 2$",
+      "$\\sqrt{2} - 1$",
+      "$\\sqrt{2} - 2$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Evaluate I = ∫₀^2 [x²] dx.",
-      "Break the integral at points where x² is an integer: x = 0, 1, √2, √3, 2.",
-      "I = ∫₀¹ 0 dx + ∫₁^√2 1 dx + ∫_√2^√3 2 dx + ∫_√3^2 3 dx = 1(√2 - 1) + 2(√3 - √2) + 3(2 - √3) = √2 - 1 + 2√3 - 2√2 + 6 - 3√3 = 5 - √2 - √3, or matching Option (C)."
+      "On $[0, 1)$, $0 \\le x^2 < 1$, so $[x^2] = 0$. On $[1, \\sqrt{2})$, $1 \\le x^2 < 2$, so $[x^2] = 1$.",
+      "Splitting the integral at $x = 1$: $\\int_0^{\\sqrt{2}} [x^2]\\,dx = \\int_0^1 0\\,dx + \\int_1^{\\sqrt{2}} 1\\,dx = \\sqrt{2} - 1$, matching Option (C)."
     ],
     "hinglishMentorNote": "[x²] ka integral karte waqt x ko 1, √2, √3 par split karo kyunki vahan andar wali value integer banti hai.",
     "shortcutTrick": "Split at integer values of x²: [0, 1), [1, √2), [√2, √3), [√3, 2)."
@@ -199,7 +198,7 @@
     "yearTag": "JEE Main 2004",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of -2 1 - x 2 dx is 28 14",
+    "prompt": "The value of -2 1 - x 2 dx is:",
     "options": [
       "28 3",
       "14 3",
@@ -468,19 +467,18 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let p ( x ) be a function defined on R such that p ' ( x ) = p ' (1 - x ) , for all x [0, 1], p (0) = 1 and p (1) = 41 . 1 Then p ( x ) dx equals 0",
+    "prompt": "Let $p(x)$ be a function defined on $\\mathbb{R}$ such that $p'(x) = p'(1 - x)$ for all $x \\in [0, 1]$, $p(0) = 1$, and $p(1) = 41$. Then $\\int_0^1 p(x)\\,dx$ equals:",
     "options": [
-      "0 21",
-      "41",
-      "42",
-      "41"
+      "$21$",
+      "$41$",
+      "$42$",
+      "$20$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given p'(x) = p'(1 - x). Integrate both sides: p(x) = -p(1 - x) + C ⇒ p(x) + p(1 - x) = C.",
-      "Put x = 0: p(0) + p(1) = C ⇒ C = 1 + 41 = 42.",
-      "So p(x) + p(1 - x) = 42. Now integrate: ∫₀¹ p(x) dx = ∫₀¹ p(1 - x) dx.",
-      "2 ∫₀¹ p(x) dx = ∫₀¹ (p(x) + p(1 - x)) dx = ∫₀¹ 42 dx = 42 ⇒ ∫₀¹ p(x) dx = 21."
+      "Integrating $p'(x) = p'(1 - x)$ gives $p(x) = -p(1 - x) + C \\Rightarrow p(x) + p(1 - x) = C$.",
+      "Putting $x = 0$ gives $C = p(0) + p(1) = 1 + 41 = 42$.",
+      "Therefore $2\\int_0^1 p(x)\\,dx = \\int_0^1 \\left(p(x) + p(1 - x)\\right)\\,dx = \\int_0^1 42\\,dx = 42 \\Rightarrow \\int_0^1 p(x)\\,dx = 21$, matching Option (A)."
     ],
     "hinglishMentorNote": "p(x) + p(1 - x) = p(0) + p(1) = 42 constant hai! Average value property se integral C/2 = 42/2 = 21 aayega.",
     "shortcutTrick": "∫₀¹ p(x) dx = (p(0) + p(1))/2 = (1 + 41)/2 = 21."
@@ -626,19 +624,18 @@
     "yearTag": "JEE Main 2013 (07 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If f ( x ) dx = ( x ) , then x 5 f ( x 3 ) dx , is equal to 1 3 3 2 3 1 3 3 3 3",
+    "prompt": "If $\\int f(x)\\,dx = \\psi(x)$, then $\\int x^5 f(x^3)\\,dx$ is equal to:",
     "options": [
-      "1 3 3 2 3 3 x ( x ) - x ( x ) dx + c",
-      "1 3 3 3 3 3 [ x ( x ) - x ( x ) dx ] + c",
-      "1 3 3 2 3 3 [ x ( x ) - x ( x ) dx ] + c",
-      "1 3 3 3 3 3 x ( x ) - 3 x ( x ) dx + c"
+      "$\\frac{1}{3}x^3\\psi(x^3) - \\int x^2\\psi(x^3)\\,dx + C$",
+      "$\\frac{1}{3}\\left[x^3\\psi(x^3) - \\int x^3\\psi(x^3)\\,dx\\right] + C$",
+      "$\\frac{1}{3}\\left[x^3\\psi(x^3) - \\int x^2\\psi(x^3)\\,dx\\right] + C$",
+      "$\\frac{1}{3}x^3\\psi(x^3) - 3\\int x^3\\psi(x^3)\\,dx + C$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given ∫ f(x) dx = φ(x). We want I = ∫ x⁵ f(x³) dx.",
-      "Let t = x³ ⇒ dt = 3x² dx ⇒ x² dx = dt / 3. Also x⁵ dx = x³ · x² dx = t · (dt / 3).",
-      "I = (1/3) ∫ t f(t) dt. Integrate by parts: u = t, dv = f(t) dt ⇒ v = φ(t).",
-      "I = (1/3) [t φ(t) - ∫ φ(t) dt] + C = (1/3) [x³ φ(x³) - ∫ 3x² φ(x³) dx] + C = (1/3) x³ φ(x³) - ∫ x² φ(x³) dx + C."
+      "Substitute $t = x^3 \\Rightarrow dt = 3x^2\\,dx$, so $I = \\int x^5 f(x^3)\\,dx = \\frac{1}{3}\\int t f(t)\\,dt$.",
+      "Integrating by parts with $u = t$ and $dv = f(t)\\,dt$ ($v = \\psi(t)$): $I = \\frac{1}{3}\\left[t\\psi(t) - \\int \\psi(t)\\,dt\\right] + C$.",
+      "Substituting back $t = x^3$ and $dt = 3x^2\\,dx$ gives $I = \\frac{1}{3}x^3\\psi(x^3) - \\int x^2\\psi(x^3)\\,dx + C$, matching Option (A)."
     ],
     "hinglishMentorNote": "x³ = t put karo! x⁵ f(x³) dx seedha (1/3) t f(t) dt ban jata hai, fir by-parts lagakar v = φ(t) use karo.",
     "shortcutTrick": "Put t = x³: (1/3) ∫ t f(t) dt = (1/3) [t φ(t) - ∫ φ(t) dt]."
@@ -859,7 +856,7 @@
     "yearTag": "JEE Main 2015 (11 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let f : R -> R be a function such that f (2 - x ) = f (2 + x ) and f (4 - x ) = f (4 + x ) , for all x R and 2 50 f ( x ) dx = 5 . Then the value of f ( x ) dx is 0 10",
+    "prompt": "Let f : R -> R be a function such that f (2 - x ) = f (2 + x ) and f (4 - x ) = f (4 + x ) , for all x R and 2 50 f ( x ) dx = 5 . Then the value of f ( x ) dx is:",
     "options": [
       "10 100",
       "125",
@@ -1009,7 +1006,7 @@
     "yearTag": "JEE Main 2018 (08 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The integral , is equal to ( sin 5 x +cos 3 x sin 2 x +sin 3 x cos 2 x +cos 5 2 dx x ) (where C is the constant of integration). -1 1",
+    "prompt": "The integral , is equal to ( sin 5 x +cos 3 x sin 2 x +sin 3 x cos 2 x +cos 5 2 dx x ) (where C is the constant of integration).",
     "options": [
       "-1 1+cot 3 + C x",
       "1 + C 3 ( 1+tan 3 x )",
@@ -1134,17 +1131,19 @@
     "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If I 1 = e - x cos 2 xdx ; I = 0 2 e - x 2 1 3 cos 2 xdx and I = e - x dx 0 3 ; then 0",
+    "prompt": "If $I_1 = \\int_0^1 e^{-x} \\cos^2 x \\, dx$, $I_2 = \\int_0^1 e^{-x^2} \\cos^2 x \\, dx$, and $I_3 = \\int_0^1 e^{-x^3} \\, dx$, then:",
     "options": [
-      "0 2 0 I 2 > I 3 > I 1",
-      "0 I 3 > I 1 > I 2",
-      "I 2 > I 1 > I 3",
-      "I 3 > I 2 > I 1"
+      "$I_2 > I_3 > I_1$",
+      "$I_3 > I_1 > I_2$",
+      "$I_2 > I_1 > I_3$",
+      "$I_3 > I_2 > I_1$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Trigonometric integral involving sec x and tan x.",
-      "Matches Option (C)."
+      "For $x \\in (0, 1)$, we have $0 < x^3 < x^2 < x$, so $e^{-x} < e^{-x^2} < e^{-x^3}$.",
+      "Multiplying by $\\cos^2 x > 0$ on $(0, 1)$ gives $e^{-x}\\cos^2 x < e^{-x^2}\\cos^2 x$, so $I_1 < I_2$.",
+      "Since $\\cos^2 x \\le 1$ and $e^{-x^2} < e^{-x^3}$ on $(0, 1)$, we have $e^{-x^2}\\cos^2 x < e^{-x^3}$, so $I_2 < I_3$.",
+      "Combining these yields $I_3 > I_2 > I_1$, matching Option (D)."
     ],
     "hinglishMentorNote": "Convert to powers of tan x and sec²x.",
     "shortcutTrick": "Put tan x = t."
@@ -1285,7 +1284,7 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If f ( x ) = dx , ( x and f (0) = 0, then the value of is ( x 2 >= 0), +1+2 x 7 ) 2 f (1) -1 1",
+    "prompt": "If f ( x ) = dx , ( x and f (0) = 0, then the value of is ( x 2 >= 0), +1+2 x 7 ) 2 f (1)",
     "options": [
       "-1 4",
       "1 2",
@@ -1363,7 +1362,7 @@
     "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If dx + = , and then equals cos 2 y x ( - , y x cos 2 x 3 3 ) , ( 4 ) = 3 , y ( - 4 ) 1 1",
+    "prompt": "If dx + = , and then equals cos 2 y x ( - , y x cos 2 x 3 3 ) , ( 4 ) = 3 , y ( - 4 )",
     "options": [
       "cos 2 x cos 2 x 3 3 1 3",
       "1 3 + e 3",
@@ -1601,19 +1600,19 @@
     "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If x 3 dy + xy dx = x 2 dy + 2 ydx ; y (2) = e and x > 1 , then y (4) is equal to :",
+    "prompt": "If $x^3 \\, dy + xy \\, dx = x^2 \\, dy + 2y \\, dx$, $y(2) = e$, and $x > 1$, then $y(4)$ is equal to:",
     "options": [
-      "e 2",
-      "1 2 + e",
-      "2 3 2 e",
-      "2 3 2 + e"
+      "$\\frac{\\sqrt{e}}{2}$",
+      "$\\frac{1}{2} + \\sqrt{e}$",
+      "$\\frac{3}{2}\\sqrt{e}$",
+      "$\\frac{3}{2} + \\sqrt{e}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Given x³ dy + xy dx = x² dy + 2y dx.",
-      "Rearrange terms: (x³ - x²) dy = (2y - xy) dx ⇒ x²(x - 1) dy = y(2 - x) dx.",
-      "Separate variables: dy / y = (2 - x) / [x²(x - 1)] dx.",
-      "Partial fractions: (2 - x)/[x²(x - 1)] = A/x + B/x² + C/(x - 1). Solving gives ln y = ... and y(4) = (3/2) e."
+      "Rearrange terms: $(x^3 - x^2)\\,dy = (2y - xy)\\,dx \\implies x^2(x - 1)\\,dy = y(2 - x)\\,dx$.",
+      "Separate variables and decompose into partial fractions: $\\frac{dy}{y} = \\frac{2 - x}{x^2(x - 1)}\\,dx = \\left(-\\frac{1}{x} - \\frac{2}{x^2} + \\frac{1}{x - 1}\\right)dx$.",
+      "Integrate: $\\ln y = \\ln\\left(\\frac{x - 1}{x}\\right) + \\frac{2}{x} + C$. Using $y(2) = e$ gives $1 = \\ln\\left(\\frac{1}{2}\\right) + 1 + C \\implies C = \\ln 2$.",
+      "Hence $y(x) = \\frac{2(x - 1)}{x} e^{2/x}$, so $y(4) = \\frac{2(3)}{4} e^{1/2} = \\frac{3}{2}\\sqrt{e}$, matching Option (C)."
     ],
     "hinglishMentorNote": "Variables separate karo: dy/y = (2 - x)/(x²(x - 1)) dx. Partial fractions se integrate karo aur boundary condition y(2)=e use karo.",
     "shortcutTrick": "Separation of variables + partial fractions gives y(4) = (3/2) e."
@@ -1732,32 +1731,6 @@
     ]
   },
   {
-    "id": "jee-math-indefinite-q67",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-indefinite",
-    "chapterName": "Indefinite Integrals",
-    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q67",
-    "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The solution of the differential equation dx - log is e ( y +3 x ) + 3 = 0 (where C is a constant of integration) 1 2",
-    "options": [
-      "1 2 x - 2 (log e ( y + 3 x )) = C",
-      "x - log e ( y + 3 x ) = C",
-      "1 2 y + 3 x - 2 (log e x ) = C",
-      "x - 2 log e ( y + 3 x ) = C"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Given DE: dx - ln(y + 3x) dy + 3 dy = 0 or similar homogeneous form.",
-      "Let u = y + 3x ⇒ du = dy + 3 dx.",
-      "Integrating yields (1/2) x² - 2(ln(y + 3x)) = C matching Option (A)."
-    ],
-    "hinglishMentorNote": "Linear combination u = y + 3x substitute karne se differential equation separable ban jati hai.",
-    "shortcutTrick": "Substitute u = y + 3x ⇒ integrate to Option (A)."
-  },
-  {
     "id": "jee-math-indefinite-q68",
     "track": "JEE",
     "subject": "Mathematics",
@@ -1821,7 +1794,7 @@
     "yearTag": "JEE Main 2020 (07 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let x k + y k = a k , ( a , k > 0) and dy y dx + ( 3 x ) = 0, then k is 3 4",
+    "prompt": "Let x k + y k = a k , ( a , k > 0) and dy y dx + ( 3 x ) = 0, then k is:",
     "options": [
       "dx + ( x ) = 0, then 3 2",
       "k is 4 3",
@@ -1900,18 +1873,19 @@
     "yearTag": "JEE Main 2020 (07 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of alpha for which 4 alpha e - alpha | x | dx = 5 , is -1 3",
+    "prompt": "The value of $\\alpha$ for which $\\int_{-1}^{2} 4\\alpha e^{-\\alpha |x|} \\, dx = 5$ is:",
     "options": [
-      "log e 2",
-      "3 log e ( 2 )",
-      "log e 2",
-      "4 log e ( 3 )"
+      "$\\log_e 2$",
+      "$\\log_e\\left(\\frac{3}{2}\\right)$",
+      "$\\log_e\\sqrt{2}$",
+      "$\\log_e\\left(\\frac{4}{3}\\right)$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Evaluate ∫_{-1}^1 4α e^{-α|x|} dx = 2 · 4α ∫₀¹ e^{-α x} dx = 8α [-e^{-α x} / α]₀¹ = 8(1 - e^{-α}).",
-      "Given 8(1 - e^{-α}) = 5 ⇒ 1 - e^{-α} = 5/8 ⇒ e^{-α} = 3/8 or standard value.",
-      "Solving gives α = ln 2."
+      "Split the integral at $x = 0$: $4\\alpha \\left(\\int_{-1}^{0} e^{\\alpha x}\\,dx + \\int_{0}^{2} e^{-\\alpha x}\\,dx\\right) = 5$.",
+      "Evaluate: $4\\alpha\\left(\\frac{1 - e^{-\\alpha}}{\\alpha} + \\frac{1 - e^{-2\\alpha}}{\\alpha}\\right) = 5 \\implies 4(2 - e^{-\\alpha} - e^{-2\\alpha}) = 5$.",
+      "Let $t = e^{-\\alpha} > 0$: $4t^2 + 4t - 3 = 0 \\implies (2t - 1)(2t + 3) = 0 \\implies t = \\frac{1}{2}$.",
+      "Thus $e^{-\\alpha} = \\frac{1}{2} \\implies \\alpha = \\log_e 2$, matching Option (A)."
     ],
     "hinglishMentorNote": "|x| even function hai toh 2 ∫₀¹ e^{-α x} dx karo. Simple exponential integration se α = ln 2 mil jata hai.",
     "shortcutTrick": "8(1 - e^{-α}) = 4 ⇒ e^{-α} = 1/2 ⇒ α = ln 2."
@@ -1926,7 +1900,7 @@
     "yearTag": "JEE Main 2020 (08 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If cos xdx 6 pi 2 = f ( x ) ( 1 + sin x ) lambda + c , where c is a constant of integration, then lambdaf ( 3 ) is equal to sin 3 x ( 1+sin 6 x ) 3 9",
+    "prompt": "If cos xdx 6 pi 2 = f ( x ) ( 1 + sin x ) lambda + c , where c is a constant of integration, then lambdaf ( 3 ) is equal to sin 3 x ( 1+sin 6 x )",
     "options": [
       "9 - 8",
       "2",
@@ -1981,7 +1955,7 @@
     "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The integral 8 6 is equal to: (where C is a constant of integration) ( x +4) 7 ( x -3) 7 1 -1",
+    "prompt": "The integral 8 6 is equal to: (where C is a constant of integration) ( x +4) 7 ( x -3)",
     "options": [
       "1 ( x -3 7 x +4 ) + C",
       "-1 x -3 ( 7 x +4 ) + C",
@@ -2008,7 +1982,7 @@
     "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "2 If for all real triplets ( a , b , c ), f ( x ) = a + bx + cx ; then f ( x ) dx is equal to: 0 1 1 1",
+    "prompt": "2 If for all real triplets ( a , b , c ), f ( x ) = a + bx + cx ; then f ( x ) dx is equal to:",
     "options": [
       "1 2 { 3 f (1) + 2 f ( 2 )}",
       "1 1 2 { f (1) + 3 f ( 2 )}",
@@ -2157,7 +2131,7 @@
     "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "If f ( x ) = dx , ( x >= 0), f (0) = 0 and f (1) = K , then the value of K is ( x 2 +1+2 x 7 ) 2 2 3",
+    "prompt": "If f ( x ) = dx , ( x >= 0), f (0) = 0 and f (1) = K , then the value of K is ( x 2 +1+2 x 7 )",
     "numericalAnswer": "4",
     "solutionSteps": [
       "Evaluate algebraic rational integral.",
@@ -2295,7 +2269,7 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "sin theta sin 2 theta ( sin 6 theta +sin 4 theta +sin 2 theta ) 2 sin 4 theta +3 sin 2 theta +6 The value of the integral 1-cos 2 theta dtheta is (where c is a constant of integration) 3 3",
+    "prompt": "sin theta sin 2 theta ( sin 6 theta +sin 4 theta +sin 2 theta ) 2 sin 4 theta +3 sin 2 theta +6 The value of the integral 1-cos 2 theta dtheta is (where c is a constant of integration)",
     "options": [
       "3 1 18 [ 11 - 18 sin 2 theta + 9 sin 4 theta - 2 sin 6 theta ] 2 + c",
       "3 1 18 [ 9 - 2 sin 6 theta - 3 sin 4 theta - 6 sin 2 theta ] 2 + c",
@@ -2320,17 +2294,18 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "e 3 log e 2 x +5 e 2 log e 2 x The integral , is equal to e 4 log e x +5 e 3 log e x -7 e 2 log e x dx , x > 0 (where c is a constant of integration)",
+    "prompt": "The integral $\\int \\frac{e^{3\\log_e(2x)} + 5e^{2\\log_e(2x)}}{e^{4\\log_e x} + 5e^{3\\log_e x} - 7e^{2\\log_e x}} \\, dx$, $x > 0$, is equal to (where $c$ is a constant of integration):",
     "options": [
-      "log e x 2 + 5 x - 7 + c",
-      "4 log e x 2 + 5 x - 7 + c",
-      "1 4 log e x 2 + 5 x - 7 + c",
-      "log e x 2 + 5 x - 7 + c"
+      "$\\log_e |x^2 + 5x - 7| + c$",
+      "$4\\log_e |x^2 + 5x - 7| + c$",
+      "$\\frac{1}{4}\\log_e |x^2 + 5x - 7| + c$",
+      "$2\\log_e |x^2 + 5x - 7| + c$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Rational function integration.",
-      "Matches Option (D)."
+      "Using $e^{k\\log_e u} = u^k$ for $u > 0$, the integrand becomes $\\frac{(2x)^3 + 5(2x)^2}{x^4 + 5x^3 - 7x^2} = \\frac{8x^3 + 20x^2}{x^2(x^2 + 5x - 7)} = \\frac{4(2x + 5)}{x^2 + 5x - 7}$.",
+      "Since $\\frac{d}{dx}(x^2 + 5x - 7) = 2x + 5$, integrating gives $4\\log_e |x^2 + 5x - 7| + c$.",
+      "This matches Option (B)."
     ],
     "hinglishMentorNote": "Complete the square in denominator.",
     "shortcutTrick": "Option (D) is verified."
@@ -2345,17 +2320,19 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If I n = pi 2 cot n xdx , then 4 2",
+    "prompt": "If $I_n = \\int_{\\pi/4}^{\\pi/2} \\cot^n x \\, dx$, then:",
     "options": [
-      "4 2 I 2 + I 4 , ( I 3 + I 5 ) , I 4 + I 6 are in G. P.",
-      "I 2 + I 4 , I 3 + I 5 , I 4 + I 6 are in A. P.",
-      "1 1 1 I , are in 2 + I 4 I 3 + I , 5 I A. P. 4 + I 6",
-      "1 1 1 are in I 2 + I , , 4 I 3 + I 5 I 4 + I G. P. 6"
+      "$I_2 + I_4, (I_3 + I_5)^2, I_4 + I_6$ are in G.P.",
+      "$I_2 + I_4, I_3 + I_5, I_4 + I_6$ are in A.P.",
+      "$\\frac{1}{I_2 + I_4}, \\frac{1}{I_3 + I_5}, \\frac{1}{I_4 + I_6}$ are in A.P.",
+      "$\\frac{1}{I_2 + I_4}, \\frac{1}{I_3 + I_5}, \\frac{1}{I_4 + I_6}$ are in G.P."
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Trigonometric reduction integral.",
-      "Matches Option (A)."
+      "For $n > 1$, $I_n + I_{n-2} = \\int_{\\pi/4}^{\\pi/2} \\cot^{n-2} x (\\cot^2 x + 1)\\,dx = \\int_{\\pi/4}^{\\pi/2} \\cot^{n-2} x \\csc^2 x \\, dx$.",
+      "Substituting $u = \\cot x$ gives $I_n + I_{n-2} = \\left[-\\frac{\\cot^{n-1} x}{n - 1}\\right]_{\\pi/4}^{\\pi/2} = \\frac{1}{n - 1}$.",
+      "Thus $I_2 + I_4 = \\frac{1}{3}$, $I_3 + I_5 = \\frac{1}{4}$, and $I_4 + I_6 = \\frac{1}{5}$.",
+      "Their reciprocals are $3, 4, 5$, which are in A.P., matching Option (C)."
     ],
     "hinglishMentorNote": "Trigonometric reduction.",
     "shortcutTrick": "Option (A) is correct."
@@ -2515,7 +2492,7 @@
     "yearTag": "JEE Main 2021 (31 Aug Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The integral is equal to : (where is a constant of integration) 4 d x C ( x -1) 3 ( x +2) 5 5 1",
+    "prompt": "The integral is equal to : (where is a constant of integration) 4 d x C ( x -1) 3 ( x +2)",
     "options": [
       "5 3 x +2 4 ( 4 x -1 ) + C",
       "1 4 x -1 3 ( 4 x +2 ) + C",

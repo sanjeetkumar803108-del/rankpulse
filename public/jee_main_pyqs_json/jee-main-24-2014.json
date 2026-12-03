@@ -953,7 +953,7 @@
     "prompt": "Consider the reaction : 4+ 2+ − + H 2 SO 3(aq) + Sn (aq) + H 2 O ( l ) → Sn (aq) + HSO 4(aq) + 3H (aq) Which of the following statements is correct ?",
     "options": [
       "Sn 4 + is the oxidizing agent because it undergoes",
-      "Sn 4 + is the reducing agent because it undergoes oxidation oxidation",
+      "Sn 4 + is the reducing agent because it undergoes oxidation",
       "H 2 SO 3 is the reducing agent because it",
       "H 2 SO 3 is the reducing agent because it undergoes reduction undergoes oxidation"
     ],
@@ -1156,7 +1156,7 @@
     "prompt": "Choose the correct statement with respect to the vapour pressure of a liquid among the following :",
     "options": [
       "Increases non-linearly with increasing",
-      "Decreases non-linearly with increasing temperature temperature",
+      "Decreases non-linearly with increasing temperature",
       "Decreases linearly with increasing temperature",
       "Increases linearly with increasing temperature"
     ],
@@ -2154,17 +2154,18 @@
     "yearTag": "JEE Main 2014",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The area of the region ( in square units ) above the x -axis bounded by the curve y = tan x , 0 ≤ x ≤ π and the 2 tangent to the curve at x = π is 4",
+    "prompt": "The area of the region (in square units) above the $x$-axis bounded by the curve $y = \\tan x$, $0 \\le x \\le \\frac{\\pi}{2}$ and the tangent to the curve at $x = \\frac{\\pi}{4}$ is :",
     "options": [
-      "1 ( log 2 − 1 )",
-      "1 (1 + log 2) 2 2 2",
-      "1 (1 − log 2)",
-      "1 ( log 2 + 1 ) 2 2 2 dy"
+      "$\\frac{1}{2}\\left(\\log_e 2 - \\frac{1}{2}\\right)$",
+      "$\\frac{1}{2}(1 + \\log_e 2)$",
+      "$\\frac{1}{2}(1 - \\log_e 2)$",
+      "$\\frac{1}{2}\\left(\\log_e 2 + \\frac{1}{2}\\right)$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2014 (19 Apr Online) (Question 85).",
-      "Verified NTA Answer Key: Option (1)."
+      "At $x = \\frac{\\pi}{4}$, $y = 1$ and $\\frac{dy}{dx} = \\sec^2\\left(\\frac{\\pi}{4}\\right) = 2$. The tangent is $y - 1 = 2\\left(x - \\frac{\\pi}{4}\\right)$, which intersects the $x$-axis at $x = \\frac{\\pi}{4} - \\frac{1}{2}$.",
+      "The required area is $\\int_0^{\\pi/4} \\tan x\\,dx - \\frac{1}{2}\\left(\\frac{1}{2}\\right)(1) = [-\\log_e|\\cos x|]_0^{\\pi/4} - \\frac{1}{4}$.",
+      "This evaluates to $\\frac{1}{2}\\log_e 2 - \\frac{1}{4} = \\frac{1}{2}\\left(\\log_e 2 - \\frac{1}{2}\\right)$ (Option A)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2014 (19 Apr Online) ka authentic Official CBT Question #85 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)",
@@ -2230,17 +2231,18 @@
     "yearTag": "JEE Main 2014",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the angle between the line 2( x + 1) = y = z + 4 and the plane 2 x − y + √ λz + 4 = 0 is π , then the value 6 of λ is",
+    "prompt": "If the angle between the line $2(x + 1) = y = z + 4$ and the plane $2x - y + \\sqrt{\\lambda}z + 4 = 0$ is $\\frac{\\pi}{6}$, then the value of $\\lambda$ is :",
     "options": [
-      "45",
-      "135 7 11",
-      "135",
-      "45 7 11 x y z x −1 y +1 z"
+      "$\\frac{45}{7}$",
+      "$\\frac{135}{11}$",
+      "$\\frac{135}{7}$",
+      "$\\frac{45}{11}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2014 (19 Apr Online) (Question 88).",
-      "Verified NTA Answer Key: Option (1)."
+      "Rewriting the line as $\\frac{x+1}{1/2} = \\frac{y}{1} = \\frac{z+4}{1}$ gives direction vector $\\vec{b} \\parallel (1, 2, 2)$. The plane normal is $\\vec{n} = (2, -1, \\sqrt{\\lambda})$.",
+      "Using $\\sin\\left(\\frac{\\pi}{6}\\right) = \\frac{|\\vec{b}\\cdot\\vec{n}|}{|\\vec{b}||\\vec{n}|}$, we have $\\frac{1}{2} = \\frac{|2 - 2 + 2\\sqrt{\\lambda}|}{\\sqrt{1 + 4 + 4}\\sqrt{4 + 1 + \\lambda}} = \\frac{2\\sqrt{\\lambda}}{3\\sqrt{5 + \\lambda}}$.",
+      "Squaring both sides gives $\\frac{1}{4} = \\frac{4\\lambda}{9(5 + \\lambda)} \\implies 45 + 9\\lambda = 16\\lambda \\implies \\lambda = \\frac{45}{7}$ (Option A)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2014 (19 Apr Online) ka authentic Official CBT Question #88 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"

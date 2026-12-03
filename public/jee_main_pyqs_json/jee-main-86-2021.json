@@ -215,17 +215,19 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Two spherical soap bubbles of radii r 1 and r 2 in vacuum combine under isothermal conditions. The resulting bubble has a radius equal to: r 1 r 2",
+    "prompt": "Two spherical soap bubbles of radii $r_1$ and $r_2$ in vacuum combine under isothermal conditions. The resulting bubble has a radius equal to:",
     "options": [
-      "r + r",
-      "√ r 1 r 2 1 2 2 2 r 1 + r 2",
-      "√ r + r",
-      "2 1 2"
+      "$\\frac{r_1 r_2}{r_1 + r_2}$",
+      "$\\sqrt{r_1 r_2}$",
+      "$\\sqrt{r_1^2 + r_2^2}$",
+      "$\\frac{r_1 + r_2}{2}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (25 Jul Shift 2) (Question 9).",
-      "Verified NTA Answer Key: Option (3)."
+      "In vacuum, the pressure inside a soap bubble of radius $r$ is $P = \\frac{4T}{r}$.",
+      "Under isothermal conditions ($n_1 + n_2 = n$), $P_1 V_1 + P_2 V_2 = P V \\implies \\frac{4T}{r_1}\\left(\\frac{4}{3}\\pi r_1^3\\right) + \\frac{4T}{r_2}\\left(\\frac{4}{3}\\pi r_2^3\\right) = \\frac{4T}{R}\\left(\\frac{4}{3}\\pi R^3\\right)$.",
+      "Hence $R^2 = r_1^2 + r_2^2 \\implies R = \\sqrt{r_1^2 + r_2^2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (25 Jul Shift 2) ka authentic Official CBT Question #9 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"
@@ -454,17 +456,19 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "A ray of light entering from air into a denser medium of refractive index 4 , as shown in figure. 3 The light ray suffers total internal reflection at the adjacent surface as shown. The maximum value of angle θ should be equal to:",
+    "prompt": "A ray of light enters from air into a denser medium of refractive index $\\frac{4}{3}$, as shown in the figure. The light ray suffers total internal reflection at the adjacent surface as shown. The maximum value of angle $\\theta$ should be equal to:",
     "options": [
-      "−1 √7",
-      "−1 √5 sin 3 sin 4",
-      "−1 √7",
-      "−1 √5 sin 4 sin 3"
+      "$\\sin^{-1}\\left(\\frac{\\sqrt{7}}{3}\\right)$",
+      "$\\sin^{-1}\\left(\\frac{\\sqrt{5}}{4}\\right)$",
+      "$\\sin^{-1}\\left(\\frac{\\sqrt{7}}{4}\\right)$",
+      "$\\sin^{-1}\\left(\\frac{\\sqrt{5}}{3}\\right)$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (25 Jul Shift 2) (Question 18).",
-      "Verified NTA Answer Key: Option (1)."
+      "For total internal reflection at the vertical face, $\\sin\\theta'' \\ge \\frac{1}{\\mu} = \\frac{3}{4}$. Since $\\theta'' = 90^\\circ - \\theta'$, $\\cos\\theta' \\ge \\frac{3}{4}$.",
+      "Therefore $\\sin\\theta' = \\sqrt{1 - \\cos^2\\theta'} \\le \\sqrt{1 - \\frac{9}{16}} = \\frac{\\sqrt{7}}{4}$.",
+      "By Snell's law at the top surface, $\\sin\\theta = \\mu\\sin\\theta' \\le \\frac{4}{3} \\cdot \\frac{\\sqrt{7}}{4} = \\frac{\\sqrt{7}}{3}$, so $\\theta_{\\max} = \\sin^{-1}\\left(\\frac{\\sqrt{7}}{3}\\right)$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (25 Jul Shift 2) ka authentic Official CBT Question #18 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)",
@@ -899,17 +903,18 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The correct decreasing order of densities of the following compounds is :",
+    "prompt": "The correct decreasing order of densities of the following compounds is:\n(A) Benzene ($\\text{C}_6\\text{H}_6$)\n(B) Chlorobenzene ($\\text{C}_6\\text{H}_5\\text{Cl}$)\n(C) 1,3-Dichlorobenzene ($\\text{C}_6\\text{H}_4\\text{Cl}_2$)\n(D) 1-Bromo-3-chlorobenzene ($\\text{C}_6\\text{H}_4\\text{BrCl}$)",
     "options": [
       "(D) > (C) > (B) > (A)",
-      "(C) > (D) > (A) > (B)",
+      "(D) > (C) > (A) > (B)",
       "(C) > (B) > (A) > (D)",
       "(A) > (B) > (C) > (D)"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2021 (25 Jul Shift 2) (Question 38).",
-      "Verified NTA Answer Key: Option (1)."
+      "The four aromatic compounds are (A) benzene ($\\text{C}_6\\text{H}_6$), (B) chlorobenzene ($\\text{C}_6\\text{H}_5\\text{Cl}$), (C) $1,3$-dichlorobenzene ($\\text{C}_6\\text{H}_4\\text{Cl}_2$), and (D) $1$-bromo-$3$-chlorobenzene ($\\text{C}_6\\text{H}_4\\text{BrCl}$).",
+      "For haloarenes of similar molecular framework, density increases markedly with the number and atomic mass of halogen substituents ($\\text{Br} > \\text{Cl} > \\text{H}$).",
+      "Hence, the decreasing order of densities is (D) > (C) > (B) > (A) — Option (A)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (25 Jul Shift 2) ka authentic Official CBT Question #38 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)",
@@ -1089,7 +1094,7 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Maleic anhydride Maleic anhydride can be prepared by :",
+    "prompt": "Maleic anhydride can be prepared by :",
     "options": [
       "Heating trans-but-2-enedioic acÄ±d",
       "Heating cis-but-2-enedioic acid",
@@ -1634,7 +1639,7 @@
       "The match will not be played and weather is not",
       "If the match will not be played, then either good and ground is wet. weather is not good or ground is wet.",
       "The match will be played and weather is not",
-      "The match will not be played or weather is good good or ground is wet. and ground is not wet."
+      "The match will not be played or weather is good or ground is wet. and ground is not wet."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1681,7 +1686,7 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "1 0 If P = [ ] , then P 50 is: 1 1 2",
+    "prompt": "1 0 If P = [ ] , then P 50 is:",
     "options": [
       "1 0",
       "1 50 [ ] [ ] 25 1 0 1",
@@ -1920,7 +1925,7 @@
     "yearTag": "JEE Main 2021",
     "format": "Numerical",
     "difficulty": "Tough",
-    "prompt": "If a + b + c = 1, ab + bc + ca = 2 and abc = 3, then the value of a 4 + b 4 + c 4 is equal to: 2 2",
+    "prompt": "If a + b + c = 1, ab + bc + ca = 2 and abc = 3, then the value of a 4 + b 4 + c 4 is equal to:",
     "numericalAnswer": "13",
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (25 Jul Shift 2) (Question 81).",

@@ -37,7 +37,7 @@ export const JEE_INTERACTIVE_QUESTIONS: Question[] = [
     "yearTag": "JEE Main 2004",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Which one of the following represents the correct dimensions of the coefficient of viscosity? −1 −2 −1",
+    "prompt": "Which one of the following represents the correct dimensions of the coefficient of viscosity?",
     "options": [
       "ML T",
       "MLT −1 −1 −2 −2",

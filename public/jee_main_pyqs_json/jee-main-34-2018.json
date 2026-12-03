@@ -1021,7 +1021,7 @@
     "prompt": "An alkali is titrated against acid with methyl orange as an indicator, which of the following is a correct combination?",
     "options": [
       "Base Acid End point",
-      "Base Acid End point Strong Strong Pink to colourless Weak Srtong Colourless to pink",
+      "Base Acid End point Strong Pink to colourless Weak Srtong Colourless to pink",
       "Base Acid End point",
       "Base Acid End point Strong strong Pinkish red to yellow Weak Strong Yellow to pinkish red 4− 3−"
     ],
@@ -1599,7 +1599,7 @@
     "yearTag": "JEE Main 2018",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Let a 1 , a 2 , a 3 , … … , a 49 be in A . P . such that Σ a 4 k +1 = 416 and a 9 + a 43 = 66. If k =0 a 2 + a 2 + … + a 2 = 140 m , then m is equal to: 1 2 17",
+    "prompt": "Let a 1 , a 2 , a 3 , … … , a 49 be in A . P . such that Σ a 4 k +1 = 416 and a 9 + a 43 = 66. If k =0 a 2 + a 2 + … + a 2 = 140 m , then m is equal to:",
     "options": [
       "33",
       "66",
@@ -2009,17 +2009,19 @@
     "yearTag": "JEE Main 2018",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "If the curves y 2 = 6 x , 9 x 2 + by 2 = 16 intersect each other at right angles, then the value of b is:",
+    "prompt": "If the curves $y^2 = 6x$ and $9x^2 + by^2 = 16$ intersect each other at right angles, then the value of $b$ is:",
     "options": [
-      "9",
-      "6 2",
-      "7",
-      "4 2 2 1 1 f ( x )"
+      "$\\frac{9}{2}$",
+      "$6$",
+      "$\\frac{7}{2}$",
+      "$4$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2018 (08 Apr Offline) (Question 81).",
-      "Verified NTA Answer Key: Option (1)."
+      "Differentiating $y^2 = 6x$ with respect to $x$ gives $2y\\frac{dy}{dx} = 6$, so the slope of the first curve is $m_1 = \\frac{3}{y}$.",
+      "Differentiating $9x^2 + by^2 = 16$ with respect to $x$ gives $18x + 2by\\frac{dy}{dx} = 0$, so the slope of the second curve is $m_2 = -\\frac{9x}{by}$.",
+      "Since the curves intersect orthogonally, $m_1 m_2 = -1 \\implies \\frac{3}{y}\\left(-\\frac{9x}{by}\\right) = -1 \\implies \\frac{27x}{by^2} = 1$.",
+      "Substituting $y^2 = 6x$ gives $\\frac{27x}{6bx} = 1 \\implies b = \\frac{27}{6} = \\frac{9}{2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2018 (08 Apr Offline) ka authentic Official CBT Question #81 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)",
@@ -2060,7 +2062,7 @@
     "yearTag": "JEE Main 2018",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The integral ∫ 5 3 2 3 2 5 2 dx , is equal to ( sin x +cos x sin x +sin x cos x +cos x ) (where C is the constant of integration). −1 1",
+    "prompt": "The integral ∫ 5 3 2 3 2 5 2 dx , is equal to ( sin x +cos x sin x +sin x cos x +cos x ) (where C is the constant of integration).",
     "options": [
       "1+cot 3 x + C",
       "3 ( 1+tan 3 x ) + C",

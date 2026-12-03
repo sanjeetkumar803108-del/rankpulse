@@ -1,31 +1,5 @@
 [
   {
-    "id": "jee-math-derivatives-q1",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2002 · Q1",
-    "yearTag": "JEE Main 2002",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Two common tangents to the circle x 2 + y 2 = 2 a 2 and parabola y 2 = 8 ax are",
-    "options": [
-      "x = +/-( y + 2 a )",
-      "y = +/-( x + 2 a )",
-      "x = +/-( y + a )",
-      "y = +/-( x + a )"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Tangent to parabola $y^2 = 8ax$ ($a_{para} = 2a$) with slope $m$ is $y = mx + \\frac{2a}{m}$.",
-      "For this line to touch the circle $x^2 + y^2 = 2a^2$, distance from origin $(0,0)$ equals radius $\\sqrt{2}a$: $\\frac{|2a/m|}{\\sqrt{1+m^2}} = \\sqrt{2}a$.",
-      "Squaring gives $m^2(1 + m^2) = 2 \\implies m^2 = 1 \\implies m = \\pm 1$, yielding $y = \\pm(x + 2a)$, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Bhai, parabola aur circle ke common tangent mein hamesha parabola ki parametric/slope tangent $y = mx + a_{para}/m$ likho aur circle ke center se perpendicular distance radius ke equal kar do!",
-    "shortcutTrick": "Common tangent to $y^2 = 4Ax$ and $x^2+y^2=r^2$: set $|A/m|/\\sqrt{1+m^2} = r$."
-  },
-  {
     "id": "jee-math-derivatives-q2",
     "track": "JEE",
     "subject": "Mathematics",
@@ -37,10 +11,10 @@
     "difficulty": "Moderate",
     "prompt": "The d.r. of normal to the plane through (1, 0, 0), (0, 1, 0) which makes an angle pi /4 with plane x + y = 3 are",
     "options": [
-      "1, 2, 1",
+      "1, √2, 1",
+      "1, 1, √2",
       "1, 1, 2",
-      "1, 1, 2",
-      "2, 1, 1"
+      "√2, 1, 1"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -76,32 +50,6 @@
     ],
     "hinglishMentorNote": "Bhai, inclined plane par max range ke formulas $u^2/[g(1\\pm\\sin\\alpha)]$ yaad rakho. Reciprocal add karte hi $\\sin\\alpha$ cancel ho jata hai aur seedha H.P. dikh jata hai!",
     "shortcutTrick": "$R_1 = R/(1+\\sin\\alpha)$ and $R_2 = R/(1-\\sin\\alpha) \\implies 1/R_1 + 1/R_2 = 2/R$ (H.P.)."
-  },
-  {
-    "id": "jee-math-derivatives-q4",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2003 · Q4",
-    "yearTag": "JEE Main 2003",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The normal at the point ( bt 1 2 , 2bt 1 ) on a parabola meets the parabola again in the point ( bt 2 2 , 2bt 2 ) , then 2 2",
-    "options": [
-      "2 t 2 = t 1 + t 1",
-      "2 t = - t 2 1 - t 1",
-      "1 2 t 2 = -t 1 + t 1",
-      "2 1 1 2 t 2 = t 1 - t 1"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Differentiate $y^2 = 4bx$ to get tangent slope $\\frac{dy}{dx} = \\frac{2b}{y} = \\frac{1}{t_1}$ at $(bt_1^2, 2bt_1)$, so the normal slope is $-t_1$.",
-      "Slope of the chord joining $(bt_1^2, 2bt_1)$ and $(bt_2^2, 2bt_2)$ is $\\frac{2b(t_2-t_1)}{b(t_2^2-t_1^2)} = \\frac{2}{t_1+t_2}$.",
-      "Equating normal slope to chord slope: $-t_1 = \\frac{2}{t_1+t_2} \\implies t_2 = -t_1 - \\frac{2}{t_1}$, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Parabola ke normal ka sabse famous JEE result hai $t_2 = -t_1 - 2/t_1$. Exam mein derive karne ke bajaye direct yaad rakho, seconds mein answer aayega!",
-    "shortcutTrick": "Normal at $t_1$ on $y^2=4ax$ meets parabola again at $t_2 = -t_1 - 2/t_1$."
   },
   {
     "id": "jee-math-derivatives-q5",
@@ -232,7 +180,7 @@
     ],
     "hinglishMentorNote": "Second derivative se wapas function par jaane ke liye do baar integrate karo, aur har step par tangent slope aur point $(2,1)$ se constant $C$ ki value nikalte jao.",
     "shortcutTrick": "Check options directly: $f(x)=(x-1)^3$ gives $f(2)=1$, $f'(2)=3$, and $f''(x)=6(x-1)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-2-2004/q197_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-2-2004/q197_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q10",
@@ -258,7 +206,8 @@
       "For all $\\theta$, this line passes through $(a, 0)$ (the center of the circle $(x-a)^2+y^2=a^2$), matching Option (A)."
     ],
     "hinglishMentorNote": "Bhai, $x=a(1+\\cos\\theta), y=a\\sin\\theta$ ek circle hai jiska center $(a,0)$ hai, aur circle ka har normal uske center se hi pass karta hai!",
-    "shortcutTrick": "Every normal to a circle passes through its center; here $(x-a)^2+y^2=a^2$ has center $(a,0)$."
+    "shortcutTrick": "Every normal to a circle passes through its center; here $(x-a)^2+y^2=a^2$ has center $(a,0)$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-2-2004/q198_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q11",
@@ -363,7 +312,7 @@
     ],
     "hinglishMentorNote": "Bromine water ke saath 2,4,6-tribromo derivative tabhi banta hai jab $-\\text{OH}$ ya $-\\text{NH}_2$ ke dono ortho aur para positions khali hon!",
     "shortcutTrick": "Phenol/aniline $+ \\text{Br}_2/\\text{H}_2\\text{O} \\to$ 2,4,6-tribromo product if positions 2, 4, 6 are free.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-4-2006/q105_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-4-2006/q105_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q15",
@@ -390,7 +339,7 @@
     ],
     "hinglishMentorNote": "Carboxylic acid ki strength $-I$ effect ke directly proportional aur $+I$ effect ke inversely proportional hoti hai. $\\text{CF}_3\\text{COOH}$ sabse strong aur $+I$ wala sabse weak!",
     "shortcutTrick": "Acidity $\\propto -I$ effect: $\\text{CF}_3\\text{COOH} > \\text{MeOCH}_2\\text{COOH} > \\text{CH}_3\\text{COOH} > \\text{alkyl-COOH}$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-4-2006/q109_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-4-2006/q109_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q16",
@@ -402,18 +351,18 @@
     "yearTag": "JEE Main 2006",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Angle between the tangents to the curve y = x 2 - 5 x + 6 at the points (2, 0) and (3, 0) is pi pi",
+    "prompt": "Angle between the tangents to the curve $y = x^2 - 5x + 6$ at the points $(2, 0)$ and $(3, 0)$ is:",
     "options": [
-      "pi 2",
-      "pi 2",
-      "pi 6",
-      "pi 4"
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{4}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Differentiate $y = x^2 - 5x + 6$ to get the tangent slope $\\frac{dy}{dx} = 2x - 5$.",
-      "At $(2, 0)$, $m_1 = 2(2) - 5 = -1$. At $(3, 0)$, $m_2 = 2(3) - 5 = 1$.",
-      "Since $m_1 m_2 = (-1)(1) = -1$, the tangents are perpendicular, so the angle is $\\frac{\\pi}{2}$, matching Option (B)."
+      "Differentiating $y = x^2 - 5x + 6$ gives $\\frac{dy}{dx} = 2x - 5$.",
+      "At $(2, 0)$, $m_1 = 2(2) - 5 = -1$; at $(3, 0)$, $m_2 = 2(3) - 5 = 1$.",
+      "Since $m_1 m_2 = -1$, the tangents are perpendicular, so the angle between them is $\\frac{\\pi}{2}$, matching Option (B)."
     ],
     "hinglishMentorNote": "Jab bhi do tangents ka angle pucha jaye, pehle $m_1 m_2$ check kar lo — agar $-1$ aa jaye toh bina $\\tan\\theta$ formula lagaye seedha $\\pi/2$ tick kar do!",
     "shortcutTrick": "If $m_1 m_2 = -1$, angle between tangents is $\\pi/2$."
@@ -510,8 +459,8 @@
     "options": [
       "2",
       "1/2",
-      "1 2",
-      "2"
+      "1",
+      "√2 √2"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -521,32 +470,6 @@
     ],
     "hinglishMentorNote": "Cauchy-Schwarz ya AM-RMS inequality se $(p+q)^2 \\le 2(p^2+q^2) = 2$, toh $p+q \\le \\sqrt{2}$ bina differentiation ke bhi aa jata hai!",
     "shortcutTrick": "By Cauchy-Schwarz, $p + q \\le \\sqrt{2(p^2+q^2)} = \\sqrt{2}$."
-  },
-  {
-    "id": "jee-math-derivatives-q21",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2007 · Q21",
-    "yearTag": "JEE Main 2007",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The equation of a tangent to the parabola y 2 = 8 x is y = x + 2 . The point on this line from which the other tangent to the parabola is perpendicular to the given tangent is",
-    "options": [
-      "(-1, 1)",
-      "(0, 2)",
-      "(2, 4)",
-      "(-2, 0)"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Perpendicular tangents to a parabola $y^2 = 4ax$ always intersect on its directrix $x = -a$.",
-      "For $y^2 = 8x$, $4a = 8 \\implies a = 2$, so the directrix is $x = -2$.",
-      "Since the point also lies on the given tangent $y = x + 2$, substituting $x = -2$ gives $y = 0$, i.e., $(-2, 0)$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Parabola par do perpendicular tangents hamesha directrix par milte hain! Bas directrix $x = -a$ ko given line ke saath solve kar lo.",
-    "shortcutTrick": "Intersection of $\\perp$ tangents to $y^2=4ax$ lies on directrix $x=-a$."
   },
   {
     "id": "jee-math-derivatives-q22",
@@ -653,32 +576,6 @@
     "shortcutTrick": "Unique critical point of $x^4+\\dots$ at $x=0$ is global min; max on $[-1,1]$ is larger endpoint $P(1)$."
   },
   {
-    "id": "jee-math-derivatives-q26",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2010 · Q26",
-    "yearTag": "JEE Main 2010",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If two tangents drawn from a point P to the parabola y = 4 x are at right angles, then the locus of P is",
-    "options": [
-      "2 x + 1 = 0",
-      "x = -1",
-      "2 x - 1 = 0",
-      "x = 1"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "For a parabola $y^2 = 4ax$, the locus of points from which two perpendicular tangents can be drawn (director circle) is its directrix $x = -a$.",
-      "Comparing $y^2 = 4x$ with $y^2 = 4ax$ gives $4a = 4 \\implies a = 1$.",
-      "Hence the locus of $P$ is the directrix $x = -1$, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Parabola ke perpendicular tangents hamesha directrix par milte hain! Bas $4a$ compare karke $x = -a$ likh do, 5 second ka sawal hai.",
-    "shortcutTrick": "Locus of intersection of $\\perp$ tangents to $y^2 = 4ax$ is the directrix $x = -a$."
-  },
-  {
     "id": "jee-math-derivatives-q27",
     "track": "JEE",
     "subject": "Mathematics",
@@ -688,7 +585,7 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let f : R -> R be a positive increasing function with lim x -> = 1 . Then lim = f ( x ) x -> f ( x ) 2 3",
+    "prompt": "Let f : R -> R be a positive increasing function with lim x -> = 1 . Then lim = f ( x ) x -> f ( x )",
     "options": [
       "2 3",
       "3 2",
@@ -783,58 +680,6 @@
     "shortcutTrick": "$\\frac{d}{dx}\\int_0^x t\\sin t\\,dt = x\\sin x$; sign changes $+\\to-$ at $\\pi$ (max) and $-\\to+$ at $2\\pi$ (min)."
   },
   {
-    "id": "jee-math-derivatives-q31",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2012 (07 May Online) · Q31",
-    "yearTag": "JEE Main 2012 (07 May Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Statement 1: y = mx - m is always a tangent to the parabola, y 2 = -4 x for all non-zero values of m . Statement 2: Every tangent to the parabola, y 2 = -4 x will meet its axis at a point whose abscissa is non- negative.",
-    "options": [
-      "Statement 1 is true, Statement 2 is true; Statement 2 is a correct explanation of Statement 1.",
-      "Statement 1 is false, Statement 2 is true.",
-      "Statement 1 is true, Statement 2 is false.",
-      "Statement 1 is true, Statement 2 is true, Statement 2 is not a correct explanation of Statement 1."
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "For $y^2 = -4x$ ($a = -1$), the slope-$m$ tangent is $y = mx + \\frac{a}{m} = mx - \\frac{1}{m}$ for $m \\neq 0$ (Statement 1 is true).",
-      "Every non-vertical tangent $y = mx - \\frac{1}{m}$ meets the axis ($y = 0$) at $x = \\frac{1}{m^2} > 0$, and the vertical tangent at the vertex meets at $x = 0$, so abscissa $\\ge 0$ (Statement 2 is true).",
-      "However, Statement 2 does not prove Statement 1, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Assertion-Reason mein dono statements true hone ke baad hamesha check karo ki kya Statement 2 se Statement 1 derive hota hai — yahan dono independent properties hain.",
-    "shortcutTrick": "Tangent to $y^2=-4x$ is $y=mx-1/m$, meeting $x$-axis at $x=1/m^2 \\ge 0$."
-  },
-  {
-    "id": "jee-math-derivatives-q32",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q32",
-    "yearTag": "JEE Main 2012 (12 May Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If P 1 and P 2 are two points on the ellipse 4 + y = 1 at which the tangents are parallel to the chord joining the points (0, 1) and (2, 0) , then the distance between P 1 and P 2 is",
-    "options": [
-      "2 2",
-      "5",
-      "2 3",
-      "10"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Slope of the chord joining $(0, 1)$ and $(2, 0)$ is $m = \\frac{0 - 1}{2 - 0} = -\\frac{1}{2}$.",
-      "Differentiating $\\frac{x^2}{4} + y^2 = 1$ gives $\\frac{x}{2} + 2y\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = -\\frac{x}{4y} = -\\frac{1}{2} \\implies x = 2y$.",
-      "Substituting $x = 2y$ into the ellipse gives $2y^2 = 1 \\implies y = \\pm\\frac{1}{\\sqrt{2}}, x = \\pm\\sqrt{2}$. Distance between $P_1, P_2$ is $\\sqrt{(2\\sqrt{2})^2 + (\\sqrt{2})^2} = \\sqrt{10}$ (printed as $10$ in Option (D))."
-    ],
-    "hinglishMentorNote": "Ellipse par parallel tangents wale points hamesha center $(0,0)$ ke symmetric hote hain, toh ek point $P_1$ nikal kar distance seedha $2\\cdot OP_1$ kar do!",
-    "shortcutTrick": "Parallel tangents on a centered ellipse are diametrically opposite: $P_1P_2 = 2\\sqrt{x_1^2 + y_1^2}$."
-  },
-  {
     "id": "jee-math-derivatives-q33",
     "track": "JEE",
     "subject": "Mathematics",
@@ -885,32 +730,6 @@
     ],
     "hinglishMentorNote": "Exponential term $e^{x(1-x)}$ hamesha positive hota hai, isliye $f'(x)$ ka sign sirf polynomial factor $1+x-2x^2$ par depend karega!",
     "shortcutTrick": "$f'(x) = e^{x-x^2}(1+x-2x^2) \\ge 0 \\iff x \\in [-1/2, 1]$."
-  },
-  {
-    "id": "jee-math-derivatives-q35",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2012 (19 May Online) · Q35",
-    "yearTag": "JEE Main 2012 (19 May Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The equation of the normal to the parabola, x = 8 y at x = 4 is",
-    "options": [
-      "x + 2 y = 0",
-      "x + y = 2",
-      "x - 2 y = 0",
-      "x + y = 6"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "At $x = 4$, $y = \\frac{4^2}{8} = 2$, so the point on $x^2 = 8y$ is $(4, 2)$.",
-      "Differentiating $x^2 = 8y$ gives $2x = 8\\frac{dy}{dx} \\implies \\frac{dy}{dx} = \\frac{x}{4} = 1$ at $x = 4$.",
-      "The normal slope is $-1$, so the normal equation is $y - 2 = -1(x - 4) \\implies x + y = 6$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Point $(4,2)$ par tangent slope $1$ hai, toh normal slope $-1$ hoga. Options mein $(4,2)$ put karke bhi check kar sakte ho!",
-    "shortcutTrick": "Plug $(4,2)$ into options and verify normal slope $m_N = -1/(dy/dx) = -1$."
   },
   {
     "id": "jee-math-derivatives-q36",
@@ -1000,7 +819,7 @@
     "yearTag": "JEE Main 2012 (Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Three numbers are chosen at random without replacement from {1, 2, 3, . .8} . The probability that their minimum is 3 , given that their maximum is 6 , is 3 1",
+    "prompt": "Three numbers are chosen at random without replacement from {1, 2, 3, . .8} . The probability that their minimum is 3 , given that their maximum is 6 , is:",
     "options": [
       "3 8",
       "1 5",
@@ -1015,33 +834,6 @@
     ],
     "hinglishMentorNote": "Conditional probability mein sample space ko reduce kar do: jab $\\max = 6$ fix ho gaya, toh sirf $1$ se $5$ ke beech mein se do numbers chunne hain!",
     "shortcutTrick": "$P(\\min=3 \\mid \\max=6) = \\binom{2}{1}/\\binom{5}{2} = 2/10 = 1/5$."
-  },
-  {
-    "id": "jee-math-derivatives-q40",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2013 (07 Apr Offline) · Q40",
-    "yearTag": "JEE Main 2013 (07 Apr Offline)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Given : A circle, 2 x 2 + 2 y 2 = 5 and a parabola, y 2 = 4 5 x . Statement - I : An equation of a common tangent to these curves is y = x + 5 . 5 Statement - II : If the line, y = mx + m ( m != 0) is their common tangent, then m satisfies m 4 - 3 m 2 + 2 = 0 .",
-    "options": [
-      "Statement - I is true; Statement - II is false.",
-      "Statement - I is false; Statement - II is true.",
-      "Statement - I is true; Statement - II is true; Statement - II is a correct explanation for statement - I .",
-      "Statement - I is true; Statement - II is true; Statement - II is not a correct explanation for statement - I ."
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "For parabola $y^2 = 4\\sqrt{5}x$, a tangent of slope $m$ is $y = mx + \\frac{\\sqrt{5}}{m}$. For $m = 1$, $y = x + \\sqrt{5}$ has distance $\\frac{\\sqrt{5}}{\\sqrt{2}} = \\sqrt{5/2}$ from $(0,0)$, which equals the radius of $x^2 + y^2 = 5/2$ (Statement I is true).",
-      "With $m = 1$, the equation $m^4 - 3m^2 + 2 = 0$ is satisfied ($1 - 3 + 2 = 0$), and Statement II is treated as true in the problem.",
-      "Since Statement II alone does not deduce $y = x + \\sqrt{5}$ without selecting $m = 1$, it is not a correct explanation for Statement I, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Common tangent $y = mx + a/m$ mein $m = 1$ put karke circle ke radius $\\sqrt{5/2}$ se distance verify kar lo — turant confirm ho jayega!",
-    "shortcutTrick": "Tangent $y = x + \\sqrt{5}$ touches $x^2+y^2=5/2$ since $|\\sqrt{5}|/\\sqrt{2} = r$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-15-2013/q072_prompt.png"
   },
   {
     "id": "jee-math-derivatives-q41",
@@ -1094,7 +886,7 @@
     ],
     "hinglishMentorNote": "Ek function strictly increasing ho aur doosra strictly decreasing, toh endpoints par sign opposite aate hi unique intersection guaranteed hota hai!",
     "shortcutTrick": "Opposite monotonicity on $[1,2]$ with $h(1)<0<h(2)$ guarantees a unique root in $(1,2)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-16-2013/q081_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-16-2013/q081_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q43",
@@ -1109,9 +901,9 @@
     "prompt": "If the surface area of a sphere of radius r is increasing uniformly at the rate 8 cm /s , then the rate of change of its volume is:",
     "options": [
       "constant",
-      "proportional to r",
-      "2 proportional to r",
-      "proportional to r"
+      "proportional to √ r",
+      "proportional to r 2",
+      "proportional to r dx x 6"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1121,32 +913,6 @@
     ],
     "hinglishMentorNote": "Yahan $dr/dt$ nikalne ke bajaye $r(dr/dt) = 1/\\pi$ ko directly $dV/dt = 4\\pi r (r\\,dr/dt)$ mein put karo!",
     "shortcutTrick": "$dV/dt = \\frac{r}{2}(dS/dt) = 4r \\propto r$."
-  },
-  {
-    "id": "jee-math-derivatives-q44",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q44",
-    "yearTag": "JEE Main 2013 (22 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Statement-1: The line x - 2 y = 2 meets the parabola, y 2 + 2 x = 0 only at the point (-2, -2) . Statement-2: 1 1 The line y = mx - 2 m ( m != 0) y 2 1 is tangent to the parabola, = -2 x at the point ( - , - 2 m 2 m )",
-    "options": [
-      "Statement-1 is true; Statement- 2 is false.",
-      "Statement-1 is true; Statement-2 is true; Statement-2 is a correct explanation for statement-1.",
-      "Statement-1 is false; Statement-2 is true.",
-      "Statement-1 a true; Statement-2 is true; Statement-2 is not a correct explanation for statement-1."
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "For parabola $y^2 = -2x = 4(-\\frac{1}{2})x$, $a = -\\frac{1}{2}$. Its slope-$m$ tangent is $y = mx - \\frac{1}{2m}$ at $\\left(-\\frac{1}{2m^2}, -\\frac{1}{m}\\right)$ (Statement 2 is true).",
-      "Putting $m = \\frac{1}{2}$ gives the tangent $y = \\frac{1}{2}x - 1 \\iff x - 2y = 2$, which touches the parabola only at $(-2, -2)$ (Statement 1 is true).",
-      "Thus Statement 2 directly explains Statement 1, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Parabola ko ek hi point par touch karne wali non-axial line tangent hi hoti hai! $m = 1/2$ put karte hi Statement 2 se Statement 1 mil jata hai.",
-    "shortcutTrick": "Tangent to $y^2 = 4ax$ at $(a/m^2, 2a/m)$ is $y = mx + a/m$; here $a = -1/2, m = 1/2$."
   },
   {
     "id": "jee-math-derivatives-q45",
@@ -1184,18 +950,18 @@
     "yearTag": "JEE Main 2013 (22 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The maximum area of a right angled triangle with hypotenuse h is : h 2 h 2",
+    "prompt": "The maximum area of a right-angled triangle with hypotenuse $h$ is:",
     "options": [
-      "h 2 2 2",
-      "h 2 2",
-      "h 2 2",
-      "h 2 4"
+      "$\\frac{h^2}{2\\sqrt{2}}$",
+      "$\\frac{h^2}{2}$",
+      "$\\frac{h^2}{\\sqrt{2}}$",
+      "$\\frac{h^2}{4}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Let the legs of the right triangle with hypotenuse $h$ be $h\\cos\\theta$ and $h\\sin\\theta$ ($0 < \\theta < \\pi/2$).",
+      "Let the legs of the right triangle with hypotenuse $h$ be $h\\cos\\theta$ and $h\\sin\\theta$ ($0 < \\theta < \\frac{\\pi}{2}$).",
       "Area $A(\\theta) = \\frac{1}{2}(h\\cos\\theta)(h\\sin\\theta) = \\frac{h^2}{4}\\sin(2\\theta)$.",
-      "Maximum area occurs when $\\sin(2\\theta) = 1$ (isosceles right triangle, $\\theta = \\frac{\\pi}{4}$), giving $A_{\\max} = \\frac{h^2}{4}$, matching Option (D)."
+      "Maximum area occurs when $\\sin(2\\theta) = 1$ ($\\theta = \\frac{\\pi}{4}$), giving $A_{\\max} = \\frac{h^2}{4}$, matching Option (D)."
     ],
     "hinglishMentorNote": "Fixed hypotenuse wale right triangle ka area tab maximum hota hai jab woh isosceles ho ($a = b = h/\\sqrt{2}$).",
     "shortcutTrick": "Max area of right triangle with hypotenuse $h$ is $\\frac{1}{2}(h/\\sqrt{2})^2 = h^2/4$."
@@ -1225,32 +991,6 @@
     ],
     "hinglishMentorNote": "Statement 1 mein 'only circle' likha hai — jabki ek line par infinite centers possible hain! JEE mein 'only', 'always' jaise words par alert raha karo.",
     "shortcutTrick": "Infinitely many circles of radius $\\sqrt{10}$ can have centers on $2x+y=5$."
-  },
-  {
-    "id": "jee-math-derivatives-q48",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2013 (25 Apr Online) · Q48",
-    "yearTag": "JEE Main 2013 (25 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A point on the ellipse, 4 x 2 + 9 y 2 = 36 , where the normal is parallel to the line, 4 x - 2 y - 5 = 0 , is : 9 8 8 9",
-    "options": [
-      "9 8 ( 5 , 5 )",
-      "8 9 ( 5 , - 5 )",
-      "9 8 ( - 5 , 5 )",
-      "8 9 ( 5 , 5 )"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Normal is parallel to $4x - 2y - 5 = 0$ (slope $2$), so the tangent slope at the point is $-\\frac{1}{2}$.",
-      "Differentiating $4x^2 + 9y^2 = 36$ gives $8x + 18y\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = -\\frac{4x}{9y} = -\\frac{1}{2} \\implies 8x = 9y$.",
-      "Substituting $y = \\frac{8}{9}x$ into $4x^2 + 9y^2 = 36$ gives $\\frac{100}{9}x^2 = 36 \\implies x = \\pm\\frac{9}{5}, y = \\pm\\frac{8}{5}$, corresponding to Option (C)."
-    ],
-    "hinglishMentorNote": "Normal ka slope diya ho toh pehle tangent ka slope $m_T = -1/m_N$ nikalo, phir curve ko differentiate karke $x, y$ mein relation bana lo.",
-    "shortcutTrick": "$m_N = 2 \\implies m_T = -4x/(9y) = -1/2 \\implies 8x = 9y$."
   },
   {
     "id": "jee-math-derivatives-q49",
@@ -1302,7 +1042,8 @@
       "Hence $\\cos(x + y) = 0 \\implies y = 0$, and $x + y = \\frac{\\pi}{2} \\implies x = \\frac{\\pi}{2}$, giving $k = x + 2y = \\frac{\\pi}{2}$, matching Option (D)."
     ],
     "hinglishMentorNote": "Implicit differentiation se $\\sin(x+y) = 1$ aate hi $y = \\cos(x+y) = 0$ ho jata hai! Uske baad $x = \\pi/2$ aur $k = x + 2y$ seedha mil jata hai.",
-    "shortcutTrick": "Slope $-1/2 \\implies \\sin(x+y)=1 \\implies y=0, x=\\pi/2 \\implies k=\\pi/2$."
+    "shortcutTrick": "Slope $-1/2 \\implies \\sin(x+y)=1 \\implies y=0, x=\\pi/2 \\implies k=\\pi/2$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-19-2013/q081_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q51",
@@ -1368,10 +1109,10 @@
     "difficulty": "Moderate",
     "prompt": "Two tangents are drawn from a point (-2, -1) to the curve, y 2 = 4x . If alpha is the angle between them, then |tan alpha | is equal to:",
     "options": [
-      "3 1",
-      "3 1",
-      "3",
-      "3"
+      "1",
+      "1 3 √3",
+      "√3",
+      "3 x 2 y 2"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1380,33 +1121,8 @@
       "Angle $\\alpha$ satisfies $|\\tan\\alpha| = \\left|\\frac{m_1 - m_2}{1 + m_1 m_2}\\right| = \\left|\\frac{1 + 1/2}{1 - 1/2}\\right| = 3$, matching Option (D)."
     ],
     "hinglishMentorNote": "External point se parabola par tangents ke slopes nikalne ke liye $y = mx + a/m$ mein point put karke $m$ ki quadratic banao!",
-    "shortcutTrick": "$m_1, m_2$ are roots of $2m^2 - m - 1 = 0 \\implies |\\tan\\alpha| = \\frac{\\sqrt{D}}{|a+c|} = \\frac{3}{|2-1|} = 3$."
-  },
-  {
-    "id": "jee-math-derivatives-q54",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2014 (12 Apr Online) · Q54",
-    "yearTag": "JEE Main 2014 (12 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The minimum area of a triangle formed by any tangent to the ellipse x 2 y 2 16 + 81 = 1 and the co-ordinate axes is:",
-    "options": [
-      "12",
-      "16 + 81 = 1 and the co-ordinate axes is: 18",
-      "26",
-      "36"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Parametric tangent to $\\frac{x^2}{16} + \\frac{y^2}{81} = 1$ at $(4\\cos\\theta, 9\\sin\\theta)$ is $\\frac{x\\cos\\theta}{4} + \\frac{y\\sin\\theta}{9} = 1$.",
-      "Its $x$- and $y$-intercepts are $\\frac{4}{\\cos\\theta}$ and $\\frac{9}{\\sin\\theta}$, so triangle area $A = \\frac{1}{2}\\left|\\frac{36}{\\sin\\theta\\cos\\theta}\\right| = \\frac{36}{|\\sin 2\\theta|}$.",
-      "Minimum area occurs when $|\\sin 2\\theta| = 1$, giving $A_{\\min} = 36$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ke tangent aur coordinate axes se bane triangle ka minimum area hamesha $ab$ hota hai!",
-    "shortcutTrick": "Min area of $\\triangle OAB$ formed by tangent to $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ is $ab = 4 \\times 9 = 36$."
+    "shortcutTrick": "$m_1, m_2$ are roots of $2m^2 - m - 1 = 0 \\implies |\\tan\\alpha| = \\frac{\\sqrt{D}}{|a+c|} = \\frac{3}{|2-1|} = 3$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-23-2014/q071_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q55",
@@ -1444,7 +1160,7 @@
     "yearTag": "JEE Main 2014 (19 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the volume of a spherical ball is increasing at the rate of 4 pi cc / sec then the rate of increase of its radius (in cm / sec), when the volume is 288 pi cc is 1 1",
+    "prompt": "If the volume of a spherical ball is increasing at the rate of 4 pi cc / sec then the rate of increase of its radius (in cm / sec), when the volume is 288 pi cc is:",
     "options": [
       "1 9",
       "1 6",
@@ -1458,7 +1174,13 @@
       "Substitute $\\frac{dV}{dt} = 4\\pi$ and $r = 6$: $4\\pi = 4\\pi(36)\\frac{dr}{dt} \\implies \\frac{dr}{dt} = \\frac{1}{36}\\text{ cm/s}$, matching Option (D)."
     ],
     "hinglishMentorNote": "Sphere ke volume se pehle instant radius $r = 6$ nikalo, phir $dV/dt = 4\\pi r^2 (dr/dt)$ mein put kar do!",
-    "shortcutTrick": "$dr/dt = (dV/dt)/(4\\pi r^2) = 4\\pi/(4\\pi \\cdot 36) = 1/36$."
+    "shortcutTrick": "$dr/dt = (dV/dt)/(4\\pi r^2) = 4\\pi/(4\\pi \\cdot 36) = 1/36$.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q81-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q81-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q81-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q81-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-derivatives-q57",
@@ -1617,32 +1339,6 @@
     "shortcutTrick": "Log-derivative shows $f'(x) < 0$ on $(0,1)$, so $(k, K) = (f(1), f(0)) = (2^{-0.4}, 1)$."
   },
   {
-    "id": "jee-math-derivatives-q63",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2016 (03 Apr Offline) · Q63",
-    "yearTag": "JEE Main 2016 (03 Apr Offline)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let P be the point on the parabola, y 2 = 8 x which is at a minimum distance from the center C of the circle x 2 2 + ( y + 6) = 1 . Then the equation of the circle, passing through C and having its center at P is",
-    "options": [
-      "x 2 + y 2 x - 4 + 2 y - 24 = 0",
-      "x 2 + y 2 - 4 x + 9 y + 18 = 0",
-      "x 2 + y 2 - 4 x + 8 y + 12 = 0",
-      "x 2 + y 2 - x + 4 y - 12 = 0"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Shortest distance from center $C(0, -6)$ to $y^2 = 8x$ ($a = 2$) occurs along the normal at $P(2t^2, 4t)$: $y + tx = 4t + 2t^3$.",
-      "Passing through $C(0, -6)$ gives $-6 = 4t + 2t^3 \\implies (t + 1)(t^2 - t + 3) = 0 \\implies t = -1$, so $P = (2, -4)$.",
-      "Radius $PC = \\sqrt{(2-0)^2 + (-4+6)^2} = \\sqrt{8}$, giving circle $(x-2)^2 + (y+4)^2 = 8 \\iff x^2 + y^2 - 4x + 8y + 12 = 0$, matching Option (C)."
-    ],
-    "hinglishMentorNote": "Do curves ya point-aur-curve ke beech minimum distance hamesha common normal ke along hota hai!",
-    "shortcutTrick": "Normal to $y^2=8x$ through $(0,-6)$ gives $t^3+2t+3=0 \\implies t=-1 \\implies P(2,-4)$."
-  },
-  {
     "id": "jee-math-derivatives-q64",
     "track": "JEE",
     "subject": "Mathematics",
@@ -1704,7 +1400,7 @@
     "yearTag": "JEE Main 2016 (09 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If m and M are the minimum and the maximum values of 4 + 2 sin 2 x - 2cos 4 x , x R , then M - m is equal to: 15 9",
+    "prompt": "If m and M are the minimum and the maximum values of 4 + 2 sin 2 x - 2cos 4 x , x R , then M - m is equal to:",
     "options": [
       "15 4",
       "9 4",
@@ -1721,32 +1417,6 @@
     "shortcutTrick": "Substitute $t = \\cos^2 x \\in [0, 1] \\implies f(t) = 4 + 2t - 4t^2 \\implies M = 17/4, m = 2$."
   },
   {
-    "id": "jee-math-derivatives-q67",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q67",
-    "yearTag": "JEE Main 2016 (09 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "x 2 y 2 If the tangent at a point on the ellipse 27 + 3 = 1 meets the coordinate axes at A and B , and O is the origin, then the minimum area (in sq. units) of the triangle OAB is 9",
-    "options": [
-      "3 3",
-      "9 2",
-      "9",
-      "9 3"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Parametric tangent to $\\frac{x^2}{27} + \\frac{y^2}{3} = 1$ at $(3\\sqrt{3}\\cos\\theta, \\sqrt{3}\\sin\\theta)$ is $\\frac{x\\cos\\theta}{3\\sqrt{3}} + \\frac{y\\sin\\theta}{\\sqrt{3}} = 1$.",
-      "Intercepts on axes are $OA = \\frac{3\\sqrt{3}}{\\cos\\theta}$ and $OB = \\frac{\\sqrt{3}}{\\sin\\theta}$, so area $= \\frac{1}{2}|OA\\cdot OB| = \\frac{9}{|\\sin 2\\theta|}$.",
-      "Minimum area occurs at $|\\sin 2\\theta| = 1$, giving $9$ sq. units, matching Option (C)."
-    ],
-    "hinglishMentorNote": "Ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ke kisi bhi tangent se axes par bane triangle ka minimum area hamesha $ab$ hota hai!",
-    "shortcutTrick": "Min area of $\\triangle OAB$ for ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ is $ab = \\sqrt{27}\\cdot\\sqrt{3} = 9$."
-  },
-  {
     "id": "jee-math-derivatives-q68",
     "track": "JEE",
     "subject": "Mathematics",
@@ -1756,18 +1426,18 @@
     "yearTag": "JEE Main 2016 (09 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The minimum distance of a point on the curve y = x - 4 from the origin is 15",
+    "prompt": "The minimum distance of a point on the curve $y = x^2 - 4$ from the origin is:",
     "options": [
-      "15 units 2",
-      "19 2 units",
-      "15 2 units",
-      "19 2 units"
+      "$\\frac{\\sqrt{15}}{2}\\text{ units}$",
+      "$\\sqrt{\\frac{19}{2}}\\text{ units}$",
+      "$\\sqrt{\\frac{15}{2}}\\text{ units}$",
+      "$\\frac{\\sqrt{19}}{2}\\text{ units}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Any point on $y = x^2 - 4$ is $(x, x^2 - 4)$, whose squared distance from the origin is $D^2 = x^2 + (x^2 - 4)^2 = x^4 - 7x^2 + 16$.",
-      "Differentiate with respect to $x$: $\\frac{d(D^2)}{dx} = 4x^3 - 14x = 0 \\implies x = 0$ or $x^2 = \\frac{7}{2}$.",
-      "At $x^2 = \\frac{7}{2}$, $D^2 = \\frac{49}{4} - \\frac{49}{2} + 16 = \\frac{15}{4}$, so minimum distance is $\\frac{\\sqrt{15}}{2}$, matching Option (A)."
+      "Any point on $y = x^2 - 4$ is $(x, x^2 - 4)$, with squared distance from the origin $D^2 = x^2 + (x^2 - 4)^2 = x^4 - 7x^2 + 16$.",
+      "Setting $\\frac{d(D^2)}{dx} = 4x^3 - 14x = 0$ gives $x = 0$ (where $D^2 = 16$) or $x^2 = \\frac{7}{2}$.",
+      "At $x^2 = \\frac{7}{2}$, $D^2 = \\frac{49}{4} - \\frac{49}{2} + 16 = \\frac{15}{4}$, so the minimum distance is $\\frac{\\sqrt{15}}{2}\\text{ units}$, matching Option (A)."
     ],
     "hinglishMentorNote": "Distance minimize karne ke liye hamesha $D^2$ ko minimize karo — square root ka derivative lene ka jhanjhat khatam!",
     "shortcutTrick": "Minimize $D^2 = (x^2)^2 - 7(x^2) + 16$ at vertex $x^2 = 7/2 \\implies D = \\sqrt{15}/2$."
@@ -1797,7 +1467,7 @@
     ],
     "hinglishMentorNote": "Parametric curve par tangent dobara $Q(s)$ par mile toh $s - t$ factor cancel karna na bhoolo; quadratic ki jagah linear factor turant $s = -t/2$ de deta hai!",
     "shortcutTrick": "Tangent at $t$ meets $(4s^2+3, 8s^3-1)$ at $s = -t/2 \\implies Q(t^2+3, -t^3-1)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-29-2016/q083_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-29-2016/q083_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q70",
@@ -1824,32 +1494,6 @@
     ],
     "hinglishMentorNote": "Symmetric function $f(A) + f(B)$ jab $A+B = \\text{const}$ ho aur $f$ convex ho (jaise $\\tan x$ on $(0, \\pi/2)$), toh minimum hamesha $A = B$ par aata hai!",
     "shortcutTrick": "By Jensen's inequality (convexity of $\\tan$), min is at $A = B = \\pi/12 \\implies 2\\tan(\\pi/12) = 4 - 2\\sqrt{3}$."
-  },
-  {
-    "id": "jee-math-derivatives-q71",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2016 (10 Apr Online) · Q71",
-    "yearTag": "JEE Main 2016 (10 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "P and Q are two distinct points on the parabola, y 2 = 4 x , with parameters t and t 1 , respectively. If the normal at P passes through Q , then the minimum value of t 2 1 , is",
-    "options": [
-      "8",
-      "4",
-      "6",
-      "2"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Normal at $P(t^2, 2t)$ on $y^2 = 4x$ meets the parabola again at $Q(t_1^2, 2t_1)$ where $t_1 = -t - \\frac{2}{t}$.",
-      "Taking absolute values and applying AM-GM: $|t_1| = |t| + \\frac{2}{|t|} \\ge 2\\sqrt{|t|\\cdot\\frac{2}{|t|}} = 2\\sqrt{2}$.",
-      "Squaring both sides gives $t_1^2 \\ge 8$, so the minimum value of $t_1^2$ is $8$, matching Option (A)."
-    ],
-    "hinglishMentorNote": "$t_1 = -t - 2/t$ yaad hai toh uske baad seedha AM-GM lagao: $|t| + 2/|t| \\ge 2\\sqrt{2}$, square karke $8$!",
-    "shortcutTrick": "$t_1 = -t - 2/t \\implies t_1^2 = t^2 + 4/t^2 + 4 \\ge 4 + 4 = 8$."
   },
   {
     "id": "jee-math-derivatives-q72",
@@ -1928,7 +1572,7 @@
     ],
     "hinglishMentorNote": "Symmetry se center $(0, r\\sqrt{2})$ aur top point $(0, 4)$ par touch karega — bas $r\\sqrt{2} + r = 4$ solve kar lo!",
     "shortcutTrick": "Center $(0, r\\sqrt{2})$ touching $y=4-x^2$ at $(0,4)$ gives $r(\\sqrt{2}+1)=4 \\implies r=4(\\sqrt{2}-1)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-31-2017/q068_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-31-2017/q068_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q75",
@@ -1940,7 +1584,7 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If for 0 , , the derivative of tan - 1 is 4 1 - 9 3 , then equals: 9 3",
+    "prompt": "If for 0 , , the derivative of tan - 1 is 4 1 - 9 3 , then equals:",
     "options": [
       "9 1 + 9 3",
       "3 1 - 9 3",
@@ -1992,7 +1636,7 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The normal to the curve - 2 - 3 = + 6 at the point where the curve intersects the -axis passes through the point: 1 1 1 1",
+    "prompt": "The normal to the curve - 2 - 3 = + 6 at the point where the curve intersects the -axis passes through the point:",
     "options": [
       "1 1 - , - 2 2",
       "1 1 , 2 2",
@@ -2007,7 +1651,7 @@
     ],
     "hinglishMentorNote": "Curve ko expand karke differentiate karne ke baad turant $(0, 1)$ put karo, $y' = 1$ milte hi normal $x + y = 1$ aa jayega!",
     "shortcutTrick": "At $(0,1)$, $6y' - 5 = 1 \\implies m_N = -1 \\implies x + y = 1$, satisfied by $(1/2, 1/2)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-31-2017/q081_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-31-2017/q081_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q78",
@@ -2034,32 +1678,6 @@
     ],
     "hinglishMentorNote": "Do lines ke perpendicular normal nikalne ke liye seedha cross product $\\vec{d}_1 \\times \\vec{d}_2$ karo, phir point-normal form se plane likh kar distance formula lagao.",
     "shortcutTrick": "$\\vec{n} = \\vec{d}_1 \\times \\vec{d}_2 = \\langle 5, 7, 3 \\rangle \\implies d = \\frac{|5+21-21+5|}{\\sqrt{25+49+9}} = \\frac{10}{\\sqrt{83}}$."
-  },
-  {
-    "id": "jee-math-derivatives-q79",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2017 (08 Apr Online) · Q79",
-    "yearTag": "JEE Main 2017 (08 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If the common tangents to the parabola, x 2 = 4 y and the circle, x 2 + y 2 = 4 intersect at the point P , then the distance of P from the origin (units), is:",
-    "options": [
-      "2 ( 3 + 2 2 )",
-      "3 + 2 2",
-      "2 + 1",
-      "2 ( 2 + 1 )"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "A slope-$m$ tangent to $x^2 = 4y$ ($a = 1$) is $y = mx - m^2$. For it to touch $x^2 + y^2 = 4$, distance from $(0,0)$ equals $2$: $\\frac{m^2}{\\sqrt{1 + m^2}} = 2$.",
-      "Solving $m^4 - 4m^2 - 4 = 0$ ($m^2 > 0$) gives $m^2 = 2 + 2\\sqrt{2}$.",
-      "By symmetry, the two common tangents $y = \\pm|m|x - m^2$ intersect on the $y$-axis at $P(0, -m^2)$, whose distance from origin is $m^2 = 2(\\sqrt{2} + 1)$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Symmetry ki wajah se dono common tangents $y$-axis par $(0, -m^2)$ par milte hain, toh origin se distance seedha $m^2$ hi hota hai!",
-    "shortcutTrick": "Intersection on $y$-axis is $(0, -m^2)$ where $m^4 - 4m^2 - 4 = 0 \\implies OP = m^2 = 2(\\sqrt{2}+1)$."
   },
   {
     "id": "jee-math-derivatives-q80",
@@ -2112,7 +1730,7 @@
     ],
     "hinglishMentorNote": "Tangent ki equation $7x - 6y = 26$ aane ke baad sabhi options check karo; $(-2, -7)$ satisfy nahi karta!",
     "shortcutTrick": "Tangent at $(2,-2)$ is $7x - 6y = 26$; only $(-2,-7)$ fails $7x-6y=26$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-32-2017/q081_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-32-2017/q081_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q82",
@@ -2140,37 +1758,11 @@
     "hinglishMentorNote": "A.P. aur product $abc = 8$ diya ho toh AM-GM laga kar $b^3 \\ge abc$ yaad rakho — seedha $b \\ge 2$ milta hai!",
     "shortcutTrick": "For positive $a,b,c$ in A.P., $b^3 \\ge abc = 8 \\implies b_{\\min} = 2$.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-33-2017/q64-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-33-2017/q64-opt0.webp",
       "/jee_main_pyqs_imgs/jee-main-33-2017/q64-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-33-2017/q64-opt2.png",
+      "/jee_main_pyqs_imgs/jee-main-33-2017/q64-opt2.webp",
       "/jee_main_pyqs_imgs/jee-main-33-2017/q64-opt3.png"
     ]
-  },
-  {
-    "id": "jee-math-derivatives-q83",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2017 (09 Apr Online) · Q83",
-    "yearTag": "JEE Main 2017 (09 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If y = mx + c is the normal at a point on the parabola y 2 = 8 x whose focal distance is 8 units, then | c | is equal to:",
-    "options": [
-      "8 3",
-      "10 3",
-      "2 3",
-      "16 3"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "For $y^2 = 8x$, $a = 2$. Focal distance $x_1 + a = 8 \\implies x_1 = 6$, so $y_1 = \\pm\\sqrt{48} = \\pm 4\\sqrt{3}$ and parameter $t = \\frac{y_1}{2a} = \\pm\\sqrt{3}$.",
-      "Normal to $y^2 = 4ax$ at parameter $t$ is $y = -tx + 2at + at^3$, so $c = 2at + at^3$.",
-      "With $a = 2$ and $|t| = \\sqrt{3}$: $|c| = 4\\sqrt{3} + 2(3\\sqrt{3}) = 10\\sqrt{3}$, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Parabola $y^2 = 4ax$ par focal distance $x_1 + a$ hota hai! $x_1$ milte hi parameter $t$ aur normal intercept $c = 2at + at^3$ turant aa jata hai.",
-    "shortcutTrick": "$x_1 = 8 - 2 = 6 \\implies t = \\pm\\sqrt{3} \\implies |c| = |2at + at^3| = 10\\sqrt{3}$."
   },
   {
     "id": "jee-math-derivatives-q84",
@@ -2222,7 +1814,8 @@
       "Integrating gives $yx^3 = C$; using $f(1) = 1$ gives $y = \\frac{1}{x^3}$, which passes through $\\left(2, \\frac{1}{8}\\right)$, matching Option (C)."
     ],
     "hinglishMentorNote": "Section formula se $x = \\frac{3x_A + x_B}{4}$ lagate hi $x$-intercept $x_A = \\frac{4}{3}x$ mil jata hai, aur sub-tangent $\\frac{y}{y'} = -\\frac{x}{3}$ se seedha differential equation ban jati hai!",
-    "shortcutTrick": "$AP:BP = 1:3 \\implies y'/y = -3/x \\implies y = 1/x^3 \\implies (2, 1/8)$."
+    "shortcutTrick": "$AP:BP = 1:3 \\implies y'/y = -3/x \\implies y = 1/x^3 \\implies (2, 1/8)$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-33-2017/q085_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q86",
@@ -2249,33 +1842,7 @@
     ],
     "hinglishMentorNote": "Tangent ko circle touch kare matlab center se line ka perpendicular distance radius ke equal — bas $p = r$ laga do!",
     "shortcutTrick": "$p = r \\implies \\frac{|-16+6+5|}{\\sqrt{5}} = \\sqrt{100 - c} \\implies c = 95$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-34-2018/q069_prompt.png"
-  },
-  {
-    "id": "jee-math-derivatives-q87",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2018 (08 Apr Offline) · Q87",
-    "yearTag": "JEE Main 2018 (08 Apr Offline)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Tangent and normal are drawn at P (16, 16) on the parabola y 2 = 16 x , which intersect the axis of the parabola at A & B , respectively. If C is the center of the circle through the points P , A & B and CP B = theta , then a value of tan theta is: 4 1",
-    "options": [
-      "4 3",
-      "1 2",
-      "2",
-      "3"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "For $y^2 = 16x$ ($a = 4$) at $P(16, 16)$: tangent $16y = 8(x + 16)$ meets $x$-axis at $A(-16, 0)$, and normal $y - 16 = -2(x - 16)$ meets $x$-axis at $B(24, 0)$.",
-      "Since $\\angle APB = 90^\\circ$, $AB$ is a diameter, so the circle's center $C$ is the midpoint $(4, 0)$ (the focus).",
-      "Thus $CP = CB = 20$, making $\\triangle CPB$ isosceles with $\\angle CPB = \\angle CBP = \\theta$, so $\\tan\\theta = |\\text{slope of } PB| = 2$, matching Option (C)."
-    ],
-    "hinglishMentorNote": "Tangent aur normal ke beech angle $90^\\circ$ hota hai, isliye $AB$ circle ka diameter aur uska midpoint $C(4,0)$ focus hota hai! Isosceles triangle property se $\\theta$ turant mil jata hai.",
-    "shortcutTrick": "$\\angle APB = 90^\\circ \\implies C$ is focus $(4,0)$, $CP=CB \\implies \\tan\\theta = |m_{PB}| = 2$."
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-34-2018/q069_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q88",
@@ -2327,7 +1894,8 @@
       "Thus $h = 4\\text{ cm}$, $r = 2\\sqrt{2}\\text{ cm}$, slant height $l = \\sqrt{8 + 16} = 2\\sqrt{6}\\text{ cm}$, and CSA $= \\pi r l = 8\\sqrt{3}\\pi\\text{ cm}^2$, matching Option (A)."
     ],
     "hinglishMentorNote": "Sphere ke andar max volume wale cone ki height hamesha $h = \\frac{4}{3}R$ hoti hai! Yahan $R = 3$ hai, toh seedha $h = 4$ aa jata hai.",
-    "shortcutTrick": "Max-volume cone in sphere of radius $R$ has $h = \\frac{4}{3}R = 4, r = \\frac{2\\sqrt{2}}{3}R = 2\\sqrt{2} \\implies \\text{CSA} = 8\\sqrt{3}\\pi$."
+    "shortcutTrick": "Max-volume cone in sphere of radius $R$ has $h = \\frac{4}{3}R = 4, r = \\frac{2\\sqrt{2}}{3}R = 2\\sqrt{2} \\implies \\text{CSA} = 8\\sqrt{3}\\pi$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q082_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q90",
@@ -2354,33 +1922,7 @@
     ],
     "hinglishMentorNote": "Sphere mein max volume cone ke liye $h = 4R/3$ yaad rakho — bina calculus ke $h=4, r=2\\sqrt{2}$ aur CSA $= 8\\sqrt{3}\\pi$ nikal aata hai!",
     "shortcutTrick": "Max-volume cone in sphere ($R=3$) has $h = 4, r = 2\\sqrt{2}, l = 2\\sqrt{6} \\implies \\text{CSA} = 8\\sqrt{3}\\pi$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q082_prompt.png"
-  },
-  {
-    "id": "jee-math-derivatives-q91",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q91",
-    "yearTag": "JEE Main 2018 (16 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let P be a point on the parabola x 2 = 4 y . If the distance of P from the center of the circle x 2 + y 2 + 6 x + 8 = 0 is minimum, then the equation of the tangent to the parabola at P is",
-    "options": [
-      "x + y + 1 = 0",
-      "x + 4 y - 2 = 0",
-      "x + 2 y = 0",
-      "x - y + 3 = 0"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Circle $x^2 + y^2 + 6x + 8 = 0$ has center $C(-3, 0)$. Minimum distance from $C$ to $x^2 = 4y$ occurs along the normal at $P(2t, t^2)$.",
-      "Tangent slope at $P$ is $t$, so normal $y - t^2 = -\\frac{1}{t}(x - 2t)$ passing through $(-3, 0)$ gives $t^3 + 2t + 3 = 0 \\implies t = -1$.",
-      "Thus $P = (-2, 1)$ and tangent slope is $-1$, giving tangent $y - 1 = -(x + 2) \\iff x + y + 1 = 0$, matching Option (A)."
-    ],
-    "hinglishMentorNote": "Point se parabola ki minimum distance common normal par hoti hai; normal ko $(-3,0)$ se pass kara kar $t = -1$ nikalo aur tangent likh do.",
-    "shortcutTrick": "Normal at $(2t, t^2)$ through $(-3,0)$ gives $t^3+2t+3=0 \\implies t=-1 \\implies x+y+1=0$."
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q082_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q92",
@@ -2407,26 +1949,6 @@
     ],
     "hinglishMentorNote": "Closed interval $[0, 3]$ par absolute max/min nikalte waqt endpoints $x=0$ aur $x=3$ ko check karna kabhi mat bhoolna!",
     "shortcutTrick": "Check $\\{f(0), f(1), f(2), f(3)\\} = \\{5, 10, 9, 14\\} \\implies M - m = 14 - 5 = 9$."
-  },
-  {
-    "id": "jee-math-derivatives-q93",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q93",
-    "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "If the tangents on the ellipse 4 2 + 2 = 8 at the points 1, 2 and ( , ) are perpendicular to each other, then 2 is equal to 2 4 64 128 (1) (2) (3) (4) 17 17 17 17 2",
-    "numericalAnswer": "1",
-    "solutionSteps": [
-      "Differentiate $4x^2 + y^2 = 8$: $8x + 2y\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = -\\frac{4x}{y}$.",
-      "At $(1, 2)$, tangent slope $m_1 = -2$. Perpendicular tangent at $(a, b)$ requires $m_2 = -\\frac{4a}{b} = \\frac{1}{2} \\implies b = -8a$.",
-      "Substituting $b = -8a$ into $4a^2 + b^2 = 8$ gives $68a^2 = 8 \\implies a^2 = \\frac{2}{17}$, corresponding to Option (1) (`numericalAnswer`: 1)."
-    ],
-    "hinglishMentorNote": "Perpendicular tangents ke liye $m_1 m_2 = -1$ lagate hi $b = -8a$ mil jata hai, bas ellipse ki equation mein put karke $a^2$ nikalo!",
-    "shortcutTrick": "$m_1 = -2 \\implies m_2 = -4a/b = 1/2 \\implies b = -8a \\implies 68a^2 = 8 \\implies a^2 = 2/17$."
   },
   {
     "id": "jee-math-derivatives-q94",
@@ -2478,18 +2000,18 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The tangent and the normal lines at the point 3 , 1 to the circle + = 4 and the -axis form a triangle. The area of this triangle (in square units) is: 1 2",
+    "prompt": "The tangent and the normal lines at the point $(\\sqrt{3}, 1)$ to the circle $x^2 + y^2 = 4$ and the $x$-axis form a triangle. The area of this triangle (in square units) is:",
     "options": [
-      "1 3",
-      "2 3",
-      "4 3",
-      "1 3"
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\frac{2}{\\sqrt{3}}$",
+      "$\\frac{4}{\\sqrt{3}}$",
+      "$\\frac{1}{3}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Tangent to $x^2 + y^2 = 4$ at $P(\\sqrt{3}, 1)$ is $\\sqrt{3}x + y = 4$, which meets the $x$-axis at $A\\left(\\frac{4}{\\sqrt{3}}, 0\\right)$.",
-      "Normal at $P(\\sqrt{3}, 1)$ passes through the center $O(0, 0)$, meeting the $x$-axis at $O(0, 0)$.",
-      "Area of $\\triangle OAP = \\frac{1}{2} \\times OA \\times y_P = \\frac{1}{2}\\left(\\frac{4}{\\sqrt{3}}\\right)(1) = \\frac{2}{\\sqrt{3}}$, matching Option (B)."
+      "The tangent to $x^2 + y^2 = 4$ at $P(\\sqrt{3}, 1)$ is $\\sqrt{3}x + y = 4$, which intersects the $x$-axis at $A\\left(\\frac{4}{\\sqrt{3}}, 0\\right)$.",
+      "The normal at $P(\\sqrt{3}, 1)$ passes through the centre $O(0, 0)$, intersecting the $x$-axis at $O(0, 0)$.",
+      "Thus the area of $\\triangle OAP$ is $\\frac{1}{2} \\times OA \\times y_P = \\frac{1}{2}\\left(\\frac{4}{\\sqrt{3}}\\right)(1) = \\frac{2}{\\sqrt{3}}$, matching Option (B)."
     ],
     "hinglishMentorNote": "Circle ke kisi bhi point par normal origin (center) se guzarta hai, toh triangle ka ek vertex $(0,0)$ aur height $y_P = 1$ seedha mil jati hai!",
     "shortcutTrick": "Area $= \\frac{1}{2}(\\text{x-intercept of tangent}) \\cdot y_P = \\frac{1}{2}(4/\\sqrt{3})(1) = 2/\\sqrt{3}$."
@@ -2571,7 +2093,7 @@
     ],
     "hinglishMentorNote": "Do unknowns $a, b$ nikalne ke liye do conditions use karo: slope $= -1$ aur point $(1, -5)$ curve par lie karta hai!",
     "shortcutTrick": "$y'(1) = 3+a = -1 \\implies a=-4$; $y(1)=-5 \\implies b=2 \\implies y(2) = -2$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-41-2019/q081_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-41-2019/q081_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q100",
@@ -2597,7 +2119,8 @@
       "Setting $f'(x) = -1$ gives $3x^2 - 2x - 1 = 0 \\implies (3x + 1)(x - 1) = 0 \\implies x = -\\frac{1}{3}, 1$, so $S = \\left\\{-\\frac{1}{3}, 1\\right\\}$, matching Option (B)."
     ],
     "hinglishMentorNote": "Yeh LMVT (Lagrange's Mean Value Theorem) ka direct application hai: $f'(x) = \\frac{f(1)-f(-1)}{1-(-1)}$ solve kar lo!",
-    "shortcutTrick": "$f'(x) = \\frac{f(1)-f(-1)}{2} = -1 \\implies 3x^2 - 2x - 1 = 0 \\implies x \\in \\{-1/3, 1\\}$."
+    "shortcutTrick": "$f'(x) = \\frac{f(1)-f(-1)}{2} = -1 \\implies 3x^2 - 2x - 1 = 0 \\implies x \\in \\{-1/3, 1\\}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-41-2019/q082_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q101",
@@ -2635,7 +2158,7 @@
     "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The mean and the median of the following ten numbers in increasing order y 10, 22, 26, 29, 34, x , 42, 67, 70, y are 42 and 35 respectively, then x is equal to: 9 7",
+    "prompt": "The mean and the median of the following ten numbers in increasing order y 10, 22, 26, 29, 34, x , 42, 67, 70, y are 42 and 35 respectively, then x is equal to:",
     "options": [
       "9 4",
       "7 3",
@@ -2661,7 +2184,7 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Three circles of radii , , , < < touch each other externally. If they have - axis as a common tangent, then: 1 1 1",
+    "prompt": "Three circles of radii , , , < < touch each other externally. If they have - axis as a common tangent, then:",
     "options": [
       "1 1 1 = +",
       ", , are in A.P.",
@@ -2677,37 +2200,11 @@
     "hinglishMentorNote": "Bhai, jab teen circles ek hi line ($x$-axis) ko touch karein aur aapas mein bhi touch karein, toh chhota circle hamesha bade dono ke beech fit hota hai!",
     "shortcutTrick": "Three mutually tangent circles on a common tangent ($a<b<c$): $\\frac{1}{\\sqrt{a}} = \\frac{1}{\\sqrt{b}} + \\frac{1}{\\sqrt{c}}$.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-43-2019/q69-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-43-2019/q69-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-43-2019/q69-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-43-2019/q69-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-43-2019/q69-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-43-2019/q69-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-43-2019/q69-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-43-2019/q69-opt3.webp"
     ]
-  },
-  {
-    "id": "jee-math-derivatives-q104",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 1) · Q104",
-    "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Equation of a common tangent to the circle, 2 + 2 - 6 = 0 and the parabola, 2 = 4 is:",
-    "options": [
-      "2 3 = - - 12",
-      "3 = + 3",
-      "3 = 3 + 1",
-      "2 3 = 12 + 1"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Any tangent to the parabola $y^2 = 4x$ ($a=1$) with slope $m$ is $y = mx + \\frac{1}{m}$, i.e., $m^2 x - my + 1 = 0$.",
-      "For this line to touch the circle $(x-3)^2 + y^2 = 9$ (centre $(3,0)$, radius $3$), the perpendicular distance from $(3,0)$ equals $3$: $\\frac{|3m^2 + 1|}{\\sqrt{m^4 + m^2}} = 3$.",
-      "Squaring gives $9m^4 + 6m^2 + 1 = 9m^4 + 9m^2 \\Rightarrow m^2 = \\frac{1}{3}$; taking $m = \\frac{1}{\\sqrt{3}}$ gives $\\sqrt{3}y = x + 3$, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Bhai, parabola aur circle ke common tangent mein hamesha parabola ka parametric/slope tangent $y = mx + a/m$ likh kar circle ke centre se distance $= r$ kar diya karo!",
-    "shortcutTrick": "Common tangent to $y^2=4ax$ and circle: put $y=mx+a/m$ at distance $r$ from centre."
   },
   {
     "id": "jee-math-derivatives-q105",
@@ -2745,7 +2242,7 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let f ( x ) = e x - x and g ( x ) = x 2 - x, x R . Then the set of all x R , where the function h ( x ) = ( fog )( x ) is increasing, is: 1 1",
+    "prompt": "Let f ( x ) = e x - x and g ( x ) = x 2 - x, x R . Then the set of all x R , where the function h ( x ) = ( fog )( x ) is increasing, is:",
     "options": [
       "1 1 [ -1, - 2 ] [ 2 , )",
       "[0, )",
@@ -2760,32 +2257,6 @@
     ],
     "hinglishMentorNote": "Bhai, composite function $f(g(x))$ ke liye chain rule se $h'(x) = f'(g(x))g'(x)$ likho aur wavy curve method se sign check karo — $e^t - 1$ ka sign wahi hota hai jo $t$ ka!",
     "shortcutTrick": "$\\operatorname{sgn}(e^t - 1) = \\operatorname{sgn}(t)$, so check sign of $(x^2-x)(2x-1) \\ge 0$."
-  },
-  {
-    "id": "jee-math-derivatives-q107",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 2) · Q107",
-    "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The tangent and normal to the ellipse 3 2 + 5 2 = 32 at the point 2 , 2 meet the -axis at and , respectively. Then the area (in sq. units) of the triangle is: 68 16",
-    "options": [
-      "68 15",
-      "16 3",
-      "15 14 3",
-      "3 34 15"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "For the ellipse $3x^2 + 5y^2 = 32$, the tangent at $(2, 2)$ is $3(2x) + 5(2y) = 32 \\Rightarrow 3x + 5y = 16$, which meets the $x$-axis at $Q(\\frac{16}{3}, 0)$.",
-      "The normal at $(2, 2)$ has slope $\\frac{5}{3}$, giving $y - 2 = \\frac{5}{3}(x - 2)$, which meets the $x$-axis at $R(\\frac{4}{5}, 0)$.",
-      "Triangle $PQR$ has base $QR = \\frac{16}{3} - \\frac{4}{5} = \\frac{68}{15}$ and height $2$, so Area $= \\frac{1}{2} \\times \\frac{68}{15} \\times 2 = \\frac{68}{15}$, matching Option (A)."
-    ],
-    "hinglishMentorNote": "Bhai, jab tangent aur normal dono $x$-axis ko cut karein, toh unke $x$-intercepts nikal kar base $QR$ aur height $|y_1|$ se $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$ laga do!",
-    "shortcutTrick": "Area of $\\triangle$ formed by tangent, normal at $(x_1,y_1)$ and $x$-axis $= \\frac{1}{2}|x_T - x_N|\\,|y_1|$."
   },
   {
     "id": "jee-math-derivatives-q108",
@@ -2812,7 +2283,7 @@
     ],
     "hinglishMentorNote": "Bhai, quotient rule lagane ke baad $(\\alpha^2-3)^2 = 3(\\alpha^2+3)$ mein $\\alpha^4$ aur $9$ cancel hote hain — $(\\alpha, \\beta) \\ne (0,0)$ condition check karna mat bhoolna!",
     "shortcutTrick": "Parallel to $ax+by+c=0 \\Rightarrow \\frac{dy}{dx} = -\\frac{a}{b}$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-46-2019/q081_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-46-2019/q081_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q109",
@@ -2890,7 +2361,8 @@
       "Solving the resulting equation for $d$ gives $d = -5$, matching Option (C)."
     ],
     "hinglishMentorNote": "Bhai, trigonometric determinant ko pehle $t = \\sin\\theta$ mein simplify karo, phir $[-1, 1]$ interval mein vertex aur endpoints dono par minimum check karo!",
-    "shortcutTrick": "Substitute $t = \\sin\\theta \\in [-1, 1]$ to turn $\\det(A)$ into a bounded quadratic $f(t)$."
+    "shortcutTrick": "Substitute $t = \\sin\\theta \\in [-1, 1]$ to turn $\\det(A)$ into a bounded quadratic $f(t)$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-47-2019/q79-prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q112",
@@ -2968,7 +2440,8 @@
       "Testing the options, $(\\frac{4}{3}, 2e)$ gives $3e(\\frac{4}{3}) - 2e = 2e$, matching Option (A)."
     ],
     "hinglishMentorNote": "Bhai, $xe^{x^2}$ mein chain rule lagate waqt $x^2$ ka derivative $2x$ multiply karna mat bhoolna — at $x=1$ slope $3e$ aata hai!",
-    "shortcutTrick": "Tangent at $(x_1, y_1)$: $y - y_1 = f'(x_1)(x - x_1)$."
+    "shortcutTrick": "Tangent at $(x_1, y_1)$: $y - y_1 = f'(x_1)(x - x_1)$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-48-2019/q081_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q115",
@@ -3010,8 +2483,8 @@
     "options": [
       "1",
       "2",
-      "2 2",
-      "2"
+      "2√2",
+      "√2"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -3047,32 +2520,6 @@
     ],
     "hinglishMentorNote": "Bhai, closed interval $[5, 6]$ par maximum nikalne ke liye pehle check karo ki critical points ($1, 3$) interval ke andar hain ya nahi — agar bahar hain toh seedha endpoints check karo!",
     "shortcutTrick": "If $f'(x) > 0$ on $[a, b]$, then $\\max_{[a,b]} f(x) = f(b)$."
-  },
-  {
-    "id": "jee-math-derivatives-q118",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 1) · Q118",
-    "yearTag": "JEE Main 2019 (11 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If y ( x ) is the solution of the differential equation dx + ( 2 x x +1 ) y = e -2 x , x > 0, where y (1) = 2 1 e -2 , then: log 2",
-    "options": [
-      "y (log e 2) = log e 4",
-      "log 2 y (log e 2) = 4 e",
-      "y ( x ) is decreasing in ( 1 2 , 1 )",
-      "y ( x ) is decreasing in (0,1)"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "For the linear DE $\\frac{dy}{dx} + \\left(\\frac{2x+1}{x}\\right)y = e^{-2x}$ ($x > 0$), the integrating factor is $\\text{IF} = e^{\\int (2 + 1/x)\\,dx} = x e^{2x}$.",
-      "Multiplying and integrating gives $x e^{2x} y = \\int x\\,dx = \\frac{x^2}{2} + C$. Using $y(1) = \\frac{1}{2}e^{-2}$ gives $C = 0$, so $y(x) = \\frac{x}{2}e^{-2x}$.",
-      "Differentiating: $y'(x) = \\frac{1}{2}e^{-2x}(1 - 2x) < 0$ for $x > \\frac{1}{2}$, so $y(x)$ is decreasing in $(\\frac{1}{2}, 1)$, matching Option (C)."
-    ],
-    "hinglishMentorNote": "Bhai, pehle DE solve karke explicit $y(x) = \\frac{x}{2}e^{-2x}$ nikalo, phir $y'(x) < 0$ check karo — $(0, 1)$ mein $x = 1/2$ par sign change hota hai isliye $(1/2, 1)$ sahi hai!",
-    "shortcutTrick": "Linear DE $\\frac{dy}{dx} + P(x)y = Q(x)$: find $y(x)$ via $\\text{IF} = e^{\\int P\\,dx}$, then test $y'(x) < 0$."
   },
   {
     "id": "jee-math-derivatives-q119",
@@ -3124,33 +2571,13 @@
       "Therefore $E \\le \\frac{1}{2 \\times 2} = \\frac{1}{4}$, matching Option (C)."
     ],
     "hinglishMentorNote": "Bhai, numerator $x^m y^n$ se divide karte hi denominator $(x^m + x^{-m})(y^n + y^{-n})$ ban jata hai — bina partial derivatives ke AM-GM se 5 second mein solve!",
-    "shortcutTrick": "For $t > 0$, $\\max\\left(\\frac{t}{1+t^2}\\right) = \\frac{1}{2}$ by AM-GM."
-  },
-  {
-    "id": "jee-math-derivatives-q121",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 1) · Q121",
-    "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If the normal to the ellipse 3 + 4 2 = 12 at a point on it is parallel to the line, 2 + = 4 and the tangent to the ellipse at passes through 4,4 then is equal to: 5",
-    "options": [
-      "61 2",
-      "5 5 2",
-      "2 157 2",
-      "2 221 2"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "For ellipse $\\frac{x^2}{4} + \\frac{y^2}{3} = 1$, normal at $P(2\\cos\\theta, \\sqrt{3}\\sin\\theta)$ is parallel to $2x + y = 4$ (slope $-2$), so tangent slope is $\\frac{1}{2}$.",
-      "Tangent $\\frac{x\\cos\\theta}{2} + \\frac{y\\sin\\theta}{\\sqrt{3}} = 1$ has slope $-\\frac{\\sqrt{3}\\cos\\theta}{2\\sin\\theta} = \\frac{1}{2} \\Rightarrow \\tan\\theta = -\\sqrt{3}$; since it passes through $Q(4, 4)$, $2\\cos\\theta + \\frac{4}{\\sqrt{3}}\\sin\\theta = 1$, giving $P(-1, \\frac{3}{2})$.",
-      "Distance $PQ = \\sqrt{(4 - (-1))^2 + (4 - \\frac{3}{2})^2} = \\sqrt{25 + \\frac{25}{4}} = \\frac{5\\sqrt{5}}{2}$, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Bhai, $\\tan\\theta = -\\sqrt{3}$ se $\\theta$ ke do quadrant possible hote hain, isliye $(4, 4)$ se pass karwa ke sahi sign of $(\\cos\\theta, \\sin\\theta)$ zaroor verify karna!",
-    "shortcutTrick": "Tangent to $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ at $(a\\cos\\theta, b\\sin\\theta)$ has slope $-\\frac{b}{a}\\cot\\theta$."
+    "shortcutTrick": "For $t > 0$, $\\max\\left(\\frac{t}{1+t^2}\\right) = \\frac{1}{2}$ by AM-GM.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q81-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q81-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q81-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q81-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-derivatives-q122",
@@ -3188,7 +2615,7 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The tangents to the curve y = ( x - 2) - 1 at its points of intersection with the line x - y = 3, intersect at the point: 5 5",
+    "prompt": "The tangents to the curve y = ( x - 2) - 1 at its points of intersection with the line x - y = 3, intersect at the point:",
     "options": [
       "5 ( 2 , 1 )",
       "5 ( 2 , -1 )",
@@ -3203,7 +2630,7 @@
     ],
     "hinglishMentorNote": "Bhai, parabola $y = (x-2)^2 - 1$ ka vertex $(2, -1)$ par hi pehla intersection mil gaya, jahan tangent horizontal ($y = -1$) hoti hai — calculation ekdum clean ho gayi!",
     "shortcutTrick": "Tangent to $y = (x-h)^2 + k$ at vertex $(h, k)$ is $y = k$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-52-2019/q071_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-52-2019/q071_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q124",
@@ -3230,7 +2657,7 @@
     ],
     "hinglishMentorNote": "Bhai, parabola aur rectangular hyperbola $xy = c^2$ ke common tangent mein $y = mx + a/m$ ko hyperbola mein daal kar $D = 0$ kar do — ek line mein $m$ aa jata hai!",
     "shortcutTrick": "Tangency to $xy = k$: substitute $y = mx + c$ and set discriminant $D = 0$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-52-2019/q073_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-52-2019/q073_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q125",
@@ -3311,32 +2738,6 @@
     "shortcutTrick": "$\\max(a\\cos\\theta + b\\sin\\theta) = \\sqrt{a^2 + b^2}$."
   },
   {
-    "id": "jee-math-derivatives-q128",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 2) · Q128",
-    "yearTag": "JEE Main 2019 (12 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The equation of a tangent to the parabola, x 2 = 8 y , which makes an angle theta with the positive direction of x - axis, is",
-    "options": [
-      "y = x tan + 2cot",
-      "y = x tan - 2cot",
-      "x = y cot + 2tan",
-      "x = y cot - 2tan"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Differentiating $x^2 = 8y$ gives $2x = 8\\frac{dy}{dx}$. Since the tangent makes angle $\\theta$ with the $+x$-axis, $\\frac{dy}{dx} = \\tan\\theta$, so $x_1 = 4\\tan\\theta$.",
-      "Then $y_1 = \\frac{x_1^2}{8} = 2\\tan^2\\theta$, and the tangent equation is $y - 2\\tan^2\\theta = \\tan\\theta(x - 4\\tan\\theta)$.",
-      "Simplifying and dividing by $\\tan\\theta$ gives $x = y\\cot\\theta + 2\\tan\\theta$, matching Option (C)."
-    ],
-    "hinglishMentorNote": "Bhai, $x^2 = 4ay$ ke tangent ka slope $m = \\tan\\theta$ ho toh equation $y = mx - am^2$ hoti hai — bas $y$ ke terms mein rearrange karke $x = y\\cot\\theta + 2\\tan\\theta$ check kar lo!",
-    "shortcutTrick": "Tangent of slope $m$ to $x^2 = 4ay$ is $y = mx - am^2 \\iff x = \\frac{y}{m} + am$."
-  },
-  {
     "id": "jee-math-derivatives-q129",
     "track": "JEE",
     "subject": "Mathematics",
@@ -3346,7 +2747,7 @@
     "yearTag": "JEE Main 2019 (12 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The tangent to the curve y = x 2 - 5 x + 5 , parallel to the line 2 y = 4 x + 1 , also passes through the point : 1 7 7 1",
+    "prompt": "The tangent to the curve y = x 2 - 5 x + 5 , parallel to the line 2 y = 4 x + 1 , also passes through the point :",
     "options": [
       "1 7 ( 4 , 2 )",
       "7 1 ( 2 , 4 )",
@@ -3360,7 +2761,8 @@
       "Substituting $(\\frac{1}{8}, -7)$ gives $2(\\frac{1}{8}) - \\frac{29}{4} = -7$, matching Option (D)."
     ],
     "hinglishMentorNote": "Bhai, line $2y = 4x + 1$ ka slope $4$ nahi balki $4/2 = 2$ hai — yahan jaldi mein coefficient divide karna mat bhoolna!",
-    "shortcutTrick": "Parallel to $y = mx + c \\Rightarrow f'(x_1) = m$."
+    "shortcutTrick": "Parallel to $y = mx + c \\Rightarrow f'(x_1) = m$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-54-2019/q080_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q130",
@@ -3413,7 +2815,7 @@
     ],
     "hinglishMentorNote": "Bhai, $\\frac{dy}{dx}$ diya ho toh direct integrate karke $+ C$ nikalna hota hai — given point $(1, -2)$ se $C$ nikalte hi curve fix ho jata hai!",
     "shortcutTrick": "Integrate $\\frac{dy}{dx} = f(x)$ and use the given point to fix constant $C$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-54-2019/q085_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-54-2019/q085_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q132",
@@ -3465,7 +2867,8 @@
       "Since $(a, b)$ lies on the curve, $b = a + \\sin b \\Rightarrow |b - a| = |\\sin b| = 1$, matching Option (B)."
     ],
     "hinglishMentorNote": "Bhai, implicit differentiation mein $\\frac{dy}{dx} = 1$ direct put kar do — $\\cos b = 0$ milte hi $\\sin b = \\pm 1$ se $|b - a| = 1$ aa jata hai!",
-    "shortcutTrick": "Implicit slope: differentiate and substitute $y' = m$ immediately before solving."
+    "shortcutTrick": "Implicit slope: differentiate and substitute $y' = m$ immediately before solving.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-55-2020/q064_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q134",
@@ -3518,7 +2921,7 @@
     ],
     "hinglishMentorNote": "Bhai, curve aur line ke beech shortest distance hamesha common normal ke along hota hai — yaani us point par tangent line ke parallel hoga!",
     "shortcutTrick": "Shortest distance from curve to line $y=mx+c$ occurs where $f'(x) = m$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-55-2020/q066_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-55-2020/q066_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q136",
@@ -3597,27 +3000,6 @@
     ],
     "hinglishMentorNote": "Bhai, $\\frac{dV}{dt}$ aur $\\frac{dS}{dt}$ ka direct ratio $\\frac{dV}{dS} = \\frac{a}{4}$ yaad rakho toh bina $\\frac{da}{dt}$ nikale seedha $\\frac{10}{4} \\times 3.6 = 9$ aa jata hai!",
     "shortcutTrick": "For a cube of side $a$, $\\frac{dV}{dt} = \\frac{a}{4}\\frac{dS}{dt}$."
-  },
-  {
-    "id": "jee-math-derivatives-q139",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 2) · Q139",
-    "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "If the tangent to the curve y = e x at a point ( c , e c ) and the normal to the parabola y 2 = 4 x at the point (1, 2) intersect at the same point on the x - axis, then the value of c is .....",
-    "numericalAnswer": "4",
-    "solutionSteps": [
-      "For $y^2 = 4x$, $\\frac{dy}{dx} = \\frac{2}{y} = 1$ at $(1, 2)$, so the normal has slope $-1$: $y - 2 = -(x - 1) \\Rightarrow x + y = 3$, meeting the $x$-axis at $(3, 0)$.",
-      "The tangent to $y = e^x$ at $(c, e^c)$ is $y - e^c = e^c(x - c)$; setting $y = 0$ gives its $x$-intercept as $x = c - 1$.",
-      "Equating the $x$-intercepts: $c - 1 = 3 \\Rightarrow c = 4$."
-    ],
-    "hinglishMentorNote": "Bhai, $y = e^x$ ke kisi bhi point $(c, e^c)$ par tangent ka $x$-intercept hamesha $c - 1$ hota hai — isko $3$ ke barabar rakhte hi $c = 4$ aa gaya!",
-    "shortcutTrick": "Tangent to $y = e^x$ at $(c, e^c)$ always cuts the $x$-axis at $(c - 1, 0)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-58-2020/q074_prompt.png"
   },
   {
     "id": "jee-math-derivatives-q140",
@@ -3825,7 +3207,7 @@
     "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The set of all real values lambda for which the function f ( x ) = ( 1 - cos 2 x ) . ( lambda + sin x ), x ( - pi pi 2 , 2 ) , has exactly one maxima and exactly one minima, is : 1 1 3 3",
+    "prompt": "The set of all real values lambda for which the function f ( x ) = ( 1 - cos 2 x ) . ( lambda + sin x ), x ( - pi pi 2 , 2 ) , has exactly one maxima and exactly one minima, is :",
     "options": [
       "1 1 ( - 2 , 2 ) - {0}",
       "3 3 ( - 2 , 2 )",
@@ -3865,7 +3247,8 @@
       "Setting $f'(c) = m$: $1 + \\ln c = \\frac{e}{e - 1} \\Rightarrow \\ln c = \\frac{1}{e - 1} \\Rightarrow c = e^{\\frac{1}{e - 1}}$, matching Option (B)."
     ],
     "hinglishMentorNote": "Bhai, ye literally Rolle's/Lagrange's Mean Value Theorem ka application hai — tangent ka slope chord ke slope ke barabar rakh kar $\\ln c$ nikalo!",
-    "shortcutTrick": "$f'(c) = \\frac{f(b)-f(a)}{b-a}$; $\\frac{d}{dx}(x\\ln x) = 1 + \\ln x$."
+    "shortcutTrick": "$f'(c) = \\frac{f(b)-f(a)}{b-a}$; $\\frac{d}{dx}(x\\ln x) = 1 + \\ln x$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-64-2020/q065_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q150",
@@ -4055,10 +3438,10 @@
     "difficulty": "Moderate",
     "prompt": "The length of the perpendicular from the origin, on normal to the curve, x 2 + 2 xy - 3 y 2 = 0 , at the point (2, 2) , is.",
     "options": [
+      "√2",
+      "4√2",
       "2",
-      "4 2",
-      "2",
-      "2 2"
+      "2√2 ∫ x t sin(10 t ) dt"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -4068,27 +3451,7 @@
     ],
     "hinglishMentorNote": "Bhai, $x^2+2xy-3y^2=0$ ek pair of lines $(x-y)(x+3y)=0$ hai — point $(2, 2)$ line $x = y$ par hai, toh normal seedha $x + y = 4$ hogi!",
     "shortcutTrick": "Distance from origin to $ax + by + c = 0$ is $\\frac{|c|}{\\sqrt{a^2+b^2}}$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-68-2020/q063_prompt.png"
-  },
-  {
-    "id": "jee-math-derivatives-q158",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 2) · Q158",
-    "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Let a line y = mx ( m > 0) , intersect the parabola, y = x , at a point P , other than the origin. Let the tangent to it a P , meet the x -axis at the point Q . If area ( deltaOP Q ) = 4 square unit, then m is equal to",
-    "numericalAnswer": "0.5",
-    "solutionSteps": [
-      "Solving $y = mx$ ($m > 0$) with $y^2 = x$ gives $P\\left(\\frac{1}{m^2}, \\frac{1}{m}\\right)$.",
-      "The tangent to $y^2 = x$ at $P$ is $y\\left(\\frac{1}{m}\\right) = \\frac{1}{2}\\left(x + \\frac{1}{m^2}\\right)$, which meets the $x$-axis ($y = 0$) at $Q\\left(-\\frac{1}{m^2}, 0\\right)$.",
-      "Area of $\\triangle OPQ = \\frac{1}{2} |OQ| \\cdot y_P = \\frac{1}{2} \\cdot \\frac{1}{m^2} \\cdot \\frac{1}{m} = \\frac{1}{2m^3} = 4 \\Rightarrow m^3 = \\frac{1}{8} \\Rightarrow m = 0.5$."
-    ],
-    "hinglishMentorNote": "Bhai, parabola $y^2 = 4ax$ ke kisi point $(x_1, y_1)$ par tangent hamesha $x$-axis ko $(-x_1, 0)$ par cut karti hai — isse $Q$ bina equation likhe mil jata hai!",
-    "shortcutTrick": "Tangent to $y^2 = 4ax$ at $(x_1, y_1)$ meets $x$-axis at $(-x_1, 0)$."
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-68-2020/q063_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q159",
@@ -4209,38 +3572,6 @@
     "shortcutTrick": "Shortest path $A \\to P(x\\text{-axis}) \\to B$ is collinear $A - P - B'$ where $B'$ is reflection of $B$."
   },
   {
-    "id": "jee-math-derivatives-q164",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 1) · Q164",
-    "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If the three normals drawn to the parabola, y 2 = 2 x pass through the point ( a , 0), a != 0 , then a must be greater than :",
-    "options": [
-      "1 2",
-      "- 1 2",
-      "-1",
-      "1"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "For parabola $y^2 = 2x$ ($4A = 2 \\Rightarrow A = \\frac{1}{2}$), any normal with slope $m$ is $y = mx - 2Am - Am^3$.",
-      "Passing through $(a, 0)$ gives $m(a - 2A - Am^2) = 0$, so besides $m = 0$, we need $Am^2 = a - 2A > 0$ for two more distinct real normals.",
-      "Thus $a > 2A = 1$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Bhai, parabola $y^2 = 4Ax$ ke axis $(a, 0)$ se teen distinct real normals tabhi aate hain jab $a > 2A$ ho — yahan $4A = 2 \\Rightarrow 2A = 1$!",
-    "shortcutTrick": "Three distinct normals from $(a, 0)$ to $y^2 = 4Ax \\iff a > 2A$.",
-    "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-72-2021/q66-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-72-2021/q66-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-72-2021/q66-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-72-2021/q66-opt3.png"
-    ]
-  },
-  {
     "id": "jee-math-derivatives-q165",
     "track": "JEE",
     "subject": "Mathematics",
@@ -4304,33 +3635,8 @@
       "Since $a > 1$, $a = 7$ and $b = \\int_0^7 (2t^2 - 15t + 10)\\,dt = -\\frac{413}{6}$, so $|a + 6b| = |7 - 413| = 406$."
     ],
     "hinglishMentorNote": "Bhai, integral function ka derivative nikalne ke liye integrate karne ki zaroorat nahi — seedha Leibniz rule se $y'(x)$ likho aur $a = 7$ nikalne ke baad hi $b$ integrate karo!",
-    "shortcutTrick": "If $y(x) = \\int_0^x f(t)\\,dt$, then tangent slope at $(a, b)$ is $f(a)$."
-  },
-  {
-    "id": "jee-math-derivatives-q168",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 2) · Q168",
-    "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let C be the locus of the mirror image of a point on the parabola y 2 = 4 x with respect to the line y = x . Then the equation of tangent to C at P (2, 1) is :",
-    "options": [
-      "x - y = 1",
-      "2 x + y = 5",
-      "x + 3 y = 5",
-      "x + 2 y = 4"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "The mirror image of a curve $f(x, y) = 0$ in the line $y = x$ is obtained by swapping $x$ and $y$, so $C$ is $x^2 = 4y$.",
-      "Differentiating $x^2 = 4y$ gives $2x = 4\\frac{dy}{dx} \\Rightarrow \\frac{dy}{dx}\\big|_{(2,1)} = 1$.",
-      "The tangent to $C$ at $P(2, 1)$ is $y - 1 = 1(x - 2) \\Rightarrow x - y = 1$, matching Option (A)."
-    ],
-    "hinglishMentorNote": "Bhai, $y = x$ mein reflection matlab bas $x$ aur $y$ ko interchange kar dena — $y^2 = 4x$ turant $x^2 = 4y$ ban jata hai!",
-    "shortcutTrick": "Reflection across $y = x$: swap $x \\leftrightarrow y$ in the curve equation."
+    "shortcutTrick": "If $y(x) = \\int_0^x f(t)\\,dt$, then tangent slope at $(a, b)$ is $f(a)$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-72-2021/q088_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q169",
@@ -4342,18 +3648,19 @@
     "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "sin 2 x 1 + cos 2 x cos 2 x The maximum value of f ( x ) = 1 + sin 2 x cos 2 x cos 2 x , x R is 2 sin x cos 2 x sin 2 x",
+    "prompt": "The maximum value of $f(x) = \\begin{vmatrix} \\sin^2 x & 1 + \\cos^2 x & \\cos 2x \\\\ 1 + \\sin^2 x & \\cos^2 x & \\cos 2x \\\\ \\sin^2 x & \\cos^2 x & \\sin 2x \\end{vmatrix}$, $x \\in \\mathbb{R}$, is:",
     "options": [
-      "7",
-      "3 4",
-      "5",
-      "5"
+      "$\\sqrt{7}$",
+      "$\\frac{3}{4}$",
+      "$\\sqrt{5}$",
+      "$5$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Using row operations $R_2 \\to R_2 - R_1$ and $R_1 \\to R_1 - R_3$ simplifies the determinant to a linear combination of $\\sin 2x$, $\\cos 2x$, and a constant.",
-      "Evaluating the simplified determinant gives $f(x) = 2 + 2\\sin 2x + \\cos 2x$ (or equivalent bounded trig form).",
-      "Computing the maximum using $a\\sin 2x + b\\cos 2x \\le \\sqrt{a^2 + b^2}$ yields $5$, matching Option (C)."
+      "Apply $C_1 \\to C_1 + C_2$: since $\\sin^2 x + \\cos^2 x = 1$, the first column becomes $(2, 2, 1)^T$.",
+      "Next apply $R_1 \\to R_1 - R_2$, giving first row $(0, 1, 0)$.",
+      "Expanding along $R_1$: $f(x) = -1\\begin{vmatrix} 2 & \\cos 2x \\\\ 1 & \\sin 2x \\end{vmatrix} = \\cos 2x - 2\\sin 2x$.",
+      "The maximum value of $a\\cos 2x + b\\sin 2x$ is $\\sqrt{a^2 + b^2} = \\sqrt{1^2 + (-2)^2} = \\sqrt{5}$, matching Option (C)."
     ],
     "hinglishMentorNote": "Bhai, determinant mein $\\sin^2 x$ aur $\\cos^2 x$ ko row subtraction se hatao aur phir $a\\sin 2x + b\\cos 2x$ ki max value $\\sqrt{a^2+b^2}$ se nikalo!",
     "shortcutTrick": "Reduce trig determinants by row differences, then bound $c + a\\sin\\theta + b\\cos\\theta \\le c + \\sqrt{a^2+b^2}$."
@@ -4455,7 +3762,7 @@
     ],
     "hinglishMentorNote": "Bhai, do non-intersecting circles ke beech minimum distance hamesha line joining centres ke along $d - r_1 - r_2$ hota hai!",
     "shortcutTrick": "Minimum distance between two disjoint circles $= C_1 C_2 - (r_1 + r_2)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-74-2021/q082_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-74-2021/q082_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q174",
@@ -4495,7 +3802,8 @@
       "Setting $z'(y) = \\frac{225}{2} - 7y = 0 \\Rightarrow y = \\frac{225}{14}$, giving $z_{\\max} = \\frac{(225/2)^2}{14} = \\frac{50625}{56} \\approx 904$."
     ],
     "hinglishMentorNote": "Bhai, quadratic objective $6xy + y^2$ ko maximize karne ke liye pehle check karo ki kaunsi linear constraint tighter hai, phir boundary par single variable quadratic banakar vertex nikal lo!",
-    "shortcutTrick": "Vertex of $Ay - By^2$ occurs at $y = \\frac{A}{2B}$ with max value $\\frac{A^2}{4B}$."
+    "shortcutTrick": "Vertex of $Ay - By^2$ occurs at $y = \\frac{A}{2B}$ with max value $\\frac{A^2}{4B}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-74-2021/q086_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q176",
@@ -4590,32 +3898,6 @@
     "shortcutTrick": "Divide plane normal ratios by their GCD to minimize $a^2+b^2+c^2+d^2$."
   },
   {
-    "id": "jee-math-derivatives-q180",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 2) · Q180",
-    "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "x 2 2 pi Let a tangent be drawn to the ellipse 27 + y = 1 at ( 3 3 cos theta , sin theta ) where theta ( 0, 2 ) . Then the value of theta such that the sum of intercepts on axes made by this tangent is minimum is equal to : pi pi",
-    "options": [
-      "pi 8",
-      "pi 4",
-      "pi 6",
-      "pi 3"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "The tangent to $\\frac{x^2}{27} + y^2 = 1$ at $(3\\sqrt{3}\\cos\\theta, \\sin\\theta)$ is $\\frac{x\\cos\\theta}{3\\sqrt{3}} + y\\sin\\theta = 1$.",
-      "The sum of $x$ and $y$ intercepts is $S(\\theta) = \\frac{3\\sqrt{3}}{\\cos\\theta} + \\frac{1}{\\sin\\theta}$ for $\\theta \\in (0, \\frac{\\pi}{2})$.",
-      "Setting $S'(\\theta) = \\frac{3\\sqrt{3}\\sin\\theta}{\\cos^2\\theta} - \\frac{\\cos\\theta}{\\sin^2\\theta} = 0$ gives $\\tan^3\\theta = \\frac{1}{3\\sqrt{3}} \\Rightarrow \\tan\\theta = \\frac{1}{\\sqrt{3}} \\Rightarrow \\theta = \\frac{\\pi}{6}$, matching Option (C)."
-    ],
-    "hinglishMentorNote": "Bhai, ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ par intercepts ka sum minimum hamesha $\\tan\\theta = \\sqrt{b/a}$ par hota hai — yahan $\\sqrt{1/(3\\sqrt{3})}$ ka cube root $\\frac{1}{\\sqrt{3}}$ hai!",
-    "shortcutTrick": "Min sum of intercepts on $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ occurs at $\\tan^3\\theta = \\frac{b}{a}$."
-  },
-  {
     "id": "jee-math-derivatives-q181",
     "track": "JEE",
     "subject": "Mathematics",
@@ -4636,32 +3918,6 @@
     "shortcutTrick": "Sum of coefficients of $P(x)$ is $P(1)$; odd terms integrate to $0$ on $[-1, 1]$."
   },
   {
-    "id": "jee-math-derivatives-q182",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 1) · Q182",
-    "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let the tangent to the parabola S : y 2 = 2 x at the point P (2, 2) meet the x - axis at Q and normal at it meet the parabola S at the point R . Then the area (in sq. units) of the triangle P QR is equal to: 25 35",
-    "options": [
-      "25 2",
-      "35 2",
-      "15 2",
-      "25"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "For parabola $y^2 = 2x$ ($a = \\frac{1}{2}$), the tangent at $P(2, 2)$ is $2y = x + 2$, which meets the $x$-axis at $Q(-2, 0)$.",
-      "The normal at $P$ (parameter $t_1 = 2$) meets the parabola again at $t_2 = -t_1 - \\frac{2}{t_1} = -3$, giving $R(\\frac{9}{2}, -3)$.",
-      "Area of $\\triangle PQR$ with $P(2,2), Q(-2,0), R(\\frac{9}{2}, -3)$ is $\\frac{1}{2}|2(0+3) - 2(-3-2) + \\frac{9}{2}(2-0)| = \\frac{25}{2}$, matching Option (A)."
-    ],
-    "hinglishMentorNote": "Bhai, normal jab parabola ko dubara cut kare toh parametric formula $t_2 = -t_1 - 2/t_1$ lagao — line aur parabola solve karne ka poora time bach jata hai!",
-    "shortcutTrick": "Normal at $t_1$ on $y^2=4ax$ meets the parabola again at $t_2 = -t_1 - \\frac{2}{t_1}$."
-  },
-  {
     "id": "jee-math-derivatives-q183",
     "track": "JEE",
     "subject": "Mathematics",
@@ -4671,7 +3927,7 @@
     "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 , if i = j Let A = [ a ij ] be a 3 x 3 matrix, where a ij = - x , if | i - j | = 1 2 x + 1 , otherwise Let a function f : R -> R be defined as f ( x ) =det ( A ) . Then the sum of maximum and minimum values of f on R is equal to: 20 88",
+    "prompt": "1 , if i = j Let A = [ a ij ] be a 3 x 3 matrix, where a ij = - x , if | i - j | = 1 2 x + 1 , otherwise Let a function f : R -> R be defined as f ( x ) =det ( A ) . Then the sum of maximum and minimum values of f on R is equal to:",
     "options": [
       "20 - 27",
       "88 27",
@@ -4790,7 +4046,7 @@
     ],
     "hinglishMentorNote": "Bhai, cubic $y = x^3$ par $(a, a^3)$ ka tangent curve ko hamesha $(-2a, -8a^3)$ par cut karta hai — section formula lagate hi $-2a^3$ mil jata hai!",
     "shortcutTrick": "Tangent to $y = x^3$ at $(a, a^3)$ meets it again at $(-2a, -8a^3)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-81-2021/q073_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-81-2021/q073_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q188",
@@ -4837,7 +4093,7 @@
     ],
     "hinglishMentorNote": "Bhai, aise MCQ mein sabse pehle point $P$ ko options mein put karke check karo kaunse curve par lie karta hai — aadhe options toh wahin eliminate ho jaate hain!",
     "shortcutTrick": "Check point membership first, then apply $T = 0$ ($xx_1 + 9yy_1 = 9$).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-82-2021/q070_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-82-2021/q070_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q190",
@@ -4889,7 +4145,8 @@
       "Thus $(a, b, c) = (1, 1, 0)$, matching Option (C)."
     ],
     "hinglishMentorNote": "Bhai, 'tangent at origin is $y=x$' se do cheezein ek saath milti hain: curve $(0,0)$ se pass karta hai ($c=0$) aur $y'(0)=1$ ($b=1$)!",
-    "shortcutTrick": "Tangent $y = mx$ at $(0, 0) \\implies f(0) = 0$ and $f'(0) = m$."
+    "shortcutTrick": "Tangent $y = mx$ at $(0, 0) \\implies f(0) = 0$ and $f'(0) = m$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-82-2021/q072_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q192",
@@ -4977,37 +4234,11 @@
     "hinglishMentorNote": "Bhai, complex number lines ko $z = x + iy$ daal kar turant Cartesian lines mein badal lo — phir dono normals ke intersection se centre aur tangent se distance = radius!",
     "shortcutTrick": "Convert $az + \\bar{a}\\bar{z} + c = 0$ to Cartesian form via $z = x + iy$.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-83-2021/q62-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-83-2021/q62-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-83-2021/q62-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-83-2021/q62-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-83-2021/q62-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-83-2021/q62-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-83-2021/q62-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-83-2021/q62-opt3.webp"
     ]
-  },
-  {
-    "id": "jee-math-derivatives-q196",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2021 (25 Feb Shift 1) · Q196",
-    "yearTag": "JEE Main 2021 (25 Feb Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A tangent is drawn to the parabola y 2 = 6 x which is perpendicular to the line 2 x + y = 1 . Which of the following points does NOT lie on it?",
-    "options": [
-      "(0, 3)",
-      "(4, 5)",
-      "(5, 4)",
-      "(-6, 0)"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "For parabola $y^2 = 6x$ ($a = \\frac{3}{2}$), a tangent perpendicular to $2x + y = 1$ (slope $-2$) has slope $m = \\frac{1}{2}$.",
-      "Its equation is $y = mx + \\frac{a}{m} = \\frac{1}{2}x + 3 \\Rightarrow x - 2y + 6 = 0$.",
-      "Testing $(5, 4)$ gives $5 - 8 + 6 = 3 \\ne 0$, so $(5, 4)$ does not lie on it, matching Option (C)."
-    ],
-    "hinglishMentorNote": "Bhai, question mein 'does NOT lie on it' pucha hai — jaldbaazi mein pehla option satisfy hote hi tick mat kar dena, chaaron options check karna!",
-    "shortcutTrick": "Tangent of slope $m$ to $y^2 = 4ax$ is $y = mx + \\frac{a}{m}$."
   },
   {
     "id": "jee-math-derivatives-q197",
@@ -5045,18 +4276,18 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The minimum value of f ( x ) = a a x + a 1- a x , where a , x R and a > 0 , is equal to:",
+    "prompt": "The minimum value of $f(x) = a^{a^x} + a^{1 - a^x}$, where $a, x \\in \\mathbb{R}$ and $a > 0$, is equal to:",
     "options": [
-      "a + 1",
-      "2 a",
-      "1 a + a",
-      "2 a"
+      "$a + 1$",
+      "$2a$",
+      "$a + \\frac{1}{a}$",
+      "$2\\sqrt{a}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
       "Since $a > 0$, both $a^{a^x} > 0$ and $a^{1 - a^x} > 0$ for all $x \\in \\mathbb{R}$.",
-      "Applying AM-GM gives $f(x) = a^{a^x} + a^{1 - a^x} \\ge 2\\sqrt{a^{a^x} \\cdot a^{1 - a^x}} = 2\\sqrt{a}$.",
-      "Equality holds when $a^x = \\frac{1}{2}$ (which is achievable for $a \\ne 1$, and for $a=1$, $f(x)=2=2\\sqrt{1}$), matching Option (D)."
+      "By the AM-GM inequality, $f(x) = a^{a^x} + a^{1 - a^x} \\ge 2\\sqrt{a^{a^x} \\cdot a^{1 - a^x}} = 2\\sqrt{a}$.",
+      "Equality holds when $a^x = \\frac{1}{2}$ (for $a \\ne 1$, and for $a = 1$, $f(x) = 2 = 2\\sqrt{1}$), matching Option (D)."
     ],
     "hinglishMentorNote": "Bhai, $a^{t} + a^{1-t}$ mein exponents ka sum constant ($1$) hai, toh AM-GM lagate hi variable $x$ gayab ho jata hai aur seedha $2\\sqrt{a}$ milta hai!",
     "shortcutTrick": "By AM-GM, $a^t + a^{k-t} \\ge 2 a^{k/2}$ for $a > 0$."
@@ -5071,7 +4302,7 @@
     "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let = 3 sin + 10 sin + 6 sin - 3 , - , . Then, is : 6 2",
+    "prompt": "Let = 3 sin + 10 sin + 6 sin - 3 , - , . Then, is :",
     "options": [
       "6 2 increasing in - , 6 2",
       "decreasing in 0 , 2",
@@ -5105,7 +4336,8 @@
       "Thus $r = \\frac{18}{\\pi + 4}$, so the circle's circumference is $\\frac{36\\pi}{\\pi + 4} = \\frac{k\\pi}{\\pi + 4} \\Rightarrow (\\pi + 4)k = 36$ (matching numerical answer $36$)."
     ],
     "hinglishMentorNote": "Bhai, square aur circle ke total area ko minimize karne par hamesha square ki side $x = 2r$ (diameter ke barabar) aati hai — isse bina calculus ke bhi $4(2r) + 2\\pi r = 36$ se answer aa jata hai!",
-    "shortcutTrick": "Min sum of areas of square + circle for fixed perimeter occurs when square side $=$ circle diameter ($x = 2r$)."
+    "shortcutTrick": "Min sum of areas of square + circle for fixed perimeter occurs when square side $=$ circle diameter ($x = 2r$).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-87-2021/q088_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q201",
@@ -5189,7 +4421,7 @@
     "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let slope of the tangent line to a curve at any point P ( x , y ) be given by x . If the curve intersects the line x + 2 y = 4 at x = -2 , then the value of y , for which the point (3, y ) lies on the curve, is : 4 18",
+    "prompt": "Let slope of the tangent line to a curve at any point P ( x , y ) be given by x . If the curve intersects the line x + 2 y = 4 at x = -2 , then the value of y , for which the point (3, y ) lies on the curve, is :",
     "options": [
       "4 - 3",
       "18 35",
@@ -5203,7 +4435,8 @@
       "Substitute $x = 3$ into the resulting curve equation to get $y = -\\frac{19}{18}$, matching Option (C)."
     ],
     "hinglishMentorNote": "Bhai, tangent slope diya ho toh wo simple ODE ban jaati hai! Intersection point $(-2, 3)$ nikal ke constant $C$ fix karo aur $x=3$ put kar do.",
-    "shortcutTrick": "Curve intersection with $x + 2y = 4$ at $x = -2$ immediately gives the initial condition $y(-2) = 3$."
+    "shortcutTrick": "Curve intersection with $x + 2y = 4$ at $x = -2$ immediately gives the initial condition $y(-2) = 3$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-90-2021/q076_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q205",
@@ -5215,7 +4448,7 @@
     "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Let L be a common tangent line to the curves 4 x 2 + 9 y 2 = 36 and (2 x ) + (2 y ) = 31 . Then the square of the slope of the line L is ______. 18 18 2",
+    "prompt": "Let L be a common tangent line to the curves 4 x 2 + 9 y 2 = 36 and (2 x ) + (2 y ) = 31 . Then the square of the slope of the line L is ______.",
     "numericalAnswer": "3",
     "solutionSteps": [
       "Tangent to the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ with slope $m$ is $y = mx \\pm \\sqrt{9m^2 + 4}$.",
@@ -5243,33 +4476,8 @@
       "Comparing with the given condition $a - 2\\sqrt{2}b = 3$ gives $3b = 0 \\implies b = 0, a = 3$, so $a^2 + b^2 + ab = 9$."
     ],
     "hinglishMentorNote": "Ek hi point se saari normals sirf circle ki pass hoti hain! Bas radius equate karke centre $(a, b)$ nikal lo.",
-    "shortcutTrick": "Normals at all points concurrent at $(a, b) \\implies$ curve is a circle centred at $(a, b)$."
-  },
-  {
-    "id": "jee-math-derivatives-q207",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q207",
-    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If two tangents drawn from a point P to the parabola y 2 = 16 ( x - 3 ) are at right angles, then the locus of point P is:",
-    "options": [
-      "x + 4 = 0",
-      "x + 2 = 0",
-      "x + 3 = 0",
-      "x + 1 = 0"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "The locus of points from which two perpendicular tangents can be drawn to a parabola is its directrix.",
-      "For $y^2 = 16(x - 3)$, we have $4a = 16 \\implies a = 4$ and vertex $(3, 0)$.",
-      "Thus the directrix is $x - 3 = -a = -4 \\implies x + 1 = 0$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Perpendicular tangents ka locus matlab director circle—aur parabola ke liye director circle uski directrix hi hoti hai!",
-    "shortcutTrick": "Director locus of $y^2 = 4a(x - h)$ is its directrix $x - h + a = 0$."
+    "shortcutTrick": "Normals at all points concurrent at $(a, b) \\implies$ curve is a circle centred at $(a, b)$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-90-2021/q088_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q208",
@@ -5502,26 +4710,6 @@
     "shortcutTrick": "$\\frac{\\text{Area}(\\triangle QAB)}{\\text{Area}(\\triangle PAB)} = \\frac{L^2}{r^2} = \\frac{S_1}{r^2}$."
   },
   {
-    "id": "jee-math-derivatives-q218",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 2) · Q218",
-    "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "A tangent line is drawn at the point 2 , - 4 on the parabola 2 = 8 . If the line is also tangent to the circle 2 + 2 = , then is equal to .",
-    "numericalAnswer": "2",
-    "solutionSteps": [
-      "Tangent to parabola $y^2 = 8x$ at $(2, -4)$ using $T = 0$ is $y(-4) = 4(x + 2) \\implies x + y + 2 = 0$.",
-      "Since this line is also tangent to the circle $x^2 + y^2 = a$, the perpendicular distance from $(0, 0)$ to $x + y + 2 = 0$ equals the radius $\\sqrt{a}$.",
-      "Hence $\\sqrt{a} = \\frac{|0 + 0 + 2|}{\\sqrt{1^2 + 1^2}} = \\sqrt{2} \\implies a = 2$."
-    ],
-    "hinglishMentorNote": "Point parabola par hi diya hai $(2, -4)$, toh seedha $T = 0$ lagao aur centre $(0,0)$ se perpendicular distance ko radius ke barabar kar do!",
-    "shortcutTrick": "Tangent at $(x_1, y_1)$ on $y^2 = 4ax$ is $yy_1 = 2a(x + x_1)$; equate distance from origin to circle radius."
-  },
-  {
     "id": "jee-math-derivatives-q219",
     "track": "JEE",
     "subject": "Mathematics",
@@ -5687,7 +4875,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The curve = 3 + 2 + + 5 touches the -axis at the point - 2 , 0 and cuts the -axis at the point $\\mathrm{Q}$, where ' is equal to 3 . Then the local maximum value of is 27 29",
+    "prompt": "The curve = 3 + 2 + + 5 touches the -axis at the point - 2 , 0 and cuts the -axis at the point $\\mathrm{Q}$, where ' is equal to 3 . Then the local maximum value of is:",
     "options": [
       "27 4",
       "29 4",
@@ -5701,7 +4889,8 @@
       "Adding gives $4a = -2 \\implies a = -\\frac{1}{2}, b = -\\frac{3}{4}$. Then $y'(x) = -\\frac{3}{2}(x+2)(x-1) = 0$ gives local max at $x = 1$ with $y(1) = \\frac{27}{4}$, matching Option (A)."
     ],
     "hinglishMentorNote": "Curve $x$-axis ko $(-2, 0)$ par touch kare toh do equations milti hain: $y(-2) = 0$ aur $y'(-2) = 0$!",
-    "shortcutTrick": "Tangency at $(-2, 0)$ gives both $y(-2)=0$ and $y'(-2)=0$ to solve $a, b$ in seconds."
+    "shortcutTrick": "Tangency at $(-2, 0)$ gives both $y(-2)=0$ and $y'(-2)=0$ to solve $a, b$ in seconds.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-99-2022/q072_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q226",
@@ -5756,32 +4945,6 @@
     "shortcutTrick": "$\\min(|z - z_1|^2 + |z - z_2|^2) = \\frac{1}{2}|z_1 - z_2|^2$."
   },
   {
-    "id": "jee-math-derivatives-q228",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 2) · Q228",
-    "yearTag": "JEE Main 2022 (25 Jul Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The tangents at the points A (1, 3) and B (1, -1) on the parabola y 2 - 2 x - 2 y = 1 meet at the point P . Then 2 the area (in unit ) of the triangle P AB is:",
-    "options": [
-      "4",
-      "6",
-      "7",
-      "8"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Rewrite the parabola as $(y - 1)^2 = 2(x + 1)$. Points $A(1, 3)$ and $B(1, -1)$ share $x = 1$, so chord $AB$ has length $4$.",
-      "Tangent at $A(1, 3)$ is $(y - 1)(2) = (x + 1) \\implies x - 2y + 5 = 0$.",
-      "By symmetry, $P$ lies on the axis $y = 1$, giving $P(-3, 1)$. Distance from $P$ to $AB$ ($x = 1$) is $4$, so $\\text{Area}(\\triangle PAB) = \\frac{1}{2} \\times 4 \\times 4 = 8$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Agar chord $AB$ axis ke perpendicular ho ($x = 1$), toh tangents ka intersection $P$ seedha axis ($y = 1$) par milega—sirf ek tangent likhna kaafi hai!",
-    "shortcutTrick": "For symmetric points $(x_0, y_0 \\pm d)$ on a parabola, $P$ lies on the axis and area $= \\frac{1}{2} \\cdot 2d \\cdot |x_0 - x_P|$."
-  },
-  {
     "id": "jee-math-derivatives-q229",
     "track": "JEE",
     "subject": "Mathematics",
@@ -5806,7 +4969,7 @@
     ],
     "hinglishMentorNote": "Direct proportionality mein constant $k$ lena mat bhoolna! Phir $(1, 2)$ aur $(8, 1)$ se $A$ aur $k$ dono turant nikal aate hain.",
     "shortcutTrick": "$\\frac{dy}{dx} = k\\frac{y}{x} \\implies y = A x^k$; power-law interpolation gives $y(1/8) = 4$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-100-2022/q076_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-100-2022/q076_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q230",
@@ -5827,32 +4990,6 @@
     ],
     "hinglishMentorNote": "Greatest integer function $[\\cdot]$ wale questions mein jump points check karna zaroori hai, par yahan $x = 7/5$ par $|5x-7|=0$ aur $[x^2+2x]=4$ dono minimum par hain!",
     "shortcutTrick": "Check $f$ at the zero of $|5x-7|$ ($x=1.4$) for min and at the right endpoint $x=2$ for max."
-  },
-  {
-    "id": "jee-math-derivatives-q231",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q231",
-    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If = 1 + 1 and = 2 + 2 , 1 != 2 are two common tangents of circle + = 2 and parabola 2 = , then the value of 8 1 2 is equal to",
-    "options": [
-      "3 2 - 4",
-      "6 2 - 4",
-      "- 5 + 6 2",
-      "3 + 4 2"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Write the tangent to the parabola $y^2 = 4ax$ in slope form: $y = mx + \\frac{a}{m}$.",
-      "Apply the tangency condition to the circle $x^2 + y^2 = 2$: the perpendicular distance from $(0, 0)$ to $mx - y + \\frac{a}{m} = 0$ equals $\\sqrt{2}$, yielding a quadratic in $m^2$.",
-      "Solve for the two slopes $m_1, m_2$ and corresponding intercepts $c_1, c_2$ to get $3\\sqrt{2} - 4$, matching Option (A)."
-    ],
-    "hinglishMentorNote": "Circle aur parabola ke common tangents ke liye hamesha parabola ki slope-form tangent $y = mx + a/m$ use karo aur circle ke centre se distance $= r$ kar do.",
-    "shortcutTrick": "Tangent $y = mx + a/m$ to parabola is tangent to $x^2+y^2=r^2$ iff $a^2 = r^2 m^2(1+m^2)$."
   },
   {
     "id": "jee-math-derivatives-q232",
@@ -5881,58 +5018,6 @@
     "shortcutTrick": "Recognize the exact derivative on the LHS to integrate directly before testing $f''(x)$."
   },
   {
-    "id": "jee-math-derivatives-q233",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q233",
-    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let = be the solution of the differential equation + 1 ' - = e 3 2 + 1 , with 0 = . Then, the point 3 4 = - for the curve = is 3",
-    "options": [
-      "3 not a critical point",
-      "a point of local minima",
-      "a point of local maxima",
-      "a point of inflection"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Divide $(x + 1)y' - y = e^{3x}(x + 1)^2$ by $(x + 1)^2$ to get $\\frac{d}{dx}\\left(\\frac{y}{x + 1}\\right) = e^{3x}$.",
-      "Integrate: $\\frac{y}{x + 1} = \\frac{e^{3x}}{3} + C$. Using $y(0) = \\frac{1}{3}$ gives $C = 0$, so $y(x) = \\frac{(x + 1)e^{3x}}{3}$.",
-      "Differentiate: $y'(x) = \\frac{e^{3x}(3x + 4)}{3}$, which vanishes at $x = -\\frac{4}{3}$ and changes sign from $-$ to $+$, so $x = -\\frac{4}{3}$ is a point of local minima (Option B)."
-    ],
-    "hinglishMentorNote": "Quotient rule reverse mein lagana seekho: $\\frac{(x+1)y' - y}{(x+1)^2} = \\frac{d}{dx}\\left(\\frac{y}{x+1}\\right)$! Isse integrating factor nikalne ka time bachta hai.",
-    "shortcutTrick": "$\\frac{(x+1)y' - y}{(x+1)^2} = \\left(\\frac{y}{x+1}\\right)'$; sign of $y'$ at $x = -4/3$ goes $- \\to +$ (local min)."
-  },
-  {
-    "id": "jee-math-derivatives-q234",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 2) · Q234",
-    "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If the line = 4 + , > 0 , is the tangent to the parabola = - 2 at the point and is the vertex of the parabola, then the slope of the line through and is 3 26",
-    "options": [
-      "3 2",
-      "26 9",
-      "2 5 2",
-      "9 23 6"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Equate the derivative of the parabola to the tangent slope $4$ to locate the point of tangency $A$ (using $c > 0$ to fix the branch/sign).",
-      "Find the vertex $B$ of the parabola by setting its derivative to $0$ (completing the square).",
-      "Compute the slope of line $AB$ using $\\frac{y_B - y_A}{x_B - x_A}$, which equals $\\frac{5}{2}$, matching Option (C)."
-    ],
-    "hinglishMentorNote": "Line $y = 4x + c$ tangent ho toh curve ka $y' = 4$ karke seedha point $A$ mil jaata hai, aur vertex $B$ par $y' = 0$ hota hai!",
-    "shortcutTrick": "Point of tangency satisfies $y'(x_A) = 4$ and vertex satisfies $y'(x_B) = 0$."
-  },
-  {
     "id": "jee-math-derivatives-q235",
     "track": "JEE",
     "subject": "Mathematics",
@@ -5942,7 +5027,7 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Let = - 1 - 2 - 3 + - 3 , . If and are respectively the number of points of local minimum and local maximum of in the interval 0 , 4 , then + is equal to _____. 1 49",
+    "prompt": "Let = - 1 - 2 - 3 + - 3 , . If and are respectively the number of points of local minimum and local maximum of in the interval 0 , 4 , then + is equal to _____.",
     "numericalAnswer": "3",
     "solutionSteps": [
       "Locate all critical points in $(0, 4)$ where $f'(x) = 0$ or $f'(x)$ does not exist (non-differentiable corner points of modulus terms).",
@@ -5988,7 +5073,7 @@
     "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If dx + 2 y tan x = sin x , 0 < x < 2 and y ( 3 ) = 0 , then the maximum value of y ( x ) is 1 3",
+    "prompt": "If dx + 2 y tan x = sin x , 0 < x < 2 and y ( 3 ) = 0 , then the maximum value of y ( x ) is:",
     "options": [
       "1 8",
       "3 4",
@@ -6014,7 +5099,7 @@
     "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let E 1 , E 2 , E 3 be three mutually exclusive events such that P ( E 1 ) = 6 , P ( E 2 ) = 8 and P ( E 3 ) = 2 . If the maximum and minimum values of p are p 1 and p 2 then ( p 1 + p 2 ) is equal to: 2 5",
+    "prompt": "Let E 1 , E 2 , E 3 be three mutually exclusive events such that P ( E 1 ) = 6 , P ( E 2 ) = 8 and P ( E 3 ) = 2 . If the maximum and minimum values of p are p 1 and p 2 then ( p 1 + p 2 ) is equal to:",
     "options": [
       "2 3",
       "5 3",
@@ -6029,26 +5114,6 @@
     ],
     "hinglishMentorNote": "Mutually exclusive events mein sirf $0 \\le P(E_i) \\le 1$ hi nahi, balki $\\sum P(E_i) \\le 1$ wali condition bhi lagani hoti hai!",
     "shortcutTrick": "Intersect $0 \\le P(E_i) \\le 1$ with $\\sum P(E_i) \\le 1$ to get the exact $[p_2, p_1]$ bounds."
-  },
-  {
-    "id": "jee-math-derivatives-q239",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 1) · Q239",
-    "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Let the function f ( x ) = 2 x 2 - log e x , x > 0 , be decreasing in (0, a ) and increasing in ( a , 4) . A tangent to the parabola y 2 = 4 ax at a point P on it passes through the point (8 a , 8 a - 1) but does not pass through the point 1 x y ( - a , 0 ) . If the equation of the normal at P is alpha + beta = 1 , then alpha + beta is equal to 1 2 n 1 2",
-    "numericalAnswer": "45",
-    "solutionSteps": [
-      "Differentiate $f(x) = 2x^2 - \\ln x$: $f'(x) = 4x - \\frac{1}{x} = \\frac{4x^2 - 1}{x}$, which is negative on $(0, 1/2)$ and positive on $(1/2, \\infty)$, so $a = \\frac{1}{2}$.",
-      "The parabola is $y^2 = 4ax = 2x$ (focal parameter $a' = 1/2$). Tangent at $P\\left(\\frac{t^2}{2}, t\\right)$ is $ty = x + \\frac{t^2}{2}$; passing through $(8a, 8a - 1) = (4, 3)$ gives $t^2 - 6t + 8 = 0 \\implies t = 2, 4$.",
-      "Rejecting the point whose tangent passes through $(-1/2, 0)$ / using the valid branch $t = 4$ gives $P(8, 4)$ and normal $4x + y = 36$, i.e., $\\frac{x}{9} + \\frac{y}{36} = 1 \\implies \\alpha + \\beta = 9 + 36 = 45$."
-    ],
-    "hinglishMentorNote": "Parabola $y^2 = 4ax$ mein $a = 1/2$ rakhne par $y^2 = 2x$ banta hai—ab iska apna focal parameter $1/2$ hai, isliye parametric point $(t^2/2, t)$ dhyan se lena!",
-    "shortcutTrick": "Critical point of $2x^2 - \\ln x$ gives $a = 1/2$; normal at $P(8, 4)$ has intercepts $\\alpha = 9, \\beta = 36$."
   },
   {
     "id": "jee-math-derivatives-q240",
@@ -6077,38 +5142,6 @@
     "shortcutTrick": "Tangent to $y = x^2$ is $y = mx - m^2/4$; impose $\\Delta = 0$ on the second parabola."
   },
   {
-    "id": "jee-math-derivatives-q241",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 2) · Q241",
-    "yearTag": "JEE Main 2022 (26 Jul Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The acute angle between the pair of tangents drawn to the ellipse 2 2 + 3 2 = 5 from the point 1 , 3 is - 1 16 - 1 24",
-    "options": [
-      "- 1 16 tan 7 5",
-      "- 1 24 tan 7 5",
-      "- 1 32 tan 7 5",
-      "3 + 8 5 - 1 tan 35"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Ellipse $\\frac{x^2}{5/2} + \\frac{y^2}{5/3} = 1$; tangent from $(1, 3)$ with slope $m$ is $y = mx + (3 - m)$.",
-      "Apply tangency condition $c^2 = a^2 m^2 + b^2$: $(3 - m)^2 = \\frac{5}{2}m^2 + \\frac{5}{3} \\implies 9m^2 + 36m - 44 = 0$.",
-      "Using $m_1 + m_2 = -4$ and $m_1 m_2 = -\\frac{44}{9}$, $\\tan\\theta = \\left|\\frac{m_1 - m_2}{1 + m_1 m_2}\\right| = \\frac{8\\sqrt{5}/3}{35/9} = \\frac{24}{7\\sqrt{5}}$, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Pair of tangents ka angle nikalne ke liye slopes $m_1, m_2$ alag-alag mat nikalo—direct $m_1 + m_2$ aur $m_1 m_2$ se $|m_1 - m_2|$ nikal lo!",
-    "shortcutTrick": "$\\tan\\theta = \\frac{\\sqrt{(m_1+m_2)^2 - 4m_1 m_2}}{|1 + m_1 m_2|}$ directly from the slope quadratic.",
-    "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-104-2022/q66-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-104-2022/q66-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-104-2022/q66-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-104-2022/q66-opt3.png"
-    ]
-  },
-  {
     "id": "jee-math-derivatives-q242",
     "track": "JEE",
     "subject": "Mathematics",
@@ -6133,7 +5166,7 @@
     ],
     "hinglishMentorNote": "Shortest distance between two curves hamesha common normal ke along hoti hai! Circle ka normal matlab centre $(1, -1)$ se pass hone wali line.",
     "shortcutTrick": "Normal to $y = x^2$ through $(1, -1)$ gives $2t^3 + 3t - 1 = 0$; check sign change on $(1/4, 1/2)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-104-2022/q073_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-104-2022/q073_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q243",
@@ -6266,32 +5299,6 @@
     "shortcutTrick": "Differentiate $S = 76x^2 + 3\\pi r^2 = k$ and $V = 40x^3 + \\frac{2}{3}\\pi r^3$ wrt $x$ to eliminate $dr/dx$."
   },
   {
-    "id": "jee-math-derivatives-q248",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 2) · Q248",
-    "yearTag": "JEE Main 2022 (26 Jun Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If y = y ( x ) is the solution of the differential equation x dx + 2 y = xe x , y (1) = 0 then the local maximum value of the function z ( x ) = x 2 y ( x ) - e x , x R is",
-    "options": [
-      "1 - e",
-      "0",
-      "2 1",
-      "4 e - e"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Multiply $x\\frac{dy}{dx} + 2y = xe^x$ by $x$ to write $\\frac{d}{dx}(x^2 y) = x^2 e^x$.",
-      "Integrate by parts: $x^2 y = (x^2 - 2x + 2)e^x + C$. Using $y(1) = 0$ gives $C = -e$, so $z(x) = x^2 y - e^x = (x - 1)^2 e^x - e$.",
-      "Differentiate: $z'(x) = (x - 1)(x + 1)e^x = 0 \\implies x = \\pm 1$. Sign of $z'$ goes $+ \\to -$ at $x = -1$, giving local max $z(-1) = \\frac{4}{e} - e$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Integration by parts mein $(x^2 - 2x + 2)e^x$ mein se $e^x$ minus karne par $(x-1)^2 e^x$ banta hai—kitna clean simplify hua!",
-    "shortcutTrick": "$\\int x^2 e^x dx = (x^2 - 2x + 2)e^x$; $z'(x) = (x^2-1)e^x$ peaks at $x = -1$."
-  },
-  {
     "id": "jee-math-derivatives-q249",
     "track": "JEE",
     "subject": "Mathematics",
@@ -6318,32 +5325,6 @@
     "shortcutTrick": "For a triangle with all angles $< 120^\\circ$, Fermat sum $v_0^2 = \\frac{a^2 + b^2 + c^2 + 4\\sqrt{3}\\Delta}{2}$."
   },
   {
-    "id": "jee-math-derivatives-q250",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2022 (27 Jul Shift 1) · Q250",
-    "yearTag": "JEE Main 2022 (27 Jul Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let P ( a , b ) be a point on the parabola y 2 = 8 x such that the tangent at P passes through the centre of the circle x 2 + y 2 - 10 x - 14 y + 65 = 0 . Let A be the product of all possible values of a and B be the product of all possible values of b . Then the value of A + B is equal to",
-    "options": [
-      "0",
-      "25",
-      "40",
-      "65"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Centre of the circle $x^2 + y^2 - 10x - 14y + 65 = 0$ is $(5, 7)$.",
-      "Tangent to $y^2 = 8x$ at $P(a, b)$ is $by = 4(x + a)$. Passing through $(5, 7)$ gives $7b = 20 + 4a$.",
-      "Using $b^2 = 8a \\implies 4a = \\frac{b^2}{2}$, we get $b^2 - 14b + 40 = 0 \\implies b = 4, 10$ ($B = 40$) and $a = 2, \\frac{25}{2}$ ($A = 25$). Thus $A + B = 25 + 40 = 65$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Quadratic $b^2 - 14b + 40 = 0$ se $b$ ke roots solve kiye bina bhi $B = b_1 b_2 = 40$ aur $A = \\frac{(b_1 b_2)^2}{64} = 25$ direct Vieta's formulas se mil jaata hai!",
-    "shortcutTrick": "From $b^2 - 14b + 40 = 0$, $B = b_1 b_2 = 40$ and $A = \\frac{b_1^2 b_2^2}{64} = \\frac{1600}{64} = 25$."
-  },
-  {
     "id": "jee-math-derivatives-q251",
     "track": "JEE",
     "subject": "Mathematics",
@@ -6362,7 +5343,7 @@
     ],
     "hinglishMentorNote": "Vertical tangent ($\\frac{dx}{dy} = 0$) check karte waqt hamesha check karo ki numerator $9y - 2$ saath mein zero toh nahi ho raha—yahan dono points par non-zero hai!",
     "shortcutTrick": "Horizontal tangent $\\implies \\frac{dy}{dx} = 0$; vertical tangent $\\implies \\frac{dx}{dy} = 0$ (and $\\frac{dy}{dx}$ numerator $\\ne 0$).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-107-2022/q088_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-107-2022/q088_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q252",
@@ -6382,7 +5363,8 @@
       "Points of contact are $x_1 = -\\frac{a_1^2 m}{c} = -\\frac{8}{5}$ and $x_2 = -\\frac{a_2^2 m}{c} = -\\frac{84}{5}$, so $|2x_1 + x_2| = \\left|-\\frac{16}{5} - \\frac{84}{5}\\right| = 20$."
     ],
     "hinglishMentorNote": "Line 4th quadrant se na guzre, iske liye slope $m > 0$ aur $y$-intercept $c > 0$ hona zaroori hai! Point of contact ke liye $x_1 = -\\frac{a^2 m}{c}$ direct use karo.",
-    "shortcutTrick": "Tangent $y = mx + c$ touches $\\frac{x^2}{a^2} \\pm \\frac{y^2}{b^2} = 1$ at $x = -\\frac{a^2 m}{c}$."
+    "shortcutTrick": "Tangent $y = mx + c$ touches $\\frac{x^2}{a^2} \\pm \\frac{y^2}{b^2} = 1$ at $x = -\\frac{a^2 m}{c}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-108-2022/q083_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q253",
@@ -6402,7 +5384,8 @@
       "Wet curved surface area $S = \\pi r l = \\frac{15\\pi}{16}h^2 \\implies \\frac{dS}{dt} = \\frac{15\\pi}{8}h\\frac{dh}{dt} = \\frac{15\\pi}{8}(4)\\left(\\frac{2}{3\\pi}\\right) = 5$ m$^2$/hr."
     ],
     "hinglishMentorNote": "Cone ke related-rates questions mein saari variables ($r$ aur $l$) ko pehle $h$ ke terms mein convert kar lo—ek hi variable mein differentiate karna bahut easy hota hai!",
-    "shortcutTrick": "Express $r = h\\tan\\theta, l = h\\sec\\theta$ so both $V \\propto h^3$ and $S \\propto h^2$ depend only on $h$."
+    "shortcutTrick": "Express $r = h\\tan\\theta, l = h\\sec\\theta$ so both $V \\propto h^3$ and $S \\propto h^2$ depend only on $h$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-108-2022/q087_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q254",
@@ -6544,7 +5527,7 @@
     "yearTag": "JEE Main 2022 (28 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The function f ( x ) = xe , x R , is 1 1",
+    "prompt": "The function f ( x ) = xe , x R , is:",
     "options": [
       "1 increasing in ( - 2 , 1 )",
       "1 decreasing in ( 2 , 2 )",
@@ -6585,26 +5568,6 @@
     ],
     "hinglishMentorNote": "Options mein $\\cos^{-1}$ dikhe toh ghabrana mat—bas right triangle bana ke $\\tan^{-1}(\\sqrt{2})$ ko $\\cos^{-1}(1/\\sqrt{3})$ mein convert kar lena!",
     "shortcutTrick": "$\\tan^{-1}(\\sqrt{2}) = \\cos^{-1}(1/\\sqrt{3})$ via a $1$-$\\sqrt{2}$-$\\sqrt{3}$ right triangle."
-  },
-  {
-    "id": "jee-math-derivatives-q261",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 2) · Q261",
-    "yearTag": "JEE Main 2022 (28 Jul Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Two tangent lines l 1 and l 2 are drawn from the point (2, 0) to the parabola 2 y = - x . If the lines l 1 and l 2 are 2 2 2 also tangent to the circle ( x - 5) + y = r , then 17 r is equal to",
-    "numericalAnswer": "9",
-    "solutionSteps": [
-      "Write the parabola $2y^2 = -x$ as $y^2 = -\\frac{1}{2}x$ ($a = -\\frac{1}{8}$). Its tangent of slope $m$ is $y = mx - \\frac{1}{8m}$.",
-      "Since it passes through $(2, 0)$: $0 = 2m - \\frac{1}{8m} \\implies m^2 = \\frac{1}{16} \\implies m = \\pm\\frac{1}{4}$, giving tangents $x \\mp 4y - 2 = 0$.",
-      "These lines touch $(x - 5)^2 + y^2 = r^2$, so $r = \\frac{|5 - 2|}{\\sqrt{1^2 + 4^2}} = \\frac{3}{\\sqrt{17}} \\implies 17r^2 = 9$."
-    ],
-    "hinglishMentorNote": "Parabola $2y^2 = -x$ ko standard form $y^2 = 4ax$ mein laane ke liye $2$ se divide karna mat bhoolna ($a = -1/8$)! Wahin se exact slope $m = \\pm 1/4$ milta hai.",
-    "shortcutTrick": "Tangent $y = mx - \\frac{1}{8m}$ through $(2, 0)$ gives $m = \\pm 1/4$; distance from $(5, 0)$ gives $r^2 = 9/17$."
   },
   {
     "id": "jee-math-derivatives-q262",
@@ -6670,7 +5633,8 @@
       "Area of $\\triangle OPQ$ with $O(0, 0), P(1, 5), Q(6, 4)$ is $\\frac{1}{2}|1(4) - 6(5)| = 13$."
     ],
     "hinglishMentorNote": "Cubic equation solve karne se pehle chote integer values ($x_0 = 0, \\pm 1, 2$) hit-and-trial se check kar liya karo—yahan $x_0 = 1$ turant match kar gaya!",
-    "shortcutTrick": "Test $x_0 = 1$ in the normal-slope equation: $\\frac{5-4}{1-6} = -\\frac{1}{5} = -\\frac{1}{4(1)+1}$, giving $P(1, 5)$."
+    "shortcutTrick": "Test $x_0 = 1$ in the normal-slope equation: $\\frac{5-4}{1-6} = -\\frac{1}{5} = -\\frac{1}{4(1)+1}$, giving $P(1, 5)$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-113-2022/q089_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q265",
@@ -6696,7 +5660,14 @@
       "Using $y(\\pi/4) = 0$ gives $C = -2\\sqrt{2}$, so $\\int_0^{\\pi/2} (2\\cos x - 2\\sqrt{2}\\cos^2 x)\\,dx = 2 - 2\\sqrt{2}\\cdot\\frac{\\pi}{4} = 2 - \\frac{\\pi}{\\sqrt{2}}$, matching Option (B)."
     ],
     "hinglishMentorNote": "$\\int_0^{\\pi/2} \\cos^2 x\\,dx = \\frac{\\pi}{4}$ direct yaad rakhne se definite integral 2 second mein solve ho jaata hai!",
-    "shortcutTrick": "IF $= \\sec^2 x$ gives $y = 2\\cos x - 2\\sqrt{2}\\cos^2 x$; use $\\int_0^{\\pi/2} \\cos^2 x\\,dx = \\frac{\\pi}{4}$."
+    "shortcutTrick": "IF $= \\sec^2 x$ gives $y = 2\\cos x - 2\\sqrt{2}\\cos^2 x$; use $\\int_0^{\\pi/2} \\cos^2 x\\,dx = \\frac{\\pi}{4}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-114-2022/q077_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-114-2022/q77-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-114-2022/q77-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-114-2022/q77-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-114-2022/q77-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-derivatives-q266",
@@ -6717,7 +5688,7 @@
     ],
     "hinglishMentorNote": "Aise logic questions mein ek-ek karke variable fix karo aur check karo ki saari 9 statements ek saath true ho rahi hain ya nahi!",
     "shortcutTrick": "Assign truth values to satisfy the most restrictive clauses first; all 9 hold simultaneously.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-114-2022/q085_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-114-2022/q085_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q267",
@@ -6821,7 +5792,7 @@
     "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A wire of length 22m is to be cut into two pieces. One of the pieces is to be made into a square and the other into an equilateral triangle. Then, the length of the side of the equilateral triangle, so that the combined area of the square and the equilateral triangle is minimum, is 22 66",
+    "prompt": "A wire of length 22m is to be cut into two pieces. One of the pieces is to be made into a square and the other into an equilateral triangle. Then, the length of the side of the equilateral triangle, so that the combined area of the square and the equilateral triangle is minimum, is:",
     "options": [
       "22 9+4 3",
       "66 9+4 3",
@@ -6908,26 +5879,6 @@
     ],
     "hinglishMentorNote": "Determinant mein $R_1 \\to R_1 - R_2$ aur $R_2 \\to R_2 - R_3$ lagate hi majority $\\sin^2 x, \\cos^2 x$ terms cancel ho jaate hain!",
     "shortcutTrick": "Subtract adjacent rows to collapse the $3\\times 3$ trig determinant before optimizing on $[\\pi/6, \\pi/3]$."
-  },
-  {
-    "id": "jee-math-derivatives-q275",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q275",
-    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Let the tangent to the curve 2 + 2 - 4 + 9 = 0 at the point 1 , 3 on it meet the - axis at . Let the line passing through and parallel to the line - 3 = 6 meet the parabola 2 = 4 at . If lies on the line 2 2 - 3 = 8 , then is equal to _ _ _ _ _ _ _ .",
-    "numericalAnswer": "292",
-    "solutionSteps": [
-      "Find the tangent to the given curve at $(1, 3)$ and determine its $x$-intercept $A(x_A, 0)$.",
-      "Write the line through $A$ parallel to $x - 3y = 6$ (slope $\\frac{1}{3}$) and intersect it with $y^2 = 4x$ and $2x - 3y = 8$ to locate $B$.",
-      "Compute the required distance/expression to obtain $292$."
-    ],
-    "hinglishMentorNote": "Step-by-step coordinates nikalte jao: pehle $A$ ($y=0$ rakh ke), phir $B$ (line aur parabola solve karke), aur phir final value!",
-    "shortcutTrick": "Chain the intercepts: tangent at $(1, 3) \\to x$-intercept $A \\to$ parallel line $\\to$ point $B$."
   },
   {
     "id": "jee-math-derivatives-q276",
@@ -7143,7 +6094,8 @@
       "By AM-GM, $16\\tan^2\\theta + 9\\cot^2\\theta \\ge 2\\sqrt{144} = 24$, so $AB_{\\min} = \\sqrt{25 + 24} = 7$."
     ],
     "hinglishMentorNote": "Ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ke axes-intercept tangent segment ki minimum length hamesha $a + b$ hoti hai—yahan $4 + 3 = 7$!",
-    "shortcutTrick": "Min length of tangent segment of $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ between coordinate axes is $a + b$."
+    "shortcutTrick": "Min length of tangent segment of $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ between coordinate axes is $a + b$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-133-2023/q086_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q285",
@@ -7196,7 +6148,7 @@
     ],
     "hinglishMentorNote": "Quartic equation ke real roots count karne ke liye $y''(x) = 0$ nikal ke local max/min par sign check karo—exact roots nikalne ki zaroorat nahi!",
     "shortcutTrick": "Normal slope $-1/90 \\implies$ tangent slope $90$; count sign changes of $y' - 90$ via $y'' = 0$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-139-2023/q074_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-139-2023/q074_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q287",
@@ -7280,7 +6232,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If 5 + 4 = 2 - 2 , != 0 and = 9 2 , then is strictly increasing in: 1 1 1 1",
+    "prompt": "If 5 + 4 = 2 - 2 , != 0 and = 9 2 , then is strictly increasing in:",
     "options": [
       "1 1 0 , ,",
       "1 1 - , 0 ,",
@@ -7367,26 +6319,6 @@
     ],
     "hinglishMentorNote": "Do square roots ka sum hamesha concave function hota hai, isliye uska minimum hamesha domain ke endpoints par hi milega!",
     "shortcutTrick": "Concave function $\\sqrt{ax+b} + \\sqrt{c-dx}$ attains max at $f'(x) = 0$ and min at domain endpoints."
-  },
-  {
-    "id": "jee-math-derivatives-q294",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q294",
-    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Let y = y ( x ) be the solution of the differential equation ( x + y + 2) dx = dy , y (0) = -2 . Let the maximum pi and minimum values of the function y = y ( x ) in [ 0, 3 ] be alpha and beta , respectively. If (3 alpha + pi ) 2 + beta 2 = gamma + 3, gamma , Z , then gamma + equals ______",
-    "numericalAnswer": "31",
-    "solutionSteps": [
-      "Rewrite $(x + y + 2)\\,dx = dy$ as $\\frac{dy}{dx} - y = x + 2$ with integrating factor $e^{-x}$.",
-      "Integrate: $y e^{-x} = -(x + 3)e^{-x} + C$. Using $y(0) = -2$ gives $C = 1$, so $y(x) = e^x - x - 3$.",
-      "On $\\left[0, \\frac{\\pi}{3}\\right]$, $y'(x) = e^x - 1 \\ge 0$ (strictly increasing), so $\\beta = y(0) = -2$ and $\\alpha = y\\left(\\frac{\\pi}{3}\\right)$, yielding $\\gamma + \\delta = 31$."
-    ],
-    "hinglishMentorNote": "$y'(x) = e^x - 1 \\ge 0$ for all $x \\ge 0$, matlab function strictly increasing hai—so $\\beta = y(0)$ aur $\\alpha = y(\\pi/3)$ bina kisi doubt ke!",
-    "shortcutTrick": "$y(x) = e^x - x - 3$ is strictly increasing on $[0, \\pi/3]$ since $y'(x) = e^x - 1 \\ge 0$."
   },
   {
     "id": "jee-math-derivatives-q295",
@@ -7485,32 +6417,6 @@
     ],
     "hinglishMentorNote": "Maximum distance nikalte waqt check karo ki $PC$ line ko aage badhane par point upper semicircle ($y \\ge 0$) par aata hai ya nahi—nahi aata, isliye max $(2, 0)$ par milega!",
     "shortcutTrick": "Upper semicircle $(x-4)^2+y^2=4$: min dist$^2$ to $(7,4)$ is $(5-2)^2=9$; max dist$^2$ is at $(2,0) \\implies 41$."
-  },
-  {
-    "id": "jee-math-derivatives-q299",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-derivatives",
-    "chapterName": "Application of Derivatives (AOD & Tangents)",
-    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 1) · Q299",
-    "yearTag": "JEE Main 2024 (06 Apr Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let C be the circle of minimum area touching the parabola y = 6 - x and the lines y = 3| x | . Then, which one of the following points lies on the circle C ?",
-    "options": [
-      "(1, 2)",
-      "(1, 1)",
-      "(2, 2)",
-      "(2, 4)"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "By symmetry about the $y$-axis, circle $C$ has centre $(0, k)$ and radius $r$. Tangency to $y = \\sqrt{3}|x|$ gives $r = \\frac{k}{2} \\implies k = 2r$.",
-      "For the minimum-area circle touching $y = 6 - x^2$ and $y = \\sqrt{3}|x|$, solving the tangency / vertex condition gives $r = 2, k = 4$, i.e., $x^2 + (y - 4)^2 = 4$.",
-      "Testing the options on $x^2 + (y - 4)^2 = 4$: $(2, 4)$ gives $2^2 + (4 - 4)^2 = 4$, matching Option (D)."
-    ],
-    "hinglishMentorNote": "Symmetry se centre $(0, 2r)$ aate hi options test karke bhi check kiya ja sakta hai ki kaunsa point $x^2 + (y-2r)^2 = r^2$ par baithta hai!",
-    "shortcutTrick": "Symmetry + tangency to $y = \\sqrt{3}|x|$ forces centre $(0, 2r)$; test $(2, 4)$ gives $r = 2$."
   },
   {
     "id": "jee-math-derivatives-q300",
@@ -7836,7 +6742,8 @@
       "Maximum area $A(3) = 54(3) - 2(27) = 108$, matching Option (D)."
     ],
     "hinglishMentorNote": "Symmetry ki wajah se base seedha $2x$ aur height $y$ ho jaati hai, isliye Area $A = x \\cdot y$ likh kar single variable mein differentiate karna bahut fast hai.",
-    "shortcutTrick": "For a symmetric triangle $(0,0), (\\pm x, y)$ on $y = c - kx^2$, $A = x(c - kx^2)$ is maximized at $x = \\sqrt{c/(3k)}$."
+    "shortcutTrick": "For a symmetric triangle $(0,0), (\\pm x, y)$ on $y = c - kx^2$, $A = x(c - kx^2)$ is maximized at $x = \\sqrt{c/(3k)}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-159-2024/q066_prompt.webp"
   },
   {
     "id": "jee-math-derivatives-q313",

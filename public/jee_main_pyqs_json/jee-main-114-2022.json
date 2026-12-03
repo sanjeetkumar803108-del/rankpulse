@@ -730,17 +730,21 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Consider the following statements : (A) The principal quantum number ' n ' is a positive integer with values of ' n = 1, 2, 3, … ' (B) The azimuthal quantum number ' l ' for a given ' n ' (principal quantum number) can have values as ' l ' = 0, 1, 2, … . n has (2 n + 1) values. (C) Magnetic orbital quantum number ' m ' for a particular ' l ' (azimuthal quantum number) has (2l + 1) values. (D) ± 1 are the two possible orientations of electron spin. 2 (E) For l = 5 , there will be a total of 9 orbital Which of the above statements are correct?",
+    "prompt": "Consider the following statements:\n(A) The principal quantum number $n$ is a positive integer with values $n = 1, 2, 3, \\dots$\n(B) The azimuthal quantum number $l$ for a given $n$ (principal quantum number) can have values $l = 0, 1, 2, \\dots, n$ and has $(2n + 1)$ values.\n(C) Magnetic orbital quantum number $m$ for a particular $l$ (azimuthal quantum number) has $(2l + 1)$ values.\n(D) $\\pm \\frac{1}{2}$ are the two possible orientations of electron spin.\n(E) For $l = 5$, there will be a total of $9$ orbitals.\nWhich of the above statements are correct?",
     "options": [
-      "(A), (B) & (C)",
-      "(A), (C), (D)& (E)",
-      "(A), (C) & (D)",
-      "(A), (B), (C) & (D)"
+      "(A), (B) and (E)",
+      "(A), (C), (D) and (E)",
+      "(A), (C) and (D)",
+      "(A), (B), (C) and (D)"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2022 (28 Jun Shift 2) (Question 32).",
-      "Verified NTA Answer Key: Option (3)."
+      "(A) True: $n = 1, 2, 3, \\dots$ (positive integers).",
+      "(B) False: $l$ takes values from $0$ to $n - 1$ (a total of $n$ values, not $2n + 1$).",
+      "(C) True: $m_l$ has $(2l + 1)$ values ranging from $-l$ to $+l$.",
+      "(D) True: $m_s = \\pm \\frac{1}{2}$ are the two possible spin orientations.",
+      "(E) False: for $l = 5$, the number of orbitals is $2l + 1 = 11$ (not $9$).",
+      "Hence, statements (A), (C) and (D) are correct."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2022 (28 Jun Shift 2) ka authentic Official CBT Question #32 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"

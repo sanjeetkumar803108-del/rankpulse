@@ -34,7 +34,7 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List I with List II List I List II A Angular momentum I [ ML 2 T −2 ] B Torque II [ ML −2 T −2 ] C Stress III [ ML 2 T −1 ] [ ML −1 T −2 ] D Pressure gradient IV Choose the correct answer from the options given below :",
+    "prompt": "Match List I with List II A Angular momentum I [ ML 2 T −2 ] B Torque II [ ML −2 T −2 ] C Stress III [ ML 2 T −1 ] [ ML −1 T −2 ] D Pressure gradient IV Choose the correct answer from the options given below :",
     "options": [
       "A-I, B-IV, C-III, D-II",
       "A-III, B-I, C-IV, D-II",
@@ -347,7 +347,7 @@
     "prompt": "Considering a group of positive charges, which of the following statements is correct?",
     "options": [
       "Net potential of the system cannot be zero at a",
-      "Net potential of the system at a point can be zero point but net electric field can be zero at that but net electric field can't be zero at that point point",
+      "Net potential of the system at a point can be zero point but net electric field can be zero at that but net electric field can't be zero at that point",
       "Both the net potential and the net field can be",
       "Both the net potential and the net electric field zero at a point cannot be zero at a point"
     ],
@@ -535,7 +535,7 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Match List I and List II List I List II A Microwaves I Physiotherapy B UV rays II Treatment of cancer C Infra-red rays III Lasik eye surgery D X-rays IV Aircraft navigation Choose the correct answer from the option given below:",
+    "prompt": "Match List I and List II A Microwaves I Physiotherapy B UV rays II Treatment of cancer C Infra-red rays III Lasik eye surgery D X-rays IV Aircraft navigation Choose the correct answer from the option given below:",
     "options": [
       "A-II, B-IV, C-III, D-I",
       "A-IV, B-I, C-II, D-III",
@@ -1161,7 +1161,7 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List I with List II List I List II A Physisorption I Single Layer Adsorption B Chemisorption II 20 − 40 kJ mol −1 Fe(s) C N 2 (g) + 3H 2 (g) → 2 NH 3 (g) III Chromatography D Analytical Application or Adsorption IV Heterogeneous catalysis Choose the correct answer from the options given below:",
+    "prompt": "Match List I with List II A Physisorption I Single Layer Adsorption B Chemisorption II 20 − 40 kJ mol −1 Fe(s) C N 2 (g) + 3H 2 (g) → 2 NH 3 (g) III Chromatography D Analytical Application or Adsorption IV Heterogeneous catalysis Choose the correct answer from the options given below:",
     "options": [
       "A-III, B-IV, C-I, D-II",
       "A-II, B-III, C-I, D-IV",
@@ -1565,7 +1565,7 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The set of all values of a 2 for which the line x + y = 0 bisects two distinct chords drawn from a point P ( 1+ a , 1− a ) on the circle 2 x 2 + 2 y 2 − ( 1 + a ) x − ( 1 − a ) y = 0 , is equal to : 2 2",
+    "prompt": "The set of all values of a 2 for which the line x + y = 0 bisects two distinct chords drawn from a point P ( 1+ a , 1− a ) on the circle 2 x 2 + 2 y 2 − ( 1 + a ) x − ( 1 − a ) y = 0 , is equal to :",
     "options": [
       "(8, ∞)",
       "(0, 4]",
@@ -1797,17 +1797,19 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Let ( a , b ) ⊂ (0, 2 π ) be the largest interval for which sin −1 (sin θ ) − cos −1 (sin θ ) > 0, θ ∈ (0, 2 π ) , holds . If αx 2 + βx + sin −1 ( x 2 − 6 x + 10 ) + cos −1 ( x 2 − 6 x + 10 ) = 0 and α − β = b − a , then α is equal to;",
+    "prompt": "Let $(a, b) \\subset (0, 2\\pi)$ be the largest interval for which $\\sin^{-1}(\\sin\\theta) - \\cos^{-1}(\\sin\\theta) > 0$, $\\theta \\in (0, 2\\pi)$, holds. If $\\alpha x^2 + \\beta x + \\sin^{-1}(x^2 - 6x + 10) + \\cos^{-1}(x^2 - 6x + 10) = 0$ and $\\alpha - \\beta = b - a$, then $\\alpha$ is equal to :",
     "options": [
-      "π",
-      "π 8 48",
-      "π",
-      "π 16 12"
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi}{48}$",
+      "$\\frac{\\pi}{16}$",
+      "$\\frac{\\pi}{12}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2023 (31 Jan Shift 2) (Question 78).",
-      "Verified NTA Answer Key: Option (4)."
+      "Using $\\sin^{-1}(u) + \\cos^{-1}(u) = \\frac{\\pi}{2}$, the inequality becomes $2\\sin^{-1}(\\sin\\theta) - \\frac{\\pi}{2} > 0 \\implies \\sin^{-1}(\\sin\\theta) > \\frac{\\pi}{4}$.",
+      "For $\\theta \\in (0, 2\\pi)$, $\\sin^{-1}(\\sin\\theta) > \\frac{\\pi}{4} \\iff \\sin\\theta > \\frac{1}{\\sqrt{2}} \\iff \\theta \\in \\left(\\frac{\\pi}{4}, \\frac{3\\pi}{4}\\right)$. Thus $a = \\frac{\\pi}{4}$, $b = \\frac{3\\pi}{4}$, and $b - a = \\frac{\\pi}{2}$.",
+      "For $\\sin^{-1}(x^2 - 6x + 10) + \\cos^{-1}(x^2 - 6x + 10)$ to be defined, $(x - 3)^2 + 1 \\le 1$, which holds only at $x = 3$, giving $\\frac{\\pi}{2}$.",
+      "Substituting $x = 3$ gives $9\\alpha + 3\\beta + \\frac{\\pi}{2} = 0 \\implies 3\\alpha + \\beta = -\\frac{\\pi}{6}$. Adding $\\alpha - \\beta = \\frac{\\pi}{2}$ yields $4\\alpha = \\frac{\\pi}{3} \\implies \\alpha = \\frac{\\pi}{12}$ (Option D)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2023 (31 Jan Shift 2) ka authentic Official CBT Question #78 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"

@@ -14,7 +14,7 @@
       "Both statement (I) and statement (II) are correct",
       "Statement (I) is correct but statement (II) is incorrect",
       "Both statement (I) and statement (II) are incorrect",
-      "Statement (I) is incorrect but statement (II) is Statement (I) is incorrect but statement (II) is correct correct"
+      "Statement (I) is incorrect but statement (II) is Statement (I) is incorrect but statement (II) is correct"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -1409,17 +1409,18 @@
     "yearTag": "JEE Main 2024",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "z 1 −2 z 2 If z 1 , z 2 are two distinct complex number such that 1 = 2 , then 2 − z 1 z ¯ 2",
+    "prompt": "If $z_1, z_2$ are two distinct complex numbers such that $\\left|\\frac{z_1 - 2z_2}{\\frac{1}{2} - z_1 \\bar{z}_2}\\right| = 2$, then :",
     "options": [
-      "z lies on a circle of radius 1 and z lies on a",
-      "both z and z lie on the same circle. both z and 1 2 2 1 2 1 circle of radius 1 . z 2 lie on the same circle.",
-      "either z lies on a circle of radius 1 or z lies on",
-      "either z lies on a circle of radius 1 or z lies on a 1 2 2 1 2 a circle of radius 1 . circle of radius 1 . 2"
+      "$z_1$ lies on a circle of radius $1$ and $z_2$ lies on a circle of radius $\\frac{1}{2}$.",
+      "both $z_1$ and $z_2$ lie on the same circle.",
+      "either $z_1$ lies on a circle of radius $\\frac{1}{2}$ or $z_2$ lies on a circle of radius $1$.",
+      "either $z_1$ lies on a circle of radius $1$ or $z_2$ lies on a circle of radius $\\frac{1}{2}$."
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2024 (06 Apr Shift 2) (Question 61).",
-      "Verified NTA Answer Key: Option (4)."
+      "Cross-multiplying gives $|z_1 - 2z_2| = |1 - 2z_1\\bar{z}_2|$. Squaring both sides yields $(z_1 - 2z_2)(\\bar{z}_1 - 2\\bar{z}_2) = (1 - 2z_1\\bar{z}_2)(1 - 2\\bar{z}_1 z_2)$.",
+      "Expanding and cancelling $-2z_1\\bar{z}_2 - 2\\bar{z}_1 z_2$ on both sides gives $|z_1|^2 + 4|z_2|^2 = 1 + 4|z_1|^2|z_2|^2$.",
+      "Factorizing gives $(|z_1|^2 - 1)(1 - 4|z_2|^2) = 0$, so either $|z_1| = 1$ or $|z_2| = \\frac{1}{2}$ (Option D)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2024 (06 Apr Shift 2) ka authentic Official CBT Question #61 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -1589,7 +1590,7 @@
     "yearTag": "JEE Main 2024",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "lim n →∞ 3 3 3 2 2 2 is equal to : (1 +2 +⋯⋯+ n )−(1 +2 +⋯⋯+ n ) 2 1",
+    "prompt": "lim n →∞ 3 3 3 2 2 2 is equal to : (1 +2 +⋯⋯+ n )−(1 +2 +⋯⋯+ n )",
     "options": [
       "3",
       "3",
@@ -1701,17 +1702,18 @@
     "yearTag": "JEE Main 2024",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Suppose for a differentiable function h , h (0) = 0, h",
+    "prompt": "Suppose for a differentiable function $h$, $h(0) = 0$, $h(1) = 1$ and $h'(0) = h'(1) = 2$. If $g(x) = h(e^x)e^{h(x)}$, then $g'(0)$ is equal to :",
     "options": [
-      "= 1 and h ′ (0) = h ′ (1) = 2 . If g( x ) = h (e x )e h ( x ) , then g ′ (0) is equal to: (1) 5",
-      "4",
-      "8",
-      "3 1 2 x 1"
+      "$5$",
+      "$4$",
+      "$8$",
+      "$3$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2024 (06 Apr Shift 2) (Question 72).",
-      "Verified NTA Answer Key: Option (2)."
+      "Differentiating $g(x) = h(e^x)e^{h(x)}$ using the product and chain rules gives $g'(x) = h'(e^x)e^x e^{h(x)} + h(e^x)e^{h(x)}h'(x)$.",
+      "At $x = 0$, $e^0 = 1$, $h(0) = 0$, $h(1) = 1$, $h'(0) = 2$, and $h'(1) = 2$.",
+      "Thus $g'(0) = h'(1)\\cdot 1 \\cdot e^0 + h(1)\\cdot e^0 \\cdot h'(0) = 2 + 2 = 4$ (Option B)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2024 (06 Apr Shift 2) ka authentic Official CBT Question #72 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"

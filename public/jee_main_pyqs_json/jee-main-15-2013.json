@@ -9,7 +9,7 @@
     "yearTag": "JEE Main 2013",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Let [∈ 0 ] denote the dimensional formula of the permittivity of vacuum. If M = mass, L = length, T = time and A = electric current, then : −1 2 −1 −2 −1 2 −1",
+    "prompt": "Let [∈ 0 ] denote the dimensional formula of the permittivity of vacuum. If M = mass, L = length, T = time and A = electric current, then :",
     "options": [
       "[∈ 0 ] = [ M L T A ]",
       "[∈ 0 ] = [ M L T A ]",
@@ -267,17 +267,18 @@
     "yearTag": "JEE Main 2013",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "An ideal gas enclosed in a vertical cylindrical container supports a freely moving piston of mass M . The piston and the cylinder have equal cross-sectional area A . When the piston is in equilibrium, the volume of the gas is V 0 and its pressure is M 0 . The piston is slightly displaced from the equilibrium position and released. Assuming that the system is completely isolated from its surrounding, the piston executes a simple harmonic motion with frequency [Assume the system is in space.]",
+    "prompt": "An ideal gas enclosed in a vertical cylindrical container supports a freely moving piston of mass $M$. The piston and the cylinder have equal cross-sectional area $A$. When the piston is in equilibrium, the volume of the gas is $V_0$ and its pressure is $P_0$. The piston is slightly displaced from the equilibrium position and released. Assuming that the system is completely isolated from its surroundings, the piston executes a simple harmonic motion with frequency [Assume the system is in space.] :",
     "options": [
-      "1 A 2 γ P 0",
-      "1 MV 0 √ . 2 π √ A γ P . 2 π MV 0 0 1 A γ P 0 1 V 0 MP 0",
-      "2 π V M",
-      "2 π 2 . 0 A γ"
+      "$\\frac{1}{2\\pi} \\sqrt{\\frac{A^2 \\gamma P_0}{M V_0}}$",
+      "$\\frac{1}{2\\pi} \\sqrt{\\frac{A \\gamma P_0}{M V_0}}$",
+      "$\\frac{1}{2\\pi} \\frac{A \\gamma P_0}{M V_0}$",
+      "$\\frac{1}{2\\pi} \\frac{V_0 M P_0}{A^2 \\gamma}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2013 (07 Apr Offline) (Question 11).",
-      "Verified NTA Answer Key: Option (1)."
+      "Since the system is completely isolated, any small displacement $x$ of the piston undergoes an adiabatic process: $P V^\\gamma = \\text{constant} \\implies \\Delta P = -\\gamma P_0 \\frac{\\Delta V}{V_0} = -\\frac{\\gamma P_0 A}{V_0} x$.",
+      "The restoring force on the piston is $F = A \\Delta P = -\\frac{A^2 \\gamma P_0}{V_0} x$, giving effective spring constant $k = \\frac{A^2 \\gamma P_0}{V_0}$.",
+      "Hence, the frequency of SHM is $f = \\frac{1}{2\\pi} \\sqrt{\\frac{k}{M}} = \\frac{1}{2\\pi} \\sqrt{\\frac{A^2 \\gamma P_0}{M V_0}}$ (Option A)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2013 (07 Apr Offline) ka authentic Official CBT Question #11 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"

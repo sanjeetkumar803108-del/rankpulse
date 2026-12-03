@@ -36,7 +36,7 @@
     "yearTag": "RE-NEET 2026",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Consider a fixed uniformly charged insulating sphere with radius and total charge . A point charge ( ) with mass is released from rest at a distance of from the centre of the charged sphere. When the point charge reaches the surface of the sphere, its speed is: ( is the permittivity of vacuum, neglect gravitational forces).",
+    "prompt": "Consider a fixed uniformly charged insulating sphere with radius R and total charge Q. A point charge q (with mass m) is released from rest at a distance of 2R from the centre of the charged sphere. When the point charge reaches the surface of the sphere, its speed is: (ε₀ is the permittivity of vacuum, neglect gravitational forces).",
     "numericalAnswer": "√(Qq / 3πε₀mR)",
     "solutionSteps": [
       "Potential of sphere: V_surface = kQ/R and V_3R = kQ/(3R).",
@@ -79,32 +79,6 @@
     "hinglishMentorNote": "Nuclear reaction ka Q-value nikalne ke liye mass defect Δm ko 931.5 MeV se multiply karke keV mein convert karo. Isliye Option (B) bilkul sahi answer hai.",
     "shortcutTrick": "Q (MeV) = Δm (in u) × 931.5",
     "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q170_prompt.webp"
-  },
-  {
-    "id": "neet-phy-gravitation-q4",
-    "track": "NEET",
-    "subject": "Physics",
-    "chapterId": "neet-phy-gravitation",
-    "chapterName": "Gravitation",
-    "ncertRef": "Official RE-NEET 2026 · Q4",
-    "yearTag": "RE-NEET 2026",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of the following measurements require 'index correction'?",
-    "options": [
-      "Measurement of speed of sound using",
-      "Measurement of resistance of a wire",
-      "Measurement of gravitational",
-      "Measurement of focal length of lenses"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Index correction accounts for the zero error between needle tip and optical centre/pole on an optical bench.",
-      "It is applied in measuring focal length of lenses and mirrors.",
-      "Correct: Option (D)."
-    ],
-    "hinglishMentorNote": "Optical bench par lens ya mirror ki focal length nikalte waqt observed aur actual distance ka difference index correction hota hai. Isliye Option (D) bilkul sahi answer hai.",
-    "shortcutTrick": "Index correction = Actual distance - Observed distance (Optical bench/focal length)"
   },
   {
     "id": "neet-phy-gravitation-q5",
@@ -156,26 +130,6 @@
     ]
   },
   {
-    "id": "neet-phy-gravitation-q7",
-    "track": "NEET",
-    "subject": "Physics",
-    "chapterId": "neet-phy-gravitation",
-    "chapterName": "Gravitation",
-    "ncertRef": "Official NEET 2024 · Q7",
-    "yearTag": "NEET 2024",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "NAND gate (B) NOR gate (C) OR gate (D) AND gate",
-    "numericalAnswer": "AND gate",
-    "solutionSteps": [
-      "Evaluate the output of the referenced logic gate truth table.",
-      "Output is 1 only when all inputs are 1, and 0 otherwise, which is an AND gate.",
-      "Final Answer: AND gate."
-    ],
-    "hinglishMentorNote": "Jab output sirf tabhi HIGH (1) ho jab saare inputs HIGH hon, toh woh AND gate hota hai.",
-    "shortcutTrick": "Y = A · B => HIGH only when A = 1 and B = 1 (AND gate)"
-  },
-  {
     "id": "neet-phy-gravitation-q8",
     "track": "NEET",
     "subject": "Physics",
@@ -194,7 +148,13 @@
       "Final Answer: 5GMm / 6R."
     ],
     "hinglishMentorNote": "Surface se r = R + h orbit mein bhejne ke liye final total energy (-GMm/2r) minus initial potential energy (-GMm/R) karo.",
-    "shortcutTrick": "ΔE = GMm(1/R - 1/2r), where r = R + h"
+    "shortcutTrick": "ΔE = GMm(1/R - 1/2r), where r = R + h",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q194_A.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q194_B.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q194_C.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q194_D.webp"
+    ]
   },
   {
     "id": "neet-phy-gravitation-q9",
@@ -233,7 +193,7 @@
     "yearTag": "NEET 2023",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Two bodies of mass and are placed at a distance . The gravitational potential on the line joining the bodies where the gravitational field equals zero, will be ( gravitational constant) : , . P Y Q P D F",
+    "prompt": "Two bodies of mass and are placed at a distance .The gravitational potential on the line\njoining the bodies where the gravitational field equals zero, will be( gravitational constant) :",
     "numericalAnswer": "−16Gm / R",
     "solutionSteps": [
       "Null point where field is zero: Gm/x² = G(9m)/(R − x)² ⇒ x = R/4 from mass m (and 3R/4 from 9m).",
@@ -241,7 +201,13 @@
       "Final Answer: −16Gm / R."
     ],
     "hinglishMentorNote": "Jahan gravitational field zero hota hai, wahan dono masses ke potentials add ho jaate hain (scalar sum).",
-    "shortcutTrick": "V_null = -(G/d)(√m₁ + √m₂)²"
+    "shortcutTrick": "V_null = -(G/d)(√m₁ + √m₂)²",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q151_A.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q151_B.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q151_C.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q151_D.webp"
+    ]
   },
   {
     "id": "neet-phy-gravitation-q13",
@@ -253,7 +219,7 @@
     "yearTag": "NEET 2023",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "A satellite is orbiting just above the surface of the earth with period . If is the density of the earth and is the universal constant of gravitation, the quantity represents : , . P Y Q P D F",
+    "prompt": "A satellite is orbiting just above the surface of the earth with period .If is the density of the earth\nand is the universal constant of gravitation, the quantity represents :",
     "numericalAnswer": "T²",
     "solutionSteps": [
       "For a satellite orbiting just above Earth's surface: T = 2π√(R³ / GM).",
@@ -262,7 +228,13 @@
       "Final Answer: T²."
     ],
     "hinglishMentorNote": "Near-surface satellite ka time period sirf Earth ki density ρ par depend karta hai, radius par nahi.",
-    "shortcutTrick": "T² = 3π/(Gρ) => ρ = 3π/(GT²)"
+    "shortcutTrick": "T² = 3π/(Gρ) => ρ = 3π/(GT²)",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q154_A.png",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q154_B.png",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q154_C.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q154_D.png"
+    ]
   },
   {
     "id": "neet-phy-gravitation-q15",
@@ -301,7 +273,7 @@
     "yearTag": "NEET 2022 Phase 1",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Physics In the given nuclear reaction, the element X is , . P Y Q P D F",
+    "prompt": "· Physics\nIn the given nuclear reaction, the element X is",
     "numericalAnswer": "²²₁₀Ne",
     "solutionSteps": [
       "Nuclear reaction: ²²₁₁Na → ᴬ_Z X + e⁺ + ν.",
@@ -309,7 +281,13 @@
       "Final Answer: ²²₁₀Ne."
     ],
     "hinglishMentorNote": "Nuclear reaction balance karne ke liye left aur right side ka total mass number A aur atomic number Z barabar rakho.",
-    "shortcutTrick": "ΣA_LHS = ΣA_RHS and ΣZ_LHS = ΣZ_RHS"
+    "shortcutTrick": "ΣA_LHS = ΣA_RHS and ΣZ_LHS = ΣZ_RHS",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q199_A.webp",
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q199_B.webp",
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q199_C.webp",
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q199_D.webp"
+    ]
   },
   {
     "id": "neet-phy-gravitation-q19",
@@ -342,7 +320,7 @@
     "yearTag": "NEET 2020 Phase 1",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The quantities of heat required to raise the temperature of two solid copper spheres of radii r1 and r2 (r1 = 1.5r2) through 1 K are in the ratio : , . P Y Q P D F",
+    "prompt": "The quantities of heat required to raise the temperature of two solid copper spheres of radii r1and\nr2(r1= 1.5r2) through 1 K are in the ratio :",
     "numericalAnswer": "27 / 8",
     "solutionSteps": [
       "Heat required Q = mcΔT = (4/3 πr³ρ)cΔT, so Q ∝ r³ for same material and ΔT = 1 K.",
@@ -350,7 +328,13 @@
       "Final Answer: 27 / 8."
     ],
     "hinglishMentorNote": "Same material aur same temperature rise ke liye heat capacity mass (aur volume ∝ r³) ke proportional hoti hai.",
-    "shortcutTrick": "Q₁/Q₂ = (r₁/r₂)³"
+    "shortcutTrick": "Q₁/Q₂ = (r₁/r₂)³",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q144_A.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q144_B.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q144_C.png",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q144_D.webp"
+    ]
   },
   {
     "id": "neet-phy-gravitation-q27",
@@ -392,8 +376,8 @@
     "options": [
       "The current source",
       "The magnetic field",
-      "The lattice structure of the material",
-      "The induced electric field due to the"
+      "The lattice structure of the material of the rod",
+      "The induced electric field due to the changing magnetic field"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -446,7 +430,7 @@
       "0, 1",
       "0, 0",
       "1, 0",
-      "1, 1 Out of syllabus 25 questions"
+      "1, 1"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -470,10 +454,10 @@
     "difficulty": "Moderate",
     "prompt": "A geostationary satellite is orbiting the earth at a height of 5R above the surface of the earth, R being the radius of the earth. The time period of another satellite in hours at a height of 2R from the surface of the earth is",
     "options": [
-      "5",
-      "10",
-      "6",
-      "Option D"
+      "",
+      "",
+      "",
+      ""
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -529,7 +513,7 @@
     "prompt": "Which of the following is not due to total internal reflection ?",
     "options": [
       "Working of optical fibre",
-      "difference between apparent and real",
+      "difference between apparent and real depth of a pond",
       "Mirage on hot summer days",
       "Brilliance of diamond"
     ],
@@ -561,7 +545,13 @@
       "Final Answer: ^(m−4)_n X."
     ],
     "hinglishMentorNote": "1 alpha se Z 2 kam hota hai aur 2 beta-minus se Z 2 badhta hai, toh atomic number same rehta hai (isotope banega).",
-    "shortcutTrick": "1α + 2β⁻ => ΔZ = 0, ΔA = -4 (Isotope)"
+    "shortcutTrick": "1α + 2β⁻ => ΔZ = 0, ΔA = -4 (Isotope)",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q199_A.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q199_B.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q199_C.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q199_D.webp"
+    ]
   },
   {
     "id": "neet-phy-gravitation-q51",
@@ -573,7 +563,7 @@
     "yearTag": "AIPMT 2010 Prelims",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "A particle of mass M is situated at the centre of a spherical shell of same mass and radius a. The magnitude of the gravitational potential at a point sutuated at a/2 distance from the centre, will be : , . P Y Q P D F",
+    "prompt": "A particle of mass M is situated at the centre of a spherical shell of same mass and radius a. The\nmagnitude of the gravitational potential at a point sutuated at a/2 distance from the centre, will be :",
     "numericalAnswer": "3GM / a",
     "solutionSteps": [
       "Potential at r = a/2 due to central mass M: V₁ = −GM/(a/2) = −2GM/a.",
@@ -582,7 +572,13 @@
       "Final Answer: 3GM / a."
     ],
     "hinglishMentorNote": "Shell ke andar har point par potential -GM/a hota hai; usme center wale mass ka -2GM/a add kar do.",
-    "shortcutTrick": "V_total = -GM/(a/2) - GM/a = -3GM/a"
+    "shortcutTrick": "V_total = -GM/(a/2) - GM/a = -3GM/a",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q148_A.webp",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q148_B.webp",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q148_C.webp",
+      "/neet_pyqs_imgs/paper-2010-AIPMT_2010_Prelims_Question_Paper_with_Answer_Key_pdf/q148_D.webp"
+    ]
   },
   {
     "id": "neet-phy-gravitation-q52",
@@ -622,10 +618,10 @@
     "difficulty": "Moderate",
     "prompt": "Two satellites of earth, S1 and S2 are moving in the same orbit. The mass of S1 is four times the mass of S2. Which one of the following statements is true ?",
     "options": [
-      "The potential energies of earth and",
-      "S1 and S2 are moving with the same",
-      "The kinetic energies of the two",
-      "The time period of S1 is four times"
+      "The potential energies of earth and satellite in the two cases are equal.",
+      "S1and S2are moving with the same speed.",
+      "The kinetic energies of the two satellites are equal.",
+      "The time period of S1is four times that of S2."
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -655,6 +651,122 @@
       "Final Answer: OR gate (0, 1, 1, 1)."
     ],
     "hinglishMentorNote": "Charo input combinations (00, 01, 10, 11) ko circuit mein daal kar output Y ka truth table match karo.",
-    "shortcutTrick": "Evaluate Y for (0,0), (0,1), (1,0), (1,1) directly"
+    "shortcutTrick": "Evaluate Y for (0,0), (0,1), (1,0), (1,1) directly",
+    "promptImage": "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q167_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q167_A.webp",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q167_B.webp",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q167_C.webp",
+      "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q167_D.webp"
+    ]
+  },
+  {
+    "id": "neet-bio-human-excretion-neural-q138",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2012 Mains · Q138",
+    "yearTag": "AIPMT 2012 Mains",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "If is escape velocity and is orbital velocity of a satellite for orbit close to the earth's surface,\nthen these are related by",
+    "numericalAnswer": "ve = sqrt(2) vo",
+    "solutionSteps": [
+      "Orbital velocity close to Earth's surface is vo = sqrt(gR).",
+      "Escape velocity from Earth's surface is ve = sqrt(2gR).",
+      "Therefore, escape velocity equals sqrt(2) times orbital velocity: ve = sqrt(2) vo.",
+      "Final Answer: ve = sqrt(2) vo."
+    ],
+    "hinglishMentorNote": "Close-earth orbit ke liye escape velocity ve, orbital velocity vo ka sqrt(2) times hoti hai (ve = sqrt(2) vo).",
+    "shortcutTrick": "v_e = root(2) * v_o (11.2 km/s vs 7.9 km/s).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Mains_Question_Paper_with_Answer_Key_pdf/q086_A.webp",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Mains_Question_Paper_with_Answer_Key_pdf/q086_B.webp",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Mains_Question_Paper_with_Answer_Key_pdf/q086_C.webp",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Mains_Question_Paper_with_Answer_Key_pdf/q086_D.webp"
+    ]
+  },
+  {
+    "id": "neet-bio-human-reproduction-q164",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official AIPMT 2011 Mains · Q164",
+    "yearTag": "AIPMT 2011 Mains",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A particle of mass M is situated at the centre of a spherical shell of same mass and radius a. The magnitude of the gravitational potential at a point situated at a/2 distance from the centre, will be :",
+    "numericalAnswer": "3GM/a",
+    "solutionSteps": [
+      "Gravitational potential is scalar and adds algebraically for multiple masses.",
+      "Potential due to the central particle at distance a/2 is -GM / (a/2) = -2GM / a.",
+      "Potential inside the spherical shell is uniform and equals -GM / a; summing both gives magnitude 3GM/a.",
+      "Final Answer: 3GM/a."
+    ],
+    "hinglishMentorNote": "Centre wale mass se -2GM/a aur shell ke andar constant potential -GM/a milkar total magnitude 3GM/a banate hain.",
+    "shortcutTrick": "Inside shell, V_shell = -GM/R everywhere; simply add V_point = -GM/r.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q087_A.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q087_B.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q087_C.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q087_D.webp"
+    ]
+  },
+  {
+    "id": "neet-phy-kinematics-q19",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2024 (Re-Examination) · Q19",
+    "yearTag": "NEET 2024 (Re-Examination)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The escape velocity for earth is . A planet having 9 times mass that of earth and radius, 16 times that of earth, has the escape velocity of:",
+    "numericalAnswer": "3v / 4",
+    "solutionSteps": [
+      "Escape velocity: v_e = √(2GM / R) ⇒ v_e ∝ √(M / R).",
+      "Ratio: v_e' / v = √[(9M / M) × (R / 16R)] = √(9/16) = 3/4.",
+      "Therefore, v_e' = 3v / 4.",
+      "Final Answer: 3v / 4."
+    ],
+    "hinglishMentorNote": "Escape velocity √(M/R) ke proportional hoti hai; bas mass 9 guna aur radius 16 guna hone ka ratio √(9/16) = 3/4 nikal lo.",
+    "shortcutTrick": "v_e' = v_e √(M_ratio / R_ratio) = v_e × (3/4).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q156_A.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q156_B.webp",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q156_C.png",
+      "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q156_D.png"
+    ]
+  },
+  {
+    "id": "neet-phy-kinematics-q63",
+    "track": "NEET",
+    "subject": "Physics",
+    "chapterId": "neet-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official NEET 2021 · Q63",
+    "yearTag": "NEET 2021",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A particle of mass 'm' is projected with a velocity = kVe = (k < 1) from the surface of the earth. (Ve = escape velocity) The maximum height above the surface reached by the particle is :",
+    "numericalAnswer": "Rk² / (1 − k²)",
+    "solutionSteps": [
+      "By energy conservation: ½ m v² − GMm/R = −GMm/(R + h), with v = k √(2GM/R).",
+      "Substituting gives k²(GMm/R) − GMm/R = −GMm/(R + h) ⇒ (1 − k²)/R = 1/(R + h).",
+      "Solving for h gives h = R k² / (1 − k²).",
+      "Final Answer: Rk² / (1 − k²)."
+    ],
+    "hinglishMentorNote": "Jab speed v = k v_e ho (k < 1), toh energy conservation se seedha max height h = Rk² / (1 − k²) aata hai.",
+    "shortcutTrick": "h_max = R k² / (1 − k²) for v = k v_e.",
+    "promptImage": "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q160_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q160_A.webp",
+      "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q160_B.webp",
+      "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q160_C.webp",
+      "/neet_pyqs_imgs/paper-2021-NEET_2021_Question_Paper_with_Answer_Key_pdf/q160_D.webp"
+    ]
   }
 ]

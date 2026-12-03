@@ -405,17 +405,18 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "In the following circuit, the correct relation between output ( Y ) and inputs A and B will be",
+    "prompt": "In the following circuit, the correct relation between output ($Y$) and inputs $A$ and $B$ will be:",
     "options": [
-      "Y = A ⋅ B",
-      "Y = A + B",
-      "Y = A ⋅ B",
-      "Y = A + B"
+      "$Y = AB$",
+      "$Y = A + B$",
+      "$Y = \\overline{AB}$",
+      "$Y = \\overline{A + B}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2022 (28 Jun Shift 1) (Question 17).",
-      "Verified NTA Answer Key: Option (3)."
+      "Diodes $D_1$ and $D_2$ have their cathodes at $A$ and $B$ and their anodes pulled up to $+10\\ \\text{V}$ via resistor $R$ at node $X$.",
+      "Only when both $A = 1$ and $B = 1$ are both diodes non-conducting/reverse-biased, keeping $X$ HIGH so the npn transistor turns ON and pulls output $Y = 0$.",
+      "For any other input combination, at least one diode conducts, keeping $X$ LOW, the transistor OFF, and $Y = 1$. This is a NAND gate: $Y = \\overline{AB}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2022 (28 Jun Shift 1) ka authentic Official CBT Question #17 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)",
@@ -1746,17 +1747,19 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Let the solution curve y = y ( x ) of the differential equation, [ + e x ] x = x + [ + e x ] y pass √ x 2 − y 2 dx √ x 2 − y 2 through the points (1, 0) and (2 α , α ), α > 0 . Then α is equal to",
+    "prompt": "Let the solution curve $y = y(x)$ of the differential equation $\\left[\\frac{x}{\\sqrt{x^2 - y^2}} + e^{\\frac{y}{x}}\\right] x \\frac{dy}{dx} = x + \\left[\\frac{x}{\\sqrt{x^2 - y^2}} + e^{\\frac{y}{x}}\\right] y$ pass through the points $(1, 0)$ and $(2\\alpha, \\alpha)$, $\\alpha > 0$. Then $\\alpha$ is equal to:",
     "options": [
-      "1 exp ( π + √e − 1 )",
-      "1 exp ( π + √ e − 1 ) 2 6 2 3",
-      "exp ( π + √e + 1 ) ⎢",
-      "2 exp ( π + √e − 1 ) 6 3 2 dy 2 3"
+      "$\\frac{1}{2}\\exp\\left(\\frac{\\pi}{6} + \\sqrt{e} - 1\\right)$",
+      "$\\frac{1}{2}\\exp\\left(\\frac{\\pi}{3} + \\sqrt{e} - 1\\right)$",
+      "$\\exp\\left(\\frac{\\pi}{6} + \\sqrt{e} + 1\\right)$",
+      "$2\\exp\\left(\\frac{\\pi}{3} + \\sqrt{e} - 1\\right)$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2022 (28 Jun Shift 1) (Question 75).",
-      "Verified NTA Answer Key: Option (1)."
+      "Rearranging gives $\\left[\\frac{1}{\\sqrt{1 - (y/x)^2}} + e^{y/x}\\right]\\left(x\\frac{dy}{dx} - y\\right) = x$ (for $x > 0$).",
+      "Substitute $y = vx$, so $x\\frac{dy}{dx} - y = x^2\\frac{dv}{dx}$. The equation separates to $\\left(\\frac{1}{\\sqrt{1 - v^2}} + e^v\\right)dv = \\frac{dx}{x}$.",
+      "Integrating gives $\\sin^{-1}(v) + e^v = \\ln x + C$. Passing through $(1, 0)$ ($v = 0, x = 1$) gives $1 = C$.",
+      "Passing through $(2\\alpha, \\alpha)$ ($v = \\frac{1}{2}, x = 2\\alpha$) gives $\\frac{\\pi}{6} + \\sqrt{e} = \\ln(2\\alpha) + 1 \\implies \\alpha = \\frac{1}{2}\\exp\\left(\\frac{\\pi}{6} + \\sqrt{e} - 1\\right)$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2022 (28 Jun Shift 1) ka authentic Official CBT Question #75 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)",
@@ -2024,7 +2027,7 @@
     "yearTag": "JEE Main 2022",
     "format": "Numerical",
     "difficulty": "Tough",
-    "prompt": "Let R and R be relations on the set {1, 2, … , 50} such that R = ( { p , p n ) : p is a prime and n ≥ 0 is an 1 2 1 integer} and R = ( { p , p n ) : p is a prime and n = 0 or 1 }. Then, the number of elements in R − R is ____. 2 1 2",
+    "prompt": "Let R and R be relations on the set {1, 2, … , 50} such that R = ( { p , p n ) : p is a prime and n ≥ 0 is an 1 2 1 integer} and R = ( { p , p n ) : p is a prime and n = 0 or 1 }. Then, the number of elements in R − R is ____.",
     "numericalAnswer": "8",
     "solutionSteps": [
       "Official Paper: JEE Main 2022 (28 Jun Shift 1) (Question 87).",

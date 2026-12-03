@@ -249,17 +249,18 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A jar filled with two non mixing liquids 1 and 2 having densities ρ 1 and ρ 2 respectively. A solid ball, made of a material of density ρ 3 , is dropped in the jar. It comes to equilibrium in the position shown in the figure. Which of the following is true for ρ 1 , ρ 2 and ρ 3 ?",
+    "prompt": "A jar is filled with two non-mixing liquids $1$ and $2$ having densities $\\rho_1$ and $\\rho_2$ respectively. A solid ball, made of a material of density $\\rho_3$, is dropped in the jar. It comes to equilibrium in the position shown in the figure. Which of the following is true for $\\rho_1$, $\\rho_2$, and $\\rho_3$?",
     "options": [
-      "ρ 3 < ρ 1 < ρ 2",
-      "ρ 1 < ρ 3 < ρ 2",
-      "ρ 1 < ρ 2 < ρ 3",
-      "ρ 1 < ρ 3 < ρ 2"
+      "$\\rho_3 < \\rho_1 < \\rho_2$",
+      "$\\rho_1 > \\rho_3 > \\rho_2$",
+      "$\\rho_1 < \\rho_2 < \\rho_3$",
+      "$\\rho_1 < \\rho_3 < \\rho_2$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2008 (Question 11).",
-      "Verified NTA Answer Key: Option (4)."
+      "The solid ball floats at the interface between liquid $1$ (top) and liquid $2$ (bottom).",
+      "For floating at the interface, the ball's density $\\rho_3$ must exceed $\\rho_1$ (sinks in liquid $1$) and be less than $\\rho_2$ (floats on liquid $2$).",
+      "Hence $\\rho_1 < \\rho_3 < \\rho_2$ (Option D)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2008 ka authentic Official CBT Question #11 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)",
@@ -295,17 +296,18 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "An insulated container of gas has two chambers separated by an insulating partition. One of the chambers has volume V 1 and contains ideal gas at pressure P 1 and temperature T 1 . The other chamber has volume V 2 and contains ideal gas at pressure P 2 and temperature T 2 . If the partition is removed without doing any work on the gas, the final equilibrium temperature of the gas in the container will be T 1 T 2 ( P 1 V 1 + P 2 V 2 ) P 1 V 1 T 1 + P 2 V 2 T 2",
+    "prompt": "An insulated container of gas has two chambers separated by an insulating partition. One of the chambers has volume $V_1$ and contains ideal gas at pressure $P_1$ and temperature $T_1$. The other chamber has volume $V_2$ and contains ideal gas at pressure $P_2$ and temperature $T_2$. If the partition is removed without doing any work on the gas, the final equilibrium temperature of the gas in the container will be:",
     "options": [
-      "P V T + P V T",
-      "P V + P V 1 1 2 2 2 1 1 1 2 2 P 1 V 1 T 2 + P 2 V 2 T 1 T 1 T 2 ( P 1 V 1 + P 2 V 2 )",
-      "P 1 V 1 + P 2 V 2",
-      "P V T + P V T 1 1 1 2 2 2"
+      "$\\frac{T_1 T_2 (P_1 V_1 + P_2 V_2)}{P_1 V_1 T_2 + P_2 V_2 T_1}$",
+      "$\\frac{P_1 V_1 T_1 + P_2 V_2 T_2}{P_1 V_1 + P_2 V_2}$",
+      "$\\frac{P_1 V_1 T_2 + P_2 V_2 T_1}{P_1 V_1 + P_2 V_2}$",
+      "$\\frac{T_1 T_2 (P_1 V_1 + P_2 V_2)}{P_1 V_1 T_1 + P_2 V_2 T_2}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2008 (Question 13).",
-      "Verified NTA Answer Key: Option (1)."
+      "Since the container is insulated ($Q = 0$) and no work is done ($W = 0$), total internal energy is conserved: $n_1 C_V T_1 + n_2 C_V T_2 = (n_1 + n_2) C_V T_f$.",
+      "Using $n_1 = \\frac{P_1 V_1}{R T_1}$ and $n_2 = \\frac{P_2 V_2}{R T_2}$, we get $T_f = \\frac{n_1 T_1 + n_2 T_2}{n_1 + n_2} = \\frac{P_1 V_1 + P_2 V_2}{\\frac{P_1 V_1}{T_1} + \\frac{P_2 V_2}{T_2}}$.",
+      "Simplifying gives $T_f = \\frac{T_1 T_2 (P_1 V_1 + P_2 V_2)}{P_1 V_1 T_2 + P_2 V_2 T_1}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2008 ka authentic Official CBT Question #13 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"
@@ -962,7 +964,7 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Standard entropy of X 2 , Y 2 and XY 3 are 60,40 and 50JK mol , respectively. For the reaction, 1 X + 3 Y → XY , ΔH = −30 kJ , to be at equilibrium, the temperature will be 2 2 2 2 3",
+    "prompt": "Standard entropy of X 2 , Y 2 and XY 3 are 60,40 and 50JK mol , respectively. For the reaction, 1 X + 3 Y → XY , ΔH = −30 kJ , to be at equilibrium, the temperature will be:",
     "options": [
       "1250 K",
       "500 K",
@@ -2220,7 +2222,7 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "The value of cot ( cosec −1 5 + tan −1 2 ) is 3 3",
+    "prompt": "The value of cot ( cosec −1 5 + tan −1 2 ) is:",
     "options": [
       "6",
       "3 17 17",
@@ -2404,17 +2406,17 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The area of the plane region bounded by the curves x + 2 y 2 = 0 and x + 3 y 2 = 1 is equal to",
+    "prompt": "The area of the plane region bounded by the curves $x + 2y^2 = 0$ and $x + 3y^2 = 1$ is equal to:",
     "options": [
-      "5",
-      "1 3 3",
-      "2",
-      "4 3 3 dy x + y"
+      "$\\frac{5}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{3}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2008 (Question 97).",
-      "Verified NTA Answer Key: Option (4)."
+      "Write the curves as $x = -2y^2$ and $x = 1 - 3y^2$. They intersect when $-2y^2 = 1 - 3y^2 \\implies y^2 = 1 \\implies y = \\pm 1$.",
+      "Between $y = -1$ and $y = 1$, $1 - 3y^2 \\ge -2y^2$, so the area is $\\int_{-1}^{1} \\left[(1 - 3y^2) - (-2y^2)\\right]dy = 2\\int_0^1 (1 - y^2)\\,dy = 2\\left(1 - \\frac{1}{3}\\right) = \\frac{4}{3}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2008 ka authentic Official CBT Question #97 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)",

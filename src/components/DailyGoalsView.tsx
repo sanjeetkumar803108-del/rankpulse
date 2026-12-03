@@ -9,6 +9,7 @@ import {
   X,
 } from 'lucide-react';
 import { DailyGoalsConfig, DailyProgressStat } from '../types';
+import { useBackHandler } from '../lib/backNavigation';
 
 interface DailyGoalsViewProps {
   dailyProgress: Record<string, DailyProgressStat>;
@@ -36,6 +37,19 @@ export const DailyGoalsView: React.FC<DailyGoalsViewProps> = ({
 }) => {
   const [editingType, setEditingType] = useState<'pyq' | 'test' | null>(null);
   const [draftValue, setDraftValue] = useState('');
+
+  useBackHandler(
+    true,
+    () => {
+      if (editingType) {
+        setEditingType(null);
+        return true;
+      }
+      onBack();
+      return true;
+    },
+    20
+  );
 
   const todayKey = getLocalDateKey();
   const todayLabel = useMemo(

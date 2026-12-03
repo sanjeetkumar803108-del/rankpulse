@@ -337,17 +337,17 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "At a certain place the angle of dip is 30° and the horizontal component of earth's magnetic field is 0. 5 G . The earth's total magnetic field (in G ), at that certain place, is",
+    "prompt": "At a certain place the angle of dip is $30^\\circ$ and the horizontal component of earth's magnetic field is $0.5\\text{ G}$. The earth's total magnetic field (in $\\text{G}$), at that certain place, is:",
     "options": [
-      "1",
-      "1 √3 2",
-      "√3",
-      "1"
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\frac{1}{2}$",
+      "$\\sqrt{3}$",
+      "$1$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2022 (29 Jun Shift 1) (Question 14).",
-      "Verified NTA Answer Key: Option (1)."
+      "The horizontal component of Earth's magnetic field is $B_H = B\\cos\\delta$, where $\\delta = 30^\\circ$ is the angle of dip.",
+      "Thus $0.5 = B\\cos 30^\\circ = B\\frac{\\sqrt{3}}{2}$, giving $B = \\frac{1}{\\sqrt{3}}\\text{ G}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2022 (29 Jun Shift 1) ka authentic Official CBT Question #14 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"
@@ -1432,17 +1432,18 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let { a n } n =0 be a sequence such that a 0 = a 1 = 0 and a n +2 = 2 a n +1 − a n + 1 for all n ≥ 0 . Then, ∑ n =2 7 n is equal to",
+    "prompt": "Let $\\{a_n\\}_{n=0}^\\infty$ be a sequence such that $a_0 = a_1 = 0$ and $a_{n+2} = 2a_{n+1} - a_n + 1$ for all $n \\ge 0$. Then, $\\sum_{n=2}^\\infty \\frac{a_n}{7^n}$ is equal to:",
     "options": [
-      "6",
-      "7 343 216",
-      "8",
-      "49 343 216 3 2 5 10 k"
+      "$\\frac{6}{343}$",
+      "$\\frac{7}{216}$",
+      "$\\frac{8}{343}$",
+      "$\\frac{49}{216}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2022 (29 Jun Shift 1) (Question 62).",
-      "Verified NTA Answer Key: Option (2)."
+      "From $a_{n+2} - 2a_{n+1} + a_n = 1$ with $a_0 = a_1 = 0$, the general term is $a_n = \\frac{n(n - 1)}{2}$.",
+      "Then $\\sum_{n=2}^\\infty \\frac{a_n}{7^n} = \\frac{1}{2}\\sum_{n=2}^\\infty n(n - 1)\\left(\\frac{1}{7}\\right)^n = \\frac{1}{2 \\cdot 7^2}\\sum_{k=0}^\\infty (k + 2)(k + 1)\\left(\\frac{1}{7}\\right)^k$.",
+      "Using $\\sum_{k=0}^\\infty (k + 2)(k + 1)x^k = \\frac{2}{(1 - x)^3}$ for $|x| < 1$ with $x = \\frac{1}{7}$ gives $\\frac{1}{2 \\cdot 49} \\cdot \\frac{2}{(6/7)^3} = \\frac{343}{49 \\cdot 216} = \\frac{7}{216}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2022 (29 Jun Shift 1) ka authentic Official CBT Question #62 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"

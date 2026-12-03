@@ -466,17 +466,20 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A rectangular loop has a sliding connector PQ of length ℓ and resistance RΩ and it is moving with a speed v as shown. The set-up is placed in a uniform magnetic field going into the plane of the paper. The three currents I 1 , I 2 and I are",
+    "prompt": "A rectangular loop has a sliding connector $PQ$ of length $\\ell$ and resistance $R\\,\\Omega$ and it is moving with a speed $v$ as shown. The set-up is placed in a uniform magnetic field going into the plane of the paper. The three currents $I_1$, $I_2$ and $I$ are:",
     "options": [
-      "I = −I = Bℓv , I = 2 Bℓv",
-      "I = I = Bℓv , I = 2 Bℓv 1 2 R R 1 2 3R 3R",
-      "l = I = I = B ℓ v",
-      "I = I = B ℓ v , I = B ℓ v 1 2 R 1 2 6 R 3 R"
+      "$I_1 = -I_2 = \\frac{B\\ell v}{R},\\; I = \\frac{2B\\ell v}{R}$",
+      "$I_1 = I_2 = \\frac{B\\ell v}{3R},\\; I = \\frac{2B\\ell v}{3R}$",
+      "$I_1 = I_2 = I = \\frac{B\\ell v}{R}$",
+      "$I_1 = I_2 = \\frac{B\\ell v}{6R},\\; I = \\frac{B\\ell v}{3R}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
       "Official Paper: JEE Main 2010 (Question 19).",
-      "Verified NTA Answer Key: Option (2)."
+      "The moving connector $PQ$ acts as a cell of EMF $\\mathcal{E} = B\\ell v$ and internal resistance $R$.",
+      "The left and right branches of resistance $R$ each are connected in parallel across $PQ$, giving external resistance $R_{\\text{ext}} = \\frac{R}{2}$.",
+      "Total resistance $= R + \\frac{R}{2} = \\frac{3R}{2}$, so $I = \\frac{B\\ell v}{3R/2} = \\frac{2B\\ell v}{3R}$.",
+      "By symmetry, $I$ divides equally between the two outer branches: $I_1 = I_2 = \\frac{I}{2} = \\frac{B\\ell v}{3R}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2010 ka authentic Official CBT Question #19 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)",
@@ -492,17 +495,18 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In the circuit shown below, the key K is closed at t = 0 . The current through the battery is VR 1 R 2 V V V ( R 1 + R 2 )",
+    "prompt": "In the circuit shown below, the key $K$ is closed at $t = 0$. The current through the battery is:",
     "options": [
-      "at t = 0 and R at t = ∞",
-      "R at t = 0 and R R at t = ∞ √ R 2 +R 2 2 2 1 2 1 2 V V R 1 R 2 V ( R 1 + R 2 ) V",
-      "R at t = 0 and at t = ∞",
-      "R R at t = 0 and R at t = ∞ 2 √ R 2 + R 2 1 2 2 1 2"
+      "$\\frac{V R_1 R_2}{\\sqrt{R_1^2 + R_2^2}}$ at $t = 0$ and $\\frac{V}{R_2}$ at $t = \\infty$",
+      "$\\frac{V}{R_2}$ at $t = 0$ and $\\frac{V(R_1 + R_2)}{R_1 R_2}$ at $t = \\infty$",
+      "$\\frac{V}{R_2}$ at $t = 0$ and $\\frac{V R_1 R_2}{\\sqrt{R_1^2 + R_2^2}}$ at $t = \\infty$",
+      "$\\frac{V(R_1 + R_2)}{R_1 R_2}$ at $t = 0$ and $\\frac{V}{R_2}$ at $t = \\infty$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
       "Official Paper: JEE Main 2010 (Question 20).",
-      "Verified NTA Answer Key: Option (2)."
+      "At $t = 0$, the inductor $L$ acts as an open circuit, so current flows only through $R_2$: $I(0) = \\frac{V}{R_2}$.",
+      "At $t = \\infty$, the inductor acts as a short circuit, placing $R_1$ and $R_2$ in parallel: $I(\\infty) = \\frac{V}{R_1} + \\frac{V}{R_2} = \\frac{V(R_1 + R_2)}{R_1 R_2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2010 ka authentic Official CBT Question #20 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)",
@@ -1269,7 +1273,7 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Consider the reaction : Cl (aq) + H S(aq) → S(s) + 2H + (aq) + 2Cl − (aq) 2 2 The rate equation for this reaction is rate = k [Cl 2 ] [H 2 S] Which of these mechanisms is/are consistent with this rate equation? (A) Cl + H → H + + Cl − + Cl + + HS − (slow) 2 2 + − + − Cl + HS → H + Cl + S (fast) (B) H S ⇔ H + + HS − (fast equilibrium) Cl + HS − → 2Cl − + H + + S (slow) 2 2",
+    "prompt": "Consider the reaction : Cl (aq) + H S(aq) → S(s) + 2H + (aq) + 2Cl − (aq) 2 2 The rate equation for this reaction is rate = k [Cl 2 ] [H 2 S] Which of these mechanisms is/are consistent with this rate equation? (A) Cl + H → H + + Cl − + Cl + + HS − (slow) 2 2 + − + − Cl + HS → H + Cl + S (fast) (B) H S ⇔ H + + HS − (fast equilibrium) Cl + HS − → 2Cl − + H + + S (slow)",
     "options": [
       "B only",
       "Both A and B",
@@ -1294,7 +1298,7 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Three reactions involving H PO − are given below : (i) H PO + H O → H O + + H PO − (ii) 2 4 3 4 2 3 2 4 H PO − + H O → HPO 2− + H O + (iii) H PO − + OH − → H PO + O 2− In which of the above does 2 4 2 4 3 2 4 3 4 H PO − act as an acid ? 2 4",
+    "prompt": "Three reactions involving H PO − are given below : (i) H PO + H O → H O + + H PO − (ii) 2 4 3 4 2 3 2 4 H PO − + H O → HPO 2− + H O + (iii) H PO − + OH − → H PO + O 2− In which of the above does 2 4 2 4 3 2 4 3 4 H PO − act as an acid ?",
     "options": [
       "(ii) only",
       "(i) and (ii)",
@@ -1625,7 +1629,7 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Let S 1 = ∑ j=1 j(j − 1) C j , S 2 = ∑ j=1 j C j and S 3 = ∑ j=1 j C j . Statement-1: S 3 = 55 × 2 Statement-2: S = 90 × 2 8 and S = 10 × 2 8 . 1 2",
+    "prompt": "Let S 1 = ∑ j=1 j(j − 1) C j , S 2 = ∑ j=1 j C j and S 3 = ∑ j=1 j C j . Statement-1: S 3 = 55 × 2 Statement-2: S = 90 × 2 8 and S = 10 × 2 8 .",
     "options": [
       "Statement-1 is true, Statement-2 is true;",
       "Statement-1 is true, Statement-2 is false Statement-2 is not the correct explanation for Statement-1",
@@ -1650,17 +1654,19 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Let cos( α + β ) = 4 and let sin( α − β ) = 5 , where 0 ≤ α , β ≤ π , then tan 2 α = 5 13 4 56 19",
+    "prompt": "Let $\\cos(\\alpha + \\beta) = \\frac{4}{5}$ and let $\\sin(\\alpha - \\beta) = \\frac{5}{13}$, where $0 \\le \\alpha, \\beta \\le \\frac{\\pi}{4}$. Then $\\tan 2\\alpha$ is equal to:",
     "options": [
-      "33",
-      "12",
-      "20",
-      "25 7 16 x y"
+      "$\\frac{56}{33}$",
+      "$\\frac{19}{12}$",
+      "$\\frac{20}{7}$",
+      "$\\frac{25}{16}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
       "Official Paper: JEE Main 2010 (Question 66).",
-      "Verified NTA Answer Key: Option (1)."
+      "Since $0 \\le \\alpha + \\beta \\le \\frac{\\pi}{2}$ and $\\cos(\\alpha + \\beta) = \\frac{4}{5}$, we have $\\tan(\\alpha + \\beta) = \\frac{3}{4}$.",
+      "Since $-\\frac{\\pi}{4} \\le \\alpha - \\beta \\le \\frac{\\pi}{4}$ and $\\sin(\\alpha - \\beta) = \\frac{5}{13}$, we have $\\tan(\\alpha - \\beta) = \\frac{5}{12}$.",
+      "$\\tan 2\\alpha = \\tan\\bigl((\\alpha + \\beta) + (\\alpha - \\beta)\\bigr) = \\frac{\\frac{3}{4} + \\frac{5}{12}}{1 - \\frac{3}{4}\\cdot\\frac{5}{12}} = \\frac{14/12}{33/48} = \\frac{56}{33}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2010 ka authentic Official CBT Question #66 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"

@@ -235,17 +235,18 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Ten charges are placed on the circumference of a circle of radius R with constant angular separation between successive charges. Alternate charges 1, 3, 5, 7, 9 have charge (+ q ) each, while 2, 4, 6, 8, 10 have charge (– q ) each. The potential V and the electric field E at the centre of the circle are respectively : (Take V = 0 at infinity) 10 q 10q",
+    "prompt": "Ten charges are placed on the circumference of a circle of radius $R$ with constant angular separation between successive charges. Alternate charges $1, 3, 5, 7, 9$ have charge $(+q)$ each, while $2, 4, 6, 8, 10$ have charge $(-q)$ each. The potential $V$ and the electric field $E$ at the centre of the circle are respectively (take $V = 0$ at infinity):",
     "options": [
-      "V = 4 πϵ R ; E = 0",
-      "V = 0, E = 4 πϵ R 2 0 0 10 q 10 q",
-      "V = 0; E = 0",
-      "V = 4 πϵ 0 R ; E = 4 πϵ R 2 0"
+      "$V = \\frac{10q}{4\\pi\\varepsilon_0 R};\\ E = 0$",
+      "$V = 0;\\ E = \\frac{10q}{4\\pi\\varepsilon_0 R^2}$",
+      "$V = 0;\\ E = 0$",
+      "$V = \\frac{10q}{4\\pi\\varepsilon_0 R};\\ E = \\frac{10q}{4\\pi\\varepsilon_0 R^2}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2020 (05 Sep Shift 2) (Question 10).",
-      "Verified NTA Answer Key: Option (3)."
+      "All $10$ charges are at distance $R$ from the centre, so the net potential is $V = \\frac{1}{4\\pi\\varepsilon_0 R}[5(+q) + 5(-q)] = 0$.",
+      "The five $+q$ charges form a regular pentagon around the centre, so their electric field vectors sum to zero; similarly, the five $-q$ charges form a regular pentagon whose field vectors also sum to zero.",
+      "Hence $V = 0$ and $E = 0$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (05 Sep Shift 2) ka authentic Official CBT Question #10 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"
@@ -363,7 +364,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "An iron rod of volume 10 −3 m 3 and relative permeability 1000 is placed as core in a solenoid with 10 turns cm −1 . If a current of 0. 5 A is passed through the solenoid, then the magnetic moment of the rod will be : 2 2 2 2",
+    "prompt": "An iron rod of volume 10 −3 m 3 and relative permeability 1000 is placed as core in a solenoid with 10 turns cm −1 . If a current of 0. 5 A is passed through the solenoid, then the magnetic moment of the rod will be :",
     "options": [
       "50 × 10 Am",
       "5 × 10 Am 2 2 2 2",
@@ -1316,7 +1317,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If L = sin 2 ( π ) − sin 2 ( π ) and M = cos 2 ( π ) − sin 2 ( π ) 16 8 16 8",
+    "prompt": "If L = sin 2 ( π ) − sin 2 ( π ) and M = cos 2 ( π ) − sin 2 ( π )",
     "options": [
       "L = − 1 + 1 cos π",
       "L = 1 − 1 cos π 2√2 2 8 4√2 4 8",
@@ -1341,17 +1342,18 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "If the length of the chord of the circle, x 2 + y 2 = r 2 ( r > 0 ) along the line, y − 2 x = 3 is r , then r 2 is equal to:",
+    "prompt": "If the length of the chord of the circle $x^2 + y^2 = r^2$ ($r > 0$) along the line $y - 2x = 3$ is $r$, then $r^2$ is equal to:",
     "options": [
-      "9",
-      "12 5",
-      "24",
-      "12 5 5 x 2 y 2 2 2"
+      "$\\frac{9}{5}$",
+      "$12$",
+      "$\\frac{24}{5}$",
+      "$\\frac{12}{5}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2020 (05 Sep Shift 2) (Question 57).",
-      "Verified NTA Answer Key: Option (4)."
+      "The perpendicular distance from the centre $(0, 0)$ of the circle to the line $2x - y + 3 = 0$ is $d = \\frac{|3|}{\\sqrt{2^2 + (-1)^2}} = \\frac{3}{\\sqrt{5}}$.",
+      "The chord length is $2\\sqrt{r^2 - d^2} = r \\implies 4(r^2 - d^2) = r^2 \\implies 3r^2 = 4d^2 = 4 \\cdot \\frac{9}{5} = \\frac{36}{5}$.",
+      "Thus $r^2 = \\frac{12}{5}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (05 Sep Shift 2) ka authentic Official CBT Question #57 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -1494,18 +1496,18 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "If a + x = b + y = c + z + 1, where a , b , c , x , y , z are non-zero distinct real numbers, then x a + y x + a y b + y y + b is equal to : z c + y z + c",
+    "prompt": "If $a + x = b + y = c + z + 1$, where $a, b, c, x, y, z$ are non-zero distinct real numbers, then $\\begin{vmatrix} x & a + y & x + a \\\\ y & b + y & y + b \\\\ z & c + y & z + c \\end{vmatrix}$ is equal to:",
     "options": [
-      "y ( b – a )",
-      "y ( a – b )",
-      "0",
-      "y ( a – c ) −1 √ 1+ x 2 −1 −1 2 x √ 1− x 2 1"
+      "$y(b - a)$",
+      "$y(a - b)$",
+      "$0$",
+      "$y(a - c)$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Given determinant with rows involving a + x, b + y, c + z.",
-      "Using row/column operations and the given linear condition a + x = b + y = c + z + 1.",
-      "The determinant simplifies to y(a - b)."
+      "Applying $C_3 \\to C_3 - C_1$ gives column $3$ as $(a, b, c)^T$. Then applying $C_2 \\to C_2 - C_3$ gives column $2$ as $(y, y, y)^T$.",
+      "Factoring out $y$ from $C_2$, the determinant is $y\\begin{vmatrix} x & 1 & a \\\\ y & 1 & b \\\\ z & 1 & c \\end{vmatrix}$.",
+      "Applying $R_1 \\to R_1 - R_2$ and $R_3 \\to R_3 - R_2$, and using $x - y = b - a$ and $z - y = b - c - 1$, gives $y\\begin{vmatrix} b - a & 0 & a - b \\\\ y & 1 & b \\\\ b - c - 1 & 0 & c - b \\end{vmatrix} = y[(b - a)(c - b) - (a - b)(b - c - 1)] = y(a - b)$."
     ],
     "hinglishMentorNote": "Determinant operations R₁ → R₁ - R₂ lagao: common linear factors baahar aate hain aur expression y(a - b) ban jata hai.",
     "shortcutTrick": "Row reduction simplifies determinant to y(a - b)."

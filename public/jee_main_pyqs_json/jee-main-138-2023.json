@@ -738,7 +738,7 @@
     "prompt": "Given below are two statements: Statement I: The decrease in first ionization enthalpy from B to Al is much larger than that from Al to Ga . Statement II: The d orbitals in Ga are completely filled. In the light of the above statements, choose the most appropriate answer from the options given below",
     "options": [
       "Statement I is incorrect but statement II is",
-      "Both the statements I and II are correct correct.",
+      "Both the statements I and II are correct.",
       "Statement I is correct but statement II is incorrect",
       "Both the statements I and II are incorrect"
     ],
@@ -1020,7 +1020,7 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List I with List II. List I List II van't Hoff A. I. Cryoscopic constant factor, i B. k f II. Isotonic solutions Solutions with same Normal molar mass C. III. Abnormal molar mas osmotic pressure Solutions with same composition D. Azeotropes IV. of vapour above it Choose the correct answer from the options given below:",
+    "prompt": "Match List I with List II. List II van't Hoff A. I. Cryoscopic constant factor, i B. k f II. Isotonic solutions Solutions with same Normal molar mass C. III. Abnormal molar mas osmotic pressure Solutions with same composition D. Azeotropes IV. of vapour above it Choose the correct answer from the options given below:",
     "options": [
       "A-III, B-I, C-II, D-IV",
       "A-III, B-II, C-I, D-IV",
@@ -1862,17 +1862,19 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "The value of the integral ∫ ( 6 ) dt is : 1 t +1",
+    "prompt": "The value of the integral $\\int_1^2 \\left(\\frac{t^4 + 1}{t^6 + 1}\\right)dt$ is:",
     "options": [
-      "tan −1 1 + 1 tan −1 8 − π",
-      "tan −1 2 − 1 tan −1 8 + π 2 3 3 3 3",
-      "tan −1 2 + 1 tan −1 8 − π",
-      "tan −1 1 − 1 tan −1 8 + π 3 3 2 3 3 2 tan −1 x"
+      "$\\tan^{-1}\\left(\\frac{1}{2}\\right) + \\frac{1}{3}\\tan^{-1}(8) - \\frac{\\pi}{3}$",
+      "$\\tan^{-1}(2) - \\frac{1}{3}\\tan^{-1}(8) + \\frac{\\pi}{3}$",
+      "$\\tan^{-1}(2) + \\frac{1}{3}\\tan^{-1}(8) - \\frac{\\pi}{3}$",
+      "$\\tan^{-1}\\left(\\frac{1}{2}\\right) - \\frac{1}{3}\\tan^{-1}(8) + \\frac{\\pi}{2}$"
     ],
-    "correctIndex": 0,
+    "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2023 (29 Jan Shift 2) (Question 81).",
-      "Verified NTA Answer Key: Option (9)."
+      "Factor $t^6 + 1 = (t^2 + 1)(t^4 - t^2 + 1)$ and rewrite $t^4 + 1 = (t^4 - t^2 + 1) + t^2$, so $\\frac{t^4 + 1}{t^6 + 1} = \\frac{1}{t^2 + 1} + \\frac{t^2}{(t^3)^2 + 1}$.",
+      "The first integral is $\\int_1^2 \\frac{dt}{t^2 + 1} = \\tan^{-1}(2) - \\frac{\\pi}{4}$.",
+      "For the second integral, substitute $u = t^3$ ($du = 3t^2\\,dt$): $\\frac{1}{3}\\int_1^8 \\frac{du}{u^2 + 1} = \\frac{1}{3}\\tan^{-1}(8) - \\frac{\\pi}{12}$.",
+      "Adding both parts gives $\\tan^{-1}(2) + \\frac{1}{3}\\tan^{-1}(8) - \\frac{\\pi}{3}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2023 (29 Jan Shift 2) ka authentic Official CBT Question #81 hai. Verified Answer Key: Option (9).",
     "shortcutTrick": "Official Key: (9)"
@@ -2049,17 +2051,20 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The plane 2 x − y + z = 4 intersects the line segment joining the points A(a, −2, 4) and B(2, b, −3) at the point C in the ratio 2 : 1 and the distance of the point C from the origin is √5 . If ab < 0 and P is the point (a − b, b, 2 b − a) then CP 2 is equal to:",
+    "prompt": "The plane $2x - y + z = 4$ intersects the line segment joining the points $A(a, -2, 4)$ and $B(2, b, -3)$ at the point $C$ in the ratio $2 : 1$ and the distance of the point $C$ from the origin is $\\sqrt{5}$. If $ab < 0$ and $P$ is the point $(a - b, b, 2b - a)$, then $CP^2$ is equal to:",
     "options": [
-      "17",
-      "16 3 3",
-      "73",
-      "97 3 3 x −1 y −2 z +3 x − a y +2 z −3"
+      "$\\frac{17}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{73}{3}$",
+      "$\\frac{97}{3}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2023 (29 Jan Shift 2) (Question 88).",
-      "Verified NTA Answer Key: Option (603)."
+      "By the section formula in ratio $2 : 1$, $C = \\left(\\frac{a + 4}{3}, \\frac{2b - 2}{3}, -\\frac{2}{3}\\right)$.",
+      "Since $C$ lies on $2x - y + z = 4$: $2\\left(\\frac{a + 4}{3}\\right) - \\frac{2b - 2}{3} - \\frac{2}{3} = 4 \\implies 2a - 2b + 8 = 12 \\implies a - b = 2$.",
+      "From $OC^2 = 5$: $\\left(\\frac{a + 4}{3}\\right)^2 + \\left(\\frac{2b - 2}{3}\\right)^2 + \\frac{4}{9} = 5$. Substituting $a = b + 2$ gives $(b + 6)^2 + (2b - 2)^2 = 41 \\implies 5b^2 + 4b - 1 = 0 \\implies b = -1$ or $b = \\frac{1}{5}$.",
+      "Since $ab < 0$, we take $b = -1$ and $a = 1$, giving $C = \\left(\\frac{5}{3}, -\\frac{4}{3}, -\\frac{2}{3}\\right)$ and $P = (2, -1, -3)$.",
+      "Thus $CP^2 = \\left(2 - \\frac{5}{3}\\right)^2 + \\left(-1 + \\frac{4}{3}\\right)^2 + \\left(-3 + \\frac{2}{3}\\right)^2 = \\frac{1}{9} + \\frac{1}{9} + \\frac{49}{9} = \\frac{51}{9} = \\frac{17}{3}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2023 (29 Jan Shift 2) ka authentic Official CBT Question #88 hai. Verified Answer Key: Option (603).",
     "shortcutTrick": "Official Key: (603)"

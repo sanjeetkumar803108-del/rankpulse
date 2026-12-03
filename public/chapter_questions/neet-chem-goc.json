@@ -9,7 +9,7 @@
     "yearTag": "NEET 2026",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The amount of work done to raise a mass ' ' from the surface of the Earth to a height equal to the radius of the Earth ' ' will be , . P Y Q P D F",
+    "prompt": "The amount of work done to raise a mass ' ' from the surface of the Earth to a height equal to the\nradius of the Earth ' ' will be",
     "numericalAnswer": "(1/2)mgR",
     "solutionSteps": [
       "Work done to raise mass m from Earth's surface (r = R) to height h = R (r = 2R): W = ΔU = GMm(1/R - 1/2R) = GMm / (2R).",
@@ -17,7 +17,14 @@
       "Final Answer: (1/2)mgR."
     ],
     "hinglishMentorNote": "Height h par work done W = mgh / (1 + h/R) lagao! h = R rakhne par seedha mgR / (1 + 1) = (1/2)mgR mil jaata hai!",
-    "shortcutTrick": "W = mgh / (1 + h/R) ⇒ h = R gives (1/2)mgR."
+    "shortcutTrick": "W = mgh / (1 + h/R) ⇒ h = R gives (1/2)mgR.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q148_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q148_A.webp",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q148_B.webp",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q148_C.webp",
+      "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q148_D.webp"
+    ]
   },
   {
     "id": "neet-chem-goc-q2",
@@ -57,12 +64,12 @@
     "difficulty": "Moderate",
     "prompt": "Consider the following reaction sequences and choose the correct option.",
     "options": [
-      "and are stereoisomers",
-      "and are geometrical isomers",
-      "and are enantiomers",
-      "and are geometrical isomers"
+      "Compound is obtained by the hydrogenation of benzoyl chloride with Pd on",
+      "On treating compound with saturated solution, brisk effervescence is observed",
+      "Compound can be prepared by treating benzene with anhydrous and",
+      "On treating with bromine water, compound gives a white precipitate"
     ],
-    "correctIndex": 1,
+    "correctIndex": 0,
     "solutionSteps": [
       "Trace the two reaction sequences: e.g., catalytic hydrogenation (H2/Pd-C = syn addition) vs Birch reduction (Na/liq. NH3 = anti addition) on an alkyne.",
       "Syn addition gives cis-alkene and anti addition gives trans-alkene.",
@@ -70,33 +77,13 @@
     ],
     "hinglishMentorNote": "Ek hi alkyne se Lindlar (syn → cis) aur Birch (anti → trans) karne par cis-trans yaani Geometrical isomers bante hain! Isliye Option (B) bilkul sahi answer hai.",
     "shortcutTrick": "cis-alkene & trans-alkene = Geometrical isomers.",
-    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q131_prompt.webp"
-  },
-  {
-    "id": "neet-chem-goc-q5",
-    "track": "NEET",
-    "subject": "Chemistry",
-    "chapterId": "neet-chem-goc",
-    "chapterName": "General Organic Chemistry (GOC)",
-    "ncertRef": "Official NEET 2025 · Q5",
-    "yearTag": "NEET 2025",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If the molar conductivity of a solution of a monobasic weak acid is , its extent (degree) of dissociation will be [Assume and .]",
-    "options": [
-      "0.225",
-      "0.215",
-      "0.115",
-      "0.125"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Degree of dissociation α = Λ_m / Λ°_m.",
-      "Add limiting ionic conductivities: Λ°_m = λ°(H⁺) + λ°(A⁻).",
-      "Dividing Λ_m by Λ°_m gives α = 0.225 → Option (A)."
-    ],
-    "hinglishMentorNote": "Kohlrausch law se pehle Λ° = λ°(+) + λ°(-) nikalo, phir α = Λ_m / Λ° = 0.225! Isliye Option (A) bilkul sahi answer hai.",
-    "shortcutTrick": "α = Λ_m / (λ°_+ + λ°_-) = 0.225."
+    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q131_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q091_A.webp",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q091_B.webp",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q091_C.webp",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q091_D.webp"
+    ]
   },
   {
     "id": "neet-chem-goc-q7",
@@ -112,8 +99,8 @@
     "options": [
       "Acidic potassium permanganate solution",
       "Acidic potassium dichromate solution",
-      "Cold, dilute, aqueous solution of",
-      "Hot, concentrated solution of"
+      "Cold, dilute, aqueous solution of potassium permanganate",
+      "Hot, concentrated solution of potassium permanganate"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -163,10 +150,10 @@
     "difficulty": "Moderate",
     "prompt": "Methyl group attached to a positively charged carbon atom stabilizes the carbocation due to",
     "options": [
-      "-I inductive effect",
-      "electromeric effect Physics 50 questions",
-      "Option C",
-      "Option D"
+      "–I inductive effect",
+      "electromeric effect",
+      "hyperconjugation",
+      "mesomeric effect"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -199,32 +186,6 @@
     "shortcutTrick": "Mass left = (mmol NaOH - meq acid) × 40 × 10⁻³ g."
   },
   {
-    "id": "neet-chem-goc-q11",
-    "track": "NEET",
-    "subject": "Chemistry",
-    "chapterId": "neet-chem-goc",
-    "chapterName": "General Organic Chemistry (GOC)",
-    "ncertRef": "Official NEET 2024 · Q11",
-    "yearTag": "NEET 2024",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "The most stable carbocation among the following is :",
-    "numericalAnswer": "1-Methylcyclohexyl carbocation (3°)",
-    "solutionSteps": [
-      "Carbocation stability follows 3° > 2° > 1° due to hyperconjugation and +I effect.",
-      "Among the given alkyl carbocations, 1-methylcyclohexyl carbocation is a tertiary (3°) carbocation stabilised by 7 alpha-hydrogens.",
-      "Final Answer: 1-Methylcyclohexyl carbocation (3°)."
-    ],
-    "hinglishMentorNote": "Carbocation stability: Resonance (+M) > Hyperconjugation (3° > 2° > 1°) > Inductive!",
-    "shortcutTrick": "Max resonance / +M / 3° stabilisation → Option (A).",
-    "optionImages": [
-      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q110_A.webp",
-      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q110_B.webp",
-      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q110_C.webp",
-      "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q110_D.webp"
-    ]
-  },
-  {
     "id": "neet-chem-goc-q12",
     "track": "NEET",
     "subject": "Chemistry",
@@ -238,8 +199,8 @@
     "options": [
       "n-hexane",
       "2-methylpentane",
-      "Option C",
-      "Option D"
+      "2,3-dimethylbutane",
+      "2,2-dimethylbutane"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -288,10 +249,10 @@
     "difficulty": "Moderate",
     "prompt": "Given below are two statements: Statement I : In an organic compound, when inductive and electromeric effects operate in opposite directions, the inductive effect predominates. Statement II : Hyperconjugation is observed in o-xylene. In the light of the above statements, choose the correct answer from the options given below :",
     "options": [
-      "Statement-I is true but Statement-II",
-      "Statement-I is false but Statement-II",
-      "Both Statement-I and Statement-II are",
-      "Both Statement-I and Statement-II are"
+      "Statement-I is true but Statement-II is false.",
+      "Statement-I is false but Statement-II is true.",
+      "Both Statement-I and Statement-II are true.",
+      "Both Statement-I and Statement-II are false."
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -442,8 +403,8 @@
     "options": [
       "Propene with",
       "Benzene with",
-      "Option C",
-      "Option D"
+      "Acetylene with HBr",
+      "Methane with"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -452,7 +413,13 @@
       "Hence Option (D) is correct."
     ],
     "hinglishMentorNote": "UV light (hν) ya high temp (~773 K) par allylic/alkane C-H bond par halogenation Free Radical Substitution hota hai! Isliye Option (D) bilkul sahi answer hai.",
-    "shortcutTrick": "hν / high T halogenation at sp³ C–H = Free radical substitution."
+    "shortcutTrick": "hν / high T halogenation at sp³ C–H = Free radical substitution.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q102_A.webp",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q102_B.webp",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q102_C.webp",
+      "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q102_D.webp"
+    ]
   },
   {
     "id": "neet-chem-goc-q30",
@@ -464,7 +431,7 @@
     "yearTag": "NEET 2019 (Odisha)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In the following reaction, the number of sigma ( ) bonds present in the product A, is",
+    "prompt": "In the following reaction,\nred hot iron tube\nthe number of sigma( )bonds present in the product A, is",
     "options": [
       "18",
       "21",
@@ -478,7 +445,8 @@
       "Total sigma bonds in product A = 21 → Option (B)."
     ],
     "hinglishMentorNote": "Sigma bonds ginte waqt benzene/ring ke C–H hydrogens mat bhoolna! Har single bond 1 σ aur double bond mein bhi 1 σ hota hai = 21. Isliye Option (B) bilkul sahi answer hai.",
-    "shortcutTrick": "Count all C–C + C–H + heteroatom single bonds = 21 σ."
+    "shortcutTrick": "Count all C–C + C–H + heteroatom single bonds = 21 σ.",
+    "promptImage": "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q092_prompt.webp"
   },
   {
     "id": "neet-chem-goc-q34",
@@ -545,10 +513,10 @@
     "difficulty": "Moderate",
     "prompt": "In the reaction, the electrophile involved is",
     "options": [
-      "dichloromethyl cation ( HCl2)",
-      "formyl cation ( HO)",
-      "dichloromethyl anion ( HCl2)",
-      "dichlorocarbene (:CCl2) , . P Y Q P D"
+      "dichloromethyl cation( HCl 2)",
+      "formyl cation( HO)",
+      "dichloromethyl anion( HCl 2)",
+      "dichlorocarbene (:CCl2)"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -667,33 +635,6 @@
     "shortcutTrick": "HClO < HClO2 < HClO3 < HClO4."
   },
   {
-    "id": "neet-chem-goc-q45",
-    "track": "NEET",
-    "subject": "Chemistry",
-    "chapterId": "neet-chem-goc",
-    "chapterName": "General Organic Chemistry (GOC)",
-    "ncertRef": "Official NEET 2016 Phase 2 · Q45",
-    "yearTag": "NEET 2016 Phase 2",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The molar conductivity of a 0.5 mol/dm3 solution of AgNO3 with electrolytic conductivity of 5.76 10 3 S cm 1 at 298 K is",
-    "options": [
-      "2.88 S cm2/mol",
-      "11.52 S cm2/mol",
-      "0.086 S cm2/mol",
-      "28.8 S cm2/mol"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Molar conductivity Λ_m = (κ × 1000) / M.",
-      "Here κ = 5.76 × 10⁻³ S cm⁻¹ and M = 0.5 mol/dm³.",
-      "Λ_m = (5.76 × 10⁻³ × 1000) / 0.5 = 5.76 / 0.5 = 11.52 S cm²/mol → Option (B)."
-    ],
-    "hinglishMentorNote": "Seedha Λ_m = (κ × 1000) / M lagao: 5.76 / 0.5 = 11.52 S cm²/mol! Isliye Option (B) bilkul sahi answer hai.",
-    "shortcutTrick": "Λ_m = (5.76×10⁻³ × 1000) / 0.5 = 11.52.",
-    "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q104_prompt.webp"
-  },
-  {
     "id": "neet-chem-goc-q47",
     "track": "NEET",
     "subject": "Chemistry",
@@ -791,7 +732,13 @@
       "Final Answer: HC≡C-C(CH3)=C(C2H5)-CH(OH)-COOH."
     ],
     "hinglishMentorNote": "C1 par -COOH rakho, C2 par -OH, C3 par ethyl + double bond, C4 par methyl, aur C5≡C6 triple bond check karo!",
-    "shortcutTrick": "C1(-COOH)-C2(OH)-C3(Et)=C4(Me)-C5≡C6H → Option (A)."
+    "shortcutTrick": "C1(-COOH)-C2(OH)-C3(Et)=C4(Me)-C5≡C6H → Option (A).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q092_A.webp",
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q092_B.webp",
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q092_C.webp",
+      "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q092_D.webp"
+    ]
   },
   {
     "id": "neet-chem-goc-q58",
@@ -855,7 +802,7 @@
     "yearTag": "AIPMT 2011 Mains",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Charge q is uniformly spread on a thin ring of radius R. The ring rotates about its axis with a uniform frequency Hz. The magnitude of magnetic induction at the center of the ring is , . P Y Q P D F",
+    "prompt": "Charge q is uniformly spread on a thin ring of radius R. The ring rotates about its axis with a uniform\nfrequency Hz. The magnitude of magnetic induction at the center of the ring is",
     "numericalAnswer": "μ0 q ν / (2R)",
     "solutionSteps": [
       "Rotating charge q with frequency ν constitutes an equivalent circular current I = q · ν.",
@@ -863,7 +810,13 @@
       "Final Answer: μ0 q ν / (2R)."
     ],
     "hinglishMentorNote": "Ghoomte hue charge ka current I = q·f hota hai — seedha ring ke centre wale formula B = μ_0 I / (2R) mein rakh do!",
-    "shortcutTrick": "I = qν ⇒ B = μ_0 q ν / (2R)."
+    "shortcutTrick": "I = qν ⇒ B = μ_0 q ν / (2R).",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q095_A.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q095_B.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q095_C.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q095_D.webp"
+    ]
   },
   {
     "id": "neet-chem-goc-q62",
@@ -880,7 +833,7 @@
       "4-ethyl-3-propylhex-1-ene",
       "3-ethyl-4-ethenylheptane",
       "3-ethyl-4-propylhex-5-ene",
-      "3-(1-ethylpropyl)hex-1-ene , . P Y Q P"
+      "3-(1-ethylpropyl)hex-1-ene"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -998,38 +951,6 @@
     "shortcutTrick": "2^1 × 2^y = 8 ⇒ y = 2 ⇒ k[A][B]²."
   },
   {
-    "id": "neet-chem-goc-q68",
-    "track": "NEET",
-    "subject": "Chemistry",
-    "chapterId": "neet-chem-goc",
-    "chapterName": "General Organic Chemistry (GOC)",
-    "ncertRef": "Official AIPMT 2009 · Q68",
-    "yearTag": "AIPMT 2009",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of the following does not show optical isomerism? (en = ethylenediamine)",
-    "options": [
-      "[Co(NH3)3Cl3]0",
-      "[Co(en)Cl2(NH3)2]+",
-      "[Co(en)3]3+",
-      "[Co(en)2Cl2]+"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Optical isomerism occurs in chiral complexes lacking a plane/centre of symmetry (like [Co(en)3]³⁺ or cis-[Co(en)2Cl2]⁺).",
-      "[Co(NH3)3Cl3]⁰ (type MA3B3) exists as fac and mer isomers, BOTH of which possess a plane of symmetry.",
-      "Hence [Co(NH3)3Cl3]⁰ is optically inactive → Option (A)."
-    ],
-    "hinglishMentorNote": "[MA3B3] type complex (fac aur mer) mein hamesha plane of symmetry hota hai, isliye woh kabhi optical isomerism nahi dikhata! Isliye Option (A) bilkul sahi answer hai.",
-    "shortcutTrick": "[Co(NH3)3Cl3] (MA3B3) always has plane of symmetry ⇒ optically inactive.",
-    "optionImages": [
-      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q127_A.webp",
-      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q127_B.webp",
-      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q127_C.webp",
-      "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q127_D.webp"
-    ]
-  },
-  {
     "id": "neet-chem-goc-q69",
     "track": "NEET",
     "subject": "Chemistry",
@@ -1071,7 +992,7 @@
       "(iv) > (ii) > (iii) > (i)",
       "(i) > (iii) > (ii) > (iv)",
       "(i) > (ii) > (iii) > (iv)",
-      "(ii) > (iii) > (iv) > (i) , . P Y Q P"
+      "(ii) > (iii) > (iv) > (i)"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1093,7 +1014,7 @@
     "yearTag": "AIPMT 2007",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Calculate the pOH of a solution at 25oC that contains 1 10 10 M of hydronium ions, i.e. H3O+. , . P Y Q P D F",
+    "prompt": "Calculate the pOH of a solution at 25oC that contains 1 10 10M of hydronium ions, i.e. H3O+.",
     "numericalAnswer": "4",
     "solutionSteps": [
       "Given [H3O⁺] = 1 × 10⁻¹⁰ M ⇒ pH = -log(10⁻¹⁰) = 10.",
@@ -1101,7 +1022,8 @@
       "Final Answer: 4."
     ],
     "hinglishMentorNote": "[H3O⁺] = 10⁻¹⁰ matlab pH = 10, aur 25°C par pOH = 14 - 10 = 4!",
-    "shortcutTrick": "pH = 10 ⇒ pOH = 14 - 10 = 4."
+    "shortcutTrick": "pH = 10 ⇒ pOH = 14 - 10 = 4.",
+    "promptImage": "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q096_prompt.webp"
   },
   {
     "id": "neet-chem-goc-q72",
@@ -1155,5 +1077,130 @@
     ],
     "hinglishMentorNote": "Chiral compound hone ke baad bhi optical rotation zero aaye, toh uska matlab usmein 50% (+) aur 50% (-) yaani Racemic mixture hai! Isliye Option (C) bilkul sahi answer hai.",
     "shortcutTrick": "Chiral compound with zero net rotation = Racemic mixture (d + l)."
+  },
+  {
+    "id": "neet-chem-aldeh-q3",
+    "track": "NEET",
+    "subject": "Chemistry",
+    "chapterId": "neet-chem-goc",
+    "chapterName": "General Organic Chemistry (GOC)",
+    "ncertRef": "Official NEET 2026 · Q3",
+    "yearTag": "NEET 2026",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "During Lassaigne's test, the elements present in an organic compound are converted from :",
+    "options": [
+      "Ionic form to ionic form",
+      "Covalent form to ionic form",
+      "Covalent form to covalent form",
+      "Ionic form to covalent form"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In Lassaigne's test (sodium fusion test), the organic compound containing covalently bonded N, S, or halogens is fused with metallic Na.",
+      "This converts covalent N, S, X into water-soluble IONIC sodium salts: NaCN, Na2S, and NaX.",
+      "Hence covalent form is converted to ionic form → Option (B)."
+    ],
+    "hinglishMentorNote": "Lassaigne's test mein Sodium fusion covalent N, S, X ko water-soluble ionic salts (NaCN, Na2S, NaX) mein badal deta hai! Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Lassaigne's test: Covalent (N, S, X) → Ionic (NaCN, Na2S, NaX)."
+  },
+  {
+    "id": "neet-chem-aldeh-q44",
+    "track": "NEET",
+    "subject": "Chemistry",
+    "chapterId": "neet-chem-goc",
+    "chapterName": "General Organic Chemistry (GOC)",
+    "ncertRef": "Official NEET 2016 Phase 1 · Q44",
+    "yearTag": "NEET 2016 Phase 1",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The correct statement regarding a carbonyl compound with a hydrogen atom on its alpha-carbon, is",
+    "options": [
+      "a carbonyl compound with a hydrogen atom on its alpha-carbon rapidly equilibrates with its corresponding enol and this process is known as carbonylation",
+      "a carbonyl compound with a hydrogen atom on its alpha-carbon rapidly equilibrates with its corresponding enol and this process is known as keto-enol tautomerism",
+      "a carbonyl compound with a hydrogen atom on its alpha-carbon never equilibrates with its corresponding enol",
+      "a carbonyl compound with a hydrogen atom on its alpha-carbon rapidly equilibrates with its corresponding enol and this process is known as aldehyde-ketone equilibration."
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "A carbonyl compound (>C=O) having at least one α-hydrogen exists in dynamic equilibrium with its enol form (>C=C(OH)-).",
+      "This rapid interconversion via proton shift is called keto-enol tautomerism.",
+      "Hence Option (B) is correct."
+    ],
+    "hinglishMentorNote": "Jis aldehyde/ketone ke paas α-H hota hai woh Keto-Enol tautomerism dikhata hai! Isliye Option (B) bilkul sahi answer hai.",
+    "shortcutTrick": "Carbonyl with α-H ⇌ Enol (Keto-enol tautomerism)."
+  },
+  {
+    "id": "neet-chem-equil-q161",
+    "track": "NEET",
+    "subject": "Chemistry",
+    "chapterId": "neet-chem-goc",
+    "chapterName": "General Organic Chemistry (GOC)",
+    "ncertRef": "Official AIPMT 2011 Prelims · Q161",
+    "yearTag": "AIPMT 2011 Prelims",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The Lassaigne's extract is boiled with conc. HNO3 while testing for halogens. By doing so it",
+    "options": [
+      "decomposes Na2S and NaCN, formed",
+      "helps in the precipitation of AgCl",
+      "increases the solubility product of AgCl",
+      "increases the concentration ofN ions"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "If N and S are present in the organic compound, Lassaigne's extract contains NaCN and Na2S.",
+      "Boiling with conc. HNO3 decomposes NaCN (to HCN) and Na2S (to H2S) so they don't form AgCN or Ag2S precipitates with AgNO3.",
+      "Hence Option (A) is correct."
+    ],
+    "hinglishMentorNote": "Conc. HNO3 se boil karne par Na2S aur NaCN gas bankar ud jaate hain, warna AgNO3 ke saath false precipitate de dete! Isliye Option (A) bilkul sahi answer hai.",
+    "shortcutTrick": "Conc. HNO3 removes interfering S^2- and CN- before AgNO3 halogen test."
+  },
+  {
+    "id": "neet-chem-kinetics-q21",
+    "track": "NEET",
+    "subject": "Chemistry",
+    "chapterId": "neet-chem-goc",
+    "chapterName": "General Organic Chemistry (GOC)",
+    "ncertRef": "Official NEET 2022 Phase 1 · Q21",
+    "yearTag": "NEET 2022 Phase 1",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The Kjeldahl's method for the estimation of nitrogen can be used to estimate the amount of nitrogen in which one of the following compounds?",
+    "numericalAnswer": "Aniline (C6H5NH2)",
+    "solutionSteps": [
+      "Kjeldahl's method estimates nitrogen by converting it into (NH4)2SO4 on heating with conc. H2SO4.",
+      "It fails for nitrobenzene (-NO2), pyridine (ring N), and azobenzene (-N=N-), but works for aniline (C6H5NH2).",
+      "Final Answer: Aniline (C6H5NH2)."
+    ],
+    "hinglishMentorNote": "Kjeldahl's method Nitro (-NO2), Azo (-N=N-), aur Ring-N (Pyridine) par kaam nahi karta — sirf simple amines/amides par kaam karta hai!",
+    "shortcutTrick": "Kjeldahl fails for -NO2, -N=N-, and ring N; works for -NH2/-CONH2.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q101_A.webp",
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q101_B.webp",
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q101_C.webp",
+      "/neet_pyqs_imgs/paper-2022-NEET_2022_Phase_1_Question_Paper_with_Answer_Key_pdf/q101_D.webp"
+    ]
+  },
+  {
+    "id": "neet-chem-nitrogen-compounds-q42",
+    "track": "NEET",
+    "subject": "Chemistry",
+    "chapterId": "neet-chem-goc",
+    "chapterName": "General Organic Chemistry (GOC)",
+    "ncertRef": "Official AIPMT 2014 · Q42",
+    "yearTag": "AIPMT 2014",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In the Kjeldahl's method for estimation of nitrogen present in a soil sample, ammonia evolved from\n0.75 g of sample neutralized 10 mL of 1 M H2SO4. The percentage of nitrogen in the soil is",
+    "numericalAnswer": "37.33%",
+    "solutionSteps": [
+      "Milliequivalents of H2SO4 used = M × V × n-factor = 1 × 10 × 2 = 20 meq.",
+      "% of Nitrogen = (1.4 × meq of acid) / mass of sample = (1.4 × 20) / 0.75.",
+      "% N = 28 / 0.75 = 37.33%",
+      "Final Answer: 37.33%."
+    ],
+    "hinglishMentorNote": "Kjeldahl's formula: %N = (1.4 × N_acid × V_acid) / mass! H2SO4 ke liye Normality = 2 × Molarity rakhna mat bhoolna!",
+    "shortcutTrick": "%N = (1.4 × 2 × 1 × 10) / 0.75 = 37.33%."
   }
 ]

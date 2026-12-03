@@ -1649,7 +1649,7 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A ratio of the 5 th term from the beginning to the 5 th term from the end in the binomial expansion of 10 1 1 ( 2 3 + 1 ) is 2(3) 3 1 1",
+    "prompt": "A ratio of the 5 th term from the beginning to the 5 th term from the end in the binomial expansion of 10 1 1 ( 2 3 + 1 ) is 2(3)",
     "options": [
       "1 : 4(16) 3",
       "4(36) 3 : 1 1 1",
@@ -1980,17 +1980,18 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let S be the set of all points in (− π , π ) at which the function, f ( x ) = min{sin x , cos x } is not differentiable. Then S is a subset of which of the following?",
+    "prompt": "Let $S$ be the set of all points in $(-\\pi, \\pi)$ at which the function $f(x) = \\min\\{\\sin x, \\cos x\\}$ is not differentiable. Then $S$ is a subset of which of the following?",
     "options": [
-      "{ − 3 π , − π , π , 3 π }",
-      "{ − 3 π , − π , 3 π , π } 4 2 2 4 4 4 4 4",
-      "{ − π , 0, π }",
-      "{ − π , − π , π , π } 4 4 2 4 4 2 2 y 2 x −2 y 2 dy"
+      "$\\left\\{-\\frac{3\\pi}{4}, -\\frac{\\pi}{2}, \\frac{\\pi}{2}, \\frac{3\\pi}{4}\\right\\}$",
+      "$\\left\\{-\\frac{3\\pi}{4}, -\\frac{\\pi}{4}, \\frac{3\\pi}{4}, \\frac{\\pi}{4}\\right\\}$",
+      "$\\left\\{-\\frac{\\pi}{4}, 0, \\frac{\\pi}{4}\\right\\}$",
+      "$\\left\\{-\\frac{\\pi}{2}, -\\frac{\\pi}{4}, \\frac{\\pi}{4}, \\frac{\\pi}{2}\\right\\}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (12 Jan Shift 1) (Question 80).",
-      "Verified NTA Answer Key: Option (2)."
+      "Since $\\sin x$ and $\\cos x$ are differentiable everywhere, $f(x) = \\min\\{\\sin x, \\cos x\\}$ can fail to be differentiable only where $\\sin x = \\cos x$ and their derivatives differ.",
+      "In $(-\\pi, \\pi)$, $\\sin x = \\cos x$ at $x = -\\frac{3\\pi}{4}$ and $x = \\frac{\\pi}{4}$, where $\\cos x \\neq -\\sin x$, so both points are sharp corners.",
+      "Hence $S = \\left\\{-\\frac{3\\pi}{4}, \\frac{\\pi}{4}\\right\\}$, which is a subset of $\\left\\{-\\frac{3\\pi}{4}, -\\frac{\\pi}{4}, \\frac{3\\pi}{4}, \\frac{\\pi}{4}\\right\\}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (12 Jan Shift 1) ka authentic Official CBT Question #80 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"
@@ -2106,17 +2107,17 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The area (in sq. units) of the region bounded by the parabola, y = x 2 + 2 and the lines, y = x + 1, x = 0 and x = 3 , is",
+    "prompt": "The area (in sq. units) of the region bounded by the parabola $y = x^2 + 2$ and the lines $y = x + 1$, $x = 0$ and $x = 3$ is:",
     "options": [
-      "17",
-      "21 4 2",
-      "15",
-      "15 2 4 dy"
+      "$\\frac{17}{4}$",
+      "$\\frac{21}{2}$",
+      "$\\frac{15}{2}$",
+      "$\\frac{15}{4}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (12 Jan Shift 1) (Question 85).",
-      "Verified NTA Answer Key: Option (3)."
+      "Since $(x^2 + 2) - (x + 1) = x^2 - x + 1 = \\left(x - \\frac{1}{2}\\right)^2 + \\frac{3}{4} > 0$ for all $x$, the parabola lies strictly above the line on $[0, 3]$.",
+      "Area $= \\int_0^3 \\left[(x^2 + 2) - (x + 1)\\right]dx = \\int_0^3 (x^2 - x + 1)\\,dx = \\left[\\frac{x^3}{3} - \\frac{x^2}{2} + x\\right]_0^3 = 9 - \\frac{9}{2} + 3 = \\frac{15}{2}$ sq. units."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (12 Jan Shift 1) ka authentic Official CBT Question #85 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"

@@ -1755,17 +1755,19 @@
     "yearTag": "JEE Main 2022",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "2 x dy Let the solution curve y = y ( x ) of the differential equation ( 1 + e ) ( dx + y ) = 1 pass through the point π x ( 0, 2 ) . Then, lim e y ( x ) is equal to x →∞ ∣ ∣",
+    "prompt": "Let the solution curve $y = y(x)$ of the differential equation $(1 + e^{2x})\\left(\\frac{dy}{dx} + y\\right) = 1$ pass through the point $\\left(0, \\frac{\\pi}{2}\\right)$. Then, $\\lim_{x \\to \\infty} e^x y(x)$ is equal to:",
     "options": [
-      "π",
-      "3 π 4 4",
-      "π",
-      "3 π 2 2"
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{3\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{3\\pi}{2}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2022 (29 Jul Shift 1) (Question 76).",
-      "Verified NTA Answer Key: Option (2)."
+      "Rewrite the differential equation as $\\frac{dy}{dx} + y = \\frac{1}{1 + e^{2x}}$. Multiplying by the integrating factor $e^x$ gives $\\frac{d}{dx}(e^x y) = \\frac{e^x}{1 + (e^x)^2}$.",
+      "Integrating yields $e^x y(x) = \\tan^{-1}(e^x) + C$.",
+      "Using $y(0) = \\frac{\\pi}{2}$: $\\frac{\\pi}{2} = \\tan^{-1}(1) + C = \\frac{\\pi}{4} + C \\implies C = \\frac{\\pi}{4}$.",
+      "Therefore, $\\lim_{x \\to \\infty} e^x y(x) = \\lim_{x \\to \\infty} \\tan^{-1}(e^x) + \\frac{\\pi}{4} = \\frac{\\pi}{2} + \\frac{\\pi}{4} = \\frac{3\\pi}{4}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2022 (29 Jul Shift 1) ka authentic Official CBT Question #76 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)",

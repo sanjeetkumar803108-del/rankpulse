@@ -113,18 +113,18 @@
     "yearTag": "JEE Main 2002",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "I n = 0 tan n xdx then Lim n -> n [ I n + I n -2 ] equals",
+    "prompt": "If $I_n = \\int_0^{\\pi/4} \\tan^n x \\, dx$, then $\\lim_{n \\to \\infty} n[I_n + I_{n-2}]$ equals:",
     "options": [
-      "1/2",
-      "1",
-      "Option C",
-      "zero"
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\infty$",
+      "$0$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "With $I_n = \\int_0^{\\pi/4} \\tan^n x \\, dx$, write $I_n + I_{n-2} = \\int_0^{\\pi/4} \\tan^{n-2} x (\\tan^2 x + 1) \\, dx = \\int_0^{\\pi/4} \\tan^{n-2} x \\sec^2 x \\, dx$.",
-      "Substitute $u = \\tan x$ to evaluate: $I_n + I_{n-2} = \\left[\\frac{\\tan^{n-1} x}{n-1}\\right]_0^{\\pi/4} = \\frac{1}{n-1}$.",
-      "Therefore, $\\lim_{n \\to \\infty} n[I_n + I_{n-2}] = \\lim_{n \\to \\infty} \\frac{n}{n-1} = 1$, matching Option (B)."
+      "Write $I_n + I_{n-2} = \\int_0^{\\pi/4} \\tan^{n-2} x (\\tan^2 x + 1)\\,dx = \\int_0^{\\pi/4} \\tan^{n-2} x \\sec^2 x \\, dx$.",
+      "Substitute $u = \\tan x$: $I_n + I_{n-2} = \\left[\\frac{\\tan^{n-1} x}{n - 1}\\right]_0^{\\pi/4} = \\frac{1}{n - 1}$.",
+      "Therefore $\\lim_{n \\to \\infty} n[I_n + I_{n-2}] = \\lim_{n \\to \\infty} \\frac{n}{n - 1} = 1$, matching Option (B)."
     ],
     "hinglishMentorNote": "$\\tan^n x + \\tan^{n-2} x$ mein $\\tan^2 x + 1 = \\sec^2 x$ banta hai — ye reduction identity JEE mein baar-baar aati hai.",
     "shortcutTrick": "For $I_n = \\int_0^{\\pi/4} \\tan^n x\\,dx$, always remember $I_n + I_{n-2} = \\frac{1}{n-1}$."
@@ -753,10 +753,10 @@
     "hinglishMentorNote": "'If and only if' words par dhyaan do! Discontinuity tab bhi hoti hai jab limit exist hi na kare (jump discontinuity).",
     "shortcutTrick": "A function is also discontinuous if $\\lim_{x\\to x_0} f(x)$ does not exist, making Statement 2 false.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-11-2012/q77-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-11-2012/q77-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-11-2012/q77-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-11-2012/q77-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-11-2012/q77-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-11-2012/q77-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-11-2012/q77-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-11-2012/q77-opt3.webp"
     ]
   },
   {
@@ -809,7 +809,13 @@
       "Thus Statement 1 is true and Statement 2 is false, matching Option (D)."
     ],
     "hinglishMentorNote": "Left limit aur right limit mein $[x]$ ki value badal jati hai — isliye $x=2$ par continuity break ho jati hai.",
-    "shortcutTrick": "At integer $x=2$, $[x]$ jumps from $1$ ($2^-$) to $2$ ($2^+$), breaking continuity."
+    "shortcutTrick": "At integer $x=2$, $[x]$ jumps from $1$ ($2^-$) to $2$ ($2^+$), breaking continuity.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-12-2012/q80-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-12-2012/q80-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-12-2012/q80-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-12-2012/q80-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-limits-q32",
@@ -1419,18 +1425,18 @@
     "yearTag": "JEE Main 2015 (11 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let f : (-1, 1) -> R be a continuous function. If sin x 3 3 0 f ( t ) dt = 2 x , then f ( 2 ) is equal to:",
+    "prompt": "Let $f : (-1, 1) \\to \\mathbb{R}$ be a continuous function. If $\\int_0^{\\sin x} f(t) \\, dt = \\frac{\\sqrt{3}}{2} x$, then $f\\left(\\frac{\\sqrt{3}}{2}\\right)$ is equal to:",
     "options": [
-      "3 2",
-      "3",
-      "2 1",
-      "3 2"
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\sqrt{3}$",
+      "$\\frac{1}{2}$",
+      "$\\sqrt{\\frac{3}{2}}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Given $\\int_0^{\\sin x} f(t)\\,dt$ or $\\int_0^{x^3} f(t)\\,dt$ (printed as $\\sin x$ / $\\frac{3}{2}x$), differentiate both sides with respect to $x$ using Leibniz's rule.",
-      "Evaluate at the target point ($x = \\pi/6$ or $x$ where upper limit is $\\sqrt{3}/2$ or $3/2$).",
-      "Solving the resulting equation yields $f(\\text{target}) = 3$, matching Option (B)."
+      "Differentiate both sides of $\\int_0^{\\sin x} f(t)\\,dt = \\frac{\\sqrt{3}}{2}x$ with respect to $x$ using Leibniz's rule: $f(\\sin x)\\cos x = \\frac{\\sqrt{3}}{2}$.",
+      "Set $\\sin x = \\frac{\\sqrt{3}}{2}$ (for example, $x = \\frac{\\pi}{3}$), so $\\cos x = \\frac{1}{2}$.",
+      "Then $f\\left(\\frac{\\sqrt{3}}{2}\\right) \\cdot \\frac{1}{2} = \\frac{\\sqrt{3}}{2} \\implies f\\left(\\frac{\\sqrt{3}}{2}\\right) = \\sqrt{3}$, matching Option (B)."
     ],
     "hinglishMentorNote": "Integral ke upper limit mein $x$ ka function ho toh hamesha Leibniz rule se differentiate karo: $f(g(x)) \\cdot g'(x)$.",
     "shortcutTrick": "Differentiate $\\int_0^{g(x)} f(t)\\,dt = h(x)$ to get $f(g(x)) g'(x) = h'(x)$."
@@ -1809,7 +1815,7 @@
     "yearTag": "JEE Main 2018 (15 Apr Shift 2 Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "lim x ->0 equals. (1-cos 2 x ) 2 1",
+    "prompt": "lim x ->0 equals. (1-cos 2 x )",
     "options": [
       "1",
       "1 - 2",
@@ -1861,7 +1867,7 @@
     "yearTag": "JEE Main 2018 (16 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "(27+ x ) 3 -3 lim 2 equals x ->0 9-(27+ x ) 3 1 1",
+    "prompt": "(27+ x ) 3 -3 lim 2 equals x ->0 9-(27+ x )",
     "options": [
       "1 - 6",
       "1 6",
@@ -2057,7 +2063,13 @@
       "For continuity, $a(5 - \\pi) + 1 = b(5 - \\pi) + 3 \\implies (a - b)(5 - \\pi) = 2 \\implies a - b = \\frac{2}{5 - \\pi}$, matching Option (A)."
     ],
     "hinglishMentorNote": "$\\pi \\approx 3.14$ hai, isliye $x = 5$ ke aas-paas $x > \\pi$ hoga! Mod kholte waqt sign ka dhyan rakhna.",
-    "shortcutTrick": "Since $5 > \\pi$, replace both $|\\pi-x|$ and $|x-\\pi|$ by $(5-\\pi)$ at $x=5$."
+    "shortcutTrick": "Since $5 > \\pi$, replace both $|\\pi-x|$ and $|x-\\pi|$ by $(5-\\pi)$ at $x=5$.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-42-2019/q80-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-42-2019/q80-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-42-2019/q80-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-42-2019/q80-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-limits-q80",
@@ -2655,7 +2667,7 @@
     "yearTag": "JEE Main 2020 (03 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "( a +2 x ) 3 -(3 x ) 3 lim ( a != 0) is equal to: x -> a 1 1 (3 a + x ) 3 -(4 x ) 3 1 4",
+    "prompt": "( a +2 x ) 3 -(3 x ) 3 lim ( a != 0) is equal to: x -> a 1 1 (3 a + x ) 3 -(4 x )",
     "options": [
       "1 ( 2 2 9 )( 3 3 )",
       "4 3 ( 2 3 )",
@@ -2975,7 +2987,7 @@
     "yearTag": "JEE Main 2020 (07 Jan Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "1 x log e ( 1-2 x ) , when x != 0 If the function f defined on ( - 3 , 1/3 ) by f ( x ) = { , is continuous, then k is k , when x = 0 equal to. 5 7 17",
+    "prompt": "1 x log e ( 1-2 x ) , when x != 0 If the function f defined on ( - 3 , 1/3 ) by f ( x ) = { , is continuous, then k is k , when x = 0 equal to.",
     "numericalAnswer": "5",
     "solutionSteps": [
       "For $f$ to be continuous at $x = 0$, $k = f(0) = \\lim_{x\\to 0} \\frac{\\log_e(1 + 3x) - \\log_e(1 - 2x)}{x}$ ($0/0$ form).",
@@ -3459,7 +3471,7 @@
     "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "| x | ; | x | >= 1 If f ( x ) = { is differentiable at every point of the domain, then the values of a and b are 2 ax + b ; | x | < 1 respectively: 1 1 1 3",
+    "prompt": "| x | ; | x | >= 1 If f ( x ) = { is differentiable at every point of the domain, then the values of a and b are 2 ax + b ; | x | < 1 respectively:",
     "options": [
       "1 1 2 , 2",
       "1 3 2 , - 2",
@@ -3511,7 +3523,7 @@
     "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let g ( x ) = 0 f ( t ) dt , where f is continuous function in [0, 3] such that 3 <= f ( t ) <= 1 for all t [0, 1] and 1 0 <= f ( t ) <= 2 for all t (1, 3] . The largest possible interval in which g (3) lies is : 1 3",
+    "prompt": "Let g ( x ) = 0 f ( t ) dt , where f is continuous function in [0, 3] such that 3 <= f ( t ) <= 1 for all t [0, 1] and 1 0 <= f ( t ) <= 2 for all t (1, 3] . The largest possible interval in which g (3) lies is :",
     "options": [
       "1 [ -1, - 2 ]",
       "3 [ - 2 , -1 ]",
@@ -3677,7 +3689,8 @@
       "At $x = 0$, LHD of $g$ is $-\\frac{3}{2} - 0 = -\\frac{3}{2}$ and RHD is $0 - \\frac{3}{2} = -\\frac{3}{2}$, so $g$ is differentiable at $0$. Thus $m = 4$ (at $\\pm 2, \\pm 4$), giving $n + m = 4$."
     ],
     "hinglishMentorNote": "Bahut log $x=0$ ko bhi non-differentiable gin lete hain—dhyan se LHD aur RHD check karo, dono $-3/2$ aate hain aur $x=0$ par smooth ho jata hai!",
-    "shortcutTrick": "Always check LHD vs RHD at common break-points of $f(x+a) - f(x-a)$; corners can cancel!"
+    "shortcutTrick": "Always check LHD vs RHD at common break-points of $f(x+a) - f(x-a)$; corners can cancel!",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q088_prompt.webp"
   },
   {
     "id": "jee-math-limits-q146",
@@ -3885,7 +3898,7 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "lim [ 1 + n n n n -> n is equal to ( n +1) 2 + + + ] ( n +2) 2 (2 n -1) 2 1 1",
+    "prompt": "lim [ 1 + n n n n -> n is equal to ( n +1) 2 + + + ] ( n +2) 2 (2 n -1)",
     "options": [
       "1 2",
       "1 4",
@@ -3983,16 +3996,16 @@
     "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of lim is: n n -> r =0 n 2 +4 r 2 1",
+    "prompt": "The value of $\\lim_{n \\to \\infty} \\sum_{r=0}^{2n-1} \\frac{n}{n^2 + 4r^2}$ is:",
     "options": [
-      "1 2 tan -1 (2)",
-      "tan -1 (4)",
-      "1 -1 2 tan (4)",
-      "1 -1 4 tan ( 4 )"
+      "$\\frac{1}{2}\\tan^{-1}(2)$",
+      "$\\tan^{-1}(4)$",
+      "$\\frac{1}{2}\\tan^{-1}(4)$",
+      "$\\frac{1}{4}\\tan^{-1}(4)$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Rewrite the sum as a Riemann sum: $\\lim_{n\\to\\infty} \\frac{1}{n} \\sum_{r=0}^{2n} \\frac{1}{1 + 4(r/n)^2} = \\int_0^2 \\frac{dx}{1 + 4x^2}$.",
+      "Rewrite as a Riemann sum: $\\lim_{n\\to\\infty} \\frac{1}{n} \\sum_{r=0}^{2n-1} \\frac{1}{1 + 4(r/n)^2} = \\int_0^2 \\frac{dx}{1 + 4x^2}$.",
       "Integrating gives $\\left[\\frac{1}{2}\\tan^{-1}(2x)\\right]_0^2 = \\frac{1}{2}\\tan^{-1}(4)$.",
       "This matches Option (C)."
     ],
@@ -4531,18 +4544,18 @@
     "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "lim ( n 2 n -> ( n 2 +1)( n +1) + n 2 ( n 2 +4)( n +2) + n 2 ( n 2 +9)( n +3) + + n 2 ( n 2 + n 2 )( n + n ) ) is equal to",
+    "prompt": "$\\lim_{n \\to \\infty} \\left(\\frac{n^2}{(n^2 + 1)(n + 1)} + \\frac{n^2}{(n^2 + 4)(n + 2)} + \\frac{n^2}{(n^2 + 9)(n + 3)} + \\dots + \\frac{n^2}{(n^2 + n^2)(n + n)}\\right)$ is equal to:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "$\\frac{\\pi}{8} + \\frac{1}{4}\\log_e 2$",
+      "$\\frac{\\pi}{4} + \\frac{1}{2}\\log_e 2$",
+      "$\\frac{\\pi}{8} - \\frac{1}{4}\\log_e 2$",
+      "$\\frac{\\pi}{4} + \\frac{1}{8}\\log_e 2$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Rewrite the general term as $\\frac{1}{n} \\cdot \\frac{1}{(1 + (r/n)^2)(1 + r/n)}$ and convert to the Riemann integral $\\int_0^1 \\frac{dx}{(1+x)(1+x^2)}$.",
-      "Use partial fractions: $\\frac{1}{(1+x)(1+x^2)} = \\frac{1}{2(1+x)} + \\frac{1-x}{2(1+x^2)}$.",
-      "Integrating from $0$ to $1$ gives $\\left[\\frac{1}{2}\\ln(1+x) + \\frac{1}{2}\\tan^{-1}x - \\frac{1}{4}\\ln(1+x^2)\\right]_0^1 = \\frac{\\pi}{8} + \\frac{1}{4}\\ln 2$, matching Option (A)."
+      "Rewrite the $r$-th term as $\\frac{1}{n} \\cdot \\frac{1}{(1 + (r/n)^2)(1 + r/n)}$ and convert the limit to $\\int_0^1 \\frac{dx}{(1 + x)(1 + x^2)}$.",
+      "Use partial fractions: $\\frac{1}{(1 + x)(1 + x^2)} = \\frac{1}{2(1 + x)} + \\frac{1 - x}{2(1 + x^2)}$.",
+      "Integrating from $0$ to $1$ gives $\\left[\\frac{1}{2}\\log_e(1 + x) + \\frac{1}{2}\\tan^{-1} x - \\frac{1}{4}\\log_e(1 + x^2)\\right]_0^1 = \\frac{\\pi}{8} + \\frac{1}{4}\\log_e 2$, matching Option (A)."
     ],
     "hinglishMentorNote": "Sum mein $r=1$ se $n$ tak $(r/n)$ identify karo aur partial fractions se integrate karo—$\\ln(1+x^2)$ wale term mein $1/4$ factor dhyan se lagana!",
     "shortcutTrick": "$\\frac{1}{(1+x)(1+x^2)} = \\frac{1}{2}\\left(\\frac{1}{1+x} + \\frac{1}{1+x^2} - \\frac{x}{1+x^2}\\right)$."
@@ -4955,18 +4968,19 @@
     "yearTag": "JEE Main 2022 (28 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The minimum value of the twice differentiable function = 0 - - + 1 , , is 2",
+    "prompt": "The minimum value of the twice differentiable function $f(x) = \\int_0^x e^{x - t} f'(t) \\, dt - (x^2 - x + 1)e^x$, $x \\in \\mathbb{R}$, is:",
     "options": [
-      "2 -",
-      "- 2",
-      "-",
-      "2"
+      "$-\\frac{2}{\\sqrt{e}}$",
+      "$-2\\sqrt{e}$",
+      "$-\\sqrt{e}$",
+      "$\\frac{2}{\\sqrt{e}}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Differentiate the given integral expression $f(x)$ using Leibniz's Rule to obtain $f'(x)$ and set $f'(x) = 0$ for critical points.",
-      "Check $f''(x) > 0$ to confirm the point of local/global minimum.",
-      "Evaluating $f(x)$ at the minimum point gives $2 - \\sqrt{e}$ (Option (A))."
+      "Factor out $e^x$: $f(x) = e^x \\int_0^x e^{-t} f'(t)\\,dt - (x^2 - x + 1)e^x$.",
+      "Differentiate with respect to $x$: $f'(x) = e^x \\int_0^x e^{-t} f'(t)\\,dt + e^x(e^{-x}f'(x)) - (x^2 + x)e^x = f(x) + (x^2 - x + 1)e^x + f'(x) - (x^2 + x)e^x$.",
+      "Canceling $f'(x)$ gives $f(x) = (2x - 1)e^x$, so $f'(x) = (2x + 1)e^x$ and $f''(x) = (2x + 3)e^x$.",
+      "Setting $f'(x) = 0$ gives $x = -\\frac{1}{2}$ (where $f''(-1/2) = 2e^{-1/2} > 0$), so the minimum value is $f\\left(-\\frac{1}{2}\\right) = -\\frac{2}{\\sqrt{e}}$, matching Option (A)."
     ],
     "hinglishMentorNote": "Minimum value ke liye $f'(x)=0$ nikalo aur $f''(x)>0$ check karo—Leibniz rule se $f'(x)$ turant milega.",
     "shortcutTrick": "Use Leibniz's Rule to find $f'(x) = 0$, verify $f''(x) > 0$, then evaluate $f(x_{\\min})$."
@@ -4989,7 +5003,8 @@
       "By Rolle's Theorem, $g'(x) = 0$ has at least $3$ roots in $(0, 1)$, and applying Rolle's Theorem again gives at least $2$ roots of $g''(x) = f''(x) = 0$ in $(0, 1)$."
     ],
     "hinglishMentorNote": "Endpoints $0$ aur $1$ par bhi line $y=2x+3$ curve ko intersect kar rahi hai! Total $4$ roots ho gaye, isliye $f''(x)=0$ ke kam se kam $4-2=2$ roots honge.",
-    "shortcutTrick": "If $f(x) - (mx+c) = 0$ has $n$ roots, Rolle's Theorem applied twice guarantees at least $n-2$ roots of $f''(x)=0$."
+    "shortcutTrick": "If $f(x) - (mx+c) = 0$ has $n$ roots, Rolle's Theorem applied twice guarantees at least $n-2$ roots of $f''(x)=0$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-111-2022/q088_prompt.webp"
   },
   {
     "id": "jee-math-limits-q199",
@@ -5041,7 +5056,8 @@
       "If $f$ is discontinuous at exactly one point, checking each of the three cases shows $a + b + c \\ne 1$ in every valid case (since $a+b+c=1$ with $b+c=1 \\implies a=0\\ne 1$, forcing discontinuity at $x=0$ AND $x=1$), matching Option (C)."
     ],
     "hinglishMentorNote": "Teeno boundary points $x=0, 1, 2$ par LHL aur RHL likh lo—agar $a+b+c=1$ rakhoge toh kam se kam 2 points par discontinuity aa jayegi!",
-    "shortcutTrick": "Write continuity conditions at all $3$ joints ($a=1$, $b=ae-1$, $b+c=1$) and test the single-discontinuity cases."
+    "shortcutTrick": "Write continuity conditions at all $3$ joints ($a=1$, $b=ae-1$, $b+c=1$) and test the single-discontinuity cases.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-113-2022/q71-prompt.webp"
   },
   {
     "id": "jee-math-limits-q201",
@@ -5177,18 +5193,19 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If lim 2 = 2 , where , then which of the following is NOT correct? x ->0 x sin x 3 alpha , beta , gamma R 2 2 2",
+    "prompt": "If $\\lim_{x \\to 0} \\frac{\\alpha e^x + \\beta e^{-x} + \\gamma \\sin x}{x \\sin^2 x} = \\frac{2}{3}$, where $\\alpha, \\beta, \\gamma \\in \\mathbb{R}$, then which of the following is NOT correct?",
     "options": [
-      "2 2 2 alpha + beta + gamma = 6",
-      "alphabeta + betagamma + gammaalpha + 1 = 0",
-      "2 2 2 alphabeta + betagamma + gammaalpha + 3 = 0",
-      "2 2 2 alpha - beta + gamma = 4"
+      "$\\alpha^2 + \\beta^2 + \\gamma^2 = 6$",
+      "$\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha + 1 = 0$",
+      "$\\alpha\\beta^2 + \\beta\\gamma^2 + \\gamma\\alpha^2 + 3 = 0$",
+      "$\\alpha^2 - \\beta^2 + \\gamma^2 = 4$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Expand the numerator as a Maclaurin series in $x$ up to $x^3$ so that coefficients of $1, x, x^2$ vanish (matching the $x\\sin^2 x \\approx x^3$ denominator) and the $x^3$ coefficient equals $2$.",
-      "Solving the resulting linear system gives $\\alpha^2 + \\beta^2 + \\gamma^2 = 6$, $\\alpha^2 - \\beta^2 + \\gamma^2 = 4$, and $\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = -1$.",
-      "Therefore $\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha + 1 = 0$ holds, making $\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha + 3 = 0$ false (Option C)."
+      "Since $x\\sin^2 x \\sim x^3$ as $x \\to 0$, expand the numerator up to $x^3$: $(\\alpha + \\beta) + (\\alpha - \\beta + \\gamma)x + \\frac{\\alpha + \\beta}{2}x^2 + \\frac{\\alpha - \\beta - \\gamma}{6}x^3 + O(x^4)$.",
+      "For the limit to be finite, $\\alpha + \\beta = 0 \\implies \\beta = -\\alpha$ and $\\alpha - \\beta + \\gamma = 0 \\implies \\gamma = -2\\alpha$.",
+      "The limit is $\\frac{\\alpha - \\beta - \\gamma}{6} = \\frac{4\\alpha}{6} = \\frac{2}{3} \\implies \\alpha = 1, \\beta = -1, \\gamma = -2$.",
+      "Check options: $\\alpha^2 + \\beta^2 + \\gamma^2 = 6$, $\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha + 1 = 0$, $\\alpha^2 - \\beta^2 + \\gamma^2 = 4$, whereas $\\alpha\\beta^2 + \\beta\\gamma^2 + \\gamma\\alpha^2 + 3 = 1 - 4 - 2 + 3 = -2 \\neq 0$, matching Option (C)."
     ],
     "hinglishMentorNote": "Denominator mein $x^3$ order hai, toh numerator ke Taylor expansion mein constant, $x$, aur $x^2$ terms ko zero karo aur $x^3$ ke coefficient ko limit value se equate karo.",
     "shortcutTrick": "For $\\frac{\\text{expr}}{x^3} \\to L$, set $[x^0]=[x^1]=[x^2]=0$ and $[x^3]=L$ in the Maclaurin expansion."
@@ -5296,7 +5313,7 @@
     ],
     "hinglishMentorNote": "Jab integral ki limits constant ($0$ se $1$) hon, toh $\\int_0^1 f(t)\\,dt$ aur $\\int_0^1 t f(t)\\,dt$ ko constants $A$ aur $B$ maan lo — integral equation seedha linear equation ban jati hai!",
     "shortcutTrick": "Split $\\int_0^1 (x-t)f(t)\\,dt = xA - B$ with constants $A, B$, then solve two linear equations.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-118-2022/q074_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-118-2022/q074_prompt.webp"
   },
   {
     "id": "jee-math-limits-q211",
@@ -5400,18 +5417,18 @@
     "yearTag": "JEE Main 2023 (10 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "t 2 2 4 3 pi Let f be a continuous function satisfying 0 f x + x dx = t , t > 0 . Then f is equal to 3 4",
+    "prompt": "Let $f$ be a continuous function satisfying $\\int_0^{t^2} (f(x) + x^2) \\, dx = \\frac{4}{3} t^3$, $t > 0$. Then $f\\left(\\frac{\\pi^2}{4}\\right)$ is equal to:",
     "options": [
-      "2 pi 2 pi 1 - 16",
-      "3 4 3 pi - pi 1 + 16",
-      "16 3 pi 1 - pi 16",
-      "16 2 - pi 2 1 + pi 16"
+      "$\\pi^2\\left(1 - \\frac{\\pi^2}{16}\\right)$",
+      "$-\\pi\\left(1 + \\frac{\\pi^3}{16}\\right)$",
+      "$\\pi\\left(1 - \\frac{\\pi^3}{16}\\right)$",
+      "$-\\pi^2\\left(1 + \\frac{\\pi^2}{16}\\right)$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Differentiate both sides of $\\int_0^{t^2} (f(x) + x^2)\\,dx = \\frac{4}{3}t^3$ with respect to $t$ using Leibniz's rule: $(f(t^2) + t^4)\\cdot 2t = 4t^2$.",
-      "For $t > 0$, divide by $2t$ to get $f(t^2) + t^4 = 2t$, and substitute $x = t^2$ to obtain $f(x) = 2\\sqrt{x} - x^2$ (or the corresponding trigonometric variant).",
-      "Evaluating at the specified point $x = \\frac{\\pi^2}{4}$ (or $\\frac{\\pi}{4}$) yields Option (C)."
+      "Differentiate both sides with respect to $t$ using Leibniz's rule: $(f(t^2) + t^4)\\cdot 2t = 4t^2$.",
+      "Since $t > 0$, dividing by $2t$ gives $f(t^2) = 2t - t^4$.",
+      "Setting $t^2 = \\frac{\\pi^2}{4}$ gives $t = \\frac{\\pi}{2}$, so $f\\left(\\frac{\\pi^2}{4}\\right) = 2\\left(\\frac{\\pi}{2}\\right) - \\left(\\frac{\\pi}{2}\\right)^4 = \\pi\\left(1 - \\frac{\\pi^3}{16}\\right)$, matching Option (C)."
     ],
     "hinglishMentorNote": "Upper limit mein $t^2$ ho toh Leibniz rule lagate waqt chain rule se $2t$ multiply karna mat bhoolna — yahi sabse common silly mistake hoti hai!",
     "shortcutTrick": "$\\frac{d}{dt}\\int_0^{g(t)} h(x)\\,dx = h(g(t))g'(t)$."
@@ -5428,10 +5445,10 @@
     "difficulty": "Moderate",
     "prompt": "Let : 2 , 4 -> be a differentiable function such that log + log + >= 1 , 2 , 4 with 2 = and 2 1 4 = . 2 Consider the following two statements: (A) <= 1 , for all 2 , 4 (B) >= 1 / 8 , for all 2 , 4 Then,",
     "options": [
-      "Neither statement ( ) nor statement ( ) is true",
-      "Only statement ( ) is true",
-      "Both the statements ( ) and ( ) are true",
-      "Only statement ( ) is true"
+      "Neither statement ( 𝐴 ) nor statement ( 𝐵 ) is",
+      "Only statement ( 𝐵 ) is true",
+      "Both the statements ( 𝐴 ) and ( 𝐵 ) are true",
+      "Only statement ( 𝐴 ) is true log 𝑒 2 𝑥 𝑥 2 𝑥"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -5504,18 +5521,18 @@
     "yearTag": "JEE Main 2023 (24 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 1 1 1 sin 2 2 lim 1 sin 2 + 2 sin 2 + 3 sin sin 2 . . . . . . is equal to -> 0",
+    "prompt": "$\\lim_{x \\to 0} \\left(1^{\\frac{1}{\\sin^2 x}} + 2^{\\frac{1}{\\sin^2 x}} + 3^{\\frac{1}{\\sin^2 x}} + \\dots + n^{\\frac{1}{\\sin^2 x}}\\right)^{\\sin^2 x}$ is equal to:",
     "options": [
-      "0 2 +",
-      "Option B",
-      "+ 1 2",
-      "2"
+      "$\\frac{n(n + 1)}{2}$",
+      "$n$",
+      "$\\frac{n + 1}{2}$",
+      "$n^2$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Express the $n$-term sum inside the limit by factoring out $\\sin^2(\\cdot)$ or using $\\lim_{x\\to 0} \\frac{\\sin(kx)}{x} = k$.",
-      "Simplify the resulting algebraic/harmonic sum of coefficients as $x \\to 0$.",
-      "Matching the simplified expression gives Option (B)."
+      "Let $y = \\frac{1}{\\sin^2 x}$. As $x \\to 0$, $y \\to \\infty$, so the limit becomes $\\lim_{y \\to \\infty} \\left(1^y + 2^y + \\dots + n^y\\right)^{1/y}$.",
+      "Factor out $n^y$: $n \\left(\\left(\\frac{1}{n}\\right)^y + \\left(\\frac{2}{n}\\right)^y + \\dots + 1\\right)^{1/y}$.",
+      "Since $(k/n)^y \\to 0$ for $1 \\le k < n$, the limit equals $n \\cdot 1^0 = n$, matching Option (B)."
     ],
     "hinglishMentorNote": "Har term mein $\\frac{\\sin(\\theta)}{\\theta} \\to 1$ lagake $\\sin$ ko hatao, fir bacha hua algebraic sum simplify karo.",
     "shortcutTrick": "Replace $\\sin(u) \\sim u$ as $u \\to 0$ in every term of the finite sum."
@@ -5936,7 +5953,7 @@
     "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "lim n -> is equal to : (1 3 +2 3 + + n 3 )-(1 2 +2 2 + + n 2 ) 2 1",
+    "prompt": "lim n -> is equal to : (1 3 +2 3 + + n 3 )-(1 2 +2 2 + + n 2 )",
     "options": [
       "2 3",
       "1 3",
@@ -6290,7 +6307,7 @@
     "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "+ 3 + , <= 1 Let a and b be real constants such that the function defined by = be differentiable + 2 , > 1 2 on . Then, the value of - 2 equals 15 19",
+    "prompt": "+ 3 + , <= 1 Let a and b be real constants such that the function defined by = be differentiable + 2 , > 1 2 on . Then, the value of - 2 equals:",
     "options": [
       "15 6",
       "19 6",
@@ -6331,7 +6348,7 @@
     ],
     "hinglishMentorNote": "Tangent ka angle diya ho matlab $f'(x) = \\tan\\theta$ diya hai — aur integral mein $u = f'(t)$ put karte hi $f''(t)\\,dt = du$ ban jata hai!",
     "shortcutTrick": "Substitute $u = f'(t)$ with limits $u(1)=1/\\sqrt{3}$ to $u(3)=1$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-160-2024/q075_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-160-2024/q075_prompt.webp"
   },
   {
     "id": "jee-math-limits-q254",
@@ -6369,18 +6386,19 @@
     "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": ", <= 0 ' Let be a linear function and = 1 , is continuous at = 0 . If 1 = - 1 , then the value of 1 + , > 0 2 + 3 is 1 4 1 4",
+    "prompt": "Let $g(x)$ be a linear function and $f(x) = \\begin{cases} g(x), & x \\le 0 \\\\ \\left(\\frac{1+x}{2+x}\\right)^{1/x}, & x > 0 \\end{cases}$ be continuous at $x = 0$. If $f'(1) = f(-1)$, then the value of $g(3)$ is:",
     "options": [
-      "1 4 log 3 1 9 3",
-      "1 4 log + 1 3 9",
-      "9 3 4 log - 1 9",
-      "4 log 1 9 3"
+      "$\\frac{1}{3}\\log_e\\left(\\frac{4}{9}\\right) + \\frac{1}{3}$",
+      "$\\frac{1}{3}\\log_e\\left(\\frac{4}{9}\\right) + 1$",
+      "$\\log_e\\left(\\frac{9}{4}\\right) - \\frac{1}{3}$",
+      "$\\log_e\\left(\\frac{4}{9}\\right) - \\frac{1}{3}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Since $f$ is linear with $f'(1) = -1$, write $f(x) = -x + c$.",
-      "Use continuity of $g(x)$ at $x = 0$ ($\\lim_{x\\to 0^-} g(x) = \\lim_{x\\to 0^+} g(x)$) to determine $c$ and the piecewise constants.",
-      "Integrating/evaluating the target expression on $[0, 1]$ gives Option (D)."
+      "Since $g$ is linear and $f$ is continuous at $x = 0$, $g(0) = \\lim_{x \\to 0^+} \\left(\\frac{1+x}{2+x}\\right)^{1/x} = 0$ (as the base approaches $1/2 < 1$ and $1/x \\to +\\infty$), so $g(x) = mx$.",
+      "For $x > 0$, $\\ln f(x) = \\frac{\\ln(1 + x) - \\ln(2 + x)}{x}$. Differentiating gives $\\frac{f'(x)}{f(x)} = -\\frac{1}{x^2}\\ln\\left(\\frac{1+x}{2+x}\\right) + \\frac{1}{x}\\left(\\frac{1}{1+x} - \\frac{1}{2+x}\\right)$.",
+      "At $x = 1$, $f(1) = \\frac{2}{3}$ and $f'(1) = \\frac{2}{3}\\left(-\\ln\\frac{2}{3} + \\frac{1}{6}\\right) = -\\frac{1}{3}\\ln\\left(\\frac{4}{9}\\right) + \\frac{1}{9}$.",
+      "From $f(-1) = g(-1) = -m = f'(1)$, we get $m = \\frac{1}{3}\\ln\\left(\\frac{4}{9}\\right) - \\frac{1}{9}$, so $g(3) = 3m = \\log_e\\left(\\frac{4}{9}\\right) - \\frac{1}{3}$, matching Option (D)."
     ],
     "hinglishMentorNote": "Linear function aur $f'(1) = -1$ diya hai matlab slope $-1$ fix hai, sirf $f(x) = -x + c$ maan ke continuity se $c$ nikalo!",
     "shortcutTrick": "Linear $f$ with $f'(1)=-1 \\implies f(x) = c - x$; find $c$ from continuity at $x=0$."
@@ -6597,18 +6615,19 @@
     "yearTag": "JEE Main 2025 (23 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "( 2 x 2 -3 x +5 ) (3 x -1) 2 lim x -> is equal to : (3 x 2 +5 x +4) (3 x +2) x",
+    "prompt": "$\\lim_{x \\to \\infty} \\frac{(2x^2 - 3x + 5)(3x - 1)^{x/2}}{(3x^2 + 5x + 4)\\sqrt{(3x + 2)^x}}$ is equal to:",
     "options": [
-      "2 3e",
-      "2e 3",
-      "2 3 e",
-      "2e 3"
+      "$\\frac{2}{\\sqrt{3e}}$",
+      "$\\frac{2\\sqrt{e}}{3}$",
+      "$\\frac{2}{3\\sqrt{e}}$",
+      "$\\frac{2e}{3}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "As $x \\to \\infty$, the base $\\frac{2x^2-3x+5}{3x^2+5x+4} \\to \\frac{2}{3}$ and the exponent $\\frac{3x-1}{3x+2} \\to 1$ (or combine with the exponential factor).",
-      "Divide numerator and denominator of each rational factor by the highest power of $x$.",
-      "Taking $x \\to \\infty$ yields Option (C)."
+      "As $x \\to \\infty$, $\\frac{2x^2 - 3x + 5}{3x^2 + 5x + 4} \\to \\frac{2}{3}$.",
+      "Rewrite the exponential factor as $\\left(\\frac{3x - 1}{3x + 2}\\right)^{x/2} = \\left(1 - \\frac{3}{3x + 2}\\right)^{x/2}$.",
+      "Taking $x \\to \\infty$ gives $\\exp\\left(\\lim_{x\\to\\infty} \\frac{-3x}{2(3x + 2)}\\right) = e^{-1/2} = \\frac{1}{\\sqrt{e}}$.",
+      "Multiplying both limits gives $\\frac{2}{3\\sqrt{e}}$, matching Option (C)."
     ],
     "hinglishMentorNote": "Pehle check karo ki yeh $1^\\infty$ form hai ya nahi — yahan base $\\frac{2}{3} \\neq 1$ hai, isliye direct limit lagti hai, $e^{\\dots}$ wala formula mat lagana!",
     "shortcutTrick": "Divide by $x^2$ in the base and $x$ in the exponent; since base $\\to 2/3 \\neq 1$, evaluate directly."

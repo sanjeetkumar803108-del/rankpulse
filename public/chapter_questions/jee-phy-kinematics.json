@@ -557,18 +557,18 @@
     "yearTag": "JEE Main 2003",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A body travels a distance s in t seconds. It starts from rest and ends at rest. In the first part of the journey, it moves with constant acceleration f and in the second part with constant retardation r . The value of t is given by",
+    "prompt": "A body travels a distance $s$ in $t$ seconds. It starts from rest and ends at rest. In the first part of the journey, it moves with constant acceleration $f$ and in the second part with constant retardation $r$. The value of $t$ is given by:",
     "options": [
-      "2 s ( 1 1 f + r )",
-      "1 1 2 s ( f + r )",
-      "2 s 1 f + 1 r",
-      "2 s ( f + r )"
+      "$\\sqrt{2s\\left(\\frac{1}{f} + \\frac{1}{r}\\right)}$",
+      "$2s\\left(\\frac{1}{f} + \\frac{1}{r}\\right)$",
+      "$\\frac{2s}{\\frac{1}{f} + \\frac{1}{r}}$",
+      "$\\sqrt{2s(f + r)}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Let v_max be peak speed. Acceleration phase time t1 = v_max / f; retardation phase time t2 = v_max / r.",
-      "Total time t = v_max * (1/f + 1/r), and area of v-t triangle gives s = (1/2) * v_max * t.",
-      "Eliminating v_max = 2s / t: t^2 = 2s(1/f + 1/r) => t = sqrt(2s(1/f + 1/r)) (Option A)."
+      "Let $v_{\\max}$ be the maximum speed attained. The acceleration time is $t_1 = \\frac{v_{\\max}}{f}$ and the retardation time is $t_2 = \\frac{v_{\\max}}{r}$.",
+      "Total time $t = v_{\\max}\\left(\\frac{1}{f} + \\frac{1}{r}\\right)$, and the area of the $v$-$t$ triangle gives $s = \\frac{1}{2}v_{\\max} t \\implies v_{\\max} = \\frac{2s}{t}$.",
+      "Substituting $v_{\\max}$ gives $t^2 = 2s\\left(\\frac{1}{f} + \\frac{1}{r}\\right) \\implies t = \\sqrt{2s\\left(\\frac{1}{f} + \\frac{1}{r}\\right)}$."
     ],
     "hinglishMentorNote": "Rest se start aur rest par khatam — v-t graph ek triangle banata hai jiska area total distance s hai! Isse seedha relation milta hai.",
     "shortcutTrick": "Rest-to-rest with f & r => t = sqrt(2s(1/f + 1/r))."
@@ -713,7 +713,7 @@
     "yearTag": "JEE Main 2003",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A rocket with a lift-off mass 3.5 x 10 kg is blasted upwards with an initial acceleration of 10 m/s 2 . Then the initial thrust of the blast is 5 5",
+    "prompt": "A rocket with a lift-off mass 3.5 x 10 kg is blasted upwards with an initial acceleration of 10 m/s 2 . Then the initial thrust of the blast is:",
     "options": [
       "5 3.5 x 10 N",
       "5 7.0 x 10 N",
@@ -831,7 +831,8 @@
       "Total x-component is proportional to (q2 / b^2) + (q3 / a^2) sin(theta) (Option B)."
     ],
     "hinglishMentorNote": "Dono forces ke x-components ka direction check karo: +q2 attract karega (+x) aur -q3 repel karega (+x), isliye dono add honge.",
-    "shortcutTrick": "F_x proportional to q2/b^2 + (q3/a^2) sin(theta)."
+    "shortcutTrick": "F_x proportional to q2/b^2 + (q3/a^2) sin(theta).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-1-2003/q042_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q33",
@@ -1339,10 +1340,10 @@
     "difficulty": "Moderate",
     "prompt": "Four charges equal to - Q are placed at the four corners of a square and a charge q is at its centre. If the system is in equilibrium the value of q is Q Q",
     "options": [
-      "Q - 4 (1 + 2 2)",
-      "Q - 2 (1 + 2 2)",
-      "Q - 2 (1 + 2 2)",
-      "Q 2 (1 + 2 2)"
+      "− 4 (1 + 2√2)",
+      "− 2 (1 + 2√2) Q Q",
+      "− 2 (1 + 2√2)",
+      "2 (1 + 2√2)"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -1574,10 +1575,10 @@
     "difficulty": "Moderate",
     "prompt": "A particle is projected from a point O with velocity u at an angle of 60 with the horizontal. When it is moving in a direction at right angles to its direction at O , its velocity then is given by u u",
     "options": [
-      "u 3",
-      "u 2",
-      "2 u 3",
-      "u 3"
+      "u",
+      "u 3 2",
+      "2 u",
+      "u 3 √3"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1674,18 +1675,17 @@
     "yearTag": "JEE Main 2005",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A body of mass m is accelerated uniformly from rest to a speed v in a time T . The instantaneous power delivered to the body as a function time is given by mv 2 mv 2",
+    "prompt": "A body of mass $m$ is accelerated uniformly from rest to a speed $v$ in a time $T$. The instantaneous power delivered to the body as a function of time $t$ is given by:",
     "options": [
-      "mv 2 T 2 t",
-      "mv 2 t 2 T 2",
-      "T 2 1 mv 2 2 T 2 t",
-      "1 mv 2 2 2 t T 2"
+      "$\\frac{mv^2}{T^2} t$",
+      "$\\frac{mv^2}{T^2} t^2$",
+      "$\\frac{1}{2}\\frac{mv^2}{T^2} t$",
+      "$\\frac{1}{2}\\frac{mv^2}{T^2} t^2$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Constant acceleration a = v / T, so velocity at time t is v(t) = (v / T) * t.",
-      "Force F = m * a = m * v / T.",
-      "Instantaneous power P(t) = F * v(t) = (mv / T) * (vt / T) = (mv^2 / T^2) * t (Option A)."
+      "With constant acceleration $a = \\frac{v}{T}$, the velocity at time $t$ is $v(t) = \\frac{v}{T}t$ and the force is $F = ma = \\frac{mv}{T}$.",
+      "The instantaneous power is $P(t) = F \\cdot v(t) = \\left(\\frac{mv}{T}\\right)\\left(\\frac{vt}{T}\\right) = \\frac{mv^2}{T^2} t$."
     ],
     "hinglishMentorNote": "Uniform acceleration mein force constant (mv/T) hota hai aur speed v(t) = (v/T)t hoti hai, dono multiply karke P(t) = F*v(t) nikaalo.",
     "shortcutTrick": "P(t) = F * v(t) = (m * v/T) * (v*t/T) = (mv^2 / T^2) * t."
@@ -1740,7 +1740,8 @@
       "Heat flow rate H = delta T / R_th is proportional to r1 * r2 / (r2 - r1) (Option C)."
     ],
     "hinglishMentorNote": "Concentric spheres ke beech area 4 pi r^2 badalta hai, toh integrate karke thermal resistance (r2-r1)/(4 pi k r1 r2) aati hai — rate uska ulta!",
-    "shortcutTrick": "Spherical shell heat flow rate H ~ (r1 * r2) / (r2 - r1)."
+    "shortcutTrick": "Spherical shell heat flow rate H ~ (r1 * r2) / (r2 - r1).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-3-2005/q029_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q68",
@@ -1766,7 +1767,8 @@
       "Therefore delta U1 = delta U2 (Option A)."
     ],
     "hinglishMentorNote": "Internal energy U ek state function hai — rasta chahe I ho ya II, initial aur final point same hain toh delta U1 = delta U2 hoga!",
-    "shortcutTrick": "Internal energy is a state function => delta U_path1 = delta U_path2."
+    "shortcutTrick": "Internal energy is a state function => delta U_path1 = delta U_path2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-3-2005/q032_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q69",
@@ -1844,7 +1846,8 @@
       "Hence surface charge density sigma is proportional to tan(theta) (Option D)."
     ],
     "hinglishMentorNote": "Pendulum equilibrium mein tan(theta) = F_electric / mg hota hai, aur F_electric sheet ke sigma ke proportional hai — toh sigma ~ tan(theta)!",
-    "shortcutTrick": "Equilibrium: tan(theta) = qE / mg => sigma proportional to tan(theta)."
+    "shortcutTrick": "Equilibrium: tan(theta) = qE / mg => sigma proportional to tan(theta).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-3-2005/q040_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q72",
@@ -1856,18 +1859,18 @@
     "yearTag": "JEE Main 2005",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two thin wires rings each having a radius R are placed at a distance d apart with their axes coinciding. The charges on the two rings are + q and - q . The potential difference between the centres of the two rings is 2",
+    "prompt": "Two thin wire rings, each having a radius $R$, are placed at a distance $d$ apart with their axes coinciding. The charges on the two rings are $+q$ and $-q$. The potential difference between the centres of the two rings is:",
     "options": [
-      "2 QR/4 pi 0 d",
-      "Q 1 1 2 pi 0 [ R - R 2 + d 2 ]",
-      "zero",
-      "Q 1 1 4 pi 0 [ R - R 2 + d 2 ]"
+      "$\\frac{qR}{4\\pi\\varepsilon_0 d^2}$",
+      "$\\frac{q}{2\\pi\\varepsilon_0}\\left[\\frac{1}{R} - \\frac{1}{\\sqrt{R^2 + d^2}}\\right]$",
+      "$0$",
+      "$\\frac{q}{4\\pi\\varepsilon_0}\\left[\\frac{1}{R} - \\frac{1}{\\sqrt{R^2 + d^2}}\\right]$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Potential at centre of ring 1 (+q): V1 = kq/R - kq/sqrt(R^2 + d^2).",
-      "Potential at centre of ring 2 (-q): V2 = -kq/R + kq/sqrt(R^2 + d^2) = -V1.",
-      "Potential difference V1 - V2 = 2V1 = (q / 2 pi epsilon0) * [1/R - 1/sqrt(R^2 + d^2)] (Option B)."
+      "The potential at the centre of the $+q$ ring is $V_1 = \\frac{q}{4\\pi\\varepsilon_0 R} - \\frac{q}{4\\pi\\varepsilon_0\\sqrt{R^2 + d^2}}$.",
+      "The potential at the centre of the $-q$ ring is $V_2 = -\\frac{q}{4\\pi\\varepsilon_0 R} + \\frac{q}{4\\pi\\varepsilon_0\\sqrt{R^2 + d^2}} = -V_1$.",
+      "Thus the potential difference is $V_1 - V_2 = 2V_1 = \\frac{q}{2\\pi\\varepsilon_0}\\left[\\frac{1}{R} - \\frac{1}{\\sqrt{R^2 + d^2}}\\right]$."
     ],
     "hinglishMentorNote": "Dono rings par equal aur opposite charge hai, toh V2 = -V1 hoga! Isliye potential difference V1 - V2 seedha 2*V1 ban jaata hai.",
     "shortcutTrick": "V1 - V2 = 2 * V1 = (Q / 2 pi eps0) * [1/R - 1/sqrt(R^2 + d^2)]."
@@ -1962,10 +1965,10 @@
     "difficulty": "Moderate",
     "prompt": "A mass of Mkg is suspended by a weightless string. The horizontal force that is required to displace it until the string makes an angle of 45 with the initial vertical direction is",
     "options": [
-      "Mg ( 2 - 1)",
-      "Mg ( 2 + 1)",
-      "Mg 2",
-      "Mg 2"
+      "Mg (√2 − 1)",
+      "Mg (√2 + 1) √2 Mg",
+      "Mg",
+      "√2"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -2090,7 +2093,7 @@
     "yearTag": "JEE Main 2006",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two insulating plates are both uniformly charged in such a way that the potential difference between them is V 2 - V 1 = 20 V . (i.e. plate 2 is at a higher potential). The plates are separated by d = 0.1 m and can be treated as infinitely large. An electron is released from rest on the inner surface of plate 1 . What is its speed when it -19 -31 hits plate 2? ( e = 1.6 x 10 C, m e = 9.11 x 10 kg ) -19 6",
+    "prompt": "Two insulating plates are both uniformly charged in such a way that the potential difference between them is V 2 - V 1 = 20 V . (i.e. plate 2 is at a higher potential). The plates are separated by d = 0.1 m and can be treated as infinitely large. An electron is released from rest on the inner surface of plate 1 . What is its speed when it -19 -31 hits plate 2? ( e = 1.6 x 10 C, m e = 9.11 x 10 kg )",
     "options": [
       "-19 32 x 10 m/s",
       "6 2.65 x 10 m/s",
@@ -2105,32 +2108,6 @@
     ],
     "hinglishMentorNote": "Plate separation d ki zaroorat hi nahi hai! Seedha energy conservation lagao: (1/2)mv^2 = e*deltaV.",
     "shortcutTrick": "v = sqrt(2eV / m_e) = sqrt(7.025e12) = 2.65 x 10^6 m/s."
-  },
-  {
-    "id": "jee-phy-kinematics-q82",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2006 · Q82",
-    "yearTag": "JEE Main 2006",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "In a region, steady and uniform electric and magnetic fields are present. These two fields are parallel to each other. A charged particle is released from rest in this region. The path of the particle will be a",
-    "options": [
-      "circle",
-      "helix",
-      "straight line",
-      "ellipse"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Charged particle released from rest accelerates along electric field E due to F_e = qE.",
-      "Since magnetic field B is parallel to E (and hence parallel to velocity v), magnetic force q(v x B) = 0.",
-      "With net force purely along one fixed line, the path is a straight line (Option C)."
-    ],
-    "hinglishMentorNote": "E aur B parallel hain aur particle rest se chhoota hai — velocity E ke along hogi, jo B ke parallel hai, isliye magnetic force zero aur path straight line!",
-    "shortcutTrick": "E || B and u = 0 => v || B => F_mag = 0 => straight line."
   },
   {
     "id": "jee-phy-kinematics-q83",
@@ -2324,18 +2301,18 @@
     "yearTag": "JEE Main 2007",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A point mass oscillates along the x -axis according to the law x = x 0 cos( t - pi /4) . If the acceleration of the particle is written as a = A cos( t + )",
+    "prompt": "A point mass oscillates along the $x$-axis according to the law $x = x_0 \\cos\\left(\\omega t - \\frac{\\pi}{4}\\right)$. If the acceleration of the particle is written as $a = A \\cos(\\omega t + \\delta)$, then:",
     "options": [
-      "A = x 0 , = - pi /4",
-      "A = x 0 2 , = - pi /4",
-      "A = x 0 2 , = - pi /4",
-      "A = x 0 2 , = 3 pi /4"
+      "$A = x_0,\\ \\delta = -\\frac{\\pi}{4}$",
+      "$A = x_0 \\omega^2,\\ \\delta = -\\frac{\\pi}{4}$",
+      "$A = x_0 \\omega^2,\\ \\delta = \\frac{\\pi}{4}$",
+      "$A = x_0 \\omega^2,\\ \\delta = \\frac{3\\pi}{4}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Acceleration a = d^2x / dt^2 = -x0 * omega^2 * cos(omega*t - pi/4).",
-      "Using -cos(theta) = cos(theta + pi): a = x0 * omega^2 * cos(omega*t - pi/4 + pi) = x0 * omega^2 * cos(omega*t + 3pi/4).",
-      "Thus A = x0 * omega^2 and delta = 3*pi/4 (Option D)."
+      "Differentiating twice gives the acceleration $a = \\frac{d^2x}{dt^2} = -x_0\\omega^2 \\cos\\left(\\omega t - \\frac{\\pi}{4}\\right)$.",
+      "Using $-\\cos\\theta = \\cos(\\theta + \\pi)$, we get $a = x_0\\omega^2 \\cos\\left(\\omega t - \\frac{\\pi}{4} + \\pi\\right) = x_0\\omega^2 \\cos\\left(\\omega t + \\frac{3\\pi}{4}\\right)$.",
+      "Hence $A = x_0\\omega^2$ and $\\delta = \\frac{3\\pi}{4}$."
     ],
     "hinglishMentorNote": "SHM mein acceleration aur displacement mein pi (180 deg) ka phase difference hota hai, isliye -pi/4 + pi = +3pi/4 ban jaata hai!",
     "shortcutTrick": "a = -w^2 x => amplitude = x0*w^2, phase = (-pi/4) + pi = 3pi/4."
@@ -2585,18 +2562,17 @@
     "yearTag": "JEE Main 2009",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The height at which the acceleration due to gravity becomes 9 (where g = the acceleration due to gravity on the surface of the earth) in terms of R , the radius of the earth is",
+    "prompt": "The height at which the acceleration due to gravity becomes $\\frac{g}{9}$ (where $g$ is the acceleration due to gravity on the surface of the Earth) in terms of $R$, the radius of the Earth, is:",
     "options": [
-      "2 R",
-      "2 R",
-      "R 2",
-      "2R"
+      "$2R$",
+      "$\\frac{R}{\\sqrt{2}}$",
+      "$\\frac{R}{2}$",
+      "$\\sqrt{2}R$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Gravity at height h: g' = g / (1 + h/R)^2 = g / 9.",
-      "Taking square root: 1 + h/R = 3 => h/R = 2.",
-      "Thus h = 2R (Option A)."
+      "The acceleration due to gravity at height $h$ above Earth's surface is $g' = \\frac{g}{(1 + h/R)^2}$.",
+      "Setting $g' = \\frac{g}{9}$ gives $\\left(1 + \\frac{h}{R}\\right)^2 = 9 \\implies 1 + \\frac{h}{R} = 3 \\implies h = 2R$."
     ],
     "hinglishMentorNote": "Gravity 1/9th hui matlab (1 + h/R) = sqrt(9) = 3 hona chahiye, toh height h = 2R!",
     "shortcutTrick": "g' = g / n^2 => h = (n - 1)R = (3 - 1)R = 2R."
@@ -2651,7 +2627,8 @@
       "Hence theta vs x is a straight line with negative slope from hot end to cold end (Option B)."
     ],
     "hinglishMentorNote": "Steady state mein har cross-section se heat flow same hota hai, matlab temperature linear tarike se girta hai (straight line with negative slope).",
-    "shortcutTrick": "Steady state rod => dT/dx = constant < 0 => decreasing straight line."
+    "shortcutTrick": "Steady state rod => dT/dx = constant < 0 => decreasing straight line.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-7-2009/q006_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q103",
@@ -2887,7 +2864,13 @@
       "Total wet area = pi * R_max^2 = pi * v^4 / g^2 (Option A)."
     ],
     "hinglishMentorNote": "Fountain chaaron taraf maximum R_max = v^2/g radius ke circle mein paani giraayega, toh area seedha pi * R_max^2 = pi v^4 / g^2 hoga!",
-    "shortcutTrick": "Wet Area = pi * R_max^2 = pi * (v^2 / g)^2 = pi v^4 / g^2."
+    "shortcutTrick": "Wet Area = pi * R_max^2 = pi * (v^2 / g)^2 = pi v^4 / g^2.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-9-2011/q3-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-9-2011/q3-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-9-2011/q3-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-9-2011/q3-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q112",
@@ -2899,7 +2882,7 @@
     "yearTag": "JEE Main 2011",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Water is flowing continuously from a tap having an internal diameter 8 x 10 m . The water velocity as it leaves the tap is 0.4 ms -1 -1 . The diameter of the water stream at a distance 2 x 10 m below the lap is close to : -3 -3",
+    "prompt": "Water is flowing continuously from a tap having an internal diameter 8 x 10 m . The water velocity as it leaves the tap is 0.4 ms -1 -1 . The diameter of the water stream at a distance 2 x 10 m below the lap is close to :",
     "options": [
       "-3 7.5 x 10 m",
       "-3 9.6 x 10 m",
@@ -3110,18 +3093,18 @@
     "yearTag": "JEE Main 2012 (07 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A square hole of side length is made at a depth of h and a circular hole of radius r is made at a depth of 4 h from the surface of water in a water tank kept on a horizontal surface. If << h , r << h and the rate of water flow from the holes is the same, then r is equal to",
+    "prompt": "A square hole of side length $l$ is made at a depth of $h$ and a circular hole of radius $r$ is made at a depth of $4h$ from the surface of water in a water tank kept on a horizontal surface. If $l \\ll h$, $r \\ll h$, and the rate of water flow from the holes is the same, then $r$ is equal to:",
     "options": [
-      "2 pi",
-      "3 pi",
-      "3 pi",
-      "2 pi"
+      "$\\frac{l}{\\sqrt{2\\pi}}$",
+      "$\\frac{l}{\\sqrt{3\\pi}}$",
+      "$\\frac{l}{3\\pi}$",
+      "$\\frac{l}{2\\pi}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Volume flow rate Q = Area * sqrt(2 * g * depth) is equal for both holes.",
-      "l^2 * sqrt(2gh) = pi * r^2 * sqrt(2g * 4h) => l^2 = 2 * pi * r^2.",
-      "Solving for r: r = l / sqrt(2 * pi) (Option A)."
+      "By Torricelli's theorem, the volume flow rate is $Q = A\\sqrt{2g(\\text{depth})}$.",
+      "Equating the flow rates from both holes gives $l^2\\sqrt{2gh} = \\pi r^2\\sqrt{2g(4h)} \\implies l^2 = 2\\pi r^2$.",
+      "Solving for $r$ gives $r = \\frac{l}{\\sqrt{2\\pi}}$."
     ],
     "hinglishMentorNote": "4h depth par speed double ho jaayegi, toh same flow rate rakhne ke liye circular hole ka area square hole ka aadha (l^2/2) hona chahiye!",
     "shortcutTrick": "A1 * sqrt(h) = A2 * sqrt(4h) => pi*r^2 = l^2 / 2 => r = l / sqrt(2*pi)."
@@ -3136,7 +3119,7 @@
     "yearTag": "JEE Main 2012 (07 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The heat radiated per unit area in 1 hour by a furnace whose temperature is 3000 K is ( = 5.7x -8 10 W m -2 -4 K ) 10 12",
+    "prompt": "The heat radiated per unit area in 1 hour by a furnace whose temperature is 3000 K is ( = 5.7x -8 10 W m -2 -4 K )",
     "options": [
       "10 1.7 x 10 J",
       "12 1.1 x 10 J",
@@ -3243,10 +3226,10 @@
     "difficulty": "Moderate",
     "prompt": "A projectile moving vertically upwards with a velocity of 200 ms -1 breaks into two equal parts at a height of 490 m . One part starts moving vertically upwards with a velocity of 400 ms -1 . How much time it will take, after the break up with the other part to hit the ground?",
     "options": [
-      "2 10 s",
+      "2√10 s",
       "5 s",
       "10 s",
-      "10 s"
+      "√10 s"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -3333,7 +3316,13 @@
       "However, Doppler shift gives velocity, not location, so Statement 2 does not explain Statement 1 (Option C)."
     ],
     "hinglishMentorNote": "Dono statements sahi hain, par prey ki location echo ke time delay se pata chalti hai, frequency change (Doppler) se toh speed pata chalti hai!",
-    "shortcutTrick": "Location = time delay; velocity = Doppler shift => S2 does not explain S1."
+    "shortcutTrick": "Location = time delay; velocity = Doppler shift => S2 does not explain S1.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q129",
@@ -3423,18 +3412,17 @@
     "yearTag": "JEE Main 2012 (19 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The displacement y ( t ) = A sin( t + ) of a pendulum for = 3 is correctly represented by",
+    "prompt": "The displacement $y(t) = A \\sin(\\omega t + \\phi)$ of a pendulum for $\\phi = \\frac{\\pi}{3}$ is correctly represented by which of the following $y$-$t$ curve descriptions?",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "Starts at $y(0) = \\frac{\\sqrt{3}}{2}A$ with positive slope and rises towards $+A$",
+      "Starts at $y(0) = \\frac{\\sqrt{3}}{2}A$ with negative slope and falls towards $0$",
+      "Starts at $y(0) = -\\frac{\\sqrt{3}}{2}A$ with positive slope and rises towards $0$",
+      "Starts at $y(0) = \\frac{1}{2}A$ with negative slope and falls towards $-A$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given y(t) = A sin(omega*t + pi/3).",
-      "At t = 0: y(0) = A sin(pi/3) = (sqrt(3)/2)*A > 0, and velocity dy/dt = A*omega*cos(pi/3) > 0.",
-      "So the curve starts above zero and rises towards +A => Option (A)."
+      "For $y(t) = A\\sin\\left(\\omega t + \\frac{\\pi}{3}\\right)$, at $t = 0$ the displacement is $y(0) = A\\sin\\left(\\frac{\\pi}{3}\\right) = \\frac{\\sqrt{3}}{2}A > 0$.",
+      "The initial velocity is $\\left.\\frac{dy}{dt}\\right|_{t=0} = A\\omega\\cos\\left(\\frac{\\pi}{3}\\right) = \\frac{1}{2}A\\omega > 0$, so the curve starts above zero with positive slope and rises towards $+A$."
     ],
     "hinglishMentorNote": "t = 0 par y = +0.866 A hai aur slope (cos pi/3) positive hai — matlab graph positive side se upar ki taraf jaata hua shuru hoga!",
     "shortcutTrick": "t = 0: y = (sqrt(3)/2)A > 0 and dy/dt > 0 => Option (A)."
@@ -3528,18 +3516,17 @@
     "yearTag": "JEE Main 2012 (26 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Three positive charges of equal value q are placed at vertices of an equilateral triangle. The resulting lines of force should be sketched as in",
+    "prompt": "Three positive charges of equal value $q$ are placed at the vertices of an equilateral triangle. The resulting electric lines of force are best described as:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "Closed circular loops enclosing each positive charge without a central null point",
+      "Straight lines connecting the three charges directly to one another",
+      "Lines originating radially outward from each charge, bending away from one another with a null point at the centroid",
+      "Lines originating from one charge and terminating on the other two charges"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Electric field lines originate radially outward from each positive charge +q and never intersect.",
-      "Due to symmetry, there is a null point (zero electric field) at the centroid of the triangle.",
-      "Field lines bend away from each other cleanly, represented by Option (C)."
+      "Electric field lines originate radially outward from each positive charge $+q$ and never intersect.",
+      "Due to symmetry of the three equal positive charges at the vertices of an equilateral triangle, the net electric field vanishes at the centroid (null point) and field lines bend away from each other."
     ],
     "hinglishMentorNote": "Teeno +q charges hain toh sabse lines bahar niklengi, kabhi intersect nahi karengi, aur triangle ke centre par field zero hoga!",
     "shortcutTrick": "3 equal +q => radial outward lines, no crossing, null point at center (C)."
@@ -3568,7 +3555,13 @@
       "For Earth (R = 6.4 x 10^6 m), C = 6.4e6 / 9e9 ~ 711 uF (not 1 F), so Statement 2 is false (Option D)."
     ],
     "hinglishMentorNote": "1 Farad bahut badi unit hai! 1 F ke sphere ki radius 9 x 10^9 m chahiye jo Earth (6.4 x 10^6 m) se bhi 1400 guna badi hai — Earth ki C sirf 711 uF hoti hai.",
-    "shortcutTrick": "C = R / (9e9); for R_earth = 6.4e6 m, C = 711 uF << 1 F."
+    "shortcutTrick": "C = R / (9e9); for R_earth = 6.4e6 m, C = 711 uF << 1 F.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q138",
@@ -3646,7 +3639,8 @@
       "v(t) starts at 0, increases with decreasing slope, and approaches constant F0/(mb) => Option (C)."
     ],
     "hinglishMentorNote": "Force exponentially kam ho raha hai matlab acceleration kam ho raha hai — isliye speed 0 se shuru hokar dhire-dhire constant terminal value par saturate hogi!",
-    "shortcutTrick": "a ~ e^(-bt) => v ~ (1 - e^(-bt)), saturating curve from origin (C)."
+    "shortcutTrick": "a ~ e^(-bt) => v ~ (1 - e^(-bt)), saturating curve from origin (C).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-14-2012/q003_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q141",
@@ -3751,7 +3745,8 @@
       "Temperature decays exponentially from theta and approaches room temperature theta0 asymptotically => Option (A)."
     ],
     "hinglishMentorNote": "Newton's law of cooling mein temperature exponentially ghatta hai aur room temperature theta0 ke barabar aakar flat ho jaata hai!",
-    "shortcutTrick": "T(t) = theta0 + (theta - theta0)e^(-kt) => exponential decay to theta0 (A)."
+    "shortcutTrick": "T(t) = theta0 + (theta - theta0)e^(-kt) => exponential decay to theta0 (A).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-15-2013/q008_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q145",
@@ -3763,7 +3758,7 @@
     "yearTag": "JEE Main 2013 (07 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two charges, each equal to q , are kept at x = -a and x = a on the x-axis. A particle of mass m and charge q q 0 = - 2 is placed at the origin. If charge q 0 is given a small displacement (y << a) along the y-axis, the net force acting on the particle is proportional to : 1 1",
+    "prompt": "Two charges, each equal to q , are kept at x = -a and x = a on the x-axis. A particle of mass m and charge q q 0 = - 2 is placed at the origin. If charge q 0 is given a small displacement (y << a) along the y-axis, the net force acting on the particle is proportional to :",
     "options": [
       "1 y",
       "1 - y",
@@ -3891,32 +3886,6 @@
     ]
   },
   {
-    "id": "jee-phy-kinematics-q150",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2013 (09 Apr Online) · Q150",
-    "yearTag": "JEE Main 2013 (09 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A uniform electric field E -> exists between the plates of a charged condenser. A charged particle enters the space between the plates and perpendicular to E -> . The path of the particle between the plates is a:",
-    "options": [
-      "straight line",
-      "hyperbola",
-      "parabola",
-      "circle"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Electric force qE acts constantly perpendicular to initial velocity u.",
-      "Motion has constant velocity along initial direction (x = u*t) and constant acceleration along E (y = 0.5*(qE/m)*t^2).",
-      "Eliminating t gives y proportional to x^2, which is a parabola (Option C)."
-    ],
-    "hinglishMentorNote": "Bilkul horizontal projectile ki tarah! Ek disha mein constant speed aur perpendicular disha mein constant acceleration ho toh path hamesha parabola hota hai.",
-    "shortcutTrick": "Constant force perp to initial velocity => parabolic path."
-  },
-  {
     "id": "jee-phy-kinematics-q151",
     "track": "JEE",
     "subject": "Physics",
@@ -3978,7 +3947,7 @@
     "yearTag": "JEE Main 2013 (22 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The change in the value of acceleration of earth towards sun, when the moon comes from the position of solar 22 eclipse to the position on the other side of earth in line with sun is: (mass of the moon = 7.36 x 10 kg , radius 8 of the moon's orbit = 3.8 x 10 m ). -5 -3",
+    "prompt": "The change in the value of acceleration of earth towards sun, when the moon comes from the position of solar 22 eclipse to the position on the other side of earth in line with sun is: (mass of the moon = 7.36 x 10 kg , radius 8 of the moon's orbit = 3.8 x 10 m ).",
     "options": [
       "-5 6.73 x 10 m/s 2",
       "-3 6.73 x 10 m/s 2",
@@ -4004,7 +3973,7 @@
     "yearTag": "JEE Main 2013 (22 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Air of density 1.2 kg m -3 is blowing across the horizontal wings of an aeroplane in such a way that its speeds above and below the wings are 150 ms -1 and 100 ms -1 , respectively. The pressure difference between the upper and lower sides of the wings, is : -2 -2",
+    "prompt": "Air of density 1.2 kg m -3 is blowing across the horizontal wings of an aeroplane in such a way that its speeds above and below the wings are 150 ms -1 and 100 ms -1 , respectively. The pressure difference between the upper and lower sides of the wings, is :",
     "options": [
       "-2 60Nm",
       "-2 180Nm",
@@ -4070,7 +4039,13 @@
       "However, Statement 2 does not explain why U depends only on T (Option C)."
     ],
     "hinglishMentorNote": "Dono statements bilkul sahi hain, par constant pressure par temp kam badhne ki wajah work done W hai, isse internal energy ka T par depend karna explain nahi hota!",
-    "shortcutTrick": "Both true; S2 (Cp > Cv) does not explain S1 (U = f(T)) => (C)."
+    "shortcutTrick": "Both true; S2 (Cp > Cv) does not explain S1 (U = f(T)) => (C).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q157",
@@ -4305,7 +4280,8 @@
       "Total R = 12.5 + 25/3 = 125/6 => Heat rate H_Cu = (100 - 0) / (125/6) = 4.8 cal/s (Option C)."
     ],
     "hinglishMentorNote": "Bilkul electrical circuit ki tarah R_th = L/(kA) nikaalo! Brass (12.5) aur Steel (25) parallel mein 25/3 denge, Copper (12.5) ke saath series mein 125/6!",
-    "shortcutTrick": "H = delta T / (R_Cu + (R_Br || R_St)) = 100 / (12.5 + 25/3) = 4.8 cal/s."
+    "shortcutTrick": "H = delta T / (R_Cu + (R_Br || R_St)) = 100 / (12.5 + 25/3) = 4.8 cal/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-20-2014/q012_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q166",
@@ -4331,7 +4307,8 @@
       "Power P = W / t = 0.01484 / (5 x 10^-3) = 2.97 W (Option B)."
     ],
     "hinglishMentorNote": "Magnetic field x ke saath exponential ghat raha hai, toh F(x) = IlB(x) ko 0 se 2 m tak integrate karke work nikaalo aur time 5 ms se divide kar do!",
-    "shortcutTrick": "P = [I*l*B0 * (1 - e^(-0.2*x)) / 0.2] / t = 2.97 W."
+    "shortcutTrick": "P = [I*l*B0 * (1 - e^(-0.2*x)) / 0.2] / t = 2.97 W.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-20-2014/q020_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q167",
@@ -4343,7 +4320,7 @@
     "yearTag": "JEE Main 2014 (09 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The position of a projectile launched from the origin at t = 0 is given by r = ( 40 i + 50 j ) m at t = 2s. If the projectile was launched at an angle theta from the horizontal, then theta is (take g = 10 ms -2 ). -1 3 -1 2",
+    "prompt": "The position of a projectile launched from the origin at t = 0 is given by r = ( 40 i + 50 j ) m at t = 2s. If the projectile was launched at an angle theta from the horizontal, then theta is (take g = 10 ms -2 ).",
     "options": [
       "-1 3 tan 2",
       "-1 2 tan 3",
@@ -4424,10 +4401,10 @@
     "difficulty": "Moderate",
     "prompt": "A cylinder of mass M c and sphere of mass M s are placed at points A and B of two inclines, respectively. (See sin theta figure). If they roll on the incline without slipping such that their accelerations are the same, then the ratio sin theta c s is : 8",
     "options": [
-      "8 7",
-      "8 7",
-      "15 14",
-      "15 14"
+      "8",
+      "8 7 √ 7",
+      "15",
+      "15 √ 14 14"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -4436,7 +4413,8 @@
       "Equating a_c = a_s: (2/3)*sin(theta_c) = (5/7)*sin(theta_s) => sin(theta_c) / sin(theta_s) = 15 / 14 (Option D)."
     ],
     "hinglishMentorNote": "Cylinder ka factor 1/(1+1/2) = 2/3 aur sphere ka 1/(1+2/5) = 5/7 hota hai! Dono accelerations ko barabar rakhte hi sin theta_c / sin theta_s = 15/14!",
-    "shortcutTrick": "a_cyl = (2/3)g sin(c) = a_sph = (5/7)g sin(s) => sin(c)/sin(s) = 15/14."
+    "shortcutTrick": "a_cyl = (2/3)g sin(c) = a_sph = (5/7)g sin(s) => sin(c)/sin(s) = 15/14.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-21-2014/q005_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q171",
@@ -4983,33 +4961,13 @@
       "No slipping means a_bottom = a => 3*F_f / M = a => F_f = Ma / 3 (Option C)."
     ],
     "hinglishMentorNote": "Rug ko aage kheenchne par friction F_f cylinder ko aage badhaata hai (F_f/M) aur ghumakar bottom point ko bhi aage (2F_f/M) dhakelta hai — total 3F_f/M = a!",
-    "shortcutTrick": "Solid cylinder on accelerating rug: F_friction = Ma / 3."
-  },
-  {
-    "id": "jee-phy-kinematics-q192",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2014 (19 Apr Online) · Q192",
-    "yearTag": "JEE Main 2014 (19 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A ball of mass 160 g is thrown up at an angle of 60 deg to the horizontal at a speed of 10 m s . The angular momentum of the ball at the highest point of the trajectory with respect to the point from which the ball is -2 thrown is nearly ( g = 10 m s )",
-    "options": [
-      "1. 73 kg m 2 s -1",
-      "3. 46 kg m 2 s -1",
-      "3. 0 kg m 2 s -1",
-      "6. 0 kg m 2 s -1"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "At highest point, speed v = u*cos(60) = 10 * 0.5 = 5 m/s (horizontal).",
-      "Maximum height H = u^2 * sin^2(60) / (2g) = 100 * (3/4) / 20 = 3.75 m.",
-      "Angular momentum L = m * v * H = 0.16 * 5 * 3.75 = 3.0 kg m^2/s (Option C)."
-    ],
-    "hinglishMentorNote": "Highest point par velocity horizontal (u cos 60) hoti hai, toh launch point se perpendicular distance seedha H_max hogi! L = m * (u cos 60) * H_max.",
-    "shortcutTrick": "L_top = m * (u cos theta) * H_max = 0.16 * 5 * 3.75 = 3.0 kg m^2/s."
+    "shortcutTrick": "Solid cylinder on accelerating rug: F_friction = Ma / 3.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q4-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q4-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q4-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q4-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q193",
@@ -5035,7 +4993,8 @@
       "e = 2 x 10^-7 * 1 * 0.1 * 10 * (1/0.1 - 1/0.2) = 2 x 10^-7 * 5 = 1 uV (Option B)."
     ],
     "hinglishMentorNote": "Left aur right dono vertical arms mein e = Blv opposite sense mein EMF banayenge, toh net EMF = (mu0*I/2pi)*l*v*(1/x1 - 1/x2) = 1 uV!",
-    "shortcutTrick": "e = 2e-7 * I * l * v * (1/x - 1/(x+l)) = 1 uV."
+    "shortcutTrick": "e = 2e-7 * I * l * v * (1/x - 1/(x+l)) = 1 uV.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-24-2014/q020_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q194",
@@ -5233,9 +5192,9 @@
     "difficulty": "Moderate",
     "prompt": "A uniform string of length 20 m is suspended from a rigid support. A short wave pulse is introduced at its lowest end. It starts moving up the string. The time taken to reach the support is -2 (Take, g = 10 m s )",
     "options": [
-      "2 2 s",
-      "2 s",
-      "2 pi 2 s",
+      "2√2 s",
+      "√2 s",
+      "2 π √2 s",
       "2 s"
     ],
     "correctIndex": 0,
@@ -5376,7 +5335,14 @@
       "Thus plotting log v(t) against 1/t gives a straight line (Option A)."
     ],
     "hinglishMentorNote": "dv/v = (R/m) dt/t^2 ko integrate karte hi log v aur 1/t mein linear relation mil jaata hai — experiment check karne ke liye straight line best hoti hai!",
-    "shortcutTrick": "dv/v ~ dt/t^2 => ln(v) linear in (1/t) => plot log v vs 1/t."
+    "shortcutTrick": "dv/v ~ dt/t^2 => ln(v) linear in (1/t) => plot log v vs 1/t.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-30-2016/q003_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-30-2016/q3-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-30-2016/q3-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-30-2016/q3-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-30-2016/q3-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q207",
@@ -5547,7 +5513,7 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The temperature of an open room of volume 30 m 3 increases from 17 deg C to 27 deg C due to the sunshine. The 5 atmospheric pressure in the room remains 1 x 10 Pa . If and are the number of molecules in the room before and after heating, then - will be: 25 23",
+    "prompt": "The temperature of an open room of volume 30 m 3 increases from 17 deg C to 27 deg C due to the sunshine. The 5 atmospheric pressure in the room remains 1 x 10 Pa . If and are the number of molecules in the room before and after heating, then - will be:",
     "options": [
       "25 - 2.5 x 10",
       "23 - 1.61 x 10",
@@ -5626,18 +5592,17 @@
     "yearTag": "JEE Main 2017 (08 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "An object is dropped from a height h from the ground. Every time it hits the ground it loses 50% of its kinetic energy. The total distance covered as t -> is:",
+    "prompt": "An object is dropped from a height $h$ from the ground. Every time it hits the ground it loses $50\\%$ of its kinetic energy. The total distance covered as $t \\to \\infty$ is:",
     "options": [
-      "3 h",
-      "Option B",
-      "5 3 h",
-      "8 3 h"
+      "$3h$",
+      "$2h$",
+      "$\\frac{5}{3}h$",
+      "$\\frac{8}{3}h$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Losing 50% KE on each bounce means rebound height halves every time: h1 = h/2, h2 = h/4, ...",
-      "Total distance S = h + 2*(h/2 + h/4 + h/8 + ...).",
-      "Using infinite GP sum (h/2)/(1 - 1/2) = h: S = h + 2*h = 3h (Option A)."
+      "Losing $50\\%$ of kinetic energy on each bounce means the rebound height halves each time: $h_1 = \\frac{h}{2},\\ h_2 = \\frac{h}{4},\\ \\dots$",
+      "The total distance covered as $t \\to \\infty$ is $S = h + 2\\left(\\frac{h}{2} + \\frac{h}{4} + \\frac{h}{8} + \\dots\\right) = h + 2\\left(\\frac{h/2}{1 - 1/2}\\right) = h + 2h = 3h$."
     ],
     "hinglishMentorNote": "Har bounce par aadhi height tak jaayega, toh infinite GP 2*(h/2 + h/4 + ...) = 2h aata hai — pehle girne ka h milakar total 3h!",
     "shortcutTrick": "KE halves each bounce (e^2 = 1/2) => Total distance = h*(1+e^2)/(1-e^2) = 3h."
@@ -5859,7 +5824,8 @@
       "Thus a rises parabolically till r = R, then falls as 1/r^2 (Option A)."
     ],
     "hinglishMentorNote": "Sphere ke andar M(r) r^4 ke proportional hai, toh a proportional to r^2 (upward parabola) hoga, aur bahar a proportional to 1/r^2 se girega.",
-    "shortcutTrick": "rho = kr => g_in propto r^2 (parabola) up to R, then g_out propto 1/r^2."
+    "shortcutTrick": "rho = kr => g_in propto r^2 (parabola) up to R, then g_out propto 1/r^2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-33-2017/q007_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q225",
@@ -6021,7 +5987,13 @@
       "Taking square root: T propto R^((n + 1)/2) (Option D)."
     ],
     "hinglishMentorNote": "Circular orbit mein central force k/R^n ko m*omega^2*R ke barabar rakho aur omega = 2*pi/T put karo.",
-    "shortcutTrick": "F propto R^(-n) => T propto R^((n+1)/2)."
+    "shortcutTrick": "F propto R^(-n) => T propto R^((n+1)/2).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-34-2018/q10-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-34-2018/q10-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-34-2018/q10-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-34-2018/q10-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q231",
@@ -6060,7 +6032,7 @@
     "yearTag": "JEE Main 2018 (08 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A telephonic communication service is working at a carrier frequency of 10 GHz . Only 10% of it is utilized for transmission. How many telephonic channels can be transmitted simultaneously if each channel requires a bandwidth of 5 kHz ? 6 3",
+    "prompt": "A telephonic communication service is working at a carrier frequency of 10 GHz . Only 10% of it is utilized for transmission. How many telephonic channels can be transmitted simultaneously if each channel requires a bandwidth of 5 kHz ?",
     "options": [
       "6 2 x 10",
       "3 2 x 10",
@@ -6141,7 +6113,7 @@
     "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A uniform rod AB is suspended from a point X , at a variable distance from x from A , as shown. To make the rod horizontal, a mass m is suspended from its end A . A set of ( m , x ) values is recorded. The appropriate variable that give a straight line, when plotted, are: 1 1",
+    "prompt": "A uniform rod AB is suspended from a point X , at a variable distance from x from A , as shown. To make the rod horizontal, a mass m is suspended from its end A . A set of ( m , x ) values is recorded. The appropriate variable that give a straight line, when plotted, are:",
     "options": [
       "1 m , x",
       "1 m , x 2",
@@ -6189,7 +6161,14 @@
       "Hence maximum moment occurs at tan(theta) = 1/2 (Option C)."
     ],
     "hinglishMentorNote": "Maximum torque ke liye force ko position vector AB ke perpendicular hona padega; perpendicular line ki slope se tan(theta) = 1/2 milta hai.",
-    "shortcutTrick": "Max torque => F perp to AB => tan(theta) = 1/2."
+    "shortcutTrick": "Max torque => F perp to AB => tan(theta) = 1/2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q006_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q6-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q6-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q6-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q6-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q237",
@@ -6269,7 +6248,14 @@
       "Squaring: d^2 + x^2 = 4x^2 => 3x^2 = d^2 => x = d / sqrt(3) (Option A)."
     ],
     "hinglishMentorNote": "Fermat's principle / Snell's law jaisa concept hai: time minimize karne ke liye dT/dx = 0 karo, turant RM = d/sqrt(3) milega.",
-    "shortcutTrick": "Snell's law analogy: sin(theta) = v_field / v_highway = 1/2 => theta = 30 deg => x = d tan 30 = d/sqrt(3)."
+    "shortcutTrick": "Snell's law analogy: sin(theta) = v_field / v_highway = 1/2 => theta = 30 deg => x = d tan 30 = d/sqrt(3).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-36-2018/q002_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-36-2018/q2-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-36-2018/q2-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-36-2018/q2-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-36-2018/q2-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q240",
@@ -6321,7 +6307,8 @@
       "When L doubles from 10 cm to 20 cm, displacement halves: 0.5 / 2 = 0.25 cm (Option B)."
     ],
     "hinglishMentorNote": "Cube ke liye shear strain delta x / L aur stress F / L^2 hota hai, toh delta x = F / (eta * L) yani side length ke inversely proportional!",
-    "shortcutTrick": "Cube shear: delta x = F / (eta * L) => 2x side means half shift."
+    "shortcutTrick": "Cube shear: delta x = F / (eta * L) => 2x side means half shift.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-36-2018/q004_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q242",
@@ -6335,10 +6322,10 @@
     "difficulty": "Moderate",
     "prompt": "A thin rod MN , free to rotate in the vertical plane about the fixed end N , is held horizontal. When the end M is released the speed of this end, when the rod makes an angle alpha with the horizontal, will be proportional to: (see figure)",
     "options": [
-      "cos alpha",
-      "cos alpha",
-      "sin alpha",
-      "sin alpha"
+      "√cos α",
+      "cos α",
+      "sin α",
+      "√sin α"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -6348,7 +6335,8 @@
       "Thus v is proportional to sqrt(sin alpha) (Option A in OCR-corrupted key; physics gives sqrt(sin alpha))."
     ],
     "hinglishMentorNote": "COM kitna neeche gira? (L/2) sin(alpha). Potential energy loss ko rotational KE (1/2 I omega^2) ke barabar kar do, speed sqrt(sin alpha) ke proportional hogi.",
-    "shortcutTrick": "v_tip = sqrt(3 g L sin(alpha)) propto sqrt(sin alpha)."
+    "shortcutTrick": "v_tip = sqrt(3 g L sin(alpha)) propto sqrt(sin alpha).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-36-2018/q007_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q243",
@@ -6402,34 +6390,6 @@
     ],
     "hinglishMentorNote": "Thermal velocity ke liye direct v_rms = sqrt(3 k_B T / m) lagao, Helium ke values put karke 1.3 x 10^3 m/s milta hai.",
     "shortcutTrick": "v_rms = sqrt(3 k_B T / m)."
-  },
-  {
-    "id": "jee-phy-kinematics-q245",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q245",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The velocity time graphs of a car and a scooter are shown in the figure. (i) The difference between the distance travelled by the car and the scooter in 15 s and (ii) the time at which the car will catch up with the scooter are, respectively.",
-    "options": [
-      "112. 5 m and 22. 5 s",
-      "337. 5 m and 25 s",
-      "225. 5 m and 10 s",
-      "112. 5 m and 15 s"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "From v-t graph in 15 s: car covers (1/2)*15*45 = 337.5 m; scooter covers 30*15 = 450 m.",
-      "Difference in distance at t = 15 s = 450 - 337.5 = 112.5 m.",
-      "After 15 s, car catches up at relative speed 45 - 30 = 15 m/s in 112.5 / 15 = 7.5 s.",
-      "Total catch-up time = 15 + 7.5 = 22.5 s (Option A)."
-    ],
-    "hinglishMentorNote": "v-t graph ka area distance deta hai: 15 s par gap 112.5 m hai aur uske baad car 15 m/s zyada tez chal rahi hai, toh 7.5 s aur lagenge.",
-    "shortcutTrick": "t_catch = 15 + 112.5 / (45 - 30) = 22.5 s.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q003_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q246",
@@ -6508,7 +6468,14 @@
       "Thus maximum moment is obtained for tan(theta) = 1/2 (Option C)."
     ],
     "hinglishMentorNote": "Maximum torque tab milta hai jab force position vector AB ke perpendicular lage; geometry se tan(theta) = 1/2 aata hai.",
-    "shortcutTrick": "Max torque => F perp to AB => tan(theta) = 1/2."
+    "shortcutTrick": "Max torque => F perp to AB => tan(theta) = 1/2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q006_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q6-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q6-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q6-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q6-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q249",
@@ -6642,7 +6609,8 @@
       "Substituting V = (5/4)V_0 gives T_max = 25*P_0*V_0 / (8*R) (Option C)."
     ],
     "hinglishMentorNote": "PV diagram par straight line BC ke liye P aur V ka linear relation likho, phir T = PV/R ko maximize karne ke liye dT/dV = 0 kar do.",
-    "shortcutTrick": "Linear PV line: T_max at midpoint of intercepts => 25 P_0 V_0 / (8R)."
+    "shortcutTrick": "Linear PV line: T_max at midpoint of intercepts => 25 P_0 V_0 / (8R).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-38-2018/q009_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q254",
@@ -6757,7 +6725,8 @@
       "Matches choice (2) (stored numerical key: 2)."
     ],
     "hinglishMentorNote": "Centre of mass ka acceleration weighted average hota hai: total mass 10m hai aur vector sum 2ma(i - j) aata hai.",
-    "shortcutTrick": "a_com = Sum(m_i a_i) / Sum(m_i) = (a/5)(i - j)."
+    "shortcutTrick": "a_com = Sum(m_i a_i) / Sum(m_i) = (a/5)(i - j).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q005_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q259",
@@ -6999,7 +6968,8 @@
       "By First Law (delta Q = delta U + W): delta Q_A > delta Q_B and delta U_A = delta U_B (Option C)."
     ],
     "hinglishMentorNote": "Internal energy U state function hai, toh dono paths ke liye delta U same hoga. Path A ke neeche area zyada hai matlab W_A > W_B, isliye Q_A > Q_B.",
-    "shortcutTrick": "Same endpoints => dU_A = dU_B; upper curve => W_A > W_B => dQ_A > dQ_B."
+    "shortcutTrick": "Same endpoints => dU_A = dU_B; upper curve => W_A > W_B => dQ_A > dQ_B.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-41-2019/q010_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q268",
@@ -7303,10 +7273,10 @@
     "difficulty": "Moderate",
     "prompt": "The position co-ordinates of a particle moving in a 3 D coordinate system is given by x = a cos t y = a sin t and z = a t The speed of the particle is:",
     "options": [
-      "2 a",
-      "a",
-      "2 a",
-      "3 a"
+      "√2 aω",
+      "aω",
+      "2 a ω",
+      "√3 aω"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -7327,19 +7297,19 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In a car race on straight road, car A takes a time t less than car B at the finish and passes finishing point with a speed v more than that of car B . Both the cars start from rest and travel with constant acceleration a 1 and a 2 respectively. Then v is equal to: 2 a",
+    "prompt": "In a car race on a straight road, car A takes a time $t$ less than car B at the finish and passes the finishing point with a speed $v$ more than that of car B. Both the cars start from rest and travel with constant accelerations $a_1$ and $a_2$ respectively. Then $v$ is equal to:",
     "options": [
-      "2 a 1 a 2 a t 1 + a 2",
-      "a + a 1 2 2 t",
-      "1 + a 2 a 1 a 2 t",
-      "2 2 a 1 a 2 t"
+      "$\\frac{2a_1 a_2}{a_1 + a_2}t$",
+      "$\\frac{a_1 + a_2}{2}t$",
+      "$\\sqrt{a_1 a_2}\\,t$",
+      "$\\sqrt{2a_1 a_2}\\,t$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Both cover same distance s: s = (1/2) a_1 t_1^2 = (1/2) a_2 t_2^2 => t_2 - t_1 = sqrt(2s)*(1/sqrt(a_2) - 1/sqrt(a_1)) = t.",
-      "Final speeds: v_1 = sqrt(2 a_1 s), v_2 = sqrt(2 a_2 s) => v = v_1 - v_2 = sqrt(2s)*(sqrt(a_1) - sqrt(a_2)).",
-      "Dividing v / t = (sqrt(a_1) - sqrt(a_2)) / (1/sqrt(a_2) - 1/sqrt(a_1)) = sqrt(a_1 * a_2).",
-      "Hence v = sqrt(a_1 * a_2) * t (Option C)."
+      "Both cars cover the same distance $s$: $s = \\frac{1}{2}a_1 t_1^2 = \\frac{1}{2}a_2 t_2^2$, so $t_2 - t_1 = \\sqrt{2s}\\left(\\frac{1}{\\sqrt{a_2}} - \\frac{1}{\\sqrt{a_1}}\\right) = t$.",
+      "Final speeds are $v_1 = \\sqrt{2a_1 s}$ and $v_2 = \\sqrt{2a_2 s}$, giving $v = v_1 - v_2 = \\sqrt{2s}\\left(\\sqrt{a_1} - \\sqrt{a_2}\\right)$.",
+      "Dividing $v/t$: $\\frac{v}{t} = \\frac{\\sqrt{a_1} - \\sqrt{a_2}}{\\frac{1}{\\sqrt{a_2}} - \\frac{1}{\\sqrt{a_1}}} = \\sqrt{a_1 a_2}$.",
+      "Hence $v = \\sqrt{a_1 a_2}\\,t$ (Option C)."
     ],
     "hinglishMentorNote": "Same distance s par v = sqrt(2as) aur t = sqrt(2s/a) hota hai; v_1 - v_2 aur t_2 - t_1 ka ratio seedha sqrt(a_1 a_2) deta hai.",
     "shortcutTrick": "(v_1 - v_2) / (t_2 - t_1) = sqrt(a_1 * a_2) => v = sqrt(a_1 a_2) t."
@@ -7382,10 +7352,10 @@
     "difficulty": "Moderate",
     "prompt": "A rod of length 50 cm is pivoted at one end. It is raised such that it makes an angle of 30 from the horizontal as shown and released from rest. Its angular speed when it passes through the horizontal (in rad s -1 ) will be ( g = 10 ms -2 ) 20",
     "options": [
-      "20 3",
+      "√20",
+      "√30 3",
       "30",
-      "30 2",
-      "30 2"
+      "√30 √ 2 2"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -7395,7 +7365,8 @@
       "Thus omega = sqrt(30) rad/s (Option B)."
     ],
     "hinglishMentorNote": "COM L/2 * sin(30) = L/4 neeche aaya; gravitational PE loss ko 1/2 I omega^2 (I = mL^2/3) ke barabar kar do.",
-    "shortcutTrick": "omega = sqrt(3g sin(30) / L) = sqrt(30) rad/s."
+    "shortcutTrick": "omega = sqrt(3g sin(30) / L) = sqrt(30) rad/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-44-2019/q006_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q283",
@@ -7578,7 +7549,14 @@
       "Taking exponential of linear form ln R = ln R_0 - T^2 / T_0^2 gives R(T) = R_0 * e^(-T^2 / T_0^2) (Option D)."
     ],
     "hinglishMentorNote": "Graph ki straight line equation ln(R) = ln(R_0) - (T/T_0)^2 se exponential form R(T) = R_0 e^(-T^2/T_0^2) milti hai.",
-    "shortcutTrick": "Negative slope in ln(R) vs T^2 => R(T) = R_0 e^(-T^2 / T_0^2)."
+    "shortcutTrick": "Negative slope in ln(R) vs T^2 => R(T) = R_0 e^(-T^2 / T_0^2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-45-2019/q018_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-45-2019/q18-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-45-2019/q18-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-45-2019/q18-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-45-2019/q18-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q290",
@@ -7605,7 +7583,8 @@
       "R = 1.464 / 7.5 = 0.195 m ~ 20 cm (Option A)."
     ],
     "hinglishMentorNote": "Inclined plane par range ka direct formula lagao: u = 2 m/s, theta = 15 deg aur alpha = 30 deg rakhne par 20 cm aata hai.",
-    "shortcutTrick": "R_incline = [2 u^2 sin(theta) cos(theta + alpha)] / [g cos^2(alpha)] = 20 cm."
+    "shortcutTrick": "R_incline = [2 u^2 sin(theta) cos(theta + alpha)] / [g cos^2(alpha)] = 20 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-46-2019/q003_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q291",
@@ -8182,10 +8161,10 @@
     "difficulty": "Moderate",
     "prompt": "A particle of mass m is moving in a straight line with momentum p. Starting at time t = 0, a force F = k t acts in the same direction on the moving particle during time interval T so that its momentum changes from p to 3p . Here k is a constant. The value of T is",
     "options": [
-      "2 k p",
-      "p 2 k",
-      "2 k p",
-      "2 p k"
+      "k",
+      "p 2 √ p 2 √ k",
+      "√ 2 k",
+      "√ 2 p p k"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -8287,18 +8266,18 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The trajectory of a projectile near the surface of the earth is given as = 2 - 9 2 . If it were launched at an angle theta 0 with speed 0 then g = 10 m s - 2 :",
+    "prompt": "The trajectory of a projectile near the surface of the earth is given as $y = 2x - 9x^2$. If it were launched at an angle $\\theta_0$ with speed $v_0$, then ($g = 10\\text{ m s}^{-2}$):",
     "options": [
-      "theta 0 = cos - 1 1 5 and 0 = m s - 1",
-      "2 theta = cos - 1 3 m s 1 0 and 0 = -",
-      "5 3 - 1 1 5 - 1 theta 0 = sin and 0 = m s 5 3",
-      "5 5 - 1 2 3 - 1 theta = sin m s 0 and 0 = 5 5"
+      "$\\theta_0 = \\cos^{-1}\\left(\\frac{1}{\\sqrt{5}}\\right)$ and $v_0 = \\frac{5}{3}\\text{ m s}^{-1}$",
+      "$\\theta_0 = \\cos^{-1}\\left(\\frac{2}{\\sqrt{5}}\\right)$ and $v_0 = \\frac{3}{5}\\text{ m s}^{-1}$",
+      "$\\theta_0 = \\sin^{-1}\\left(\\frac{1}{\\sqrt{5}}\\right)$ and $v_0 = \\frac{5}{3}\\text{ m s}^{-1}$",
+      "$\\theta_0 = \\sin^{-1}\\left(\\frac{2}{\\sqrt{5}}\\right)$ and $v_0 = \\frac{3}{5}\\text{ m s}^{-1}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Compare y = 2x - 9x^2 with trajectory equation y = x tan(theta) - (g x^2) / (2 u^2 cos^2 theta).",
-      "tan(theta_0) = 2 => cos(theta_0) = 1/sqrt(5), sin(theta_0) = 2/sqrt(5).",
-      "g / (2 u^2 cos^2 theta_0) = 9 => 10 / (2 * u^2 * (1/5)) = 9 => u^2 = 25/9 => u = 5/3 m/s (Option A)."
+      "Compare $y = 2x - 9x^2$ with the trajectory equation $y = x\\tan\\theta_0 - \\frac{gx^2}{2v_0^2\\cos^2\\theta_0}$.",
+      "$\\tan\\theta_0 = 2 \\implies \\cos\\theta_0 = \\frac{1}{\\sqrt{5}}$, so $\\theta_0 = \\cos^{-1}\\left(\\frac{1}{\\sqrt{5}}\\right)$.",
+      "$\\frac{g}{2v_0^2\\cos^2\\theta_0} = 9 \\implies \\frac{10}{2v_0^2(1/5)} = 9 \\implies v_0^2 = \\frac{25}{9} \\implies v_0 = \\frac{5}{3}\\text{ m s}^{-1}$ (Option A)."
     ],
     "hinglishMentorNote": "Trajectory equation y = x tan(theta) - gx^2/(2u^2 cos^2 theta) se compare karo: tan(theta) = 2 aur x^2 coefficient = 9 se u = 5/3 m/s milta hai.",
     "shortcutTrick": "tan(theta) = 2 => cos(theta) = 1/sqrt(5); g/(2 u^2 cos^2 theta) = 9 => u = 5/3."
@@ -8394,10 +8373,10 @@
     "difficulty": "Moderate",
     "prompt": "A particle is moving with speed v = b x along positive x - axis. Calculate the speed of the particle at time t = (assume that the particle is at origin at t = 0 )",
     "options": [
-      "b 2",
-      "b 2 2",
-      "b 2 2",
-      "b 2 4"
+      "b τ",
+      "√2 b 2 τ b 2 τ",
+      "2",
+      "4"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -8445,7 +8424,7 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A spring whose unstrentches length is l has a force constant k . The spring is cut into two pieces of unstretches lengths l 1 and l 2 where, l 1 = nl 2 and n is an integer. The ratio k 1 / k 2 of the corresponding force constants, k 1 and k 2 will be: 1 2",
+    "prompt": "A spring whose unstrentches length is l has a force constant k . The spring is cut into two pieces of unstretches lengths l 1 and l 2 where, l 1 = nl 2 and n is an integer. The ratio k 1 / k 2 of the corresponding force constants, k 1 and k 2 will be:",
     "options": [
       "1 n 2",
       "2 n",
@@ -8486,7 +8465,13 @@
       "Thus N is proportional to n_0 * alpha^(-3/4) (Option C)."
     ],
     "hinglishMentorNote": "3D space mein volume element 4*pi*r^2 dr hota hai; u = alpha r^4 substitution se r^2 dr mein alpha^(-3/4) factor bahar aa jayega.",
-    "shortcutTrick": "Dimensions: [alpha] = L^(-4), [n_0 * r^3] = n_0 * alpha^(-3/4)."
+    "shortcutTrick": "Dimensions: [alpha] = L^(-4), [n_0 * r^3] = n_0 * alpha^(-3/4).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-52-2019/q13-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-52-2019/q13-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-52-2019/q13-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-52-2019/q13-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q324",
@@ -8498,19 +8483,19 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let a total charge 2Q be distributed in a sphere of radius R, with the charge density given by (r) = kr, where r is the distance from the centre. Two charges A and B , of -Q each, are placed on diametrically opposite points, at equal distance, a, from the centre. If A and B do not experience any force, then: 3R R",
+    "prompt": "Let a total charge $2Q$ be distributed in a sphere of radius $R$, with the charge density given by $\\rho(r) = kr$, where $r$ is the distance from the centre. Two charges $A$ and $B$, of $-Q$ each, are placed on diametrically opposite points, at equal distance $a$ from the centre. If $A$ and $B$ do not experience any force, then:",
     "options": [
-      "3R a = 1 2 4",
-      "R a = 3",
-      "2 4 -1 a = 2 4 R",
-      "-1 a = 8 4 R"
+      "$a = \\frac{3R}{2^{1/4}}$",
+      "$a = \\frac{R}{\\sqrt{3}}$",
+      "$a = 2^{-1/4}R$",
+      "$a = 8^{-1/4}R$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Total charge 2Q = integral_0^R k*r * 4*pi*r^2 dr = pi*k*R^4 => k = 2Q / (pi*R^4).",
-      "For charge -Q at r = a, outward force from other -Q (distance 2a) balances inward pull from enclosed sphere charge q_in = pi*k*a^4.",
-      "k_e * Q * q_in / a^2 = k_e * Q^2 / (2a)^2 => q_in = Q / 4.",
-      "Since q_in = 2Q * (a/R)^4: 2*(a/R)^4 = 1/4 => (a/R)^4 = 1/8 => a = 8^(-1/4) * R (Option D)."
+      "Total charge $2Q = \\int_0^R kr \\cdot 4\\pi r^2\\,dr = \\pi k R^4 \\implies k = \\frac{2Q}{\\pi R^4}$.",
+      "For charge $-Q$ at $r = a$, the outward repulsion from the other $-Q$ at distance $2a$ balances the inward attraction from the enclosed spherical charge $q_{\\text{in}} = \\pi k a^4 = 2Q\\left(\\frac{a}{R}\\right)^4$.",
+      "$\\frac{k_e Q q_{\\text{in}}}{a^2} = \\frac{k_e Q^2}{(2a)^2} \\implies q_{\\text{in}} = \\frac{Q}{4}$.",
+      "Thus $2Q\\left(\\frac{a}{R}\\right)^4 = \\frac{Q}{4} \\implies \\left(\\frac{a}{R}\\right)^4 = \\frac{1}{8} \\implies a = 8^{-1/4}R$ (Option D)."
     ],
     "hinglishMentorNote": "Har -Q par dusre -Q ka repulsion Q/(2a)^2 aur sphere ke andar ke charge q_in = 2Q(a/R)^4 ka attraction barabar karo.",
     "shortcutTrick": "q_in = Q/4 and q_in = 2Q(a/R)^4 => a = 8^(-1/4) R."
@@ -8525,7 +8510,7 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Find the magnetic field at point P due to a straight line segment AB of length 6 cm carrying a current of 5 A. -7 -2 (See figure) ( u 0 = 4 pi x 10 NA ) -5 -5",
+    "prompt": "Find the magnetic field at point P due to a straight line segment AB of length 6 cm carrying a current of 5 A. -7 -2 (See figure) ( u 0 = 4 pi x 10 NA )",
     "options": [
       "-5 1.5 x 10 T",
       "-5 2.0 x 10 T",
@@ -8540,7 +8525,8 @@
       "B = (10^-7 * 5 / 0.04) * (6/5) = 1.5 x 10^-5 T (Option A)."
     ],
     "hinglishMentorNote": "Finite straight wire ke liye Biot-Savart formula B = (mu_0 I / 4 pi d)(sin theta_1 + sin theta_2) lagao; symmetric triangle (3,4,5) se 1.5 x 10^-5 T milta hai.",
-    "shortcutTrick": "B = (10^-7 * I / d) * 2*sin(theta) = 1.5 x 10^-5 T."
+    "shortcutTrick": "B = (10^-7 * I / d) * 2*sin(theta) = 1.5 x 10^-5 T.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-52-2019/q020_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q326",
@@ -8552,7 +8538,7 @@
     "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A passenger train of length 60 m travels at a speed of 80 km / hr . Another freight train of length 120 m travels at a speed of 30 km / hr . The ratio of times taken by the passenger train to completely cross the freight train when: (i) they are moving in the same direction, and (ii) in the opposite directions is: 5 3",
+    "prompt": "A passenger train of length 60 m travels at a speed of 80 km / hr . Another freight train of length 120 m travels at a speed of 30 km / hr . The ratio of times taken by the passenger train to completely cross the freight train when: (i) they are moving in the same direction, and (ii) in the opposite directions is:",
     "options": [
       "5 2",
       "3 2",
@@ -8592,7 +8578,8 @@
       "Wave speed v = omega / k = 50 / 2 = 25 m/s (Option C)."
     ],
     "hinglishMentorNote": "t aur x ke terms mein same sign (+) ho toh wave negative x-axis mein jaati hai, aur speed omega / k = 50 / 2 = 25 m/s hoti hai.",
-    "shortcutTrick": "sin(wt + kx) => -x direction; v = w/k = 50/2 = 25 m/s."
+    "shortcutTrick": "sin(wt + kx) => -x direction; v = w/k = 50/2 = 25 m/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-53-2019/q012_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q328",
@@ -8672,7 +8659,8 @@
       "Relative velocity v_A - v_B = omega*(R_1 - R_2) i (Option D)."
     ],
     "hinglishMentorNote": "90 degree ghoomne par dono velocities parallel ho jaati hain; speed v = omega*R hone se relative velocity omega*(R_1 - R_2) i aati hai.",
-    "shortcutTrick": "After 90 deg turn, both velocities align: v_A - v_B = omega*(R_1 - R_2) i."
+    "shortcutTrick": "After 90 deg turn, both velocities align: v_A - v_B = omega*(R_1 - R_2) i.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-54-2019/q002_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q331",
@@ -8712,10 +8700,10 @@
     "difficulty": "Moderate",
     "prompt": "To double the covering range of a TV transmitting tower, its height should be multiplied by: 1",
     "options": [
-      "1 2",
-      "4",
+      "1",
+      "4 √2",
       "2",
-      "2"
+      "√2"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -8778,34 +8766,6 @@
     "shortcutTrick": "v_P/B = (10 - 0.5) + 20 = 29.5 m/s."
   },
   {
-    "id": "jee-phy-kinematics-q335",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 1) · Q335",
-    "yearTag": "JEE Main 2020 (02 Sep Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A bead of mass m stays at point P(a, b) on a wire bent in the shape of a parabola y = 4 Cx 2 and rotating with angular speed (see figure). The value of is (neglect friction)",
-    "options": [
-      "2 2 gC",
-      "2 gC",
-      "2 gC ab",
-      "2 g C"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Along parabola y = 4 C x^2, slope at P(a, b) is tan(theta) = dy/dx = 8 C x = 8 C a.",
-      "For bead equilibrium in rotating frame: N sin(theta) = m * omega^2 * a and N cos(theta) = m * g.",
-      "Dividing: tan(theta) = omega^2 * a / g => 8 C a = omega^2 * a / g.",
-      "omega^2 = 8 g C => omega = 2 * sqrt(2 g C) (Option A)."
-    ],
-    "hinglishMentorNote": "Rotating parabola par equilibrium condition tan(theta) = omega^2 x / g hoti hai; slope dy/dx = 8Cx put karte hi x cancel hokar omega = 2 sqrt(2gC) milta hai.",
-    "shortcutTrick": "dy/dx = omega^2 x / g => 8Cx = omega^2 x / g => omega = 2*sqrt(2gC).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-55-2020/q003_prompt.webp"
-  },
-  {
     "id": "jee-phy-kinematics-q336",
     "track": "JEE",
     "subject": "Physics",
@@ -8815,7 +8775,7 @@
     "yearTag": "JEE Main 2020 (02 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A cylindrical vessel containing a liquid is rotated about its axis so that the liquid rises at its sides as shown in -1 the figure. The radius of vessel is 5 cm and the angular speed of rotation is rad s . The difference in the height, h (in cm) of liquid at the Centre of vessel and at the sides of the vessel will be : 2 2 5 2",
+    "prompt": "A cylindrical vessel containing a liquid is rotated about its axis so that the liquid rises at its sides as shown in -1 the figure. The radius of vessel is 5 cm and the angular speed of rotation is rad s . The difference in the height, h (in cm) of liquid at the Centre of vessel and at the sides of the vessel will be :",
     "options": [
       "2 2 25g",
       "5 2 2g",
@@ -8828,7 +8788,8 @@
       "With R = 5 cm, height difference h = (25 * omega^2) / (2g) cm (Option C)."
     ],
     "hinglishMentorNote": "Rotating cylinder mein center aur wall ke beech height difference h = omega^2 R^2 / (2g) hota hai; R = 5 rakhne par 25 omega^2 / (2g) aata hai.",
-    "shortcutTrick": "delta h = (omega^2 * R^2) / (2g) = (25 * omega^2) / (2g)."
+    "shortcutTrick": "delta h = (omega^2 * R^2) / (2g) = (25 * omega^2) / (2g).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-55-2020/q008_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q337",
@@ -8944,22 +8905,23 @@
     "yearTag": "JEE Main 2020 (02 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The displacement time graph of a particle executing SHM is given in figure: (sketch is schematic and not to scale) Which of the following statements is/are true for this motion? (A) The force is zero at t = 3 4 T (B) The magnitude of acceleration is maximum at t = T (C) The speed is maximum at t = T 4 (D) The P . E . is equal to K . E . of the oscillation at t = T 2",
+    "prompt": "The displacement-time graph of a particle executing SHM is given in the figure (sketch is schematic and not to scale). Which of the following statements is/are true for this motion?\n(A) The force is zero at $t = \\frac{3T}{4}$\n(B) The magnitude of acceleration is maximum at $t = T$\n(C) The speed is maximum at $t = \\frac{T}{4}$\n(D) The P.E. is equal to K.E. of the oscillation at $t = \\frac{T}{2}$",
     "options": [
-      "(A),",
-      "and",
-      "(B) (B), (C) and",
-      "(C) (A), (B) and (D) (D) (A) and (D)"
+      "(A), (B) and (C)",
+      "(B), (C) and (D)",
+      "(A), (B) and (D)",
+      "(A) and (D)"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "In SHM starting from an extreme (x = A cos(2*pi*t / T)), particle crosses mean position at t = T/4 and t = 3T/4.",
-      "At mean position (t = T/4, 3T/4): restoring force F = 0 and speed is maximum (statements A and C).",
-      "At extreme position (t = T): magnitude of acceleration |a| = omega^2 A is maximum (statement B).",
-      "Hence statements (A), (B), and (C) are true (Option A)."
+      "From the graph, the SHM starts from the positive extreme ($x = A\\cos\\frac{2\\pi t}{T}$) and crosses the mean position ($x = 0$) at $t = \\frac{T}{4}$ and $t = \\frac{3T}{4}$.",
+      "At the mean position ($t = \\frac{T}{4}, \\frac{3T}{4}$), the restoring force $F = -kx = 0$ and the speed is maximum, so (A) and (C) are true.",
+      "At the extreme position ($t = T$), the magnitude of acceleration $|a| = \\omega^2 A$ is maximum, so (B) is true.",
+      "At $t = \\frac{T}{2}$, the particle is at the negative extreme ($x = -A$), where $\\text{K.E.} = 0$ and $\\text{P.E.}$ is maximum, so (D) is false. Hence (A), (B) and (C) are true (Option A)."
     ],
     "hinglishMentorNote": "SHM mein mean position (x=0) par force zero aur speed maximum hoti hai, jabki extreme positions (x=+/-A) par acceleration maximum aur KE zero hoti hai.",
-    "shortcutTrick": "Mean position: F=0, v=max; Extreme: |a|=max, PE=max."
+    "shortcutTrick": "Mean position: F=0, v=max; Extreme: |a|=max, PE=max.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-56-2020/q008_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q342",
@@ -8998,7 +8960,7 @@
     "yearTag": "JEE Main 2020 (03 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Consider a gas of triatomic molecules. The molecules are assumed to be triangular and made of massless rigid rods whose vertices are occupied by atoms. The internal energy of a mole of the gas at temperature T is: 5 3",
+    "prompt": "Consider a gas of triatomic molecules. The molecules are assumed to be triangular and made of massless rigid rods whose vertices are occupied by atoms. The internal energy of a mole of the gas at temperature T is:",
     "options": [
       "5 2 RT",
       "3 2 RT",
@@ -9203,7 +9165,7 @@
     "yearTag": "JEE Main 2020 (04 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "For a transvers wave travelling, along a straight line, the distance between two peaks (crests) is 5 m , while the distance between one crest and one trough is 1. 5 m . The possible wavelengths (in m ) of the waves are: 1 1 1",
+    "prompt": "For a transvers wave travelling, along a straight line, the distance between two peaks (crests) is 5 m , while the distance between one crest and one trough is 1. 5 m . The possible wavelengths (in m ) of the waves are:",
     "options": [
       "1, 3, 5",
       "1 1 1 1 , 3 , 5 , . . . . .",
@@ -9284,8 +9246,8 @@
     "difficulty": "Moderate",
     "prompt": "Consider two uniform discs of the same thickness and different radii R 1 = R and R 2 = alphaR made of the same material. If the ratio of their moments of inertia I 1 and I 2 , respectively, about their axes is I 1 : I 2 = 1 : 16 then the value of alpha is :",
     "options": [
-      "2 2",
-      "2",
+      "2√2",
+      "√2",
       "2",
       "4"
     ],
@@ -9308,7 +9270,7 @@
     "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two identical cylindrical vessels are kept on the ground and each contain the same liquid of density d . The area of the base of both vessels is S but the height of liquid in one vessel is x 1 and in the other x 2 . When both cylinders are connected through a pipe of negligible volume very close to the bottom, the liquid flows from one vessel to the other until it comes to equilibrium at a new height. The change in energy of the system in the process is : 2 2 2",
+    "prompt": "Two identical cylindrical vessels are kept on the ground and each contain the same liquid of density d . The area of the base of both vessels is S but the height of liquid in one vessel is x 1 and in the other x 2 . When both cylinders are connected through a pipe of negligible volume very close to the bottom, the liquid flows from one vessel to the other until it comes to equilibrium at a new height. The change in energy of the system in the process is :",
     "options": [
       "2 2 gdS ( x 2 + x 1 )",
       "2 gdS ( x 2 + x 1 )",
@@ -9341,7 +9303,7 @@
     "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The driver of bus approaching a big wall notices that the frequency of his bus's horn changes from 420 Hz to 490 Hz when he hears it after it gets reflected from the wall. Find the speed of the bus if speed of the sound is -1 330 ms : -1 -1",
+    "prompt": "The driver of bus approaching a big wall notices that the frequency of his bus's horn changes from 420 Hz to 490 Hz when he hears it after it gets reflected from the wall. Find the speed of the bus if speed of the sound is -1 330 ms :",
     "options": [
       "-1 91 kmh",
       "-1 81 kmh",
@@ -9403,7 +9365,8 @@
       "Total distance = 37 / 3 m (Option A)."
     ],
     "hinglishMentorNote": "Distance ke liye v-t graph ke saare areas (positive aur negative dono) ko plus sign ke saath add karna hota hai, displacement nahi!",
-    "shortcutTrick": "Distance = |Area_1| + |Area_2| = 37 / 3 m."
+    "shortcutTrick": "Distance = |Area_1| + |Area_2| = 37 / 3 m.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-62-2020/q002_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q359",
@@ -9415,18 +9378,18 @@
     "yearTag": "JEE Main 2020 (05 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The acceleration due to gravity on the earth's surface at the poles is g and angular velocity of the earth about the axis passing through the pole is . An object is weighed at the equator and at a height h above the poles by using a spring balance. If the weights are found to be same, then h is: ( h R , where R is the radius of the earth) R 2 2 R 2 2",
+    "prompt": "The acceleration due to gravity on the earth's surface at the poles is $g$ and angular velocity of the earth about the axis passing through the pole is $\\omega$. An object is weighed at the equator and at a height $h$ above the poles by using a spring balance. If the weights are found to be the same, then $h$ is ($h \\ll R$, where $R$ is the radius of the earth):",
     "options": [
-      "R 2 2 2 g",
-      "R 2 2 g",
-      "R 2 2 4 g",
-      "R 2 2 8 g"
+      "$\\frac{R^2\\omega^2}{2g}$",
+      "$\\frac{R^2\\omega^2}{g}$",
+      "$\\frac{R^2\\omega^2}{4g}$",
+      "$\\frac{R^2\\omega^2}{8g}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "At equator: g_eq = g - omega^2 * R.",
-      "At height h above poles: g_h = g / (1 + h/R)^2 ~ g * (1 - 2h / R) (for h << R).",
-      "Equating g_eq = g_h: g - omega^2 R = g - (2*g*h / R) => h = (omega^2 * R^2) / (2g) (Option A)."
+      "Effective acceleration due to gravity at the equator is $g_{\\text{eq}} = g - \\omega^2 R$.",
+      "At height $h \\ll R$ above the poles, $g_h = \\frac{g}{(1 + h/R)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right)$.",
+      "Equating weights ($g_{\\text{eq}} = g_h$): $g - \\omega^2 R = g - \\frac{2gh}{R} \\implies h = \\frac{R^2\\omega^2}{2g}$ (Option A)."
     ],
     "hinglishMentorNote": "Equator par rotation se g ghatta hai (g - w^2 R) aur pole ke upar height h par g(1 - 2h/R) hota hai; dono ko barabar kar do.",
     "shortcutTrick": "w^2 R = 2gh / R => h = (w^2 R^2) / (2g)."
@@ -9535,7 +9498,7 @@
     "yearTag": "JEE Main 2020 (06 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A clock has a continuously moving second's hand of 0. 1m length. The average acceleration of the tip of the hand (in units of ms -2 ]) is of the order of : -3 -4",
+    "prompt": "A clock has a continuously moving second's hand of 0. 1m length. The average acceleration of the tip of the hand (in units of ms -2 ]) is of the order of :",
     "options": [
       "-3 10",
       "-4 10",
@@ -9697,7 +9660,7 @@
     "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two identical electric point dipoles have dipole have dipole moments p 1 = p i and p 2 = -p i and are held on the x -axis at distance ' a ' from each other. When released, they move along the x -axis with the direction of their dipole moments remaining unchanged. If the mass of each dipole is ' m ', their speed when they are infinitely far apart is :",
+    "prompt": "Two identical electric point dipoles have dipole moments p 1 = p i and p 2 = -p i and are held on the x -axis at distance ' a ' from each other. When released, they move along the x -axis with the direction of their dipole moments remaining unchanged. If the mass of each dipole is ' m ', their speed when they are infinitely far apart is :",
     "options": [
       "P 1 a pi 0 ma",
       "P 1 a 2 pi 0 ma",
@@ -9839,7 +9802,8 @@
       "Equating E_f = E_i: K_P = 20 - 10 = 10 J."
     ],
     "hinglishMentorNote": "Track frictionless hai aur air resistance nahi hai, toh seedha A aur P par mechanical energy conserve kar do: mgh_A = K_P + mgh_P.",
-    "shortcutTrick": "K_P = mg*(h_A - h_P) = 1 * 10 * (2 - 1) = 10 J."
+    "shortcutTrick": "K_P = mg*(h_A - h_P) = 1 * 10 * (2 - 1) = 10 J.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-65-2020/q021_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q376",
@@ -9897,7 +9861,7 @@
     "yearTag": "JEE Main 2020 (07 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "An ideal fluid flows (laminar flow) through a pipe of non-uniform diameter. The maximum and minimum diameters of the pipes are 6.4cm and 4.8cm , respectively. The ratio of the minimum and the maximum velocities of fluid in this pipe is: 9 3",
+    "prompt": "An ideal fluid flows (laminar flow) through a pipe of non-uniform diameter. The maximum and minimum diameters of the pipes are 6.4cm and 4.8cm , respectively. The ratio of the minimum and the maximum velocities of fluid in this pipe is:",
     "options": [
       "9 16",
       "3 2",
@@ -10095,7 +10059,8 @@
       "Only Graph (D) shows a smooth monotonic decrease (Option D)."
     ],
     "hinglishMentorNote": "Rutherford experiment mein scattered alpha particles N(theta) proportional to 1/sin^4(theta/2) hote hain, jo theta badhne par lagatar tezi se ghatte hain.",
-    "shortcutTrick": "N(theta) propto cosec^4(theta/2) => monotonically decreasing curve."
+    "shortcutTrick": "N(theta) propto cosec^4(theta/2) => monotonically decreasing curve.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-67-2020/q019_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q386",
@@ -10162,10 +10127,10 @@
     "difficulty": "Moderate",
     "prompt": "A particle of mass m is dropped from a height h above the ground. At the same time another particle of the same mass is thrown vertically upwards from the ground with a speed of 2 gh . If they collide head-on completely inelastically, the time taken for the combined mass to reach the ground, in units of h g is:",
     "options": [
-      "1 2",
-      "3 4",
-      "1 2",
-      "3 2"
+      "√ 1",
+      "√ 3 2 4",
+      "1",
+      "3 2 √ 2"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -10187,7 +10152,7 @@
     "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A transverse wave travels on a taut steel wire with a velocity of v when tension in it is 2.06 x 10 N. When the v tension is changed to T, the velocity changed to 2 . The value of T is close to: 4 3",
+    "prompt": "A transverse wave travels on a taut steel wire with a velocity of v when tension in it is 2.06 x 10 N. When the v tension is changed to T, the velocity changed to 2 . The value of T is close to:",
     "options": [
       "4 2.50 x 10 N",
       "3 5.15 x 10 N",
@@ -10224,27 +10189,6 @@
     "shortcutTrick": "t / (t - 0.5) = sqrt(100 / 81) = 10/9 => t = 5 s => g = 8 m/s^2."
   },
   {
-    "id": "jee-phy-kinematics-q391",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 2) · Q391",
-    "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "An asteroid is moving directly towards the centre of the earth. When at a distance of 10 R R ( is the radius of the earth) from the centre of the earth, it has a speed of 12 km s -1 . Neglecting the effect of earth's atmosphere, what will be the speed of the asteroid when it hits the surface of the earth (escape velocity from the earth is 11.2 km s -1 ) ? Give your answer to the nearest integer in km s -1 __________.",
-    "numericalAnswer": "16",
-    "solutionSteps": [
-      "By energy conservation from r = 10R to r = R: (1/2)v^2 - GM/R = (1/2)v_0^2 - GM/(10R).",
-      "Since v_e^2 = 2GM/R = (11.2)^2: v^2 = v_0^2 + (9/10)*v_e^2.",
-      "v^2 = 12^2 + 0.9 * (11.2)^2 = 144 + 112.9 = 256.9.",
-      "v = sqrt(256.9) = 16.03 km/s ~ 16 km/s."
-    ],
-    "hinglishMentorNote": "Energy conservation lagao aur 2GM/R ko escape velocity square (v_e^2) se replace kar do: v^2 = v_0^2 + 0.9 v_e^2 = 256.9 => 16 km/s.",
-    "shortcutTrick": "v^2 = v_0^2 + v_e^2 * (1 - R/r) = 144 + 0.9*(11.2)^2 => v ~ 16 km/s."
-  },
-  {
     "id": "jee-phy-kinematics-q392",
     "track": "JEE",
     "subject": "Physics",
@@ -10263,7 +10207,8 @@
       "For 1L + 1L + 1L mixture: theta = (T_1 + T_2 + T_3) / 3 = 150 / 3 = 50 C."
     ],
     "hinglishMentorNote": "T_1, T_2, T_3 alag nikaalne ki bilkul zaroorat nahi! Teeno mixing equations ko seedha add kar do: 3(T_1+T_2+T_3) = 450 => average theta = 50 C.",
-    "shortcutTrick": "Add all 3 rows => 3*(T_1 + T_2 + T_3) = 450 => theta = (T_1+T_2+T_3)/3 = 50 C."
+    "shortcutTrick": "Add all 3 rows => 3*(T_1 + T_2 + T_3) = 450 => theta = (T_1+T_2+T_3)/3 = 50 C.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-68-2020/q023_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q393",
@@ -10292,34 +10237,6 @@
     "hinglishMentorNote": "Venturimeter formula Q = A_1 A_2 sqrt(2*dP / (rho*(A_1^2 - A_2^2))) lagao, saari values put karke ~2720 cm^3/s aa jayega.",
     "shortcutTrick": "Q = A_1 A_2 sqrt(2 dP / [rho*(A_1^2 - A_2^2)]) ~ 2720 cm^3/s.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-69-2020/q006_prompt.webp"
-  },
-  {
-    "id": "jee-phy-kinematics-q394",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q394",
-    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "-> A charged particle of mass ' m ' and charge ' q ' moving under the influence of uniform electric field E i and a -> uniform magnetic field B k follows a trajectory from point P to Q as shown in figure. The velocities at P and Q -> -> are respectively, v i and -2v j . Then which of the following statements (A, B, C, D) are the correct? (Trajectory shown is schematic and not to scale) 3 mv 2 (A) E = 2 ( qa ) 3 mv 3 (B) Rate of work done by the electric field at P is 2 ( a ) (C) Rate of work done by both the fields at Q is zero (D) The difference between the magnitude of angular momentum of the particle at P and Q is 2mav .",
-    "options": [
-      "( A ), ( C ), ( D )",
-      "( B ), ( C ), ( D )",
-      "( A ), ( B ), ( C )",
-      "( A ), ( B ), ( C ), ( D )"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Magnetic force does zero work; by work-energy theorem from P(0, a) to Q(2a, 0): E = (3*m*v^2) / (2*q*a) (Statement A).",
-      "Power delivered by electric field at P = q*E*v = (3*m*v^3) / (2*a) (Statement B).",
-      "At Q, velocity is along -j while E is along +i (F_E perp v) and F_B perp v, so total power = 0 (Statement C).",
-      "Thus statements (A), (B), and (C) are correct (Option C)."
-    ],
-    "hinglishMentorNote": "Magnetic force kabhi work nahi karta! P se Q tak work-energy lagao aur Q par velocity -j direction mein hai jabki E +i mein hai, toh Q par power zero hogi.",
-    "shortcutTrick": "W_B = 0; at Q, v along -j perp E(i) => P_Q = 0 => (A), (B), (C).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-69-2020/q015_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q395",
@@ -10366,7 +10283,8 @@
       "With g = 10 m/s^2 and L = 1 m: omega^2 = 3 * 10 / 2 = 15 => omega = sqrt(15) rad/s => n = 15."
     ],
     "hinglishMentorNote": "Bar 30 deg se horizontal table par giregi toh COM L/4 neeche aayega; mgh = 1/2 I omega^2 lagake omega = sqrt(15) yani n = 15 milta hai.",
-    "shortcutTrick": "omega^2 = 3g sin(30) / L = 15 => n = 15."
+    "shortcutTrick": "omega^2 = 3g sin(30) / L = 15 => n = 15.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-69-2020/q022_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q397",
@@ -10447,7 +10365,13 @@
       "Horizontal distance covered after collision = v_comb * t = (3u/4) * (sqrt(3)*u / 2g) = 3*sqrt(3)*u^2 / (8g) (Option A)."
     ],
     "hinglishMentorNote": "Highest point par velocity (u/2)i hogi; u i wale particle se stick hone ke baad common speed 3u/4 milti hai, phir fall time sqrt(3)u/(2g) se multiply kar do.",
-    "shortcutTrick": "v_comb = 3u/4; t_fall = sqrt(3)*u/(2g) => x_after = 3*sqrt(3)*u^2 / (8g)."
+    "shortcutTrick": "v_comb = 3u/4; t_fall = sqrt(3)*u/(2g) => x_after = 3*sqrt(3)*u^2 / (8g).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q5-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q5-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q5-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q5-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q400",
@@ -10499,7 +10423,13 @@
       "Limiting radius condition gives v_max = (e * mu_0 * n * I * R) / m (Option A)."
     ],
     "hinglishMentorNote": "Solenoid ke andar B = mu_0 n I hota hai; radial electron circular path mein ghoomega jiske radius r = mv/(eB) se maximum speed (e mu_0 n I R)/m milti hai.",
-    "shortcutTrick": "B = mu_0 n I; v_max = e * mu_0 * n * I * R / m."
+    "shortcutTrick": "B = mu_0 n I; v_max = e * mu_0 * n * I * R / m.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q13-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q13-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q13-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q13-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q402",
@@ -10565,18 +10495,18 @@
     "yearTag": "JEE Main 2021 (01 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A body of mass dropped from a height reaches the ground with a speed of 0 . 8 . The value of work done by the air-friction is:",
+    "prompt": "A body of mass $m$ dropped from a height $h$ reaches the ground with a speed of $0.8\\sqrt{gh}$. The value of work done by the air-friction is:",
     "options": [
-      "- 0 . 68",
-      "Option B",
-      "0 . 64",
-      "1 . 64"
+      "$-0.68\\,mgh$",
+      "$-0.64\\,mgh$",
+      "$0.64\\,mgh$",
+      "$1.64\\,mgh$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "By work-energy theorem: W_gravity + W_air = delta K.",
-      "m*g*h + W_air = (1/2) * m * (0.8 * sqrt(gh))^2 - 0 = 0.32 * m * g * h.",
-      "W_air = 0.32 mgh - mgh = -0.68 mgh (Option A)."
+      "By the work-energy theorem: $W_{\\text{gravity}} + W_{\\text{air}} = \\Delta K$.",
+      "$mgh + W_{\\text{air}} = \\frac{1}{2}m(0.8\\sqrt{gh})^2 - 0 = 0.32\\,mgh$.",
+      "Therefore, $W_{\\text{air}} = 0.32\\,mgh - mgh = -0.68\\,mgh$ (Option A)."
     ],
     "hinglishMentorNote": "Work-energy theorem lagao: gravity ka work (+mgh) + air friction ka work = final KE (0.32 mgh), toh W_air = -0.68 mgh.",
     "shortcutTrick": "W_air = (1/2)m v^2 - mgh = (0.32 - 1) mgh = -0.68 mgh."
@@ -10599,7 +10529,8 @@
       "Speed of free end v = omega * L = sqrt(6 * g * L) = sqrt(6 * 10 * 0.6) = 6 m/s."
     ],
     "hinglishMentorNote": "Vertical upright position se lowest vertical position tak rod 180 deg ghoomegi toh COM L neeche aayega: mgL = 1/2 (mL^2/3) omega^2 => v = sqrt(6gL) = 6 m/s.",
-    "shortcutTrick": "v_tip(lowest) = sqrt(6 * g * L) = sqrt(6 * 10 * 0.6) = 6 m/s."
+    "shortcutTrick": "v_tip(lowest) = sqrt(6 * g * L) = sqrt(6 * 10 * 0.6) = 6 m/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-71-2021/q024_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q406",
@@ -10725,7 +10656,8 @@
       "Using given values sin(35)=0.573, cos(35)=0.819, sin(110)=0.939: F_AC = 100 * cos(35) ~ 82 N."
     ],
     "hinglishMentorNote": "Force P ko arms AB aur AC ke along resolve karne ke liye Lami's theorem / sine rule lagao; given trig values se F_AC = 82 N aata hai.",
-    "shortcutTrick": "Sine rule on force triangle gives F_AC ~ 82 N."
+    "shortcutTrick": "Sine rule on force triangle gives F_AC ~ 82 N.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-72-2021/q022_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q411",
@@ -10767,7 +10699,8 @@
       "sin(theta) = 100 / 200 = 1/2 => theta = 30 deg."
     ],
     "hinglishMentorNote": "Initial motion sirf X-axis par tha toh final Y-momentum zero hona chahiye: 10*10 = 10*20*sin(theta) => sin(theta) = 1/2 => theta = 30 deg.",
-    "shortcutTrick": "p_y = 0 => 10*10 = 10*20*sin(theta) => theta = 30 deg."
+    "shortcutTrick": "p_y = 0 => 10*10 = 10*20*sin(theta) => theta = 30 deg.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-72-2021/q024_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q413",
@@ -10879,7 +10812,8 @@
       "a = (g * sin theta) / (1 + 1/2) = (2 / 3) * g * sin(theta) => b = 3."
     ],
     "hinglishMentorNote": "Pure rolling down an incline mein a = g sin(theta) / (1 + k^2/R^2) hota hai; solid disc ke liye k^2/R^2 = 1/2 so a = (2/3) g sin(theta), matlab b = 3.",
-    "shortcutTrick": "a_disc = (2 / 3) g sin(theta) => b = 3."
+    "shortcutTrick": "a_disc = (2 / 3) g sin(theta) => b = 3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-73-2021/q024_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q418",
@@ -11184,7 +11118,8 @@
       "v = sqrt(2 * 10 * 5) = sqrt(100) = 10 m/s => x = 10."
     ],
     "hinglishMentorNote": "Frictionless track par energy conservation se v = sqrt(2 * g * delta h) lagao; 5 m height drop ke liye speed 10 m/s mil jayegi.",
-    "shortcutTrick": "v = sqrt(2 * g * delta h) = sqrt(2 * 10 * 5) = 10 m/s."
+    "shortcutTrick": "v = sqrt(2 * g * delta h) = sqrt(2 * 10 * 5) = 10 m/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-76-2021/q023_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q431",
@@ -11204,7 +11139,8 @@
       "Cancel 10*sqrt(3) => x = 20 m/s."
     ],
     "hinglishMentorNote": "First ball ruk gayi aur ek piece y-axis me gaya, toh saara x-momentum dusre piece ke paas hi hoga!",
-    "shortcutTrick": "Along x: m1*u1 = m_piece * x * cos(30 deg) => x = 20."
+    "shortcutTrick": "Along x: m1*u1 = m_piece * x * cos(30 deg) => x = 20.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-76-2021/q024_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q432",
@@ -11257,7 +11193,8 @@
       "Hence r vs v (or v vs r) follows a parabolic curve starting from origin (Option A)."
     ],
     "hinglishMentorNote": "Potential U(r) ko differentiate karke force F nikaalo, fir centripetal force mv^2/r se equate kar do.",
-    "shortcutTrick": "F = |dU/dr| = mv^2/r => r proportional to v^2."
+    "shortcutTrick": "F = |dU/dr| = mv^2/r => r proportional to v^2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-77-2021/q003_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q434",
@@ -11329,7 +11266,8 @@
       "|Delta p| = 2*m*u_y = 2 * (5e-3) * 5 = 5e-2 kg*m/s => x = 5."
     ],
     "hinglishMentorNote": "Same level ke do points par horizontal velocity same rehti hai aur vertical velocity reverse ho jati hai, toh change sirf 2*m*u_y hoga.",
-    "shortcutTrick": "Same-level projectile momentum change: |Delta p| = 2*m*u*sin(theta)."
+    "shortcutTrick": "Same-level projectile momentum change: |Delta p| = 2*m*u*sin(theta).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-77-2021/q022_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q437",
@@ -11384,10 +11322,10 @@
     "difficulty": "Moderate",
     "prompt": "-> -> -> -> -> -> -> If A and B are two vectors satisfying the relation A B = A x B . Then the value of A - B will be:",
     "options": [
-      "A 2 + B 2",
-      "A 2 + B 2 + 2 AB",
-      "A 2 + B 2 + 2 AB",
-      "A 2 + B 2 - 2 AB"
+      "√ A 2 + B 2",
+      "√ 2 2 A + B + √2 AB",
+      "√ A 2 + B 2 + 2 AB",
+      "√ 2 2 A + B − √2 AB"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -11448,7 +11386,8 @@
       "R = 70 * (10 - 0.2) = 70 * 9.8 = 686 N (Option B)."
     ],
     "hinglishMentorNote": "Poora system 0.2 m/s^2 se neeche ja raha hai, toh floor ka normal reaction apparent weight M(g - a) ke barabar hoga.",
-    "shortcutTrick": "Downward acceleration => N = M_total * (g - a) = 70 * 9.8 = 686 N."
+    "shortcutTrick": "Downward acceleration => N = M_total * (g - a) = 70 * 9.8 = 686 N.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-78-2021/q004_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q442",
@@ -11474,7 +11413,8 @@
       "After crossing the neutral point, weight rises smoothly to 400 N, matching curve (c) (Option A)."
     ],
     "hinglishMentorNote": "Earth aur Mars ke beech ek jagah dono ki gravity cancel hokar weight 0 hoga, aur start 1000 N se end 400 N par hoga.",
-    "shortcutTrick": "W starts at 1000 N, dips to 0 at neutral point, ends at 400 N => graph (c)."
+    "shortcutTrick": "W starts at 1000 N, dips to 0 at neutral point, ends at 400 N => graph (c).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-78-2021/q005_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q443",
@@ -11486,18 +11426,18 @@
     "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Consider a mixture of gas molecule of types A , B and C having masses m A < m B < m C . The ratio of their root mean square speeds at normal temperature and pressure is: 1 1 1",
+    "prompt": "Consider a mixture of gas molecules of types $A$, $B$ and $C$ having masses $m_A < m_B < m_C$. The ratio of their root mean square speeds at normal temperature and pressure is:",
     "options": [
-      "v A = v B = v C = 0",
-      "1 1 1 v > > A v B v C",
-      "v A = v B != v C",
-      "A v B v C 1 1 1 v < A v < B v C"
+      "$v_A = v_B = v_C = 0$",
+      "$\\frac{1}{v_A} > \\frac{1}{v_B} > \\frac{1}{v_C}$",
+      "$v_A = v_B \\neq v_C$",
+      "$\\frac{1}{v_A} < \\frac{1}{v_B} < \\frac{1}{v_C}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "RMS speed v_rms = sqrt(3RT/M), so at same temperature v_rms is proportional to 1/sqrt(m).",
-      "Given m_A < m_B < m_C => v_A > v_B > v_C.",
-      "Taking reciprocals gives 1/v_A < 1/v_B < 1/v_C (Option D)."
+      "Root mean square speed is $v_{\\text{rms}} = \\sqrt{\\frac{3k_B T}{m}}$, so at the same temperature $v_{\\text{rms}} \\propto \\frac{1}{\\sqrt{m}}$.",
+      "Given $m_A < m_B < m_C$, we have $v_A > v_B > v_C$.",
+      "Taking reciprocals yields $\\frac{1}{v_A} < \\frac{1}{v_B} < \\frac{1}{v_C}$ (Option D)."
     ],
     "hinglishMentorNote": "Halki gas tezi se bhaagti hai! Mass kam toh v_rms zyada, aur uska ulta 1/v_rms sabse kam hoga.",
     "shortcutTrick": "m_A < m_B < m_C => v_A > v_B > v_C => 1/v_A < 1/v_B < 1/v_C."
@@ -11584,7 +11524,7 @@
     "yearTag": "JEE Main 2021 (20 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A body at rest is moved along a horizontal straight line by a machine delivering a constant power. The distance moved by the body in time t is proportional to: 3 1",
+    "prompt": "A body at rest is moved along a horizontal straight line by a machine delivering a constant power. The distance moved by the body in time t is proportional to:",
     "options": [
       "3 t 2",
       "1 t 2",
@@ -11690,10 +11630,10 @@
     "difficulty": "Moderate",
     "prompt": "What will be the projection of vector A -> = i + j + k on vector -> B = i + j ?",
     "options": [
-      "2 ( i + j + k )",
-      "2 ( i + j + k )",
-      "2 ( i + j )",
-      "( i + j )"
+      "√2 ( ˆ i + ˆ j + ˆ k )",
+      "2 ( ˆ i + ˆ j + ˆ k )",
+      "√2 ( ˆ i + ˆ j )",
+      "( ˆ i + ˆ j )"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -11754,7 +11694,8 @@
       "Squaring & adding: C = sqrt((v(0)/omega)^2 + x(0)^2), and tan(phi) = v(0)/(omega*x(0)) (Option D)."
     ],
     "hinglishMentorNote": "t = 0 par position x(0) aur velocity v(0) put karke C*cos(phi) aur C*sin(phi) nikaal lo.",
-    "shortcutTrick": "Amplitude C = sqrt(x0^2 + (v0/omega)^2), phase phi = tan^-1(v0/(omega*x0))."
+    "shortcutTrick": "Amplitude C = sqrt(x0^2 + (v0/omega)^2), phase phi = tan^-1(v0/(omega*x0)).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q003_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q454",
@@ -11887,10 +11828,10 @@
     "difficulty": "Moderate",
     "prompt": "Each side of a box made of metal sheet in cubic shape is at room temperature , the coefficient of linear expansion of the metal sheet is . The metal sheet is heated uniformly, by a small temperature , so that its new temperature is + . Calculate the increase in the volume of the metal box.",
     "options": [
-      "4 3",
-      "3 3",
-      "4 3",
-      "4 3 3"
+      "4 𝑎 3 𝛼 𝛥 𝑇",
+      "3 𝑎 3 𝛼 𝛥 𝑇 3 4 3",
+      "4 𝜋 𝑎 𝛼 𝛥 𝑇",
+      "𝜋 𝑎 𝛼 𝛥 𝑇 3"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -11911,7 +11852,7 @@
     "yearTag": "JEE Main 2021 (24 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A particle is projected with velocity v 0 along x -axis. A damping force is acting on the particle which is 2 proportional to the square of the distance from the origin i.e. ma = - alphax . The distance at which the particle stops: 1 1",
+    "prompt": "A particle is projected with velocity v 0 along x -axis. A damping force is acting on the particle which is 2 proportional to the square of the distance from the origin i.e. ma = - alphax . The distance at which the particle stops:",
     "options": [
       "1 2 v 0 3 ( 3 alpha )",
       "1 3 mv 2 0 3 ( 2 alpha )",
@@ -11964,7 +11905,7 @@
     "yearTag": "JEE Main 2021 (24 Feb Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The root-mean-square speed of molecules of a given mass of a gas at 27 degC and 1 atmosphere pressure is 200 m s -1 . The root-mean-square speed of molecules of the gas at 127 degC and 2 atmosphere pressure is x m s -1 . The value of x will be __________. 3 -1",
+    "prompt": "The root-mean-square speed of molecules of a given mass of a gas at 27 degC and 1 atmosphere pressure is 200 m s -1 . The root-mean-square speed of molecules of the gas at 127 degC and 2 atmosphere pressure is x m s -1 . The value of x will be __________.",
     "numericalAnswer": "400",
     "solutionSteps": [
       "RMS speed v_rms = sqrt(3RT/M), independent of pressure.",
@@ -12183,7 +12124,8 @@
       "Substituting g = 10 m/s^2 and k = 9e9 gives the parameter value a = 20."
     ],
     "hinglishMentorNote": "Dono spheres par tension ke horizontal component ko electrostatic repulsion aur vertical ko mg se balance karo.",
-    "shortcutTrick": "Equilibrium of suspended charges: k*q^2 / r^2 = m*g*tan(theta)."
+    "shortcutTrick": "Equilibrium of suspended charges: k*q^2 / r^2 = m*g*tan(theta).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-84-2021/q027_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q472",
@@ -12195,7 +12137,7 @@
     "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List I with List II. List I List II -> (a) - - = 0 (i) -> (b) - - = 0 (ii) -> (c) - - = 0 (iii) -> (d) + = - (iv) Choose the correct answer from the options given below:",
+    "prompt": "Match List I with List II. List II -> (a) - - = 0 (i) -> (b) - - = 0 (ii) -> (c) - - = 0 (iii) -> (d) + = - (iv) Choose the correct answer from the options given below:",
     "options": [
       "(a) -> ( iv ) , (b) -> ( i ) , (c) -> ( iii ) , (d) -> (ii)",
       "(a) -> (iv), (b) -> (iii), (c) -> (i), (d) -> (ii)",
@@ -12251,9 +12193,9 @@
     "prompt": "Two billiard balls of equal mass 30 g strike a rigid wall with same speed of 108 kmph (as shown) but at different angles. If the balls get reflected with the same speed, then the ratio of the magnitude of impulses imparted to ball and ball by the wall along direction is:",
     "options": [
       "1 : 1",
+      "√ 2 : 1",
       "2 : 1",
-      "2 : 1",
-      "1 : 2"
+      "1 : √ 2"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -12361,7 +12303,13 @@
       "cos(theta) = (1 - n^2)/(1 + n^2) = -(n^2 - 1)/(n^2 + 1) => Option B."
     ],
     "hinglishMentorNote": "Equal vectors ke sum aur difference me cos(theta/2) aur sin(theta/2) use karo, seedha tan(theta/2) = n mil jayega.",
-    "shortcutTrick": "|X-Y| = n|X+Y| (X=Y) => theta = cos^-1((1 - n^2)/(1 + n^2))."
+    "shortcutTrick": "|X-Y| = n|X+Y| (X=Y) => theta = cos^-1((1 - n^2)/(1 + n^2)).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-86-2021/q1-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-86-2021/q1-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-86-2021/q1-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-86-2021/q1-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q479",
@@ -12373,18 +12321,18 @@
     "yearTag": "JEE Main 2021 (25 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The relation between time t and distance x for a moving body is given as t = mx + nx , where m and n are constants. The retardation of the motion is: (When v stands for velocity) 3 3",
+    "prompt": "The relation between time $t$ and distance $x$ for a moving body is given as $t = mx^2 + nx$, where $m$ and $n$ are constants. The retardation of the motion is (where $v$ stands for velocity):",
     "options": [
-      "3 2 mv",
-      "3 2 mnv",
-      "3 2 nv",
-      "2 3 2 n v"
+      "$2mv^3$",
+      "$2mnv^3$",
+      "$2nv^3$",
+      "$2n^2 v^3$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Differentiating t = m*x^2 + n*x w.r.t. x: dt/dx = 2*m*x + n = 1/v.",
-      "Differentiating 1/v = 2*m*x + n w.r.t. t: -(1/v^2)*(dv/dt) = 2*m*(dx/dt) = 2*m*v.",
-      "Acceleration a = dv/dt = -2*m*v^3 => retardation = 2*m*v^3 (Option A)."
+      "Differentiating $t = mx^2 + nx$ with respect to $x$: $\\frac{dt}{dx} = 2mx + n = \\frac{1}{v}$.",
+      "Differentiating $\\frac{1}{v} = 2mx + n$ with respect to $t$: $-\\frac{1}{v^2}\\frac{dv}{dt} = 2m\\frac{dx}{dt} = 2mv$.",
+      "Thus acceleration $a = \\frac{dv}{dt} = -2mv^3$, so the retardation is $2mv^3$ (Option A)."
     ],
     "hinglishMentorNote": "dt/dx ko 1/v likh kar ek baar aur differentiate kar do, turant acceleration v^3 ke terms me aa jayega.",
     "shortcutTrick": "t = ax^2 + bx => retardation = 2*a*v^3."
@@ -12425,18 +12373,18 @@
     "yearTag": "JEE Main 2021 (25 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The instantaneous velocity of a particle moving in a straight line is given as v = alphat + betat , where alpha and beta are constants. The distance travelled by the particle between 1 s and 2 s is: 3 7",
+    "prompt": "The instantaneous velocity of a particle moving in a straight line is given as $v = \\alpha t + \\beta t^2$, where $\\alpha$ and $\\beta$ are constants. The distance travelled by the particle between $1\\text{ s}$ and $2\\text{ s}$ is:",
     "options": [
-      "3 alpha + 7 beta",
-      "3 7 2 alpha + 3 beta",
-      "alpha beta 2 + 3",
-      "3 7 2 alpha + 2 beta"
+      "$3\\alpha + 7\\beta$",
+      "$\\frac{3}{2}\\alpha + \\frac{7}{3}\\beta$",
+      "$\\frac{\\alpha}{2} + \\frac{\\beta}{3}$",
+      "$\\frac{3}{2}\\alpha + \\frac{7}{2}\\beta$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Velocity v = alpha*t + beta*t^2 is positive for t in [1, 2], so distance = displacement.",
-      "s = integral from 1 to 2 of (alpha*t + beta*t^2) dt.",
-      "s = alpha*(2^2 - 1^2)/2 + beta*(2^3 - 1^3)/3 = (3/2)*alpha + (7/3)*beta (Option B)."
+      "Since $v = \\alpha t + \\beta t^2$ does not change sign in $[1, 2]$ (for $\\alpha, \\beta > 0$), distance equals displacement.",
+      "$s = \\int_1^2 (\\alpha t + \\beta t^2)\\,dt = \\alpha\\left[\\frac{t^2}{2}\\right]_1^2 + \\beta\\left[\\frac{t^3}{3}\\right]_1^2$.",
+      "$s = \\frac{3}{2}\\alpha + \\frac{7}{3}\\beta$ (Option B)."
     ],
     "hinglishMentorNote": "Velocity positive hai toh seedha t=1 se t=2 tak integrate kar do, direction palatne ka jhanjhat nahi hai.",
     "shortcutTrick": "s = [alpha*t^2/2 + beta*t^3/3]_1^2 = 3*alpha/2 + 7*beta/3."
@@ -12629,7 +12577,7 @@
     "difficulty": "Moderate",
     "prompt": "-> -> -> The angle between vector ( A ) and ( A - B ) is :",
     "options": [
-      "tan -1 ( A B - B cos sin theta theta )",
+      "tan -1 ( A B - B cos sin theta )",
       "tan -1 ( 3 B 2 A - B )",
       "B tan -1 - ( 2 A - B 3 ) 2",
       "tan -1 ( A B ) 0.7"
@@ -12655,10 +12603,10 @@
     "difficulty": "Moderate",
     "prompt": "A particle of mass m is suspended from a ceiling through a string of length L . The particle moves in a horizontal circle of radius r such that r = L . The speed of particle will be : 2",
     "options": [
+      "√ rg",
+      "√ 2 rg",
       "rg",
-      "2 rg",
-      "rg 2",
-      "2 rg"
+      "2√ rg √ 2"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -12668,32 +12616,6 @@
     ],
     "hinglishMentorNote": "45 deg angle par vertical mg aur horizontal centripetal force barabar ho jate hain, isliye v^2 = rg aa jata hai.",
     "shortcutTrick": "Conical pendulum: v = sqrt(r*g*tan(theta))."
-  },
-  {
-    "id": "jee-phy-kinematics-q491",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 2) · Q491",
-    "yearTag": "JEE Main 2021 (26 Aug Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A bomb is dropped by a fighter plane flying horizontally. To an observer sitting in the plane, the trajectory of the bomb is a :",
-    "options": [
-      "straight line vertically down the plane",
-      "parabola in a direction opposite to the motion of plane",
-      "parabola in the direction of motion of plane",
-      "hyperbola"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "At release, horizontal velocity of bomb equals plane's velocity, so relative horizontal velocity is zero.",
-      "Only vertical downward acceleration g acts on the bomb.",
-      "To an observer in the plane, it falls straight down vertically (Option A)."
-    ],
-    "hinglishMentorNote": "Plane aur bomb dono ki horizontal speed same hai, isliye plane wale ko bomb seedha apne neeche girta dikhega.",
-    "shortcutTrick": "v_rel,x = 0 and a_rel,y = g => vertical straight line relative to plane."
   },
   {
     "id": "jee-phy-kinematics-q492",
@@ -12838,7 +12760,7 @@
     "prompt": "The trajectory of a projectile in a vertical plane is y = alphax - betax 2 , where alpha and beta are constants and x & y are respectively the horizontal and vertical distances of the projectile from the point of projection. The angle of projection theta and the maximum height attained H are respectively given by",
     "options": [
       "tan -1 4 alpha 2 alpha , beta",
-      "2 tan -1 ( beta alpha alpha ) , beta",
+      "2 tan -1 ( beta alpha ) , beta",
       "-1 alpha 2 tan beta , 2 beta",
       "-1 alpha 2 tan alpha , 4 beta"
     ],
@@ -12875,34 +12797,8 @@
       "Solving for a_B: a_B = (F - M*a) / M (Option D)."
     ],
     "hinglishMentorNote": "Spring force internal force hai! Poore system par COM equation F = M*a_A + M*a_B laga kar turant answer aa jayega.",
-    "shortcutTrick": "F_ext = m1*a1 + m2*a2 => a_B = (F - M*a)/M."
-  },
-  {
-    "id": "jee-phy-kinematics-q499",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2021 (26 Feb Shift 2) · Q499",
-    "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A particle executes S.H.M., the graph of velocity as a function of displacement is :",
-    "options": [
-      "a circle",
-      "a helix",
-      "a parabola",
-      "an ellipse"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "In SHM, v^2 = omega^2 * (A^2 - x^2).",
-      "Rearranging: x^2 / A^2 + v^2 / (omega*A)^2 = 1.",
-      "This is the equation of an ellipse (Option D)."
-    ],
-    "hinglishMentorNote": "SHM me velocity aur displacement ka graph hamesha ek ellipse hota hai.",
-    "shortcutTrick": "v-x curve in SHM is always an ellipse.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-90-2021/q011_prompt.webp"
+    "shortcutTrick": "F_ext = m1*a1 + m2*a2 => a_B = (F - M*a)/M.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-90-2021/q006_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q500",
@@ -13147,7 +13043,8 @@
       "(c) M*(2L)^2/12 = M*L^2/3 -> (ii); (d) (2M)*(2L)^2/3 = 8*M*L^2/3 -> (i) (Option C)."
     ],
     "hinglishMentorNote": "Bas ML^2/12 (midpoint) aur ML^2/3 (end) me mass aur length ke exact multiples put karke match kar lo.",
-    "shortcutTrick": "Rod MI: midpoint = ML^2/12, end = ML^2/3."
+    "shortcutTrick": "Rod MI: midpoint = ML^2/12, end = ML^2/3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-93-2021/q004_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q510",
@@ -13185,7 +13082,7 @@
     "yearTag": "JEE Main 2021 (27 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two identical tennis balls each having mass m and charge q are suspended from a fixed point by threads of length l . What is the equilibrium separation when each thread makes a small angle theta with the vertical? 1 1",
+    "prompt": "Two identical tennis balls each having mass m and charge q are suspended from a fixed point by threads of length l . What is the equilibrium separation when each thread makes a small angle theta with the vertical?",
     "options": [
       "1 q 2 l 2 x = ( 2 pi 0 mg )",
       "1 q 2 l 3 = ( x 2 pi 0 mg )",
@@ -13225,7 +13122,13 @@
       "Thus v = 4*F0*T / (3*M) (Option C)."
     ],
     "hinglishMentorNote": "Parabola F(t) ka area base * height * (2/3) hota hai! Base 2T aur height F0 se turant 4/3 F0*T impulse aa jayega.",
-    "shortcutTrick": "Area under symmetric parabolic force = (2/3)*base*height = (4/3)*F0*T."
+    "shortcutTrick": "Area under symmetric parabolic force = (2/3)*base*height = (4/3)*F0*T.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-94-2021/q3-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-94-2021/q3-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-94-2021/q3-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-94-2021/q3-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q513",
@@ -13395,7 +13298,8 @@
       "At theta2: R2^2 = 2*(P^2 + Q^2) => cos(theta2) = 0 => theta2 = 90 deg; both statements true (Option B)."
     ],
     "hinglishMentorNote": "Resultant square R^2 = F1^2 + F2^2 + 2*F1*F2*cos(theta) me P+Q aur P-Q put karke cos(theta1)=1/2 aur cos(theta2)=0 milta hai.",
-    "shortcutTrick": "2(P^2+Q^2) + 2(P^2-Q^2)cos(theta) => 60 deg gives 3P^2+Q^2; 90 deg gives 2(P^2+Q^2)."
+    "shortcutTrick": "2(P^2+Q^2) + 2(P^2-Q^2)cos(theta) => 60 deg gives 3P^2+Q^2; 90 deg gives 2(P^2+Q^2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-96-2021/q002_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q520",
@@ -13462,7 +13366,8 @@
       "For path length d = 5*sqrt(3) cm from the prism geometry, t = d/v = (5*sqrt(3)e-2 * sqrt(3))/(3e8) = 5e-10 s."
     ],
     "hinglishMentorNote": "Minimum deviation par r = A/2 = 30 deg hota hai, wahan se refractive index sqrt(3) aur prism me speed c/sqrt(3) mil jayegi.",
-    "shortcutTrick": "t = (d * mu) / c = (d * sqrt(3)) / (3e8)."
+    "shortcutTrick": "t = (d * mu) / c = (d * sqrt(3)) / (3e8).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-96-2021/q027_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q523",
@@ -13494,18 +13399,18 @@
     "yearTag": "JEE Main 2022 (24 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A projectile is projected with velocity of 25 m s -1 at an angle theta with the horizontal. After t seconds its inclination with horizontal becomes zero. If R represents horizontal range of the projectile, the value of theta will be : [use use g = 10 m s -2 ]",
+    "prompt": "A projectile is projected with a velocity of $25\\text{ m s}^{-1}$ at an angle $\\theta$ with the horizontal. After $t$ seconds, its inclination with the horizontal becomes zero. If $R$ represents the horizontal range of the projectile, the value of $\\theta$ will be (use $g = 10\\text{ m s}^{-2}$):",
     "options": [
-      "1 -1 5 t 2 2 sin ( 4 R )",
-      "1 -1 4 R 2 sin ( 5 t 2 )",
-      "-1 4 t 2 tan ( 5 R )",
-      "-1 R cot ( 20 t 2 )"
+      "$\\frac{1}{2}\\sin^{-1}\\left(\\frac{5t^2}{4R}\\right)$",
+      "$\\frac{1}{2}\\sin^{-1}\\left(\\frac{4R}{5t^2}\\right)$",
+      "$\\tan^{-1}\\left(\\frac{4t^2}{5R}\\right)$",
+      "$\\cot^{-1}\\left(\\frac{R}{20t^2}\\right)$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Velocity is horizontal at highest point, so time to reach it is t = u*sin(theta)/g => u*sin(theta) = g*t.",
-      "Horizontal range R = 2*(u*cos(theta))*(u*sin(theta))/g = 2*(u*cos(theta))*t => u*cos(theta) = R/(2*t).",
-      "cot(theta) = (u*cos(theta))/(u*sin(theta)) = R / (2*g*t^2) = R / (20*t^2) (Option D)."
+      "The velocity becomes horizontal at the highest point, so time of ascent $t = \\frac{u\\sin\\theta}{g} \\implies u\\sin\\theta = gt$.",
+      "Horizontal range $R = \\frac{2(u\\cos\\theta)(u\\sin\\theta)}{g} = 2(u\\cos\\theta)t \\implies u\\cos\\theta = \\frac{R}{2t}$.",
+      "Therefore $\\cot\\theta = \\frac{u\\cos\\theta}{u\\sin\\theta} = \\frac{R}{2gt^2} = \\frac{R}{20t^2} \\implies \\theta = \\cot^{-1}\\left(\\frac{R}{20t^2}\\right)$ (Option D)."
     ],
     "hinglishMentorNote": "Highest point par aane ka time t diya hai, isliye R = u_x * (2t) aur u_y = gt use karke cot(theta) turant nikal aata hai.",
     "shortcutTrick": "u_x = R/(2t), u_y = gt => cot(theta) = R / (2*g*t^2)."
@@ -13574,7 +13479,8 @@
       "0.1 * 10 * 0.15 = 0.5 * k * (0.05)^2 => 0.15 = 0.00125*k => k = 120 N/m."
     ],
     "hinglishMentorNote": "Ball spring ko x distance aur neeche dabati hai, isliye potential energy loss mg(h + x) lena zaroori hai.",
-    "shortcutTrick": "k = 2*m*g*(h + x) / x^2."
+    "shortcutTrick": "k = 2*m*g*(h + x) / x^2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-97-2022/q022_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q528",
@@ -13629,8 +13535,8 @@
     "prompt": "An object of mass 5 kg is thrown vertically upwards from the ground. The air resistance produces a constant retarding force of 10 N throughout the motion. The ratio of time of ascent to the time of descent will be equal to : [Use g = 10 m s -2 ].",
     "options": [
       "1 : 1",
-      "2 : 3",
-      "3 : 2",
+      "√2 : √3",
+      "√3 : √2",
       "2 : 3"
     ],
     "correctIndex": 1,
@@ -13680,8 +13586,8 @@
     "difficulty": "Moderate",
     "prompt": "The distance between Sun and Earth is R . The duration of year if the distance between Sun and Earth becomes 3 R will be :",
     "options": [
-      "3 yr",
-      "3 3 yr",
+      "√3 yr",
+      "3√3 yr",
       "3 yr",
       "9 yr"
     ],
@@ -13784,7 +13690,8 @@
       "d = (80/pi) * sqrt(3.4) ~ 47 m (Option B)."
     ],
     "hinglishMentorNote": "Arc length s = R*theta se radius R nikaalo aur chord length formula 2R*sin(theta/2) ya cosine rule lagao.",
-    "shortcutTrick": "d = (s / theta) * sqrt(2*(1 - cos theta)) ~ 47 m."
+    "shortcutTrick": "d = (s / theta) * sqrt(2*(1 - cos theta)) ~ 47 m.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-99-2022/q001_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q537",
@@ -13824,10 +13731,10 @@
     "difficulty": "Moderate",
     "prompt": "Time taken by light to travel in two different materials and of refractive indices and of same - 10 thickness is 1 and 2 respectively. If 2 - 1 = 5 x 10 s and the ratio of to is 1 : 2 . Then the thickness of material, in meter is: (Given and are velocities of light in and materials respectively). - 10 - 10",
     "options": [
-      "- 10 5 x 10 m",
-      "- 10 5 x 10 m",
-      "10 1 . 5 x 10 m",
-      "- 10 5 x 10 m"
+      "5 × 10 𝑣 𝐴 m",
+      "5 × 10 m 10 - 10",
+      "1 . 5 × 10 m",
+      "5 × 10 𝑣 𝐵 m"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -13938,10 +13845,10 @@
     "difficulty": "Moderate",
     "prompt": "For a free body diagram shown in the figure, the four forces are applied in the ' x ' and ' y ' directions. What additional force must be applied and at what angle with positive x -axis so that the net acceleration of body is zero?",
     "options": [
-      "2 N, 45 deg",
-      "2 N, 135 deg",
-      "2 N, 30 deg 3",
-      "2 N, 45 deg"
+      "√2 N, 45°",
+      "√2 N, 135°",
+      "2 N, 30°",
+      "2 N, 45° √3"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -14091,18 +13998,18 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The terminal velocity of the spherical rain drop depends on the radius of the spherical rain drop as",
+    "prompt": "The terminal velocity of a spherical raindrop depends on the radius $r$ of the spherical raindrop as:",
     "options": [
-      "Option A",
-      "2",
-      "1",
-      "1 2"
+      "$r^3$",
+      "$r^2$",
+      "$r$",
+      "$r^{1/2}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "By Stokes' law at terminal velocity: 6 pi eta r v_T = (4/3) pi r^3 (rho - sigma) g.",
-      "Solving gives v_T = [2 r^2 (rho - sigma) g] / (9 eta).",
-      "Hence terminal velocity v_T is proportional to r^2 (Option B)."
+      "By Stokes' law at terminal velocity: $6\\pi\\eta r v_T = \\frac{4}{3}\\pi r^3(\\rho - \\sigma)g$.",
+      "Solving for $v_T$ gives $v_T = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$.",
+      "Hence terminal velocity $v_T$ is proportional to $r^2$ (Option B)."
     ],
     "hinglishMentorNote": "Rain drop terminal velocity par weight, buoyancy aur viscous drag balance hote hain — volume r^3 aur drag r ke proportional hone se v_T proportional to r^2 aata hai.",
     "shortcutTrick": "Stokes terminal velocity: v_T proportional to r^2."
@@ -14177,7 +14084,8 @@
       "Equating v_P = v_Q gives 2(beta + gamma)t = f - alpha => t = (f - alpha) / [2(beta + gamma)] (Option D)."
     ],
     "hinglishMentorNote": "Position ko ek baar differentiate karke dono ki velocity nikaalo aur equal kar do — simple linear equation in t banegi!",
-    "shortcutTrick": "Equal velocity => d(x_P)/dt = d(x_Q)/dt."
+    "shortcutTrick": "Equal velocity => d(x_P)/dt = d(x_Q)/dt.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-102-2022/q001_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q553",
@@ -14290,9 +14198,9 @@
     "difficulty": "Moderate",
     "prompt": "Two projectile thrown at 30 deg and 45 deg with the horizontal respectively, reach the maximum height in same time. The ratio of their initial velocities is",
     "options": [
-      "1 : 2",
+      "1 : √2",
       "2 : 1",
-      "2 : 1",
+      "√2 : 1",
       "1 : 2"
     ],
     "correctIndex": 2,
@@ -14646,7 +14554,8 @@
       "4100 = 400*(3 v1^2) - 800*10*1 => 1200 v1^2 = 12100 => v1 = sqrt(121/12) = sqrt(363)/6 m/s, so x = 363."
     ],
     "hinglishMentorNote": "Continuity se v2 = 2v1 nikalo aur phir Bernoulli lagao — height term rho*g*h ko sign ke saath zaroor include karna hai.",
-    "shortcutTrick": "v2 = (A1/A2)v1; delta_P = (1/2)rho(v2^2 - v1^2) + rho*g*delta_h."
+    "shortcutTrick": "v2 = (A1/A2)v1; delta_P = (1/2)rho(v2^2 - v1^2) + rho*g*delta_h.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-105-2022/q025_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q573",
@@ -14816,7 +14725,8 @@
       "450 - T = 9T => 10T = 450 => T = 45 degC (Option C)."
     ],
     "hinglishMentorNote": "Series mein dono rods se heat current dQ/dt same hoga — thermal conductance ratio nikaalte hi junction temp T aa jayega!",
-    "shortcutTrick": "Series junction: (T1 - T)/(T - T2) = R1 / R2."
+    "shortcutTrick": "Series junction: (T1 - T)/(T - T2) = R1 / R2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-107-2022/q007_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q580",
@@ -15031,7 +14941,8 @@
       "Modulation index mu = A_m / A_c = 1 / 5 = 0.2 (Option A)."
     ],
     "hinglishMentorNote": "Modulation index mu bas message amplitude aur carrier amplitude ka ratio (A_m / A_c) hota hai!",
-    "shortcutTrick": "Modulation index: mu = A_m / A_c."
+    "shortcutTrick": "Modulation index: mu = A_m / A_c.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-108-2022/q020_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q589",
@@ -15083,7 +14994,13 @@
       "Speed of rain relative to moving girl = |v_rg| = v_ry = 30 / sqrt(2) km/h (Option C)."
     ],
     "hinglishMentorNote": "Ladki jab daudti hai to horizontal component cancel ho jaata hai aur use sirf vertical component v_ry (= 15 sqrt(2) = 30/sqrt(2)) mehsoos hota hai!",
-    "shortcutTrick": "Rain vertical to runner => v_rg = v_girl / tan theta."
+    "shortcutTrick": "Rain vertical to runner => v_rg = v_girl / tan theta.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-109-2022/q3-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-109-2022/q3-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-109-2022/q3-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-109-2022/q3-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q591",
@@ -15245,7 +15162,8 @@
       "v = sqrt(2 * 4500 / 1000) = sqrt(9) = 3 m/s = 300 cm/s."
     ],
     "hinglishMentorNote": "Sirf sqrt(2gh) mat lagana! Upar 25 kg load ka extra pressure mg/A bhi head mein add hoga, phir unit cm/s mein badalna hai.",
-    "shortcutTrick": "v = sqrt(2gh + 2mg / (rho A))."
+    "shortcutTrick": "v = sqrt(2gh + 2mg / (rho A)).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-109-2022/q022_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q597",
@@ -15257,7 +15175,7 @@
     "yearTag": "JEE Main 2022 (27 Jun Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The distance of the Sun from earth is 1. 5 x 10 m and its angular diameter is 2000'' when observed from the earth. The diameter of the Sun will be 10 10",
+    "prompt": "The distance of the Sun from earth is 1. 5 x 10 m and its angular diameter is 2000'' when observed from the earth. The diameter of the Sun will be:",
     "options": [
       "10 2. 45 x 10 m",
       "10 1. 45 x 10 m",
@@ -15426,7 +15344,8 @@
       "Comparing with given vector (-x i + 2 j) directly yields x = 3 (Option C)."
     ],
     "hinglishMentorNote": "B ki value nikaale bina hi sirf v x k_hat ki direction compare karke x = 3 turant mil jaata hai — smart JEE shortcut!",
-    "shortcutTrick": "Compare direction of (v x k_hat) directly to skip calculating B."
+    "shortcutTrick": "Compare direction of (v x k_hat) directly to skip calculating B.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-110-2022/q015_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q604",
@@ -15446,7 +15365,8 @@
       "tan alpha = 30 / 100 = 3 x 10^-1 => alpha = tan^-1(3 x 10^-1), so x = 3."
     ],
     "hinglishMentorNote": "Rassi ke midpoint par horizontal force 30 N aur neeche 100 N weight balanced hain — bas tan alpha = F / mg lagao!",
-    "shortcutTrick": "tan alpha = F_horizontal / (mg)."
+    "shortcutTrick": "tan alpha = F_horizontal / (mg).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-110-2022/q021_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q605",
@@ -15534,7 +15454,7 @@
     "yearTag": "JEE Main 2022 (28 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The force required to stretch a wire of cross-section 1 cm 2 to double its length will be : 11 (Given Yong's modulus of the wire = 2 x 10 N m - 2 ) 7 7",
+    "prompt": "The force required to stretch a wire of cross-section 1 cm 2 to double its length will be : 11 (Given Yong's modulus of the wire = 2 x 10 N m - 2 )",
     "options": [
       "7 1 x 10 N",
       "7 1 . 5 x 10 N",
@@ -15584,7 +15504,7 @@
     "yearTag": "JEE Main 2022 (28 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "As shown in the figure, after passing through the medium 1 . The speed of light 2 in medium 2 will be : 8 (Given = 3 x 10 m s - 1 ) 8 8",
+    "prompt": "As shown in the figure, after passing through the medium 1 . The speed of light 2 in medium 2 will be : 8 (Given = 3 x 10 m s - 1 )",
     "options": [
       "8 1 . 0 x 10 m s - 1",
       "8 0 . 5 x 10 m s - 1",
@@ -15597,7 +15517,8 @@
       "For medium 2 (mu_r = 1, epsilon_r = 9): v2 = (3 x 10^8) / sqrt(1 * 9) = 1.0 x 10^8 m/s (Option A)."
     ],
     "hinglishMentorNote": "Medium ka refractive index n = sqrt(mu_r * epsilon_r) hota hai, bas c ko n se divide kar do!",
-    "shortcutTrick": "v = c / sqrt(mu_r * epsilon_r)."
+    "shortcutTrick": "v = c / sqrt(mu_r * epsilon_r).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-111-2022/q015_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q611",
@@ -15880,7 +15801,8 @@
       "At lowest point, v_max = sqrt(2gh) = sqrt(2 * 10 * 1.25) = sqrt(25) = 5 m/s."
     ],
     "hinglishMentorNote": "Pendulum ki vertical height drop L(1 - cos theta) hoti hai, bas v = sqrt(2gh) lagakar max speed nikaal lo!",
-    "shortcutTrick": "Pendulum v_max = sqrt(2gL(1 - cos theta))."
+    "shortcutTrick": "Pendulum v_max = sqrt(2gL(1 - cos theta)).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-113-2022/q022_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q623",
@@ -16166,17 +16088,17 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A juggler throws balls vertically upwards with same initial velocity in air. When the first ball reaches its highest position, he throws the next ball. Assuming the juggler throws balls per second, the maximum height the balls can reach is",
+    "prompt": "A juggler throws balls vertically upwards with the same initial velocity in air. When the first ball reaches its highest position, he throws the next ball. Assuming the juggler throws $n$ balls per second, the maximum height the balls can reach is:",
     "options": [
-      "2",
-      "Option B",
-      "2 2",
-      "2 2"
+      "$\\frac{g}{n^2}$",
+      "$\\frac{g}{n}$",
+      "$\\frac{g}{2n}$",
+      "$\\frac{g}{2n^2}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Juggler throws n balls per second, next ball when previous reaches max height => ascent time t = 1/n.",
-      "Max height H = (1/2) g t^2 = g / (2 n^2) (Option D)."
+      "Since the juggler throws $n$ balls per second and throws each next ball when the previous one reaches maximum height, the time of ascent is $t = \\frac{1}{n}$.",
+      "Maximum height $H = \\frac{1}{2}gt^2 = \\frac{g}{2n^2}$ (Option D)."
     ],
     "hinglishMentorNote": "1 second mein n balls fek raha hai aur har ball top par pahunchne mein 1/n second leti hai — bas H = (1/2)g(1/n)^2 laga do!",
     "shortcutTrick": "n throws/sec at H_max => H = g / (2 n^2)."
@@ -16282,7 +16204,7 @@
     "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "-> -> -> Two vectors A and B have equal magnitudes. If magnitude of A + B is equal to two times the magnitude of -> -> -> -> A - B , then the angle between A and B will be -1 3 -1 1",
+    "prompt": "-> -> -> Two vectors A and B have equal magnitudes. If magnitude of A + B is equal to two times the magnitude of -> -> -> -> A - B , then the angle between A and B will be:",
     "options": [
       "-1 3 cos ( 5 )",
       "-1 1 cos ( 3 )",
@@ -16671,7 +16593,8 @@
       "Average speed v_avg = 3x / t = 3v1v2v3 / (v1v2 + v2v3 + v3v1) (Option C)."
     ],
     "hinglishMentorNote": "AD = 3AB aur AB = BC diya hai matlab teeno segments AB, BC, CD barabar hain! Equal distances ka average speed harmonic mean hota hai.",
-    "shortcutTrick": "3 equal distances: v_avg = 3v1v2v3 / (v1v2 + v2v3 + v3v1)."
+    "shortcutTrick": "3 equal distances: v_avg = 3v1v2v3 / (v1v2 + v2v3 + v3v1).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-119-2023/q002_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q656",
@@ -17055,9 +16978,9 @@
     "difficulty": "Moderate",
     "prompt": "Two projectiles are projected at 30 deg and 60 deg with the horizontal with the same speed. The ratio of the maximum height attained by the two projectiles respectively is:",
     "options": [
-      "3 : 1",
-      "1 : 3",
-      "2 : 3",
+      "√ 3 : 1",
+      "1 : √ 3",
+      "2 : √ 3",
       "1 : 3"
     ],
     "correctIndex": 3,
@@ -17372,7 +17295,8 @@
       "8 = (2 u x 0.5) / 10 => u = 80 m/s."
     ],
     "hinglishMentorNote": "Projectile same height par do baar aata hai t1 aur t2 time par, aur unka sum t1 + t2 sidha total time of flight T hota hai!",
-    "shortcutTrick": "Same height at t1, t2 => T = t1 + t2 = 2u sin(theta)/g."
+    "shortcutTrick": "Same height at t1, t2 => T = t1 + t2 = 2u sin(theta)/g.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-127-2023/q021_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q684",
@@ -17698,18 +17622,18 @@
     "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In a linear Simple Harmonic Motion (SHM) (A) Restoring force is directly proportional to the displacement. (B) The acceleration and displacement are opposite in direction. (C) The velocity is maximum at mean position. (D) The acceleration is minimum at extreme points. Choose the correct answer from the options given below:",
+    "prompt": "In a linear Simple Harmonic Motion (SHM):\n(A) Restoring force is directly proportional to the displacement.\n(B) The acceleration and displacement are opposite in direction.\n(C) The velocity is maximum at mean position.\n(D) The acceleration is minimum at extreme points.\nChoose the correct answer from the options given below:",
     "options": [
       "(C) and (D) only",
-      "(A),",
-      "and",
-      "only (C) (A), (B) and (C) only (D) (A), (B) and (D) only"
+      "(A), (C) and (D) only",
+      "(A), (B) and (C) only",
+      "(A), (B) and (D) only"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "In linear SHM: F = -kx (A true) and a = -w^2 x (B true).",
-      "Speed v = w sqrt(A^2 - x^2) is maximum at mean position x = 0 (C true).",
-      "Acceleration |a| = w^2 |x| is maximum (not minimum) at extremes (D false). Correct: (A), (B) and (C) only (Option C)."
+      "In linear SHM, $F = -kx$ and $a = -\\omega^2 x$, so statements (A) and (B) are true.",
+      "Speed $v = \\omega\\sqrt{A^2 - x^2}$ is maximum at the mean position $x = 0$, so (C) is true.",
+      "Magnitude of acceleration $|a| = \\omega^2 |x|$ is maximum (not minimum) at the extreme points, so (D) is false. Correct choice: (A), (B) and (C) only (Option C)."
     ],
     "hinglishMentorNote": "SHM mein mean position par velocity max aur acceleration zero hota hai, jabki extremes par acceleration maximum hota hai—isliye D galat hai.",
     "shortcutTrick": "SHM extremes: v = 0, |a| = max.",
@@ -17760,32 +17684,6 @@
     ],
     "hinglishMentorNote": "Mass aur linear density se pehle string ki length L = m/mu = 0.9 m nikaalo, phir fundamental frequency f = v/(2L) se wave speed aa jayegi!",
     "shortcutTrick": "v = 2 f (m / mu) = 2 x 50 x 0.9 = 90 m/s."
-  },
-  {
-    "id": "jee-phy-kinematics-q700",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2023 (24 Jan Shift 1) · Q700",
-    "yearTag": "JEE Main 2023 (24 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Refer to the official question above.",
-    "options": [
-      "A - III , B - I , C - II , D - IV",
-      "A - III , B - IV , C - I , D - II",
-      "A - II , B - IV , C - III , D - I",
-      "A - I , B - III , C - IV , D - II"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Planck's constant h = E/nu => [M L^2 T^-1] (A-III); Stopping potential V_s = W/q => [M L^2 T^-3 A^-1] (B-IV).",
-      "Work function phi (energy) => [M L^2 T^-2] (C-I); Momentum p = mv => [M L T^-1] (D-II).",
-      "Correct match: A-III, B-IV, C-I, D-II (Option B)."
-    ],
-    "hinglishMentorNote": "Dimensions match karne ke liye simple formulas yaad rakho: h = E/f, V = Work/Charge, Work function = Energy, aur p = mv.",
-    "shortcutTrick": "[h]=ML^2T^-1, [V]=ML^2T^-3A^-1, [E]=ML^2T^-2, [p]=MLT^-1."
   },
   {
     "id": "jee-phy-kinematics-q701",
@@ -18016,18 +17914,18 @@
     "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The initial speed of a projectile fired from ground is . At the highest point during its motion, the speed of 3 projectile is . The time of flight of the projectile is: 2",
+    "prompt": "The initial speed of a projectile fired from the ground is $u$. At the highest point during its motion, the speed of the projectile is $\\frac{\\sqrt{3}}{2}u$. The time of flight of the projectile is:",
     "options": [
-      "2 2",
-      "Option B",
-      "2",
-      "3"
+      "$\\frac{u}{2g}$",
+      "$\\frac{u}{g}$",
+      "$\\frac{2u}{g}$",
+      "$\\frac{\\sqrt{3}u}{g}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "At highest point, speed is horizontal component: u cos(theta) = (sqrt(3)/2) u.",
-      "Thus cos(theta) = sqrt(3)/2 => theta = 30 deg.",
-      "Time of flight T = 2 u sin(30 deg) / g = u / g (Option B)."
+      "At the highest point, only the horizontal component of velocity remains: $u\\cos\\theta = \\frac{\\sqrt{3}}{2}u$.",
+      "Thus $\\cos\\theta = \\frac{\\sqrt{3}}{2} \\implies \\theta = 30^\\circ$.",
+      "Time of flight $T = \\frac{2u\\sin 30^\\circ}{g} = \\frac{u}{g}$ (Option B)."
     ],
     "hinglishMentorNote": "Highest point par sirf horizontal velocity u cos(theta) bachti hai! Wahan se angle 30 deg nikla, aur T = 2u sin(30)/g = u/g aa gaya.",
     "shortcutTrick": "v_top = u cos(theta) => theta = 30 deg => T = u / g."
@@ -18042,18 +17940,17 @@
     "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "100 balls each of mass moving with speed simultaneously strike a wall normally and reflected back with same speed, in time s . The total force exerted by the balls on the wall is 100 200",
+    "prompt": "$100$ balls, each of mass $m$ moving with speed $v$, simultaneously strike a wall normally and are reflected back with the same speed in time $t\\text{ s}$. The total force exerted by the balls on the wall is:",
     "options": [
-      "100",
-      "200",
-      "200",
-      "100"
+      "$\\frac{100mv}{t}$",
+      "$\\frac{200mv}{t}$",
+      "$200mvt$",
+      "$\\frac{mv}{100t}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Elastic normal rebound of each ball gives momentum change Delta p = mv - (-mv) = 2mv.",
-      "For N = 100 balls striking in time t s:",
-      "Force F = N (Delta p) / t = 100(2mv) / t = 200 mv / t (Option B)."
+      "Elastic normal rebound of each ball produces a momentum change $\\Delta p = mv - (-mv) = 2mv$.",
+      "For $N = 100$ balls striking in time $t\\text{ s}$, the total force is $F = \\frac{N\\Delta p}{t} = \\frac{100(2mv)}{t} = \\frac{200mv}{t}$ (Option B)."
     ],
     "hinglishMentorNote": "Wall se takrakar wapas aane mein ek ball ka momentum change 2mv hota hai! 100 balls ka total change 200mv, time t se divide kar do.",
     "shortcutTrick": "F = N (2mv) / t = 200 mv / t."
@@ -18121,7 +18018,7 @@
     "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The correct relation between = and temperature is : 1 0",
+    "prompt": "The correct relation between = and temperature is :",
     "options": [
       "1",
       "0",
@@ -18193,7 +18090,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A particle moving in a circle of radius with uniform speed takes time to complete one revolution. If this particle is projected with the same speed at an angle to the horizontal, the maximum height attained by it is equal to 4 . The angle of projection is then given by : 1 1",
+    "prompt": "A particle moving in a circle of radius with uniform speed takes time to complete one revolution. If this particle is projected with the same speed at an angle to the horizontal, the maximum height attained by it is equal to 4 . The angle of projection is then given by :",
     "options": [
       "1 - 1 2 2 2 sin 2",
       "1 2 - 1 2 sin 2 2",
@@ -18233,7 +18130,8 @@
       "Velocity at t = 2 s: v(2) = -9(4) + 36(2) + 16 = 52 m/s."
     ],
     "hinglishMentorNote": "Do baar differentiate karke acceleration a = 0 se time t = 2 s nikaalo, phir us time ko velocity equation v(t) mein put kar do.",
-    "shortcutTrick": "a = dv/dt = 0 => t = 2 s => v(2) = 52 m/s."
+    "shortcutTrick": "a = dv/dt = 0 => t = 2 s => v(2) = 52 m/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-143-2024/q021_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q719",
@@ -18265,18 +18163,18 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List - I with List - II. List - I (Number) List - II (Signficant figure) (A) 1001 (I) 3 (B) 010 . 1 (II) 4 (C) 100 . 100 (III) 5 (D) 0 . 0010010 (IV) 6 Choose the correct answer from the options given below:",
+    "prompt": "Match List - I with List - II.\n\nList - I (Number)\n(A) $1001$\n(B) $010.1$\n(C) $100.100$\n(D) $0.0010010$\n\nList - II (Significant figures)\n(I) $3$\n(II) $4$\n(III) $5$\n(IV) $6$\n\nChoose the correct answer from the options given below:",
     "options": [
-      "(A)-(III),",
-      "-(IV),",
-      "-(II),",
-      "-(I) (B) (A)-(IV), (B)-(III), (C)-(I), (D)-(II) (C) (A)-(II), (B)-(I), (C)-(IV), (D)-(III) (D) (A)-(I), (B)-(II), (C)-(III), (D)-(IV)"
+      "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)",
+      "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "1001 has 4 sig figs (II); 010.1 has 3 sig figs (I, leading zero excluded).",
-      "100.100 has 6 sig figs (IV); 0.0010010 has 5 sig figs (III, leading zeros excluded).",
-      "Match: (A)-(II), (B)-(I), (C)-(IV), (D)-(III) (Option C)."
+      "$1001$ has $4$ significant figures $\\rightarrow$ (II); $010.1$ has $3$ significant figures (leading zero excluded) $\\rightarrow$ (I).",
+      "$100.100$ has $6$ significant figures $\\rightarrow$ (IV); $0.0010010$ has $5$ significant figures (leading zeros excluded) $\\rightarrow$ (III).",
+      "Matching gives (A)-(II), (B)-(I), (C)-(IV), (D)-(III) (Option C)."
     ],
     "hinglishMentorNote": "Leading zeros kabhi count nahi hote, jabki decimal ke baad trailing zeros hamesha count hote hain! Bas isi rule se match ho jayega.",
     "shortcutTrick": "Leading 0s ignored; trailing 0s after decimal counted.",
@@ -18344,21 +18242,22 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A disc of radius and mass is rolling horizontally without slipping with speed . It then moves up an inclined smooth surface as shown in figure. The maximum height that the disc can go up the incline is: 2 2",
+    "prompt": "A disc of radius $R$ and mass $M$ is rolling horizontally without slipping with speed $v$. It then moves up an inclined smooth surface as shown in the figure. The maximum height that the disc can go up the incline is:",
     "options": [
-      "2",
-      "2 3 4",
-      "2 1 2",
-      "2 2 3 g"
+      "$\\frac{v^2}{g}$",
+      "$\\frac{3}{4}\\frac{v^2}{g}$",
+      "$\\frac{1}{2}\\frac{v^2}{g}$",
+      "$\\frac{2}{3}\\frac{v^2}{g}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "The inclined surface is smooth (frictionless), so there is no torque to change angular speed w.",
-      "Rotational KE remains unchanged; only translational KE = (1/2) m v^2 converts into mgh.",
-      "Thus mgh = (1/2) m v^2 => h = v^2 / (2g) (Option C)."
+      "Because the inclined surface is smooth (frictionless), there is no torque acting on the disc to change its angular speed $\\omega$.",
+      "Rotational kinetic energy remains unchanged, and only the translational kinetic energy $\\frac{1}{2}Mv^2$ converts into gravitational potential energy $Mgh$.",
+      "Thus $Mgh = \\frac{1}{2}Mv^2 \\implies h = \\frac{1}{2}\\frac{v^2}{g}$ (Option C)."
     ],
     "hinglishMentorNote": "Yahan incline smooth (frictionless) hai! Friction nahi toh rotation nahi rukega, sirf translational KE (1/2 mv^2) hi height mgh mein badlegi.",
-    "shortcutTrick": "Smooth incline => w unchanged => h = v^2 / (2g)."
+    "shortcutTrick": "Smooth incline => w unchanged => h = v^2 / (2g).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-144-2024/q005_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q724",
@@ -18541,7 +18440,8 @@
       "Hence Statement I is correct and Statement II is incorrect (Option B)."
     ],
     "hinglishMentorNote": "Venturi tube mein patle hisse par speed v2 zyada hoti hai, isliye 2gh = v2^2 - v1^2 hona chahiye tha—Statement II mein sign ulta diya hai!",
-    "shortcutTrick": "Venturi tube: v2 > v1 => 2gh = v2^2 - v1^2."
+    "shortcutTrick": "Venturi tube: v2 > v1 => 2gh = v2^2 - v1^2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-145-2024/q008_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q731",
@@ -18627,7 +18527,7 @@
     "difficulty": "Moderate",
     "prompt": "A cyclist starts from the point P of a circular ground of radius 2 km and travels along its circumference to the point S . The displacement of a cyclist is:",
     "options": [
-      "8 km",
+      "√8 km",
       "8 km",
       "6 km",
       "4 km"
@@ -18667,33 +18567,6 @@
     ],
     "hinglishMentorNote": "Cube ke face center par rakhe charge ko band karne ke liye ek aur aisa hi cube lagana padega, toh ek cube se aadha flux q/(2 eps0) guzrega!",
     "shortcutTrick": "Charge at face center of cube => flux = q / (2 eps0)."
-  },
-  {
-    "id": "jee-phy-kinematics-q736",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q736",
-    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Match List I with List II Choose the correct answer from the options given below:",
-    "options": [
-      "A-I. B-IV, C-II, D-III",
-      "A-IV. B-I. C-II. D-III",
-      "A-IV. B-I, C-III, D-II",
-      "A-I. B-IV, C-III, D-II"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Pure capacitive (A): I leads V by 90 deg (I); Pure inductive (B): V leads I by 90 deg (IV).",
-      "LCR at resonance (C): V and I in phase (II); General LCR (D): phase angle theta between V and I (III).",
-      "Match: A-I, B-IV, C-II, D-III (Option A)."
-    ],
-    "hinglishMentorNote": "AC circuits ka basic rule: Capacitor mein Current 90 deg aage, Inductor mein Voltage 90 deg aage, aur Resonance par dono same phase mein!",
-    "shortcutTrick": "C: I leads; L: V leads; Resonance: 0 phase; LCR: theta.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-146-2024/q014_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q737",
@@ -18786,33 +18659,6 @@
     ],
     "hinglishMentorNote": "Floor yield hokar niche ja raha hai toh normal reaction N = M(g - a) hoga! Dhyan rahe yahan g = 9.8 m/s^2 use karne par 291 N aayega.",
     "shortcutTrick": "N = (m1 + m2)(g - a) = 30 x 9.7 = 291 N."
-  },
-  {
-    "id": "jee-phy-kinematics-q741",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 1) · Q741",
-    "yearTag": "JEE Main 2024 (05 Apr Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Match List I with List II :",
-    "options": [
-      "(A)-(III),",
-      "-(IV),",
-      "-(I),",
-      "-(II) (B) (A)-(II), (B)-(I), (C)-(IV), (D)-(III) (C) (A)-(I), (B)-(II), (C)-(III), (D)-(IV) (D) (A)-(I), (B)-(IV), (C)-(II), (D)-(III)"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "For orbiting planet: KE = +GMm/(2a) (II), PE = -GMm/a (I), Total E = -GMm/(2a) (IV).",
-      "Escape energy per unit mass at surface = GM/r (III).",
-      "Match: (A)-(II), (B)-(I), (C)-(IV), (D)-(III) (Option B)."
-    ],
-    "hinglishMentorNote": "Circular orbit ka golden rule: KE = +GMm/2a, Total E = -KE = -GMm/2a, aur PE = 2*Total E = -GMm/a!",
-    "shortcutTrick": "Orbit: KE = -E = |U|/2 = GMm/(2a).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-147-2024/q009_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q742",
@@ -18957,7 +18803,13 @@
       "By componendo-dividendo: m1 / m2 = (sqrt(2) - 1) / (sqrt(2) + 1) (Option B)."
     ],
     "hinglishMentorNote": "Atwood pulley ke acceleration a = (m2-m1)/(m2+m1) * g ko g/sqrt(2) ke barabar rakh kar componendo-dividendo lagao, turant ratio milega!",
-    "shortcutTrick": "(m2 - m1)/(m2 + m1) = 1/sqrt(2) => m1/m2 = (sqrt(2)-1)/(sqrt(2)+1)."
+    "shortcutTrick": "(m2 - m1)/(m2 + m1) = 1/sqrt(2) => m1/m2 = (sqrt(2)-1)/(sqrt(2)+1).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-149-2024/q4-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-149-2024/q4-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-149-2024/q4-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-149-2024/q4-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q748",
@@ -19009,7 +18861,13 @@
       "v_He / v_O2 = sqrt(32 / 4) = sqrt(8) = 2 sqrt(2) / 1 (Option B)."
     ],
     "hinglishMentorNote": "Same sample mein temperature dono gases ka barabar hoga, toh v_rms ratio sqrt(M_O2 / M_He) = sqrt(32/4) = 2*sqrt(2) : 1!",
-    "shortcutTrick": "v_He / v_O2 = sqrt(M_O2 / M_He) = sqrt(32/4) = 2 sqrt(2)."
+    "shortcutTrick": "v_He / v_O2 = sqrt(M_O2 / M_He) = sqrt(32/4) = 2 sqrt(2).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-149-2024/q9-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-149-2024/q9-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-149-2024/q9-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-149-2024/q9-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q750",
@@ -19090,33 +18948,6 @@
     "shortcutTrick": "F_branch = W_body + m_chain * g = 200 + 100 = 300 N."
   },
   {
-    "id": "jee-phy-kinematics-q753",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 2) · Q753",
-    "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Match List-I with List-II : Choose the correct answer from the options given below :",
-    "options": [
-      "(A)-(IV),",
-      "-(I),",
-      "-(III),",
-      "-(II) (B) (A)-(I), (B)-(III), (C)-(II), (D)-(IV) (C) (A)-(III), (B)-(IV), (C)- (I), (D)-(II) (D) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Purely capacitive (A): current I leads voltage V by 90 deg (Phasor I).",
-      "Purely inductive (B): voltage V leads current I by 90 deg (Phasor IV).",
-      "LCR at resonance (C): V and I are in phase (Phasor II); general LCR (D): phase angle theta (Phasor III). Hence Option (D)."
-    ],
-    "hinglishMentorNote": "Capacitor mein current 90 deg aage rehta hai, inductor mein voltage 90 deg aage, aur resonance par dono same phase mein hote hain!",
-    "shortcutTrick": "ICE (I leads V in C) & ELI (V leads I in L); resonance => phi = 0.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-146-2024/q014_prompt.webp"
-  },
-  {
     "id": "jee-phy-kinematics-q754",
     "track": "JEE",
     "subject": "Physics",
@@ -19147,7 +18978,7 @@
     "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Three balls of masses 2 kg, 4 kg and 6 kg respectively are arranged at centre of the edges of an equilateral triangle of side 2 m . The moment of intertia of the system about an axis through the centroid and perpendicular to the plane of triangle, will be _______ kgm 2 . 11 -2",
+    "prompt": "Three balls of masses 2 kg, 4 kg and 6 kg respectively are arranged at centre of the edges of an equilateral triangle of side 2 m . The moment of intertia of the system about an axis through the centroid and perpendicular to the plane of triangle, will be _______ kgm 2 .",
     "numericalAnswer": "4",
     "solutionSteps": [
       "Distance from centroid to midpoint of each edge of equilateral triangle: r = a / (2*sqrt(3)) = 2 / (2*sqrt(3)) = 1/sqrt(3) m.",
@@ -19221,10 +19052,10 @@
     "difficulty": "Moderate",
     "prompt": "Three bodies A, B and C have equal kinetic energies and their masses are 400 g 1.2 kg . and 1.6 kg respectively. The ratio of their linear momenta is :",
     "options": [
-      "2; 3; 1",
-      "1 : 3 : 2",
-      "1 : 3 : 2",
-      "3 : 2 : 1"
+      "√2; √3; 1",
+      "1 : √3 : 2",
+      "1 : √3 : √2",
+      "√3 : √2 : 1"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -19482,7 +19313,13 @@
       "(d/D)^3 = (rho - 1) / rho => D / d = [rho / (rho - 1)]^(1/3) (Option B)."
     ],
     "hinglishMentorNote": "Just float hone ke liye poore outer sphere ke volume ke barabar paani displace hoga, bas shell ka mass uske barabar kar do!",
-    "shortcutTrick": "rho*(D^3 - d^3) = D^3 => D/d = [rho / (rho - 1)]^(1/3)."
+    "shortcutTrick": "rho*(D^3 - d^3) = D^3 => D/d = [rho / (rho - 1)]^(1/3).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-153-2024/q7-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-153-2024/q7-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-153-2024/q7-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-153-2024/q7-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q769",
@@ -19494,7 +19331,7 @@
     "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The energy equivalent of 1 g of substance is : 12 26",
+    "prompt": "The energy equivalent of 1 g of substance is :",
     "options": [
       "12 5.6 x 10 MeV",
       "26 5.6 x 10 MeV",
@@ -19620,7 +19457,8 @@
       "Dividing gives F = mg * tan(45) = 10 * 1 = 10 N (Option A)."
     ],
     "hinglishMentorNote": "Midpoint par vertical aur horizontal forces balance karo: angle 45 deg hai isliye horizontal force F seedha weight mg = 10 N ke barabar hoga!",
-    "shortcutTrick": "F = m*g*tan(theta) = 10 * tan(45) = 10 N."
+    "shortcutTrick": "F = m*g*tan(theta) = 10 * tan(45) = 10 N.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-154-2024/q003_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q775",
@@ -19733,8 +19571,8 @@
     "difficulty": "Moderate",
     "prompt": "An electric charge 10 u C is placed at origin (0, 0) m of X - Y co-ordinate system. Two points P and Q are situated at ( 3, 3 ) m and ( 6, 0 ) m respectively. The potential difference between the points P and Q will be :",
     "options": [
-      "3 V",
-      "6 V",
+      "√3 V",
+      "√6 V",
       "0 V",
       "3 V"
     ],
@@ -19803,18 +19641,18 @@
     "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A ball suspended by a thread swings in a vertical plane so that its magnitude of acceleration in the extreme position and lowest position are equal. The angle ( theta ) of thread deflection in the extreme position will be : - 1",
+    "prompt": "A ball suspended by a thread swings in a vertical plane so that its magnitude of acceleration in the extreme position and lowest position are equal. The angle $\\theta$ of thread deflection in the extreme position will be:",
     "options": [
-      "- 1 tan 2",
-      "- 1 1 2 tan 2",
-      "- 1 1 tan 2",
-      "2 - 1 1 2 tan 5"
+      "$\\tan^{-1}(2)$",
+      "$2\\tan^{-1}\\left(\\frac{1}{2}\\right)$",
+      "$\\tan^{-1}\\left(\\frac{1}{2}\\right)$",
+      "$2\\tan^{-1}\\left(\\frac{1}{5}\\right)$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "At extreme position (angle theta), speed is 0 so acceleration is tangential: a_ext = g*sin(theta).",
-      "At lowest position, tangential acceleration is 0 so a_low = v^2/L = 2*g*(1 - cos(theta)).",
-      "Equating: sin(theta) = 2*(1 - cos(theta)) => tan(theta/2) = 1/2 => theta = 2*tan^(-1)(1/2) (Option B)."
+      "At the extreme position (angle $\\theta$), speed is zero, so acceleration is purely tangential: $a_{\\text{ext}} = g\\sin\\theta$.",
+      "At the lowest position, tangential acceleration is zero, so $a_{\\text{low}} = \\frac{v^2}{L} = 2g(1 - \\cos\\theta)$.",
+      "Equating $a_{\\text{ext}} = a_{\\text{low}}$: $\\sin\\theta = 2(1 - \\cos\\theta) \\implies 2\\sin\\frac{\\theta}{2}\\cos\\frac{\\theta}{2} = 4\\sin^2\\frac{\\theta}{2} \\implies \\tan\\frac{\\theta}{2} = \\frac{1}{2} \\implies \\theta = 2\\tan^{-1}\\left(\\frac{1}{2}\\right)$ (Option B)."
     ],
     "hinglishMentorNote": "Extreme par sirf tangential (g sin theta) aur lowest par sirf centripetal (v^2/L = 2g(1-cos theta)) acceleration hota hai, dono equate kar do!",
     "shortcutTrick": "g*sin(theta) = 2g*(1 - cos(theta)) => tan(theta/2) = 1/2."
@@ -20055,7 +19893,8 @@
       "Lift force F = dP * Area = 405 * 2 = 810 N."
     ],
     "hinglishMentorNote": "Bernoulli equation se upper aur lower surface ke beech pressure difference dP = (1/2)*rho*(v1^2 - v2^2) nikaalo aur Area se multiply kar do!",
-    "shortcutTrick": "F = (1/2)*rho*(v1^2 - v2^2)*A = 0.6*(4900 - 4225)*2 = 810 N."
+    "shortcutTrick": "F = (1/2)*rho*(v1^2 - v2^2)*A = 0.6*(4900 - 4225)*2 = 810 N.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-157-2024/q023_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q793",
@@ -20156,32 +19995,6 @@
     "shortcutTrick": "a_t = a_n => t = (R/v0)*(1 - e^(-2*pi)) => alpha = v0/R = 4/0.5 = 8."
   },
   {
-    "id": "jee-phy-kinematics-q797",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 1) · Q797",
-    "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A particle of mass m projected with a velocity u making an angle of 30 deg with the horizontal. The magnitude of angular momentum of the projectile about the point of projection when the particle is at its maximum height h is : 3",
-    "options": [
-      "3 mu 3 16 g",
-      "3 mu 2 2 g",
-      "mu 3 2 g",
-      "zero"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "At maximum height H = u^2 * sin^2(30) / (2*g) = u^2 / (8*g), velocity is horizontal: v = u*cos(30) = (sqrt(3)/2)*u.",
-      "Angular momentum about origin: L = m * v * H.",
-      "L = m * (sqrt(3)*u / 2) * (u^2 / 8g) = sqrt(3)*m*u^3 / (16*g) (Option A)."
-    ],
-    "hinglishMentorNote": "Highest point par velocity sirf horizontal (u cos 30) hoti hai aur origin se perpendicular doori H hoti hai, bas L = m*v_x*H kar do!",
-    "shortcutTrick": "L_max_H = m*(u*cos30)*(u^2*sin^2(30)/2g) = sqrt(3)*m*u^3 / (16*g)."
-  },
-  {
     "id": "jee-phy-kinematics-q798",
     "track": "JEE",
     "subject": "Physics",
@@ -20191,12 +20004,12 @@
     "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A particle is placed at the point A of a frictionless track ABC as shown in figure. It is gently pushed towards right. The speed of the particle when it reaches the point B is: ( Take g = 10 m s -2 ) . -1 -1",
+    "prompt": "A particle is placed at the point A of a frictionless track ABC as shown in figure. It is gently pushed towards right. The speed of the particle when it reaches the point B is: ( Take g = 10 m s -2 ) .",
     "options": [
-      "-1 20 m s",
-      "-1 10 m s",
-      "-1 2 10 m s",
-      "-1 10 m s"
+      "20 m s −1",
+      "√10 m s −1",
+      "2√10 m s −1",
+      "10 m s −1"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -20205,7 +20018,8 @@
       "v_B = sqrt(2 * 10 * (1 - 0.5)) = sqrt(10) m/s (Option B)."
     ],
     "hinglishMentorNote": "Frictionless track par mechanical energy conserve rahegi: h_A = 1 m se h_B = 0.5 m aane par v = sqrt(2*g*0.5) = sqrt(10) m/s!",
-    "shortcutTrick": "v_B = sqrt(2*g*(h_A - h_B)) = sqrt(2*10*0.5) = sqrt(10) m/s."
+    "shortcutTrick": "v_B = sqrt(2*g*(h_A - h_B)) = sqrt(2*10*0.5) = sqrt(10) m/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-159-2024/q004_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q799",
@@ -20217,7 +20031,7 @@
     "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A spherical body of mass 100 g is dropped from a height of 10 m from the ground. After hitting the ground, the body rebounds to a height of 5 m . The impulse of force imparted by the ground to the body is given by: (given -2 g = 9. 8 m s ) -1 -1",
+    "prompt": "A spherical body of mass 100 g is dropped from a height of 10 m from the ground. After hitting the ground, the body rebounds to a height of 5 m . The impulse of force imparted by the ground to the body is given by: (given -2 g = 9. 8 m s )",
     "options": [
       "-1 4. 32 kg m s",
       "-1 43. 2 kg m s",
@@ -20291,10 +20105,10 @@
     "difficulty": "Moderate",
     "prompt": "Projectiles and are thrown at angles of 45 deg and 60 deg with vertical respectively from top of a 400 m high tower. If their times of flight are same, the ratio of their speeds of projection : is:",
     "options": [
-      "1 : 3",
-      "2 : 1",
+      "1 : √ 3",
+      "√ 2 : 1",
       "1 : 2",
-      "1 : 2"
+      "1 : √ 2"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -20329,7 +20143,8 @@
       "Curve with two rising segments and two horizontal plateaus at 0 and 100 deg C matches Option (D)."
     ],
     "hinglishMentorNote": "Temperature badhne par graph upar uthega aur phase change (melting at 0 C, boiling at 100 C) ke dauran horizontal flat line banegi!",
-    "shortcutTrick": "Sensible heat => sloped line; Latent heat (0 C, 100 C) => horizontal plateau."
+    "shortcutTrick": "Sensible heat => sloped line; Latent heat (0 C, 100 C) => horizontal plateau.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-160-2024/q007_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q804",
@@ -20343,10 +20158,10 @@
     "difficulty": "Moderate",
     "prompt": "Choose the correct statement for processes & shown in figure.",
     "options": [
-      "= for process and = for process .",
-      "= for process and .",
-      "- 1 = for process and = for process .",
-      "- 1 = for process and = for process ."
+      "𝑃 𝑉 = 𝑘 for process 𝐵 and 𝑃 𝑉 = 𝑘 for process 𝐴 .",
+      "𝑃 𝑉 = 𝑘 for process 𝐵 and 𝐴 . 𝑃 𝛾 - 1 𝑇 𝛾",
+      "= 𝑘 for process 𝐵 and 𝑇 = 𝑘 for process 𝐴 .",
+      "𝛾 - 1 = 𝑘 for process 𝐴 and 𝑃 𝑉 = 𝑘 for process 𝐵 . 𝑇 𝛾 𝑃 5 7"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -20394,7 +20209,7 @@
     "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "A vector has magnitude same as that of = 3 j + 4 j and is parallel to = 4 i + 3 j . The and components of this vector in first quadrant are and 3 respectively where x = ____. 2 2",
+    "prompt": "A vector has magnitude same as that of = 3 j + 4 j and is parallel to = 4 i + 3 j . The and components of this vector in first quadrant are and 3 respectively where x = ____.",
     "numericalAnswer": "4",
     "solutionSteps": [
       "Magnitude of A = |3i^ + 4j^| = sqrt(3^2 + 4^2) = 5.",
@@ -20414,7 +20229,7 @@
     "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The relation between time ' ' and distance ' ' is = + , where and are constants. The relation between acceleration and velocity is: 3 5",
+    "prompt": "The relation between time ' ' and distance ' ' is = + , where and are constants. The relation between acceleration and velocity is:",
     "options": [
       "3 = - 2",
       "5 = - 5",
@@ -20493,7 +20308,7 @@
     "yearTag": "JEE Main 2024 (31 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A light string passing over a smooth light fixed pulley connects two blocks of masses 1 and 2 . If the acceleration of the system is , then the ratio of masses is 8 9 8",
+    "prompt": "A light string passing over a smooth light fixed pulley connects two blocks of masses 1 and 2 . If the acceleration of the system is , then the ratio of masses is:",
     "options": [
       "9 7",
       "8 1",
@@ -20704,7 +20519,8 @@
       "v2 = (r1 / r2)^2 * v1 = (2 / 1)^2 * 2 = 8 m/s (Option D)."
     ],
     "hinglishMentorNote": "Continuity equation A1*v1 = A2*v2 lagao; radius aadha hone par area 1/4 ho jaata hai toh speed 4 guna (8 m/s) ho jayegi!",
-    "shortcutTrick": "v2 = (r1/r2)^2 * v1 = 4 * 2 = 8 m/s."
+    "shortcutTrick": "v2 = (r1/r2)^2 * v1 = 4 * 2 = 8 m/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-164-2025/q041_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q819",
@@ -20777,7 +20593,8 @@
       "Taking 4*p = -3*n gives 6*n = 2 => n = 1/3 => n^(-1) = 3."
     ],
     "hinglishMentorNote": "Equal magnitude se 3n = -4p aur dot product zero se 3n - 4p = 2 milta hai; dono solve karne par n = 1/3 yani n^(-1) = 3 aayega!",
-    "shortcutTrick": "9n^2 = 16p^2 & 3n - 4p = 2 => 3n = -4p => 6n = 2 => n^(-1) = 3."
+    "shortcutTrick": "9n^2 = 16p^2 & 3n - 4p = 2 => 3n = -4p => 6n = 2 => n^(-1) = 3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-165-2025/q048_prompt.webp"
   },
   {
     "id": "jee-phy-kinematics-q822",
@@ -20811,10 +20628,10 @@
     "difficulty": "Moderate",
     "prompt": "Water flows in a horizontal pipe whose one end is closed with a valve. The reading of the pressure gauge attached to the pipe is P 1 . The reading of the pressure gauge falls to P 2 when the valve is opened. The speed of water flowing in the pipe is proportional to 4",
     "options": [
-      "P 1 - P 2",
-      "4 ( P 1 - P 2 )",
-      "2 (P 1 - P 2 )",
-      "P 1 - P 2"
+      "P 1 − P 2",
+      "( P 1 − P 2 ) 2",
+      "(P 1 − P 2 )",
+      "√P 1 − P 2"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -20876,32 +20693,6 @@
     ],
     "hinglishMentorNote": "Solid cylinder ka rolling acceleration a = (2/3)*g*sin(theta) hota hai; sin(45) = 1/sqrt(2) rakhne par (sqrt(2)/3)*g milega!",
     "shortcutTrick": "Solid cylinder: a = (2/3)*g*sin(45) = sqrt(2)*g / 3."
-  },
-  {
-    "id": "jee-phy-kinematics-q826",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 1) · Q826",
-    "yearTag": "JEE Main 2025 (24 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "An object of mass ' m ' is projected from origin in a vertical xy plane at an angle 45 with the x axis with an initial velocity v 0 . The magnitude and direction of the angular momentum of the object with respect to origin, when it reaches at the maximum height, will be [ g is acceleration due to gravity]",
-    "options": [
-      "mv 3 o along negative z -axis 2 2 g",
-      "mv 3 o along positive z -axis 4 2 g",
-      "mv 3 o along negative z -axis 4 2 g",
-      "mv 3 o along positive z -axis 2 2 g"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "At maximum height H = v0^2*sin^2(45)/(2g) = v0^2/(4g), velocity is v = (v0/sqrt(2)) i^ and position is r = (R/2) i^ + H j^.",
-      "Angular momentum L = m*(r x v) = m * (H j^ x (v0/sqrt(2)) i^).",
-      "Since j^ x i^ = -k^, L = m*v0^3 / (4*sqrt(2)*g) along negative z-axis (Option C)."
-    ],
-    "hinglishMentorNote": "Max height par r_y = H (along +y) aur v = v_x (along +x) hai; right-hand rule se j^ x i^ = -k^ yani negative z-axis direction milegi!",
-    "shortcutTrick": "L = -m*v0^3*sin^2(theta)*cos(theta)/(2g) k^ = -mv0^3/(4*sqrt(2)*g) k^."
   },
   {
     "id": "jee-phy-kinematics-q827",
@@ -20983,32 +20774,6 @@
     "shortcutTrick": "v(2) = 20i^ - 5j^ => |v| = 5*sqrt(17), tan(theta_-y) = 20/5 = 4."
   },
   {
-    "id": "jee-phy-kinematics-q830",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 2) · Q830",
-    "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Refer to the official question above.",
-    "options": [
-      "Kq 2 0",
-      "Kq 2 0",
-      "a (4 - 2 2) Kq 2 0 a (4 2 - 2)",
-      "a (3 - 2) Kq 2 0 a (3 2 - 2)"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Config 1 (4 charges q0 at corners of square of side a): k1 = (K*q0^2 / a)*(4 + 2/sqrt(2)) = (K*q0^2 / a)*(4 + sqrt(2)).",
-      "Config 2 (shifted to side midpoints, forming square of side a/sqrt(2)): k2 = (K*q0^2 / a)*(4*sqrt(2) + 2).",
-      "Change k2 - k1 = (K*q0^2 / a)*(3*sqrt(2) - 2) (Option D)."
-    ],
-    "hinglishMentorNote": "Square ke 4 corners se midpoints par laane par naye square ki side a/sqrt(2) aur diagonal 'a' ho jaati hai, bas dono potential energies subtract kar do!",
-    "shortcutTrick": "k2 - k1 = (Kq0^2/a)*[(4*sqrt(2) + 2) - (4 + sqrt(2))] = (Kq0^2/a)*(3*sqrt(2) - 2)."
-  },
-  {
     "id": "jee-phy-kinematics-q831",
     "track": "JEE",
     "subject": "Physics",
@@ -21057,7 +20822,13 @@
       "24 - T = 12 + T/2 - 16 => (3/2)*T = 28 => T = 56/3 deg C (Option D)."
     ],
     "hinglishMentorNote": "Newton's law of cooling ka average formula lagao: pehle 4 min se K = 1/4 milega, phir agle 4 min ke liye T = 56/3 C aa jayega!",
-    "shortcutTrick": "(T1 - T2)/dt = K*[(T1 + T2)/2 - T_s] => K = 1/4 => T = 56/3 C."
+    "shortcutTrick": "(T1 - T2)/dt = K*[(T1 + T2)/2 - T_s] => K = 1/4 => T = 56/3 C.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-168-2025/q41-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-168-2025/q41-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-168-2025/q41-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-168-2025/q41-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-kinematics-q833",
@@ -21167,33 +20938,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-170-2025/q028_prompt.webp"
   },
   {
-    "id": "jee-phy-kinematics-q837",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2025 (28 Jan Shift 2) · Q837",
-    "yearTag": "JEE Main 2025 (28 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Match List - I with List - II.",
-    "options": [
-      "(A)-(II),",
-      "-(I),",
-      "-(IV),",
-      "-(III) (B) (A)-(I), (B)-(III), (C)-(IV), (D)-(II) (C) (A)-(III), (B)-(I), (C)-(II), (D)-(IV) (D) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Angular Impulse = Delta L -> [M L^2 T^(-1)] (III); Latent Heat = Q/m -> [M^0 L^2 T^(-2)] (I).",
-      "Resistivity rho = R*A/l -> [M L^3 T^(-3) A^(-2)] (IV); EMF V = W/q -> [M L^2 T^(-3) A^(-1)] (II).",
-      "Correct matching: (A)-(III), (B)-(I), (C)-(IV), (D)-(II) (Option D)."
-    ],
-    "hinglishMentorNote": "Angular impulse = angular momentum [ML^2T^-1] aur Latent heat = energy/mass [L^2T^-2] se hi turant Option (D) lock ho jaata hai!",
-    "shortcutTrick": "(A)-(III), (B)-(I), (C)-(IV), (D)-(II).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-170-2025/q030_prompt.webp"
-  },
-  {
     "id": "jee-phy-kinematics-q838",
     "track": "JEE",
     "subject": "Physics",
@@ -21255,18 +20999,17 @@
     "yearTag": "JEE Main 2025 (28 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The ratio of vapour densities of two gases at the same temperature is 25 4 , then the ratio of r.m.s. velocities will be:",
+    "prompt": "The ratio of vapour densities of two gases at the same temperature is $\\frac{4}{25}$, then the ratio of r.m.s. velocities will be:",
     "options": [
-      "25 4",
-      "2 5",
-      "5 2",
-      "25 4"
+      "$\\frac{4}{25}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{5}{2}$",
+      "$\\frac{25}{4}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Since v_rms = sqrt(3*R*T / M) and molar mass M = 2 * vapour density (D), v_rms is proportional to 1 / sqrt(D).",
-      "For gases at same temperature with vapour density ratio D1/D2 = 4/25:",
-      "v1 / v2 = sqrt(D2 / D1) = sqrt(25 / 4) = 5 / 2 (Option C)."
+      "Since $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$ and molar mass $M = 2 \\times \\text{vapour density }(D)$, $v_{\\text{rms}} \\propto \\frac{1}{\\sqrt{D}}$.",
+      "For gases at the same temperature with $\\frac{D_1}{D_2} = \\frac{4}{25}$: $\\frac{v_1}{v_2} = \\sqrt{\\frac{D_2}{D_1}} = \\sqrt{\\frac{25}{4}} = \\frac{5}{2}$ (Option C)."
     ],
     "hinglishMentorNote": "Vapour density molar mass ke proportional hoti hai, toh v_rms ka ratio 1/sqrt(D) ke hisaab se sqrt(25/4) = 5/2 aayega!",
     "shortcutTrick": "v1 / v2 = sqrt(D2 / D1) = sqrt(25 / 4) = 5 / 2."
@@ -21310,10 +21053,10 @@
     "difficulty": "Moderate",
     "prompt": "Two projectiles are fired with same initial speed from same point on ground at angles of (45 - alpha ) and (45 + alpha ) , respectively, with the horizontal direction. The ratio of their maximum heights attained is :",
     "options": [
-      "1-tan 1+tan alpha alpha",
-      "1-sin 2 1+sin 2 alpha alpha",
-      "1+sin 2 1-sin 2 alpha alpha",
-      "1+sin 1-sin alpha alpha"
+      "1-tan 1+tan alpha",
+      "1-sin 2 1+sin 2 alpha",
+      "1+sin 2 1-sin 2 alpha",
+      "1+sin 1-sin alpha"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -21391,33 +21134,6 @@
     "shortcutTrick": "R = (v_boat + v_river) * (2*u_y / g) = 10 * 2 = 20 m = 2000 cm."
   },
   {
-    "id": "jee-phy-kinematics-q846",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-kinematics",
-    "chapterName": "Kinematics (Motion in 1D & 2D)",
-    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 2) · Q846",
-    "yearTag": "JEE Main 2025 (29 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Match List - I with List - II. Choose the correct answer from the options given below :",
-    "options": [
-      "(A)-(I),",
-      "-(III),",
-      "-(II),",
-      "-(IV) (B) (A)-(IV), (B)-(II), (C)-(III), (D)-(I) (C) (A)-(II), (B)-(IV), (C)-(I), (D)-(III) (D) (A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Young's Modulus (Stress/Strain): [M L^(-1) T^(-2)] (II); Torque (r x F): [M L^2 T^(-2)] (IV).",
-      "Coefficient of Viscosity (F / A*dv/dy): [M L^(-1) T^(-1)] (I); Gravitational Constant G: [M^(-1) L^3 T^(-2)] (III).",
-      "Correct matching: (A)-(II), (B)-(IV), (C)-(I), (D)-(III) (Option C)."
-    ],
-    "hinglishMentorNote": "Young's modulus = Pressure [ML^-1T^-2] aur Torque = Energy [ML^2T^-2] match karte hi Option (C) confirm ho jaata hai!",
-    "shortcutTrick": "(A)-(II), (B)-(IV), (C)-(I), (D)-(III).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-172-2025/q032_prompt.webp"
-  },
-  {
     "id": "jee-phy-kinematics-q847",
     "track": "JEE",
     "subject": "Physics",
@@ -21429,10 +21145,10 @@
     "difficulty": "Moderate",
     "prompt": "A sand dropper drops sand of mass m ( t ) on a conveyer belt at a rate proportional to the square root of speed ( v ) of the belt, i.e. dm dt v . If P is the power delivered to run the belt at constant speed then which of the following relationship is true?",
     "options": [
-      "P v",
-      "P v",
-      "P 2 v 5",
-      "P 2 v 3"
+      "P ∝ √ v",
+      "P ∝ v",
+      "P 2 ∝ v 5",
+      "P 2 ∝ v 3"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -21480,10 +21196,10 @@
     "difficulty": "Moderate",
     "prompt": "A cup of coffee cools from 90 C to 80 C in t minutes when the room temperature is 20 C . The time taken by the similar cup of coffee to cool from 80 C to 60 C at the same room temperature is :",
     "options": [
-      "13 10 t",
-      "10 13 t",
-      "13 5 t",
-      "13 5 t"
+      "13 t",
+      "10 t 10 13",
+      "5 t",
+      "13 t 13 5"
     ],
     "correctIndex": 3,
     "solutionSteps": [

@@ -24,7 +24,8 @@
       "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q167_B.webp",
       "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q167_C.webp",
       "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q167_D.webp"
-    ]
+    ],
+    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q167_prompt.webp"
   },
   {
     "id": "neet-phy-thermo-q2",
@@ -120,8 +121,8 @@
     "options": [
       "high thermal expansion coefficient",
       "high specific heat capacity",
-      "Option C",
-      "Option D"
+      "low density",
+      "low boiling point"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -227,8 +228,8 @@
     "options": [
       "the temperature of the source only",
       "the temperature of the sink only",
-      "Option C",
-      "Option D"
+      "the temperatures of the source and sink",
+      "the volume of the cylinder of the engine"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -309,32 +310,6 @@
     "promptImage": "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q155_prompt.webp"
   },
   {
-    "id": "neet-phy-thermo-q32",
-    "track": "NEET",
-    "subject": "Physics",
-    "chapterId": "neet-phy-thermo",
-    "chapterName": "Thermodynamics & Kinetic Theory of Gases",
-    "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q32",
-    "yearTag": "AIPMT 2015 Cancelled Paper",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Physics A Carnot engine, having an efficiency of as heat engine, is used as a refrigerator. If the work done on the system is 10 J, the amount of energy absorbed from the reservoir at lower temperature is",
-    "options": [
-      "90 J",
-      "1 J",
-      "100 J",
-      "99 J"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "For a Carnot refrigerator, COP β = Q_2 / W = (1 - η) / η.",
-      "With η = 1/10, β = (1 - 0.1) / 0.1 = 9.",
-      "Q_2 = β × W = 9 × 10 J = 90 J (option A)."
-    ],
-    "hinglishMentorNote": "Agar Carnot engine ki efficiency 10% (1/10) ho aur W = 10 J ho, toh β = 9 aata hai aur Q_2 = 90 J. Isliye Option (A) bilkul sahi answer hai.",
-    "shortcutTrick": "Q_2 = W × (1 - η) / η."
-  },
-  {
     "id": "neet-phy-thermo-q33",
     "track": "NEET",
     "subject": "Physics",
@@ -370,7 +345,7 @@
     "yearTag": "AIPMT 2014",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "A monatomic gas at a pressure P, having a volume V expands isothermally to a volume 2V and then adiabatically to a volume 16V. The final pressure of the gas is (Take = 5/3) , . P Y Q P D F",
+    "prompt": "A monatomic gas at a pressure P, having a volume V expands isothermally to a volume 2V and then\nadiabatically to a volume 16V. The final pressure of the gas is (Take = 5/3)",
     "numericalAnswer": "P/64",
     "solutionSteps": [
       "Isothermal expansion (V → 2V): P₁ = P × (V / 2V) = P/2.",
@@ -392,10 +367,10 @@
     "difficulty": "Moderate",
     "prompt": "The mean free path of molecules of a gas, (radius r) is inversely proportional to",
     "options": [
-      "r3",
-      "r2",
-      "r",
-      "Option D"
+      "",
+      "",
+      "",
+      ""
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -422,7 +397,7 @@
     "yearTag": "AIPMT 2014",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Hydrogen atom in ground state is excited by a monochromatic radiation of = 975 . Number of spectral lines in the resulting spectrum emitted will be , . P Y Q P D F",
+    "prompt": "Hydrogen atom in ground state is excited by a monochromatic radiation of = 975 .Number of\nspectral lines in the resulting spectrum emitted will be",
     "numericalAnswer": "6",
     "solutionSteps": [
       "Photon energy E = 12400 / 975 ≈ 12.75 eV, exciting the H atom from n = 1 (-13.6 eV) to E_n = -0.85 eV (n = 4).",
@@ -498,10 +473,10 @@
     "difficulty": "Moderate",
     "prompt": "During an isothermal expansion, a confined ideal gas does 150 J of work against its surroundings. This implies that",
     "options": [
-      "150 J of heat has been removed from",
-      "300 J of heat has been added to the",
-      "no heat is transferred because the",
-      "150 J of heat has been added to the"
+      "150 J of heat has been removed from the gas",
+      "300 J of heat has been added to the gas",
+      "no heat is transferred because the process is isothermal",
+      "150 J of heat has been added to the gas"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -531,7 +506,8 @@
       "Final Answer: 293 cal/K."
     ],
     "hinglishMentorNote": "Phase change constant temperature (273 K) par hota hai, isliye seedha ΔS = mL / T lagao.",
-    "shortcutTrick": "ΔS = mL / T = 80000 / 273 ≈ 293 cal/K."
+    "shortcutTrick": "ΔS = mL / T = 80000 / 273 ≈ 293 cal/K.",
+    "promptImage": "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q137_prompt.webp"
   },
   {
     "id": "neet-phy-thermo-q50",
@@ -625,10 +601,10 @@
     "difficulty": "Moderate",
     "prompt": "If U and W represent the increase in internal energy and work done by the system respectively in a thermodynamical process, which of the following is true ?",
     "options": [
-      "U = W, in an adiabtic process",
-      "U = W, in an isothermal process",
-      "U = W, in an adiabatic process",
-      "U = W, in an isothermal process , . P"
+      "ΔU = -ΔW, in an adiabatic process",
+      "ΔU = -ΔW, in an isothermal process",
+      "ΔU = ΔW, in an adiabatic process",
+      "ΔU = ΔW, in an isothermal process"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -672,10 +648,10 @@
     "difficulty": "Moderate",
     "prompt": "In thermodynamic processes which of the following statements is not true ?",
     "options": [
-      "In an isochoric process pressure",
-      "In an isothermal process the",
+      "In an isochoric process pressure remains constant.",
+      "In an isothermal process the temperature remains constant.",
       "In an adiabatic process PV = constant.",
-      "In an adiabatic process the system is"
+      "In an adiabatic process the system is insulated from the surroundings."
     ],
     "correctIndex": 0,
     "solutionSteps": [

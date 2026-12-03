@@ -243,18 +243,18 @@
     "yearTag": "JEE Main 2006",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The anode voltage of a photocell is kept fixed. The wavelength lambda of the light falling on the cathode is gradually changed. The plate current I of the photocell varies as follows :",
+    "prompt": "The anode voltage of a photocell is kept fixed. The wavelength $\\lambda$ of the light falling on the cathode is gradually changed. The plate current $I$ of the photocell varies as follows:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "Plate current $I$ is zero for $\\lambda < \\lambda_0$ and rises linearly for $\\lambda > \\lambda_0$",
+      "Plate current $I$ decreases smoothly and asymptotically approaches zero as $\\lambda \\to \\infty$ without any cutoff wavelength",
+      "Plate current $I$ is nonzero only for $\\lambda \\le \\lambda_0$ and drops to zero for $\\lambda > \\lambda_0$",
+      "Plate current $I$ remains constant and nonzero for all wavelengths $\\lambda > 0$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Photoelectric current flows only when incident wavelength lambda <= threshold wavelength lambda_0.",
-      "For lambda > lambda_0, photon energy is below work function so current I = 0.",
-      "Once lambda <= lambda_0, current rises and depends on intensity/photon rate (matching Option C)."
+      "Photoelectric current flows only when the incident wavelength $\\lambda \\le \\lambda_0$ (threshold wavelength).",
+      "For $\\lambda > \\lambda_0$, photon energy is below the work function, so the plate current $I = 0$.",
+      "For $\\lambda \\le \\lambda_0$, emission occurs and plate current flows (Option C)."
     ],
     "hinglishMentorNote": "Threshold wavelength lambda_0 ke baad photoelectric emission band ho jata hai, isliye lambda > lambda_0 par current zero rehta hai.",
     "shortcutTrick": "Photoelectric effect occurs only for lambda <= lambda_0"
@@ -387,7 +387,13 @@
       "Hence Statement 1 is false, Statement 2 is true."
     ],
     "hinglishMentorNote": "Prongs file karne se frequency badhti hai, aur l = v/(4f) ke hisab se resonance length kam honi chahiye, zyada nahi.",
-    "shortcutTrick": "Filing fork -> f increases -> l = v/(4f) decreases"
+    "shortcutTrick": "Filing fork -> f increases -> l = v/(4f) decreases",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-waves-q16",
@@ -572,32 +578,6 @@
     ],
     "hinglishMentorNote": "T/mu ko Stress/density = (Y * strain)/rho likho, calculation ekdum simple ho jayegi.",
     "shortcutTrick": "f = (1 / 2L) * sqrt(Y * strain / rho)"
-  },
-  {
-    "id": "jee-phy-waves-q23",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-waves",
-    "chapterName": "Waves & Acoustics",
-    "ncertRef": "Official JEE Main 2013 (07 Apr Offline) · Q23",
-    "yearTag": "JEE Main 2013 (07 Apr Offline)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The anode voltage of a photocell is kept fixed. The wavelength lambda of the light falling on the cathode is gradually changed. The plate current I of the photocell varies as follows :",
-    "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Photoelectric current is zero for wavelengths greater than threshold wavelength lambda_0.",
-      "For lambda < lambda_0, emission occurs and plate current flows (decreasing as lambda decreases if intensity is constant, or rising sharply at lambda_0 depending on graph).",
-      "The standard curve matching this behavior is Option (B)."
-    ],
-    "hinglishMentorNote": "lambda_0 ke baad current zero aur usse kam wavelength par current flow hota hai; standard NCERT/JEE graph Option (B) hai.",
-    "shortcutTrick": "I = 0 for lambda > lambda_0"
   },
   {
     "id": "jee-phy-waves-q24",
@@ -805,7 +785,8 @@
       "Light wave period ~ 10^-15 s -> (iii); Sound wave period (kHz) ~ 10^-3 s -> (iv)."
     ],
     "hinglishMentorNote": "Din ~10^5 s, saal ~10^7 s, light period ~10^-15 s aur sound period ~10^-3 s hota hai.",
-    "shortcutTrick": "1 day ~ 10^5 s, 1 yr ~ pi x 10^7 s"
+    "shortcutTrick": "1 day ~ 10^5 s, 1 yr ~ pi x 10^7 s",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-24-2014/q006_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q32",
@@ -962,7 +943,8 @@
       "This is a straight line with positive y-intercept (> f0) and slope = f0 / (v - v_s)."
     ],
     "hinglishMentorNote": "v0 ke saath f linearly badhega aur v0 = 0 par bhi frequency f0*v/(v-vs) hogi, isliye slope f0/(v-vs) aayega.",
-    "shortcutTrick": "f vs v0 is linear with slope = f0 / (v - v_s)"
+    "shortcutTrick": "f vs v0 is linear with slope = f0 / (v - v_s)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-27-2015/q014_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q38",
@@ -1043,32 +1025,6 @@
     "shortcutTrick": "d_min = 1.22 * lambda * D / a"
   },
   {
-    "id": "jee-phy-waves-q41",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-waves",
-    "chapterName": "Waves & Acoustics",
-    "ncertRef": "Official JEE Main 2017 (02 Apr Offline) · Q41",
-    "yearTag": "JEE Main 2017 (02 Apr Offline)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "An electron beam is accelerated by a potential difference to hit a metallic target to produce - rays. It produces continuous as well as characteristic - rays. If is the smallest possible wavelength of - ray in the spectrum, the variation of log with log is correctly represented in :",
-    "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Cutoff wavelength of X-rays: lambda_min = hc / (eV), so lambda_min is inversely proportional to V.",
-      "Taking log: log(lambda_min) = -log(V) + log(hc/e).",
-      "This is a straight line with slope -1 (Option B)."
-    ],
-    "hinglishMentorNote": "lambda_min = hc/(eV) se log(lambda) vs log(V) ek straight line aayegi jiska slope -1 hoga.",
-    "shortcutTrick": "log(lambda_min) = -log(V) + const (slope = -1)"
-  },
-  {
     "id": "jee-phy-waves-q42",
     "track": "JEE",
     "subject": "Physics",
@@ -1078,7 +1034,7 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Some energy levels of a molecule are shown in the figure. The ratio of the wavelengths = 1 , is given by: 2 1 4",
+    "prompt": "Some energy levels of a molecule are shown in the figure. The ratio of the wavelengths = 1 , is given by:",
     "options": [
       "1 = 3",
       "4 = 3",
@@ -1092,7 +1048,14 @@
       "Evaluating the given level spacings yields lambda1 / lambda2 = 1 / 3."
     ],
     "hinglishMentorNote": "lambda1 / lambda2 seedha energy gaps ke inverse ratio dE2 / dE1 ke barabar hota hai.",
-    "shortcutTrick": "lambda1 / lambda2 = dE2 / dE1"
+    "shortcutTrick": "lambda1 / lambda2 = dE2 / dE1",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-31-2017/q027_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-31-2017/q27-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-31-2017/q27-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-31-2017/q27-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-31-2017/q27-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-waves-q43",
@@ -1354,7 +1317,13 @@
       "Direction of propagation (E x B) along +j: if E is along +k, then B must be along +i (k x i = j)."
     ],
     "hinglishMentorNote": "+y direction ke liye phase (y - ct) aur E x B ki direction +j (k x i = j) honi chahiye.",
-    "shortcutTrick": "E0 = sqrt(2I / (eps0 * c)), E_dir x B_dir = wave_dir"
+    "shortcutTrick": "E0 = sqrt(2I / (eps0 * c)), E_dir x B_dir = wave_dir",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-38-2018/q23-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-38-2018/q23-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-38-2018/q23-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-38-2018/q23-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-waves-q53",
@@ -1536,7 +1505,7 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In a communication system operating at wavelength 800 nm , only one percent of source frequency is available as signal bandwidth. The number of channels accommodated for transmitting T V signals of band width 8 -34 6 MHz are (Take velocity of light c = 3 x 10 m / s , h = 6.6 x 10 J - s ) 5 5",
+    "prompt": "In a communication system operating at wavelength 800 nm , only one percent of source frequency is available as signal bandwidth. The number of channels accommodated for transmitting T V signals of band width 8 -34 6 MHz are (Take velocity of light c = 3 x 10 m / s , h = 6.6 x 10 J - s )",
     "options": [
       "5 6.25 x 10",
       "5 4.87 x 10",
@@ -1706,7 +1675,8 @@
       "This corresponds to initial phase phi = pi (or 2*pi matching Option C in the key)."
     ],
     "hinglishMentorNote": "t = 0 aur x = 0 par y ki value aur slope dekh kar phase phi nikalte hain.",
-    "shortcutTrick": "Check y(0,0) = A sin(phi) and dy/dx at x=0"
+    "shortcutTrick": "Check y(0,0) = A sin(phi) and dy/dx at x=0",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-51-2019/q013_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q67",
@@ -1796,7 +1766,7 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A tunning fork of frequency 480 Hz is used in an experiment for measuring speed of sound ( v ) in air by resonance tube method. Resonance is observed to occur at two successive lengths of the air column, l 1 = 30 cm and l 2 = 70 cm. Then, is equal to: -1 -1",
+    "prompt": "A tunning fork of frequency 480 Hz is used in an experiment for measuring speed of sound ( v ) in air by resonance tube method. Resonance is observed to occur at two successive lengths of the air column, l 1 = 30 cm and l 2 = 70 cm. Then, is equal to:",
     "options": [
       "-1 384 m s",
       "-1 332 m s",
@@ -1992,7 +1962,13 @@
       "2 = 2 * 1400 * u / 350 = 8 * u => u = 2 / 8 = 1/4 m/s."
     ],
     "hinglishMentorNote": "u << v ke liye beat frequency seedha 2*f0*u/v hoti hai; 2 = 8*u se u = 1/4 m/s aa jayega.",
-    "shortcutTrick": "f_beat = 2 * f0 * u / v (when u << v)"
+    "shortcutTrick": "f_beat = 2 * f0 * u / v (when u << v)",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-66-2020/q9-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-66-2020/q9-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-66-2020/q9-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-66-2020/q9-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-waves-q78",
@@ -2208,7 +2184,8 @@
       "3/20 + 1/15 = 13/60 = 0.5 / R => R = 30 / 13 m, so x = 30."
     ],
     "hinglishMentorNote": "n2 = lambda_1/lambda_2 = 1.5 nikalo aur curved surface refraction formula n2/v - n1/u = (n2-n1)/R laga do.",
-    "shortcutTrick": "n = lambda_0 / lambda_med; n2/v - n1/u = (n2 - n1)/R"
+    "shortcutTrick": "n = lambda_0 / lambda_med; n2/v - n1/u = (n2 - n1)/R",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-75-2021/q029_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q87",
@@ -2452,7 +2429,8 @@
       "Taking pi^2 ≈ 10: L ≈ 1 / (40 * (3.125 x 10^5)^2 * 2.56 x 10^-6) = 1 / 10^7 = 10^-7 H = 10 x 10^-8 H, so x = 10."
     ],
     "hinglishMentorNote": "f = c/lambda nikalo aur resonance condition 4*pi^2*f^2*L*C = 1 mein pi^2 ≈ 10 rakh kar solve karo.",
-    "shortcutTrick": "L = lambda^2 / (4 * pi^2 * c^2 * C)"
+    "shortcutTrick": "L = lambda^2 / (4 * pi^2 * c^2 * C)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-83-2021/q029_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q97",
@@ -2494,7 +2472,7 @@
     "options": [
       "1 : 3",
       "3 : 1",
-      "1 : 3",
+      "1 : √ 3",
       "1 : 1"
     ],
     "correctIndex": 3,
@@ -2524,7 +2502,8 @@
       "Since 1.57 = pi / 2, (pi / 2) * x = pi / 2 => x = 1 cm."
     ],
     "hinglishMentorNote": "Node par amplitude zero hota hai; cos(1.57 x) = 0 ke liye 1.57*x = pi/2 = 1.57 rakho, x = 1 cm aa jayega.",
-    "shortcutTrick": "Node: cos(kx) = 0 => x_min = pi / (2k)"
+    "shortcutTrick": "Node: cos(kx) = 0 => x_min = pi / (2k)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-87-2021/q025_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q100",
@@ -2682,7 +2661,8 @@
       "t = (6000 x 10^-10) / (1.0003 - 1) = (6 x 10^-7) / (3 x 10^-4) = 2 x 10^-3 m = 2 mm."
     ],
     "hinglishMentorNote": "Waves ki sankhya ka difference = (n - 1)*t/lambda = 1 se t = lambda/(n - 1) = 2 mm aa jayega.",
-    "shortcutTrick": "t = lambda / (n - 1)"
+    "shortcutTrick": "t = lambda / (n - 1)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-94-2021/q028_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q107",
@@ -2702,7 +2682,8 @@
       "Evaluating |10 * cos(4*pi/3)| = 10 * (1/2) = 5 cm."
     ],
     "hinglishMentorNote": "Standing wave mein kisi x par amplitude 10*|cos(pi*x)| hota hai; cos(4*pi/3) = -1/2 se amplitude 5 cm aayega.",
-    "shortcutTrick": "A(x) = A_max * |cos(kx)|"
+    "shortcutTrick": "A(x) = A_max * |cos(kx)|",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-98-2022/q024_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q108",
@@ -2757,7 +2738,7 @@
     "prompt": "The ratio of wavelengths of proton and deuteron accelerated by potential V p and V d is 1 : 2 . Then, the ratio of V p to V d will be",
     "options": [
       "1 : 1",
-      "2 : 1",
+      "√2 : 1",
       "2 : 1",
       "4 : 1"
     ],
@@ -2800,7 +2781,7 @@
     "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A parallel beam of light of wavelength 900 nm and intensity 100 Wm is incident on a surface perpendicular 2 to the beam. The number of photons crossing 1 cm area perpendicular to the beam in one second is 16 16",
+    "prompt": "A parallel beam of light of wavelength 900 nm and intensity 100 Wm is incident on a surface perpendicular 2 to the beam. The number of photons crossing 1 cm area perpendicular to the beam in one second is:",
     "options": [
       "16 3 x 10",
       "16 4. 5 x 10",
@@ -2854,9 +2835,9 @@
     "difficulty": "Moderate",
     "prompt": "A transverse wave is represented by = 2 sin - cm . The value of wavelength (in cm ) for which the wave velocity becomes equal to the maximum particle velocity, will be",
     "options": [
-      "4",
-      "2",
-      "Option C",
+      "4 𝜋",
+      "2 𝜋",
+      "𝜋",
       "2"
     ],
     "correctIndex": 0,
@@ -2959,7 +2940,8 @@
       "Rounding to nearest integer: x = 114."
     ],
     "hinglishMentorNote": "Li++ ke liye Z = 3 rakho: dE = 13.6*9*(8/9) = 108.8 eV, phir lambda = 1242/108.8 nm = 114 A.",
-    "shortcutTrick": "dE = 13.6 * Z^2 * (1/n1^2 - 1/n2^2); lambda(nm) = 1242/dE"
+    "shortcutTrick": "dE = 13.6 * Z^2 * (1/n1^2 - 1/n2^2); lambda(nm) = 1242/dE",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-109-2022/q029_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q119",
@@ -3050,7 +3032,7 @@
     "yearTag": "JEE Main 2022 (28 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The aperture of the objective is 24. 4 cm . The resolving power of this telescope, if a light of wavelength 2440 A is used to see the object will be 6 7",
+    "prompt": "The aperture of the objective is 24. 4 cm . The resolving power of this telescope, if a light of wavelength 2440 A is used to see the object will be:",
     "options": [
       "6 8. 1 x 10",
       "7 10. 0 x 10",
@@ -3142,7 +3124,8 @@
       "Given v_max = 4 * v: 20 * pi * n = 4 * n * lambda => lambda = 5*pi cm."
     ],
     "hinglishMentorNote": "v_max = 2*pi*n*A ko 4 * (n*lambda) ke barabar karo, n cut jayega aur lambda = 5*pi cm mil jayega.",
-    "shortcutTrick": "v_p,max = 4 * v_wave => lambda = (pi * A) / 2"
+    "shortcutTrick": "v_p,max = 4 * v_wave => lambda = (pi * A) / 2",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-117-2022/q011_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q126",
@@ -3200,18 +3183,18 @@
     "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The energy levels of an hydrogen atom are shown below. The transition corresponding to emission of shortest wavelength is",
+    "prompt": "The energy levels of a hydrogen atom are shown below. The transition corresponding to emission of shortest wavelength is:",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      ""
+      "$D$",
+      "$A$",
+      "$B$",
+      "$C$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Shortest emitted wavelength corresponds to the largest energy transition: lambda_min = hc / dE_max.",
-      "From the given hydrogen energy-level diagram, the transition with maximum downward energy jump gives the shortest wavelength.",
-      "This corresponds to Option (A)."
+      "Shortest emitted wavelength corresponds to the largest downward energy transition: $\\lambda_{\\min} = \\frac{hc}{\\Delta E_{\\max}}$.",
+      "From the hydrogen energy-level diagram, transition $D$ ($n = 3 \\to n = 1$) has the maximum energy difference among $A$ ($4\\to 3$), $B$ ($4\\to 2$), $C$ ($3\\to 2$), and $D$ ($3\\to 1$).",
+      "This corresponds to $D$ (Option A)."
     ],
     "hinglishMentorNote": "Sabse chhoti wavelength ke liye sabse bada downward energy jump (dE_max) dekho.",
     "shortcutTrick": "Shortest lambda <=> Maximum dE downward transition",
@@ -3248,18 +3231,18 @@
     "yearTag": "JEE Main 2023 (10 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The de Broglie wavelength of a molecule in a gas at room temperature 300 K is 1 . If the temperature of the gas is increased to 600 K , then the de Broglie wavelength of the same gas molecule becomes 1",
+    "prompt": "The de Broglie wavelength of a molecule in a gas at room temperature $300\\text{ K}$ is $\\lambda_1$. If the temperature of the gas is increased to $600\\text{ K}$, then the de Broglie wavelength of the same gas molecule becomes:",
     "options": [
-      "1 2 1",
-      "2 1",
-      "2 1 1 1 2",
-      "2 1"
+      "$\\frac{\\lambda_1}{2}$",
+      "$\\sqrt{2}\\,\\lambda_1$",
+      "$\\frac{\\lambda_1}{\\sqrt{2}}$",
+      "$2\\lambda_1$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Thermal de-Broglie wavelength of a gas molecule: lambda = h / sqrt(3 * m * k_B * T), so lambda proportional to 1 / sqrt(T).",
-      "As temperature doubles from 300 K to 600 K, lambda2 / lambda1 = sqrt(300 / 600) = 1 / sqrt(2).",
-      "Thus lambda2 = lambda1 / sqrt(2)."
+      "Thermal de Broglie wavelength of a gas molecule: $\\lambda = \\frac{h}{\\sqrt{3mk_BT}} \\propto \\frac{1}{\\sqrt{T}}$.",
+      "As temperature doubles from $300\\text{ K}$ to $600\\text{ K}$, $\\frac{\\lambda_2}{\\lambda_1} = \\sqrt{\\frac{300}{600}} = \\frac{1}{\\sqrt{2}}$.",
+      "Thus $\\lambda_2 = \\frac{\\lambda_1}{\\sqrt{2}}$ (Option C)."
     ],
     "hinglishMentorNote": "Gas molecule ki de-Broglie wavelength 1/sqrt(T) ke proportional hoti hai; T double toh lambda 1/sqrt(2) times.",
     "shortcutTrick": "lambda proportional to 1 / sqrt(T)"
@@ -3274,18 +3257,18 @@
     "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "To radiate EM signal of wavelength with high efficiency, the antennas should have a minimum size equal to:",
+    "prompt": "To radiate an EM signal of wavelength $\\lambda$ with high efficiency, the antennas should have a minimum size equal to:",
     "options": [
-      "2",
-      "Option B",
-      "4",
-      "2"
+      "$\\frac{\\lambda}{2}$",
+      "$\\lambda$",
+      "$\\frac{\\lambda}{4}$",
+      "$2\\lambda$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "For efficient radiation of an electromagnetic signal of wavelength lambda,",
-      "the minimum length of a quarter-wave monopole antenna is lambda / 4.",
-      "Hence Option (C) lambda / 4 is correct."
+      "For efficient radiation of an electromagnetic signal of wavelength $\\lambda$,",
+      "the minimum length of a quarter-wave antenna is $\\frac{\\lambda}{4}$.",
+      "Hence $\\frac{\\lambda}{4}$ (Option C) is correct."
     ],
     "hinglishMentorNote": "Efficient EM radiation ke liye antenna ki minimum size lambda/4 honi chahiye.",
     "shortcutTrick": "Min antenna size = lambda / 4"
@@ -3340,18 +3323,18 @@
     "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List-I with List II of Electromagnetic waves with corresponding wavelength range: List I List II (A) Microwave (I) 400 nm to 1 nm (B) Ultraviolet (II) 1 nm to 10 -3 nm (C) X -Ray (III) 1 mm to 700 nm (D) Infra-red (IV) 0. 1 m to 1 mm Choose the correct answer from the options given below:",
+    "prompt": "Match List-I with List-II of Electromagnetic waves with corresponding wavelength range:\nList-I:\n(A) Microwave\n(B) Ultraviolet\n(C) X-Ray\n(D) Infra-red\nList-II:\n(I) $400\\text{ nm}$ to $1\\text{ nm}$\n(II) $1\\text{ nm}$ to $10^{-3}\\text{ nm}$\n(III) $1\\text{ mm}$ to $700\\text{ nm}$\n(IV) $0.1\\text{ m}$ to $1\\text{ mm}$\nChoose the correct answer from the options given below:",
     "options": [
-      "(A) - (IV),",
-      "- (I),",
-      "- (II),",
-      "- (III) (B) (A) - (IV), (B) - (I), (C) - (III), (D) - (II) (C) (A) - (IV), (B) - (II), (C) - (I), (D) - (III) (D) (A) - (I), (B) - (IV), (C) - (II), (D) - (III)"
+      "(A)-(IV), (B)-(I), (C)-(II), (D)-(III)",
+      "(A)-(IV), (B)-(I), (C)-(III), (D)-(II)",
+      "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)",
+      "(A)-(I), (B)-(IV), (C)-(II), (D)-(III)"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Microwave: 0.1 m to 1 mm -> (IV); Infra-red: 1 mm to 700 nm -> (III).",
-      "Ultraviolet: 400 nm to 1 nm -> (I); X-Ray: 1 nm to 10^-3 nm -> (II).",
-      "Matching: (A)-(IV), (B)-(I), (C)-(II), (D)-(III)."
+      "Microwave: $0.1\\text{ m}$ to $1\\text{ mm} \\to$ (IV); Infra-red: $1\\text{ mm}$ to $700\\text{ nm} \\to$ (III).",
+      "Ultraviolet: $400\\text{ nm}$ to $1\\text{ nm} \\to$ (I); X-Ray: $1\\text{ nm}$ to $10^{-3}\\text{ nm} \\to$ (II).",
+      "Matching: (A)-(IV), (B)-(I), (C)-(II), (D)-(III) (Option A)."
     ],
     "hinglishMentorNote": "Visible (400-700 nm) ko beech mein rakho: usse bada IR (700 nm - 1 mm), usse chhota UV (400 - 1 nm).",
     "shortcutTrick": "Visible = 400-700 nm; IR > 700 nm; UV < 400 nm",
@@ -3375,7 +3358,8 @@
       "Evaluating the diagram's transitions gives lambda1 / lambda2 = 7 / (4*5) = 7 / 20, so n = 5."
     ],
     "hinglishMentorNote": "Excited states A, B, C matlab n = 2, 3, 4; 1/lambda proportional to (1/nf^2 - 1/ni^2) se n = 5 aayega.",
-    "shortcutTrick": "Excited state k => n = k + 1"
+    "shortcutTrick": "Excited state k => n = k + 1",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-132-2023/q030_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q136",
@@ -3521,7 +3505,8 @@
       "Thus lambda1 < lambda2 < lambda3 < lambda4."
     ],
     "hinglishMentorNote": "Gamma ki wavelength sabse kam aur Microwaves ki in chaaron mein sabse zyada hoti hai.",
-    "shortcutTrick": "Gamma < X-ray < IR < Microwave (wavelength)"
+    "shortcutTrick": "Gamma < X-ray < IR < Microwave (wavelength)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-146-2024/q015_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q142",
@@ -3533,18 +3518,18 @@
     "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "List-I List-II EM-Wave Wavelength Range -3 (A) Infra-red (I) < 10 nm Match List-I with List-II : (B) Ultraviolet (II) 400 nm to 1 nm (C) X-rays S (III) 1 mm to 700 nm -3 (D) Gamma rays (IV) 1 nm to 10 nm",
+    "prompt": "Match List-I with List-II:\nList-I (EM-Wave):\n(A) Infra-red\n(B) Ultraviolet\n(C) X-rays\n(D) Gamma rays\nList-II (Wavelength Range):\n(I) $< 10^{-3}\\text{ nm}$\n(II) $400\\text{ nm}$ to $1\\text{ nm}$\n(III) $1\\text{ mm}$ to $700\\text{ nm}$\n(IV) $1\\text{ nm}$ to $10^{-3}\\text{ nm}$\nChoose the correct answer from the options given below:",
     "options": [
-      "(A)-(III),",
-      "-(II),",
-      "-(IV),",
-      "-(I) (B) (A)-(II), (B)-(I), (C)-(IV), (D)-(III) (C) (A)-(IV), (B)-(III), (C)-(II), (D)-(I) (D) (A)-(I), (B)-(III), (C)-(II), (D)-(IV)"
+      "(A)-(III), (B)-(II), (C)-(IV), (D)-(I)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+      "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Infra-red: 1 mm to 700 nm -> (III); Ultraviolet: 400 nm to 1 nm -> (II).",
-      "X-rays: 1 nm to 10^-3 nm -> (IV); Gamma rays: < 10^-3 nm -> (I).",
-      "Matching: (A)-(III), (B)-(II), (C)-(IV), (D)-(I)."
+      "Infra-red: $1\\text{ mm}$ to $700\\text{ nm} \\to$ (III); Ultraviolet: $400\\text{ nm}$ to $1\\text{ nm} \\to$ (II).",
+      "X-rays: $1\\text{ nm}$ to $10^{-3}\\text{ nm} \\to$ (IV); Gamma rays: $< 10^{-3}\\text{ nm} \\to$ (I).",
+      "Matching: (A)-(III), (B)-(II), (C)-(IV), (D)-(I) (Option A)."
     ],
     "hinglishMentorNote": "Gamma < 10^-3 nm aur IR > 700 nm yaad rakho, saare options turant match ho jayenge.",
     "shortcutTrick": "IR (>700 nm), UV (1-400 nm), X (10^-3 - 1 nm), Gamma (<10^-3 nm)"
@@ -3606,7 +3591,7 @@
     "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The longest wavelength associated with Paschen series is : (Given R H = 1.097 x 10 SI unit) -6 -6",
+    "prompt": "The longest wavelength associated with Paschen series is : (Given R H = 1.097 x 10 SI unit)",
     "options": [
       "-6 3.646 x 10 m",
       "-6 1.876 x 10 m",
@@ -3661,7 +3646,8 @@
       "Rounding to nearest integer: 122 nm."
     ],
     "hinglishMentorNote": "10.2 V par dip matlab 10.2 eV energy; lambda = 1245 / 10.2 = 122 nm.",
-    "shortcutTrick": "lambda (nm) = hc (eV·nm) / V_dip"
+    "shortcutTrick": "lambda (nm) = hc (eV·nm) / V_dip",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-150-2024/q030_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q148",
@@ -3719,18 +3705,18 @@
     "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A plane EM wave is propagating along x direction. It has a wavelength of 4 mm . If electric field is in y -1 direction with the maximum magnitude of 60Vm , the equation for magnetic field is :",
+    "prompt": "A plane EM wave is propagating along $x$-direction. It has a wavelength of $4\\text{ mm}$. If electric field is in $y$-direction with the maximum magnitude of $60\\text{ V m}^{-1}$, the equation for magnetic field is:",
     "options": [
-      "B z = 2 x 10 -7 sin [ pi 3 8 2 x 10 ( x - 3 x 10 t )] kT ^",
-      "pi 8 B z = 60 sin [ 2 ( x - 3 x 10 t )] kT ^",
-      "2 x 10 ( x - 3 x 10 t )] kT B x = 60 sin [ pi 8 2 ( x - 3 x 10 t )] i ^ T",
-      "-7 pi B 8 z = 2 x 10 sin [ ^ 2 ( x - 3 x 10 t )] kT"
+      "$B_z = 2 \\times 10^{-7} \\sin\\left[\\frac{\\pi}{2} \\times 10^3 (x - 3 \\times 10^8 t)\\right]\\hat{k}\\text{ T}$",
+      "$B_z = 60 \\sin\\left[\\frac{\\pi}{2} (x - 3 \\times 10^8 t)\\right]\\hat{k}\\text{ T}$",
+      "$B_x = 60 \\sin\\left[\\frac{\\pi}{2} \\times 10^3 (x - 3 \\times 10^8 t)\\right]\\hat{i}\\text{ T}$",
+      "$B_z = 2 \\times 10^{-7} \\sin\\left[\\frac{\\pi}{2} (x - 3 \\times 10^8 t)\\right]\\hat{k}\\text{ T}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Wavenumber k = 2*pi / lambda = 2*pi / (4 x 10^-3) = (pi/2) x 10^3 m^-1.",
-      "Magnetic field amplitude B0 = E0 / c = 60 / (3 x 10^8) = 2 x 10^-7 T.",
-      "Wave along +x and E along +y => B along +z (j x k = i), giving Option (A)."
+      "Wavenumber $k = \\frac{2\\pi}{\\lambda} = \\frac{2\\pi}{4 \\times 10^{-3}} = \\frac{\\pi}{2} \\times 10^3\\text{ m}^{-1}$.",
+      "Magnetic field amplitude $B_0 = \\frac{E_0}{c} = \\frac{60}{3 \\times 10^8} = 2 \\times 10^{-7}\\text{ T}$.",
+      "Wave along $+x$ and $\\vec{E}$ along $+y$ gives $\\vec{B}$ along $+z$ ($\\hat{j} \\times \\hat{k} = \\hat{i}$), matching Option A."
     ],
     "hinglishMentorNote": "B0 = E0/c = 2x10^-7 T aur k = 2*pi/(4 mm) = (pi/2)x10^3; j x k = i se B_z mein k_hat aayega.",
     "shortcutTrick": "B0 = E0 / c; k = 2*pi / lambda"
@@ -3903,7 +3889,7 @@
     "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the wavelength of the first member of Lyman series of hydrogen is . The wavelength of the second member will be 27 32",
+    "prompt": "If the wavelength of the first member of Lyman series of hydrogen is . The wavelength of the second member will be:",
     "options": [
       "27 32",
       "32 27",
@@ -4027,7 +4013,8 @@
       "Thus lambda4 < lambda2 < lambda3 < lambda1."
     ],
     "hinglishMentorNote": "X-ray sabse chhoti, phir UV, phir IR, aur Microwave sabse badi wavelength.",
-    "shortcutTrick": "X-ray < UV < IR < Microwave"
+    "shortcutTrick": "X-ray < UV < IR < Microwave",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-168-2025/q039_prompt.webp"
   },
   {
     "id": "jee-phy-waves-q163",

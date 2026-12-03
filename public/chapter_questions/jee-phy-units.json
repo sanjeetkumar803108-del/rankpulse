@@ -35,7 +35,7 @@
     "yearTag": "JEE Main 2003",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Dimension of u , where symbols have their usual meaning, are 0 0",
+    "prompt": "Dimension of u , where symbols have their usual meaning, are:",
     "options": [
       "0 0 [ L -1 T ]",
       "2 [ L -2 T ]",
@@ -61,7 +61,7 @@
     "yearTag": "JEE Main 2004",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Which one of the following represents the correct dimensions of the coefficient of viscosity? -1 -2 -1",
+    "prompt": "Which one of the following represents the correct dimensions of the coefficient of viscosity?",
     "options": [
       "-1 -2 ML T",
       "-1 MLT",
@@ -107,7 +107,8 @@
       "By symmetry and mass distribution, COM lies at distance 4L/3 from C."
     ],
     "hinglishMentorNote": "Bina ghoome seedha chalne (pure translation) ke liye force ko hamesha Centre of Mass se pass hona padta hai.",
-    "shortcutTrick": "Pure translation ⇒ Line of action of F passes through COM."
+    "shortcutTrick": "Pure translation ⇒ Line of action of F passes through COM.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-3-2005/q023_prompt.webp"
   },
   {
     "id": "jee-phy-units-q5",
@@ -237,7 +238,8 @@
       "2.1 × 10⁻³: power of 10 is ignored → 2."
     ],
     "hinglishMentorNote": "Decimal ke baad shuru ke zeros (leading zeros) count nahi hote, aur 10 ki power ko sig figs mein nahi ginte.",
-    "shortcutTrick": "23.023 (5), 0.0003 (1), 2.1×10⁻³ (2)."
+    "shortcutTrick": "23.023 (5), 0.0003 (1), 2.1×10⁻³ (2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-8-2010/q001_prompt.webp"
   },
   {
     "id": "jee-phy-units-q10",
@@ -432,7 +434,7 @@
     "yearTag": "JEE Main 2013 (07 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let [ 0 ] denote the dimensional formula of the permittivity of vacuum. If M = mass, L = length, T = time and A = electric current, then : -1 2 -1 -2 -1 2 -1",
+    "prompt": "Let [ 0 ] denote the dimensional formula of the permittivity of vacuum. If M = mass, L = length, T = time and A = electric current, then :",
     "options": [
       "-1 2 -1 -2 [ 0 ] = [ M L T A ]",
       "-1 2 -1 [ 0 ] = [ M L T A ]",
@@ -478,33 +480,8 @@
       "Its value (~2.8 × 10⁻¹⁵ m) is the classical electron radius."
     ],
     "hinglishMentorNote": "Electrostatic energy e²/(4πε₀r) ko mc² ke barabar rakhne par jo r milta hai, wahi length ka dimension aur atomic/nuclear scale deta hai.",
-    "shortcutTrick": "e²/(4πε₀mc²) has dimension [L] (classical electron radius)."
-  },
-  {
-    "id": "jee-phy-units-q19",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-units",
-    "chapterName": "Units, Dimensions & Errors",
-    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q19",
-    "yearTag": "JEE Main 2013 (22 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The dimensions of angular momentum, latent heat and capacitance are, respectively. 2 1 2 2 -2 -2 2 2 -2 2 -2 4 2",
-    "options": [
-      "2 1 2 2 -2 -2 2 ML T A , L T , M -1 L T",
-      "2 -2 2 -2 4 2 2 ML T , L T , M -1 L T A",
-      "2 -1 2 -2 2 2 ML T , L T , ML TA",
-      "2 -1 2 -2 -2 4 ML T , L T , M -1 2 L T A"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Angular momentum L = mvr → [ML²T⁻¹].",
-      "Latent heat L_h = Q/m → [L²T⁻²].",
-      "Capacitance C = Q² / (2U) → [A²T² / ML²T⁻²] = [M⁻¹L⁻²T⁴A²]."
-    ],
-    "hinglishMentorNote": "Latent heat mein mass kat jata hai ([L²T⁻²]), aur Capacitance ke liye C = Q²/2U use karna sabse aasaan hai.",
-    "shortcutTrick": "L = [ML²T⁻¹], Latent heat = [L²T⁻²], C = [M⁻¹L⁻²T⁴A²]."
+    "shortcutTrick": "e²/(4πε₀mc²) has dimension [L] (classical electron radius).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-16-2013/q001_prompt.webp"
   },
   {
     "id": "jee-phy-units-q20",
@@ -595,12 +572,12 @@
     "yearTag": "JEE Main 2015 (10 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Diameter of a steel ball is measured using a Vernier calipers which has divisions of 0.1 cm on its main scale (MS) and 10 divisions of its Vernier scale (VS) match 9 divisions on the main scale. Three such measurements for a ball are given as: S.No. MS (cm) VS divisions 1. 0.5 8 2. 0.5 4 3. 0.5 6 If the zero error is - 0.03 cm, then mean corrected diameter is:",
+    "prompt": "Diameter of a steel ball is measured using a Vernier calipers which has divisions of $0.1\\text{ cm}$ on its main scale (MS) and $10$ divisions of its Vernier scale (VS) match $9$ divisions on the main scale. Three such measurements for a ball are given as:\n\nS.No. | MS (cm) | VS divisions\n1. | 0.5 | 8\n2. | 0.5 | 4\n3. | 0.5 | 6\n\nIf the zero error is $-0.03\\text{ cm}$, then mean corrected diameter is:",
     "options": [
-      "0. 53 cm",
-      "0. 56 cm",
-      "0. 59 cm",
-      "0. 52 cm"
+      "$0.53\\text{ cm}$",
+      "$0.56\\text{ cm}$",
+      "$0.59\\text{ cm}$",
+      "$0.52\\text{ cm}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -716,32 +693,6 @@
     "shortcutTrick": "Stress ∝ L³/L² = L ⇒ factor = 9."
   },
   {
-    "id": "jee-phy-units-q28",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-units",
-    "chapterName": "Units, Dimensions & Errors",
-    "ncertRef": "Official JEE Main 2017 (08 Apr Online) · Q28",
-    "yearTag": "JEE Main 2017 (08 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Time ( T ) , velocity ( C ) and angular momentum ( h ) are chosen as fundamental quantities instead of mass, length and time. In terms of these, the dimensions of mass would be:",
-    "options": [
-      "[M] = [ T -1 C -2 h ]",
-      "[ M ] = [ T -1 C 2 h ]",
-      "[M] = [ T -1 C -2 h -1 ]",
-      "[ M ] = [ TC -2 h ]"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Angular momentum h = mvr ⇒ [m] = [h / (vr)] = [h / (C · CT)].",
-      "Here r has dimensions of [C · T].",
-      "Thus [M] = [T⁻¹C⁻²h]."
-    ],
-    "hinglishMentorNote": "h = mvr mein r ki jagah [C·T] aur v ki jagah [C] rakho, mass M turant [T⁻¹C⁻²h] nikal aayega.",
-    "shortcutTrick": "[M] = [h / (C²T)] = [T⁻¹C⁻²h]."
-  },
-  {
     "id": "jee-phy-units-q29",
     "track": "JEE",
     "subject": "Physics",
@@ -803,12 +754,12 @@
     "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The relative error in the determination of the surface area of a sphere is alpha . Then the relative error in the determination of its volume is 2 2",
+    "prompt": "The relative error in the determination of the surface area of a sphere is $\\alpha$. Then the relative error in the determination of its volume is:",
     "options": [
-      "2 3 alpha",
-      "2 3 alpha",
-      "3 2 alpha",
-      "alpha"
+      "$2\\alpha$",
+      "$\\frac{2}{3}\\alpha$",
+      "$\\frac{3}{2}\\alpha$",
+      "$\\alpha$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -855,7 +806,7 @@
     "yearTag": "JEE Main 2018 (15 Apr)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The relative error in the determination of the surface area of a sphere is alpha . The relative error in the determination of its volume is 3 2",
+    "prompt": "The relative error in the determination of the surface area of a sphere is alpha . The relative error in the determination of its volume is:",
     "options": [
       "3 2 alpha",
       "2 3 alpha",
@@ -961,7 +912,8 @@
       "Since initial KE = 0, final KE = 6.5 J, which is option (3)."
     ],
     "hinglishMentorNote": "Force-displacement graph ka area seedha Kinetic Energy mein change deta hai (Work-Energy Theorem).",
-    "shortcutTrick": "KE = Area under F-x graph = 6.5 J."
+    "shortcutTrick": "KE = Area under F-x graph = 6.5 J.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q003_prompt.webp"
   },
   {
     "id": "jee-phy-units-q38",
@@ -990,38 +942,6 @@
     "shortcutTrick": "% error in g = (0.1/55 + 2×1/30) × 100% ≈ 6.8%."
   },
   {
-    "id": "jee-phy-units-q39",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-units",
-    "chapterName": "Units, Dimensions & Errors",
-    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 2) · Q39",
-    "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If Surface tension ( S ) , Moment of Inertia ( I ) and Planck's constant ( h ) , were to be taken as the fundamental units, the dimensional formula for linear momentum would be: 1 / 2 1 / 2 0 1 / 2 3 / 2 - 1",
-    "options": [
-      "1 / 2 1 / 2 0 S I h",
-      "1 / 2 3 / 2 - 1 S I h",
-      "3 / 2 1 / 2 0 S I h",
-      "1 / 2 1 / 2 - 1 S I h"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Dimensions: [S] = [MT⁻²], [I] = [ML²], [h] = [ML²T⁻¹].",
-      "Multiply S and I: [S · I] = [M²L²T⁻²] = [p²].",
-      "Taking square root gives [p] = [S¹/² I¹/² h⁰]."
-    ],
-    "hinglishMentorNote": "S aur I ko multiply karte hi [M²L²T⁻²] milta hai, jiska under-root seedha momentum [MLT⁻¹] hai—h ki zaroorat hi nahi padi!",
-    "shortcutTrick": "√(S · I) = √(MT⁻² · ML²) = MLT⁻¹ = [p].",
-    "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-40-2019/q3-opt0.webp",
-      "/jee_main_pyqs_imgs/jee-main-40-2019/q3-opt1.webp",
-      "/jee_main_pyqs_imgs/jee-main-40-2019/q3-opt2.webp",
-      "/jee_main_pyqs_imgs/jee-main-40-2019/q3-opt3.webp"
-    ]
-  },
-  {
     "id": "jee-phy-units-q40",
     "track": "JEE",
     "subject": "Physics",
@@ -1031,12 +951,12 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two magnetic dipoles X and Y are placed at a separation d , with their axes perpendicular to each other. The dipole moment of Y is twice that of X . A particle of charge q is passing through their mid-point P , at angle o theta = 45 with the horizontal line, as shown in figure. What would be the magnitude of force on the particle at that instant? ( d is much larger than the dimension of the dipole) u M",
+    "prompt": "Two magnetic dipoles $X$ and $Y$ are placed at a separation $d$, with their axes perpendicular to each other. The dipole moment of $Y$ is twice that of $X$. A particle of charge $q$ is passing through their mid-point $P$, at angle $\\theta = 45^\\circ$ with the horizontal line, as shown in figure. What would be the magnitude of force on the particle at that instant? ($d$ is much larger than the dimension of the dipole)",
     "options": [
-      "0",
-      "u M 2 0 x q 4 pi d 3 2",
-      "u 0 M 4 pi d 3 x q 2",
-      "2 u 0 2 M x q 4 pi d 3 2"
+      "$0$",
+      "$\\frac{\\mu_0 (2M)}{4\\pi d^3} \\sqrt{2}\\,qv$",
+      "$\\frac{\\mu_0 M}{4\\pi d^3} \\sqrt{2}\\,qv$",
+      "$2\\sqrt{2}\\,\\frac{\\mu_0 M}{4\\pi d^3} qv$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -1045,7 +965,8 @@
       "Net B is at 45° along velocity v, so F = q(v × B) = 0."
     ],
     "hinglishMentorNote": "Dono perpendicular magnetic fields equal magnitude ke hain, toh net B 45° par hoga—velocity ke parallel hone se magnetic force zero!",
-    "shortcutTrick": "B_X = B_Y ⇒ B_net at 45° ∥ v ⇒ F = qvB sin0° = 0."
+    "shortcutTrick": "B_X = B_Y ⇒ B_net at 45° ∥ v ⇒ F = qvB sin0° = 0.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-40-2019/q022_prompt.webp"
   },
   {
     "id": "jee-phy-units-q41",
@@ -1110,7 +1031,7 @@
     "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A massless spring ( k = 800 N/m), attached with a mass (500 g) is completely immersed in 1 kg of water. The spring is stretched by 2 cm and released so that it starts vibrating. What would be the order of magnitude of the change in the temperature of water when the vibrations stop completely? (Assume that the water container and spring receive negligible heat and specific heat of mass = 400 J/kg K, specific heat of water = 4184 J/kg K ) -5 -1",
+    "prompt": "A massless spring ( k = 800 N/m), attached with a mass (500 g) is completely immersed in 1 kg of water. The spring is stretched by 2 cm and released so that it starts vibrating. What would be the order of magnitude of the change in the temperature of water when the vibrations stop completely? (Assume that the water container and spring receive negligible heat and specific heat of mass = 400 J/kg K, specific heat of water = 4184 J/kg K )",
     "options": [
       "-5 10 K",
       "-1 10 K",
@@ -1273,7 +1194,7 @@
     "yearTag": "JEE Main 2019 (11 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If speed (V), acceleration (A) and force (F) are considered as fundamental units, the dimension of Young's modulus will be : -2 2 -2 -2 2 2",
+    "prompt": "If speed (V), acceleration (A) and force (F) are considered as fundamental units, the dimension of Young's modulus will be :",
     "options": [
       "-2 2 -2 V A F",
       "-2 2 2 V A F",
@@ -1357,21 +1278,22 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Which of the following combinations has the dimension of electrical resistance 0 is the permittivity of vacuum and u 0 is the permeability of vacuum)? 0",
+    "prompt": "Which of the following combinations has the dimension of electrical resistance ($\\varepsilon_0$ is the permittivity of vacuum and $\\mu_0$ is the permeability of vacuum)?",
     "options": [
-      "0 u 0",
-      "0 u 0",
-      "u 0 0",
-      "u 0 0"
+      "$\\frac{\\varepsilon_0}{\\mu_0}$",
+      "$\\sqrt{\\frac{\\varepsilon_0}{\\mu_0}}$",
+      "$\\frac{\\mu_0}{\\varepsilon_0}$",
+      "$\\sqrt{\\frac{\\mu_0}{\\varepsilon_0}}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "The ratio √(μ₀ / ε₀) equals the impedance of free space Z₀.",
-      "Its SI unit is Ohm (Ω), which is the unit of electrical resistance.",
-      "Hence √(μ₀ / ε₀) has the dimension of resistance."
+      "The ratio $\\sqrt{\\mu_0 / \\varepsilon_0}$ equals the impedance of free space $Z_0$.",
+      "Its SI unit is Ohm ($\\Omega$), which is the unit of electrical resistance.",
+      "Hence $\\sqrt{\\frac{\\mu_0}{\\varepsilon_0}}$ has the dimension of resistance (Option D)."
     ],
     "hinglishMentorNote": "√(μ₀/ε₀) ≈ 377 Ω hota hai, jo free space ka electrical resistance (impedance) hai.",
-    "shortcutTrick": "[√(μ₀/ε₀)] = [Resistance]."
+    "shortcutTrick": "[√(μ₀/ε₀)] = [Resistance].",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-51-2019/q001_prompt.webp"
   },
   {
     "id": "jee-phy-units-q53",
@@ -1449,7 +1371,13 @@
       "In terms of F, A, V: [Y] = [FA⁻¹V⁰]."
     ],
     "hinglishMentorNote": "Young's modulus ka matlab hi Force per unit Area hai, toh V ki zaroorat hi nahi—seedha FA⁻¹V⁰!",
-    "shortcutTrick": "[Y] = [F/A] = [FA⁻¹V⁰]."
+    "shortcutTrick": "[Y] = [F/A] = [FA⁻¹V⁰].",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-55-2020/q1-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-55-2020/q1-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-55-2020/q1-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-55-2020/q1-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-units-q56",
@@ -1487,7 +1415,7 @@
     "yearTag": "JEE Main 2020 (02 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If momentum (P) , area (A) and time (T) are taken to be the fundamental quantities then the dimensional formula for energy is : -2 -1",
+    "prompt": "If momentum (P) , area (A) and time (T) are taken to be the fundamental quantities then the dimensional formula for energy is :",
     "options": [
       "-2 [ P 2 AT ]",
       "-1 [ PA T -1 ]",
@@ -1565,7 +1493,7 @@
     "yearTag": "JEE Main 2020 (04 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Dimensional formula for thermal conductivity is (here K denotes the temperature): -2 -2 -2",
+    "prompt": "Dimensional formula for thermal conductivity is (here K denotes the temperature):",
     "options": [
       "-2 MLT K",
       "-2 -2 MLT K",
@@ -1580,32 +1508,6 @@
     ],
     "hinglishMentorNote": "dQ/dt = kA(ΔT/Δx) se k nikalo—Power [ML²T⁻³] ko A·(K/L) se divide karne par [MLT⁻³K⁻¹] milta hai.",
     "shortcutTrick": "[k] = [Power / (L · K)] = [MLT⁻³K⁻¹]."
-  },
-  {
-    "id": "jee-phy-units-q61",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-units",
-    "chapterName": "Units, Dimensions & Errors",
-    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q61",
-    "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A quantity x is given by ( 1 F v 2 / W L 4 ) in terms of moment of inertia I , force F , velocity v , work W and length L . The dimensional formula for x is same as that of :",
-    "options": [
-      "planck's constant",
-      "force constant",
-      "energy density",
-      "coefficient of viscosity"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "[x] = [I F v²] / [W L⁴] = ([ML²][MLT⁻²][L²T⁻²]) / ([ML²T⁻²][L⁴]).",
-      "Canceling [ML²T⁻²] (since [W] = [ML²T⁻²]) leaves [MLT⁻²] / [L²].",
-      "[x] = [ML⁻¹T⁻²], which is the dimension of energy density (or pressure)."
-    ],
-    "hinglishMentorNote": "I·v² aur W·L² ke terms cancel karne par F/L² bachta hai, jo Pressure ya Energy Density ka dimension hai.",
-    "shortcutTrick": "[x] = [F / L²] = [ML⁻¹T⁻²] = Energy density."
   },
   {
     "id": "jee-phy-units-q62",
@@ -1896,32 +1798,6 @@
     "shortcutTrick": "[αβ] = [S] = [k] and [β] ≠ [1] ⇒ [α] ≠ [k]."
   },
   {
-    "id": "jee-phy-units-q74",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-units",
-    "chapterName": "Units, Dimensions & Errors",
-    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 2) · Q74",
-    "yearTag": "JEE Main 2021 (20 Jul Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If time ( t ), velocity ( v ), and angular momentum ( l ) are taken as the fundamental units. Then the dimension of mass ( m ) in terms of t , v and l is:",
-    "options": [
-      "[ t -1 v 1 l -2 ]",
-      "[ t 1 v 2 l -1 ]",
-      "[ t -2 v -1 l 1 ]",
-      "[ t -1 v -2 l 1 ]"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Angular momentum l = m v r, where r has dimensions [v · t].",
-      "Thus l = m v² t ⇒ m = l / (v² t).",
-      "[m] = [t⁻¹ v⁻² l¹]."
-    ],
-    "hinglishMentorNote": "l = mvr mein r = vt rakh do, mass m turant [t⁻¹v⁻²l¹] nikal aayega.",
-    "shortcutTrick": "l = m v (vt) ⇒ m = t⁻¹ v⁻² l."
-  },
-  {
     "id": "jee-phy-units-q75",
     "track": "JEE",
     "subject": "Physics",
@@ -1939,7 +1815,8 @@
       "Hence Student 1 obtains the minimum percentage error."
     ],
     "hinglishMentorNote": "Jitni zyada length aur jitne zyada oscillations (zyada total time t), utna hi kam percentage error hoga—Student 1 best hai.",
-    "shortcutTrick": "Max L and Max total time t ⇒ Min error (Student 1)."
+    "shortcutTrick": "Max L and Max total time t ⇒ Min error (Student 1).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q022_prompt.webp"
   },
   {
     "id": "jee-phy-units-q76",
@@ -1965,7 +1842,13 @@
       "The required constant dimensions simplify to [MLT⁻²]."
     ],
     "hinglishMentorNote": "Exponential term hamesha dimensionless hota hai; pehle wahan se β nikalo aur phir Work ke dimension se compare karo.",
-    "shortcutTrick": "Exponent dimensionless ⇒ [β] = [kT/x²] = [MT⁻²]."
+    "shortcutTrick": "Exponent dimensionless ⇒ [β] = [kT/x²] = [MT⁻²].",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-81-2021/q1-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-81-2021/q1-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-81-2021/q1-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-81-2021/q1-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-units-q77",
@@ -2003,7 +1886,7 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 |e| 2 If e is the electronic charge, c is the speed of light in free space and h is Planck's constant, the quantity 4 pi 0 hc has dimensions of : 0 0 0 0",
+    "prompt": "1 |e| 2 If e is the electronic charge, c is the speed of light in free space and h is Planck's constant, the quantity 4 pi 0 hc has dimensions of :",
     "options": [
       "0 [ MLT ]",
       "0 0 0 [ M L T ]",
@@ -2018,27 +1901,6 @@
     ],
     "hinglishMentorNote": "e²/(4πε₀r) bhi energy hai aur hc/λ bhi energy hai—dono ka ratio (fine-structure constant) bilkul dimensionless hota hai!",
     "shortcutTrick": "e²/(4πε₀hc) = fine-structure constant = [M⁰L⁰T⁰]."
-  },
-  {
-    "id": "jee-phy-units-q79",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-units",
-    "chapterName": "Units, Dimensions & Errors",
-    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 1) · Q79",
-    "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "A particle of mass is moving in time on a trajectory given by, -> 2 ^ ^ = 10 i + 5 - 5 j where and are dimensional constants. The angular momentum of the particle becomes the same as it was for = 0 at time = _____ seconds.",
-    "numericalAnswer": "10",
-    "solutionSteps": [
-      "Angular momentum L(t) = m (r × v), where v = dr/dt.",
-      "Equating L(t) = L(0) for the given trajectory r(t) yields a quadratic/linear condition in t.",
-      "Solving gives t = 10 s (other than t = 0)."
-    ],
-    "hinglishMentorNote": "L(t) = m(r × v) nikalo aur usse t = 0 par jo L(0) tha uske barabar kar do; non-zero time t = 10 s aa jayega.",
-    "shortcutTrick": "r(t) × v(t) = r(0) × v(0) ⇒ t = 10 s.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-85-2021/q022_prompt.webp"
   },
   {
     "id": "jee-phy-units-q80",
@@ -2086,32 +1948,6 @@
     ],
     "hinglishMentorNote": "cos(Bx) aur sin(Dt) dimensionless hain, matlab B = 1/x aur D = 1/t, aur A = Force.",
     "shortcutTrick": "[AD/B] = [F · L / T] = [ML²T⁻³]."
-  },
-  {
-    "id": "jee-phy-units-q82",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-units",
-    "chapterName": "Units, Dimensions & Errors",
-    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 1) · Q82",
-    "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If E , L , M and G denote the quantities as energy, angular momentum, mass and constant of gravitation 2 -5 -2 respectively, then the dimensions of P in the formula P = EL M G are: 1 1 -2 0 1 0",
-    "options": [
-      "1 1 -2 [ M L T ]",
-      "0 1 0 [ M L T ]",
-      "-1 -1 2 [ M L T ]",
-      "0 0 0 [ M L T ]"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "[E] = [ML²T⁻²], [L] = [ML²T⁻¹], [G] = [M⁻¹L³T⁻²].",
-      "In P = E L² M⁻⁵ G⁻², powers are M^(1+2−5+2), L^(2+4−6), T^(−2−2+4).",
-      "All exponents cancel to zero: [M⁰L⁰T⁰]."
-    ],
-    "hinglishMentorNote": "P = EL²/(M⁵G²) ek famous dimensionless combination hai—M, L, T teeno ki powers 0 ho jati hain.",
-    "shortcutTrick": "P = EL²M⁻⁵G⁻² = [M⁰L⁰T⁰] (dimensionless)."
   },
   {
     "id": "jee-phy-units-q83",
@@ -2215,7 +2051,8 @@
       "Thus Assertion (A) is false, while Reason (R) is the correct formula."
     ],
     "hinglishMentorNote": "Pitch = 1 mm aur 50 divisions se LC 0.002 cm aata hai, 0.001 cm nahi—isliye Assertion galat aur Reason sahi hai.",
-    "shortcutTrick": "LC = 1 mm / 50 = 0.002 cm ≠ 0.001 cm ⇒ A false, R true."
+    "shortcutTrick": "LC = 1 mm / 50 = 0.002 cm ≠ 0.001 cm ⇒ A false, R true.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-93-2021/q020_prompt.webp"
   },
   {
     "id": "jee-phy-units-q87",
@@ -2241,7 +2078,8 @@
       "Solving yields x = 16/3 and p = ±2/3."
     ],
     "hinglishMentorNote": "Har quantity ke % error ko uski power ke magnitude se multiply karke add karo aur 18% ke barabar rakh do.",
-    "shortcutTrick": "Δy/y % = Σ |nᵢ|(% error in xᵢ) ⇒ x = 16/3, p = ±2/3."
+    "shortcutTrick": "Δy/y % = Σ |nᵢ|(% error in xᵢ) ⇒ x = 16/3, p = ±2/3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-94-2021/q001_prompt.webp"
   },
   {
     "id": "jee-phy-units-q88",
@@ -2346,33 +2184,8 @@
       "Radius = 1.04 / 2 = 0.52 cm = 52 × 10⁻² cm."
     ],
     "hinglishMentorNote": "Diameter 1.04 cm nikalne ke baad radius ke liye 2 se divide karna aur 10⁻² cm mein convert karna mat bhoolna!",
-    "shortcutTrick": "r = (1.0 + 0.08 − 0.04)/2 = 0.52 cm = 52 × 10⁻² cm."
-  },
-  {
-    "id": "jee-phy-units-q92",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-units",
-    "chapterName": "Units, Dimensions & Errors",
-    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 2) · Q92",
-    "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Identify the pair of physical quantities that have same dimensions:",
-    "options": [
-      "Velocity gradient and decay constant",
-      "Angular frequency and angular momentum",
-      "Wave number and Avogadro number",
-      "Wein's constant and Stephan's constant"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Velocity gradient = dv/dx → [LT⁻¹ / L] = [T⁻¹].",
-      "Decay constant λ = (dN/dt)/N → [T⁻¹].",
-      "Both have identical dimensions [T⁻¹]."
-    ],
-    "hinglishMentorNote": "Velocity gradient (dv/dx), frequency, angular velocity, aur decay constant—sabka dimension [T⁻¹] hota hai.",
-    "shortcutTrick": "[dv/dx] = [λ] = [T⁻¹]."
+    "shortcutTrick": "r = (1.0 + 0.08 − 0.04)/2 = 0.52 cm = 52 × 10⁻² cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-96-2021/q030_prompt.webp"
   },
   {
     "id": "jee-phy-units-q93",
@@ -2416,7 +2229,7 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "2 3 If = , then the relative error in will be 4 2 3 4",
+    "prompt": "2 3 If = , then the relative error in will be:",
     "options": [
       "4 2 3 4 + +",
       "+ +",
@@ -2476,7 +2289,8 @@
       "Rounding to 2 significant figures (matching L = 6.8 cm) gives 3.4 cm²."
     ],
     "hinglishMentorNote": "Length 6.8 cm mein sirf 2 significant figures hain, isliye final area 3.354 ko 3.4 cm² par round karna hoga.",
-    "shortcutTrick": "CSA = π(0.157)(6.8) ≈ 3.4 cm² (2 sig figs)."
+    "shortcutTrick": "CSA = π(0.157)(6.8) ≈ 3.4 cm² (2 sig figs).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-103-2022/q020_prompt.webp"
   },
   {
     "id": "jee-phy-units-q97",
@@ -2652,7 +2466,7 @@
     "yearTag": "JEE Main 2022 (27 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "An expression of energy density is given by u = beta sin ( kt ) , where alpha , beta are constants, x is displacement, k is Boltzmann constant and t is the temperature. The dimensions of beta will be 2 -2",
+    "prompt": "An expression of energy density is given by u = beta sin ( kt ) , where alpha , beta are constants, x is displacement, k is Boltzmann constant and t is the temperature. The dimensions of beta will be:",
     "options": [
       "2 -2 [ ML T theta -1 ]",
       "[ M 0 L 2 T -2 ]",
@@ -2955,8 +2769,8 @@
     "difficulty": "Moderate",
     "prompt": "In van dar Wall equation [ P + a ] [ V - b ] = RT ; P is pressure, V is volume, R is universal gas constant and V 2 a T is temperature. The ratio of constants b is dimensionally equal to : P V",
     "options": [
-      "P V",
-      "V P",
+      "P",
+      "V V P",
       "P V",
       "P V 3"
     ],
@@ -3196,7 +3010,8 @@
       "Diameter = 2.23 − 0.03 = 2.20 mm = 220 × 10⁻² mm."
     ],
     "hinglishMentorNote": "1 linear scale division = Pitch = 0.5 mm hai, toh 4 LSD = 2.0 mm! Phir 0.23 mm jodo aur +0.03 mm error ghatao.",
-    "shortcutTrick": "D = 2.0 + 0.23 − 0.03 = 2.20 mm = 220 × 10⁻² mm."
+    "shortcutTrick": "D = 2.0 + 0.23 − 0.03 = 2.20 mm = 220 × 10⁻² mm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-139-2023/q030_prompt.webp"
   },
   {
     "id": "jee-phy-units-q126",
@@ -3261,7 +3076,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "10 divisions on the main scale of a Vernier calliper coincide with 11 divisions on the Vernier scale. If each division on the main scale is of 5 units, the least count of the instrument is : 1 10",
+    "prompt": "10 divisions on the main scale of a Vernier calliper coincide with 11 divisions on the Vernier scale. If each division on the main scale is of 5 units, the least count of the instrument is :",
     "options": [
       "1 2",
       "10 11",
@@ -3339,18 +3154,18 @@
     "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "What is the dimensional formula of ab -1 in the equation ( P + a ) (V - b) = RT , where letters have their V 2 usual meaning. 5 3 4",
+    "prompt": "What is the dimensional formula of $ab^{-1}$ in the equation $\\left(P + \\frac{a}{V^2}\\right)(V - b) = RT$, where letters have their usual meaning?",
     "options": [
-      "5 3 [ M -1 L T ]",
-      "4 7 [ M 6 L T ]",
-      "2 -2 [ ML T ]",
-      "[ M 0 3 -2 L T ]"
+      "$[\\text{M}^{-1}\\text{L}^{5}\\text{T}^{3}]$",
+      "$[\\text{M}^{6}\\text{L}^{7}\\text{T}^{4}]$",
+      "$[\\text{M}\\text{L}^{2}\\text{T}^{-2}]$",
+      "$[\\text{M}^{0}\\text{L}^{3}\\text{T}^{-2}]$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "From van der Waals equation: [a] = [PV²] and [b] = [V].",
-      "[a b⁻¹] = [PV² / V] = [PV] = Energy.",
-      "Dimensions = [ML²T⁻²]."
+      "From the van der Waals equation: $[a] = [PV^2]$ and $[b] = [V]$.",
+      "$[ab^{-1}] = [PV^2 / V] = [PV] = [\\text{Energy}]$.",
+      "Dimensions $= [\\text{ML}^2\\text{T}^{-2}]$ (Option C)."
     ],
     "hinglishMentorNote": "ab⁻¹ matlab a/b = PV, aur PV ka dimension hamesha Energy [ML²T⁻²] hota hai.",
     "shortcutTrick": "[ab⁻¹] = [PV] = [ML²T⁻²]."
@@ -3457,7 +3272,8 @@
       "Hence Statement I is correct and Statement II is incorrect."
     ],
     "hinglishMentorNote": "Specific heat mein mass cancel ho jata hai ([L²T⁻²K⁻¹]), jabki Gas constant R mein M¹ hota hai M⁻¹ nahi.",
-    "shortcutTrick": "[c] = [L²T⁻²K⁻¹] (True); [R] ≠ [M⁻¹L²T⁻²K⁻¹] (False)."
+    "shortcutTrick": "[c] = [L²T⁻²K⁻¹] (True); [R] ≠ [M⁻¹L²T⁻²K⁻¹] (False).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-150-2024/q001_prompt.webp"
   },
   {
     "id": "jee-phy-units-q136",
@@ -3535,7 +3351,8 @@
       "Total % error in Y = 1% + 1% = 2%."
     ],
     "hinglishMentorNote": "M mein error 5/500 = 1% aur l mein 0.02/2 = 1%, dono jod kar seedha 2% aa gaya!",
-    "shortcutTrick": "(5/500 + 0.02/2) × 100% = 2%."
+    "shortcutTrick": "(5/500 + 0.02/2) × 100% = 2%.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-151-2024/q002_prompt.webp"
   },
   {
     "id": "jee-phy-units-q139",
@@ -3581,7 +3398,8 @@
       "The ratio x_cm / y_cm = 15 / 9 ⇒ n = 15."
     ],
     "hinglishMentorNote": "Plate ko simple rectangles mein tod kar area-weighted average se x_cm aur y_cm nikalo; ratio 15/9 aayega.",
-    "shortcutTrick": "x_cm / y_cm = 15 / 9 ⇒ n = 15."
+    "shortcutTrick": "x_cm / y_cm = 15 / 9 ⇒ n = 15.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-151-2024/q022_prompt.webp"
   },
   {
     "id": "jee-phy-units-q141",
@@ -3645,7 +3463,7 @@
     "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The dimensional formula of latent heat is : 2 -2 2 -2",
+    "prompt": "The dimensional formula of latent heat is :",
     "options": [
       "2 -2 [ ML T ]",
       "2 -2 [ M 0 L T ]",
@@ -3697,7 +3515,7 @@
     "yearTag": "JEE Main 2024 (09 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The de-Broglie wavelength associated with a particle of mass m and energy E is h / 2 mE . The dimensional formula for Planck's constant is : 2 -1 -1 -2",
+    "prompt": "The de-Broglie wavelength associated with a particle of mass m and energy E is h / 2 mE . The dimensional formula for Planck's constant is :",
     "options": [
       "2 -1 [ ML T ]",
       "-1 -2 [ ML T ]",
@@ -3712,33 +3530,6 @@
     ],
     "hinglishMentorNote": "√(2mE) momentum [MLT⁻¹] hota hai; bas isko wavelength [L] se multiply karne par [ML²T⁻¹] aa jayega.",
     "shortcutTrick": "[h] = [λ · p] = [L · MLT⁻¹] = [ML²T⁻¹]."
-  },
-  {
-    "id": "jee-phy-units-q146",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-units",
-    "chapterName": "Units, Dimensions & Errors",
-    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 1) · Q146",
-    "yearTag": "JEE Main 2024 (27 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Given below are two statements: Statement (I) : Planck's constant and angular momentum have the same dimensions. Statement (II) : Linear momentum and moment of force have the same dimensions. In light of the above statements, choose the correct answer from the options given below :",
-    "options": [
-      "Statement I is true but Statement II is false",
-      "Both Statement I and Statement II are false",
-      "Both Statement I and Statement II are true",
-      "Statement I is false but Statement II is true"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Planck's constant [h] = [ML²T⁻¹] and angular momentum [L] = [ML²T⁻¹] (Statement I is true).",
-      "Linear momentum [MLT⁻¹] ≠ Moment of force (torque) [ML²T⁻²] (Statement II is false).",
-      "Hence Statement I is true and Statement II is false."
-    ],
-    "hinglishMentorNote": "Planck's constant aur Angular momentum ke dimensions same hote hain, par Linear momentum aur Torque ke bilkul alag hote hain.",
-    "shortcutTrick": "[h] = [L] (True); [p] ≠ [τ] (False).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-155-2024/q001_prompt.webp"
   },
   {
     "id": "jee-phy-units-q147",
@@ -3796,18 +3587,18 @@
     "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The equation of state of a real gas is given by + - , and are pressure, volume 2 = , where a and temperature respectively and is the universal gas constant. The dimensions of 2 is similar to that of : b",
+    "prompt": "The equation of state of a real gas is given by $\\left(P + \\frac{a}{V^2}\\right)(V - b) = RT$, where $P$, $V$ and $T$ are pressure, volume and temperature respectively and $R$ is the universal gas constant. The dimensions of $\\frac{a}{b^2}$ is similar to that of:",
     "options": [
-      "Option A",
-      "b",
-      "Option C",
-      "Option D"
+      "$PV$",
+      "$P$",
+      "$RT$",
+      "$R$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "From the van der Waals equation: [a] = [PV²] and [b] = [V].",
-      "The ratio [a / (PV)] or [RT / P] matches the dimensions of volume.",
-      "Hence its dimensions are similar to that of b."
+      "From the van der Waals equation, $\\frac{a}{V^2}$ is added to $P$, so $[a] = [PV^2]$, and $b$ is subtracted from $V$, so $[b] = [V]$.",
+      "Therefore, $\\left[\\frac{a}{b^2}\\right] = \\frac{[PV^2]}{[V^2]} = [P]$.",
+      "Hence, the dimensions of $\\frac{a}{b^2}$ are similar to that of pressure $P$ (Option B)."
     ],
     "hinglishMentorNote": "Real gas equation mein b volume ko represent karta hai, aur a/(PV) ya RT/P bhi volume hi deta hai.",
     "shortcutTrick": "[a/(PV)] = [V] = [b]."
@@ -3901,7 +3692,7 @@
     "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If mass is written as = , then the value of will be : (Constants have their usual meaning with a dimensionless constant) 1 1",
+    "prompt": "If mass is written as = , then the value of will be : (Constants have their usual meaning with a dimensionless constant)",
     "options": [
       "1 2",
       "1 3",
@@ -3993,7 +3784,8 @@
       "The required dimension simplifies to [L³T⁻³]."
     ],
     "hinglishMentorNote": "Dono terms Force ke barabar hain; unhe equate karke constants ka ratio nikalne par [L³T⁻³] milta hai.",
-    "shortcutTrick": "Equate RHS terms to [F] ⇒ ratio = [L³T⁻³]."
+    "shortcutTrick": "Equate RHS terms to [F] ⇒ ratio = [L³T⁻³].",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-161-2024/q002_prompt.webp"
   },
   {
     "id": "jee-phy-units-q157",
@@ -4248,7 +4040,8 @@
       "Multiplying [A][B][C] yields [M⁰L²T⁻³]."
     ],
     "hinglishMentorNote": "C time t mein add ho raha hai toh [C] = [T], aur har term ko velocity [LT⁻¹] ke barabar rakh kar A aur B nikal lo.",
-    "shortcutTrick": "[ABC] = [M⁰L²T⁻³]."
+    "shortcutTrick": "[ABC] = [M⁰L²T⁻³].",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-171-2025/q039_prompt.webp"
   },
   {
     "id": "jee-phy-units-q167",

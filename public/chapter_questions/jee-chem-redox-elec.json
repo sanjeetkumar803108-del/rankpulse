@@ -578,18 +578,18 @@
     "yearTag": "JEE Main 2006",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Resistance of a conductivity cell filled with a solution of an electrolyte of concentration 0.1M is 100 . The -1 conductivity of this solution is 1.29 S m . Resistance of the same cell when filled with 0.2M of the same solution is 520 . The molar conductivity of 0.02M solution of the electrolyte will be -4 2 -1 -4 2 -1",
+    "prompt": "Resistance of a conductivity cell filled with a solution of an electrolyte of concentration $0.1\\text{ M}$ is $100\\ \\Omega$. The conductivity of this solution is $1.29\\text{ S m}^{-1}$. Resistance of the same cell when filled with $0.2\\text{ M}$ of the same solution is $520\\ \\Omega$. The molar conductivity of the $0.2\\text{ M}$ solution of the electrolyte will be:",
     "options": [
-      "-4 2 -1 124 x 10 S m mol",
-      "-4 2 -1 1240 x 10 S m mol",
-      "-4 2 -1 1.24 x 10 S m mol",
-      "-4 2 -1 12.4 x 10 S m mol"
+      "$124 \\times 10^{-4}\\text{ S m}^2\\text{ mol}^{-1}$",
+      "$1240 \\times 10^{-4}\\text{ S m}^2\\text{ mol}^{-1}$",
+      "$1.24 \\times 10^{-4}\\text{ S m}^2\\text{ mol}^{-1}$",
+      "$12.4 \\times 10^{-4}\\text{ S m}^2\\text{ mol}^{-1}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Cell constant G* = k1 * R1 = 1.29 * 100 = 129 m^-1.",
-      "For 0.2 M solution (R2 = 520 ohm): k2 = G* / R2 = 129 / 520 = 0.248 S m^-1.",
-      "Molar conductivity = k2 / (1000 * C) = 0.248 / (1000 * 0.2) = 1.24 x 10^-3 = 12.4 x 10^-4 S m^2 mol^-1."
+      "Cell constant $G^* = \\kappa_1 R_1 = 1.29 \\times 100 = 129\\text{ m}^{-1}$.",
+      "For the $0.2\\text{ M}$ solution ($R_2 = 520\\ \\Omega$): $\\kappa_2 = \\frac{G^*}{R_2} = \\frac{129}{520} \\approx 0.248\\text{ S m}^{-1}$.",
+      "Molar conductivity $\\Lambda_m = \\frac{\\kappa_2}{1000 \\times C} = \\frac{0.248}{1000 \\times 0.2} = 1.24 \\times 10^{-3} = 12.4 \\times 10^{-4}\\text{ S m}^2\\text{ mol}^{-1}$, matching Option (D)."
     ],
     "hinglishMentorNote": "Pehle solution se cell constant G* = k*R nikal lo, fir dusre solution ka k nikal kar molar conductivity = k/(1000*M) laga do.",
     "shortcutTrick": "G* = k1*R1; Lambda_m = (G*/R2) / (1000*M)."
@@ -642,7 +642,8 @@
       "Since Lambda0(CH3COONa) and Lambda0(HCl) are given, we only need Lambda0(NaCl) to cancel Na+ and Cl-."
     ],
     "hinglishMentorNote": "CH3COONa + HCl mein se NaCl ghataoge tabhi CH3COOH bachega — toh bas NaCl ki value chahiye!",
-    "shortcutTrick": "L0(HOAc) = L0(NaOAc) + L0(HCl) - L0(NaCl)."
+    "shortcutTrick": "L0(HOAc) = L0(NaOAc) + L0(HCl) - L0(NaCl).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-5-2007/q067_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q26",
@@ -757,7 +758,7 @@
     "yearTag": "JEE Main 2012 (07 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A battery is constructed of Cr and Na 2 Cr 2 O 7 . The unbalanced chemical equation when such a battery discharges is following: + 3+ + Na 2 Cr 2 O 7 + Cr + H -> Cr + H 2 O + Na 3+ If one Faraday of electricity is passed through the battery during the charging, the number of moles of Cr removed from the solution is 4 1",
+    "prompt": "A battery is constructed of Cr and Na 2 Cr 2 O 7 . The unbalanced chemical equation when such a battery discharges is following: + 3+ + Na 2 Cr 2 O 7 + Cr + H -> Cr + H 2 O + Na 3+ If one Faraday of electricity is passed through the battery during the charging, the number of moles of Cr removed from the solution is:",
     "options": [
       "4 3",
       "1 3",
@@ -771,7 +772,13 @@
       "Total Cr3+ produced per 1 F = 1/3 + 1/3 = 2/3 mol."
     ],
     "hinglishMentorNote": "1 Faraday par cathode se 1/3 mole aur anode se 1/3 mole Cr3+ banega — dono milakar total 2/3 mole!",
-    "shortcutTrick": "1 F gives 2/6 (cathode) + 1/3 (anode) = 2/3 mol Cr3+."
+    "shortcutTrick": "1 F gives 2/6 (cathode) + 1/3 (anode) = 2/3 mol Cr3+.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-10-2012/q49-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-10-2012/q49-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-10-2012/q49-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-10-2012/q49-opt3.webp"
+    ]
   },
   {
     "id": "jee-chem-redox-elec-q31",
@@ -821,31 +828,6 @@
     ],
     "hinglishMentorNote": "ZnS ko pehle roast karke ZnO banate hain, fir carbon (coke) se reduce karke Zn nikalte hain.",
     "shortcutTrick": "ZnS -> (Roasting) ZnO -> (+ C reduction) Zn."
-  },
-  {
-    "id": "jee-chem-redox-elec-q33",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-redox-elec",
-    "chapterName": "Redox Reactions & Electrochemistry",
-    "ncertRef": "Official JEE Main 2012 (26 May Online) · Q33",
-    "yearTag": "JEE Main 2012 (26 May Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Among the following the incorrect statement is",
-    "options": [
-      "Density of crystals remains unaffected due to Frenkel defect.",
-      "In BCC unit cell the void space is 32% .",
-      "Density of crystals decreases due to Schottky defect.",
-      "Electrical conductivity of semiconductors and metals increases with increase in temperature."
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "In ionic/metallic solids, electrical conductivity of metals decreases with rise in temperature due to increased kernel vibrations, whereas semiconductor conductivity increases.",
-      "The statement claiming electrical conductivity of metals increases with temperature is incorrect."
-    ],
-    "hinglishMentorNote": "Metals mein temperature badhane par resistance badhta hai aur conductivity ghatti hai (ulṭa likha hai option mein).",
-    "shortcutTrick": "Metals: T increases => conductivity decreases."
   },
   {
     "id": "jee-chem-redox-elec-q34",
@@ -1253,7 +1235,8 @@
       "So reducing power: Br- < Fe2+ < Al."
     ],
     "hinglishMentorNote": "Jiska E0 sabse kam (negative), uska reduced form (Al) sabse strong reducing agent hoga.",
-    "shortcutTrick": "Lower E0_red => stronger reducing agent: Br- < Fe2+ < Al."
+    "shortcutTrick": "Lower E0_red => stronger reducing agent: Br- < Fe2+ < Al.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-22-2014/q048_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q50",
@@ -1279,7 +1262,13 @@
       "Electrons required = 0.1 * 2 * N_A = 0.2 N_A = N_A / 5."
     ],
     "hinglishMentorNote": "0.1 mole Cu deposit karne ke liye 0.2 mole electrons (N_A / 5) chahiye kyunki Cu2+ ki valency 2 hai.",
-    "shortcutTrick": "Electrons = (6.35/63.5) * 2 * N_A = N_A / 5."
+    "shortcutTrick": "Electrons = (6.35/63.5) * 2 * N_A = N_A / 5.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-23-2014/q48-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-23-2014/q48-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-23-2014/q48-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-23-2014/q48-opt3.webp"
+    ]
   },
   {
     "id": "jee-chem-redox-elec-q51",
@@ -2094,7 +2083,8 @@
       "To maximize E0_cell (which is per electron transferred, as E0 is an intensive property), choose the cathode with the highest E0_red (Au3+/Au or Ag+/Ag as given in table)."
     ],
     "hinglishMentorNote": "E0_cell intensive property hai (per electron hi hota hai), isliye jis cathode ka E0_red sabse bada hoga wahi max E0_cell dega.",
-    "shortcutTrick": "Max E0_cell => highest E0_cathode."
+    "shortcutTrick": "Max E0_cell => highest E0_cathode.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-49-2019/q047_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q83",
@@ -2264,7 +2254,8 @@
       "[Fe2(CO)9]: CO is neutral => z = 0. Sum x + y + z = 2 + 4 + 0 = 6."
     ],
     "hinglishMentorNote": "Teeno mein Fe ka OS: +2, +4 aur 0 — total sum = 6.",
-    "shortcutTrick": "Sum = 2 + 4 + 0 = 6."
+    "shortcutTrick": "Sum = 2 + 4 + 0 = 6.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-55-2020/q050_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q90",
@@ -2453,7 +2444,8 @@
       "At pH = 5, E_red = 1.23 - 0.059 * pH = 1.23 - 0.059 * 5 = 1.23 - 0.295 = 0.935 V (or -0.935 V for oxidation)."
     ],
     "hinglishMentorNote": "Is half-cell ke liye simple formula hai: E_red = 1.23 - 0.059 * pH = 0.935 V.",
-    "shortcutTrick": "E_red = 1.23 - 0.059 * pH."
+    "shortcutTrick": "E_red = 1.23 - 0.059 * pH.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-67-2020/q049_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q98",
@@ -2863,7 +2855,7 @@
     "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Emf of the following cell at 298 K in V is x x 10 2+ + Zn Zn (0. 1M) Ag (0. 01M) Ag The value of x is ________________ (Rounded off to the nearest integer) theta theta 2.303 RT [ Given : E = -0. 76 V; E Zn 2+ / Zn Ag + = +0. 80 V; = 0. 059 ] / Ag F -1",
+    "prompt": "Emf of the following cell at 298 K in V is x x 10 2+ + Zn Zn (0. 1M) Ag (0. 01M) Ag The value of x is ________________ (Rounded off to the nearest integer) theta 2.303 RT [ Given : E = -0. 76 V; E Zn 2+ / Zn Ag + = +0. 80 V; = 0. 059 ] / Ag F -1",
     "numericalAnswer": "147",
     "solutionSteps": [
       "Cell reaction: Zn + 2Ag+ -> Zn2+ + 2Ag, n = 2.",
@@ -3056,7 +3048,8 @@
       "Pb and Ru are not listed as main anode mud impurities in that NCERT list (or check exact count = 6)."
     ],
     "hinglishMentorNote": "NCERT ke hisaab se blister copper ke anode mud mein Sb, Se, Te, Ag, Au, Pt (6 elements) hote hain.",
-    "shortcutTrick": "Anode mud impurities (NCERT): Sb, Se, Te, Ag, Au, Pt = 6."
+    "shortcutTrick": "Anode mud impurities (NCERT): Sb, Se, Te, Ag, Au, Pt = 6.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-96-2021/q060_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q124",
@@ -3511,7 +3504,8 @@
       "Spin-only magnetic moment = sqrt(3(3+2)) = sqrt(15) = 3.87 B.M. ~ 4."
     ],
     "hinglishMentorNote": "B matlab MnO2 jismein Mn4+ (3d3) hai -> 3 unpaired electrons -> mu = sqrt(15) ≈ 3.87 ≈ 4 B.M.",
-    "shortcutTrick": "MnO2 has Mn4+ (3d3, n=3) => mu = sqrt(15) ≈ 4 B.M."
+    "shortcutTrick": "MnO2 has Mn4+ (3d3, n=3) => mu = sqrt(15) ≈ 4 B.M.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-111-2022/q059_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q144",
@@ -3530,25 +3524,6 @@
     ],
     "hinglishMentorNote": "KIO4 (+7) H2O2 ko oxidize karke khud IO3- (+5) mein reduce ho jata hai.",
     "shortcutTrick": "IO4-(+7) + H2O2 -> IO3-(+5) + O2 + H2O."
-  },
-  {
-    "id": "jee-chem-redox-elec-q145",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-redox-elec",
-    "chapterName": "Redox Reactions & Electrochemistry",
-    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 1) · Q145",
-    "yearTag": "JEE Main 2022 (28 Jun Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "The solubility product of a sparingly soluble salt A 2 X 3 is 1. 1 x 10 . If specific conductance of the solution -5 -1 -3 is 3 x 10 Sm , the limiting molar conductivity of the solution is x x 10 S m 2 -1 mol . The value of x is 2- 3+",
-    "numericalAnswer": "3",
-    "solutionSteps": [
-      "For A2X3, Ksp = 108 s^5 = 1.1 x 10^-23 => s^5 ~ 10^-25 => s = 10^-5 mol L^-1 = 10^-2 mol m^-3.",
-      "Lambda_m = kappa / C = (3 x 10^-5 S m^-1) / (10^-2 mol m^-3) = 3 x 10^-3 S m^2 mol^-1 => x = 3."
-    ],
-    "hinglishMentorNote": "Pehle Ksp = 108 s^5 se solubility s = 10^-5 M = 10^-2 mol/m^3 nikalo, fir Lambda_m = kappa / s = 3 x 10^-3!",
-    "shortcutTrick": "Ksp(A2X3) = 108 s^5; Lambda_m = kappa / s."
   },
   {
     "id": "jee-chem-redox-elec-q146",
@@ -3652,27 +3627,8 @@
       "0.43 = E0_cell - 0.03 => E0_cell = 0.46 V = 0.80 - E0(Cu2+/Cu) => E0(Cu2+/Cu) = 0.34 V = 34 x 10^-2 V."
     ],
     "hinglishMentorNote": "E0_cell = 0.43 + 0.03 = 0.46 V, toh E0(Cu2+/Cu) = 0.80 - 0.46 = 0.34 V = 34 x 10^-2 V.",
-    "shortcutTrick": "E0_cell = E + 0.03*log(10) = 0.46 V => E0(Cu2+/Cu) = 0.34 V."
-  },
-  {
-    "id": "jee-chem-redox-elec-q151",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-redox-elec",
-    "chapterName": "Redox Reactions & Electrochemistry",
-    "ncertRef": "Official JEE Main 2022 (29 Jul Shift 2) · Q151",
-    "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Sum of oxidation state (magnitude) and coordination number of cobalt in Na Co bpy Cl 4 is",
-    "numericalAnswer": "9",
-    "solutionSteps": [
-      "In Na[Co(bpy)Cl4], Na is +1, bpy is neutral bidentate (0), Cl is -1.",
-      "Oxidation state of Co = +3; Coordination number = 2 (from bpy) + 4 (from Cl) = 6.",
-      "Sum = 3 + 6 = 9."
-    ],
-    "hinglishMentorNote": "bpy bidentate ligand hai (2 donor sites) + 4 Cl = CN 6, aur Co ka charge +3. Total 3 + 6 = 9!",
-    "shortcutTrick": "O.S.(+3) + C.N.(6) = 9."
+    "shortcutTrick": "E0_cell = E + 0.03*log(10) = 0.46 V => E0(Cu2+/Cu) = 0.34 V.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-116-2022/q055_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q152",
@@ -3692,7 +3648,8 @@
       "Volume = 0.00746 * 0.75 * 22700 (or 22400) mL = 127 cm^3."
     ],
     "hinglishMentorNote": "1 Faraday se 0.5 mol H2 + 0.25 mol O2 = 0.75 mol gas milti hai; bas Q/F * 0.75 * 22700 mL kar do = 127 cm^3!",
-    "shortcutTrick": "1 F -> 0.75 mol (H2 + O2) gas."
+    "shortcutTrick": "1 F -> 0.75 mol (H2 + O2) gas.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-117-2022/q056_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q153",
@@ -3731,7 +3688,8 @@
       "Check each statement using lambda = 667 nm and E = hc/lambda."
     ],
     "hinglishMentorNote": "lambda = h/mv se 667 nm aata hai jo visible red light range mein hai — bas isi se statements check kar lo.",
-    "shortcutTrick": "lambda = h / (m*v) = 6.67 x 10^-7 m."
+    "shortcutTrick": "lambda = h / (m*v) = 6.67 x 10^-7 m.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-119-2023/q052_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q155",
@@ -3796,7 +3754,8 @@
       "Thus it is both a Redox reaction (A) and a Displacement reaction (B)."
     ],
     "hinglishMentorNote": "Zn ne Au ko displace kiya aur oxidation states bhi badle — matlab Redox aur Displacement dono!",
-    "shortcutTrick": "Metal displacement is both Redox (A) and Displacement (B)."
+    "shortcutTrick": "Metal displacement is both Redox (A) and Displacement (B).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-121-2023/q032_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q158",
@@ -3841,7 +3800,8 @@
       "Evaluate (C) and (D) similarly to pick the exact correct pair."
     ],
     "hinglishMentorNote": "Mn3+/Mn2+ (+1.57 V) Fe3+/Fe2+ (+0.77 V) se bada hota hai kyunki Mn2+ (d5) extra stable hai!",
-    "shortcutTrick": "E0(Mn3+/Mn2+) > E0(Fe3+/Fe2+); O2- stabilizes higher O.S."
+    "shortcutTrick": "E0(Mn3+/Mn2+) > E0(Fe3+/Fe2+); O2- stabilizes higher O.S.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-125-2023/q044_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q160",
@@ -3989,7 +3949,8 @@
       "x + 2(-2) + 2(-1) = 0 => x = +6."
     ],
     "hinglishMentorNote": "CrO2Cl2 mein Cr ka oxidation state +6 hota hai.",
-    "shortcutTrick": "CrO2Cl2 => Cr = +6."
+    "shortcutTrick": "CrO2Cl2 => Cr = +6.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-132-2023/q58-prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q167",
@@ -4114,32 +4075,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-143-2024/q052_prompt.webp"
   },
   {
-    "id": "jee-chem-redox-elec-q172",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-redox-elec",
-    "chapterName": "Redox Reactions & Electrochemistry",
-    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 2) · Q172",
-    "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Given below are two statements : Statement (I) : Dimethyl glyoxime forms a six membered covalent chelate when treated with NiCl 2 solution in presence of NH 4 OH . Statement (II) : Prussian blue precipitate contains iron both in + 2 and + 3 oxidation states. In the light of the above statements, choose the most appropriate answer from the options given below:",
-    "options": [
-      "Statement I is false but Statement II is true",
-      "Both Statement I and Statement II are true",
-      "Both Statement I and Statement II are false",
-      "Statement I is true but Statement II is false"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Statement I: Ni2+ + 2DMG -> [Ni(DMG)2] forms five-membered chelate rings (and H-bonds), NOT six-membered covalent chelate -> FALSE.",
-      "Statement II: Prussian blue is Fe4[Fe(CN)6]3, containing both Fe(+3) and Fe(+2) -> TRUE."
-    ],
-    "hinglishMentorNote": "Ni(DMG)2 mein 5-membered chelate rings banti hain (6 nahi), aur Prussian blue mein Fe+2 aur Fe+3 dono hote hain!",
-    "shortcutTrick": "Ni(DMG)2 = 5-membered ring; Prussian blue = Fe(II) & Fe(III).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-144-2024/q047_prompt.webp"
-  },
-  {
     "id": "jee-chem-redox-elec-q173",
     "track": "JEE",
     "subject": "Chemistry",
@@ -4156,7 +4091,8 @@
       "Reaction: 2MnO4- + 5H2C2O4 + 6H+ -> 2Mn2+ + 10CO2 + 8H2O (n = 10)."
     ],
     "hinglishMentorNote": "E0_cell = 1.51 - (-0.49) = 2.00 V aur balanced equation mein n = 10 electrons hote hain.",
-    "shortcutTrick": "E0_cell = 2.00 V, n = 10."
+    "shortcutTrick": "E0_cell = 2.00 V, n = 10.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-144-2024/q057_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q174",
@@ -4206,7 +4142,14 @@
       "Slope = A = (S cm^2 mol^-1) / (mol L^-1)^(1/2) = S cm^2 mol^-3/2 L^1/2."
     ],
     "hinglishMentorNote": "Bas Lambda_m ki unit (S cm^2 mol^-1) ko sqrt(mol/L) se divide kar do: S cm^2 mol^-3/2 L^1/2.",
-    "shortcutTrick": "Unit of slope A = S cm^2 mol^-3/2 L^1/2."
+    "shortcutTrick": "Unit of slope A = S cm^2 mol^-3/2 L^1/2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-146-2024/q042_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q42-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q42-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q42-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q42-opt3.webp"
+    ]
   },
   {
     "id": "jee-chem-redox-elec-q176",
@@ -4395,21 +4338,23 @@
     "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List - I with List - II. List - I List - II Reaction Type of redox reaction (A) N 2( g) + O 2( g) -> 2NO (g) (I) Decomposition Choose the (B) 2 Pb(NO 3 ) 2( s) -> 2PbO (s) + 4NO 2( g) + O 2( g) (II) Displacement (C) 2Na (s) + 2H 2 O (I) -> 2NaOH (aq. + H 2( g) (III) Disproportionation - (D) 2NO 2( g ) + 2 - - OH( aq . ) -> NO 2( aq. ) + NO 3( aq. ) + H 2 O (l) (IV) Combination correct answer from the options given below :",
+    "prompt": "Match List-I with List-II.\nList-I (Reaction):\n(A) $\\mathrm{N_2(g) + O_2(g) \\rightarrow 2NO(g)}$\n(B) $\\mathrm{2Pb(NO_3)_2(s) \\rightarrow 2PbO(s) + 4NO_2(g) + O_2(g)}$\n(C) $\\mathrm{2Na(s) + 2H_2O(l) \\rightarrow 2NaOH(aq) + H_2(g)}$\n(D) $\\mathrm{2NO_2(g) + 2OH^-(aq) \\rightarrow NO_2^-(aq) + NO_3^-(aq) + H_2O(l)}$\nList-II (Type of redox reaction):\n(I) Decomposition\n(II) Displacement\n(III) Disproportionation\n(IV) Combination\nChoose the correct answer from the options given below:",
     "options": [
-      "(A)-(II),",
-      "-(III),",
-      "-(IV),",
-      "-(I) (B) (A)-(III), (B)-(II), (C)-(I), (D)-(IV) (C) (A)-(IV), (B)-(I), (C)-(II), (D)-(III) (D) (A)-(I), (B)-(II), (C)-(III), (D)-(IV)"
+      "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(IV), (B)-(I), (C)-(II), (D)-(III)",
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "N2 + O2 -> 2NO: Combination (IV).",
-      "2Pb(NO3)2 -> 2PbO + 4NO2 + O2: Decomposition (I).",
-      "Match remaining C (Displacement, II) and D (Disproportionation, III)."
+      "$\\mathrm{N_2(g) + O_2(g) \\rightarrow 2NO(g)}$ is a combination reaction (A-IV).",
+      "$\\mathrm{2Pb(NO_3)_2(s) \\rightarrow 2PbO(s) + 4NO_2(g) + O_2(g)}$ is a decomposition reaction (B-I).",
+      "$\\mathrm{2Na(s) + 2H_2O(l) \\rightarrow 2NaOH(aq) + H_2(g)}$ is a displacement reaction (C-II).",
+      "$\\mathrm{2NO_2(g) + 2OH^-(aq) \\rightarrow NO_2^-(aq) + NO_3^-(aq) + H_2O(l)}$ is a disproportionation reaction where $\\mathrm{N}$ changes from $+4$ to $+3$ and $+5$ (D-III). Thus Option (C) is correct."
     ],
     "hinglishMentorNote": "N2 + O2 combination hai aur Pb(NO3)2 tutna decomposition — bas isi se match kar lo!",
-    "shortcutTrick": "(A)-(IV), (B)-(I), (C)-(II), (D)-(III)."
+    "shortcutTrick": "(A)-(IV), (B)-(I), (C)-(II), (D)-(III).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-150-2024/q033_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q184",
@@ -4445,19 +4390,20 @@
     "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "List - I List - II Reaction Type of redox reaction (A) TiCl 4 (I) e 2 , t 0 2 Match List - I with List - II. 2- (B) [FeO 3 Choose the correct answer from the 4 ] (II) e 4 , t 2 - 0 (C) [FeCl 4 ] (III) e 0 , t 2 2- (D) [CoCl 4 ] (IV) e 2 , t 3 2 options given below :",
+    "prompt": "Match List-I with List-II.\nList-I:\n(A) $\\mathrm{TiCl_4}$\n(B) $\\mathrm{[FeO_4]^{2-}}$\n(C) $\\mathrm{[FeCl_4]^-}$\n(D) $\\mathrm{[CoCl_4]^{2-}}$\nList-II:\n(I) $e^2, t_2^0$\n(II) $e^4, t_2^3$\n(III) $e^0, t_2^0$\n(IV) $e^2, t_2^3$\nChoose the correct answer from the options given below:",
     "options": [
-      "(A)-(III),",
-      "-(IV),",
-      "-(II),",
-      "-(I) (B) (A)-(IV), (B)-(III), (C)-(I), (D)-(II) (C) (A)-(III), (B)-(I), (C)-(IV), (D)-(II) (D) (A)-(I), (B)-(III), (C)-(IV), (D)-(II)"
+      "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)",
+      "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "TiCl4: Ti4+ (3d0) -> e0 t2^0 (III).",
-      "[FeO4]2-: Fe6+ (3d2, tetrahedral) -> e2 t2^0 (I).",
-      "[FeCl4]-: Fe3+ (3d5, tetrahedral) -> e2 t2^3 (IV).",
-      "[CoCl4]2-: Co2+ (3d7, tetrahedral) -> e4 t2^3 (II)."
+      "All four species are tetrahedral complexes where $e$ lies below $t_2$ and complexes are high-spin.",
+      "$\\mathrm{TiCl_4}$: $\\mathrm{Ti^{4+}}$ ($3d^0$) $\\rightarrow e^0, t_2^0$ (A-III).",
+      "$\\mathrm{[FeO_4]^{2-}}$: $\\mathrm{Fe^{6+}}$ ($3d^2$) $\\rightarrow e^2, t_2^0$ (B-I).",
+      "$\\mathrm{[FeCl_4]^-}$: $\\mathrm{Fe^{3+}}$ ($3d^5$) $\\rightarrow e^2, t_2^3$ (C-IV).",
+      "$\\mathrm{[CoCl_4]^{2-}}$: $\\mathrm{Co^{2+}}$ ($3d^7$) $\\rightarrow e^4, t_2^3$ (D-II). Thus Option (C) is correct."
     ],
     "hinglishMentorNote": "Tetrahedral complexes mein 'e' neeche aur 't2' upar hota hai — bas d-electrons fill karke match kar lo!",
     "shortcutTrick": "Tetrahedral splitting: e below t2; (A)-(III), (B)-(I), (C)-(IV), (D)-(II)."
@@ -4472,16 +4418,17 @@
     "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "List - I List - II Reaction Type of redox reaction (A) Li (I) 589.2 Match List - I with List - II. Choose the correct answer from the options (B) Na (II) 455.5 (C) Rb (III) 670.8 (D) Cs (IV) 780.0 given below :",
+    "prompt": "Match List-I with List-II.\nList-I (Alkali metal):\n(A) $\\mathrm{Li}$\n(B) $\\mathrm{Na}$\n(C) $\\mathrm{Rb}$\n(D) $\\mathrm{Cs}$\nList-II (Flame emission wavelength in $\\text{nm}$):\n(I) $589.2$\n(II) $455.5$\n(III) $670.8$\n(IV) $780.0$\nChoose the correct answer from the options given below:",
     "options": [
-      "(A)-(II),",
-      "-(IV),",
-      "-(III),",
-      "-(I) (B) (A)-(I), (B)-(IV), (C)-(III), (D)-(II) (C) (A)-(IV), (B)-(II), (C)-(I), (D)-(III) (D) (A)-(III), (B)-(I), (C)-(IV), (D)-(II)"
+      "(A)-(II), (B)-(IV), (C)-(III), (D)-(I)",
+      "(A)-(I), (B)-(IV), (C)-(III), (D)-(II)",
+      "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Flame test emission wavelengths (NCERT s-block): Li = 670.8 nm (crimson red), Na = 589.2 nm (yellow), Rb = 780.0 nm (red violet), Cs = 455.5 nm (blue)."
+      "Flame test emission wavelengths for alkali metals: $\\mathrm{Li} = 670.8\\text{ nm}$ (crimson red, A-III), $\\mathrm{Na} = 589.2\\text{ nm}$ (yellow, B-I), $\\mathrm{Rb} = 780.0\\text{ nm}$ (red-violet, C-IV), and $\\mathrm{Cs} = 455.5\\text{ nm}$ (blue, D-II).",
+      "Thus Option (D) is correct."
     ],
     "hinglishMentorNote": "NCERT s-block table ki wavelengths hain: Li 670.8, Na 589.2, Rb 780.0, Cs 455.5 nm.",
     "shortcutTrick": "(A)-(III), (B)-(I), (C)-(IV), (D)-(II).",
@@ -4656,7 +4603,8 @@
       "Compare E0_cell = E0_cathode - E0_anode or reducing/oxidizing power using given E0 values (+1.33 V, -0.04 V, -0.25 V)."
     ],
     "hinglishMentorNote": "Jiska E0 sabse zyada positive (+1.33 V), wo sabse strong oxidizing agent aur jiska sabse negative, wo strong reducing agent.",
-    "shortcutTrick": "Higher E0 => stronger oxidant; lower E0 => stronger reductant."
+    "shortcutTrick": "Higher E0 => stronger oxidant; lower E0 => stronger reductant.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-153-2024/q056_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q194",
@@ -4706,7 +4654,8 @@
       "Fuel cell: converts energy of combustion into electrical energy (I)."
     ],
     "hinglishMentorNote": "Fuel cell combustion energy ko electricity mein badalta hai aur Mercury cell mein solution mein koi ion change nahi hota!",
-    "shortcutTrick": "Fuel cell -> combustion to electrical; Hg cell -> no ion in soln."
+    "shortcutTrick": "Fuel cell -> combustion to electrical; Hg cell -> no ion in soln.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-154-2024/q041_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q196",
@@ -4801,7 +4750,8 @@
       "In hot alkaline medium: 3Cl2 + 6OH- -> ClO3- + 5Cl- + 3H2O. Since product is ClO-, values are 1, 2, 1, 1."
     ],
     "hinglishMentorNote": "Product ClO- hai matlab cold NaOH reaction hai: Cl2 + 2OH- -> ClO- + Cl- + H2O => 1, 2, 1, 1.",
-    "shortcutTrick": "Cl2 + 2OH- -> ClO- + Cl- + H2O (1, 2, 1, 1)."
+    "shortcutTrick": "Cl2 + 2OH- -> ClO- + Cl- + H2O (1, 2, 1, 1).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-157-2024/q034_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q200",
@@ -4865,7 +4815,8 @@
       "Q = n * moles * F = 3 * 0.00667 * 96500 = 1931 C."
     ],
     "hinglishMentorNote": "AuCl4- mein Au +3 mein hai (n=3). Bas 3 * (1.314/197) * 96500 = 1931 C!",
-    "shortcutTrick": "Q = 3 * (1.314/197) * 96500 = 1931 C."
+    "shortcutTrick": "Q = 3 * (1.314/197) * 96500 = 1931 C.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-158-2024/q058_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q203",
@@ -4979,7 +4930,8 @@
       "Ag+ (in these conditions), F2, K do NOT disproportionate."
     ],
     "hinglishMentorNote": "H2O2, ClO3-, P4, Cl2, Cu+, NO2 — ye 6 species intermediate O.S. mein hone ki wajah se disproportionate hoti hain.",
-    "shortcutTrick": "H2O2, ClO3-, P4, Cl2, Cu+, NO2 = 6 species."
+    "shortcutTrick": "H2O2, ClO3-, P4, Cl2, Cu+, NO2 = 6 species.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-160-2024/q054_prompt.webp"
   },
   {
     "id": "jee-chem-redox-elec-q208",
@@ -5354,7 +5306,7 @@
       "+ E o [ Ag ] cell = E cell - RT 2 F ln [ Mg 2+ ]",
       "+ 2 o RT [ Ag ] E cell = E cell + 2 F ln [ Mg 2+ ]",
       "[ Ag + ] 2 E cell = E o cell - RT 2 F ln [ Mg 2+ ]",
-      "E = E o RT [ Mg 2+ ] - ln + cell cell 2 F [ Ag ]"
+      "E = E o RT [ Mg 2+ ] - ln + cell 2 F [ Ag ]"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -5389,5 +5341,271 @@
     "hinglishMentorNote": "Pt electrodes ke saath aq AgNO3 aur dil H2SO4 dono mein anode par paani oxidize hokar O2 gas deta hai!",
     "shortcutTrick": "Pt anode + aq AgNO3 or dil H2SO4 -> O2 gas evolved.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-172-2025/q053_prompt.webp"
+  },
+  {
+    "id": "jee-chem-coord-q160",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 1) · Q160",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Choose the correct statements from the following:\n(A) Ethane-$1,2$-diamine is a chelating ligand.\n(B) Metallic aluminium is produced by electrolysis of aluminium oxide in presence of cryolite.\n(C) Cyanide ion is used as ligand for leaching of silver.\n(D) Phosphine acts as a ligand in Wilkinson catalyst.\n(E) The stability constants of $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ are similar with EDTA complexes.\nChoose the correct answer from the options given below:",
+    "options": [
+      "(A), (B), (D), (E) only",
+      "(C), (D), (E) only",
+      "(A), (B), (C) only",
+      "(A), (D), (E) only"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "(A) True: ethane-$1,2$-diamine ($\\text{en}$) is a bidentate chelating ligand.",
+      "(B) True: Hall–Héroult process produces aluminium by electrolyzing $\\text{Al}_2\\text{O}_3$ in molten cryolite ($\\text{Na}_3\\text{AlF}_6$).",
+      "(C) True: cyanide ion ($\\text{CN}^-$) is used in MacArthur–Forrest leaching of silver and gold.",
+      "(D) False: Wilkinson catalyst $[\\text{RhCl}(\\text{PPh}_3)_3]$ has triphenylphosphine ($\\text{PPh}_3$), not phosphine ($\\text{PH}_3$).",
+      "(E) False: the $\\text{Ca}^{2+}$–EDTA complex is significantly more stable than the $\\text{Mg}^{2+}$–EDTA complex.",
+      "Hence, (A), (B), (C) only are correct."
+    ],
+    "hinglishMentorNote": "Wilkinson mein PPh₃ hota hai PH₃ nahi (D galat), aur Ca-EDTA Mg-EDTA se zyada stable hota hai (E galat) → (A), (B), (C) only!",
+    "shortcutTrick": "(A), (B), (C) are true → Option (C).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-159-2024/q043_prompt.webp"
+  },
+  {
+    "id": "jee-chem-df-block-q58",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q58",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Which respect to an ore, Ellingham diagram helps to predict the feasibility of its (1) Electrolysis (2) Zone refining (3) Vapour phase refining (4) Thermal reduction",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Ellingham diagram plots Delta G0 vs T for oxide/sulphide formation and helps predict the feasibility of THERMAL REDUCTION (4) of ores by a reducing agent."
+    ],
+    "hinglishMentorNote": "Ellingham diagram se hum thermal reduction ki feasibility check karte hain ki kaunsa reducing agent kis temp par kaam karega!",
+    "shortcutTrick": "Ellingham diagram -> feasibility of Thermal Reduction.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q050_prompt.webp"
+  },
+  {
+    "id": "jee-chem-df-block-q164",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2022 (27 Jul Shift 1) · Q164",
+    "yearTag": "JEE Main 2022 (27 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following methods are not used to refine any metal? (A) Liquation (B) Calcination (C) Electrolysis (D) Leaching (E) Distillation Choose the correct answer from the options given below",
+    "options": [
+      "B and D only",
+      "A, B, D and E only",
+      "B, D and E only",
+      "A, C and E only"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Liquation (A), Electrolysis (C), and Distillation (E) are REFINING methods.",
+      "Calcination (B) is conversion to oxide, and Leaching (D) is ore concentration — NOT refining. So B and D only."
+    ],
+    "hinglishMentorNote": "Calcination aur Leaching refining ke methods nahi hain — B aur D!",
+    "shortcutTrick": "B (Calcination) & D (Leaching) are NOT refining.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-107-2022/q042_prompt.webp"
+  },
+  {
+    "id": "jee-chem-equilibrium-q100",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q100",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the standard electrode potential for a cell is 2 V at 300 K , the equilibrium constant ( K ) for the reaction. 2+ 2+ Zn ( s ) + Cu ( aq ) <=> Zn ( aq ) + Cu ( s ) at 300 K is approximately: -1 -1 -1 ( R = 8 JK mol , F = 96000 C mol )",
+    "options": [
+      "e -160",
+      "e -80",
+      "e 160",
+      "e 320"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "For the cell reaction $Zn(s) + Cu^{2+}(aq) \\rightleftharpoons Zn^{2+}(aq) + Cu(s)$, two electrons are exchanged in the redox process, so $n = 2$.",
+      "The standard Gibbs free energy change of the reaction is given by: $\\Delta G^\\circ = -nFE^\\circ = -2 \\times 96000\\text{ C mol}^{-1} \\times 2\\text{ V} = -384,000\\text{ J mol}^{-1}$.",
+      "The thermodynamic relationship with equilibrium constant $K$ is $\\Delta G^\\circ = -RT \\ln K$. Substituting $R = 8\\text{ J K}^{-1}\\text{ mol}^{-1}$ and $T = 300\\text{ K}$: $-384,000 = -(8 \\times 300) \\ln K = -2400 \\ln K$.",
+      "Solving for $\\ln K$: $\\ln K = \\frac{384,000}{2400} = 160 \\implies K = e^{160}$, matching Option (C)."
+    ],
+    "hinglishMentorNote": "Formula: $\\ln K = \\frac{nFE^\\circ}{RT}$. Values put karo: $\\ln K = \\frac{2 \\times 96000 \\times 2}{8 \\times 300} = \\frac{384000}{2400} = 160 \\implies K = e^{160}$!",
+    "shortcutTrick": "$\\ln K = \\frac{nFE^\\circ}{RT} = \\frac{2 \\times 96000 \\times 2}{2400} = 160 \\implies K = e^{160}$."
+  },
+  {
+    "id": "jee-chem-equilibrium-q203",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2022 (26 Jun Shift 1) · Q203",
+    "yearTag": "JEE Main 2022 (26 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider the following reaction : (1) Electrolysis 2 HSO - 4 (aq) (2) Hydrolysis 2 HSO - 4 + 2H + + A The dihedral angle in product A in its solid phase at 110 K is",
+    "options": [
+      "104 deg",
+      "111. 5 deg",
+      "90. 2 deg",
+      "111. 0 deg"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Identify the reaction sequence: Electrolysis of concentrated $HSO_4^-(aq)$ yields peroxodisulphate ion ($S_2O_8^{2-}$): $2HSO_4^- \\rightarrow S_2O_8^{2-} + 2H^+ + 2e^-$. Subsequent hydrolysis of peroxodisulphate produces hydrogen peroxide: $H_2S_2O_8 + 2H_2O \\rightarrow 2H_2SO_4 + H_2O_2$. Hence, product A is hydrogen peroxide ($H_2O_2$).",
+      "Analyze the structure of $H_2O_2$: Hydrogen peroxide has a non-planar open-book structure. In the gas phase, the dihedral (dihedral/torsional) angle is $111.5^\\circ$. However, in the crystalline solid phase at $110\\text{ K}$, extensive intermolecular hydrogen bonding reduces the dihedral angle to $90.2^\\circ$.",
+      "Conclusion: In the solid phase at $110\\text{ K}$, the dihedral angle of $H_2O_2$ is $90.2^\\circ$, corresponding to Option (C)."
+    ],
+    "hinglishMentorNote": "NCERT Hydrogen chapter ka direct crystal data hai: Gas phase mein dihedral angle $111.5^\\circ$ hota hai, lekin solid phase mein H-bonding ki wajah se sikud kar $90.2^\\circ$ ho jata hai!",
+    "shortcutTrick": "$H_2O_2$ Dihedral Angle: Gas phase = $111.5^\\circ$, Solid phase ($110\\text{ K}$) = $90.2^\\circ$."
+  },
+  {
+    "id": "jee-chem-hydrocarbons-q27",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2014 (11 Apr Online) · Q27",
+    "yearTag": "JEE Main 2014 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The gas liberated by the electrolysis of Dipotassium succinate solution is:",
+    "options": [
+      "Ethane",
+      "Ethyne",
+      "Ethene",
+      "Propene"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Kolbe's electrolysis of dipotassium succinate (KOOC-CH₂-CH₂-COOK) removes 2 CO₂ at the anode.",
+      "The resulting •CH₂-CH₂• diradical forms a C=C double bond, liberating Ethene (C₂H₄)."
+    ],
+    "hinglishMentorNote": "Succinate ion se dono -COO⁻ CO₂ bankar nikal jate hain aur CH₂=CH₂ (Ethene) gas milti hai!",
+    "shortcutTrick": "Electrolysis of succinate → Ethene (C₂H₄)."
+  },
+  {
+    "id": "jee-chem-mole-q600",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2020 (06 Sep Shift 1) · Q600",
+    "yearTag": "JEE Main 2020 (06 Sep Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Potassium chlorate is prepared by the electrolysis of KCl in basic solution - - - 6 OH + Cl -> ClO 3 + 3H 2 O + 6e - . If only 60% of the current is utilized in the reaction, the time (rounded to the nearest hour) required to produce 10g of KClO 3 using a current of 2A is . . (Given : -1 F = 96, 500Cmol ; molar mass of KClO 3 = 122 g mol )",
+    "numericalAnswer": "11",
+    "solutionSteps": [
+      "From $6\\text{OH}^- + \\text{Cl}^- \\rightarrow \\text{ClO}_3^- + 3\\text{H}_2\\text{O} + 6e^-$, producing $1\\text{ mol}$ of $\\text{KClO}_3$ ($M = 122\\text{ g mol}^{-1}$) requires $6\\text{ F}$ of charge.",
+      "For $10\\text{ g}$ of $\\text{KClO}_3$, useful charge needed is $Q_{\\text{useful}} = 6 \\times \\frac{10}{122} \\times 96500 = 47459\\text{ C}$.",
+      "With $60\\%$ current efficiency and $I = 2\\text{ A}$, $Q_{\\text{useful}} = 0.60 \\times I \\times t \\implies t = \\frac{47459}{0.60 \\times 2 \\times 3600} = 10.99\\text{ h} \\approx 11\\text{ h}$."
+    ],
+    "hinglishMentorNote": "Current efficiency $60\\%$ hamesha time ko badhata hai (kam efficiency = zyada time)! Saath hi $t$ seconds mein aata hai, use $3600$ se divide karke hours mein badalna mat bhoolna.",
+    "shortcutTrick": "$t(\\text{hr}) = \\frac{n_{\\text{KClO}_3} \\times 6 \\times F}{\\eta \\times I \\times 3600} = \\frac{(10/122) \\times 6 \\times 96500}{0.6 \\times 2 \\times 3600} \\approx 11\\text{ hr}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-63-2020/q049_prompt.webp"
+  },
+  {
+    "id": "jee-chem-mole-q733",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 2) · Q733",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Potassium chlorate is prepared by electrolysis of KCl in basic solution as shown by following equation. 6 OH - + Cl - -> ClO - 3 + 3H 2 O + 6e - A current of xA has to be passed for 10 h to produce 10. 0 g of potassium chlorate. the value of x is __________. (Nearest integer) (Molar mass of KClO 3 = 122. 6 g mol -1 F = 96500 C )",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "From the half-reaction, $1\\text{ mol}$ of $\\text{KClO}_3$ ($M = 122.6\\text{ g mol}^{-1}$) requires $6\\text{ mol}$ of electrons ($n = 6$).",
+      "Total charge required for $10.0\\text{ g}$ $\\text{KClO}_3$: $Q = 6 \\times \\frac{10.0}{122.6} \\times 96500 = 47226.8\\text{ C}$.",
+      "With $t = 10\\text{ h} = 36000\\text{ s}$, current $I = \\frac{Q}{t} = \\frac{47226.8}{36000} = 1.31\\text{ A}$, which rounds to $1$."
+    ],
+    "hinglishMentorNote": "Faraday's law lagate waqt time ko hours se seconds ($10 \\times 3600\\text{ s}$) mein badalna aur $\\text{Cl}^- \\rightarrow \\text{ClO}_3^-$ ke liye $n$-factor $6$ lena mat bhoolna!",
+    "shortcutTrick": "$I = \\frac{n \\cdot w \\cdot F}{M \\cdot t} = \\frac{6 \\times 10 \\times 96500}{122.6 \\times 36000} = 1.31\\text{ A} \\rightarrow 1$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-79-2021/q057_prompt.webp"
+  },
+  {
+    "id": "jee-chem-p-block-q69",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2018 (08 Apr Offline) · Q69",
+    "yearTag": "JEE Main 2018 (08 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "How long (approximate) should water be electrolysed by passing through 100 amperes current so that the oxygen released can completely burn 27. 66 g of diborane? (Atomic weight of B = 10. 8 u )",
+    "options": [
+      "1. 6 hours",
+      "6. 4 hours",
+      "0. 8 hours",
+      "3. 2 hours"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Moles of $B_2H_6 = \\frac{27.66}{27.6} \\approx 1\\text{ mol}$.",
+      "Combustion: $B_2H_6 + 3O_2 \\to B_2O_3 + 3H_2O$ requires $3\\text{ mol } O_2$ ($= 12\\text{ equivalents}$, since $4\\text{ F}$ gives $1\\text{ mol } O_2$).",
+      "Charge $Q = 12 \\times 96500\\text{ C} \\Rightarrow t = \\frac{12 \\times 96500}{100} = 11580\\text{ s} = \\frac{11580}{3600} \\approx 3.2\\text{ hours}$."
+    ],
+    "hinglishMentorNote": "1 mol $B_2H_6$ ko jalane ke liye 3 mol $O_2$ chahiye, aur 1 mol $O_2$ ke liye $4\\text{ F}$ lagta hai (total $12\\text{ F}$)! $t = \\frac{12 \\times 96500}{100 \\times 3600} = 3.2\\text{ hours}$.",
+    "shortcutTrick": "$3\\text{ mol } O_2 = 12\\text{ F} \\Rightarrow t = \\frac{12 \\times 96500}{100 \\times 3600} = 3.2\\text{ h}$."
+  },
+  {
+    "id": "jee-chem-periodic-q121",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q121",
+    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The standard electrode potential of M / M in aqueous solution does not depend on",
+    "options": [
+      "Hydration of a gaseous metal ion",
+      "Sublimation of a solid metal",
+      "Ionisation of a solid metal atom",
+      "Ionisation of a gaseous metal atom"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "E°(M⁺/M) cycle: M(s) → M(g) [sublimation] → M⁺(g) [ionization of GASEOUS atom] → M⁺(aq) [hydration].",
+      "Ionization is defined for a gaseous atom, NOT a solid metal atom (Option C)."
+    ],
+    "hinglishMentorNote": "Ionization enthalpy hamesha GASEOUS atom ke liye define hoti hai, solid metal atom ke liye nahi → Option (C)!",
+    "shortcutTrick": "IE is for gaseous atom, not solid → (C)."
+  },
+  {
+    "id": "jee-chem-thermo-q111",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-redox-elec",
+    "chapterName": "Redox Reactions & Electrochemistry",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 1) · Q111",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a cell, the following reactions take place 2 + 3 + o Fe -> Fe + e - E Fe 3 + / Fe 2 + = 0 . 77 V - 0 2 I -> I 2 + 2 e - E I - 0 . 54 2 / I = V - 2 The standard electrode potential for the spontaneous reaction in the cell is x x 10 V at 298 K . The value of x is - (Nearest Integer) - 3",
+    "numericalAnswer": "23",
+    "solutionSteps": [
+      "Spontaneous cell: 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂ (higher SRP Fe³⁺/Fe²⁺ = 0.77 V acts as cathode).",
+      "E°cell = 0.77 - 0.54 = 0.23 V = 23 × 10⁻² V ⇒ x = 23."
+    ],
+    "hinglishMentorNote": "Cathode (0.77 V) minus Anode (0.54 V) = 0.23 V = 23 × 10⁻² V ⇒ x = 23!",
+    "shortcutTrick": "E°cell = 0.77 - 0.54 = 0.23 V = 23 × 10⁻².",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-101-2022/q058_prompt.webp"
   }
 ]

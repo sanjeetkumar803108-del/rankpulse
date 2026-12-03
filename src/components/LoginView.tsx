@@ -1,9 +1,7 @@
-import React, { lazy, Suspense, useState } from 'react';
+import React, { useState } from 'react';
 import { ArrowLeft, Eye, EyeOff, Lock, Mail, User, X } from 'lucide-react';
-
-const LegalDocsView = lazy(() =>
-  import('./LegalDocsView').then((m) => ({ default: m.LegalDocsView }))
-);
+import { useBackHandler } from '../lib/backNavigation';
+import { LegalDocsView } from './LegalDocsView';
 
 interface LoginViewProps {
   onAuthSuccess: (payload: {
@@ -83,6 +81,28 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
 
   // Legal modal state
   const [legalModal, setLegalModal] = useState<'privacy' | 'terms' | null>(null);
+
+  useBackHandler(
+    Boolean(legalModal) || googleModalOpen || mode !== 'login',
+    () => {
+      if (legalModal) {
+        setLegalModal(null);
+        return true;
+      }
+      if (googleModalOpen) {
+        setGoogleModalOpen(false);
+        return true;
+      }
+      if (mode !== 'login') {
+        setMode('login');
+        setError(null);
+        setInfoMsg(null);
+        return true;
+      }
+      return false;
+    },
+    40
+  );
 
   const savedAccounts = loadAccounts();
   const googleSavedAccounts = savedAccounts.filter((a) => a.provider === 'google');
@@ -596,13 +616,11 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
       {legalModal && (
         <div className="fixed inset-0 z-50 bg-[#FAFAFB] dark:bg-[#0B0D10] text-[#0F172A] dark:text-[#F8FAFC] overflow-y-auto">
           <div className="max-w-md mx-auto px-4 py-3">
-            <Suspense fallback={<div className="py-12 text-center text-xs text-slate-400">Loading document...</div>}>
-              <LegalDocsView
-                doc={legalModal}
-                onSwitchDoc={(doc) => setLegalModal(doc)}
-                onBack={() => setLegalModal(null)}
-              />
-            </Suspense>
+            <LegalDocsView
+              doc={legalModal}
+              onSwitchDoc={(doc) => setLegalModal(doc)}
+              onBack={() => setLegalModal(null)}
+            />
           </div>
         </div>
       )}

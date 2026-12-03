@@ -363,18 +363,18 @@
     "yearTag": "JEE Main 2025",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "A and B alternately throw a pair of dice. A wins if he throws a sum of 5 before B throws a sum of 8 , and B wins if he throws a sum of 8 before A throws a sum of 5 . The probability, that A wins if A makes the first throw, is",
+    "prompt": "$A$ and $B$ alternately throw a pair of dice. $A$ wins if he throws a sum of $5$ before $B$ throws a sum of $8$, and $B$ wins if he throws a sum of $8$ before $A$ throws a sum of $5$. The probability that $A$ wins if $A$ makes the first throw, is :",
     "options": [
-      "8",
-      "9 17 19",
-      "9",
-      "8 17 19 2 x +2 +16 1 2 59"
+      "$\\frac{8}{17}$",
+      "$\\frac{9}{19}$",
+      "$\\frac{9}{17}$",
+      "$\\frac{8}{19}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Given repeated trial / binomial experiment: A and B alternately throw a pair of dice. A wins if he throws a sum of 5 before B throws a sum ....",
-      "For $n$ independent Bernoulli trials with probability of success $p$ and failure $q = 1 - p$: Mean $\\mu = np$, Variance $\\sigma^2 = npq$, and $P(X = r) = \\binom{n}{r} p^r q^{n-r}$.",
-      "Solving for parameters $n, p, q$ from the given moments or computing the required probability for $X = r$ yields the verified result: Option (B) [19 9]."
+      "Probability that $A$ throws a sum of $5$ is $p_A = \\frac{4}{36} = \\frac{1}{9}$ (failure $q_A = \\frac{8}{9}$). Probability that $B$ throws a sum of $8$ is $p_B = \\frac{5}{36}$ (failure $q_B = \\frac{31}{36}$).",
+      "Since $A$ starts first, $P(A\\text{ wins}) = p_A + q_A q_B p_A + (q_A q_B)^2 p_A + \\dots = \\frac{p_A}{1 - q_A q_B}$.",
+      "Substituting values gives $\\frac{1/9}{1 - \\frac{8}{9}\\cdot\\frac{31}{36}} = \\frac{1/9}{1 - \\frac{62}{81}} = \\frac{9}{19}$ (Option B)."
     ],
     "hinglishMentorNote": "Binomial distribution mein Mean $= np$ aur Variance $= npq$. Dividing variance by mean directly gives $q = 1 - p$! Ekdum clean shortcut hai.",
     "shortcutTrick": "$\\mu = np$, $\\sigma^2 = npq \\implies q = \\sigma^2/\\mu, p = 1 - q$."
@@ -1307,7 +1307,7 @@
     "prompt": "Which of the following arrangements with respect to their reactivity in nucleophilic addition reaction is correct?",
     "options": [
       "acetophenone < benzaldehyde < p-tolualdehyde",
-      "benzaldehyde < acetophenone < p- < p- nitrobenzaldehyde nitrobenzaldehyde < p-tolualdehyde",
+      "benzaldehyde < acetophenone < p- < p- nitrobenzaldehyde < p-tolualdehyde",
       "p- nitrobenzaldehyde < benzaldehyde < p-",
       "acetophenone < p-tolualdehyde < benzaldehyde tolualdehyde < acetophenone < p- nitrobenzaldehyde"
     ],

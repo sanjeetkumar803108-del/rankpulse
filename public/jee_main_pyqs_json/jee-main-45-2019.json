@@ -110,17 +110,18 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Two coaxial discs, having moments of inertia I 1 and 2 , are rotating with respective angular velocities ω 1 and ω 1 2 , about their common axis. They are brought in contact with each other and thereafter they rotate with a common angular velocity. If E f and E i are the final and initial total energies, then ( E f − E i ) is: I 1 ω 2 3 2",
+    "prompt": "Two coaxial discs, having moments of inertia $I_1$ and $\\frac{I_1}{2}$, are rotating with respective angular velocities $\\omega_1$ and $\\frac{\\omega_1}{2}$ about their common axis. They are brought in contact with each other and thereafter they rotate with a common angular velocity. If $E_f$ and $E_i$ are the final and initial total energies, then $(E_f - E_i)$ is:",
     "options": [
-      "1",
-      "I 1 ω 6 8 1 I 1 ω 2 I 1 ω 2",
-      "− 1",
-      "− 1 12 24"
+      "$\\frac{1}{6} I_1 \\omega_1^2$",
+      "$\\frac{3}{8} I_1 \\omega_1^2$",
+      "$-\\frac{1}{12} I_1 \\omega_1^2$",
+      "$-\\frac{1}{24} I_1 \\omega_1^2$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (10 Apr Shift 1) (Question 5).",
-      "Verified NTA Answer Key: Option (4)."
+      "By conservation of angular momentum, $(I_1 + I_2)\\omega_f = I_1\\omega_1 + I_2\\omega_2$, where $I_2 = \\frac{I_1}{2}$ and $\\omega_2 = \\frac{\\omega_1}{2}$.",
+      "The change in rotational kinetic energy is $E_f - E_i = -\\frac{1}{2}\\frac{I_1 I_2}{I_1 + I_2}(\\omega_1 - \\omega_2)^2$.",
+      "Substituting the values gives $E_f - E_i = -\\frac{1}{2}\\frac{I_1(I_1/2)}{3I_1/2}\\left(\\omega_1 - \\frac{\\omega_1}{2}\\right)^2 = -\\frac{1}{2} \\cdot \\frac{I_1}{3} \\cdot \\frac{\\omega_1^2}{4} = -\\frac{1}{24}I_1\\omega_1^2$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (10 Apr Shift 1) ka authentic Official CBT Question #5 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -310,17 +311,19 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A uniformly charged ring of radius 3 a and total charge q is placed in x ‐ y plane centred at origin. A point charge q is moving towards the ring along the z − axis and has speed v at z = 4 a . The minimum value of v such that it crosses the origin is: q 2 1/2 q 2 1/2",
+    "prompt": "A uniformly charged ring of radius $3a$ and total charge $q$ is placed in the $x\\text{-}y$ plane centred at the origin. A point charge $q$ of mass $m$ is moving towards the ring along the $z$-axis and has speed $v$ at $z = 4a$. The minimum value of $v$ such that it crosses the origin is:",
     "options": [
-      "√ 2 ( 1 )",
-      "√ 2 ( 4 ) m 15 4 πϵ 0 a m 15 4 πϵ 0 a q 2 1/2 q 2 1/2",
-      "√ 2 ( 1 )",
-      "√ 2 ( 2 ) m 5 4 πϵ 0 a m 15 4 πϵ 0 a"
+      "$\\sqrt{\\frac{2}{m}}\\left(\\frac{1}{15}\\frac{q^2}{4\\pi\\varepsilon_0 a}\\right)^{1/2}$",
+      "$\\sqrt{\\frac{2}{m}}\\left(\\frac{4}{15}\\frac{q^2}{4\\pi\\varepsilon_0 a}\\right)^{1/2}$",
+      "$\\sqrt{\\frac{2}{m}}\\left(\\frac{1}{5}\\frac{q^2}{4\\pi\\varepsilon_0 a}\\right)^{1/2}$",
+      "$\\sqrt{\\frac{2}{m}}\\left(\\frac{2}{15}\\frac{q^2}{4\\pi\\varepsilon_0 a}\\right)^{1/2}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (10 Apr Shift 1) (Question 13).",
-      "Verified NTA Answer Key: Option (4)."
+      "The electrostatic potential on the axis of the ring of radius $3a$ at distance $z$ is $V(z) = \\frac{q}{4\\pi\\varepsilon_0\\sqrt{(3a)^2 + z^2}}$.",
+      "At $z = 4a$, $V(4a) = \\frac{q}{4\\pi\\varepsilon_0(5a)}$; at the origin $z = 0$, $V(0) = \\frac{q}{4\\pi\\varepsilon_0(3a)}$.",
+      "For the point charge to just reach and cross the origin, $\\frac{1}{2}mv^2 = q[V(0) - V(4a)] = \\frac{q^2}{4\\pi\\varepsilon_0 a}\\left(\\frac{1}{3} - \\frac{1}{5}\\right) = \\frac{2}{15}\\frac{q^2}{4\\pi\\varepsilon_0 a}$.",
+      "Hence $v = \\sqrt{\\frac{2}{m}}\\left(\\frac{2}{15}\\frac{q^2}{4\\pi\\varepsilon_0 a}\\right)^{1/2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (10 Apr Shift 1) ka authentic Official CBT Question #13 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -863,7 +866,7 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "During the change of O to O − , the incoming electron goes to the orbital: 2 2",
+    "prompt": "During the change of O to O − , the incoming electron goes to the orbital:",
     "options": [
       "π 2p",
       "π * 2p x x",
@@ -894,17 +897,17 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Consider the following table: Gas a/ ( k Pa dm 6 mol −1 ) b/ ( dm 3 mol −1 ) A 642.32 0.05196 B 155.21 0.04136 Gas a/ ( k Pa dm 6 mol −1 ) b/ ( dm 3 mol −1 ) C 431.91 0.05196 D 155.21 0.4382 a and b are vander Waals constants. The correct statement about the gases is:",
+    "prompt": "Consider the following table of van der Waals constants $a$ (in $\\text{kPa}\\cdot\\text{dm}^6\\text{mol}^{-1}$) and $b$ (in $\\text{dm}^3\\text{mol}^{-1}$): Gas A ($a = 642.32,\\ b = 0.05196$); Gas B ($a = 155.21,\\ b = 0.04136$); Gas C ($a = 431.91,\\ b = 0.05196$); Gas D ($a = 155.21,\\ b = 0.4382$). The correct statement about the gases is:",
     "options": [
-      "Gas C will occupy more volume than gas A ; gas",
-      "Gas C will occupy lesser volume than gas A ; gas B will be lesser compressible than gas D B will be lesser compressible than gas D",
-      "Gas C will occupy more volume than gas A ; gas",
-      "Gas C will occupy lesser volume than gas A ; gas B will be more compressible than gas D B will be more compressible than gas D"
+      "Gas C will occupy more volume than gas A; gas B will be less compressible than gas D.",
+      "Gas C will occupy lesser volume than gas A; gas B will be less compressible than gas D.",
+      "Gas C will occupy more volume than gas A; gas B will be more compressible than gas D.",
+      "Gas C will occupy lesser volume than gas A; gas B will be more compressible than gas D."
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (10 Apr Shift 1) (Question 35).",
-      "Verified NTA Answer Key: Option (3)."
+      "Gases A and C have the same excluded volume constant $b = 0.05196$, while $a_A = 642.32 > a_C = 431.91$. Stronger intermolecular attraction in gas A reduces its volume relative to gas C, so gas C will occupy more volume than gas A.",
+      "Gases B and D have the same attraction constant $a = 155.21$, while $b_B = 0.04136 < b_D = 0.4382$. A smaller $b$ value means smaller molecular volume/repulsion, so gas B will be more compressible than gas D."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (10 Apr Shift 1) ka authentic Official CBT Question #35 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)",
@@ -1505,7 +1508,7 @@
     "prompt": "Amylopectin is composed of:",
     "options": [
       "β − D− glucose , C 1 − C 4 and C 1 − C 6",
-      "α − D− glucose, C 1 − C 4 and C 2 − C 6 linkages linkages",
+      "α − D− glucose, C 1 − C 4 and C 2 − C 6 linkages",
       "α − D− glucose, C 1 − C 4 and C 1 − C 6 linkages",
       "β − D− glucose, C 1 − C 4 and C 2 − C 6 linkages"
     ],
@@ -1527,7 +1530,7 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "2 π If α and β are the roots of the quadratic equation x + x sin θ − 2sin θ = 0, θ ∈ ( 0, 2 ) , then α 12 + β 12 24 is equal to : ( α −12 + β −12 ) .( α − β ) 2 6 2 12",
+    "prompt": "2 π If α and β are the roots of the quadratic equation x + x sin θ − 2sin θ = 0, θ ∈ ( 0, 2 ) , then α 12 + β 12 24 is equal to : ( α −12 + β −12 ) .( α − β )",
     "options": [
       "12",
       "12 (sin θ +8) (sin θ −4) 2 12 2 12",

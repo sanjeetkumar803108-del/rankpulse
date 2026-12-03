@@ -205,7 +205,13 @@
       "Since T = 2*pi / omega, we get T proportional to R^((n+1)/2)."
     ],
     "hinglishMentorNote": "F = k/R^n ko m*omega^2*R ke equal rakho aur T = 2*pi/omega use karo.",
-    "shortcutTrick": "If F proportional to r^(-n), then T proportional to r^((n+1)/2)."
+    "shortcutTrick": "If F proportional to r^(-n), then T proportional to r^((n+1)/2).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q23-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q23-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q23-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-2-2004/q23-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-gravitation-q9",
@@ -231,7 +237,13 @@
       "Equating both: 2gh / R = gd / R => d = 2h."
     ],
     "hinglishMentorNote": "Height par g double rate se ghat-ta hai depth ke muqable, isliye same change ke liye depth double hogi.",
-    "shortcutTrick": "For small h and d, equal delta_g => d = 2h."
+    "shortcutTrick": "For small h and d, equal delta_g => d = 2h.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q25-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q25-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q25-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q25-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-gravitation-q10",
@@ -269,7 +281,7 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A planet in a distant solar system is 10 times more massive than the earth and its radius is 10 times smaller. -1 Given that the escape velocity from the earth is 11kms , the escape velocity from the surface of the planet would be -1 -1",
+    "prompt": "A planet in a distant solar system is 10 times more massive than the earth and its radius is 10 times smaller. -1 Given that the escape velocity from the earth is 11kms , the escape velocity from the surface of the planet would be:",
     "options": [
       "-1 1.1kms",
       "-1 11kms",
@@ -517,7 +529,8 @@
       "At a very far point (x >> R), field behaves like a point mass: E = G*(7M/8) / x^2 = 7GM / (8x^2)."
     ],
     "hinglishMentorNote": "Bahut door point P par cavity ki position matter nahi karti, bas bacha hua mass (7M/8) point mass ki tarah act karega.",
-    "shortcutTrick": "For x >> R, E_left = G * M_remaining / x^2."
+    "shortcutTrick": "For x >> R, E_left = G * M_remaining / x^2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-16-2013/q005_prompt.webp"
   },
   {
     "id": "jee-phy-gravitation-q21",
@@ -533,8 +546,8 @@
     "options": [
       "Zero",
       "1",
-      "144 25",
-      "144 25"
+      "144",
+      "25 25 144"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -621,7 +634,8 @@
       "Thus x / y = g' / g = (1 - d/R)."
     ],
     "hinglishMentorNote": "Capillary height g ke inversely proportional hoti hai, toh x/y = g_mine/g_surface = 1 - d/R.",
-    "shortcutTrick": "x / y = g' / g = 1 - d/R."
+    "shortcutTrick": "x / y = g' / g = 1 - d/R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-21-2014/q008_prompt.webp"
   },
   {
     "id": "jee-phy-gravitation-q25",
@@ -659,18 +673,18 @@
     "yearTag": "JEE Main 2014 (11 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "From a sphere of mass M and radius R , a smaller sphere of radius R 2 is carved out such that the cavity made in the original sphere is between its centre and the periphery (See figure). For the configuration in the figure where the distance between the centre of the original sphere and the removed sphere is 3R, the gravitational force between the two sphere is:",
+    "prompt": "From a sphere of mass $M$ and radius $R$, a smaller sphere of radius $\\frac{R}{2}$ is carved out such that the cavity made in the original sphere is between its centre and the periphery. For the configuration where the distance between the centre of the original sphere and the removed sphere is $3R$, the gravitational force between the two spheres is:",
     "options": [
-      "41GM 2",
-      "41GM 2",
-      "3600R 2 59GM 2 450R 2",
-      "450R 2 GM 2 225R 2"
+      "$\\frac{41 GM^2}{3600 R^2}$",
+      "$\\frac{41 GM^2}{450 R^2}$",
+      "$\\frac{59 GM^2}{450 R^2}$",
+      "$\\frac{GM^2}{225 R^2}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Removed sphere mass m = M*(R/2)^3 / R^3 = M/8; distance of its centre from removed sphere is 3R - R/2 = 5R/2.",
-      "By superposition: F = F_full - F_cavity = G*M*(M/8)/(3R)^2 - G*(M/8)^2 / (5R/2)^2.",
-      "F = GM^2/R^2 * (1/72 - 1/400) = 41*GM^2 / (3600*R^2)."
+      "The mass of the smaller sphere of radius $\\frac{R}{2}$ is $m = M\\left(\\frac{R/2}{R}\\right)^3 = \\frac{M}{8}$. Its cavity centre is at distance $\\frac{R}{2}$ from the original centre, so the distance from the cavity centre to the removed sphere (placed at $3R$) is $3R - \\frac{R}{2} = \\frac{5R}{2}$.",
+      "By superposition, the gravitational force between the remaining sphere with cavity and the removed sphere is $F = F_{\\text{full}} - F_{\\text{cavity}} = \\frac{GM(M/8)}{(3R)^2} - \\frac{G(M/8)^2}{(5R/2)^2}$.",
+      "Simplifying gives $F = \\frac{GM^2}{R^2}\\left(\\frac{1}{72} - \\frac{1}{400}\\right) = \\frac{41 GM^2}{3600 R^2}$."
     ],
     "hinglishMentorNote": "Superposition lagao: poori sphere ke force mein se cavity (mass M/8, distance 2.5R) ka force minus kar do.",
     "shortcutTrick": "F_net = F_whole - F_cavity."
@@ -789,7 +803,7 @@
     "yearTag": "JEE Main 2015 (04 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A pendulum made of a uniform wire of cross sectional area A has time period T. When an additional mass M is added to its bob, the time period changes to T M . If the Young's modulus of the material of the wire is Y , then 1 Y is equal to: ( g = gravitational acceleration) 2 2",
+    "prompt": "A pendulum made of a uniform wire of cross sectional area A has time period T. When an additional mass M is added to its bob, the time period changes to T M . If the Young's modulus of the material of the wire is Y , then 1 Y is equal to: ( g = gravitational acceleration)",
     "options": [
       "2 T A [ 1 - ( T ) ] M Mg",
       "2 T M A - 1 [ ( T ) ] Mg",
@@ -829,7 +843,8 @@
       "Substituting d = 2*L*sin(theta) gives I = 2*sin(theta) * sqrt(pi*lambda*g*L / (mu_0*cos(theta)))."
     ],
     "hinglishMentorNote": "Repulsive magnetic force per unit length ko weight ke component lambda*g*tan(theta) se balance kar do.",
-    "shortcutTrick": "mu_0*I^2 / (4*pi*L*sin(theta)) = lambda*g*tan(theta)."
+    "shortcutTrick": "mu_0*I^2 / (4*pi*L*sin(theta)) = lambda*g*tan(theta).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-25-2015/q014_prompt.webp"
   },
   {
     "id": "jee-phy-gravitation-q33",
@@ -891,32 +906,6 @@
     ]
   },
   {
-    "id": "jee-phy-gravitation-q35",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-gravitation",
-    "chapterName": "Gravitation",
-    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q35",
-    "yearTag": "JEE Main 2016 (09 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The figure shows an elliptical path ABCD of a planet around the sun S such that the area of triangle CSA is 4 the area of the ellipse. (see figure) with DB as the major axis, and CA as the minor axis. If t 1 is the time taken for the planet to go over path ABC and t 2 for path taken over CDA then:",
-    "options": [
-      "t 1 = 4t 2",
-      "t 1 = 2t 2",
-      "t 1 = 3t 2",
-      "t 1 = t 2"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "By Kepler's 2nd law, areal velocity is constant, so time taken is proportional to area swept from S.",
-      "Area swept along ABC = (1/2)A + Area(CSA) = A/2 + A/4 = 3A/4; along CDA = A/4.",
-      "Thus t_1 / t_2 = (3A/4) / (A/4) = 3 => t_1 = 3*t_2."
-    ],
-    "hinglishMentorNote": "Kepler 2nd law: Sun S se sweep hua area check karo. ABC side mein 3/4 ellipse area hai aur CDA side mein 1/4.",
-    "shortcutTrick": "t_1 / t_2 = Area_1 / Area_2 = (1/2 + 1/4) / (1/2 - 1/4) = 3."
-  },
-  {
     "id": "jee-phy-gravitation-q36",
     "track": "JEE",
     "subject": "Physics",
@@ -966,7 +955,13 @@
       "Difference E_f - E_i = -2GMm/(3R) - (-GMm/(2R)) = -GMm / (6R)."
     ],
     "hinglishMentorNote": "Circular orbit ki total energy -GMm/(2r) hoti hai; dono fragments ki final energy add karke initial minus kar do.",
-    "shortcutTrick": "E_total = -GMm / (2r)."
+    "shortcutTrick": "E_total = -GMm / (2r).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q7-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q7-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q7-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q7-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-gravitation-q38",
@@ -992,7 +987,8 @@
       "Hence Planck length L_p = sqrt(Gh) / c^(3/2)."
     ],
     "hinglishMentorNote": "Dimensional analysis se M, L, T ki powers equate karo: G aur h ki power 1/2 aur c ki power -3/2 aati hai.",
-    "shortcutTrick": "Planck length L_p = sqrt(Gh / c^3)."
+    "shortcutTrick": "Planck length L_p = sqrt(Gh / c^3).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-36-2018/q001_prompt.webp"
   },
   {
     "id": "jee-phy-gravitation-q39",
@@ -1018,7 +1014,13 @@
       "Change E_f - E_i = -GMm / (6R) (printed with M absorbed/omitted as -Gm / (6R))."
     ],
     "hinglishMentorNote": "Same energy conservation concept: total orbital energy -GMm/(2r) use karke E_f - E_i nikal lo.",
-    "shortcutTrick": "Delta_E = E_f - E_i = -GMm / (6R)."
+    "shortcutTrick": "Delta_E = E_f - E_i = -GMm / (6R).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q7-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q7-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q7-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q7-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-gravitation-q40",
@@ -1030,7 +1032,7 @@
     "yearTag": "JEE Main 2018 (16 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The relative uncertainty in the period of a satellite orbiting around the earth is 10 . If the relative uncertainty in the radius of the orbit is negligible, the relative uncertainty in the mass of the earth is: -2 -2",
+    "prompt": "The relative uncertainty in the period of a satellite orbiting around the earth is 10 . If the relative uncertainty in the radius of the orbit is negligible, the relative uncertainty in the mass of the earth is:",
     "options": [
       "-2 2 x 10",
       "-2 6 x 10",
@@ -1076,7 +1078,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The temperature, at which the root mean square velocity of hydrogen molecules equals their escape their escape velocity from the earth, is closest to: - 23 [ Boltzmann Constant k B = 1.38 x 10 J / K 26 Avogadro number N A = 6.02 x 10 / k g 6 Radius of Earth: 6.4 x 10 m - 2 Gravitational acceleration on Earth = 10 m s 5",
+    "prompt": "The temperature, at which the root mean square velocity of hydrogen molecules equals their escape velocity from the earth, is closest to: - 23 [ Boltzmann Constant k B = 1.38 x 10 J / K 26 Avogadro number N A = 6.02 x 10 / k g 6 Radius of Earth: 6.4 x 10 m - 2 Gravitational acceleration on Earth = 10 m s 5",
     "options": [
       "5 3 x 10 K",
       "650 K",
@@ -1154,18 +1156,18 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A heavy ball of mass is suspended from the ceiling of a car by a light string of mass . When the car is at rest, the speed of transverse waves in the string is 60 ms - 1 . When the car has acceleration , the wave- speed increases to 60.5 ms - 1 . The value of , in terms of gravitational acceleration , is closed to",
+    "prompt": "A heavy ball of mass $M$ is suspended from the ceiling of a car by a light string of mass $m$ ($m \\ll M$). When the car is at rest, the speed of transverse waves in the string is $60\\ \\text{m s}^{-1}$. When the car has acceleration $a$, the wave speed increases to $60.5\\ \\text{m s}^{-1}$. The value of $a$, in terms of gravitational acceleration $g$, is closest to:",
     "options": [
-      "Option A",
-      "Option B",
-      "10 5",
-      "20 30"
+      "$\\frac{g}{30}$",
+      "$\\frac{g}{20}$",
+      "$\\frac{g}{5}$",
+      "$\\frac{g}{10}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Wave speed v = sqrt(T / mu) proportional to (g_eff)^(1/2), where g_eff = sqrt(g^2 + a^2).",
-      "Thus (v' / v)^4 = 1 + (a / g)^2 => (60.5 / 60)^4 ~ 1 + 4*(0.5/60) = 1.0333.",
-      "So a / g ~ sqrt(0.0333) ~ 0.183 ~ 1/5 => a ~ g/5."
+      "The wave speed is $v = \\sqrt{\\frac{T}{\\mu}} \\propto g_{\\text{eff}}^{1/2}$, where $g_{\\text{eff}} = \\sqrt{g^2 + a^2}$.",
+      "Thus $\\left(\\frac{v'}{v}\\right)^4 = 1 + \\left(\\frac{a}{g}\\right)^2 \\implies \\left(\\frac{60.5}{60}\\right)^4 \\approx 1 + 4\\left(\\frac{0.5}{60}\\right) = 1 + \\frac{1}{30}$.",
+      "Hence $\\frac{a}{g} \\approx \\frac{1}{\\sqrt{30}} \\approx 0.183$, which is closest to $\\frac{g}{5}$."
     ],
     "hinglishMentorNote": "Tension effective g ke proportional hai, toh v proportional to (g^2 + a^2)^(1/4); binomial approximation se turant solve hoga.",
     "shortcutTrick": "4 * (delta_v / v) ~ (a / g)^2."
@@ -1238,7 +1240,7 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of acceleration due to gravity at Earth's surface is 9.8 m s -2 . The altitude above its surface at which 6 the acceleration due to gravity decreases to 4.9 m s -2 , is close to: (Radius of earth = 6.4 x 10 m ) 6 6",
+    "prompt": "The value of acceleration due to gravity at Earth's surface is 9.8 m s -2 . The altitude above its surface at which 6 the acceleration due to gravity decreases to 4.9 m s -2 , is close to: (Radius of earth = 6.4 x 10 m )",
     "options": [
       "6 1.6 x 10 m",
       "6 2.6 x 10 m",
@@ -1290,7 +1292,7 @@
     "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A satellite is moving with a constant speed v in circular orbit around the earth. An object of mass ' m ' is ejected from the satellite such that it just escapes from the gravitational pull of the earth. At the time of ejection, the kinetic energy of the object is: 3 2 2",
+    "prompt": "A satellite is moving with a constant speed v in circular orbit around the earth. An object of mass ' m ' is ejected from the satellite such that it just escapes from the gravitational pull of the earth. At the time of ejection, the kinetic energy of the object is:",
     "options": [
       "3 2 2 m v",
       "2 m v",
@@ -1348,7 +1350,7 @@
     "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two stars of masses 3 x 10 kg each, and at distance 2 x 10 m rotate in a plane about their common centre of mass O. A meteorite passes through O moving perpendicular to the stars,s rotation plane. In order to escape from the gravitational field of this double star, the minimum speed that meteorite should have at O is ( Take -11 2 -2 Gravitational constant G = 6.67 x 10 N m kg ) 4 -1 4 -1",
+    "prompt": "Two stars of masses 3 x 10 kg each, and at distance 2 x 10 m rotate in a plane about their common centre of mass O. A meteorite passes through O moving perpendicular to the stars,s rotation plane. In order to escape from the gravitational field of this double star, the minimum speed that meteorite should have at O is ( Take -11 2 -2 Gravitational constant G = 6.67 x 10 N m kg )",
     "options": [
       "4 -1 2.4 x 10 m s",
       "4 -1 3.8 x 10 m s",
@@ -1420,7 +1422,13 @@
       "9/4 = 9 * (R_p / R)^2 => R_p = R/2."
     ],
     "hinglishMentorNote": "g = GM/R^2 se ratio lo, M_e/M_p = 9 put karte hi R_p/R = 1/2 aa jayega.",
-    "shortcutTrick": "R_p / R_e = sqrt((g_e / g_p) * (M_p / M_e))."
+    "shortcutTrick": "R_p / R_e = sqrt((g_e / g_p) * (M_p / M_e)).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-52-2019/q7-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-52-2019/q7-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-52-2019/q7-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-52-2019/q7-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-gravitation-q55",
@@ -1432,7 +1440,7 @@
     "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A straight rod of length L extends from x = a to x = L + a . The gravitational force it exerts on a point mass 2 ' m ' at x = 0, if the mass per unit length of the rod is A + Bx , is given by: 1 1 1 1",
+    "prompt": "A straight rod of length L extends from x = a to x = L + a . The gravitational force it exerts on a point mass 2 ' m ' at x = 0, if the mass per unit length of the rod is A + Bx , is given by:",
     "options": [
       "1 1 Gm [ A ( a + L - a ) + BL ]",
       "1 1 Gm [ A ( a + L - a ) - BL ]",
@@ -1550,7 +1558,13 @@
       "Magnitude of potential is A / (x^2 + a^2)^(1/2)."
     ],
     "hinglishMentorNote": "Potential nikalne ke liye -integral(E dx) karo; x^2 + a^2 = u maan ke integration bahut aasaan ho jayega.",
-    "shortcutTrick": "V = -integral(E dx) with V(infinity) = 0."
+    "shortcutTrick": "V = -integral(E dx) with V(infinity) = 0.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-59-2020/q5-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-59-2020/q5-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-59-2020/q5-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-59-2020/q5-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-gravitation-q60",
@@ -1562,18 +1576,18 @@
     "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A body is moving in a low circular orbit about a planet of mass M and radius R . The radius of the orbit can be taken to be R itself. Then the ratio of the speed of this body in the orbit to the escape velocity from the planet is: 1",
+    "prompt": "A body is moving in a low circular orbit about a planet of mass $M$ and radius $R$. The radius of the orbit can be taken to be $R$ itself. Then the ratio of the speed of this body in the orbit to the escape velocity from the planet is:",
     "options": [
-      "1 2",
-      "2",
-      "1",
-      "2"
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\sqrt{2}$",
+      "$1$",
+      "$2$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Low circular orbit speed: v_o = sqrt(GM / R).",
-      "Escape velocity from surface: v_e = sqrt(2GM / R).",
-      "Ratio v_o / v_e = 1 / sqrt(2)."
+      "The orbital speed in a low circular orbit of radius $R$ is $v_o = \\sqrt{\\frac{GM}{R}}$.",
+      "The escape velocity from the surface of the planet is $v_e = \\sqrt{\\frac{2GM}{R}}$.",
+      "Therefore, the ratio is $\\frac{v_o}{v_e} = \\frac{1}{\\sqrt{2}}$."
     ],
     "hinglishMentorNote": "Escape velocity orbital speed ka root-2 guna hoti hai, toh ratio 1/sqrt(2) aayega.",
     "shortcutTrick": "v_o / v_e = 1 / sqrt(2)."
@@ -1666,18 +1680,18 @@
     "yearTag": "JEE Main 2020 (08 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The dimension of stopping potential V 0 in photoelectric effect in units of Planck's constant ' h ', speed of light ' c ' and Gravitational constant ' G ' and ampere A is: 1 2 1",
+    "prompt": "The dimension of stopping potential $V_0$ in photoelectric effect in units of Planck's constant $h$, speed of light $c$, gravitational constant $G$, and ampere $\\text{A}$ is:",
     "options": [
-      "1 2 1 h 3 G 3 c 3 A -1",
-      "h 0 c 5 G -1 A -1",
-      "- 2 1 h 3 - 4 c 3 -1 G 3 A",
-      "3 2 1 -1 h G 2 c 3 A"
+      "$h^{1/3} G^{2/3} c^{1/3} \\text{A}^{-1}$",
+      "$h^0 c^5 G^{-1} \\text{A}^{-1}$",
+      "$h^{-2/3} c^{-4/3} G^{1/3} \\text{A}^{-1}$",
+      "$h^{3/2} G^{1/2} c^{1/3} \\text{A}^{-1}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Dimensions of stopping potential V_0 = [M L^2 T^-3 A^-1].",
-      "Express V_0 = h^a * c^b * G^d * A^-1 and equate powers of M, L, T.",
-      "Solving gives a = 0, b = 5, d = -1, i.e. h^0 c^5 G^-1 A^-1."
+      "The dimensions of stopping potential are $[V_0] = [\\text{M}^1 \\text{L}^2 \\text{T}^{-3} \\text{A}^{-1}]$.",
+      "Writing $[V_0] = [h]^a [c]^b [G]^d [\\text{A}]^{-1} = [\\text{M}^1 \\text{L}^2 \\text{T}^{-1}]^a [\\text{L} \\text{T}^{-1}]^b [\\text{M}^{-1} \\text{L}^3 \\text{T}^{-2}]^d [\\text{A}]^{-1}$ and equating exponents gives $a - d = 1$, $2a + b + 3d = 2$, and $-a - b - 2d = -3$.",
+      "Solving yields $a = 0$, $d = -1$, and $b = 5$, so $[V_0] = [h^0 c^5 G^{-1} \\text{A}^{-1}]$."
     ],
     "hinglishMentorNote": "Potential = Energy/Charge = [ML^2T^-2]/[AT]; h, c, G ki powers equate karke check kar lo.",
     "shortcutTrick": "[c^5 / G] = [M L^2 T^-3] = Power."
@@ -1692,7 +1706,7 @@
     "yearTag": "JEE Main 2020 (08 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Consider two solid spheres of radii R 1 = 1 m , R 2 = 2 m and masses M 1 and M 2 , respectively. The M gravitational field due to sphere (1) and (2) are shown. The value of M 1 is: 2 2 1",
+    "prompt": "Consider two solid spheres of radii R 1 = 1 m , R 2 = 2 m and masses M 1 and M 2 , respectively. The M gravitational field due to sphere (1) and (2) are shown. The value of M 1 is:",
     "options": [
       "2 3",
       "1 6",
@@ -1822,7 +1836,7 @@
     "yearTag": "JEE Main 2021 (01 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Four particles each of mass , move along a circle of radius under the action of their mutual gravitational attraction as shown in figure. The speed of each particle is : 1 1",
+    "prompt": "Four particles each of mass , move along a circle of radius under the action of their mutual gravitational attraction as shown in figure. The speed of each particle is :",
     "options": [
       "1 2 2 + 1 2",
       "1 2 2 2 + 1",
@@ -1836,7 +1850,14 @@
       "v = sqrt(Gm/R) * sqrt((2*sqrt(2) + 1) / 4)."
     ],
     "hinglishMentorNote": "4 particles square par hain, same centripetal force balance karke v nikal lo.",
-    "shortcutTrick": "v = (1/2)*sqrt((Gm/R)*(1 + 2*sqrt(2)))."
+    "shortcutTrick": "v = (1/2)*sqrt((Gm/R)*(1 + 2*sqrt(2))).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-71-2021/q007_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-71-2021/q7-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-71-2021/q7-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-71-2021/q7-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-71-2021/q7-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-gravitation-q71",
@@ -1936,8 +1957,8 @@
     "difficulty": "Moderate",
     "prompt": "A geostationary satellite is orbiting around an arbitrary planet P at a height of 11 R above the surface of P , R being the radius of P . The time period of another satellite in hours at a height of 2 R from the surface of P is ________ has the time period of 24 hours.",
     "options": [
-      "6 2",
-      "6 2",
+      "6√2",
+      "6 √2",
       "3",
       "5"
     ],
@@ -2012,18 +2033,18 @@
     "yearTag": "JEE Main 2021 (22 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A body is projected vertically upwards from the surface of earth with a velocity sufficient enough to carry it to infinity. The time taken by it to reach height h is S . 3 3",
+    "prompt": "A body is projected vertically upwards from the surface of the Earth with a velocity sufficient enough to carry it to infinity. The time taken by it to reach height $h$ is:",
     "options": [
-      "3 R e 2 2 g [ ( 1 + h R ) - 1 ] e",
-      "3 2 R e 2 g [ ( 1 + h R e ) - 1 ]",
-      "3 1 R e 1 + h 2 3 2 g [ ( R ) - 1 ] c",
-      "3 2 R 1 c [ ( 1 + h 2 3 g R ) - 1 ] e"
+      "$\\sqrt{\\frac{R_e}{2g}}\\left[\\left(1 + \\frac{h}{R_e}\\right)^{3/2} - 1\\right]$",
+      "$\\sqrt{\\frac{2R_e}{g}}\\left[\\left(1 + \\frac{h}{R_e}\\right)^{3/2} - 1\\right]$",
+      "$\\frac{1}{3}\\sqrt{\\frac{R_e}{2g}}\\left[\\left(1 + \\frac{h}{R_e}\\right)^{3/2} - 1\\right]$",
+      "$\\frac{1}{3}\\sqrt{\\frac{2R_e}{g}}\\left[\\left(1 + \\frac{h}{R_e}\\right)^{3/2} - 1\\right]$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Projected with escape speed: (1/2)v^2 = GM/r => dr/dt = R_e * sqrt(2g/r).",
-      "Integrating sqrt(r) dr from R_e to R_e + h: (2/3)*[(R_e+h)^(3/2) - R_e^(3/2)] = R_e*sqrt(2g)*t.",
-      "Solving for t gives t = (1/3)*sqrt(2*R_e / g) * [(1 + h/R_e)^(3/2) - 1]."
+      "Projected with escape speed, mechanical energy is zero: $\\frac{1}{2}v^2 = \\frac{GM}{r} = \\frac{g R_e^2}{r}$, so $\\frac{dr}{dt} = R_e\\sqrt{\\frac{2g}{r}}$.",
+      "Integrating $\\int_{R_e}^{R_e + h} r^{1/2}\\,dr = R_e\\sqrt{2g}\\,t$ gives $\\frac{2}{3}\\left[(R_e + h)^{3/2} - R_e^{3/2}\\right] = R_e\\sqrt{2g}\\,t$.",
+      "Solving for $t$ yields $t = \\frac{1}{3}\\sqrt{\\frac{2R_e}{g}}\\left[\\left(1 + \\frac{h}{R_e}\\right)^{3/2} - 1\\right]$."
     ],
     "hinglishMentorNote": "Escape speed se phenkne par v = sqrt(2GM/r) = dr/dt hota hai; bas integrate kar do R_e se R_e + h tak.",
     "shortcutTrick": "t = (1/3)*sqrt(2R_e/g) * [(1 + h/R_e)^(3/2) - 1]."
@@ -2104,7 +2125,8 @@
       "F_2 = F_1 - G*(M/8)*m / (5R/2)^2 = GMm/R^2 * (1/9 - 1/50) = 41*GMm / (450*R^2), so F_1 : F_2 = 50 : 41."
     ],
     "hinglishMentorNote": "Superposition lagao: poori sphere ke force mein se cavity (mass M/8, distance 2.5R) ka force minus kar do.",
-    "shortcutTrick": "F_2 = F_1 - F_cavity."
+    "shortcutTrick": "F_2 = F_1 - F_cavity.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-83-2021/q004_prompt.webp"
   },
   {
     "id": "jee-phy-gravitation-q82",
@@ -2192,9 +2214,9 @@
     "prompt": "Consider a planet in some solar system that has a mass double the mass of earth and density equal to the average density of the earth. If the weight of an object on earth is W , the weight of the same object on that planet will be:",
     "options": [
       "2 W",
-      "W",
-      "1 2 3 W",
-      "2 W"
+      "W 1",
+      "2 3 W",
+      "√2 W"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -2276,7 +2298,8 @@
       "(1/2)v^2 - GM/R - 9GM/(7R) = -GM/(2R) - 9GM/(6R) => (1/2)v^2 = (2/7)*(GM/R) => v = sqrt(4GM/(7R)), so a = 4."
     ],
     "hinglishMentorNote": "Bas null point (x = 2R) tak pahunchne ki minimum speed nikalni hai, uske baad dusra planet khud kheench lega!",
-    "shortcutTrick": "Conserve energy from launch surface to null point."
+    "shortcutTrick": "Conserve energy from launch surface to null point.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-93-2021/q021_prompt.webp"
   },
   {
     "id": "jee-phy-gravitation-q89",
@@ -2288,18 +2311,18 @@
     "yearTag": "JEE Main 2021 (27 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two identical particles of mass 1 kg each go round a circle of radius R , under the action of their mutual gravitational attraction. The angular speed of each particle is:",
+    "prompt": "Two identical particles of mass $1\\ \\text{kg}$ each go round a circle of radius $R$, under the action of their mutual gravitational attraction. The angular speed of each particle is:",
     "options": [
-      "G 2 R 3",
-      "1 G 2 R 3",
-      "1 1 2 R G",
-      "2 G R 3"
+      "$\\sqrt{\\frac{G}{2R^3}}$",
+      "$\\frac{1}{2}\\sqrt{\\frac{G}{R^3}}$",
+      "$\\frac{1}{2R}\\sqrt{\\frac{1}{G}}$",
+      "$\\sqrt{\\frac{2G}{R^3}}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Distance between the two 1 kg particles is 2R.",
-      "Gravitational force provides centripetal force: G*(1)*(1) / (2R)^2 = 1 * omega^2 * R.",
-      "omega = sqrt(G / (4R^3)) = (1/2) * sqrt(G / R^3)."
+      "The two $1\\ \\text{kg}$ particles remain diametrically opposite at a separation of $2R$.",
+      "Their mutual gravitational attraction provides the centripetal force: $\\frac{G(1)(1)}{(2R)^2} = (1)\\omega^2 R$.",
+      "Solving gives $\\omega = \\sqrt{\\frac{G}{4R^3}} = \\frac{1}{2}\\sqrt{\\frac{G}{R^3}}$."
     ],
     "hinglishMentorNote": "Dono particles ke beech distance 2R hai par har ek ka orbit radius R hai! Force ko m*omega^2*R ke equal rakho.",
     "shortcutTrick": "omega = sqrt(Gm / (4R^3)) for two-body circular orbit."
@@ -2484,7 +2507,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The length of a seconds pendulum at a height h = 2 R from earth surface will be: 2 -2 (Given: R = Radius of earth and acceleration due to gravity at the surface of earth g = pi m s ) 2 4",
+    "prompt": "The length of a seconds pendulum at a height h = 2 R from earth surface will be: 2 -2 (Given: R = Radius of earth and acceleration due to gravity at the surface of earth g = pi m s )",
     "options": [
       "2 9 m",
       "4 9 m",
@@ -2894,7 +2917,8 @@
       "Hence alpha = 2."
     ],
     "hinglishMentorNote": "Chhoti height h par g mein kami 2h/R hoti hai aur depth d par d/R, toh d = 2h yaani alpha = 2.",
-    "shortcutTrick": "g(h) = g(d) for small h => d = 2h."
+    "shortcutTrick": "g(h) = g(d) for small h => d = 2h.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-115-2022/q022_prompt.webp"
   },
   {
     "id": "jee-phy-gravitation-q114",
@@ -3037,18 +3061,18 @@
     "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A planet has double the mass of the earth. Its average density is equal to that of the earth. An object weighing on earth will weigh on that planet: 1 1",
+    "prompt": "A planet has double the mass of the Earth. Its average density is equal to that of the Earth. An object weighing $W$ on Earth will weigh on that planet:",
     "options": [
-      "1 2 4 W",
-      "1 2 3 W",
-      "2 W",
-      "2 2 3 W"
+      "$2^{1/4} W$",
+      "$2^{1/3} W$",
+      "$2 W$",
+      "$2^{2/3} W$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "At constant density rho, R proportional to M^(1/3), so R_p = 2^(1/3) * R_e.",
-      "Since g = (4/3)*pi*G*rho*R proportional to R, we get g_p = 2^(1/3) * g_e.",
-      "Hence weight on planet = 2^(1/3) * W."
+      "At constant average density $\\rho$, $M = \\frac{4}{3}\\pi R^3 \\rho \\implies R \\propto M^{1/3}$, so $R_p = 2^{1/3} R_e$.",
+      "Since surface gravity is $g = \\frac{4}{3}\\pi G \\rho R \\propto R$, we obtain $g_p = 2^{1/3} g_e$.",
+      "Therefore, the weight on the planet is $W_p = 2^{1/3} W$."
     ],
     "hinglishMentorNote": "Same density matlab g proportional to M^(1/3), toh mass double hone par weight 2^(1/3) W ho jayega.",
     "shortcutTrick": "At constant rho, W proportional to M^(1/3)."
@@ -3092,10 +3116,10 @@
     "difficulty": "Moderate",
     "prompt": "Two satellites of masses m and 3 m revolve around the earth in circular orbits of radii r & 3 r respectively. The ratio of orbital speeds of the satellites respectively is",
     "options": [
-      "3 : 1",
+      "√ 3 : 1",
       "3 : 1",
       "9 : 1",
-      "1 : 1"
+      "1 : 1 𝑅"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -3357,7 +3381,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If is the radius of the earth and the acceleration due to gravity on the surface of earth is = 2 m s - 2 , then the length of the second's pendulum at a height = 2 from the surface of earth will be: 2 1",
+    "prompt": "If is the radius of the earth and the acceleration due to gravity on the surface of earth is = 2 m s - 2 , then the length of the second's pendulum at a height = 2 from the surface of earth will be:",
     "options": [
       "2 m 9",
       "1 m 9",
@@ -3461,7 +3485,13 @@
       "Hence T^2 = 4*pi^2*r^3 / (GM) is dimensionally and physically correct."
     ],
     "hinglishMentorNote": "Kepler ka 3rd law formula T^2 = 4*pi^2*r^3/(GM) hi dimensionally aur physically sahi hai.",
-    "shortcutTrick": "T^2 = 4*pi^2*r^3 / (GM)."
+    "shortcutTrick": "T^2 = 4*pi^2*r^3 / (GM).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q1-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q1-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q1-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q1-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-gravitation-q135",
@@ -3874,18 +3904,17 @@
     "yearTag": "JEE Main 2024 (31 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Four identical particles of mass are kept at the four corners of a square. If the gravitational force exerted on 2 2 + 1 2 one of the masses by the other masses is , the length of the sides of the square is 32 2",
+    "prompt": "Four identical particles of mass $m$ are kept at the four corners of a square. If the gravitational force exerted on one of the masses by the other masses is $\\left(\\frac{2\\sqrt{2} + 1}{32}\\right)Gm^2$, the length of the side of the square is:",
     "options": [
-      "2",
-      "4",
-      "2 3",
-      "2"
+      "$2$",
+      "$4$",
+      "$2\\sqrt{3}$",
+      "$\\sqrt{2}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "For 4 identical masses m on a square of side a, net force on one mass is F = (Gm^2 / a^2)*(sqrt(2) + 1/2) = (Gm^2 / 2a^2)*(2*sqrt(2) + 1).",
-      "Comparing with (Gm^2 / 32)*(2*sqrt(2) + 1) gives 2*a^2 = 32.",
-      "a^2 = 16 => a = 4."
+      "For four identical masses $m$ at the corners of a square of side $a$, the net gravitational force on one mass is $F = \\frac{Gm^2}{a^2}\\left(\\sqrt{2} + \\frac{1}{2}\\right) = \\frac{Gm^2}{2a^2}(2\\sqrt{2} + 1)$.",
+      "Comparing this with $\\frac{Gm^2}{32}(2\\sqrt{2} + 1)$ gives $2a^2 = 32 \\implies a^2 = 16 \\implies a = 4$."
     ],
     "hinglishMentorNote": "Square ke corner par net force (Gm^2/2a^2)*(2*sqrt(2)+1) hoti hai; bas coefficient 2a^2 ko 32 se compare kar lo.",
     "shortcutTrick": "F_corner = (Gm^2 / 2a^2)*(2*sqrt(2) + 1)."
@@ -3908,7 +3937,8 @@
       "h = (9e8 * 2e-4) / (1000 * 10) = 1.8e5 / 1e4 = 18 m."
     ],
     "hinglishMentorNote": "Pressure rho*g*h = B * (delta_V/V) lagao, 0.02% ko 2e-4 likhna mat bhoolna.",
-    "shortcutTrick": "h = B * (delta_V / V) / (rho * g)."
+    "shortcutTrick": "h = B * (delta_V / V) / (rho * g).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-161-2024/q023_prompt.webp"
   },
   {
     "id": "jee-phy-gravitation-q153",
@@ -4010,26 +4040,6 @@
     "shortcutTrick": "T_s = T_m / 9^(3/2) = 27 / 27 = 1 day."
   },
   {
-    "id": "jee-phy-gravitation-q157",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-gravitation",
-    "chapterName": "Gravitation",
-    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 2) · Q157",
-    "yearTag": "JEE Main 2025 (23 Jan Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "A satellite of mass M 2 is revolving around earth in a circular orbit at a height of R 3 from earth surface. The angular momentum of the satellite is M GMR x . The value of x is ______ , where M and R are the mass and radius of earth, respectively. ( G is the gravitational constant)",
-    "numericalAnswer": "3",
-    "solutionSteps": [
-      "Orbital radius r = R + R/3 = 4R/3; satellite mass m = M/2.",
-      "Angular momentum L = m * v_o * r = m * sqrt(G*M*r) = (M/2) * sqrt(G*M*(4R/3)).",
-      "L = M * sqrt(G*M*R / 3) => x = 3."
-    ],
-    "hinglishMentorNote": "Circular orbit mein angular momentum m*sqrt(GMr) hota hai; bas m = M/2 aur r = 4R/3 put kar do.",
-    "shortcutTrick": "L = m * sqrt(G * M * r)."
-  },
-  {
     "id": "jee-phy-gravitation-q158",
     "track": "JEE",
     "subject": "Physics",
@@ -4101,29 +4111,51 @@
     "shortcutTrick": "v_e proportional to sqrt(M / R)."
   },
   {
-    "id": "jee-phy-gravitation-q161",
+    "id": "jee-phy-kinematics-q391",
     "track": "JEE",
     "subject": "Physics",
     "chapterId": "jee-phy-gravitation",
     "chapterName": "Gravitation",
-    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 2) · Q161",
-    "yearTag": "JEE Main 2025 (29 Jan Shift 2)",
+    "ncertRef": "Official JEE Main 2020 (08 Jan Shift 2) · Q391",
+    "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An asteroid is moving directly towards the centre of the earth. When at a distance of 10 R R ( is the radius of the earth) from the centre of the earth, it has a speed of 12 km s -1 . Neglecting the effect of earth's atmosphere, what will be the speed of the asteroid when it hits the surface of the earth (escape velocity from the earth is 11.2 km s -1 ) ? Give your answer to the nearest integer in km s -1 __________.",
+    "numericalAnswer": "16",
+    "solutionSteps": [
+      "By energy conservation from r = 10R to r = R: (1/2)v^2 - GM/R = (1/2)v_0^2 - GM/(10R).",
+      "Since v_e^2 = 2GM/R = (11.2)^2: v^2 = v_0^2 + (9/10)*v_e^2.",
+      "v^2 = 12^2 + 0.9 * (11.2)^2 = 144 + 112.9 = 256.9.",
+      "v = sqrt(256.9) = 16.03 km/s ~ 16 km/s."
+    ],
+    "hinglishMentorNote": "Energy conservation lagao aur 2GM/R ko escape velocity square (v_e^2) se replace kar do: v^2 = v_0^2 + 0.9 v_e^2 = 256.9 => 16 km/s.",
+    "shortcutTrick": "v^2 = v_0^2 + v_e^2 * (1 - R/r) = 144 + 0.9*(11.2)^2 => v ~ 16 km/s."
+  },
+  {
+    "id": "jee-phy-kinematics-q741",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-gravitation",
+    "chapterName": "Gravitation",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 1) · Q741",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Three equal masses m are kept at vertices (A, B, C) of an equilateral triangle of side a in free space. At t = 0 , -> -> -> -> -> -> they are given an initial velocity V -> A = V 0 AC , V -> B = V 0 BA and V -> C = V 0 CB . Here, AC , CB and BA are unit vectors along the edges of the triangle. If the three masses interact gravitationally, then the magnitude of the net angular momentum of the system at the point of collision is :",
+    "prompt": "Match List I with List II:\n\nList I\n(A) Kinetic energy of planet\n(B) Gravitational potential energy of sun-planet system\n(C) Total mechanical energy of planet\n(D) Escape energy at the surface of planet for unit mass object\n\nList II\n(I) $-\\frac{GMm}{a}$\n(II) $\\frac{GMm}{2a}$\n(III) $\\frac{Gm}{r}$\n(IV) $-\\frac{GMm}{2a}$\n\n(Where $a =$ radius of planet orbit, $r =$ radius of planet, $M =$ mass of Sun, $m =$ mass of planet)\nChoose the correct answer from the options given below:",
     "options": [
-      "3amV 0",
-      "3 2 a mV 0",
-      "3 2 a mV 0",
-      "1 2 a mV 0"
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+      "(A)-(I), (B)-(IV), (C)-(II), (D)-(III)"
     ],
-    "correctIndex": 2,
+    "correctIndex": 1,
     "solutionSteps": [
-      "Only internal gravitational forces act, so net angular momentum L about the centroid O is conserved.",
-      "Perpendicular distance from centroid O to each side of equilateral triangle is r_perp = a / (2*sqrt(3)).",
-      "L = 3 * m * V_0 * (a / (2*sqrt(3))) = (sqrt(3) / 2) * a * m * V_0."
+      "For a planet of mass $m$ orbiting the Sun of mass $M$ in an orbit of radius $a$: kinetic energy $K = \\frac{GMm}{2a}$ $\\rightarrow$ (II), gravitational potential energy $U = -\\frac{GMm}{a}$ $\\rightarrow$ (I), and total mechanical energy $E = -\\frac{GMm}{2a}$ $\\rightarrow$ (IV).",
+      "Escape energy at the surface of the planet of mass $m$ and radius $r$ for a unit mass object is $\\frac{Gm}{r}$ $\\rightarrow$ (III).",
+      "Matching gives (A)-(II), (B)-(I), (C)-(IV), (D)-(III) (Option B)."
     ],
-    "hinglishMentorNote": "External torque zero hai toh collision ke waqt bhi angular momentum wahi rahega jo t=0 par centroid ke about tha!",
-    "shortcutTrick": "Conserve L about centroid: L = 3 * m * V_0 * (a / (2*sqrt(3)))."
+    "hinglishMentorNote": "Circular orbit ka golden rule: KE = +GMm/2a, Total E = -KE = -GMm/2a, aur PE = 2*Total E = -GMm/a!",
+    "shortcutTrick": "Orbit: KE = -E = |U|/2 = GMm/(2a).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-147-2024/q009_prompt.webp"
   }
 ]

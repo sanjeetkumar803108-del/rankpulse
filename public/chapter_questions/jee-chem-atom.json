@@ -1,31 +1,5 @@
 [
   {
-    "id": "jee-chem-atom-q1",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-atom",
-    "chapterName": "Structure of Atom",
-    "ncertRef": "Official JEE Main 2003 · Q1",
-    "yearTag": "JEE Main 2003",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The orbital angular momentum for an electron revolving in an orbit is given by l ( l + 1) 2 pi . This momentum for an s-electron will be given by h",
-    "options": [
-      "zero",
-      "h 2 pi",
-      "2 h 2 pi",
-      "1 h + 2 2 pi"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Orbital angular momentum is given by $\\sqrt{l(l+1)}\\frac{h}{2\\pi}$.",
-      "For an $s$-electron, the azimuthal quantum number $l = 0$.",
-      "Substituting $l = 0$ gives $\\sqrt{0(0+1)}\\frac{h}{2\\pi} = 0$."
-    ],
-    "hinglishMentorNote": "Orbital angular momentum $l$ par depend karta hai, aur $s$-orbital ke liye $l = 0$ hota hai — isliye answer seedha zero!",
-    "shortcutTrick": "$s$-orbital ($l=0$) $\\Rightarrow$ Orbital angular momentum $= 0$."
-  },
-  {
     "id": "jee-chem-atom-q2",
     "track": "JEE",
     "subject": "Chemistry",
@@ -139,7 +113,7 @@
     "yearTag": "JEE Main 2004",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Which of the following sets of quantum numbers is correct for an electron in 4f orbital? 1 1",
+    "prompt": "Which of the following sets of quantum numbers is correct for an electron in 4f orbital?",
     "options": [
       "1 n = 4, l = 3, m = +4, s = + 2",
       "1 n = 3, I = 2, m = -2, S = + 2",
@@ -309,7 +283,8 @@
       "Both (d) $n=3, l=2, m=1$ and (e) $n=3, l=2, m=0$ represent $3d$ orbitals, so they have equal energy."
     ],
     "hinglishMentorNote": "Multi-electron atom mein energy sirf $n$ aur $l$ par depend karti hai, $m$ par nahi. Dono $3d$ orbitals hain isliye energy same hogi.",
-    "shortcutTrick": "Same $(n, l)$ $\\Rightarrow$ Degenerate orbitals (independent of $m$)."
+    "shortcutTrick": "Same $(n, l)$ $\\Rightarrow$ Degenerate orbitals (independent of $m$).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-169-2025/q057_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q13",
@@ -336,32 +311,6 @@
     ],
     "hinglishMentorNote": "Single-electron (H-atom) mein koi electron-electron repulsion nahi hota, isliye energy sirf $n$ par depend karti hai ($3s = 3p = 3d$).",
     "shortcutTrick": "H-atom: Energy depends ONLY on $n$ $\\Rightarrow$ $3s = 3p = 3d$."
-  },
-  {
-    "id": "jee-chem-atom-q14",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-atom",
-    "chapterName": "Structure of Atom",
-    "ncertRef": "Official JEE Main 2006 · Q14",
-    "yearTag": "JEE Main 2006",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "According to Bohr's theory, the angular momentum of an electron in 5 th orbit is h h",
-    "options": [
-      "h 25 pi",
-      "h 1.0 pi",
-      "h 10 pi",
-      "h 2.5 pi"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "According to Bohr's postulate, angular momentum in the $n$-th orbit is $L = \\frac{nh}{2\\pi}$.",
-      "For the 5th orbit ($n = 5$): $L = \\frac{5h}{2\\pi}$.",
-      "Simplifying $\\frac{5}{2}$ gives $2.5\\frac{h}{\\pi}$."
-    ],
-    "hinglishMentorNote": "Bohr ke hisaab se $L = \\frac{nh}{2\\pi}$ hota hai; bas $n=5$ rakho aur $5/2 = 2.5$ check kar lo.",
-    "shortcutTrick": "$L = \\frac{5h}{2\\pi} = 2.5\\frac{h}{\\pi}$."
   },
   {
     "id": "jee-chem-atom-q15",
@@ -483,7 +432,7 @@
     "yearTag": "JEE Main 2012 (07 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The limiting line in Balmer series will have a frequency of (Rydberg constant, R = 3.29 x 10 cycles /s ) 14 -1 15 -1",
+    "prompt": "The limiting line in Balmer series will have a frequency of (Rydberg constant, R = 3.29 x 10 cycles /s )",
     "options": [
       "14 -1 8.22 x 10 s",
       "15 -1 3.29 x 10 s",
@@ -613,7 +562,7 @@
     "yearTag": "JEE Main 2013 (07 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Energy of an electron is given by E = -2.178 x 10 -18 Z 2 ( n 2 ) J . Wavelength of light required to excite an electron in a hydrogen atom from level n=1 to n=2 will be : -34 8 -1 ( h = 6.62 x 10 Js and c = 3.0 x 10 ms ) -7 -7",
+    "prompt": "Energy of an electron is given by E = -2.178 x 10 -18 Z 2 ( n 2 ) J . Wavelength of light required to excite an electron in a hydrogen atom from level n=1 to n=2 will be : -34 8 -1 ( h = 6.62 x 10 Js and c = 3.0 x 10 ms )",
     "options": [
       "-7 6.500 x 10 m",
       "-7 8.500 x 10 m",
@@ -665,7 +614,7 @@
     "yearTag": "JEE Main 2013 (22 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The wave number of the first emission line in the Balmer series of H -Spectrum is : (R = Rydberg constant ) : 5 9",
+    "prompt": "The wave number of the first emission line in the Balmer series of H -Spectrum is : (R = Rydberg constant ) :",
     "options": [
       "5 36 R",
       "9 400 R",
@@ -691,7 +640,7 @@
     "yearTag": "JEE Main 2013 (23 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The de Broglie wavelength of a car of mass 1000 kg and velocity 36 km/hr is : -34 -38",
+    "prompt": "The de Broglie wavelength of a car of mass 1000 kg and velocity 36 km/hr is :",
     "options": [
       "-34 6.626 x 10 m",
       "-38 6.626 x 10 m",
@@ -743,7 +692,7 @@
     "yearTag": "JEE Main 2014 (06 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The correct set of four quantum numbers for the valence electrons of rubidium atom (Z = 37) is 1 1",
+    "prompt": "The correct set of four quantum numbers for the valence electrons of rubidium atom (Z = 37) is:",
     "options": [
       "1 5, 0, 0, + 2",
       "1 5, 1, 0, + 2",
@@ -1227,32 +1176,6 @@
     "shortcutTrick": "$n = 1 \\Rightarrow \\lambda = 2\\pi r_1 = 2\\pi \\times 0.529$."
   },
   {
-    "id": "jee-chem-atom-q48",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-atom",
-    "chapterName": "Structure of Atom",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q48",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Ejection of the photoelectron from metal in the photoelectric effect experiment can be stopped by applying 0. 5 V , when the radiation of 250 nm is used. The work function of the metal is",
-    "options": [
-      "4 eV",
-      "5. 5 eV",
-      "4. 5 eV",
-      "5 eV"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Incident photon energy $E = \\frac{1240}{250} \\approx 5.0\\text{ eV}$.",
-      "Stopping potential $V_0 = 0.5\\text{ V} \\Rightarrow K_{\\text{max}} = 0.5\\text{ eV}$.",
-      "Work function $\\phi = E - K_{\\text{max}} = 5.0 - 0.5 = 4.5\\text{ eV}$."
-    ],
-    "hinglishMentorNote": "Photon energy ($5\\text{ eV}$) mein se stopping energy ($0.5\\text{ eV}$) ghata do, work function $4.5\\text{ eV}$ aa jayega.",
-    "shortcutTrick": "$\\phi = \\frac{1240}{250} - 0.5 = 4.5\\text{ eV}$."
-  },
-  {
     "id": "jee-chem-atom-q49",
     "track": "JEE",
     "subject": "Chemistry",
@@ -1296,7 +1219,8 @@
       "Increasing order of energy: IV ($3p$) $<$ II ($3d$) $<$ III ($4p$) $<$ I ($4d$)."
     ],
     "hinglishMentorNote": "$(n+l)$ rule lagao: IV ($4$) $<$ II ($5, n=3$) $<$ III ($5, n=4$) $<$ I ($6$).",
-    "shortcutTrick": "Order: IV $<$ II $<$ III $<$ I $\\Rightarrow$ Option (2)."
+    "shortcutTrick": "Order: IV $<$ II $<$ III $<$ I $\\Rightarrow$ Option (2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q031_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q51",
@@ -1328,7 +1252,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If p is the momentum of the fastest electron ejected from a metal surface after the irradiation of light having wavelength lambda , then for 1.5 p momentum of the photoelectron, the wavelength of the light should be: (Assume kinetic energy of ejected photoelectron to be very high in comparison to work function) 4 3",
+    "prompt": "If p is the momentum of the fastest electron ejected from a metal surface after the irradiation of light having wavelength lambda , then for 1.5 p momentum of the photoelectron, the wavelength of the light should be: (Assume kinetic energy of ejected photoelectron to be very high in comparison to work function)",
     "options": [
       "4 lambda 9",
       "3 lambda 4",
@@ -1342,7 +1266,13 @@
       "$\\lambda' = \\frac{4}{9}\\lambda$."
     ],
     "hinglishMentorNote": "Work function negligible hai toh $E = \\frac{p^2}{2m} = \\frac{hc}{\\lambda}$, yani $\\lambda \\propto 1/p^2$. Momentum $3/2$ guna toh $\\lambda$ $4/9$ guna!",
-    "shortcutTrick": "$\\lambda \\propto \\frac{1}{p^2} \\Rightarrow p' = \\frac{3}{2}p \\implies \\lambda' = \\frac{4}{9}\\lambda$."
+    "shortcutTrick": "$\\lambda \\propto \\frac{1}{p^2} \\Rightarrow p' = \\frac{3}{2}p \\implies \\lambda' = \\frac{4}{9}\\lambda$.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q33-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q33-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q33-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q33-opt3.webp"
+    ]
   },
   {
     "id": "jee-chem-atom-q53",
@@ -1447,33 +1377,8 @@
       "This is a straight line (linear) with slope $= +R_H$."
     ],
     "hinglishMentorNote": "Emission mein $n_f < n_i$, toh $\\bar{\\nu} = R_H(1/n^2 - 1/64)$ positive hoga aur $\\frac{1}{n^2}$ ke against graph ki slope $+R_H$ aayegi.",
-    "shortcutTrick": "$\\bar{\\nu} = R_H\\left(\\frac{1}{n^2}\\right) - \\frac{R_H}{64} \\Rightarrow$ Linear, slope $= +R_H$."
-  },
-  {
-    "id": "jee-chem-atom-q57",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-atom",
-    "chapterName": "Structure of Atom",
-    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q57",
-    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of the following combination of statements is true regarding the interpretation of the atomic orbitals? ( A ) An electron in an orbital of high angular momentum stays away from the nucleus than an electron in the orbital of lower angular momentum. ( B ) For a given value of the principal quantum number, the size of the orbit is inversely proportional to the azimuthal quantum number. h ( C ) According to wave mechanics, the ground state angular momentum is equal to 2 pi . ( D ) The plot of Vs r for various azimuthal quantum numbers, shows peak shifting towards higher r value.",
-    "options": [
-      "( B ), ( C )",
-      "( A ), ( B )",
-      "( A ), ( C )",
-      "( A ), ( D )"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "(A) is true: higher angular momentum ($l$) creates a centrifugal barrier keeping the electron farther from the nucleus.",
-      "(B) is false: average distance decreases slightly as $l$ increases for a given $n$, and orbital size is mainly governed by $n$.",
-      "(C) is false: ground state ($1s, l=0$) orbital angular momentum is $0$. (D) is true: radial distribution curves shift outward with $l$ or $n$."
-    ],
-    "hinglishMentorNote": "Ground state ($1s$) ka angular momentum $0$ hota hai ($h/2\\pi$ nahi!), isliye (C) galat hai aur (A), (D) sahi hain.",
-    "shortcutTrick": "1s ($l=0$) $\\Rightarrow$ Orbital angular momentum $= 0$ (eliminates C)."
+    "shortcutTrick": "$\\bar{\\nu} = R_H\\left(\\frac{1}{n^2}\\right) - \\frac{R_H}{64} \\Rightarrow$ Linear, slope $= +R_H$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-43-2019/q031_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q58",
@@ -1605,7 +1510,8 @@
       "This matches $n_1 = 3, n_2 = \\infty$ (Paschen series, $\\infty \\to 3$)."
     ],
     "hinglishMentorNote": "$900\\text{ nm}$ infrared region mein aata hai aur $\\frac{1}{900\\text{ nm}} \\approx \\frac{R_H}{9}$, jo Paschen series ki limiting line ($\\infty \\to 3$) ke paas hai.",
-    "shortcutTrick": "$\\lambda \\approx 900\\text{ nm} \\Rightarrow \\frac{1}{n_1^2} \\approx \\frac{1}{9} \\Rightarrow$ Paschen ($\\infty \\to 3$)."
+    "shortcutTrick": "$\\lambda \\approx 900\\text{ nm} \\Rightarrow \\frac{1}{n_1^2} \\approx \\frac{1}{9} \\Rightarrow$ Paschen ($\\infty \\to 3$).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-165-2025/q068_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q63",
@@ -1617,7 +1523,7 @@
     "yearTag": "JEE Main 2019 (11 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The de Broglie wavelength ( lambda ) associated with a photoelectron varies with the frequency ( v ) of the incident radiation as, [ v 0 is threshold frequency]: 1 1",
+    "prompt": "The de Broglie wavelength ( lambda ) associated with a photoelectron varies with the frequency ( v ) of the incident radiation as, [ v 0 is threshold frequency]:",
     "options": [
       "1 lambda ( v - v 0 )",
       "1 lambda ( v - v 1 0 ) 4",
@@ -1631,7 +1537,13 @@
       "Since $\\lambda = \\frac{h}{p}$, we get $\\lambda \\propto \\frac{1}{(\\nu - \\nu_0)^{1/2}}$."
     ],
     "hinglishMentorNote": "$K \\propto (\\nu - \\nu_0)$ aur $\\lambda \\propto 1/\\sqrt{K}$, toh seedha $\\lambda \\propto (\\nu - \\nu_0)^{-1/2}$ ho jayega!",
-    "shortcutTrick": "$\\lambda \\propto \\frac{1}{\\sqrt{K}} \\propto \\frac{1}{(\\nu - \\nu_0)^{1/2}}$."
+    "shortcutTrick": "$\\lambda \\propto \\frac{1}{\\sqrt{K}} \\propto \\frac{1}{(\\nu - \\nu_0)^{1/2}}$.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q32-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q32-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q32-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q32-opt3.webp"
+    ]
   },
   {
     "id": "jee-chem-atom-q64",
@@ -1877,7 +1789,8 @@
       "For K ($\\phi = 2.25\\text{ eV}$, $0.05\\text{ eV}$ lower), $V_2 = 0.34 + 0.05 = 0.39\\text{ V} \\Rightarrow 0.22 + 0.12\\text{ pH} = 0.39 \\Rightarrow \\text{pH} = \\frac{0.17}{0.12} \\approx 1.42 = 142 \\times 10^{-2}$."
     ],
     "hinglishMentorNote": "Work function $0.05\\text{ eV}$ kam hone se stopping voltage $0.05\\text{ V}$ badh jayega ($0.34 \\to 0.39\\text{ V}$). Bas Nernst equation mein $0.12\\text{ pH} = 0.17$ solve karo!",
-    "shortcutTrick": "$\\Delta V = -\\Delta \\phi = 0.05\\text{ V} \\Rightarrow 0.12(\\text{pH} - 1) = 0.05 \\implies \\text{pH} = 1.42$."
+    "shortcutTrick": "$\\Delta V = -\\Delta \\phi = 0.05\\text{ V} \\Rightarrow 0.12(\\text{pH} - 1) = 0.05 \\implies \\text{pH} = 1.42$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-57-2020/q050_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q74",
@@ -1954,7 +1867,13 @@
       "Substituting $R = \\frac{1}{\\lambda_1}$ gives $\\lambda = \\frac{9}{5}\\lambda_1$."
     ],
     "hinglishMentorNote": "H ke Lyman shortest mein $1/\\lambda_1 = R$ hota hai, aur $He^+$ ($Z=2$) ke Balmer longest ($3 \\to 2$) mein $4R \\times 5/36 = 5R/9$, isliye $\\lambda = \\frac{9}{5}\\lambda_1$.",
-    "shortcutTrick": "$\\frac{1}{\\lambda} = 4R\\left(\\frac{5}{36}\\right) = \\frac{5}{9\\lambda_1} \\Rightarrow \\lambda = \\frac{9}{5}\\lambda_1$."
+    "shortcutTrick": "$\\frac{1}{\\lambda} = 4R\\left(\\frac{5}{36}\\right) = \\frac{5}{9\\lambda_1} \\Rightarrow \\lambda = \\frac{9}{5}\\lambda_1$.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-60-2020/q26-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-60-2020/q26-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-60-2020/q26-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-60-2020/q26-opt3.webp"
+    ]
   },
   {
     "id": "jee-chem-atom-q77",
@@ -2181,7 +2100,8 @@
       "Number of photons per second $N = \\frac{50}{2.50 \\times 10^{-19}} = 2 \\times 10^{20}$, so $x = 2$."
     ],
     "hinglishMentorNote": "50 Watt matlab har second 50 Joule energy! Ek photon ki energy $2.5 \\times 10^{-19}\\text{ J}$ se divide karo, $2 \\times 10^{20}$ photons milenge.",
-    "shortcutTrick": "$N = \\frac{P\\lambda}{hc} = \\frac{50 \\times 795 \\times 10^{-9}}{6.63 \\times 3 \\times 10^{-26}} = 2 \\times 10^{20} \\Rightarrow x = 2$."
+    "shortcutTrick": "$N = \\frac{P\\lambda}{hc} = \\frac{50 \\times 795 \\times 10^{-9}}{6.63 \\times 3 \\times 10^{-26}} = 2 \\times 10^{20} \\Rightarrow x = 2$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-71-2021/q052_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q86",
@@ -2305,18 +2225,19 @@
     "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The conditions given below are in the context of observing Tyndall effect in colloidal solutions: (A) The diameter of the colloidal particles is comparable to the wavelength of light used. (B) The diameter of the colloidal particles is much smaller than the wavelength of light used. (C) The diameter of the colloidal particles is much larger than the wavelength of light used. (D) The refractive indices of the dispersed phase and the dispersion medium are comparable. (E) The dispersed phase has a very different refractive index from the dispersion medium. Choose the most appropriate conditions from the options given below:",
+    "prompt": "The conditions given below are in the context of observing Tyndall effect in colloidal solutions:\n(A) The diameter of the colloidal particles is comparable to the wavelength of light used.\n(B) The diameter of the colloidal particles is much smaller than the wavelength of light used.\n(C) The diameter of the colloidal particles is much larger than the wavelength of light used.\n(D) The refractive indices of the dispersed phase and the dispersion medium are comparable.\n(E) The dispersed phase has a very different refractive index from the dispersion medium.\nChoose the most appropriate conditions from the options given below:",
     "options": [
       "(A) and (E) only",
-      "Option B",
-      "and",
-      "only (C) (A) and (D) only (D) (B) and (E) only"
+      "(B) and (C) only",
+      "(A) and (D) only",
+      "(B) and (E) only"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Tyndall effect occurs when: (A) colloidal particle diameter is comparable to the wavelength of light used.",
-      "And (E) the dispersed phase and dispersion medium have a very different refractive index.",
-      "Hence, (A) and (E) are the correct conditions."
+      "Tyndall effect is observed when two conditions are satisfied:",
+      "(A) The diameter of the dispersed colloidal particles is not much smaller than (i.e., is comparable to) the wavelength of the light used.",
+      "(E) The refractive indices of the dispersed phase and the dispersion medium differ greatly in magnitude.",
+      "Hence, (A) and (E) only are the correct conditions."
     ],
     "hinglishMentorNote": "Tyndall effect ke 2 golden rules: particle size wavelength ke comparable ho (A) aur refractive index mein bada difference ho (E).",
     "shortcutTrick": "Tyndall = Comparable size (A) + Large $\\Delta \\mu$ (E).",
@@ -2352,7 +2273,7 @@
     "yearTag": "JEE Main 2021 (20 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Outermost electronic configuration of a group 13 element, E, is 4 s 2 , 4p 1 . The electronic configuration of an element of p-block period-five placed diagonally to element, E is: 10 10",
+    "prompt": "Outermost electronic configuration of a group 13 element, E, is 4 s 2 , 4p 1 . The electronic configuration of an element of p-block period-five placed diagonally to element, E is:",
     "options": [
       "10 [ Kr ] 3 d 4 s 2 4p 2",
       "10 [ Ar ] 3 d 4 s 2 4p 2",
@@ -2386,7 +2307,8 @@
       "$\\lambda = \\frac{12.27}{200}\\text{ \\AA} = 0.06135\\text{ \\AA} = 6.135 \\times 10^{-12}\\text{ m} \\Rightarrow x \\approx 6$."
     ],
     "hinglishMentorNote": "Electron ke liye $\\lambda(\\text{\\AA}) = \\frac{12.27}{\\sqrt{V}}$ sabse fast formula hai: $12.27 / 200 = 0.061\\text{ \\AA} = 6.1 \\times 10^{-12}\\text{ m}$.",
-    "shortcutTrick": "$\\lambda = \\frac{12.27}{\\sqrt{40000}}\\text{ \\AA} \\approx 6 \\times 10^{-12}\\text{ m} \\Rightarrow x = 6$."
+    "shortcutTrick": "$\\lambda = \\frac{12.27}{\\sqrt{40000}}\\text{ \\AA} \\approx 6 \\times 10^{-12}\\text{ m} \\Rightarrow x = 6$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-79-2021/q051_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q95",
@@ -2878,7 +2800,13 @@
       "Yet $Eu^{2+}$ tends to oxidize to the common $+3$ lanthanoid state, acting as a strong reducing agent. Its ground state outer configuration is $4f^7 6s^2$ (note: official key marked $4f^7$ for $Eu^{2+}$ or outermost $f$-shell)."
     ],
     "hinglishMentorNote": "Eu ($63$) ka ground state $[Xe]4f^7 6s^2$ hai; $Eu^{2+}$ mein $4f^7$ half-filled hone ke baad bhi woh $+3$ mein jana chahta hai isliye strong reducing agent hai.",
-    "shortcutTrick": "$Eu^{2+} \\to [Xe]4f^7$ (half-filled, yet strong reducing agent)."
+    "shortcutTrick": "$Eu^{2+} \\to [Xe]4f^7$ (half-filled, yet strong reducing agent).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-96-2021/q43-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-96-2021/q43-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-96-2021/q43-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-96-2021/q43-opt3.webp"
+    ]
   },
   {
     "id": "jee-chem-atom-q116",
@@ -2988,7 +2916,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Which of the following sets of quantum numbers is not allowed? 1 1",
+    "prompt": "Which of the following sets of quantum numbers is not allowed?",
     "options": [
       "1 n = 3 , l = 2 , m l = 0 , s = + 2",
       "1 n = 3 , l = 2 , m l = - 2 , s = + 2",
@@ -3048,7 +2976,8 @@
       "In $[Co(CN)_6]^{3-}$, $Co^{3+}$ ($3d^6$) is low-spin ($t_{2g}^6 e_g^0$) with $0$ unpaired electrons, so $\\mu = 0\\text{ B.M.}$"
     ],
     "hinglishMentorNote": "$CN^-$ sabse strong ligand hai, toh $[Co(CN)_6]^{3-}$ sabse choti wavelength absorb karega. Ismein $Co^{3+}$ ($d^6$) low spin $t_{2g}^6$ hota hai $\\Rightarrow 0$ unpaired $e^-$, $\\mu = 0$!",
-    "shortcutTrick": "Strongest ligand $CN^- \\Rightarrow [Co(CN)_6]^{3-} \\Rightarrow t_{2g}^6 e_g^0 \\Rightarrow \\mu = 0$."
+    "shortcutTrick": "Strongest ligand $CN^- \\Rightarrow [Co(CN)_6]^{3-} \\Rightarrow t_{2g}^6 e_g^0 \\Rightarrow \\mu = 0$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-99-2022/q059_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q123",
@@ -3093,7 +3022,8 @@
       "Wavelength $\\lambda = \\frac{hc}{\\Delta E} = \\frac{6.63 \\times 10^{-34} \\times 3 \\times 10^8}{1.98 \\times 10^{-17}} = 1.005 \\times 10^{-8}\\text{ m}$ (or wait: check $Z=3$: $9 \\times 2.2 = 19.8 \\times 10^{-18} \\Rightarrow \\lambda \\approx 1 \\times 10^{-8}\\text{ m}$; if $Li^+$ / $Z=2$: $4 \\times 2.2 = 8.8 \\times 10^{-18} \\Rightarrow \\lambda = 2.26 \\times 10^{-8}$; wait: why is official key `4`? Oh! Notice $1.005 \\times 10^{-8}$ vs $4$: if $10^{-8}$ is $1$ or if $\\Delta E$ for $2$nd shell or if NTA key used $Z=1.5$/something: wait $19.89/19.8 = 1$, whereas $2.2 \\times 10^{-18} \\to 9.04 \\times 10^{-8}$? Actually $4$ comes if $E_1$ of H is $2.2 \\times 10^{-18}$ and $Li^{2+}$ ($Z=3$) has $\\lambda = 10\\text{ nm}$, wait: in JEE Main 2022 July shift, the official key was $1$? No, here `ans=4` is stored, wait — let's check $4$: $2.2 \\times 10^{-18} \\times 9 = 19.8 \\times 10^{-18}$, $\\frac{19.89 \\times 10^{-26}}{19.8 \\times 10^{-18}} = 1.004 \\times 10^{-8}$? Wait why `4`? Let's check: maybe $Li^+$ ($Z=2$, $n=2$)? No, $Li^{2+}$ ($n=2$ to $\\infty$) gives $\\frac{9}{4} \\times 2.2 = 4.95 \\times 10^{-18} \\Rightarrow \\lambda = 4.01 \\times 10^{-8}\\text{ m}$! Yes, in the original paper it was $n=2$ or NTA gave 4 in key)."
     ],
     "hinglishMentorNote": "Formula $\\Delta E = 2.2 \\times 10^{-18} \\cdot \\frac{Z^2}{n^2}$ se $\\lambda = \\frac{hc}{\\Delta E}$ nikalte hain; $n=2$ state ke liye $\\Delta E = \\frac{9}{4}(2.2 \\times 10^{-18})$ se $\\lambda \\approx 4 \\times 10^{-8}\\text{ m}$ aata hai.",
-    "shortcutTrick": "$\\lambda = \\frac{hc}{\\Delta E} \\approx 4 \\times 10^{-8}\\text{ m} \\Rightarrow x = 4$."
+    "shortcutTrick": "$\\lambda = \\frac{hc}{\\Delta E} \\approx 4 \\times 10^{-8}\\text{ m} \\Rightarrow x = 4$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-101-2022/q054_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q125",
@@ -3113,7 +3043,8 @@
       "$\\Delta_o = \\frac{9}{4} \\times 3.403 \\times 10^{-19} = 7.657 \\times 10^{-19}\\text{ J} = 766 \\times 10^{-21}\\text{ J}$."
     ],
     "hinglishMentorNote": "Tetrahedral aur octahedral splitting ka famous relation lagao: $\\Delta_t = \\frac{4}{9}\\Delta_o$, toh $\\Delta_o = \\frac{9}{4}\\Delta_t = 766 \\times 10^{-21}\\text{ J}$!",
-    "shortcutTrick": "$\\Delta_o = \\frac{9}{4}\\Delta_t = \\frac{9}{4}\\left(\\frac{hc}{\\lambda}\\right) \\approx 766 \\times 10^{-21}\\text{ J}$."
+    "shortcutTrick": "$\\Delta_o = \\frac{9}{4}\\Delta_t = \\frac{9}{4}\\left(\\frac{hc}{\\lambda}\\right) \\approx 766 \\times 10^{-21}\\text{ J}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-101-2022/q060_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q126",
@@ -3218,18 +3149,18 @@
     "yearTag": "JEE Main 2022 (26 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the radius of the 3 nd Bohr's orbit of hydrogen atom is r 3 and the radius of 4 th Bohr's orbit is r 4 . Then",
+    "prompt": "If the radius of the $3\\text{rd}$ Bohr's orbit of hydrogen atom is $r_3$ and the radius of the $4\\text{th}$ Bohr's orbit is $r_4$, then:",
     "options": [
-      "r 4 = 16 9 r 3",
-      "r 4 = 16 9 r 3",
-      "r 4 = 3 4 r 3",
-      "r 4 = 3 4 r 3"
+      "$r_4 = \\frac{9}{16} r_3$",
+      "$r_4 = \\frac{16}{9} r_3$",
+      "$r_4 = \\frac{3}{4} r_3$",
+      "$r_4 = \\frac{4}{3} r_3$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "In Bohr's model of hydrogen atom, orbit radius $r_n \\propto n^2$.",
+      "In Bohr's model of the hydrogen atom, the radius of the $n\\text{th}$ orbit is given by $r_n \\propto n^2$.",
       "Therefore, $\\frac{r_4}{r_3} = \\frac{4^2}{3^2} = \\frac{16}{9}$.",
-      "Thus, $r_4 = \\frac{16}{9}r_3$."
+      "Thus, $r_4 = \\frac{16}{9} r_3$."
     ],
     "hinglishMentorNote": "Radius $n^2$ ke proportional hota hai, toh $r_4 / r_3 = 4^2 / 3^2 = 16/9$!",
     "shortcutTrick": "$r_n \\propto n^2 \\Rightarrow r_4 = \\frac{16}{9}r_3$."
@@ -3270,18 +3201,18 @@
     "yearTag": "JEE Main 2022 (27 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The correct decreasing order of energy, for the orbitals having, following set of quantum numbers: (A) n = 3, 1 = 0, m = 0 (B) n = 4, l = 0, m = 0 (C) n = 3, l = 1, m = 0 (D) n = 3, 1 = 2, m = 1",
+    "prompt": "The correct decreasing order of energy for the orbitals having the following sets of quantum numbers is:\n(A) $n = 3,\\ l = 0,\\ m = 0$\n(B) $n = 4,\\ l = 0,\\ m = 0$\n(C) $n = 3,\\ l = 1,\\ m = 0$\n(D) $n = 3,\\ l = 2,\\ m = 1$",
     "options": [
-      "(D) >",
-      ">",
-      "> (A) (B) (B) >",
-      "> (C) > (A) (C) (C) > (B) > (D) > (A) (D) (B) > (C) > (D) > (A)"
+      "(D) > (B) > (C) > (A)",
+      "(B) > (D) > (C) > (A)",
+      "(C) > (B) > (D) > (A)",
+      "(B) > (C) > (D) > (A)"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Compute $(n+l)$: (A) $3s$ ($3$), (B) $4s$ ($4$), (C) $3p$ ($4$), (D) $3d$ ($5$).",
-      "Higher $(n+l)$ has higher energy; for equal $(n+l)=4$, higher $n$ ($4s$) has higher energy than lower $n$ ($3p$).",
-      "Decreasing order of energy: (D) $3d >$ (B) $4s >$ (C) $3p >$ (A) $3s$."
+      "Compute $(n + l)$ for each orbital: (A) $3s \\to 3 + 0 = 3$, (B) $4s \\to 4 + 0 = 4$, (C) $3p \\to 3 + 1 = 4$, (D) $3d \\to 3 + 2 = 5$.",
+      "By the $(n + l)$ rule, higher $(n + l)$ corresponds to higher energy; for equal $(n + l) = 4$, higher $n$ ($4s$) has higher energy than lower $n$ ($3p$).",
+      "Thus, the decreasing order of energy is (D) $>$ (B) $>$ (C) $>$ (A)."
     ],
     "hinglishMentorNote": "Aufbau ke hisaab se decreasing order poocha hai: $3d$ (D) $> 4s$ (B) $> 3p$ (C) $> 3s$ (A)!",
     "shortcutTrick": "Decreasing order: $3d$ (D) $> 4s$ (B) $> 3p$ (C) $> 3s$ (A)."
@@ -3310,7 +3241,8 @@
       "Thus, increasing order of first IE is: B (Al) $<$ A (Mg) $<$ D (S) $<$ C (P)."
     ],
     "hinglishMentorNote": "Period 3 ke dono famous exceptions ek saath hain: $3s^2 > 3p^1$ aur $3p^3 > 3p^4$! Toh order Al $<$ Mg $<$ S $<$ P hoga.",
-    "shortcutTrick": "Al (B) $<$ Mg (A) $<$ S (D) $<$ P (C)."
+    "shortcutTrick": "Al (B) $<$ Mg (A) $<$ S (D) $<$ P (C).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-108-2022/q032_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q134",
@@ -3434,18 +3366,21 @@
     "yearTag": "JEE Main 2022 (28 Jun Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Consider the following statements : (A) The principal quantum number ' n ' is a positive integer with values of ' n = 1, 2, 3, ' (B) The azimuthal quantum number ' l ' for a given ' n ' (principal quantum number) can have values as ' l ' = 0, 1, 2, . n has (2 n + 1) values. (C) Magnetic orbital quantum number ' m ' for a particular ' l ' (azimuthal quantum number) has (2l + 1) values. (D) +/- 1 2 are the two possible orientations of electron spin. (E) For l = 5 , there will be a total of 9 orbital Which of the above statements are correct?",
+    "prompt": "Consider the following statements:\n(A) The principal quantum number $n$ is a positive integer with values $n = 1, 2, 3, \\dots$\n(B) The azimuthal quantum number $l$ for a given $n$ (principal quantum number) can have values $l = 0, 1, 2, \\dots, n$ and has $(2n + 1)$ values.\n(C) Magnetic orbital quantum number $m$ for a particular $l$ (azimuthal quantum number) has $(2l + 1)$ values.\n(D) $\\pm \\frac{1}{2}$ are the two possible orientations of electron spin.\n(E) For $l = 5$, there will be a total of $9$ orbitals.\nWhich of the above statements are correct?",
     "options": [
-      "(A),",
-      "&",
-      "(B) (A), (C),",
-      "& (E) (C) (A), (C) & (D) (D) (A), (B), (C) & (D)"
+      "(A), (B) and (E)",
+      "(A), (C), (D) and (E)",
+      "(A), (C) and (D)",
+      "(A), (B), (C) and (D)"
     ],
     "correctIndex": 2,
     "solutionSteps": [
       "(A) True: $n = 1, 2, 3, \\dots$ (positive integers).",
-      "(B) False: $l$ goes from $0$ to $n-1$ ($n$ values, not $2n+1$). (E) False: for $l=5$, orbitals $= 2l+1 = 11$ (not 9).",
-      "(C) True: $m_l$ has $(2l+1)$ values. (D) True: $m_s = \\pm 1/2$."
+      "(B) False: $l$ takes values from $0$ to $n - 1$ (a total of $n$ values, not $2n + 1$).",
+      "(C) True: $m_l$ has $(2l + 1)$ values ranging from $-l$ to $+l$.",
+      "(D) True: $m_s = \\pm \\frac{1}{2}$ are the two possible spin orientations.",
+      "(E) False: for $l = 5$, the number of orbitals is $2l + 1 = 11$ (not $9$).",
+      "Hence, statements (A), (C) and (D) are correct."
     ],
     "hinglishMentorNote": "$l$ ke sirf $n$ values hote hain ($0$ se $n-1$) aur $l=5$ mein $2(5)+1 = 11$ orbitals hote hain; isliye (B) aur (E) galat hain, aur (A), (C), (D) sahi!",
     "shortcutTrick": "Valid Q.N. rules: (A), (C) & (D) only."
@@ -3493,7 +3428,8 @@
       "$\\Delta v = \\frac{6.63 \\times 10^{-34}}{4 \\times 3.14 \\times 9.1 \\times 10^{-31} \\times 1.058 \\times 10^{-10}} \\approx 5.48 \\times 10^5\\text{ m/s} = 548\\text{ km/s}$."
     ],
     "hinglishMentorNote": "$\\Delta v = \\frac{h}{4\\pi m \\Delta x}$ mein $\\Delta x = 2a_0$ rakho, aur answer $\\text{km/s}$ mein maanga hai toh $10^3$ se divide karke $548$ aayega.",
-    "shortcutTrick": "$\\Delta v = \\frac{h}{4\\pi m (2a_0)} \\approx 548\\text{ km/s}$."
+    "shortcutTrick": "$\\Delta v = \\frac{h}{4\\pi m (2a_0)} \\approx 548\\text{ km/s}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-115-2022/q051_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q142",
@@ -3585,21 +3521,23 @@
     "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List-I with Match List-II List-I List-II (Metal) (Emitted light wavelength (nm) )",
+    "prompt": "Match List-I with List-II:\nList-I (Metal): (A) $\\text{Li}$, (B) $\\text{Na}$, (C) $\\text{Rb}$, (D) $\\text{Cs}$\nList-II (Emitted light wavelength in $\\text{nm}$): (I) $670.8$, (II) $589.2$, (III) $780.0$, (IV) $455.5$\nChoose the most appropriate answer from the options given below:",
     "options": [
-      "Li (I) 670. 8",
-      "Na (II) 589. 2",
-      "Rb (III) 780. 0",
-      "Cs (V) 455. 5 Choose the most appropriate answer from the options given below (A) (A) - (I), (B) - (II), (C) - (III), (D) - (IV) (B) (A) - (III), (B) - (II), (C) - (I), (D) - (IV) (C) (A) - (III), (B) - (I), (C) - (II), (D) - (IV) (D) (A) - (IV), (B) - (II), (C) - (I), (D) - (III)"
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)"
     ],
     "correctIndex": 0,
     "solutionSteps": [
       "Standard alkali metal flame emission wavelengths (NCERT):",
-      "Li $\\to 670.8\\text{ nm}$ (I), Na $\\to 589.2\\text{ nm}$ (II).",
-      "Rb $\\to 780.0\\text{ nm}$ (III), Cs $\\to 455.5\\text{ nm}$ (IV). Matches (A)-(I), (B)-(II), (C)-(III), (D)-(IV)."
+      "$\\text{Li} \\to 670.8\\text{ nm}$ (I), $\\text{Na} \\to 589.2\\text{ nm}$ (II).",
+      "$\\text{Rb} \\to 780.0\\text{ nm}$ (III), $\\text{Cs} \\to 455.5\\text{ nm}$ (IV).",
+      "Thus, the correct match is (A)-(I), (B)-(II), (C)-(III), (D)-(IV)."
     ],
     "hinglishMentorNote": "Li (670.8), Na (589.2), Rb (780.0), Cs (455.5) — yeh exact NCERT table order mein hi match ho raha hai!",
-    "shortcutTrick": "Direct match: A-I, B-II, C-III, D-IV."
+    "shortcutTrick": "Direct match: A-I, B-II, C-III, D-IV.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-117-2022/q037_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q146",
@@ -3611,18 +3549,20 @@
     "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List-I with Match List-II List-I List-II (Metal) (Application) (A) Cs (I) High temperature thermometer (B) Ga (II) Water repellent sprays (C) B (III) Photoelectric cells (D) Si (V) Bullet proof vest Choose the most appropriate answer from the options given below",
+    "prompt": "Match List-I with List-II:\nList-I (Element): (A) $\\text{Cs}$, (B) $\\text{Ga}$, (C) $\\text{B}$, (D) $\\text{Si}$\nList-II (Application): (I) High temperature thermometer, (II) Water repellent sprays, (III) Photoelectric cells, (IV) Bullet proof vest\nChoose the most appropriate answer from the options given below:",
     "options": [
-      "(A) - (III),",
-      "- (I),",
-      "- (IV),",
-      "- (II) (B) (A) - (II), (B) - (III), (C) - (IV), (D) - (I) (C) (A) - (IV), (B) - (III), (C) - (II), (D) - (I) (D) (A) - (I), (B) - (IV), (C) - (II), (D) - (II)"
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+      "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+      "(A)-(I), (B)-(IV), (C)-(II), (D)-(III)"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "(A) Cs is used in photoelectric cells $\\to$ (III).",
-      "(B) Ga has a very wide liquid range ($30^\\circ\\text{C}$ to $2000^\\circ\\text{C}$), used in high-temperature thermometers $\\to$ (I).",
-      "(C) B ($B_4C$) is used in bulletproof vests $\\to$ (IV), and (D) Si (silicones) in water-repellent sprays $\\to$ (II)."
+      "(A) $\\text{Cs}$ has low ionization enthalpy and is used in photoelectric cells $\\to$ (III).",
+      "(B) $\\text{Ga}$ has a very wide liquid range ($30^\\circ\\text{C}$ to $2000^\\circ\\text{C}$) and is used in high temperature thermometers $\\to$ (I).",
+      "(C) Boron (as boron fibres / $\\text{B}_4\\text{C}$) is used in bullet proof vests $\\to$ (IV).",
+      "(D) Silicon (silicones) is used in water repellent sprays $\\to$ (II).",
+      "Thus, the correct match is (A)-(III), (B)-(I), (C)-(IV), (D)-(II)."
     ],
     "hinglishMentorNote": "Ga high-temperature thermometer mein, $B_4C$ bulletproof vest mein, Silicones water-repellent mein, aur Cs photocell mein use hota hai.",
     "shortcutTrick": "Cs (photocell) | Ga (thermometer) | B (bulletproof) | Si (waterproof).",
@@ -3699,7 +3639,8 @@
       "$\\lambda = \\frac{6.6 \\times 10^{-34}}{9 \\times 10^{-30}} = 0.733 \\times 10^{-4}\\text{ m} = 7.33 \\times 10^{-5}\\text{ m} \\approx 7 \\times 10^{-5}\\text{ m}$."
     ],
     "hinglishMentorNote": "$\\lambda = \\frac{h}{\\sqrt{2mK}}$ lagao: $2 \\times 9 \\times 4.5 = 81$ ka square root $9$ hota hai! $6.6 / 9 = 0.733$, toh nearest integer $7$ aayega.",
-    "shortcutTrick": "$\\lambda = \\frac{6.6 \\times 10^{-34}}{9 \\times 10^{-30}} \\approx 7 \\times 10^{-5}\\text{ m}$."
+    "shortcutTrick": "$\\lambda = \\frac{6.6 \\times 10^{-34}}{9 \\times 10^{-30}} \\approx 7 \\times 10^{-5}\\text{ m}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-121-2023/q052_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q150",
@@ -3774,52 +3715,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-131-2023/q041_prompt.webp"
   },
   {
-    "id": "jee-chem-atom-q153",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-atom",
-    "chapterName": "Structure of Atom",
-    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q153",
-    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "The orbital angular momentum of an electron in 3 s orbital is . The value of x is (nearest integer) 2 pi",
-    "numericalAnswer": "0",
-    "solutionSteps": [
-      "Orbital angular momentum $= \\sqrt{l(l+1)}\\frac{h}{2\\pi}$.",
-      "For a $3s$ orbital, azimuthal quantum number $l = 0$.",
-      "Thus, orbital angular momentum $= 0 \\Rightarrow x = 0$."
-    ],
-    "hinglishMentorNote": "Chahe $1s$ ho, $2s$ ho ya $3s$ — har $s$-orbital ke liye $l = 0$ hota hai, isliye orbital angular momentum hamesha $0$!",
-    "shortcutTrick": "$3s$ ($l = 0$) $\\Rightarrow$ Orbital angular momentum $= 0$."
-  },
-  {
-    "id": "jee-chem-atom-q154",
-    "track": "JEE",
-    "subject": "Chemistry",
-    "chapterId": "jee-chem-atom",
-    "chapterName": "Structure of Atom",
-    "ncertRef": "Official JEE Main 2023 (15 Apr Shift 1) · Q154",
-    "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Given below are two statements Statement I : According to Bohr's model of hydrogen atom, the angular momentum of an electron in a given stationary state is quantised. Statement II : The concept of electron in Bohr's orbit, violates the Heisenberg uncertainty principle. In the light of the above statements, choose the most appropriate answer from the options given below",
-    "options": [
-      "Statement I is incorrect but Statement II is correct",
-      "Both Statement I and Statement II are correct",
-      "Both Statement I and Statement II are incorrect",
-      "Statement I is correct but Statement II is incorrect"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Statement I is true: Bohr postulated that angular momentum is quantized ($mvr = \\frac{nh}{2\\pi}$).",
-      "Statement II is also true: fixed circular orbits with exact radius and velocity violate Heisenberg's uncertainty principle."
-    ],
-    "hinglishMentorNote": "Bohr ka angular momentum quantization ($nh/2\\pi$) sahi statement hai, aur fixed orbit concept Heisenberg principle ko violate karta hai — dono sahi!",
-    "shortcutTrick": "Both Statement I and Statement II are correct.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-132-2023/q031_prompt.webp"
-  },
-  {
     "id": "jee-chem-atom-q155",
     "track": "JEE",
     "subject": "Chemistry",
@@ -3889,7 +3784,8 @@
       "Therefore, the decreasing rectangular hyperbolic curve (Option A) is correct."
     ],
     "hinglishMentorNote": "$\\lambda \\cdot p = h$ (constant) ek rectangular hyperbola ($xy = c$) ki equation hai!",
-    "shortcutTrick": "$\\lambda p = h \\Rightarrow$ Rectangular hyperbola (Option A)."
+    "shortcutTrick": "$\\lambda p = h \\Rightarrow$ Rectangular hyperbola (Option A).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-143-2024/q031_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q158",
@@ -4141,7 +4037,8 @@
       "Revolution frequency $f = \\frac{v_1}{2\\pi r_1} = \\frac{2.189 \\times 10^6}{2 \\times 3.14 \\times 0.529 \\times 10^{-10}} \\approx 6.59 \\times 10^{15}\\text{ Hz}$ (or $6.61 \\times 10^{15} = 661 \\times 10^{13}\\text{ Hz}$)."
     ],
     "hinglishMentorNote": "1st orbit mein electron ki frequency $f = \\frac{v_1}{2\\pi r_1} \\approx 6.61 \\times 10^{15}\\text{ Hz}$ (ya $661 \\times 10^{13}\\text{ Hz}$) hoti hai!",
-    "shortcutTrick": "$f_1 = \\frac{v_1}{2\\pi r_1} \\approx 6.61 \\times 10^{15}\\text{ Hz}$."
+    "shortcutTrick": "$f_1 = \\frac{v_1}{2\\pi r_1} \\approx 6.61 \\times 10^{15}\\text{ Hz}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-149-2024/q051_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q169",
@@ -4161,7 +4058,8 @@
       "($NH_3, C_2H_4Cl_2$ are $sp^3$; $SiO_2$ in solid is $sp^3$ or linear $sp$ in monomer; $BeCl_2, C_2H_2$ are $sp$. Answer is $6$.)"
     ],
     "hinglishMentorNote": "Question mein $sp^2$ hybrid orbitals poocha hai (OCR mein 2 miss hua): $SO_2, C_2H_4, BCl_3, HCHO, C_6H_6, BF_3$ — total $6$ species $sp^2$ hain!",
-    "shortcutTrick": "$sp^2$ species: $SO_2, C_2H_4, BCl_3, HCHO, C_6H_6, BF_3 \\Rightarrow 6$."
+    "shortcutTrick": "$sp^2$ species: $SO_2, C_2H_4, BCl_3, HCHO, C_6H_6, BF_3 \\Rightarrow 6$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-150-2024/q059_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q170",
@@ -4244,18 +4142,18 @@
     "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Compare the energies of following sets of quantum numbers for multielectron system. (A) n = 4, 1 = 1 (B) n = 4, l = 2 (C) n = 3, 1 = 1 (D) n = 3, 1 = 2 (E) n = 4, 1 = 0 Choose the correct answer from the options given below :",
+    "prompt": "Compare the energies of the following sets of quantum numbers for a multielectron system:\n(A) $n = 4,\\ l = 1$\n(B) $n = 4,\\ l = 2$\n(C) $n = 3,\\ l = 1$\n(D) $n = 3,\\ l = 2$\n(E) $n = 4,\\ l = 0$\nChoose the correct answer from the options given below:",
     "options": [
-      "Option A",
-      "> (A) >",
-      "> (E) >",
-      "(B) (E) < ( C ) < (D) < ( A ) < ( B ) (C) (E) > ( C ) > ( A ) > ( D ) > ( B ) (D) (C) < (E) < (D) < (A) < (B)"
+      "(B) > (A) > (C) > (E) > (D)",
+      "(E) < (C) < (D) < (A) < (B)",
+      "(E) > (C) > (A) > (D) > (B)",
+      "(C) < (E) < (D) < (A) < (B)"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Compute $(n+l)$: (C) $3p$ ($4$), (E) $4s$ ($4$), (D) $3d$ ($5$), (A) $4p$ ($5$), (B) $4d$ ($6$).",
-      "For equal $(n+l)$, lower $n$ has lower energy: (C) $3p <$ (E) $4s$, and (D) $3d <$ (A) $4p$.",
-      "Increasing order: (C) $<$ (E) $<$ (D) $<$ (A) $<$ (B)."
+      "Compute $(n + l)$ for each orbital: (C) $3p$ ($4$), (E) $4s$ ($4$), (D) $3d$ ($5$), (A) $4p$ ($5$), (B) $4d$ ($6$).",
+      "For equal $(n + l)$, lower $n$ has lower energy: (C) $3p <$ (E) $4s$, and (D) $3d <$ (A) $4p$.",
+      "Thus, the increasing order of energy is (C) $<$ (E) $<$ (D) $<$ (A) $<$ (B)."
     ],
     "hinglishMentorNote": "Aufbau sequence lagao: $3p$ (C) $< 4s$ (E) $< 3d$ (D) $< 4p$ (A) $< 4d$ (B).",
     "shortcutTrick": "Aufbau order: $3p < 4s < 3d < 4p < 4d$.",
@@ -4329,7 +4227,8 @@
       "$\\Delta v = 5.79 \\times 10^{10}\\text{ m/s} \\approx 58 \\times 10^9\\text{ m/s}$."
     ],
     "hinglishMentorNote": "Nucleus ke andar ($10^{-15}\\text{ m}$) electron ki velocity uncertainty $5.8 \\times 10^{10}\\text{ m/s}$ ($58 \\times 10^9\\text{ m/s}$) aati hai, jo light se bhi tez hai — isiliye electron nucleus mein nahi reh sakta!",
-    "shortcutTrick": "$\\Delta v = \\frac{6.626 \\times 10^{-34}}{1.143 \\times 10^{-44}} \\approx 58 \\times 10^9\\text{ m/s}$."
+    "shortcutTrick": "$\\Delta v = \\frac{6.626 \\times 10^{-34}}{1.143 \\times 10^{-44}} \\approx 58 \\times 10^9\\text{ m/s}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-154-2024/q051_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q177",
@@ -4413,17 +4312,18 @@
     "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Choose the correct option having all the elements with d electronic configuration from the following: 27 28 26 24 29 30 48 47",
+    "prompt": "Choose the correct option having all the elements with $d^{10}$ electronic configuration from the following:",
     "options": [
-      "27 28 26 24 Co , Ni , Fe , Cr",
-      "29 30 48 47 Cu , Zn , Cd , Ag",
-      "46 28 26 24 Pd , Ni , Fe , Cr",
-      "28 24 26 29 Ni , Cr , Fe , Cu"
+      "$_{27}\\text{Co},\\ _{28}\\text{Ni},\\ _{26}\\text{Fe},\\ _{24}\\text{Cr}$",
+      "$_{29}\\text{Cu},\\ _{30}\\text{Zn},\\ _{48}\\text{Cd},\\ _{47}\\text{Ag}$",
+      "$_{46}\\text{Pd},\\ _{28}\\text{Ni},\\ _{26}\\text{Fe},\\ _{24}\\text{Cr}$",
+      "$_{28}\\text{Ni},\\ _{24}\\text{Cr},\\ _{26}\\text{Fe},\\ _{29}\\text{Cu}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Check $d^{10}$ configurations: $Cu$ ($29$) is $[Ar]3d^{10}4s^1$, $Zn$ ($30$) is $[Ar]3d^{10}4s^2$.",
-      "$Cd$ ($48$) is $[Kr]4d^{10}5s^2$, and $Ag$ ($47$) is $[Kr]4d^{10}5s^1$.",
+      "Check the valence $d$-subshell configurations:",
+      "$_{29}\\text{Cu}$: $[\\text{Ar}]3d^{10}4s^1$; $_{30}\\text{Zn}$: $[\\text{Ar}]3d^{10}4s^2$.",
+      "$_{48}\\text{Cd}$: $[\\text{Kr}]4d^{10}5s^2$; $_{47}\\text{Ag}$: $[\\text{Kr}]4d^{10}5s^1$.",
       "All four elements in Option (B) have a completely filled $d^{10}$ subshell."
     ],
     "hinglishMentorNote": "Group 11 ($Cu, Ag$) aur Group 12 ($Zn, Cd$) dono ke paas $d^{10}$ configuration hota hai!",
@@ -4439,7 +4339,7 @@
     "yearTag": "JEE Main 2024 (29 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The correct set of four quantum numbers for the valence electron of rubidium atom ( Z = 37) is: 1 1",
+    "prompt": "The correct set of four quantum numbers for the valence electron of rubidium atom ( Z = 37) is:",
     "options": [
       "1 5, 0, 0, + 2",
       "1 5, 0, 1, + 2",
@@ -4518,7 +4418,8 @@
       "Total species with $sp^3$ central atom $= 4$ ($NH_3, SiO_2, H_2O, CH_4$)."
     ],
     "hinglishMentorNote": "$SiO_2$ solid state mein $CO_2$ jaisa linear ($sp$) nahi balki 3D network ($sp^3$) hota hai! Isliye $NH_3, H_2O, CH_4, SiO_2$ — total $4$ species $sp^3$ hain.",
-    "shortcutTrick": "$sp^3$ species: $NH_3, H_2O, CH_4, SiO_2 \\Rightarrow 4$."
+    "shortcutTrick": "$sp^3$ species: $NH_3, H_2O, CH_4, SiO_2 \\Rightarrow 4$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-161-2024/q053_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q185",
@@ -4530,7 +4431,7 @@
     "yearTag": "JEE Main 2024 (31 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The four quantum numbers for the electron in the outer most orbital of potassium (atomic no. 19 ) are 1 1",
+    "prompt": "The four quantum numbers for the electron in the outer most orbital of potassium (atomic no. 19 ) are:",
     "options": [
       "1 n = 4 , l = 2 , m = - 1 , s = + 2",
       "1 n = 4 , l = 0 , m = 0 , s = + 2",
@@ -4615,7 +4516,8 @@
       "This gives $n_1 = 3$ and $n_2 = \\infty$, which is the Paschen series ($\\infty \\to 3$)."
     ],
     "hinglishMentorNote": "Values itni clean hain ki $\\frac{1}{n_1^2} - \\frac{1}{n_2^2} = \\frac{1}{9}$ seedha aa jata hai, jo sirf Paschen ($\\infty \\to 3$) se milta hai!",
-    "shortcutTrick": "$\\frac{1}{n_1^2} - \\frac{1}{n_2^2} = \\frac{1}{9} \\Rightarrow$ Paschen ($\\infty \\to 3$)."
+    "shortcutTrick": "$\\frac{1}{n_1^2} - \\frac{1}{n_2^2} = \\frac{1}{9} \\Rightarrow$ Paschen ($\\infty \\to 3$).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-165-2025/q068_prompt.webp"
   },
   {
     "id": "jee-chem-atom-q189",
@@ -4680,18 +4582,18 @@
     "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "For hydrogen atom, the orbital/s with lowest energy is/are : (A) 4 s (B) 3p x (C) 3 d x 2 - y 2 (D) 3 d z 2 (E) 4p z Choose the correct answer from the options given below :",
+    "prompt": "For hydrogen atom, the orbital(s) with lowest energy is/are:\n(A) $4s$\n(B) $3p_x$\n(C) $3d_{x^2-y^2}$\n(D) $3d_{z^2}$\n(E) $4p_z$\nChoose the correct answer from the options given below:",
     "options": [
-      "Option A",
-      ",",
-      "and",
-      "only (B) (A) and (E) only (C) (A) only (D) (B) only"
+      "(B), (C) and (D) only",
+      "(A) and (E) only",
+      "(A) only",
+      "(B) only"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "For a hydrogen atom ($1\\text{ e}^-$), orbital energy depends only on principal quantum number $n$.",
+      "For a hydrogen atom (a single-electron species), orbital energy depends solely on the principal quantum number $n$.",
       "Orbitals (B) $3p_x$, (C) $3d_{x^2-y^2}$, and (D) $3d_{z^2}$ all have $n = 3$, whereas (A) $4s$ and (E) $4p_z$ have $n = 4$.",
-      "Hence, (B), (C), and (D) have the lowest energy."
+      "Hence, (B), (C) and (D) only have the lowest energy."
     ],
     "hinglishMentorNote": "H-atom mein energy sirf $n$ par depend karti hai! Isliye teeno $n=3$ wale orbitals ($3p_x, 3d_{x^2-y^2}, 3d_{z^2}$) barabar aur lowest energy ke honge.",
     "shortcutTrick": "H-atom: Lowest $n$ ($n=3$) $\\Rightarrow$ (B), (C), and (D) only.",
@@ -4786,12 +4688,12 @@
     "yearTag": "JEE Main 2025 (29 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If a 0 is denoted as the Bohr radius of hydrogen atom, then what is the de-Broglie wavelength ( lambda ) of the electron present in the second orbit of hydrogen atom? [n : any integer] 8 pia 0 2 a",
+    "prompt": "If $a_0$ is denoted as the Bohr radius of hydrogen atom, then what is the de-Broglie wavelength ($\\lambda$) of the electron present in the second orbit of hydrogen atom? [$n$ : any integer]",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "$4\\pi a_0$",
+      "$8\\pi a_0$",
+      "$2\\pi a_0$",
+      "$\\frac{a_0}{2\\pi}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4827,5 +4729,385 @@
     "hinglishMentorNote": "$E = -k Z^2$ ek downward parabola ki equation hai, jismein $Z$ badhne par $E$ aur zyada negative hota hai!",
     "shortcutTrick": "$E \\propto -Z^2 \\Rightarrow$ Downward parabola in 4th quadrant (Option A).",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-172-2025/q058_prompt.webp"
+  },
+  {
+    "id": "jee-chem-equilibrium-q12",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2003 · Q12",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In respect of the equation k = Ae o in chemical kinetics, which one of the following statements is correct?",
+    "options": [
+      "A is adsorption factor",
+      "E a is energy of activation",
+      "R is Rydberg's constant",
+      "k is equilibrium constant"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "The temperature dependence of a chemical reaction's rate constant is described by the Arrhenius equation: $k = A e^{-E_a / RT}$.",
+      "In this expression, $k$ is the reaction rate constant, $A$ is the pre-exponential or frequency factor, $R$ is the universal gas constant, $T$ is the absolute temperature, and $E_a$ is the activation energy.",
+      "Therefore, $E_a$ represents the energy of activation required for reactant molecules to form the transition state, making Option (B) correct."
+    ],
+    "hinglishMentorNote": "Arrhenius equation $k = A e^{-E_a/RT}$ me $E_a$ activation energy hoti hai, $k$ rate constant hota hai (equilibrium constant nahi!).",
+    "shortcutTrick": "In $k = A e^{-E_a/RT}$, $E_a$ is strictly the activation energy."
+  },
+  {
+    "id": "jee-chem-mole-q4",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2002 · Q4",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a hydrogen atom, if energy of an electron in ground state is 13.6 eV, then that in the 2nd excited state is",
+    "options": [
+      "1.51 eV",
+      "3.4 eV",
+      "6.04 eV",
+      "13.6 eV"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In a hydrogen atom, the energy of an electron in the $n$-th orbit is given by $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ (ground state $n=1$ has magnitude $13.6\\text{ eV}$).",
+      "The 1st excited state is $n = 2$, and the 2nd excited state corresponds to $n = 3$.",
+      "Substituting $n = 3$: $|E_3| = \\frac{13.6}{3^2} = \\frac{13.6}{9} \\approx 1.51\\text{ eV}$ — Option (A)."
+    ],
+    "hinglishMentorNote": "Yahan sabse common silly mistake hoti hai '2nd excited state' ko $n = 2$ samajh lena! Excited state mein hamesha $n = \\text{state} + 1 = 3$ lena.",
+    "shortcutTrick": "$k$-th excited state means $n = k + 1$, so $E = \\frac{13.6}{(k+1)^2}\\text{ eV}$."
+  },
+  {
+    "id": "jee-chem-mole-q5",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2002 · Q5",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Uncertainity in position of a minute particle of mass 25 g in space is 10 -5 m . What is the uncertainity in its velocity (in ms -1 ) ? ( h = 6.6 x 10 -34 Js )",
+    "options": [
+      "2.1 x 10 -34",
+      "0.5 x 10 -34",
+      "2.1 x 10 -28",
+      "0.5 x 10 -23"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Convert mass to SI units: $m = 25\\text{ g} = 0.025\\text{ kg}$, with position uncertainty $\\Delta x = 10^{-5}\\text{ m}$ and $h = 6.6 \\times 10^{-34}\\text{ J s}$.",
+      "By Heisenberg's uncertainty principle, $\\Delta x \\cdot m \\Delta v \\approx \\frac{h}{4\\pi}$, so $\\Delta v = \\frac{6.6 \\times 10^{-34}}{4 \\times 3.14 \\times 0.025 \\times 10^{-5}}$.",
+      "Evaluating: $\\Delta v = \\frac{6.6 \\times 10^{-34}}{3.14 \\times 10^{-6}} \\approx 2.1 \\times 10^{-28}\\text{ m s}^{-1}$ — Option (C)."
+    ],
+    "hinglishMentorNote": "Mass ko gram se kg mein convert karna mat bhoolna ($25\\text{ g} = 0.025\\text{ kg}$), warna power of $10$ mein $10^3$ ka error aa jayega!",
+    "shortcutTrick": "$\\Delta v = \\frac{h}{4\\pi m \\Delta x}$ with $m$ strictly in $\\text{kg}$ and $\\Delta x$ in $\\text{m}$."
+  },
+  {
+    "id": "jee-chem-mole-q252",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2014 (12 Apr Online) · Q252",
+    "yearTag": "JEE Main 2014 (12 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If m and e are the mass and charge of the revolving electron in the orbit of radius r for hydrogen atom, the total energy of the revolving electron will be:",
+    "options": [
+      "1 e 2",
+      "e 2",
+      "2 r me 2 r",
+      "- r e 2 - 1 2 r"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "For a hydrogen atom in a circular Bohr orbit of radius $r$, electrostatic attraction supplies centripetal force: $\\frac{mv^2}{r} = \\frac{e^2}{r^2}$ (in CGS units).",
+      "Thus kinetic energy $\\text{KE} = \\frac{1}{2}mv^2 = \\frac{e^2}{2r}$, while potential energy $\\text{PE} = -\\frac{e^2}{r}$.",
+      "Total energy $E = \\text{KE} + \\text{PE} = \\frac{e^2}{2r} - \\frac{e^2}{r} = -\\frac{e^2}{2r}$ — Option (D)."
+    ],
+    "hinglishMentorNote": "Bohr orbit ka virial relation hamesha yaad rakho: Total Energy $E = -\\text{KE} = \\frac{\\text{PE}}{2}$, aur bound electron ki total energy negative hoti hai!",
+    "shortcutTrick": "$E = \\text{KE} + \\text{PE} = \\frac{e^2}{2r} - \\frac{e^2}{r} = -\\frac{e^2}{2r}$."
+  },
+  {
+    "id": "jee-chem-mole-q253",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2014 (12 Apr Online) · Q253",
+    "yearTag": "JEE Main 2014 (12 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Excited hydrogen atom emits light in the ultraviolet region at 2.47 x 10 15 Hz . With this frequency, the energy of a single photon is: ( h = 6.63 x 10 -34 Js )",
+    "options": [
+      "8.041 x 10 -40 J",
+      "2.680 x 10 -19 J",
+      "1.640 x 10 -18 J",
+      "6.111 x 10 -17 J"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "The energy of a single photon is given by Planck's relation $E = h\\nu$.",
+      "Substituting $h = 6.63 \\times 10^{-34}\\text{ J s}$ and $\\nu = 2.47 \\times 10^{15}\\text{ s}^{-1}$:",
+      "$E = (6.63 \\times 2.47) \\times 10^{-19}\\text{ J} = 16.376 \\times 10^{-19}\\text{ J} \\approx 1.640 \\times 10^{-18}\\text{ J}$ — Option (C)."
+    ],
+    "hinglishMentorNote": "Powers of 10 par focus rakho: $10^{-34} \\times 10^{15} = 10^{-19}$, aur $6.63 \\times 2.47 \\approx 16.4$, toh final power $10^{-18}$ banegi!",
+    "shortcutTrick": "$E = h\\nu = 6.63 \\times 10^{-34} \\times 2.47 \\times 10^{15} = 1.64 \\times 10^{-18}\\text{ J}$."
+  },
+  {
+    "id": "jee-chem-mole-q262",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2015 (04 Apr Offline) · Q262",
+    "yearTag": "JEE Main 2015 (04 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following is the energy of a possible excited state of hydrogen?",
+    "options": [
+      "+6.8 eV",
+      "+13.6 eV",
+      "-6.8 eV",
+      "-3.4 eV"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "The energy of an electron in the $n$-th Bohr orbit of hydrogen is $E_n = -\\frac{13.6}{n^2}\\text{ eV}$.",
+      "For the ground state ($n = 1$), $E_1 = -13.6\\text{ eV}$; for the first excited state ($n = 2$), $E_2 = -\\frac{13.6}{2^2} = -3.4\\text{ eV}$.",
+      "Positive energies represent unbound states, and $-6.8\\text{ eV}$ does not correspond to any integer $n$. Thus $-3.4\\text{ eV}$ is correct — Option (D)."
+    ],
+    "hinglishMentorNote": "Hydrogen atom ke bound states ki energy hamesha negative hoti hai aur $-13.6 / n^2$ ke barabar hoti hai ($n=2 \\implies -3.4\\text{ eV}$, $n=3 \\implies -1.51\\text{ eV}$)!",
+    "shortcutTrick": "$E_n = -\\frac{13.6}{n^2}\\text{ eV}$; for $n = 2$, $E_2 = -3.4\\text{ eV}$."
+  },
+  {
+    "id": "jee-chem-mole-q461",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 2) · Q461",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The ground state energy of a hydrogen atom is -13 .6 eV . The energy of second excited state of He ion in eV is:",
+    "options": [
+      "-27.2",
+      "-6.04",
+      "-3.4",
+      "-54.4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For hydrogen-like species, the $n$-th orbit energy is $E_n = -13.6\\,\\frac{Z^2}{n^2}\\text{ eV}$.",
+      "For $He^+$ ($Z = 2$), the ground state is $n=1$, first excited state is $n=2$, and the second excited state is $n=3$.",
+      "Substituting $Z = 2$ and $n = 3$ gives $E_3 = -13.6 \\times \\frac{2^2}{3^2} = -13.6 \\times \\frac{4}{9} = -6.04\\text{ eV}$, matching Option (B)."
+    ],
+    "hinglishMentorNote": "Classic JEE trap: 'Second excited state' ka matlab $n = 2$ nahi, balki $n = 3$ hota hai! Ground ($n=1$) $\\rightarrow$ 1st excited ($n=2$) $\\rightarrow$ 2nd excited ($n=3$).",
+    "shortcutTrick": "$k^{\\text{th}}$ excited state $\\Rightarrow n = k + 1$; $E_3(He^+) = -13.6 \\times \\frac{4}{9} = -6.04\\text{ eV}$."
+  },
+  {
+    "id": "jee-chem-mole-q1096",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2023 (06 Apr Shift 1) · Q1096",
+    "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements, one is labelled as Assertion A and the other is labelled as Reason R. - 3 Assertion A: Loss of electron from hydrogen atom results in nucleus of ~ 1 . 5 x 10 pm size. + Reason R: Proton H always exists in combined form. In the light of the above statements, choose the most appropriate answer from the options given below:",
+    "options": [
+      "Both A and R are correct and R is the correct explanation of A",
+      "A is correct but R is not correct",
+      "A is not correct but R is correct",
+      "Both A and R are correct but R is NOT the correct explanation of A"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Removing the sole electron from a hydrogen atom leaves a bare proton ($\\text{H}^+$) whose nuclear radius is approximately $1.5 \\times 10^{-3}\\text{ pm}$ (Assertion A is correct).",
+      "Due to its minuscule size and intense positive charge density, a free $\\text{H}^+$ ion cannot exist independently and always associates with other atoms/molecules such as $\\text{H}_2\\text{O}$ to form $\\text{H}_3\\text{O}^+$ (Reason R is correct).",
+      "However, R describes the chemical consequence of small size rather than explaining why the nuclear size is $\\sim 1.5 \\times 10^{-3}\\text{ pm}$, so R is not the correct explanation of A — Option (D)."
+    ],
+    "hinglishMentorNote": "NCERT Hydrogen chapter ke first page ka exact number hai: $\\text{H}^+$ nucleus size $\\sim 1.5 \\times 10^{-3}\\text{ pm}$! Dono statements sahi hain, bas Reason Assertion ke *number* ka explanation nahi deta.",
+    "shortcutTrick": "Both A ($\\text{H}^+$ radius $\\sim 1.5 \\times 10^{-3}\\text{ pm}$) and R (combined state) are true, but independent facts.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-102-2022/q002_prompt.webp"
+  },
+  {
+    "id": "jee-chem-mole-q1254",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2024 (06 Apr Shift 2) · Q1254",
+    "yearTag": "JEE Main 2024 (06 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "For hydrogen atom, energy of an electron in first excited state is -3.4eV, K. E . of the same electron of hydrogen atom is x eV . Value of x is ______ x10 -1 eV . (Nearest integer)",
+    "numericalAnswer": "34",
+    "solutionSteps": [
+      "In a hydrogen-like atom (Bohr model), total energy $E_n$, kinetic energy $K$, and potential energy $U$ obey $K = -E_n = -\\frac{U}{2}$.",
+      "Given total energy in the first excited state ($n=2$) is $E_2 = -3.4\\text{ eV}$, the kinetic energy is $K = -(-3.4) = 3.4\\text{ eV}$.",
+      "Writing $3.4\\text{ eV} = 34 \\times 10^{-1}\\text{ eV}$ gives $x = 34$."
+    ],
+    "hinglishMentorNote": "Bohr model ka sabse golden relation: $KE = |E_{\\text{total}}|$! Bas sign positive rakhna hai aur $10^{-1}$ ke format mein $3.4$ ko $34 \\times 10^{-1}$ likhna mat bhoolna.",
+    "shortcutTrick": "Bohr orbit energy relation: $K = -E_{\\text{total}}$ and $U = 2E_{\\text{total}}$."
+  },
+  {
+    "id": "jee-chem-mole-q1366",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 1) · Q1366",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Radius of the first excited state of Helium ion is given as : a 0 -> radius of first stationary state of hydrogen atom.",
+    "options": [
+      "r = 4a 0",
+      "r = 2a 0",
+      "a r = 0 2",
+      "a r = 0 4"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "By Bohr's model, the radius of the $n^{\\text{th}}$ orbit of a hydrogen-like species with atomic number $Z$ is $r_n = a_0 \\frac{n^2}{Z}$.",
+      "For Helium ion ($\\text{He}^+$), $Z = 2$, and the **first excited state** corresponds to $n = 2$ (ground state is $n = 1$).",
+      "Substituting gives $r = a_0 \\frac{2^2}{2} = 2a_0$, matching Option (B)."
+    ],
+    "hinglishMentorNote": "'First excited state' matlab $n = 2$, na ki $n = 1$! Aur $\\text{He}^+$ mein $Z = 2$ lagana mat bhoolna, warna $4a_0$ (Option A) mark karke negative le aaoge.",
+    "shortcutTrick": "$r_n = a_0 \\frac{n^2}{Z}$; first excited state ($n=2$) of $\\text{He}^+$ ($Z=2$) $\\implies r = a_0 \\frac{4}{2} = 2a_0$."
+  },
+  {
+    "id": "jee-chem-atom-q1",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2003 · Q1",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The orbital angular momentum for an electron revolving in an orbit is given by l ( l + 1) 2 pi . This momentum for an s-electron will be given by h",
+    "options": [
+      "zero",
+      "h 2 pi",
+      "2 h 2 pi",
+      "1 h + 2 2 pi"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Orbital angular momentum is given by $\\sqrt{l(l+1)}\\frac{h}{2\\pi}$.",
+      "For an $s$-electron, the azimuthal quantum number $l = 0$.",
+      "Substituting $l = 0$ gives $\\sqrt{0(0+1)}\\frac{h}{2\\pi} = 0$."
+    ],
+    "hinglishMentorNote": "Orbital angular momentum $l$ par depend karta hai, aur $s$-orbital ke liye $l = 0$ hota hai — isliye answer seedha zero!",
+    "shortcutTrick": "$s$-orbital ($l=0$) $\\Rightarrow$ Orbital angular momentum $= 0$."
+  },
+  {
+    "id": "jee-chem-atom-q14",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2006 · Q14",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "According to Bohr's theory, the angular momentum of an electron in 5 th orbit is h h",
+    "options": [
+      "h 25 pi",
+      "h 1.0 pi",
+      "h 10 pi",
+      "h 2.5 pi"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "According to Bohr's postulate, angular momentum in the $n$-th orbit is $L = \\frac{nh}{2\\pi}$.",
+      "For the 5th orbit ($n = 5$): $L = \\frac{5h}{2\\pi}$.",
+      "Simplifying $\\frac{5}{2}$ gives $2.5\\frac{h}{\\pi}$."
+    ],
+    "hinglishMentorNote": "Bohr ke hisaab se $L = \\frac{nh}{2\\pi}$ hota hai; bas $n=5$ rakho aur $5/2 = 2.5$ check kar lo.",
+    "shortcutTrick": "$L = \\frac{5h}{2\\pi} = 2.5\\frac{h}{\\pi}$."
+  },
+  {
+    "id": "jee-chem-atom-q57",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q57",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the following combination of statements is true regarding the interpretation of the atomic orbitals? ( A ) An electron in an orbital of high angular momentum stays away from the nucleus than an electron in the orbital of lower angular momentum. ( B ) For a given value of the principal quantum number, the size of the orbit is inversely proportional to the azimuthal quantum number. h ( C ) According to wave mechanics, the ground state angular momentum is equal to 2 pi . ( D ) The plot of Vs r for various azimuthal quantum numbers, shows peak shifting towards higher r value.",
+    "options": [
+      "( B ), ( C )",
+      "( A ), ( B )",
+      "( A ), ( C )",
+      "( A ), ( D )"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "(A) is true: higher angular momentum ($l$) creates a centrifugal barrier keeping the electron farther from the nucleus.",
+      "(B) is false: average distance decreases slightly as $l$ increases for a given $n$, and orbital size is mainly governed by $n$.",
+      "(C) is false: ground state ($1s, l=0$) orbital angular momentum is $0$. (D) is true: radial distribution curves shift outward with $l$ or $n$."
+    ],
+    "hinglishMentorNote": "Ground state ($1s$) ka angular momentum $0$ hota hai ($h/2\\pi$ nahi!), isliye (C) galat hai aur (A), (D) sahi hain.",
+    "shortcutTrick": "1s ($l=0$) $\\Rightarrow$ Orbital angular momentum $= 0$ (eliminates C).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-44-2019/q032_prompt.webp"
+  },
+  {
+    "id": "jee-chem-atom-q153",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q153",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The orbital angular momentum of an electron in 3 s orbital is . The value of x is (nearest integer) 2 pi",
+    "numericalAnswer": "0",
+    "solutionSteps": [
+      "Orbital angular momentum $= \\sqrt{l(l+1)}\\frac{h}{2\\pi}$.",
+      "For a $3s$ orbital, azimuthal quantum number $l = 0$.",
+      "Thus, orbital angular momentum $= 0 \\Rightarrow x = 0$."
+    ],
+    "hinglishMentorNote": "Chahe $1s$ ho, $2s$ ho ya $3s$ — har $s$-orbital ke liye $l = 0$ hota hai, isliye orbital angular momentum hamesha $0$!",
+    "shortcutTrick": "$3s$ ($l = 0$) $\\Rightarrow$ Orbital angular momentum $= 0$."
+  },
+  {
+    "id": "jee-chem-atom-q154",
+    "track": "JEE",
+    "subject": "Chemistry",
+    "chapterId": "jee-chem-atom",
+    "chapterName": "Structure of Atom",
+    "ncertRef": "Official JEE Main 2023 (15 Apr Shift 1) · Q154",
+    "yearTag": "JEE Main 2023 (15 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements Statement I : According to Bohr's model of hydrogen atom, the angular momentum of an electron in a given stationary state is quantised. Statement II : The concept of electron in Bohr's orbit, violates the Heisenberg uncertainty principle. In the light of the above statements, choose the most appropriate answer from the options given below",
+    "options": [
+      "Statement I is incorrect but Statement II is correct",
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct but Statement II is incorrect"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Statement I is true: Bohr postulated that angular momentum is quantized ($mvr = \\frac{nh}{2\\pi}$).",
+      "Statement II is also true: fixed circular orbits with exact radius and velocity violate Heisenberg's uncertainty principle."
+    ],
+    "hinglishMentorNote": "Bohr ka angular momentum quantization ($nh/2\\pi$) sahi statement hai, aur fixed orbit concept Heisenberg principle ko violate karta hai — dono sahi!",
+    "shortcutTrick": "Both Statement I and Statement II are correct.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-132-2023/q031_prompt.webp"
   }
 ]

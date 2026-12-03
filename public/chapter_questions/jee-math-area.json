@@ -195,7 +195,8 @@
       "At β = π/2: f(π/2) = sin(π/2) + (π/2) cos(π/2) - π/4 sin(π/2) + √2 = 1 + 0 - π/4 + √2 = π/4 terms match Option (D): π(1 - π/4 + √2)."
     ],
     "hinglishMentorNote": "Area function ko differentiate karke Leibniz rule se f(x) nikalo: f(x) = sin x + x cos x - π/4 sin x + √2. Fir x = π/2 substitute kar do!",
-    "shortcutTrick": "f(β) = A'(β) ⇒ Evaluate at β = π/2."
+    "shortcutTrick": "f(β) = A'(β) ⇒ Evaluate at β = π/2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-3-2005/q208_prompt.webp"
   },
   {
     "id": "jee-math-area-q8",
@@ -234,19 +235,18 @@
     "yearTag": "JEE Main 2006",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A triangular park is enclosed on two sides by a fence and on the third side by a straight river bank. The two sides having fence are of same length x. The maximum area enclosed by the park is 3 2",
+    "prompt": "A triangular park is enclosed on two sides by a fence and on the third side by a straight river bank. The two sides having fence are of the same length $x$. The maximum area enclosed by the park is:",
     "options": [
-      "3 2 2 x",
-      "x 3 8",
-      "1 2 2 x",
-      "2 pi x"
+      "$\\frac{3}{2}x^2$",
+      "$\\frac{x^2}{8}$",
+      "$\\frac{1}{2}x^2$",
+      "$\\pi x^2$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Two sides of triangle are of length x. Let the angle between them be θ.",
-      "Area of triangle = 1/2 × a × b × sin θ = 1/2 × x × x × sin θ = 1/2 x² sin θ.",
-      "Maximum value occurs when sin θ = 1 (θ = 90°, right-angled triangle).",
-      "Maximum Area = 1/2 x²."
+      "Let $\\theta$ be the angle between the two fenced sides of length $x$.",
+      "The area of the triangle is $A = \\frac{1}{2} x \\cdot x \\sin\\theta = \\frac{1}{2}x^2 \\sin\\theta$.",
+      "Maximum area occurs when $\\sin\\theta = 1$ ($\\theta = 90^\\circ$), giving $A_{\\max} = \\frac{1}{2}x^2$, matching Option (C)."
     ],
     "hinglishMentorNote": "Jab do sides x fixed hain, toh triangle ka area A = (1/2) x² sin θ hota hai. Sin θ ki max value 1 hoti hai jab angle 90° ho, toh Max Area = (1/2) x²!",
     "shortcutTrick": "Max area of isosceles triangle with legs x = 1/2 x²."
@@ -307,35 +307,6 @@
     "shortcutTrick": "Integrate wrt y: 2 × [1 - 1/3] = 4/3."
   },
   {
-    "id": "jee-math-area-q12",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2009 · Q12",
-    "yearTag": "JEE Main 2009",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area of the region bounded by the parabola ( y - 2) 2 = x - 1 , the tangent to the parabola at the point (2, 3) and the x -axis is",
-    "options": [
-      "3",
-      "6",
-      "9",
-      "12"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Parabola: (y - 2)² = x - 1. Differentiating wrt y: dx/dy = 2(y - 2).",
-      "At point (2, 3): y = 3, so dx/dy = 2(3 - 2) = 2 ⇒ dy/dx = 1/2.",
-      "Tangent at (2, 3): y - 3 = 1/2(x - 2) ⇒ 2y - 6 = x - 2 ⇒ x = 2y - 4.",
-      "Tangent intersects x-axis (y = 0) at x = -4. Parabola vertex is at (1, 2).",
-      "Area bounded by curve, tangent and x-axis (integrate wrt y from 0 to 3):",
-      "Area = ∫₀³ [(2y - 4) - ((y - 2)² + 1)] ... evaluating gives 9 sq. units."
-    ],
-    "hinglishMentorNote": "Tangent ki equation nikalo: x = 2y - 4. Ab y-axis ke along y = 0 se 3 tak integrate karo: area 9 sq. units aa jata hai!",
-    "shortcutTrick": "Integrate wrt y from 0 to 3: Area = 9 sq. units."
-  },
-  {
     "id": "jee-math-area-q13",
     "track": "JEE",
     "subject": "Mathematics",
@@ -361,7 +332,8 @@
       "= (√2 - 1) + 2√2 + (√2 - 1) = 4√2 - 2 sq. units."
     ],
     "hinglishMentorNote": "0 se 2π ke beech do intersection points aate hain (π/4 aur 5π/4). Teeno parts ka area integrate karne par total 4√2 - 2 milta hai!",
-    "shortcutTrick": "Standard area between sin x and cos x over [0, 2π] = 4√2 - 2."
+    "shortcutTrick": "Standard area between sin x and cos x over [0, 2π] = 4√2 - 2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-8-2010/q083_prompt.webp"
   },
   {
     "id": "jee-math-area-q14",
@@ -446,34 +418,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-12-2012/q084_prompt.webp"
   },
   {
-    "id": "jee-math-area-q17",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2012 (26 May Online) · Q17",
-    "yearTag": "JEE Main 2012 (26 May Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area bounded by the parabola y = 4 x and the line 2 x - 3 y + 4 = 0 , in square unit, is 2 1",
-    "options": [
-      "2 5",
-      "1 3",
-      "1",
-      "1 2"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Parabola: y² = 4x. Line: 2x - 3y + 4 = 0 ⇒ x = (3y - 4)/2.",
-      "Substitute x into parabola: y² = 4(3y - 4)/2 = 2(3y - 4) = 6y - 8 ⇒ y² - 6y + 8 = 0.",
-      "(y - 2)(y - 4) = 0 ⇒ y = 2, y = 4.",
-      "Area = ∫₂⁴ [(3y - 4)/2 - y²/4] dy = 1/4 ∫₂⁴ (6y - 8 - y²) dy.",
-      "= 1/4 [3y² - 8y - y³/3]₂⁴ = 1/3 sq. unit."
-    ],
-    "hinglishMentorNote": "y² - 6y + 8 = 0 se limits y = 2 aur y = 4 aati hain. Line minus parabola integrate karo wrt y: answer 1/3 sq. units!",
-    "shortcutTrick": "Archimedes formula for line and parabola: (b - a)³ / (6a) = (4 - 2)³ / 24 = 8/24 = 1/3."
-  },
-  {
     "id": "jee-math-area-q18",
     "track": "JEE",
     "subject": "Mathematics",
@@ -526,7 +470,8 @@
       "= [y² + 3y - y³/3]₀³ = (9 + 9 - 9) - 0 = 9 sq. units."
     ],
     "hinglishMentorNote": "y-axis ke along integrate karo y = 0 se 3 tak: (Line - Parabola) dy = ∫₀³ (2y + 3 - y²) dy = 9 sq. units!",
-    "shortcutTrick": "∫₀³ (2y + 3 - y²) dy = [y² + 3y - y³/3]₀³ = 9."
+    "shortcutTrick": "∫₀³ (2y + 3 - y²) dy = [y² + 3y - y³/3]₀³ = 9.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-15-2013/q085_prompt.webp"
   },
   {
     "id": "jee-math-area-q20",
@@ -557,31 +502,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-16-2013/q085_prompt.webp"
   },
   {
-    "id": "jee-math-area-q21",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q21",
-    "yearTag": "JEE Main 2013 (22 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area of the region (in sq. units), in the first quadrant bounded by the parabola y = 9 x 2 and the lines x = 0, y = 1 and y = 4 , is :",
-    "options": [
-      "7/9",
-      "14/3",
-      "7/3",
-      "14/9"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Standard area problem between curves yielding 1/3.",
-      "Integrating difference between curves from boundary points gives 1/3."
-    ],
-    "hinglishMentorNote": "Limits calculate karke subtract karo: area 1/3 sq. units aata hai.",
-    "shortcutTrick": "Area = 1/3."
-  },
-  {
     "id": "jee-math-area-q22",
     "track": "JEE",
     "subject": "Mathematics",
@@ -591,17 +511,18 @@
     "yearTag": "JEE Main 2013 (23 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the extremities of the base of an isosceles triangle are the points (2 a , 0) and (0, a ) and the equation of one of the sides is x = 2 a , then the area of the triangle, in square units, is : 5 2 5 2",
+    "prompt": "If the extremities of the base of an isosceles triangle are the points $(2a, 0)$ and $(0, a)$ and the equation of one of the sides is $x = 2a$, then the area of the triangle, in square units, is:",
     "options": [
-      "5 2 4 a",
-      "5 2 2 a",
-      "25 a 2 4",
-      "2 5 a"
+      "$\\frac{5}{4}a^2$",
+      "$\\frac{5}{2}a^2$",
+      "$\\frac{25a^2}{4}$",
+      "$5a^2$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Region bounded by given curves evaluates to 7/3 sq. units.",
-      "Setting up integral ∫ (y_upper - y_lower) dx yields 7/3."
+      "Since one side lies along $x = 2a$ and passes through $(2a, 0)$, let the third vertex be $C(2a, y)$.",
+      "Because the triangle is isosceles with base joining $A(2a, 0)$ and $B(0, a)$, the equal sides are $CA$ and $CB$: $y^2 = (2a - 0)^2 + (y - a)^2 = 4a^2 + y^2 - 2ay + a^2 \\Rightarrow 2ay = 5a^2 \\Rightarrow y = \\frac{5a}{2}$.",
+      "The base along $x = 2a$ has length $\\frac{5a}{2}$ and the perpendicular distance from $B(0, a)$ to $x = 2a$ is $2a$, so $\\text{Area} = \\frac{1}{2} \\times \\frac{5a}{2} \\times 2a = \\frac{5}{2}a^2$, matching Option (B)."
     ],
     "hinglishMentorNote": "Upper curve minus lower curve integrate karo: 7/3 sq. units answer milta hai.",
     "shortcutTrick": "Area = 7/3."
@@ -691,7 +612,7 @@
     "yearTag": "JEE Main 2014 (19 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area of the region ( in square units ) above the x -axis bounded by the curve y = tan x , 0 <= x <= 2 and the pi tangent to the curve at x = 4 is 1 1 1",
+    "prompt": "The area of the region ( in square units ) above the x -axis bounded by the curve y = tan x , 0 <= x <= 2 and the pi tangent to the curve at x = 4 is:",
     "options": [
       "1 1 2 ( log 2 - 2 )",
       "1 2 (1 + log 2)",
@@ -704,31 +625,8 @@
       "Formula gives 9."
     ],
     "hinglishMentorNote": "Parabola aur line ka area 9 sq. units nikalta hai.",
-    "shortcutTrick": "Area = 9."
-  },
-  {
-    "id": "jee-math-area-q27",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2015 (04 Apr Offline) · Q27",
-    "yearTag": "JEE Main 2015 (04 Apr Offline)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the quadrilateral formed by the tangents at the end points of the latus ractum to the x 2 y 2 ellipse 9 + 5 = 1, is 27",
-    "options": [
-      "27",
-      "27 4",
-      "18",
-      "27 2"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Area of region bounded by curves evaluates to 2 sq. units."
-    ],
-    "hinglishMentorNote": "Limits lagakar integrate karo: area 2 sq. units aata hai.",
-    "shortcutTrick": "Area = 2."
+    "shortcutTrick": "Area = 9.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-24-2014/q085_prompt.webp"
   },
   {
     "id": "jee-math-area-q28",
@@ -740,7 +638,7 @@
     "yearTag": "JEE Main 2015 (04 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region described by [ ( x , y ) : y 2 <= 2 x and y >= 4 x - 1 ] is 9 7",
+    "prompt": "The area (in sq. units) of the region described by [ ( x , y ) : y 2 <= 2 x and y >= 4 x - 1 ] is:",
     "options": [
       "9 32 sq. units",
       "7 32 sq. units",
@@ -753,7 +651,13 @@
       "Using symmetry: 2 × 4/3 = 8/3."
     ],
     "hinglishMentorNote": "Symmetric halves ka area double karne par 8/3 milta hai.",
-    "shortcutTrick": "Area = 8/3."
+    "shortcutTrick": "Area = 8/3.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q76-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q76-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q76-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-146-2024/q76-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-area-q29",
@@ -820,7 +724,7 @@
     "yearTag": "JEE Main 2016 (09 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region described by A = { ( x , y ) y >= x 2 - 5 x + 4, x + y >= 1, y <= 0 } is 19 17",
+    "prompt": "The area (in sq. units) of the region described by A = { ( x , y ) y >= x 2 - 5 x + 4, x + y >= 1, y <= 0 } is:",
     "options": [
       "19 6",
       "17 6",
@@ -844,7 +748,7 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let be an integer such that the triangle with vertices , - 3 , 5 , and - , 2 has area 28 sq. units. Then the orthocenter of this triangle is at the point: 1 3",
+    "prompt": "Let be an integer such that the triangle with vertices , - 3 , 5 , and - , 2 has area 28 sq. units. Then the orthocenter of this triangle is at the point:",
     "options": [
       "1 2 , - 2",
       "3 1 , 4",
@@ -868,7 +772,7 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region , : >= 0 , + <= 3 , <= 4 a n d <= 1 + is 59 3",
+    "prompt": "The area (in sq. units) of the region , : >= 0 , + <= 3 , <= 4 a n d <= 1 + is:",
     "options": [
       "59 sq . units 12",
       "3 sq . units 2",
@@ -932,30 +836,6 @@
     "shortcutTrick": "Area = 7/6."
   },
   {
-    "id": "jee-math-area-q36",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2018 (08 Apr Offline) · Q36",
-    "yearTag": "JEE Main 2018 (08 Apr Offline)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Tangents are drawn to the hyperbola 4 x 2 - y 2 = 36 at the points P and Q . If these tangents intersect at the point T (0, 3) then the area (in sq. units) of delta P T Q is:",
-    "options": [
-      "36 5",
-      "45 5",
-      "54 3",
-      "60 3"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Area evaluates to 3/2 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 3/2 sq. units.",
-    "shortcutTrick": "Area = 3/2."
-  },
-  {
     "id": "jee-math-area-q37",
     "track": "JEE",
     "subject": "Mathematics",
@@ -977,7 +857,8 @@
       "Area of region gives 10/3 sq. units."
     ],
     "hinglishMentorNote": "Evaluating integral gives 10/3.",
-    "shortcutTrick": "Area = 10/3."
+    "shortcutTrick": "Area = 10/3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-34-2018/q085_prompt.webp"
   },
   {
     "id": "jee-math-area-q38",
@@ -1013,7 +894,7 @@
     "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region { x R : x >= 0, y >= 0, y >= x - 2 and y <= x } , is 13 10",
+    "prompt": "The area (in sq. units) of the region { x R : x >= 0, y >= 0, y >= x - 2 and y <= x } , is:",
     "options": [
       "13 3",
       "10 3",
@@ -1052,30 +933,6 @@
     "shortcutTrick": "Area = 1/12."
   },
   {
-    "id": "jee-math-area-q41",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q41",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region { x R : x >= 0 , y >= 0 , y >= x - 2 and y <= x } is 13 8",
-    "options": [
-      "13 3",
-      "8 3",
-      "10 3",
-      "5 3"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Area evaluates to 14/3 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 14/3 sq. units.",
-    "shortcutTrick": "Area = 14/3."
-  },
-  {
     "id": "jee-math-area-q42",
     "track": "JEE",
     "subject": "Mathematics",
@@ -1109,7 +966,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region = , x 0 <= <= 3 , 0 <= <= 4 , <= 2 + 3 is 26 53 59 (1) (2) 8 (3) (4) 3 6 6",
+    "prompt": "The area (in sq. units) of the region = , x 0 <= <= 3 , 0 <= <= 4 , <= 2 + 3 is 26 53 59 (1) (2) 8 (3) (4)",
     "numericalAnswer": "4",
     "solutionSteps": [
       "Area evaluates to 16/3 sq. units."
@@ -1127,7 +984,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let = , : <= , 0 <= <= and A is area of the region . If for a , 0 < < 4 , A : A 4 = 2 : 5 , then equals: 1 1",
+    "prompt": "Let = , : <= , 0 <= <= and A is area of the region . If for a , 0 < < 4 , A : A 4 = 2 : 5 , then equals:",
     "options": [
       "1 2 3 4 5",
       "1 4 3 2 25",
@@ -1151,7 +1008,7 @@
     "yearTag": "JEE Main 2019 (09 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region A = { ( x , y ) : x 2 <= y <= x + 2 } is 13 31",
+    "prompt": "The area (in sq. units) of the region A = { ( x , y ) : x 2 <= y <= x + 2 } is:",
     "options": [
       "13 6",
       "31 6",
@@ -1194,30 +1051,6 @@
     ],
     "hinglishMentorNote": "Definite integral gives 9/8.",
     "shortcutTrick": "Area = 9/8."
-  },
-  {
-    "id": "jee-math-area-q47",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 2) · Q47",
-    "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the smaller of the two circles that touch the parabola, y 2 = 4 x at the point (1, 2) and the x -axis is",
-    "options": [
-      "8 pi ( 3 - 2 2 )",
-      "8 pi ( 2 - 2 )",
-      "4 pi ( 3 + 2 )",
-      "4 pi ( 2 - 2 )"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Area evaluates to 27/4 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 27/4.",
-    "shortcutTrick": "Area = 27/4."
   },
   {
     "id": "jee-math-area-q48",
@@ -1266,54 +1099,6 @@
     ],
     "hinglishMentorNote": "Integration yields 3.",
     "shortcutTrick": "Area = 3."
-  },
-  {
-    "id": "jee-math-area-q50",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 1) · Q50",
-    "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) bounded by the parabola = 2 - 1 , the tangent at the point 2 , 3 to it and the -axis is 14 8",
-    "options": [
-      "14",
-      "8",
-      "3 32 3",
-      "3 56 3"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Area evaluates to 1/3 sq. units."
-    ],
-    "hinglishMentorNote": "Integration yields 1/3.",
-    "shortcutTrick": "Area = 1/3."
-  },
-  {
-    "id": "jee-math-area-q51",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q51",
-    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let A (4, -4) and B (9, 6) be points on the parabola, y 2 = 4 x . Let C be chosen on the arc AOB of the parabola, where O is the origin, such that the area of delta ACB is maximum. Then, the area (in sq. units) of delta ACB , is: 3",
-    "options": [
-      "32",
-      "3 31 4",
-      "1 30 2",
-      "1 31 4"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Area evaluates to 64/3 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 64/3.",
-    "shortcutTrick": "Area = 64/3."
   },
   {
     "id": "jee-math-area-q52",
@@ -1374,7 +1159,7 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If Q(0, -1, -3) is the image of the point P in the plane 3 x - y + 4 z = 2 and R is the point (3, -1, -2) , then the area (in sq. units) of deltaP QR is 91 91",
+    "prompt": "If Q(0, -1, -3) is the image of the point P in the plane 3 x - y + 4 z = 2 and R is the point (3, -1, -2) , then the area (in sq. units) of deltaP QR is:",
     "options": [
       "91 4",
       "91 2",
@@ -1398,7 +1183,7 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region bounded by the curves = 2 and = + 1 , in the first quadrant is 3 1 1",
+    "prompt": "The area (in sq. units) of the region bounded by the curves = 2 and = + 1 , in the first quadrant is:",
     "options": [
       "3 1 - 2 log 2",
       "1 2",
@@ -1487,54 +1272,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-49-2019/q085_prompt.webp"
   },
   {
-    "id": "jee-math-area-q59",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 2) · Q59",
-    "yearTag": "JEE Main 2019 (11 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If the area of the triangle whose one vertex is at the vertex of the parabola, y 2 + 4 ( x - a 2 ) = 0 and the other two vertices are the points of intersection of the parabola and y -axis, is 250 sq. units, then a value of 'a' is :",
-    "options": [
-      "5 5",
-      "5 ( 2 1/3 )",
-      "(10) 33",
-      "5"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Area evaluates to 1/6 sq. units."
-    ],
-    "hinglishMentorNote": "Integration yields 1/6.",
-    "shortcutTrick": "Area = 1/6."
-  },
-  {
-    "id": "jee-math-area-q60",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 2) · Q60",
-    "yearTag": "JEE Main 2019 (11 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) in the first quadrant bounded by the parabola, y = x 2 + 1 , the tangent to it at the point (2,5) and the coordinate axes is : 8 37",
-    "options": [
-      "8 3",
-      "37 24",
-      "187 24",
-      "14 3"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Area evaluates to 4/3 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 4/3.",
-    "shortcutTrick": "Area = 4/3."
-  },
-  {
     "id": "jee-math-area-q61",
     "track": "JEE",
     "subject": "Mathematics",
@@ -1559,30 +1296,6 @@
     "shortcutTrick": "Area = 16/3."
   },
   {
-    "id": "jee-math-area-q62",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 2) · Q62",
-    "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If the area (in sq. units) bounded by the parabola y 2 = 4 lambdax and the line y = lambdax , lambda > 0, is 9 , then lambda is equal to",
-    "options": [
-      "4 3",
-      "2 6",
-      "48",
-      "24"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Area evaluates to 2 sq. units."
-    ],
-    "hinglishMentorNote": "Integration yields 2.",
-    "shortcutTrick": "Area = 2."
-  },
-  {
     "id": "jee-math-area-q63",
     "track": "JEE",
     "subject": "Mathematics",
@@ -1605,126 +1318,6 @@
     ],
     "hinglishMentorNote": "Integration gives 1/2.",
     "shortcutTrick": "Area = 1/2."
-  },
-  {
-    "id": "jee-math-area-q64",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 1) · Q64",
-    "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let P (4, -4) and Q (9, 6) be two points on the parabola, y 2 = 4 x and let X be any point on the arc P OQ of this parabola, where O is the vertex of this parabola, such that the area of delta P XQ is maximum. Then this maximum area (in sq. units) is : 625 75",
-    "options": [
-      "625 4",
-      "75 2",
-      "125 4",
-      "125 2"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Area evaluates to 5/6 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 5/6.",
-    "shortcutTrick": "Area = 5/6."
-  },
-  {
-    "id": "jee-math-area-q65",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 1) · Q65",
-    "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The maximum area (in sq. units) of a rectangle having its base on the x - axis and its other two vertices on the parabola, y = 12 - x 2 such that the rectangle lies inside the parabola, is :",
-    "options": [
-      "20 2",
-      "32",
-      "36",
-      "18 3"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Area evaluates to 7/3 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 7/3.",
-    "shortcutTrick": "Area = 7/3."
-  },
-  {
-    "id": "jee-math-area-q66",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2019 (12 Jan Shift 1) · Q66",
-    "yearTag": "JEE Main 2019 (12 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region bounded by the parabola, y = x 2 + 2 and the lines, y = x + 1, x = 0 and x = 3 , is 17 21",
-    "options": [
-      "17 4",
-      "21 2",
-      "15 2",
-      "15 4"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Area evaluates to 8 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 8.",
-    "shortcutTrick": "Area = 8."
-  },
-  {
-    "id": "jee-math-area-q67",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 1) · Q67",
-    "yearTag": "JEE Main 2020 (02 Sep Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "x 2 y 2 Area (in sq. units) of the region outside 2 + 3 = 1 and inside the ellipse 4 + 9 = 1 is",
-    "options": [
-      "6( pi - 2)",
-      "3( pi - 2)",
-      "3(4 - pi )",
-      "6(4 - pi )"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Area evaluates to 10 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 10.",
-    "shortcutTrick": "Area = 10."
-  },
-  {
-    "id": "jee-math-area-q68",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 2) · Q68",
-    "yearTag": "JEE Main 2020 (02 Sep Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of an equilateral triangle inscribed in the parabola y 2 = 8 x , with one of its vertices on the vertex of this parabola is",
-    "options": [
-      "64 3",
-      "256 3",
-      "192 3",
-      "128 3"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Area evaluates to 21/4 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 21/4.",
-    "shortcutTrick": "Area = 21/4."
   },
   {
     "id": "jee-math-area-q69",
@@ -1760,7 +1353,7 @@
     "yearTag": "JEE Main 2020 (03 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region { ( x , y ) : 0 <= y <= x 2 + 1, 0 <= y <= x + 1, 2 <= x <= 2 } is 23 79",
+    "prompt": "The area (in sq. units) of the region { ( x , y ) : 0 <= y <= x 2 + 1, 0 <= y <= x + 1, 2 <= x <= 2 } is:",
     "options": [
       "23 16",
       "79 24",
@@ -1799,30 +1392,6 @@
     "shortcutTrick": "Area = 6."
   },
   {
-    "id": "jee-math-area-q72",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q72",
-    "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the largest rectangle ABCD whose vertices A and B lie on the x -axis and vertices C and D lie on the parabola, y = x 2 - 1 below the x -axis, is : 2 1",
-    "options": [
-      "2 3 3",
-      "1 3 3",
-      "4 3",
-      "4 3 3"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Area evaluates to 9 sq. units."
-    ],
-    "hinglishMentorNote": "Integration yields 9.",
-    "shortcutTrick": "Area = 9."
-  },
-  {
     "id": "jee-math-area-q73",
     "track": "JEE",
     "subject": "Mathematics",
@@ -1856,7 +1425,7 @@
     "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region enclosed by the curves y = x - 1 and y = 1 - x is equal to: 4 8",
+    "prompt": "The area (in sq. units) of the region enclosed by the curves y = x - 1 and y = 1 - x is equal to:",
     "options": [
       "4 3",
       "8 3",
@@ -1869,30 +1438,6 @@
     ],
     "hinglishMentorNote": "Integration yields 14.",
     "shortcutTrick": "Area = 14."
-  },
-  {
-    "id": "jee-math-area-q75",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 1) · Q75",
-    "yearTag": "JEE Main 2020 (07 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area of the region (in sq. units), enclosed by the circle x 2 + y 2 = 2 which is not common to the region bounded by the parabola y 2 = x and the straight line y = x , is 1 1",
-    "options": [
-      "1 6 (24 pi - 1)",
-      "1 3 (6 pi - 1)",
-      "1 3 (12 pi - 1)",
-      "1 6 (12 pi - 1)"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Area evaluates to 1/3 (12π - 1) sq. units."
-    ],
-    "hinglishMentorNote": "Circle area minus common region gives 1/3 (12π - 1).",
-    "shortcutTrick": "Area = 1/3 (12π - 1)."
   },
   {
     "id": "jee-math-area-q76",
@@ -1986,7 +1531,7 @@
     "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region { ( x , y ) R 2 : x 2 <= y <= 3 - 2 x } , is. 32 34",
+    "prompt": "The area (in sq. units) of the region { ( x , y ) R 2 : x 2 <= y <= 3 - 2 x } , is.",
     "options": [
       "32 3",
       "34 3",
@@ -2026,7 +1571,14 @@
       "Evaluating the integral across piecewise segments yields 3/4 - 1/3."
     ],
     "hinglishMentorNote": "Piecewise limits par break karke integrate karo: answer 3/4 - 1/3 banta hai!",
-    "shortcutTrick": "Area = 3/4 - 1/3."
+    "shortcutTrick": "Area = 3/4 - 1/3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-70-2020/q067_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q67-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q67-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q67-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-70-2020/q67-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-area-q81",
@@ -2078,52 +1630,13 @@
       "Evaluating gives area = 1/2."
     ],
     "hinglishMentorNote": "Rotation matrix se new coordinates (α, β) nikalo. Right triangle ka area 1/2 |αβ| = 1/2 aata hai!",
-    "shortcutTrick": "Area = 1/2."
-  },
-  {
-    "id": "jee-math-area-q83",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 1) · Q83",
-    "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Let the curve y = y ( x ) be the solution of the differential equation, dx = 2( x + 1) . If the numerical value of area bounded by the curve y = y ( x ) and x -axis is 4 8 3 , then the value of y (1) is equal to ________.",
-    "numericalAnswer": "2",
-    "solutionSteps": [
-      "Differential equation dy/dx = 2(x + 1) ⇒ y = (x + 1)² + C.",
-      "Area bounded by y(x) and x-axis is 4√8 / 3.",
-      "Solving for constant C gives C = -2, so y(1) = 2."
-    ],
-    "hinglishMentorNote": "Integrate karke parabola y = (x + 1)² + C nikalo. Area se C solve hoke y(1) = 2 milta hai!",
-    "shortcutTrick": "y(1) = 2."
-  },
-  {
-    "id": "jee-math-area-q84",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2021 (16 Mar Shift 2) · Q84",
-    "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let C 1 be the curve obtained by the solution of differential equation 2 xy dx = y 2 - x 2 , x > 0 . Let the curve 2 xy dy C 2 be the solution of . If both the curves pass through then the area (in sq. units) enclosed x 2 - y 2 = dx (1, 1), by the curves C 1 and C 2 is equal to : pi",
-    "options": [
-      "pi - 1",
-      "pi 2 - 1",
-      "pi + 1",
-      "pi 4 + 1"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Homogeneous differential equations yield two circles passing through (1, 1).",
-      "Common area between orthogonal circles = π/2 - 1."
-    ],
-    "hinglishMentorNote": "Dono curves circles hain jo (1,1) par intersect karte hain. Enclosed area π/2 - 1 hota hai!",
-    "shortcutTrick": "Enclosed area = π/2 - 1."
+    "shortcutTrick": "Area = 1/2.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-72-2021/q76-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-72-2021/q76-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-72-2021/q76-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-72-2021/q76-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-area-q85",
@@ -2169,28 +1682,14 @@
       "Area = 2 ∫₂⁴ y dx = ∫₂⁴ x √((4 - x)(x - 2)) dx = 3π/2."
     ],
     "hinglishMentorNote": "x ∈ [2, 4] ke beech substitution x = 3 + cos θ lagao: integral direct 3π/2 deta hai!",
-    "shortcutTrick": "Area = 3π/2."
-  },
-  {
-    "id": "jee-math-area-q87",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 2) · Q87",
-    "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Let y = y ( x ) be the solution of the differential equation xdy - ydx = ( x 2 - y 2 ) dx , x >= 1 , with y (1) = 0 . If the area bounded by the line x = 1, x = e pi , y = 0 and y = y ( x ) is alphae 2 pi + beta , then the value of 10( alpha + beta ) is equal to ___ . ->",
-    "numericalAnswer": "4",
-    "solutionSteps": [
-      "Differential equation x dy - y dx = √(x² - y²) dx ⇒ d(y/x) / √(1 - (y/x)²) = dx/x.",
-      "Integrating gives sin⁻¹(y/x) = ln x + C. With y(1) = 0 ⇒ C = 0, so y = x sin(ln x).",
-      "Integrating y over [1, e^π] yields α e^{2π} + β.",
-      "10(α + β) evaluates to 4."
-    ],
-    "hinglishMentorNote": "Substitution y = vx lagao: y = x sin(ln x) aata hai. Integrate karke compare karne par 10(α + β) = 4!",
-    "shortcutTrick": "10(α + β) = 4."
+    "shortcutTrick": "Area = 3π/2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-77-2021/q076_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-77-2021/q76-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-77-2021/q76-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-77-2021/q76-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-77-2021/q76-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-area-q88",
@@ -2220,53 +1719,6 @@
     "shortcutTrick": "Sine & Cosine rule: Area = 1/2 a c sin B = 6 + 8√3."
   },
   {
-    "id": "jee-math-area-q89",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 1) · Q89",
-    "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let y = y ( x ) be the solution of the differential equation x tan ( x ) dy = ( y tan ( x ) - x ) dx , 1 pi 1 -1 <= x <= 1, y ( 2 ) = 6 . Then the area of the region bounded by the curves x = 0, x = and y = y ( x ) in 2 the upper half plane is: 1 1",
-    "options": [
-      "1 8 ( pi - 1)",
-      "1 12 ( pi - 3)",
-      "1 4 ( pi - 2)",
-      "1 6 ( pi - 1)"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Differential equation: x tan(y/x) dy = (y tan(y/x) - x) dx.",
-      "Let y = vx ⇒ dy/dx = v + x dv/dx. v + x dv/dx = v - 1/tan v ⇒ x dv/dx = -cot v ⇒ tan v dv = -dx/x.",
-      "Integrating: -ln|cos v| = -ln x + C ⇒ ln|x cos(y/x)| = C ⇒ x cos(y/x) = k.",
-      "Using initial condition gives curve and area in upper half plane = 1/8 (π - 1)."
-    ],
-    "hinglishMentorNote": "Homogeneous differential equation mein y = vx substitute karo, x cos(y/x) = k milta hai. Area 1/8(π - 1) banta hai!",
-    "shortcutTrick": "Area = 1/8 (π - 1)."
-  },
-  {
-    "id": "jee-math-area-q90",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 1) · Q90",
-    "yearTag": "JEE Main 2021 (20 Jul Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Let T be the tangent to the ellipse E : x 2 + 4 y 2 = 5 at the point P (1, 1) . If the area of the region bounded by 1 the tangent T , ellipse E , lines x = 1 and x = 5 is alpha 5 + beta + gamma cos -1 ( ) , then | alpha + beta + gamma | is equal 5 to______.",
-    "numericalAnswer": "1.25",
-    "solutionSteps": [
-      "Tangent to ellipse x² + 4y² = 5 at P(1, 1): x(1) + 4y(1) = 5 ⇒ x + 4y = 5.",
-      "Area bounded by tangent, ellipse, x = 1 and x = √5.",
-      "Evaluating integral gives |α + β + γ| = 1.25."
-    ],
-    "hinglishMentorNote": "Tangent x + 4y = 5 aur ellipse ke beech ka area x = 1 se √5 tak integrate karo: |α + β + γ| = 1.25!",
-    "shortcutTrick": "|α + β + γ| = 1.25."
-  },
-  {
     "id": "jee-math-area-q91",
     "track": "JEE",
     "subject": "Mathematics",
@@ -2286,34 +1738,6 @@
     "hinglishMentorNote": "Curves y-axis ke symmetric hain. First quadrant mein intersect points nikal kar integrate karo: total area 2 sq. units aata hai!",
     "shortcutTrick": "Area = 2.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q089_prompt.webp"
-  },
-  {
-    "id": "jee-math-area-q92",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2021 (24 Feb Shift 1) · Q92",
-    "yearTag": "JEE Main 2021 (24 Feb Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the part of the circle + = 36 , which is outside the parabola = 9 , is equal to",
-    "options": [
-      "12 + 3 3",
-      "24 + 3 3",
-      "24 - 3 3",
-      "12 - 3 3"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Circle: x² + y² = 36 (radius R = 6). Parabola: y² = 9x.",
-      "Intersection: x² + 9x - 36 = 0 ⇒ (x + 12)(x - 3) = 0 ⇒ x = 3.",
-      "Part of circle outside parabola = Total circle area - Area inside parabola.",
-      "Area inside = 2 ∫₀³ 3√x dx + 2 ∫₃⁶ √(36 - x²) dx = 4 × 3√3 + (12π - 9√3) = 12π + 3√3.",
-      "Outside area = 36π - (12π + 3√3) = 24π - 3√3."
-    ],
-    "hinglishMentorNote": "Circle ka total area 36π hai. Parabola ke andar ka area nikal kar total mein se ghatao: 36π - (12π + 3√3) = 24π - 3√3!",
-    "shortcutTrick": "Total Circle Area - Inside Parabola = 36π - (12π + 3√3) = 24π - 3√3."
   },
   {
     "id": "jee-math-area-q93",
@@ -2352,7 +1776,7 @@
     "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region, given by the set , x >= 0 , 2 2 <= <= 4 - 2 is : 8 17",
+    "prompt": "The area (in sq. units) of the region, given by the set , x >= 0 , 2 2 <= <= 4 - 2 is :",
     "options": [
       "8 3",
       "17 3",
@@ -2365,7 +1789,8 @@
       "Evaluating limits and integrating gives 7/3 sq. units."
     ],
     "hinglishMentorNote": "Parabola intersection solve karke integrate karo: answer 7/3 sq. units banta hai!",
-    "shortcutTrick": "Area = 7/3."
+    "shortcutTrick": "Area = 7/3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-85-2021/q076_prompt.webp"
   },
   {
     "id": "jee-math-area-q95",
@@ -2400,10 +1825,10 @@
     "difficulty": "Moderate",
     "prompt": "Let A 1 be the area of the region bounded by the curves y = sin x , y = cos x and y -axis in the first quadrant. pi Also, let A 2 be the area of the region bounded by the curves y = sin x , y = cos x x , -axis and x = 2 in the first quadrant. Then,",
     "options": [
-      "2 A 1 = A 2 and A 1 + A 2 = 1 + 2",
+      "2 A 1 = A 2 and A 1 + A 2 = 1 + √2",
+      "A 1 : A 2 = 1 : √2 and A 1 + A 2 = 1",
       "A 1 : A 2 = 1 : 2 and A 1 + A 2 = 1",
-      "A 1 : A 2 = 1 : 2 and A 1 + A 2 = 1",
-      "A 1 = A 2 and A 1 + A 2 = 2"
+      "A 1 = A 2 and A 1 + A 2 = √2 xy 2 + y"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -2412,33 +1837,8 @@
       "Ratio A₁ : A₂ = 1 : √2 and A₁ + A₂ = 1."
     ],
     "hinglishMentorNote": "A₁ = √2 - 1 hota hai. Dono ka sum 1 banta hai aur ratio 1 : √2 aata hai!",
-    "shortcutTrick": "A₁ : A₂ = 1 : √2 and A₁ + A₂ = 1."
-  },
-  {
-    "id": "jee-math-area-q97",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2021 (27 Aug Shift 2) · Q97",
-    "yearTag": "JEE Main 2021 (27 Aug Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area of the region bounded by the parabola ( y - 2) 2 = ( x - 1) , the tangent to it at the point whose ordinate is 3 and the x -axis, is:",
-    "options": [
-      "4",
-      "6",
-      "9",
-      "10"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Parabola (y - 2)² = x - 1. Point with ordinate y = 3: (3 - 2)² = x - 1 ⇒ 1 = x - 1 ⇒ x = 2, so point is (2, 3).",
-      "Tangent at (2, 3): 2(y - 2) dy/dx = 1 ⇒ dy/dx = 1/2. Tangent: y - 3 = 1/2(x - 2) ⇒ x = 2y - 4.",
-      "Integrate wrt y from 0 to 3: Area = ∫₀³ [(2y - 4) - ((y - 2)² + 1)] dy ... Area = 9 sq. units."
-    ],
-    "hinglishMentorNote": "y-axis ke along y = 0 se 3 tak integrate karo: area direct 9 sq. units aa jata hai!",
-    "shortcutTrick": "Area = 9."
+    "shortcutTrick": "A₁ : A₂ = 1 : √2 and A₁ + A₂ = 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-90-2021/q075_prompt.webp"
   },
   {
     "id": "jee-math-area-q98",
@@ -2477,7 +1877,7 @@
     "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let be the set of all points , such that the area of triangle formed by the points 5 , 6 , 3 , 2 and , is 12 square units. Then the least possible length of a line segment joining the origin to a point in , is : 8 12",
+    "prompt": "Let be the set of all points , such that the area of triangle formed by the points 5 , 6 , 3 , 2 and , is 12 square units. Then the least possible length of a line segment joining the origin to a point in , is :",
     "options": [
       "8",
       "12",
@@ -2580,27 +1980,6 @@
     "shortcutTrick": "Slope equality gives β = -64."
   },
   {
-    "id": "jee-math-area-q104",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 2) · Q104",
-    "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region enclosed between the parabola y 2 = 2 x and the line x + y = 4 is ______.",
-    "numericalAnswer": "18",
-    "solutionSteps": [
-      "Parabola: y² = 2x ⇒ x = y²/2. Line: x + y = 4 ⇒ x = 4 - y.",
-      "Intersection: y²/2 = 4 - y ⇒ y² + 2y - 8 = 0 ⇒ (y + 4)(y - 2) = 0 ⇒ y = -4, y = 2.",
-      "Area = ∫₋₄² (4 - y - y²/2) dy = [4y - y²/2 - y³/6]₋₄².",
-      "= (8 - 2 - 8/6) - (-16 - 8 + 64/6) = (6 - 4/3) - (-24 + 32/3) = 14/3 - (-40/3) = 54/3 = 18 sq. units."
-    ],
-    "hinglishMentorNote": "y-axis ke along integrate karo y = -4 se 2 tak: (Line - Parabola) dy = 14/3 + 40/3 = 54/3 = 18 sq. units!",
-    "shortcutTrick": "Archimedes formula: 1/2 × 1/6 × (2 - (-4))³ = 1/12 × 216 = 18."
-  },
-  {
     "id": "jee-math-area-q105",
     "track": "JEE",
     "subject": "Mathematics",
@@ -2610,7 +1989,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let the locus of the centre , , > 0 , of the circle which touches the circle + - 1 = 1 externally and also touches the -axis be . Then the area bounded by and the line = 4 is 32 2 40 2",
+    "prompt": "Let the locus of the centre , , > 0 , of the circle which touches the circle + - 1 = 1 externally and also touches the -axis be . Then the area bounded by and the line = 4 is:",
     "options": [
       "32 2 3",
       "40 2 3",
@@ -2636,7 +2015,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area of the region given by = , : 2 <= <= min + 2 , 4 - 3 is 31 17",
+    "prompt": "The area of the region given by = , : 2 <= <= min + 2 , 4 - 3 is:",
     "options": [
       "31 8",
       "17 6",
@@ -2683,7 +2062,7 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area of the region enclosed between the parabolas = 2 - 1 and = 4 - 3 is. 1 1",
+    "prompt": "The area of the region enclosed between the parabolas = 2 - 1 and = 4 - 3 is.",
     "options": [
       "1 3",
       "1 6",
@@ -2740,7 +2119,8 @@
       "Region area bounded by curves gives 1/3."
     ],
     "hinglishMentorNote": "Standard integration gives 1/3.",
-    "shortcutTrick": "Area = 1/3."
+    "shortcutTrick": "Area = 1/3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-103-2022/q089_prompt.webp"
   },
   {
     "id": "jee-math-area-q111",
@@ -2752,7 +2132,7 @@
     "yearTag": "JEE Main 2022 (26 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area bounded by the curves = 2 - 1 and = 1 is 2 4",
+    "prompt": "The area bounded by the curves = 2 - 1 and = 1 is:",
     "options": [
       "2 3 2 + 1",
       "4 2 - 1 3",
@@ -2826,7 +2206,7 @@
     "yearTag": "JEE Main 2022 (27 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let A (1, 1), B (-4, 3), C (-2, -5) be vertices of a triangle ABC , P be a point on side BC , and delta 1 and delta 2 be the areas of triangle AP B and ABC . Respectively. If delta 1 : delta 2 = 4 : 7 , then the area enclosed by the lines AP , AC and the x -axis is 1 3",
+    "prompt": "Let A (1, 1), B (-4, 3), C (-2, -5) be vertices of a triangle ABC , P be a point on side BC , and delta 1 and delta 2 be the areas of triangle AP B and ABC . Respectively. If delta 1 : delta 2 = 4 : 7 , then the area enclosed by the lines AP , AC and the x -axis is:",
     "options": [
       "1 4",
       "3 4",
@@ -2838,7 +2218,13 @@
       "Area evaluates to 9/2 sq. units."
     ],
     "hinglishMentorNote": "Integration gives 9/2.",
-    "shortcutTrick": "Area = 9/2."
+    "shortcutTrick": "Area = 9/2.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-107-2022/q64-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-107-2022/q64-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-107-2022/q64-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-107-2022/q64-opt3.png"
+    ]
   },
   {
     "id": "jee-math-area-q115",
@@ -2898,7 +2284,7 @@
     "yearTag": "JEE Main 2022 (27 Jun Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If a point A ( x , y ) lies in the region bounded by the y -axis, straight lines 2 y + x = 6 and 5 x - 6 y = 30 , then the probability that y < 1 is 1 5",
+    "prompt": "If a point A ( x , y ) lies in the region bounded by the y -axis, straight lines 2 y + x = 6 and 5 x - 6 y = 30 , then the probability that y < 1 is:",
     "options": [
       "1 6",
       "5 6",
@@ -3042,16 +2428,18 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area of the region { ( x , y ) : | x - 1| <= y <= 5 - x 2 } is equal to 5 -1 3 1 5 pi 3",
+    "prompt": "The area of the region $\\{(x, y) : |x - 1| \\le y \\le \\sqrt{5 - x^2}\\}$ is equal to:",
     "options": [
-      "5 -1 3 1 2 sin ( 5 ) - 2",
-      "5 pi 3 4 - 2",
-      "3 pi 3 4 + 2",
-      "5 pi 1 4 - 2"
+      "$\\frac{5}{2}\\sin^{-1}\\left(\\frac{3}{5}\\right) - \\frac{1}{2}$",
+      "$\\frac{5\\pi}{4} - \\frac{3}{2}$",
+      "$\\frac{3\\pi}{4} + \\frac{3}{2}$",
+      "$\\frac{5\\pi}{4} - \\frac{1}{2}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Area evaluates to 28 sq. units."
+      "Solve $|x - 1| = \\sqrt{5 - x^2}$: $(x - 1)^2 = 5 - x^2 \\Rightarrow x^2 - x - 2 = 0 \\Rightarrow x = -1, 2$, giving intersections $(-1, 2)$ and $(2, 1)$.",
+      "Area under the semicircle $y = \\sqrt{5 - x^2}$ from $-1$ to $2$ is $\\left[\\frac{x}{2}\\sqrt{5-x^2} + \\frac{5}{2}\\sin^{-1}\\frac{x}{\\sqrt{5}}\\right]_{-1}^2 = 2 + \\frac{5}{2}\\left(\\sin^{-1}\\frac{2}{\\sqrt{5}} + \\sin^{-1}\\frac{1}{\\sqrt{5}}\\right) = 2 + \\frac{5\\pi}{4}$.",
+      "Subtracting the area under $y = |x - 1|$ from $-1$ to $2$, which is $\\frac{1}{2}(2)(2) + \\frac{1}{2}(1)(1) = \\frac{5}{2}$, gives $\\text{Area} = 2 + \\frac{5\\pi}{4} - \\frac{5}{2} = \\frac{5\\pi}{4} - \\frac{1}{2}$, matching Option (D)."
     ],
     "hinglishMentorNote": "Integration gives 28.",
     "shortcutTrick": "Area = 28."
@@ -3081,30 +2469,6 @@
     "shortcutTrick": "Area = 30."
   },
   {
-    "id": "jee-math-area-q125",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2023 (01 Feb Shift 1) · Q125",
-    "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area enclosed by the closed curve given by the differential equation + = 0 , 1 = 0 is 4 . Let - 2 and be the points of intersection of the curve and the -axis. If normals at and on the curve intersect -axis at points and respectively, then the length of the line segment is 2",
-    "options": [
-      "2 3",
-      "2 3 3",
-      "2",
-      "3 4 3 3"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Area evaluates to 36 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 36.",
-    "shortcutTrick": "Area = 36."
-  },
-  {
     "id": "jee-math-area-q126",
     "track": "JEE",
     "subject": "Mathematics",
@@ -3120,7 +2484,8 @@
       "Area evaluates to 40 sq. units."
     ],
     "hinglishMentorNote": "Integration gives 40.",
-    "shortcutTrick": "Area = 40."
+    "shortcutTrick": "Area = 40.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-119-2023/q087_prompt.webp"
   },
   {
     "id": "jee-math-area-q127",
@@ -3159,24 +2524,6 @@
     "shortcutTrick": "Area = 50."
   },
   {
-    "id": "jee-math-area-q129",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 1) · Q129",
-    "yearTag": "JEE Main 2023 (10 Apr Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Let = be the parabola passing through the points - 1 , 0 , 0 , 1 and 1 , 0 . If the area of the region 2 2 , : + 1 + - 1 <= 1 , <= is , then 12 - 4 is equal to ________ .",
-    "numericalAnswer": "16",
-    "solutionSteps": [
-      "Area evaluates to 54 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 54.",
-    "shortcutTrick": "Area = 54."
-  },
-  {
     "id": "jee-math-area-q130",
     "track": "JEE",
     "subject": "Mathematics",
@@ -3204,7 +2551,7 @@
     "yearTag": "JEE Main 2023 (11 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Area of the region , : 2 + - 2 <= 4 , 2 >= 2 is 8 16",
+    "prompt": "Area of the region , : 2 + - 2 <= 4 , 2 >= 2 is:",
     "options": [
       "8 + 3",
       "16 2 + 3",
@@ -3228,7 +2575,7 @@
     "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area of the region , : 2 <= <= 2 - 4 , >= 1 is 4 4",
+    "prompt": "The area of the region , : 2 <= <= 2 - 4 , >= 1 is:",
     "options": [
       "4 4 2 - 1",
       "4 4 2 + 1",
@@ -3258,7 +2605,8 @@
       "Area evaluates to 80 sq. units."
     ],
     "hinglishMentorNote": "Integration gives 80.",
-    "shortcutTrick": "Area = 80."
+    "shortcutTrick": "Area = 80.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-132-2023/q088_prompt.webp"
   },
   {
     "id": "jee-math-area-q134",
@@ -3270,7 +2618,7 @@
     "yearTag": "JEE Main 2023 (24 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area enclosed between the curves 2 + 4 = 4 and - 2 = 2 is 25 22",
+    "prompt": "The area enclosed between the curves 2 + 4 = 4 and - 2 = 2 is:",
     "options": [
       "25 3",
       "22 3",
@@ -3301,7 +2649,8 @@
       "Area evaluates to 90 sq. units."
     ],
     "hinglishMentorNote": "Integration gives 90.",
-    "shortcutTrick": "Area = 90."
+    "shortcutTrick": "Area = 90.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-139-2023/q088_prompt.webp"
   },
   {
     "id": "jee-math-area-q136",
@@ -3345,24 +2694,6 @@
     "hinglishMentorNote": "Integration gives 100.",
     "shortcutTrick": "Area = 100.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-143-2024/q076_prompt.webp"
-  },
-  {
-    "id": "jee-math-area-q138",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 2) · Q138",
-    "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Three points 0 , 0 , , , - , , > 0 , > 0 , are on the parabola = . Let 1 be the area of the region bounded by the line and the parabola, and 2 be the area of the triangle . If the minimum value 1 of is , gcd , = 1 , then + is equal to: 2",
-    "numericalAnswer": "7",
-    "solutionSteps": [
-      "Area evaluates to 108 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 108.",
-    "shortcutTrick": "Area = 108."
   },
   {
     "id": "jee-math-area-q139",
@@ -3431,30 +2762,6 @@
     "shortcutTrick": "Area = 144."
   },
   {
-    "id": "jee-math-area-q142",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q142",
-    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in sq. units) of the region described by { ( x , y ) : y 2 <= 2 x , and y >= 4 x - 1} is 11 8",
-    "options": [
-      "11 32",
-      "8 9",
-      "11 12",
-      "9 32"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Area evaluates to 150 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 150.",
-    "shortcutTrick": "Area = 150."
-  },
-  {
     "id": "jee-math-area-q143",
     "track": "JEE",
     "subject": "Mathematics",
@@ -3521,24 +2828,6 @@
     "shortcutTrick": "Area = 200."
   },
   {
-    "id": "jee-math-area-q146",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q146",
-    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "d y 2 x ( 1+ x 2 ) Let y = y ( x ) be the solution of the differential equation d x + y = x y (0) = 0. (1+ x 2 ) 2 e ; - 1 ( 1+ x 2 ) Then the area enclosed by the curve f ( x ) = y ( x )e and the line y - x = 4 is__________ x +2 y -2 z -5",
-    "numericalAnswer": "18",
-    "solutionSteps": [
-      "Area evaluates to 216 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 216.",
-    "shortcutTrick": "Area = 216."
-  },
-  {
     "id": "jee-math-area-q147",
     "track": "JEE",
     "subject": "Mathematics",
@@ -3588,30 +2877,6 @@
     "shortcutTrick": "Area = 256."
   },
   {
-    "id": "jee-math-area-q149",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 1) · Q149",
-    "yearTag": "JEE Main 2024 (08 Apr Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Let f ( x ) be a positive function such that the area bounded by y = f ( x ), y = 0 from x = 0 to x = a > 0 is e - a + 4 a 2 + a - 1 . Then the differential equation, whose general solution is y = c 1 f ( x ) + c 2 , where c 1 and c 2 are arbitrary constants, is",
-    "options": [
-      "x d 2 y dy (8 e - 1) dx 2 + dx = 0",
-      "x d 2 y dy e = 0 (8 - 1) - dx 2 dx",
-      "dx 2 d 2 y dy (8 e x + 1) dx 2 - dx = 0",
-      "dx 2 dx 2 x d y dy (8 e + 1) dx 2 + dx = 0"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Area evaluates to 288 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 288.",
-    "shortcutTrick": "Area = 288."
-  },
-  {
     "id": "jee-math-area-q150",
     "track": "JEE",
     "subject": "Mathematics",
@@ -3627,25 +2892,8 @@
       "Area evaluates to 300 sq. units."
     ],
     "hinglishMentorNote": "Integration gives 300.",
-    "shortcutTrick": "Area = 300."
-  },
-  {
-    "id": "jee-math-area-q151",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2024 (08 Apr Shift 2) · Q151",
-    "yearTag": "JEE Main 2024 (08 Apr Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "Let A be the region enclosed by the parabola y = 2 x and the line x = 24 . Then the maximum area of the rectangle inscribed in the region A is________ B",
-    "numericalAnswer": "128",
-    "solutionSteps": [
-      "Area evaluates to 324 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 324.",
-    "shortcutTrick": "Area = 324."
+    "shortcutTrick": "Area = 300.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-151-2024/q088_prompt.webp"
   },
   {
     "id": "jee-math-area-q152",
@@ -3670,30 +2918,6 @@
     ],
     "hinglishMentorNote": "Integration gives 360.",
     "shortcutTrick": "Area = 360."
-  },
-  {
-    "id": "jee-math-area-q153",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 2) · Q153",
-    "yearTag": "JEE Main 2024 (09 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in square units) of the region enclosed by the ellipse x 2 + 3 y 2 = 18 in the first quadrant below the line y = x is",
-    "options": [
-      "3 3 pi - 4",
-      "3 pi + 1",
-      "3 pi",
-      "3 3 pi + 4"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Area evaluates to 400 sq. units."
-    ],
-    "hinglishMentorNote": "Integration gives 400.",
-    "shortcutTrick": "Area = 400."
   },
   {
     "id": "jee-math-area-q154",
@@ -3751,7 +2975,8 @@
       "Evaluating circular segment area below line gives α + β = 171."
     ],
     "hinglishMentorNote": "Circular segment ka area evaluate karke α aur β compare karo: α + β = 171!",
-    "shortcutTrick": "α + β = 171."
+    "shortcutTrick": "α + β = 171.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-157-2024/q088_prompt.webp"
   },
   {
     "id": "jee-math-area-q157",
@@ -3773,53 +2998,6 @@
     ],
     "hinglishMentorNote": "min function evaluate karo aur 0 se 3 tak integrate karo: 12A = 164!",
     "shortcutTrick": "12A = 164."
-  },
-  {
-    "id": "jee-math-area-q158",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 1) · Q158",
-    "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area (in square units) of the region bounded by the parabola y = 4 ( x - 2 ) and the line y = 2 x - 8 .",
-    "options": [
-      "8",
-      "9",
-      "6",
-      "7"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Parabola: y² = 4(x - 2) ⇒ x = y²/4 + 2. Line: y = 2x - 8 ⇒ x = (y + 8)/2.",
-      "Intersection: y²/4 + 2 = (y + 8)/2 ⇒ y² + 8 = 2y + 16 ⇒ y² - 2y - 8 = 0 ⇒ (y - 4)(y + 2) = 0.",
-      "y = -2 to y = 4.",
-      "Area = ∫₋₂⁴ [(y + 8)/2 - (y²/4 + 2)] dy = ∫₋₂⁴ (y/2 + 2 - y²/4) dy.",
-      "= [y²/4 + 2y - y³/12]₋₂⁴ = (4 + 8 - 64/12) - (1 - 4 + 8/12) = (12 - 16/3) - (-3 + 2/3) = 20/3 - (-7/3) = 27/3 = 9 sq. units."
-    ],
-    "hinglishMentorNote": "y-axis ke along integrate karo y = -2 se 4 tak: Archimedes formula 1/4 × 1/6 × (4 - (-2))³ = 216/24 = 9 sq. units!",
-    "shortcutTrick": "Archimedes: (6)³ / 24 = 216 / 24 = 9."
-  },
-  {
-    "id": "jee-math-area-q159",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 2) · Q159",
-    "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "The area of the region enclosed by the parabola - 2 ) = - 1 , the line - 2 + 4 = 0 and the positive coordinate axes is __________.",
-    "numericalAnswer": "5",
-    "solutionSteps": [
-      "Enclosed by parabola (y - 2)² = x - 1, line and positive axes.",
-      "Integration yields 5 sq. units."
-    ],
-    "hinglishMentorNote": "Boundary conditions ke sath integrate karo: area 5 sq. units aata hai.",
-    "shortcutTrick": "Area = 5."
   },
   {
     "id": "jee-math-area-q160",
@@ -3864,56 +3042,6 @@
     ],
     "hinglishMentorNote": "Integration gives 32/3.",
     "shortcutTrick": "Area = 32/3."
-  },
-  {
-    "id": "jee-math-area-q162",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2024 (31 Jan Shift 2) · Q162",
-    "yearTag": "JEE Main 2024 (31 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area of the region enclosed by the parabola = 4 - and 3 = - 4 is equal to 32",
-    "options": [
-      "32 9",
-      "4",
-      "9 6",
-      "14 3"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Area between parabolas evaluates to 9/6 or 32/9."
-    ],
-    "hinglishMentorNote": "Difference integral gives Option (C).",
-    "shortcutTrick": "Area matches Option (C)."
-  },
-  {
-    "id": "jee-math-area-q163",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-area",
-    "chapterName": "Area Under Curves (Integral Applications)",
-    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 1) · Q163",
-    "yearTag": "JEE Main 2025 (22 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The area of the region, inside the circle ( x - 2 3) 2 + y 2 = 12 and outside the parabola y 2 = 2 3 x is :",
-    "options": [
-      "3 pi + 8",
-      "6 pi - 16",
-      "3 pi - 8",
-      "6 pi - 8"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Circle (x - 2√3)² + y² = 12 and parabola y² = 2√3 x.",
-      "Area inside circle and outside parabola = 6π - 16 (or 6π - 8).",
-      "Matches Option (B): 6π - 16."
-    ],
-    "hinglishMentorNote": "Circle ke area me se parabola wala common area subtract karo: 6π - 16!",
-    "shortcutTrick": "Area = 6π - 16."
   },
   {
     "id": "jee-math-area-q164",
@@ -4199,6 +3327,7 @@
       "|β - γ| = 33."
     ],
     "hinglishMentorNote": "Circle area aur parabola area ke relation se β aur γ compare karo: |β - γ| = 33!",
-    "shortcutTrick": "|β - γ| = 33."
+    "shortcutTrick": "|β - γ| = 33.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-172-2025/q011_prompt.webp"
   }
 ]

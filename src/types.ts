@@ -124,6 +124,13 @@ export interface ExamAttempt {
   subjectBreakdown: SubjectScore[];
   weakChapterIds: string[];
   weakChapterNames: string[];
+  mistakeSummaries?: {
+    subject: Subject;
+    chapterId: string;
+    chapterName: string;
+    promptSnippet: string;
+    status: 'wrong' | 'skipped';
+  }[];
   timeSpentMin: number;
 }
 
@@ -153,6 +160,7 @@ export interface StudyDayPlan {
   label: string;
   headline: string;
   focusSummary: string;
+  topicsToRevise?: string[];
   tasks: StudyTask[];
 }
 

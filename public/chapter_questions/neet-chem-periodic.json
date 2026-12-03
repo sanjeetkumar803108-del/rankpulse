@@ -31,10 +31,10 @@
     "difficulty": "Moderate",
     "prompt": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. Assertion A: Generally, transition metals have high melting points. Reason R: Involvement of -electrons in addition to -electrons in the interatomic metallic bonding. In light of the above statements, choose the most appropriate answer from the options given below:",
     "options": [
-      "is not correct but is correct",
-      "Both and are correct and is the",
-      "Both and are correct and is NOT the",
-      "is correct but is not correct."
+      "A is not correct but R is correct",
+      "Both A and R are correct and R is the correct explanation of A",
+      "Both A and R are correct and R is NOT the correct explanation of A",
+      "A is correct but R is not correct"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -96,33 +96,8 @@
       "A, B, D are false (Ga has very low MP ~30°C; N & Cl both have EN ≈ 3.0; IE of B < Be) → Option (D)."
     ],
     "hinglishMentorNote": "Gallium ka melting point sirf 30°C hota hai (haath mein pighal jaata hai!), aur N & Cl ki Pauling electronegativity ~3.0 hoti hai. Isliye Option (D) bilkul sahi answer hai.",
-    "shortcutTrick": "Only C (isoelectronic) & E (Cs largest) are true → Option (D)."
-  },
-  {
-    "id": "neet-chem-periodic-q8",
-    "track": "NEET",
-    "subject": "Chemistry",
-    "chapterId": "neet-chem-periodic",
-    "chapterName": "Classification of Elements & Periodicity",
-    "ncertRef": "Official NEET 2024 (Re-Examination) · Q8",
-    "yearTag": "NEET 2024 (Re-Examination)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Arrange the following compounds in increasing order of their solubilities in chloroform: , cyclohexane,",
-    "options": [
-      "Cyclohexane",
-      "Cyclohexane",
-      "Cyclohexane",
-      "Cyclohexane"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Chloroform (CHCl3) is a non-polar / weakly polar organic solvent ('like dissolves like').",
-      "Non-polar covalent organic molecules (like cyclohexane) dissolve best, whereas ionic salts are least soluble.",
-      "Ordering from ionic/polar to non-polar gives Option (C)."
-    ],
-    "hinglishMentorNote": "'Like dissolves like' lagao — chloroform non-polar organic solvent hai, isliye ionic/polar compounds kam aur non-polar organic compounds zyada ghulenge. Isliye Option (C) bilkul sahi answer hai.",
-    "shortcutTrick": "Non-polar solvent (CHCl3): Ionic (lowest) < Polar < Non-polar (highest)."
+    "shortcutTrick": "Only C (isoelectronic) & E (Cs largest) are true → Option (D).",
+    "promptImage": "/neet_pyqs_imgs/paper-2025-NEET_2025_Question_Paper_with_Answer_Key_pdf/q106_prompt.webp"
   },
   {
     "id": "neet-chem-periodic-q9",
@@ -183,10 +158,10 @@
     "difficulty": "Moderate",
     "prompt": "Noble gases are named because of their inertness towards reactivity. Identify an incorrect statement about them.",
     "options": [
-      "Noble gases have large positive values",
-      "Noble gases are sparingly soluble in",
-      "Noble gases have very high melting and",
-      "Noble gases have weak dispersion"
+      "Noble gases have large positive values of electron gain enthalpy",
+      "Noble gases are sparingly soluble in water",
+      "Noble gases have very high melting and boiling points",
+      "Noble gases have weak dispersion forces"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -209,10 +184,10 @@
     "difficulty": "Moderate",
     "prompt": "For irreversible expansion of an ideal gas under isothermal condition, the correct option is :",
     "options": [
-      "U 0, Stotal = 0",
-      "U = 0, Stotal = 0",
-      "Option C",
-      "Option D"
+      "U 0, Stotal= 0",
+      "U= 0, Stotal= 0",
+      "U 0, Stotal 0",
+      "U= 0, Stotal 0"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -222,32 +197,6 @@
     ],
     "hinglishMentorNote": "Isothermal = ΔT = 0 ⇒ ΔU = 0; aur irreversible process hamesha spontaneous hota hai ⇒ ΔS_total > 0! Isliye Option (D) bilkul sahi answer hai.",
     "shortcutTrick": "Isothermal (ΔU = 0) + Irreversible (ΔS_total > 0)."
-  },
-  {
-    "id": "neet-chem-periodic-q20",
-    "track": "NEET",
-    "subject": "Chemistry",
-    "chapterId": "neet-chem-periodic",
-    "chapterName": "Classification of Elements & Periodicity",
-    "ncertRef": "Official NEET 2020 Phase 1 · Q20",
-    "yearTag": "NEET 2020 Phase 1",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The mixture which shows positive deviation from Raoult's law is :",
-    "options": [
-      "Benzene + Toluene",
-      "Acetone + Chloroform",
-      "Option C",
-      "Option D"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Positive deviation from Raoult's law occurs when A–B interactions are weaker than A–A and B–B interactions (e.g., Acetone + Ethanol or Acetone + CS2).",
-      "Benzene + Toluene is ideal; Acetone + Chloroform shows negative deviation (H-bonding).",
-      "Hence the positive-deviation mixture is in Option (D)."
-    ],
-    "hinglishMentorNote": "Acetone + Ethanol ya Ethanol + Water mein H-bonding tootne se vapour pressure badhta hai = Positive deviation! Isliye Option (D) bilkul sahi answer hai.",
-    "shortcutTrick": "Positive deviation: Acetone + Ethanol / CS2 (weaker A-B)."
   },
   {
     "id": "neet-chem-periodic-q23",
@@ -267,7 +216,13 @@
       "Final Answer: Amide (RCONH2)."
     ],
     "hinglishMentorNote": "Nucleophilic hydrolysis mein jahan carbonyl/carbon par electron density zyada ya steric hindrance zyada ho, wahan rate sabse slow hota hai.",
-    "shortcutTrick": "Lowest electrophilicity / highest steric hindrance = slowest hydrolysis."
+    "shortcutTrick": "Lowest electrophilicity / highest steric hindrance = slowest hydrolysis.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q100_A.webp",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q100_B.webp",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q100_C.webp",
+      "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q100_D.webp"
+    ]
   },
   {
     "id": "neet-chem-periodic-q27",
@@ -336,8 +291,8 @@
     "options": [
       "maleic anhydride",
       "benzoic acid",
-      "Option C",
-      "Option D"
+      "benzaldehyde",
+      "benzoic anhydride."
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -360,10 +315,10 @@
     "difficulty": "Moderate",
     "prompt": "Strong reducing behavior of H3PO2 is due to",
     "options": [
-      "high electron gain enthalpy of",
+      "high electron gain enthalpy of phosphorus",
       "high oxidation state of phosphorus",
-      "presence of two OH groups and one P H",
-      "presence of one OH group and two P H"
+      "presence of two OHgroups and oneP Hbond",
+      "presence of one OHgroup and twoP Hbonds."
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -386,10 +341,10 @@
     "difficulty": "Moderate",
     "prompt": "The variation of the boiling points of the hydrogen halides is in the order HF > HI > HBr > HCl. What explains the higher boiling point of hydrogen fluoride?",
     "options": [
-      "There is strong hydrogen bonding",
-      "The bond energy of HF molecules is",
-      "The effect of nuclear shielding is",
-      "The electronegativity of fluorine is"
+      "There is strong hydrogen bonding between HF molecules.",
+      "The bond energy of HF molecules is greater than in other hydrogen halides.",
+      "The effect of nuclear shielding is much reduced in fluorine which polarises the HF molecule.",
+      "The electronegativity of fluorine is much higher than for other elements in the group."
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -518,10 +473,10 @@
     "difficulty": "Moderate",
     "prompt": "Identify the wrong statement in the following.",
     "options": [
-      "Amongst isoelectronic species, smaller",
-      "Amongst isoelectronic species, greater",
-      "Atomic radius of the elements",
-      "Atomic radius of the elements"
+      "Amongst isoelectronic species, smaller the positive charge on the cation, smaller is the ionic radius.",
+      "Amongst isoelectronic species, greater the negative charge on the anion, larger is the ionic radius.",
+      "Atomic radius of the elements increases as one moves down the first group of the periodic table.",
+      "Atomic radius of the elements decreases as one moves across from left to right in the 2nd period of the periodic table."
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -550,7 +505,14 @@
       "Final Answer: Sequential organic products (A) & (C)."
     ],
     "hinglishMentorNote": "Step-by-step intermediate A aur B banakar final product C check karo.",
-    "shortcutTrick": "Sequential organic product identification → Option (A)."
+    "shortcutTrick": "Sequential organic product identification → Option (A).",
+    "promptImage": "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q102_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q102_A.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q102_B.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q102_C.webp",
+      "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Prelims_Question_Paper_with_Answer_Key_pdf/q102_D.webp"
+    ]
   },
   {
     "id": "neet-chem-periodic-q48",
@@ -564,10 +526,10 @@
     "difficulty": "Moderate",
     "prompt": "The correct order of the decreasing ionic radii among the following isoelectronic species is",
     "options": [
-      "Ca2+ > K+ > S2 > C",
-      "C > S2 > Ca2+ > K+",
-      "Option C",
-      "Option D"
+      "Ca2+> K+> S2 >C",
+      "C > S2 > Ca2+> K+",
+      "S2 > Cl > K+> Ca2+",
+      "K+> Ca2+> Cl > S2"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -615,10 +577,10 @@
     "yearTag": "AIPMT 2008",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "On the basis of the following Eo values, the strongest oxidizing agent is [Fe(CN)6]4 [Fe(CN)6]3 + e ; Eo = 0.35 V Fe2+ Fe3+ + e ; Eo = 0.77 V",
+    "prompt": "On the basis of the following Eovalues, the strongest oxidizing agent is\n[Fe(CN)6]4 [Fe(CN)6]3 + e ; Eo= 0.35V\nFe2+ Fe3++ e ; Eo= 0.77V",
     "options": [
       "Fe3+",
-      "[Fe(CN)6]3",
+      "[Fe(CN)6]³⁻",
       "[Fe(CN)6]4",
       "Fe2+"
     ],

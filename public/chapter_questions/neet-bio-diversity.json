@@ -32,10 +32,10 @@
     "difficulty": "Moderate",
     "prompt": "Since the origin and diversification of life on Earth, there have been five episodes of mass extinction of species. How is the sixth extinction, which is in progress, different from the previous episodes?",
     "options": [
-      "The present net species extinction",
-      "The current species extinction rate is",
-      "The present species extinction rates",
-      "The current species extinction rates"
+      "The present net species extinction rate is zero.",
+      "The current species extinction rate is nearly 10 times faster than in previous episodes.",
+      "The present species extinction rates are 100 to 1000 times faster than in the pre-human times.",
+      "The current species extinction rates are far lower than those in previous episodes."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -84,10 +84,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one of the following statements is not true about the universal rules of binomial nomenclature?",
     "options": [
-      "Biological names are generally in",
-      "Both the words in a biological name,",
-      "The specific epithet in the biological",
-      "The first word in the biological name"
+      "Biological names are generally in Latin",
+      "Both the words in a biological name, when handwritten, are separately underlined or printed in italics",
+      "The specific epithet in the biological name starts with a small letter",
+      "The first word in the biological name represents the specific epithet, while the second component denotes the genus"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -136,10 +136,10 @@
     "difficulty": "Moderate",
     "prompt": "\"The Evil Quartet\" of biodiversity loss includes which of the following?",
     "options": [
-      "Over-exploitation; Alien species",
-      "Habitat loss and fragmentation; Air",
-      "Habitat loss and fragmentation;",
-      "Over-exploitation; Alien species"
+      "Over-exploitation; Alien species invasions; Air pollution; Co-extinctions",
+      "Habitat loss and fragmentation; Air pollution; Water pollution; Co-extinctions",
+      "Habitat loss and fragmentation; over-exploitation; Alien species invasions; Co-extinctions",
+      "Over-exploitation; Alien species invasions; Soil pollution; Co-extinctions"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -268,8 +268,8 @@
     "options": [
       "a group of closely related families",
       "an individual plant or animal",
-      "Option C",
-      "Option D"
+      "a population of plants and animals",
+      "a group of closely related species"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -292,7 +292,7 @@
     "prompt": "Which of the following statements is incorrect?",
     "options": [
       "Fibrinogen is produced from fibrin",
-      "Blood coagulates in response to an",
+      "Blood coagulates in response to an injury",
       "Blood clot consists of fibrins",
       "Fibrin is produced from fibrinogen"
     ],
@@ -416,7 +416,7 @@
     "yearTag": "RE-NEET 2026",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The lanthanide ion having four unpaired electrons is (Given : Atomic numbers of and ) , . P Y Q P D F",
+    "prompt": "The lanthanide ion having four unpaired electrons is (Given : Atomic numbers of\nand )",
     "numericalAnswer": "Ho3+",
     "solutionSteps": [
       "Holmium (Ho, Z = 67) has ground-state configuration [Xe] 4f11 6s2, so Ho3+ has configuration [Xe] 4f10.",
@@ -424,7 +424,14 @@
       "Final Answer: Ho3+."
     ],
     "hinglishMentorNote": "Ho (Z = 67) se Ho3+ ion banne par 4f10 configuration aata hai, jisme 7 orbitals mein 3 paired aur 4 unpaired electrons hote hain.",
-    "shortcutTrick": "For 4f^n ions, unpaired electrons = n (if n <= 7) or 14 - n (if n > 7), so 4f4 and 4f10 both have 4."
+    "shortcutTrick": "For 4f^n ions, unpaired electrons = n (if n <= 7) or 14 - n (if n > 7), so 4f4 and 4f10 both have 4.",
+    "promptImage": "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q093_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q093_A.webp",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q093_B.webp",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q093_C.webp",
+      "/neet_pyqs_imgs/paper-2026-RE_NEET_2026_Question_Paper_with_Answer_Key_pdf/q093_D.webp"
+    ]
   },
   {
     "id": "neet-bio-diversity-q18",
@@ -467,8 +474,8 @@
     "options": [
       "Zoos and botanical gardens",
       "Protected areas",
-      "Option C",
-      "Option D"
+      "National Park",
+      "Wildlife Sanctuary"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -514,7 +521,7 @@
     "yearTag": "NEET 2024 (Re-Examination)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Recombinant DNA molecule can be created normally by cutting the vector DNA and source DNA respectively with: , . P Y Q P D F",
+    "prompt": "Recombinant DNA molecule can be created normally by cutting the vector DNA and source DNA\nrespectively with:",
     "numericalAnswer": "Same restriction enzyme",
     "solutionSteps": [
       "To construct recombinant DNA, both the vector DNA and the source (foreign) DNA must be cut with the same restriction endonuclease.",
@@ -523,58 +530,6 @@
     ],
     "hinglishMentorNote": "Vector aur source DNA ko ek hi restriction endonuclease se cut karne par complementary sticky ends bante hain jo aasani se join ho sakte hain.",
     "shortcutTrick": "Same molecular scissor (same restriction enzyme) = matching sticky ends for ligation."
-  },
-  {
-    "id": "neet-bio-diversity-q22",
-    "track": "NEET",
-    "subject": "Biology",
-    "chapterId": "neet-bio-diversity",
-    "chapterName": "Diversity in Living World & Taxonomy",
-    "ncertRef": "Official NEET 2024 (Re-Examination) · Q22",
-    "yearTag": "NEET 2024 (Re-Examination)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Match List-I with List-II. List - I List - II",
-    "options": [
-      "Primary structure of protein (I) Human",
-      "Secondary structure of protein (II)",
-      "Tertiary structure of protein (III)",
-      "Quaternary structure of protein (IV)"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Check the List-I / List-II pairs or Statements shown in the question image above.",
-      "Verified Official Answer: Option (A) — Primary structure of protein (I) Human.",
-      "NCERT Reference: Diversity in Living World & Taxonomy."
-    ],
-    "hinglishMentorNote": "Is question ki table/statements upar image mein di gayi hain. Verified Answer Key ke hisaab se Option (A) bilkul sahi hai — image ke saath match karke verify karein.",
-    "shortcutTrick": "Match/Statement questions mein pehle sabse sure 1-2 pairs eliminate karo, Option (A) turant mil jayega!"
-  },
-  {
-    "id": "neet-bio-diversity-q23",
-    "track": "NEET",
-    "subject": "Biology",
-    "chapterId": "neet-bio-diversity",
-    "chapterName": "Diversity in Living World & Taxonomy",
-    "ncertRef": "Official NEET 2024 (Re-Examination) · Q23",
-    "yearTag": "NEET 2024 (Re-Examination)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Match List-I with List-II. List - I List - II",
-    "options": [
-      "Migratory flamingoes and resident fish",
-      "Abingdon tortoise became extinct after",
-      "Chthamalus expands its distributional",
-      "Five closely related species of"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Check the List-I / List-II pairs or Statements shown in the question image above.",
-      "Verified Official Answer: Option (B) — Abingdon tortoise became extinct after.",
-      "NCERT Reference: Diversity in Living World & Taxonomy."
-    ],
-    "hinglishMentorNote": "Is question ki table/statements upar image mein di gayi hain. Verified Answer Key ke hisaab se Option (B) bilkul sahi hai — image ke saath match karke verify karein.",
-    "shortcutTrick": "Match/Statement questions mein pehle sabse sure 1-2 pairs eliminate karo, Option (B) turant mil jayega!"
   },
   {
     "id": "neet-bio-diversity-q24",
@@ -617,8 +572,8 @@
     "options": [
       "Beta-galactosidase",
       "Acetylase",
-      "Option C",
-      "Option D"
+      "Permease",
+      "Polymerase"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -643,8 +598,8 @@
     "options": [
       "Morphology of mycelium",
       "Mode of nutrition",
-      "Option C",
-      "Option D"
+      "Mode of spore formation",
+      "Fruiting body"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -743,10 +698,10 @@
     "difficulty": "Moderate",
     "prompt": "Given below are two statements: Statement I: In plants, some binds to , hence fixation is decreased. Statement II: In plants, mesophyll cells show very little photorespiration while bundle sheath cells do not show photorespiration. In the light of the above statements, choose the correct answer from the options given below:",
     "options": [
-      "Both Statement I and Statement II are",
-      "Both Statement I and Statement II are",
-      "Statement I is true but Statement II",
-      "Statement I is false but Statement II"
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true but Statement II is false",
+      "Statement I is false but Statement II is true"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -794,10 +749,10 @@
     "difficulty": "Moderate",
     "prompt": "Given below are two statements: Statement I: Gause's competitive exclusion principle states that two closely related species competing for different resources cannot exist indefinitely. Statement II: According to Gause's principle, during competition, the inferior will be eliminated. This may be true if resources are limiting. In the light of the above statements, choose the correct answer from the options given below :",
     "options": [
-      "Both Statement I and Statement II are",
-      "Both Statement I and Statement II are",
-      "Statement I is true but Statement II",
-      "Statement I is false but Statement II"
+      "Both Statement I and Statement II are true.",
+      "Both Statement I and Statement II are false.",
+      "Statement I is true but Statement II is false.",
+      "Statement I is false but Statement II is true."
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -821,8 +776,8 @@
     "options": [
       "species within a genus",
       "genetic diversity",
-      "Option C",
-      "Option D"
+      "ecosystem",
+      "genera within a family"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -862,7 +817,7 @@
     "yearTag": "NEET 2023 Manipur",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Select the sequence of steps in Respiration.",
+    "prompt": "Select the sequence of steps in Respiration.\n(A) Diffusion of gases (O2and CO2) across alveolar membrane.\n(B) Diffusion of O2and CO2between blood and tissues.\n(C) Transport of gases by the blood\n(D) Pulmonary ventilation by which atmospheric air is drawn in and CO2rich alveolar air is released\nout.\n(E) Utilisation of O2by the cells for catabolic reactions and resultant release of CO2\nChoose the correct answer from the options given below :",
     "options": [
       "Diffusion of gases (O2 and CO2) across",
       "Diffusion of O2 and CO2 between blood",
@@ -888,12 +843,12 @@
     "yearTag": "NEET 2023 Manipur",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "With reference to Hershey and Chase experiments. Select the correct statements.",
+    "prompt": "With reference to Hershey and Chase experiments. Select the correct statements.\n(A) Viruses grown in the presence of radioactive phosphorus contained radioactive DNA.\n(B) Viruses grown on radioactive sulphur contained radioactive proteins.\n(C) Viruses grown on radioactive phosphorus contained radioactive protein.\n(D) Viruses grown on radioactive sulphur contained radioactive DNA.\n(E) Viruses grown on radioactive protein contained radioactive DNA.\nChoose the most appropriate answer from the options given below :",
     "options": [
-      "Viruses grown in the presence of",
-      "Viruses grown on radioactive sulphur",
-      "Viruses grown on radioactive",
-      "Viruses grown on radioactive sulphur"
+      "(D) and (E) only",
+      "(A) and (B) only",
+      "(A) and (C) only",
+      "(B) and (D) only"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -916,10 +871,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one of the following represents all isoelectronic species ?",
     "options": [
-      "Option A",
-      "Option B",
-      "Option C",
-      "Option D"
+      "",
+      "",
+      "",
+      ""
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -997,10 +952,10 @@
     "difficulty": "Moderate",
     "prompt": "Given below are two statements: Statement I : Gause s Competitive Exclusion Principle states that two closely related species competing for the same resources cannot co-exist indefinitely and competitively inferior one will be eliminated eventually. Statement II : In general, carnivores are more adversely affected by competition than herbivores. In the light of the above statements, choose the correct answer from the options given below:",
     "options": [
-      "Both Statement I and Statement II are",
-      "Statement I is correct but Statement",
-      "Statement I is incorrect but Statement",
-      "Both Statement I and Statement II are"
+      "Both Statement I and Statement II are false.",
+      "Statement I is correct but Statement II is false.",
+      "Statement I is incorrect but Statement II is true.",
+      "Both Statement I and Statement II are true."
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -1047,10 +1002,10 @@
     "difficulty": "Moderate",
     "prompt": "Given below are two statements: Statement I: RNA mutates at a faster rate. Statement II: Viruses having RNA genome and shorter life span mutate and evolve faster. In the light of the above statements, choose the correct answer from the options given below:",
     "options": [
-      "Both Statement I and Statement II are",
-      "Statement I is true but Statement II",
-      "Statement I is false but Statement II",
-      "Both Statement I and Statement II are"
+      "Both Statement I and Statement II are false.",
+      "Statement I is true but Statement II is false.",
+      "Statement I is false but Statement II is true.",
+      "Both Statement I and Statement II are true."
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1105,7 +1060,13 @@
       "Final Answer: sigma1s < sigma*1s < sigma2s < sigma*2s < (pi2px = pi2py) < sigma2pz < (pi*2px = pi*2py) < sigma*2pz."
     ],
     "hinglishMentorNote": "N2 molecule (14 electrons) mein s-p mixing ki wajah se pi(2px) = pi(2py) ki energy sigma(2pz) se kam hoti hai, isliye order sigma1s < sigma*1s < sigma2s < sigma*2s < (pi2px = pi2py) < sigma2pz < (pi*2px = pi*2py) < sigma*2pz hota hai.",
-    "shortcutTrick": "<=14 e- (B2, C2, N2): pi before sigma(2pz); >14 e- (O2, F2): sigma(2pz) before pi."
+    "shortcutTrick": "<=14 e- (B2, C2, N2): pi before sigma(2pz); >14 e- (O2, F2): sigma(2pz) before pi.",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q089_A.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q089_B.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q089_C.webp",
+      "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q089_D.webp"
+    ]
   },
   {
     "id": "neet-bio-diversity-q45",
@@ -1119,10 +1080,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one of the following never occurs during mitotic cell division?",
     "options": [
-      "Spindle fibres attach to kinetochores",
-      "Movement of centrioles towards",
+      "Spindle fibres attach to kinetochores of chromosomes",
+      "Movement of centrioles towards opposite poles",
       "Pairing of homologous chromosomes",
-      "Coiling and condensation of the"
+      "Coiling and condensation of the chromatids"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1144,10 +1105,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one of the following statements cannot be connected to Predation?",
     "options": [
-      "It helps in maintaining species",
-      "It might lead to extinction of a",
-      "Both the integrating species are",
-      "It is necessitated by nature to"
+      "It helps in maintaining species diversity in a community",
+      "It might lead to extinction of a species",
+      "Both the integrating species are negatively impacted",
+      "It is necessitated by nature to maintain the ecological balance"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1171,8 +1132,8 @@
     "options": [
       "Corvus, Columba, Chameleon",
       "Bufo, Balaenoptera, Bangarus",
-      "Option C",
-      "Option D"
+      "Catla, Columba, Crocodilus",
+      "Pavo, Psittacula, Corvus"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1219,10 +1180,10 @@
     "difficulty": "Moderate",
     "prompt": "In the taxonomic categories which hierarchical arrangement in ascending order is correct in case of animals?",
     "options": [
-      "Kingdom, Phylum, Class, Order, Family,",
-      "Kingdom, Class, Phylum, Family, Order,",
-      "Kingdom, Order, Class, Phylum, Family,",
-      "Kingdom, Order, Phylum, Class, Family,"
+      "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+      "Kingdom, Class, Phylum, Family, Order, Genus, Species",
+      "Kingdom, Order, Class, Phylum, Family, Genus, Species",
+      "Kingdom, Order, Phylum, Class, Family, Genus, Species"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -1242,7 +1203,7 @@
     "yearTag": "NEET 2022 Phase 1",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Amongst the following which one will have maximum 'lone pair - lone pair' electron repulsions? , . P Y Q P D F",
+    "prompt": "Amongst the following which one will have maximum 'lone pair - lone pair' electron repulsions?",
     "numericalAnswer": "XeF2",
     "solutionSteps": [
       "According to VSEPR theory, the order of electron pair repulsion is: lone pair-lone pair > lone pair-bond pair > bond pair-bond pair.",
@@ -1286,9 +1247,9 @@
     "prompt": "Amensalism can be represented as :",
     "options": [
       "Species A (+) ; Species B (0)",
-      "Species A ( ); Species B (0)",
-      "Option C",
-      "Option D"
+      "Species A( );Species B (0)",
+      "Species A (+); Species B (+)",
+      "Species A( );Species B( )"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -1337,8 +1298,8 @@
     "options": [
       "Uterus",
       "Graafian follicle",
-      "Option C",
-      "Option D"
+      "Corpus luteum",
+      "Foetus"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1362,8 +1323,8 @@
     "options": [
       "Having similar chemical properties",
       "Belonging to same group",
-      "Option C",
-      "Option D"
+      "Diagonal relationship",
+      "Lanthanoid contraction"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1387,8 +1348,8 @@
     "options": [
       "They have free RNA without protein coat",
       "They have DNA with protein coat",
-      "Option C",
-      "Option D"
+      "They have free DNA without protein coat",
+      "They have RNA with protein coat"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -1413,7 +1374,7 @@
       "(A) (ii),",
       "(iv),",
       "(i),",
-      "(iii) (B) (A) (i), (B) (iii), (C)"
+      "(iii) (B) (A) (i), (B) (iii), (C) (ii), (D) (iv) (C) (A) (iv), (B) (iii), (C) (i), (D) (ii) (D) (A) (iii), (B) (ii), (C) (iv), (D) (i)"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1439,8 +1400,8 @@
     "options": [
       "Natality",
       "Sex ratio",
-      "Option C",
-      "Option D"
+      "Mortality",
+      "Species interaction"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1489,8 +1450,8 @@
     "options": [
       "Amazon forests",
       "Madagascar",
-      "Option C",
-      "Option D"
+      "Western Ghats of India",
+      "Himalayas"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -1512,10 +1473,10 @@
     "difficulty": "Moderate",
     "prompt": "According to Alexander von Humboldt :",
     "options": [
-      "Species richness goes on increasing",
-      "Species richness decreases with",
-      "Species richness increases with",
-      "There is no relationship between"
+      "Species richness goes on increasing with increasing area of exploration",
+      "Species richness decreases with increasing area of exploration",
+      "Species richness increases with increasing area, but only up to limit",
+      "There is no relationship between species richness and area explored."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1540,7 +1501,7 @@
       "Trapa spinosa",
       "Parthenium hysterophorus",
       "Eichhornia crassipes",
-      "Option D"
+      "Prosopis juliflora"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1604,8 +1565,8 @@
     "options": [
       "Female wasp and fig species",
       "Orchid and the tree on which it grows",
-      "Option C",
-      "Option D"
+      "Cattle Egret and grazing cattle",
+      "Sea Anemone and Clown fish"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -1629,8 +1590,8 @@
     "options": [
       "DNA",
       "RNA",
-      "Option C",
-      "Option D"
+      "Proteins",
+      "Triacylglycerides"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1653,10 +1614,10 @@
     "difficulty": "Moderate",
     "prompt": "Which of the following is against the rules of ICBN?",
     "options": [
-      "Generic and specific names should be",
-      "Hand written scientific names should",
-      "Every species should have a generic",
-      "Scientific names are in Latin and"
+      "Generic and specific names should be written starting with small letters.",
+      "Hand written scientific names should be underlined.",
+      "Every species should have a generic name and a specific epithet.",
+      "Scientific names are in Latin and should be italized."
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -1665,31 +1626,6 @@
     ],
     "hinglishMentorNote": "Option A ICBN ke rules ke khilaf hai kyunki binomial nomenclature mein genus ka pehla letter Capital aur specific epithet ka pehla letter small hona zaroori hai.",
     "shortcutTrick": "Genus = Capital first letter, species = small first letter (e.g., Mangifera indica)."
-  },
-  {
-    "id": "neet-bio-diversity-q68",
-    "track": "NEET",
-    "subject": "Biology",
-    "chapterId": "neet-bio-diversity",
-    "chapterName": "Diversity in Living World & Taxonomy",
-    "ncertRef": "Official NEET 2019 (Odisha) · Q68",
-    "yearTag": "NEET 2019 (Odisha)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of the following statements is correct?",
-    "options": [
-      "Lichens are not good pollution",
-      "Lichens do not grow in polluted areas.",
-      "Algal component of lichens is called",
-      "Fungal component of lichens is called"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Lichens are reliable pollution indicators because they are sensitive to sulphur dioxide (SO2) and do not grow in polluted areas.",
-      "In lichens, the algal component is called the phycobiont and the fungal component is called the mycobiont."
-    ],
-    "hinglishMentorNote": "Option B bilkul sahi hai kyunki lichens SO2 air pollution ke liye bahut sensitive hote hain aur polluted areas mein grow nahi karte.",
-    "shortcutTrick": "Lichens = SO2 pollution indicators; Phyco = Algae, Myco = Fungi."
   },
   {
     "id": "neet-bio-diversity-q69",
@@ -1703,7 +1639,7 @@
     "difficulty": "Moderate",
     "prompt": "A biocontrol agent to be a part of an integrated pest management should be",
     "options": [
-      "Species-specific and inactive on",
+      "Species-specific and inactive on non-target organisms",
       "Species-specific and symbiotic",
       "Free living and broad spectrum",
       "Narrow spectrum and symbiotic"
@@ -1753,10 +1689,10 @@
     "difficulty": "Moderate",
     "prompt": "A population of a species invades a new area. Which of the following condition will lead to Adaptive Radiation?",
     "options": [
-      "Area with many habitats occupied by a",
-      "Area with large number of habitats",
-      "Area with a single type of vacant",
-      "Area with many types of vacant"
+      "Area with many habitats occupied by a large number of species.",
+      "Area with large number of habitats having very low food supply.",
+      "Area with a single type of vacant habitat",
+      "Area with many types of vacant habitats."
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1792,32 +1728,6 @@
       "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q081_C.webp",
       "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q081_D.webp"
     ]
-  },
-  {
-    "id": "neet-bio-diversity-q73",
-    "track": "NEET",
-    "subject": "Biology",
-    "chapterId": "neet-bio-diversity",
-    "chapterName": "Diversity in Living World & Taxonomy",
-    "ncertRef": "Official NEET 2019 · Q73",
-    "yearTag": "NEET 2019",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of the following statements is incorrect?",
-    "options": [
-      "Infective constituent in viruses is",
-      "Prions consist of abnormally folded",
-      "Viroids lack a protein coat",
-      "Viruses are obligate parasites"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Cockroaches possess compound eyes with about 2000 ommatidia giving mosaic vision with more sensitivity but less resolution (nocturnal).",
-      "Female cockroaches have two ovaries with 8 ovarioles each (16 total) and a pair of spermatheca in the 6th abdominal segment.",
-      "Male cockroaches have a mushroom-shaped accessory gland in the 6th to 7th abdominal segments."
-    ],
-    "hinglishMentorNote": "Cockroach ki mosaic vision me sensitivity zyada aur resolution KAM hota hai (nocturnal vision), jabki baaki saare reproductive facts sahi hain; isliye Option B incorrect statement hai.",
-    "shortcutTrick": "Cockroach Mosaic Vision = More Sensitivity, Less Resolution (Nocturnal)."
   },
   {
     "id": "neet-bio-diversity-q74",
@@ -1877,9 +1787,9 @@
     "prompt": "Pinus seed cannot germinate and establish without fungal association. This is because :",
     "options": [
       "it has very hard seed coat",
-      "Its seeds contain inhibitors that",
+      "Its seeds contain inhibitors that prevent germination",
       "its embryo is immature",
-      "it has obligate association with"
+      "it has obligate association with mycorrhizae"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1902,9 +1812,9 @@
     "prompt": "Variations caused by mutation, as proposed by Hugo de Vries, are :",
     "options": [
       "small and directional",
-      "small and directionless , . P Y Q P D F",
-      "Option C",
-      "Option D"
+      "small and directionless",
+      "random and directional",
+      "random and directionless"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -2000,12 +1910,12 @@
     "yearTag": "NEET 2019",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Which one of the following is not a method of in situ conservation of biodiversity?",
+    "prompt": "Which one of the following isnota method of in situ conservation of biodiversity?",
     "options": [
       "Botanical Garden",
-      "Sacred Grove Chemistry 35 questions",
-      "Option C",
-      "Option D"
+      "Sacred Grove",
+      "Biosphere Reserve",
+      "Wildlife Sanctuary"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -2048,10 +1958,10 @@
     "difficulty": "Moderate",
     "prompt": "Which will make basic buffer?",
     "options": [
-      "100 mL of 0.1 M HCl + 200 mL of 0.1 M",
-      "100 mL of 0.1 M HCl + 100 mL of 0.1 M",
-      "50 mL of 0.1 M NaOH + 25 mL of 0.1 M",
-      "100 mL of 0.1 M CH3COOH + 100 mL of"
+      "100 mL of 0.1 M HCl + 200 mL of 0.1 M NH4OH",
+      "100 mL of 0.1 M HCl + 100 mL of 0.1 M NH4OH",
+      "50 mL of 0.1 M NaOH + 25 mL of 0.1 M CH3COOH",
+      "100 mL of 0.1 M CH3COOH + 100 mL of 0.1 M NaOH"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -2166,7 +2076,7 @@
     "yearTag": "NEET 2018",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Consider the following species : CN+ , CN- , NO and CN. Which one of these will have the highest bond order? , . P Y Q P D F",
+    "prompt": "Consider the following species : CN+, CN–, NO and CN. Which one of these will have the highest\nbond order?",
     "numericalAnswer": "CN-",
     "solutionSteps": [
       "According to Molecular Orbital Theory, diatomic species with 14 electrons achieve the maximum bond order of 3.0.",
@@ -2174,7 +2084,14 @@
       "Final Answer: CN-."
     ],
     "hinglishMentorNote": "CN- mein total 14 electrons hote hain (N2 aur CO ki tarah), isliye iska bond order sabse zyada yaani 3 hota hai.",
-    "shortcutTrick": "14 electrons = Bond Order 3.0 (highest among common diatomics like N2, CO, CN-, NO+)."
+    "shortcutTrick": "14 electrons = Bond Order 3.0 (highest among common diatomics like N2, CO, CN-, NO+).",
+    "promptImage": "/neet_pyqs_imgs/paper-2018-NEET_2018_Question_Paper_with_Answer_Key_pdf/q081_prompt.webp",
+    "optionImages": [
+      "/neet_pyqs_imgs/paper-2018-NEET_2018_Question_Paper_with_Answer_Key_pdf/q081_A.webp",
+      "/neet_pyqs_imgs/paper-2018-NEET_2018_Question_Paper_with_Answer_Key_pdf/q081_B.webp",
+      "/neet_pyqs_imgs/paper-2018-NEET_2018_Question_Paper_with_Answer_Key_pdf/q081_C.webp",
+      "/neet_pyqs_imgs/paper-2018-NEET_2018_Question_Paper_with_Answer_Key_pdf/q081_D.webp"
+    ]
   },
   {
     "id": "neet-bio-diversity-q89",
@@ -2216,8 +2133,8 @@
     "options": [
       "DNA molecules without protein coat",
       "RNA molecules with protein coat",
-      "Option C",
-      "Option D"
+      "RNA molecules without protein coat",
+      "DNA molecules with protein coat"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -2266,8 +2183,8 @@
     "options": [
       "Rhodospirillum - Mycorrhiza",
       "Anabaena - Nitrogen fixer",
-      "Option C",
-      "Option D"
+      "Rhizobium - Alfalfa",
+      "Frankia - Alnus"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -2368,8 +2285,8 @@
     "options": [
       "chromatography",
       "crystallisation",
-      "Option C",
-      "Option D"
+      "steam distillation",
+      "sublimation."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -2391,10 +2308,10 @@
     "difficulty": "Moderate",
     "prompt": "The correct statement regarding electrophile is",
     "options": [
-      "electrophile is a negatively charged",
-      "electrophiles are generally neutral",
-      "electrophile can be either neutral or",
-      "electrophile is a negatively charged"
+      "electrophile is a negatively charged species and form a bond by accepting a pair of electrons from another electrophile",
+      "electrophiles are generally neutral species and can form a bond by accepting a pair of electrons from a nucleophile",
+      "electrophile can be either neutral or positively charged species and can form a bond by accepting a pair of electrons from a nucleophile",
+      "electrophile is a negatively charged species and can form a bond by accepting a pair of electrons from a nucleophile."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -2418,7 +2335,7 @@
     "options": [
       "The names are written in Latin and are italicised.",
       "When written by hand the names are to be underlined.",
-      "Option C",
+      "Biological names can be written in any language.",
       "The first word in a biological name represents the genus name and the second is a specific epithet."
     ],
     "correctIndex": 2,
@@ -2428,32 +2345,6 @@
     ],
     "hinglishMentorNote": "Option C galat statement (rules ke contrary) hai kyunki scientific names kisi bhi bhasha mein nahi likhe ja sakte—woh hamesha Latin ya Latinised hone chahiye.",
     "shortcutTrick": "Binomial rules: Always Latinised + Italics (printed) or Underlined separately (handwritten)."
-  },
-  {
-    "id": "neet-bio-diversity-q99",
-    "track": "NEET",
-    "subject": "Biology",
-    "chapterId": "neet-bio-diversity",
-    "chapterName": "Diversity in Living World & Taxonomy",
-    "ncertRef": "Official NEET 2016 Phase 1 · Q99",
-    "yearTag": "NEET 2016 Phase 1",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which one of the following statements is wrong?",
-    "options": [
-      "Eubacteria are also called false",
-      "Phycomycetes are also called algal",
-      "Cyanobacteria are also called",
-      "Golden algae are also called desmids."
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Glycine is the simplest amino acid with hydrogen (-H) as its R-group and contains no sulphur.",
-      "The sulphur-containing amino acids in proteins are cysteine and methionine.",
-      "Uracil is a pyrimidine, sucrose is a disaccharide, and cellulose is a polysaccharide."
-    ],
-    "hinglishMentorNote": "Option B galat statement (aur isliye sahi answer) hai kyunki glycine mein sulphur nahi hota; sulphur sirf cysteine aur methionine mein hota hai.",
-    "shortcutTrick": "Sulphur amino acids = CM (Cysteine & Methionine); Glycine = Simplest (R = H)."
   },
   {
     "id": "neet-bio-diversity-q100",
@@ -2469,8 +2360,8 @@
     "options": [
       "They cause infections.",
       "Their RNA is of high molecular weight.",
-      "Option C",
-      "Option D"
+      "They lack a protein coat.",
+      "They are smaller than viruses."
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -2542,10 +2433,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one of the following statements is not true?",
     "options": [
-      "Pollen grains of many species cause",
-      "Stored pollen in liquid nitrogen can",
-      "Tapetum helps in the dehiscence of",
-      "Exine of pollen grains is made up of"
+      "Pollen grains of many species cause severe allergies.",
+      "Stored pollen in liquid nitrogen can be used in the crop breeding programmes.",
+      "Tapetum helps in the dehiscence of anther.",
+      "Exine of pollen grains is made up of sporopollenin."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -2567,10 +2458,10 @@
     "difficulty": "Moderate",
     "prompt": "Gause's principle of competitive exclusion states that -",
     "options": [
-      "Larger organisms exclude smaller ones",
-      "More abundant species will exclude the",
-      "Competition for the same resources",
-      "No two species can occupy the same"
+      "Larger organisms exclude smaller ones through competition",
+      "More abundant species will exclude the less abundant species through competition",
+      "Competition for the same resources excludes species having different food preferences",
+      "No two species can occupy the same niche indefinitely for the same limiting resources"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -2620,8 +2511,8 @@
     "options": [
       "azimuthal quantum number",
       "spin quantum number",
-      "Option C",
-      "Option D"
+      "principal quantum number",
+      "magnetic quantum number"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -2670,8 +2561,8 @@
     "options": [
       "Small number of progeny with small size",
       "Small number of progeny with large size",
-      "Option C",
-      "Option D"
+      "Large number of progeny with small size",
+      "Large number of progeny with large size"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -2696,7 +2587,7 @@
       "threatened species",
       "marine vertebrates only",
       "all economically important plants",
-      "plants whose products are in"
+      "plants whose products are in international trade"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -2739,10 +2630,10 @@
     "difficulty": "Moderate",
     "prompt": "A somatic cell that has just completed the S phase of its cell cycle, as compared to gamete of the same species, has",
     "options": [
-      "twice the number of chromosomes and",
-      "four times the number of chromosomes",
-      "twice the number of chromosomes and",
-      "same number of chromosomes but twice"
+      "twice the number of chromosomes and four times the amount of DNA",
+      "four times the number of chromosomes and twice the amount of DNA",
+      "twice the number of chromosomes and twice the amount of DNA",
+      "same number of chromosomes but twice the amount of DNA."
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -2792,8 +2683,8 @@
     "options": [
       "Ebola virus",
       "Chikungunya virus",
-      "Option C",
-      "Option D"
+      "Hepatitis B virus",
+      "Human immunodeficiency virus"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -2844,7 +2735,7 @@
       "Cyanobacteria",
       "Fucus sp",
       "Methanogens",
-      "Chlorella sp , . P Y Q P D F"
+      "Chlorella sp"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -2938,10 +2829,10 @@
     "difficulty": "Moderate",
     "prompt": "The correct bond order in the following species is",
     "options": [
-      "O2+ < O2 < O22+",
-      "O2 < O2+ < O22+",
-      "O22+ < O2+ < O2",
-      "O22+ < O2 < O2+"
+      "O +",
+      "2 < O 2+ 2+ 2 < O2 O2 < O + 2 < O2",
+      "O 2+ +",
+      "2 < O2 < O2 O 2+ 2 < O2 < O + 2"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -3046,10 +2937,10 @@
     "difficulty": "Moderate",
     "prompt": "Select the wrong statement.",
     "options": [
-      "The term 'contagium vivum fluidum' was",
-      "Mosaic disease in tobaco and AIDS in",
-      "The viroids were discovered by D.J.",
-      "W.M. Stanley showed that viruses could"
+      "The term'contagium vivum fluidum'was coined by M. W. Beijerinck.",
+      "Mosaic disease in tobaco and AIDS in human being are caused by viruses.",
+      "The viroids were discovered by D.J. Ivanowsky.",
+      "W.M. Stanley showed that viruses could be crystallised."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -3076,7 +2967,7 @@
       "Some fungi are edible.",
       "Nuclear membrane is present in Monera.",
       "Cell wall is absent in Animalia.",
-      "Protists have photosynthetic and"
+      "Protists have photosynthetic and heterotrophic modes of nutrition."
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -3193,9 +3084,9 @@
     "prompt": "If Avogadro number NA, is changed from 6.022 1023 mol 1 to 6.022 1020 mol 1, this would change",
     "options": [
       "the mass of one mole of carbon",
-      "the ratio of chemical species to each",
-      "the ratio of elements to each other in",
-      "the definition of mass in units of"
+      "the ratio of chemical species to each other in a balanced equation",
+      "the ratio of elements to each other in a compound",
+      "the definition of mass in units of grams."
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -3220,8 +3111,8 @@
     "options": [
       "Diamond, Silicon carbide",
       "NH3, PH3",
-      "Option C",
-      "Option D"
+      "XeF4, XeO4",
+      "SiCl 4, PCl + 4"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -3264,7 +3155,7 @@
     "difficulty": "Moderate",
     "prompt": "Five kingdom system of classification suggested by R.H. Whittaker is not based on",
     "options": [
-      "presence or absence of a well defined",
+      "presence or absence of a well defined nucleus",
       "mode of reproduction",
       "mode of nutrition",
       "complexity of body organisation."
@@ -3292,8 +3183,8 @@
     "options": [
       "Polio virus",
       "Tobaco mosaic virus",
-      "Option C",
-      "Option D"
+      "Measles virus",
+      "Retrovirus"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -3342,8 +3233,8 @@
     "options": [
       "Morechella esculenta",
       "Neurospora sp.",
-      "Option C",
-      "Option D"
+      "Amanita muscaria",
+      "Ustilago sp."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -3367,8 +3258,8 @@
     "options": [
       "Vulnerable",
       "Critically Endangered",
-      "Option C",
-      "Option D"
+      "Endemic",
+      "Extinct"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -3474,8 +3365,8 @@
     "options": [
       "Blue-green algae",
       "Saprophytic fungi",
-      "Option C",
-      "Option D"
+      "Archaebacteria",
+      "Eubacteria"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -3522,10 +3413,10 @@
     "difficulty": "Moderate",
     "prompt": "Which of the following are correctly matched with respect to their taxonomic classification?",
     "options": [
-      "House fly, butterfly, tsetse fly,",
-      "Spiny anteater, sea urchin, sea",
-      "Flying fish, cuttlefish,",
-      "Centipede, millipede, spider,"
+      "House fly, butterfly, tsetse fly, silverfish-Insecta",
+      "Spiny anteater, sea urchin, sea cucumber - Echinodermata",
+      "Flying fish, cuttlefish, silverfish-Pisces",
+      "Centipede, millipede, spider, scorpion-Insecta"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -3547,8 +3438,8 @@
     "difficulty": "Moderate",
     "prompt": "According to Darwin, the organic evolution is due to -",
     "options": [
-      "Reduced feeding efficiency in one",
-      "Competition within closely related",
+      "Reduced feeding efficiency in one species due to the presence of interfering species",
+      "Competition within closely related species",
       "Intraspecific competition",
       "Interspecific competition"
     ],
@@ -3621,7 +3512,7 @@
     "yearTag": "NEET 2013",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Which of these is least likely to act as a Lewis base ? , . P Y Q P D F",
+    "prompt": "Which of these is least likely to act as a Lewis base ?",
     "numericalAnswer": "BF3",
     "solutionSteps": [
       "A Lewis base must have a lone pair of electrons to donate, whereas a Lewis acid accepts an electron pair.",
@@ -3688,8 +3579,8 @@
     "difficulty": "Moderate",
     "prompt": "A test cross is carried out to :",
     "options": [
-      "Determine whether two species or",
-      "Determine the genotype of a plant at",
+      "Determine whether two species or varieties will breed successfully",
+      "Determine the genotype of a plant at F2",
       "Predict whether two traits are linked",
       "Assess the number of alleles of a gene"
     ],
@@ -3715,8 +3606,8 @@
     "options": [
       "year-round flow of water in rivers",
       "conserving rare and threatened species",
-      "Option C",
-      "Option D"
+      "preventing soil erosion",
+      "generating environmental awareness"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -3738,12 +3629,12 @@
     "difficulty": "Moderate",
     "prompt": "Read the following four statements (A-D) :",
     "options": [
-      "Colostrum is recommended for the new",
-      "Chikengunya is caused by a Gram",
-      "Tissue culture has proved useful in",
-      "Beer is manufactured by distillation"
+      "Both photophosphorylation and oxidative phosphorylation involve uphill transport of protons across the membrane.",
+      "In dicot stems, a new cambium originates from cells of pericycle at the time of secondary growth.",
+      "Stamens in flowers ofGloriosaandPetuniaare polyandrous.",
+      "Symbiotic nitrogen fixers occur in free-living state also in soil. How many of the above statements are right? (A) Two (B) Three (C) Four (D) One"
     ],
-    "correctIndex": 3,
+    "correctIndex": 0,
     "solutionSteps": [
       "Statement A is correct: colostrum contains antibodies (IgA) essential for the newborn. Statement C is correct: meristem tissue culture yields virus-free plants.",
       "Statement B is wrong because Chikungunya is caused by a virus (not a bacterium), and Statement D is wrong because beer and wine are produced without distillation."
@@ -3772,10 +3663,10 @@
     "hinglishMentorNote": "Molecular Orbital Theory ke hisaab se bond order He2+ (0.5) < O2- (1.5) < NO (2.5) < C2^2- (3.0) ke order mein badhta hai.",
     "shortcutTrick": "14 e- (C22-, N2) ka BO = 3.0; 15 e- (NO) = 2.5; 17 e- (O2-) = 1.5; 3 e- (He2+) = 0.5.",
     "optionImages": [
-      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q093_A.webp",
-      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q093_B.webp",
-      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q093_C.webp",
-      "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q093_D.webp"
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Mains_Question_Paper_with_Answer_Key_pdf/q057_A.webp",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Mains_Question_Paper_with_Answer_Key_pdf/q057_B.webp",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Mains_Question_Paper_with_Answer_Key_pdf/q057_C.webp",
+      "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Mains_Question_Paper_with_Answer_Key_pdf/q057_D.webp"
     ]
   },
   {
@@ -3815,10 +3706,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one single organism or the pair of organisms is correctly assigned to its or their named taxonomic group?",
     "options": [
-      "Paramecium and Plasmodium belong to",
-      "Lichen is a composite organism formed",
-      "Yeast used in making bread and beer is",
-      "Nostoc and Anabaena are examples of"
+      "ParameciumandPlasmodiumbelong to the same kingdom as that ofPenicillium.",
+      "Lichen is a composite organism formed from the symbiotic association of an algae and a protozoan.",
+      "Yeast used in making bread and beer is a fungus.",
+      "NostocandAnabaenaare examples of protista."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -3892,7 +3783,7 @@
     "prompt": "Monascus purpureus is a yeast used commercially in the production of :",
     "options": [
       "Ethanol",
-      "Streptokinase for removing clots from",
+      "Streptokinase for removing clots from the blood vessels",
       "Citric acid",
       "Blood cholesterol lowering statins"
     ],
@@ -3916,10 +3807,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one of the following is an example of carrying out biological control of pests/diseases using microbes ?",
     "options": [
-      "Trichoderms sp. against certain plant",
-      "Lady bird beetle against aphids in",
-      "Nucleopoly hedrovirus against white",
-      "Bt-cotton to increase cotton yield , ."
+      "Trichoderms sp. against certain plant pathogens",
+      "Lady bird beetle against aphids in mustard",
+      "Nucleopoly hedrovirus against white rust in Brassica",
+      "Bt-cotton to increase cotton yield"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -3941,10 +3832,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one is a true statement regarding DNA polymerase used in PCR ?",
     "options": [
-      "It is used to ligate introduced DNA in",
+      "It is used to ligate introduced DNA in recipient cell",
       "It remains active at high temperature",
       "It serves as a selectable marker",
-      "It is isolated from a virus , . P Y Q"
+      "It is isolated from a virus"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -3968,8 +3859,8 @@
     "options": [
       "Ground tissue",
       "Conjunctive tissue",
-      "Option C",
-      "Option D"
+      "Cambium",
+      "Pith"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -4039,12 +3930,12 @@
     "yearTag": "AIPMT 2011 Mains",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Read the following statement having two blanks (A and B) : ''A drug used for ______",
+    "prompt": "Read the following statement having two blanks (A and B) :\n''A drug used for ______ (A)___ patients is obtained from a species of the organism ______ (B)___ ''.\nThe one correct option for the two blanks is :",
     "options": [
-      "___ patients is obtained from a",
-      "___ ''. The one correct option for the",
+      "A Organ-transplant , B Trichoderma",
+      "A AIDS, B Pseudomonas",
       "A Swine flu, B Monascus",
-      "A Heart , B Penicillium , . P Y Q P D"
+      "A Heart , B Penicillium"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4066,10 +3957,10 @@
     "difficulty": "Moderate",
     "prompt": "Bacillus thuringiensis forms protein crystals which contain insecticidal protein. This protein :",
     "options": [
-      "is activated by acid pH of the foregut",
-      "binds with epithelial cells of midgut",
-      "is coded by several genes including",
-      "does not kill the carrier bacterium"
+      "is activated by acid pH of the foregut of the insect pest.",
+      "binds with epithelial cells of midgut of the insect pest ultimately killing it",
+      "is coded by several genes including the gene cry",
+      "does not kill the carrier bacterium which is itself resistant to this toxin"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -4091,9 +3982,9 @@
     "difficulty": "Moderate",
     "prompt": "Biodiversity of a geographical region represents :",
     "options": [
-      "The diversity in the organisms living",
+      "The diversity in the organisms living in the region",
       "Species endemic to the region",
-      "Genetic diversity present in the",
+      "Genetic diversity present in the dominant species of the region.",
       "Endangered species found in the region"
     ],
     "correctIndex": 0,
@@ -4144,8 +4035,8 @@
     "options": [
       "Vitamin B complex",
       "Vitamin D",
-      "Option C",
-      "Option D"
+      "Vitamin E",
+      "Vitamin A"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4168,10 +4059,10 @@
     "difficulty": "Moderate",
     "prompt": "The pairs of species of oxygen and their magnetic behaviours are noted below. Which of the following presents the correct description?",
     "options": [
-      "- Both diamagnetic",
-      "- Both paramagnetic",
-      "O, - Both paramagnetic",
-      "- Both paramagnetic"
+      "O₂²⁻, O₂⁻ - Both diamagnetic",
+      "O₂, KO₂ - Both paramagnetic",
+      "O₂, O₂²⁻ - Both paramagnetic",
+      "O₂⁻, O₂²⁻ - Both paramagnetic"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -4221,10 +4112,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one of the following animals is correctly matched with its particular taxonomic category?",
     "options": [
-      "Tiger - tigris, species",
+      "Tiger -tigris,species",
       "Cuttlefish - mollusca, class",
       "Humans - primata, family",
-      "Housefly -"
+      "Housefly -Musca,order"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4351,10 +4242,10 @@
     "difficulty": "Moderate",
     "prompt": "Which one of the following is categorised as a parasite in true sense ?",
     "options": [
-      "The female anopheles bites and sucks",
-      "Head louse living on the human scalp",
-      "The cuckoo (koel) lays its eggs in",
-      "Human foetus developing inside the"
+      "The female anopheles bites and sucks blood from humans",
+      "Head louse living on the human scalp as well as laying eggs on human hair",
+      "The cuckoo (koel) lays its eggs in crow's nest",
+      "Human foetus developing inside the uterus draws nourishment from the mother"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -4535,8 +4426,8 @@
     "options": [
       "Viroids",
       "Gemini viruses",
-      "Option C",
-      "Option D"
+      "Satellite viruses",
+      "Prions"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -4561,8 +4452,8 @@
     "options": [
       "Retrovirus",
       "Salmonella typhimurium",
-      "Option C",
-      "Option D"
+      "Rhizopus nigricans",
+      "Baculovirus"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4640,8 +4531,8 @@
     "options": [
       "Indole-3-acetic acid",
       "Gibberellic acid",
-      "Option C",
-      "Option D"
+      "Abscisic acid",
+      "Indole butyric acid"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -4666,8 +4557,8 @@
     "options": [
       "Tissue culture",
       "Plant breeding",
-      "Option C",
-      "Option D"
+      "Genetic engineering",
+      "Irradiation Genetic engineering"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4693,8 +4584,8 @@
     "options": [
       "Connective tissue",
       "Neural tissue",
-      "Option C",
-      "Option D"
+      "Epithelial tissue",
+      "Muscular tissue"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -4769,10 +4660,10 @@
     "difficulty": "Moderate",
     "prompt": "The haemoglobin of a human foetus",
     "options": [
-      "has only 2 protein subunits instead of",
-      "has a higher affinity for oxygen than",
-      "has a lower affinity for oxygen than",
-      "its affinity for oxygen is the same as"
+      "has only 2 protein subunits instead of 4",
+      "has a higher affinity for oxygen than that of an adult",
+      "has a lower affinity for oxygen than that of the adult",
+      "its affinity for oxygen is the same as that of an adult."
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -4823,8 +4714,8 @@
     "options": [
       "Temperate deciduous forests",
       "Alpine forests",
-      "Option C",
-      "Option D"
+      "Scrub forests",
+      "Tropical rain forests"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4874,10 +4765,10 @@
     "difficulty": "Moderate",
     "prompt": "Two plants can be conclusively said to belong to the same species if they",
     "options": [
-      "have more than 90 percent similar",
-      "look similar and possess identical",
+      "have more than 90 percent similar genes",
+      "look similar and possess identical secondary metabolites",
       "have same number of chromosomes",
-      "can reproduce freely with each other"
+      "can reproduce freely with each other and form seeds."
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -4948,10 +4839,10 @@
     "difficulty": "Moderate",
     "prompt": "Adaptive radiation refers to:-",
     "options": [
-      "Adaptations due to Geographical",
-      "Migration of members of a species to",
-      "Evolution of different species from a",
-      "Power of adaptation in an individual"
+      "Adaptations due to Geographical isolation",
+      "Migration of members of a species to different geographical areas",
+      "Evolution of different species from a common ancestor",
+      "Power of adaptation in an individual to a variety of environments"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -4976,9 +4867,9 @@
     "prompt": "Lysozyme that is present in perspiration, saliva and tears, destroys:",
     "options": [
       "Certain types of bacteria",
-      "Most virus - infected cells",
-      "Option C",
-      "Option D"
+      "Most virus – infected cells",
+      "All viruses",
+      "Certain fungi"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -5023,10 +4914,10 @@
     "difficulty": "Moderate",
     "prompt": "The population of an insect species shows an explosive increase in numbers during rainy season followed by its disappearance at the end of the season. What does this show ?",
     "options": [
-      "The food plants mature and die at the",
-      "The population of its predators",
-      "Its population growth curve is of",
-      "S-shaped or sigmoid growth of this"
+      "The food plants mature and die at the end of the rainy season",
+      "The population of its predators increases enormously",
+      "Its population growth curve is of J-type",
+      "S-shaped or sigmoid growth of this insect"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -5078,8 +4969,8 @@
     "options": [
       "Ficus religiosa, Lantana camara",
       "Nile perch, Ficus religiosa",
-      "Option C",
-      "Option D"
+      "Water hyacinth, Prosopis cinereria",
+      "Lantana camara, Water hyacinth"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -5156,7 +5047,7 @@
     "prompt": "One of the important consequences of geographical isolation is",
     "options": [
       "preventing speciation",
-      "speciation through reproductive",
+      "speciation through reproductive isolation",
       "random creation of new species",
       "no change in the isolated fauna"
     ],
@@ -5228,10 +5119,10 @@
     "difficulty": "Moderate",
     "prompt": "In which of the following pairs, the two species are isostructural?",
     "options": [
-      "SO and NO",
-      "BF3 and NF3",
+      "SO andNO",
+      "BF3and NF3",
       "BrO and XeO3",
-      "SF4 and XeF4 , . P Y Q P D F"
+      "SF4and XeF4"
     ],
     "correctIndex": 2,
     "solutionSteps": [

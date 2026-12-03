@@ -324,7 +324,7 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The number density of molecules of a gas depends on their distance r from the origin as, n ( r ) = n 0 e . Then the numer of molecules is proportional to: −3 1",
+    "prompt": "The number density of molecules of a gas depends on their distance r from the origin as, n ( r ) = n 0 e . Then the numer of molecules is proportional to:",
     "options": [
       "n 0 α",
       "√ n 0 α 2 −3 1",
@@ -456,17 +456,18 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "A moving coil galvanometer, having a resistance G, produces full scale deflection when a current I G flows through it. This galvanometer can be converted into (i) an ammeter of range 0 to I o (I 0 > I g ) by connecting a shunt resistance R A to it and (ii) into a voltmeter of range 0 to V(V = GI 0 ) by connecting a series resistance R V to it. Then, I 0 −I g R I g 2 2 R A I g",
+    "prompt": "A moving coil galvanometer, having a resistance $G$, produces full-scale deflection when a current $I_g$ flows through it. This galvanometer can be converted into (i) an ammeter of range $0$ to $I_0$ ($I_0 > I_g$) by connecting a shunt resistance $R_A$ to it and (ii) into a voltmeter of range $0$ to $V$ ($V = G I_0$) by connecting a series resistance $R_V$ to it. Then:",
     "options": [
-      "R R = G 2 ( ) and A = ( )",
-      "R A R V = G and R = A V I g R V ( I 0 −I g ) V ( I 0 −I g ) I g R I 0 −I g 2 R I g 2",
-      "R R = G 2 ( ) and A = ( )",
-      "R R = G 2 and A = ( ) A V I 0 −I g R V I g A V R V I 0 −I g"
+      "$R_A R_V = G^2 \\left(\\frac{I_0 - I_g}{I_g}\\right)$ and $\\frac{R_A}{R_V} = \\left(\\frac{I_g}{I_0 - I_g}\\right)^2$",
+      "$R_A R_V = G^2$ and $\\frac{R_A}{R_V} = \\left(\\frac{I_0 - I_g}{I_g}\\right)^2$",
+      "$R_A R_V = G^2 \\left(\\frac{I_g}{I_0 - I_g}\\right)$ and $\\frac{R_A}{R_V} = \\left(\\frac{I_0 - I_g}{I_g}\\right)^2$",
+      "$R_A R_V = G^2$ and $\\frac{R_A}{R_V} = \\left(\\frac{I_g}{I_0 - I_g}\\right)^2$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (12 Apr Shift 2) (Question 18).",
-      "Verified NTA Answer Key: Option (4)."
+      "For conversion to an ammeter of range $0$ to $I_0$: $I_g G = (I_0 - I_g)R_A \\implies R_A = \\frac{I_g G}{I_0 - I_g}$.",
+      "For conversion to a voltmeter of range $0$ to $V = G I_0$: $I_g(G + R_V) = G I_0 \\implies R_V = \\frac{G(I_0 - I_g)}{I_g}$.",
+      "Multiplying and dividing give $R_A R_V = G^2$ and $\\frac{R_A}{R_V} = \\left(\\frac{I_g}{I_0 - I_g}\\right)^2$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (12 Apr Shift 2) ka authentic Official CBT Question #18 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -559,17 +560,18 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A plane electromagnetic wave having a frequency f = 23.9 GHz propagates along the positive z − direction in free space. The peak value of the Electric Field is 60 V/m. Which among the following is the acceptable magnetic field component in the electromagnetic wave?",
+    "prompt": "A plane electromagnetic wave having a frequency $f = 23.9\\ \\text{GHz}$ propagates along the positive $z$-direction in free space. The peak value of the electric field is $60\\ \\text{V/m}$. Which among the following is the acceptable magnetic field component in the electromagnetic wave?",
     "options": [
-      "→ −7 3 11",
-      "→ −7 3 11 B = 2 × 10 sin ( 0.5 × 10 z − 1.5 × 10 t ) ˆ i B = 2 × 10 sin ( 1.5 × 10 x + 0.5 × 10 t ) ˆ j",
-      "→ 7 3 11",
-      "→ 3 11 B = 2 × 10 sin ( 0.5 × 10 z + 1.5 × 10 t ) ˆ i B = 60 sin ( 0.5 × 10 x + 1.5 × 10 t ) ˆ i"
+      "$\\vec{B} = 2 \\times 10^{-7} \\sin(0.5 \\times 10^3 z - 1.5 \\times 10^{11} t)\\hat{i}\\ \\text{T}$",
+      "$\\vec{B} = 2 \\times 10^{-7} \\sin(1.5 \\times 10^3 x + 0.5 \\times 10^{11} t)\\hat{j}\\ \\text{T}$",
+      "$\\vec{B} = 2 \\times 10^7 \\sin(0.5 \\times 10^3 z + 1.5 \\times 10^{11} t)\\hat{i}\\ \\text{T}$",
+      "$\\vec{B} = 60 \\sin(0.5 \\times 10^3 x + 1.5 \\times 10^{11} t)\\hat{i}\\ \\text{T}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (12 Apr Shift 2) (Question 22).",
-      "Verified NTA Answer Key: Option (1)."
+      "The wave propagates along $+\\hat{k}$, so the phase must have the form $(kz - \\omega t)$ with $k = \\frac{2\\pi f}{c} \\approx 0.5 \\times 10^3\\ \\text{m}^{-1}$ and $\\omega = 2\\pi f \\approx 1.5 \\times 10^{11}\\ \\text{rad/s}$.",
+      "The peak magnetic field is $B_0 = \\frac{E_0}{c} = \\frac{60}{3 \\times 10^8} = 2 \\times 10^{-7}\\ \\text{T}$.",
+      "Thus $\\vec{B} = 2 \\times 10^{-7} \\sin(0.5 \\times 10^3 z - 1.5 \\times 10^{11} t)\\hat{i}\\ \\text{T}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (12 Apr Shift 2) ka authentic Official CBT Question #22 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)",
@@ -1785,7 +1787,7 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The tangents to the curve y = ( x − 2) − 1 at its points of intersection with the line x − y = 3, intersect at the point: 5 5",
+    "prompt": "The tangents to the curve y = ( x − 2) − 1 at its points of intersection with the line x − y = 3, intersect at the point:",
     "options": [
       "( 2 , 1 )",
       "( 2 , −1 )",
@@ -1992,17 +1994,17 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "If [ x ] denotes the greatest integer ≤ x , then the system of linear equations [sin θ ] x + [−cos θ ] y = 0 , [cot θ ] x + y = 0",
+    "prompt": "If $[x]$ denotes the greatest integer $\\le x$, then the system of linear equations $[\\sin\\theta]x + [-\\cos\\theta]y = 0$, $[\\cot\\theta]x + y = 0$:",
     "options": [
-      "has a unique solution if θ ∈ ( π , 2 π ) ∪ ( π , 7 π )",
-      "have infinitely many solution if 2 3 6 θ ∈ ( π , 2 π ) ∪ ( π , 7 π ) 2 3 6",
-      "has a unique if θ ∈ ( π , 2 π ) and have infinitely",
-      "have infinitely many solutions if θ ∈ ( π , 2 π ) 2 3 2 3 many solutions if θ ∈ ( π , 7 π ) and has a unique solution if θ ∈ ( π , 7 π ) 6 6"
+      "has a unique solution if $\\theta \\in \\left(\\frac{\\pi}{2}, \\frac{2\\pi}{3}\\right) \\cup \\left(\\pi, \\frac{7\\pi}{6}\\right)$",
+      "has infinitely many solutions if $\\theta \\in \\left(\\frac{\\pi}{2}, \\frac{2\\pi}{3}\\right) \\cup \\left(\\pi, \\frac{7\\pi}{6}\\right)$",
+      "has a unique solution if $\\theta \\in \\left(\\frac{\\pi}{2}, \\frac{2\\pi}{3}\\right)$ and has infinitely many solutions if $\\theta \\in \\left(\\pi, \\frac{7\\pi}{6}\\right)$",
+      "has infinitely many solutions if $\\theta \\in \\left(\\frac{\\pi}{2}, \\frac{2\\pi}{3}\\right)$ and has a unique solution if $\\theta \\in \\left(\\pi, \\frac{7\\pi}{6}\\right)$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (12 Apr Shift 2) (Question 79).",
-      "Verified NTA Answer Key: Option (4)."
+      "For $\\theta \\in \\left(\\frac{\\pi}{2}, \\frac{2\\pi}{3}\\right)$, $\\sin\\theta \\in \\left(\\frac{\\sqrt{3}}{2}, 1\\right) \\implies [\\sin\\theta] = 0$, and $-\\cos\\theta \\in \\left(0, \\frac{1}{2}\\right) \\implies [-\\cos\\theta] = 0$. The first equation becomes $0x + 0y = 0$, leaving infinitely many solutions along $y = -[\\cot\\theta]x$.",
+      "For $\\theta \\in \\left(\\pi, \\frac{7\\pi}{6}\\right)$, $\\sin\\theta \\in \\left(-\\frac{1}{2}, 0\\right) \\implies [\\sin\\theta] = -1$, and $-\\cos\\theta \\in \\left(\\frac{\\sqrt{3}}{2}, 1\\right) \\implies [-\\cos\\theta] = 0$. The system becomes $-x = 0$ and $[\\cot\\theta]x + y = 0$, giving the unique solution $(0, 0)$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (12 Apr Shift 2) ka authentic Official CBT Question #79 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"

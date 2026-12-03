@@ -34,7 +34,7 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If speed (V), acceleration (A) and force (F) are considered as fundamental units, the dimension of Young's modulus will be : −2 2 −2 −2 2 2",
+    "prompt": "If speed (V), acceleration (A) and force (F) are considered as fundamental units, the dimension of Young's modulus will be :",
     "options": [
       "V A F",
       "V A F −4 −2 −4 2",
@@ -323,17 +323,17 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A pendulum is executing simple harmonic motion and its maximum kinetic energy is K 1 . If the length of the pendulum is doubled and it performs simple harmonic motion with the same amplitude as in the first case, its maximum kinetic energy is K 2 K 1",
+    "prompt": "A pendulum is executing simple harmonic motion and its maximum kinetic energy is $K_1$. If the length of the pendulum is doubled and it performs simple harmonic motion with the same amplitude as in the first case, its maximum kinetic energy is $K_2$. Then:",
     "options": [
-      "K 2 = 2 K 1",
-      "K 2 = 2 K 1",
-      "K 2 = 4",
-      "K 2 = K"
+      "$K_2 = 2K_1$",
+      "$K_2 = \\frac{K_1}{2}$",
+      "$K_2 = \\frac{K_1}{4}$",
+      "$K_2 = K_1$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (11 Jan Shift 2) (Question 13).",
-      "Verified NTA Answer Key: Option (1)."
+      "For a simple pendulum performing SHM with the same angular amplitude $\\theta_0$, the maximum kinetic energy equals the maximum potential energy: $K_{\\max} = mgl(1 - \\cos\\theta_0) \\approx \\frac{1}{2}mgl\\theta_0^2$.",
+      "Thus $K_{\\max} \\propto l$, so when the length $l$ is doubled, $K_2 = 2K_1$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (11 Jan Shift 2) ka authentic Official CBT Question #13 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"
@@ -1278,7 +1278,7 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "The coordination number of Th in K [Th(C O ) (H O) ] is: ( C O 2− = oxalato ) 4 2 4 4 2 2 2 4",
+    "prompt": "The coordination number of Th in K [Th(C O ) (H O) ] is: ( C O 2− = oxalato )",
     "options": [
       "14",
       "6",
@@ -1585,17 +1585,18 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let S = 1 + q + q 2 + … . + q n and T = 1 + ( ) + ( ) + … + ( ) where q is a real number n n 2 2 2 and q ≠ 1 . If 101 C + 101 C ⋅ S + … . + 101 C ⋅ S = α T , then α is equal to : 1 2 1 101 100 100",
+    "prompt": "Let $S_n = 1 + q + q^2 + \\dots + q^n$ and $T_n = 1 + \\left(\\frac{q+1}{2}\\right) + \\left(\\frac{q+1}{2}\\right)^2 + \\dots + \\left(\\frac{q+1}{2}\\right)^n$, where $q$ is a real number and $q \\neq 1$. If ${}^{101}C_1 + {}^{101}C_2 S_1 + \\dots + {}^{101}C_{101} S_{100} = \\alpha T_{100}$, then $\\alpha$ is equal to:",
     "options": [
-      "2 99",
-      "202",
-      "200",
-      "2 100 50 50 2 50 a 2"
+      "$2^{99}$",
+      "$202$",
+      "$200$",
+      "$2^{100}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (11 Jan Shift 2) (Question 64).",
-      "Verified NTA Answer Key: Option (4)."
+      "Since $S_{k-1} = \\frac{1 - q^k}{1 - q}$, the left-hand side is $\\sum_{k=1}^{101} {}^{101}C_k \\frac{1 - q^k}{1 - q} = \\frac{(2^{101} - 1) - [(1 + q)^{101} - 1]}{1 - q} = \\frac{2^{101} - (1 + q)^{101}}{1 - q}$.",
+      "Factoring out $2^{101}$ gives $2^{100} \\cdot \\frac{1 - \\left(\\frac{q+1}{2}\\right)^{101}}{1 - \\frac{q+1}{2}} = 2^{100} T_{100}$.",
+      "Comparing with $\\alpha T_{100}$ yields $\\alpha = 2^{100}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (11 Jan Shift 2) ka authentic Official CBT Question #64 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -2109,17 +2110,18 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "The area (in sq. units) in the first quadrant bounded by the parabola, y = x 2 + 1 , the tangent to it at the point (2,5) and the coordinate axes is :",
+    "prompt": "The area (in sq. units) in the first quadrant bounded by the parabola $y = x^2 + 1$, the tangent to it at the point $(2, 5)$, and the coordinate axes is:",
     "options": [
-      "8",
-      "37 3 24",
-      "187",
-      "14 24 3 d y 2"
+      "$\\frac{8}{3}$",
+      "$\\frac{37}{24}$",
+      "$\\frac{187}{24}$",
+      "$\\frac{14}{3}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (11 Jan Shift 2) (Question 84).",
-      "Verified NTA Answer Key: Option (2)."
+      "At $(2, 5)$, the slope of $y = x^2 + 1$ is $\\frac{dy}{dx}\\big|_{x=2} = 4$, so the tangent line is $y - 5 = 4(x - 2)$, i.e., $y = 4x - 3$, which meets the $x$-axis at $x = \\frac{3}{4}$.",
+      "In the first quadrant, the required area is the area under the parabola from $x = 0$ to $x = 2$ minus the triangle under the tangent from $x = \\frac{3}{4}$ to $x = 2$.",
+      "Area $= \\int_0^2 (x^2 + 1)\\,dx - \\frac{1}{2}\\left(2 - \\frac{3}{4}\\right)(5) = \\left(\\frac{8}{3} + 2\\right) - \\frac{25}{8} = \\frac{14}{3} - \\frac{25}{8} = \\frac{37}{24}$ sq. units."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (11 Jan Shift 2) ka authentic Official CBT Question #84 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"

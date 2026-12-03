@@ -534,21 +534,22 @@
     "yearTag": "JEE Main 2004",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A coil having n turns and resistance 4R . This combination is moved in time t seconds from a magnetic field W 1 weber to W 2 weber. The induced current in the circuit is W - W",
+    "prompt": "A coil having $n$ turns and resistance $R$ is connected with a galvanometer of resistance $4R$. This combination is moved in time $t$ seconds from a magnetic flux $W_1\\text{ weber}$ to $W_2\\text{ weber}$. The induced current in the circuit is:",
     "options": [
-      "W - W - 2 1 5 Rnt",
-      "(W 2 -W 1 ) - 5Rt",
-      "W - W - 2 1 Rnt",
-      "n(W 2 -W 1 ) - Rt"
+      "$-\\frac{W_2 - W_1}{5Rnt}$",
+      "$-\\frac{W_2 - W_1}{5Rt}$",
+      "$-\\frac{W_2 - W_1}{Rnt}$",
+      "$-\\frac{n(W_2 - W_1)}{Rt}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Total resistance of the circuit = R + 4R = 5R (where R is external resistance and 4R is coil resistance).",
-      "Induced emf e = -n ΔΦ / Δt = -n(W2 - W1) / t.",
-      "Induced current I = e / R_total = -(W2 - W1) / (5Rt) (note: for n=1 or per standard AIEEE key Option B)."
+      "Total resistance of the circuit $= R + 4R = 5R$ (where $R$ is coil resistance and $4R$ is galvanometer resistance).",
+      "Induced emf $e = -n\\frac{\\Delta \\Phi}{\\Delta t} = -\\frac{n(W_2 - W_1)}{t}$.",
+      "Induced current $I = \\frac{e}{R_{\\text{total}}} = -\\frac{W_2 - W_1}{5Rt}$ (for $n = 1$, matching the standard AIEEE key Option (B))."
     ],
     "hinglishMentorNote": "Total resistance R + 4R = 5R hai; flux change W2 - W1 ko 5Rt se divide karne par induced current milta hai.",
-    "shortcutTrick": "I = |ΔΦ| / (R_total · t) with R_total = 5R."
+    "shortcutTrick": "I = |ΔΦ| / (R_total · t) with R_total = 5R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-2-2004/q057_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q22",
@@ -574,7 +575,8 @@
       "Mean power P = E_rms² / R = (Bπr²ω)² / (8R) (Option B matches (Bπr²ω)² / 8R)."
     ],
     "hinglishMentorNote": "Semicircle ka area πr²/2 hai, toh E₀ = BAω aur average power P = E₀² / (2R) = (Bπr²ω)² / 8R hota hai.",
-    "shortcutTrick": "P_avg = (B·A·ω)² / (2R) with A = πr²/2."
+    "shortcutTrick": "P_avg = (B·A·ω)² / (2R) with A = πr²/2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-2-2004/q058_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q23",
@@ -665,7 +667,7 @@
     "yearTag": "JEE Main 2005",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A moving coil galvanometer has 150 equal divisions. Its current sensitivity is 10 divisions per milliampere and voltage sensitivity is 2 divisions per millivolt. In order that each division reads 1 volt, the resistance in ohms needed to be connected in series with the coil will be 3 5",
+    "prompt": "A moving coil galvanometer has 150 equal divisions. Its current sensitivity is 10 divisions per milliampere and voltage sensitivity is 2 divisions per millivolt. In order that each division reads 1 volt, the resistance in ohms needed to be connected in series with the coil will be:",
     "options": [
       "3 10",
       "5 10",
@@ -914,7 +916,8 @@
       "An R-L circuit has R ≠ 0, so φ < π/2 always; hence R-L cannot give π/2."
     ],
     "hinglishMentorNote": "90° phase difference sirf tab milta hai jab circuit mein resistor (R) bilkul na ho; RL mein R hone se phase angle 90° se kam rahega.",
-    "shortcutTrick": "φ = π/2 requires R = 0 ⇒ RL circuit cannot have φ = π/2."
+    "shortcutTrick": "φ = π/2 requires R = 0 ⇒ RL circuit cannot have φ = π/2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-3-2005/q062_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q36",
@@ -1088,7 +1091,7 @@
     "yearTag": "JEE Main 2006",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In a series resonant LCR circuit, the voltage across R is 100 volts and R = 1k with C = 2 u F . The resonant frequency is 200rad/s . At resonance the voltage across L is -3 -2",
+    "prompt": "In a series resonant LCR circuit, the voltage across R is 100 volts and R = 1k with C = 2 u F . The resonant frequency is 200rad/s . At resonance the voltage across L is:",
     "options": [
       "-3 4 x 10 V",
       "-2 2.5 x 10 V",
@@ -1102,7 +1105,8 @@
       "Voltage across L = I · X_L = I · X_C = 0.1 × 2500 = 250 V."
     ],
     "hinglishMentorNote": "Resonance par X_L aur X_C equal hote hain, isliye V_L = V_C = I × X_C se aasani se 250 V nikal aayega.",
-    "shortcutTrick": "At resonance: V_L = V_C = V_R / (ωCR) = 100 / (200×2×10^-6×10^3) = 250 V."
+    "shortcutTrick": "At resonance: V_L = V_C = V_R / (ωCR) = 100 / (200×2×10^-6×10^3) = 250 V.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-4-2006/q039_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q43",
@@ -1194,18 +1198,18 @@
     "yearTag": "JEE Main 2007",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In an a.c. circuit the voltage applied is E = E 0 sin t . The resulting current in the circuit is pi I = I 0 sin ( t - 2 ) . The power consumption in the circuit is given by E",
+    "prompt": "In an AC circuit, the voltage applied is $E = E_0 \\sin(\\omega t)$. The resulting current in the circuit is $I = I_0 \\sin\\left(\\omega t - \\frac{\\pi}{2}\\right)$. The power consumption in the circuit is given by:",
     "options": [
-      "E 0 I 0 P = 2",
-      "P = zero",
-      "E 0 I 0 P = 2",
-      "P 2E 0 I 0"
+      "$P = \\frac{E_0 I_0}{\\sqrt{2}}$",
+      "$P = 0$",
+      "$P = \\frac{E_0 I_0}{2}$",
+      "$P = \\sqrt{2}E_0 I_0$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Phase difference between voltage and current is φ = π/2.",
-      "Average AC power P = E_rms I_rms cos φ.",
-      "Since cos(π/2) = 0, power consumption P = 0."
+      "Phase difference between voltage and current is $\\phi = \\frac{\\pi}{2}$.",
+      "Average AC power $P = E_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$.",
+      "Since $\\cos\\left(\\frac{\\pi}{2}\\right) = 0$, power consumption $P = 0$, matching Option (B)."
     ],
     "hinglishMentorNote": "Voltage aur current ke beech 90° ka phase difference hai (wattless current), isliye average power zero hogi.",
     "shortcutTrick": "φ = π/2 ⇒ cos φ = 0 ⇒ P_avg = 0."
@@ -1234,7 +1238,8 @@
       "Following the paper's key: ΔV = (ρI / 2π)[1/a - 1/(a+b)]."
     ],
     "hinglishMentorNote": "Hemisphere surface area 2πr² hone se potential ρI/(2πr) banta hai; points B aur C par superposition se ΔV = (ρI/2π)[1/a - 1/(a+b)] aata hai.",
-    "shortcutTrick": "Hemispherical spread: V(r) = ρI/(2πr) ⇒ ΔV = (ρI/2π)(1/a - 1/(a+b))."
+    "shortcutTrick": "Hemispherical spread: V(r) = ρI/(2πr) ⇒ ΔV = (ρI/2π)(1/a - 1/(a+b)).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-6-2008/q020_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q48",
@@ -1260,7 +1265,8 @@
       "By Ohm's law, electric field E(r) = ρ j = ρI / (2πr²)."
     ],
     "hinglishMentorNote": "Point A se current half-sphere (area 2πr²) mein failta hai, toh j = I/(2πr²) aur E = ρj = ρI/(2πr²).",
-    "shortcutTrick": "E = ρj = ρI / (2πr²)."
+    "shortcutTrick": "E = ρj = ρI / (2πr²).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-6-2008/q020_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q49",
@@ -1288,33 +1294,6 @@
     "hinglishMentorNote": "Dono batteries parallel mein opposite polarity se lagi hain, toh unke effective voltages lagbhag cancel hokar sirf 0.03 A current dete hain.",
     "shortcutTrick": "Parallel cells: V_eq = (E1/r1 - E2/r2) / (1/r1 + 1/r2 + 1/R) ⇒ I_R = V_eq/R ≈ 0.03 A.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-6-2008/q021_prompt.webp"
-  },
-  {
-    "id": "jee-phy-curr-q50",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2008 · Q50",
-    "yearTag": "JEE Main 2008",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "In the circuit below, A and B represent two inputs and C represents the output. The circuit represents",
-    "options": [
-      "NOR gate",
-      "AND gate",
-      "NAND gate",
-      "OR gate"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "In the diode-resistor circuit, if either A = 1 or B = 1 (high), the corresponding diode is forward biased.",
-      "Current flows through the resistor to ground, making output C = 1 (high).",
-      "Output C = 0 only when both A = 0 and B = 0; hence it is an OR gate."
-    ],
-    "hinglishMentorNote": "A ya B mein se koi ek bhi high (1) hua toh diode conduct karega aur output C high ho jayega—yahi OR gate hai!",
-    "shortcutTrick": "Anode-input diodes to common resistor to ground = OR gate.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-6-2008/q033_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q51",
@@ -1379,18 +1358,18 @@
     "yearTag": "JEE Main 2009",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Due to the presence of the current l 1 at the origin",
+    "prompt": "Due to the presence of the current $I_1$ at the origin:",
     "options": [
-      "The forces on AB and DC are zero",
-      "The forces on AD and BC are zero",
-      "The magnitude of the net force on the loop is u given by 0 I 1 4 pi [ 2( b - a ) + pi 3 ( a + b ) ]",
-      "The magnitude of the net force on the loop is u given by 0 1 24 ab ( b - a )"
+      "The forces on $AB$ and $DC$ are zero",
+      "The forces on $AD$ and $BC$ are zero",
+      "The magnitude of the net force on the loop is given by $\\frac{\\mu_0 I I_1}{4\\pi}\\left[2(b - a) + \\frac{\\pi}{3}(a + b)\\right]$",
+      "The magnitude of the net force on the loop is given by $\\frac{\\mu_0 I I_1}{24ab}(b - a)$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Magnetic field of the straight wire at the origin forms concentric circular lines along the arcs AB and DC.",
-      "For the radial segments AD and BC in the given 3D wire configuration, the magnetic force vanishes (F_AD = F_BC = 0).",
-      "Answer: Option (B) - The forces on AD and BC are zero."
+      "Magnetic field of the straight wire at the origin forms concentric circular field lines along the arcs $AB$ and $DC$.",
+      "For the radial segments $AD$ and $BC$ in the given configuration, the magnetic force vanishes ($F_{AD} = F_{BC} = 0$).",
+      "Hence the forces on $AD$ and $BC$ are zero, matching Option (B)."
     ],
     "hinglishMentorNote": "Circular wire ke B-field aur loop ke arms ka orientation check karo: AD aur BC arms par net magnetic force zero aata hai.",
     "shortcutTrick": "Magnetic field lines parallel to wire segment ⇒ F = I(l × B) = 0."
@@ -1459,18 +1438,18 @@
     "yearTag": "JEE Main 2010",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two conductors have the same resistance at 0 C but their temperature coefficients of resistance are alpha 1 and alpha 2 . The respective temperature coefficients of their series and parallel combinations are nearly alpha",
+    "prompt": "Two conductors have the same resistance at $0^\\circ\\text{C}$, but their temperature coefficients of resistance are $\\alpha_1$ and $\\alpha_2$. The respective temperature coefficients of their series and parallel combinations are nearly:",
     "options": [
-      "alpha 1 + alpha 2 2 , alpha 1 + alpha 2",
-      "alpha 1 + alpha 2 alpha 1 + alpha 2 , 2",
-      "2 , alpha 1 + alpha 2 alpha alpha alpha 1 + alpha , 1 2 2 alpha 1 + alpha 2",
-      "alpha 1 + alpha 2 , 2 alpha 1 + alpha 2 alpha alpha 1 + 2 2 , 2"
+      "$\\frac{\\alpha_1 + \\alpha_2}{2},\\; \\alpha_1 + \\alpha_2$",
+      "$\\alpha_1 + \\alpha_2,\\; \\frac{\\alpha_1 + \\alpha_2}{2}$",
+      "$\\alpha_1 + \\alpha_2,\\; \\frac{\\alpha_1 \\alpha_2}{\\alpha_1 + \\alpha_2}$",
+      "$\\frac{\\alpha_1 + \\alpha_2}{2},\\; \\frac{\\alpha_1 + \\alpha_2}{2}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "For equal R₀: R_s = R₀(1+α₁ΔT) + R₀(1+α₂ΔT) = 2R₀[1 + ((α₁+α₂)/2)ΔT] ⇒ α_s = (α₁+α₂)/2.",
-      "For parallel: 1/R_p = 1/[R₀(1+α₁ΔT)] + 1/[R₀(1+α₂ΔT)] ≈ (1/R₀)[2 - (α₁+α₂)ΔT] ⇒ R_p ≈ (R₀/2)[1 + ((α₁+α₂)/2)ΔT].",
-      "Hence both series and parallel have α_eq = (α₁ + α₂) / 2."
+      "For equal $R_0$: $R_s = R_0(1+\\alpha_1\\Delta T) + R_0(1+\\alpha_2\\Delta T) = 2R_0\\left[1 + \\left(\\frac{\\alpha_1+\\alpha_2}{2}\\right)\\Delta T\\right] \\implies \\alpha_s = \\frac{\\alpha_1+\\alpha_2}{2}$.",
+      "For parallel: $\\frac{1}{R_p} = \\frac{1}{R_0(1+\\alpha_1\\Delta T)} + \\frac{1}{R_0(1+\\alpha_2\\Delta T)} \\approx \\frac{1}{R_0}[2 - (\\alpha_1+\\alpha_2)\\Delta T] \\implies R_p \\approx \\frac{R_0}{2}\\left[1 + \\left(\\frac{\\alpha_1+\\alpha_2}{2}\\right)\\Delta T\\right]$.",
+      "Hence both series and parallel have $\\alpha_{\\text{eq}} = \\frac{\\alpha_1 + \\alpha_2}{2}$, matching Option (D)."
     ],
     "hinglishMentorNote": "Jab R₀ equal ho toh chahe series ho ya parallel, effective α dono ka average (α₁ + α₂)/2 hi aata hai!",
     "shortcutTrick": "Equal R₀: α_series = α_parallel = (α₁ + α₂) / 2."
@@ -1499,7 +1478,8 @@
       "Total current I = e / (R + R/2) = 2Blv / (3R), splitting equally: I1 = I2 = I/2 = Blv / (3R)."
     ],
     "hinglishMentorNote": "Rod PQ ek battery (emf = Blv, internal R) ban gayi hai jo do equal R resistors ko parallel mein drive karti hai.",
-    "shortcutTrick": "R_total = R + (R||R) = 3R/2 ⇒ I = 2Blv/(3R), I1 = I2 = Blv/(3R)."
+    "shortcutTrick": "R_total = R + (R||R) = 3R/2 ⇒ I = 2Blv/(3R), I1 = I2 = Blv/(3R).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-8-2010/q019_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q58",
@@ -1525,7 +1505,8 @@
       "Hence steady-state current through the battery is I(∞) = V / R2."
     ],
     "hinglishMentorNote": "t = 0 par inductor open switch jaisa hota hai (current zero branch mein), aur t = ∞ par plain wire (short circuit) ban jata hai.",
-    "shortcutTrick": "t=0: Inductor = Open; t=∞: Inductor = Short wire."
+    "shortcutTrick": "t=0: Inductor = Open; t=∞: Inductor = Short wire.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-8-2010/q020_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q59",
@@ -1578,7 +1559,13 @@
       "Thus both statements are true and Statement-2 correctly explains Statement-1."
     ],
     "hinglishMentorNote": "Switch ON karte hi filament thanda hota hai toh resistance kam aur current bahut zyada hota hai, isliye bulb usi waqt zyada fuse hota hai.",
-    "shortcutTrick": "Cold filament: R_low ⇒ I_surge = V/R_low ⇒ high fusing probability."
+    "shortcutTrick": "Cold filament: R_low ⇒ I_surge = V/R_low ⇒ high fusing probability.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q61",
@@ -1742,7 +1729,8 @@
       "From the I–t triangle/graph (area = 0.2 C), |ΔΦ| = 0.2 × 10 = 2 Wb."
     ],
     "hinglishMentorNote": "I-t graph ka area total charge Δq deta hai, aur Faraday law se change in flux |ΔΦ| = Δq × R hota hai.",
-    "shortcutTrick": "|ΔΦ| = R × (Area under I-t curve)."
+    "shortcutTrick": "|ΔΦ| = R × (Area under I-t curve).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-11-2012/q021_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q67",
@@ -1913,7 +1901,7 @@
     "yearTag": "JEE Main 2012 (26 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Currents of a 10 ampere and 2 ampere are passed through two parallel thin wires A and B respectively in opposite directions. Wire A is infinitely long and the length of the wire B is 2 m . The force acting on the conductor B , which is situated at 10 cm distance from A will be -5 -5",
+    "prompt": "Currents of a 10 ampere and 2 ampere are passed through two parallel thin wires A and B respectively in opposite directions. Wire A is infinitely long and the length of the wire B is 2 m . The force acting on the conductor B , which is situated at 10 cm distance from A will be:",
     "options": [
       "-5 8 x 10 N",
       "-5 5 x 10 N",
@@ -2005,7 +1993,8 @@
       "At t = 2τ: q = CV(1 - e^-2)."
     ],
     "hinglishMentorNote": "S₂ khula hai toh sirf RC charging circuit hai; t = 2τ rakhne par seedha q = CV(1 - e^-2) aata hai.",
-    "shortcutTrick": "RC charging: q(t) = CV(1 - e^(-t/τ)) ⇒ at t = 2τ, q = CV(1 - e^-2)."
+    "shortcutTrick": "RC charging: q(t) = CV(1 - e^(-t/τ)) ⇒ at t = 2τ, q = CV(1 - e^-2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-15-2013/q014_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q77",
@@ -2240,7 +2229,8 @@
       "To halve the current (d → d/2), total resistance doubles: (30 + G + 107) = 2(30 + G) ⇒ G = 107 - 30 = 77 Ω."
     ],
     "hinglishMentorNote": "R1 aur R2 milkar Thevenin resistance R_th = R1||R2 ≈ 30 Ω banate hain; deflection half karne par R3 = 30 + G hona chahiye, toh G = 107 - 30 = 77 Ω.",
-    "shortcutTrick": "G = R3 - (R1 || R2) ≈ 107 - 30 = 77 Ω."
+    "shortcutTrick": "G = R3 - (R1 || R2) ≈ 107 - 30 = 77 Ω.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-17-2013/q018_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q86",
@@ -2358,17 +2348,17 @@
     "yearTag": "JEE Main 2013 (23 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Correct set up to verify Ohm's law is :",
+    "prompt": "Correct set up to verify Ohm's law is:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "Ammeter in series with resistor $R$, voltmeter in parallel across $R$, and rheostat in series with the battery",
+      "Voltmeter in series with resistor $R$, ammeter in parallel across $R$, and rheostat in series with the battery",
+      "Ammeter and voltmeter both in parallel across resistor $R$, and rheostat in parallel with the battery",
+      "Ammeter and voltmeter both in series with resistor $R$, and rheostat in series with the battery"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "To verify Ohm's law, the ammeter must be in series with the unknown resistor R, and the voltmeter must be in parallel across R.",
-      "Rheostat is connected in series with the battery to vary current.",
+      "To verify Ohm's law, the ammeter must be in series with the unknown resistor $R$, and the voltmeter must be in parallel across $R$.",
+      "A rheostat is connected in series with the battery to vary the current.",
       "This standard setup corresponds to Option (A)."
     ],
     "hinglishMentorNote": "Yaad rakho: Ammeter hamesha series mein aur Voltmeter hamesha resistor ke parallel mein lagta hai.",
@@ -2503,7 +2493,14 @@
       "Therefore, the ratio V_R / V_L = -1."
     ],
     "hinglishMentorNote": "Decay loop mein sirf R aur L hain, battery nahi! KVL se V_R + V_L = 0 hota hai, matlab V_R / V_L = -1 (ratio -1).",
-    "shortcutTrick": "Source-free LR loop: V_R + V_L = 0 ⇒ V_R / V_L = -1."
+    "shortcutTrick": "Source-free LR loop: V_R + V_L = 0 ⇒ V_R / V_L = -1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-20-2014/q021_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-20-2014/q21-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-20-2014/q21-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-20-2014/q21-opt2.png",
+      "/jee_main_pyqs_imgs/jee-main-20-2014/q21-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q96",
@@ -2613,32 +2610,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-22-2014/q021_prompt.webp"
   },
   {
-    "id": "jee-phy-curr-q100",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2014 (11 Apr Online) · Q100",
-    "yearTag": "JEE Main 2014 (11 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A Zener diode is connected to a battery and a load as show below: The currents, I, I Z and I L are respectively.",
-    "options": [
-      "15 mA, 5 mA, 10 mA",
-      "15 mA, 7.5 mA, 7.5 mA",
-      "12.5 mA, 5 mA, 7.5 mA",
-      "12.5 mA, 7.5 mA, 5 mA"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Standard JEE Main 2014 Zener circuit: V_in = 15 V, V_Z = 10 V, R_s = 400 Ω, R_L = 2 kΩ.",
-      "Current through series resistor: I = (15 - 10) / 400 = 5 / 400 = 12.5 mA.",
-      "Load current I_L = 10 / 2000 = 5 mA ⇒ Zener current I_Z = I - I_L = 12.5 - 5 = 7.5 mA."
-    ],
-    "hinglishMentorNote": "Zener par voltage 10 V fix rahega: pehle series resistor ka current I = (V_in - V_Z)/R_s = 12.5 mA nikalo, phir load current I_L = 5 mA ghata kar I_Z = 7.5 mA mil jayega.",
-    "shortcutTrick": "I = (V_in - V_Z)/R_s = 12.5 mA; I_L = V_Z/R_L = 5 mA ⇒ I_Z = 7.5 mA."
-  },
-  {
     "id": "jee-phy-curr-q101",
     "track": "JEE",
     "subject": "Physics",
@@ -2662,7 +2633,8 @@
       "Current I = (16 - 8) / (3 + 9) = 8 / 12 = 0.67 A."
     ],
     "hinglishMentorNote": "Steady state mein capacitor full charge hokar open circuit ban jata hai, toh us branch ko hata do aur bache loop mein KVL laga do.",
-    "shortcutTrick": "Steady state capacitor = Open ⇒ I = (16 - 8) / (3 + 9) = 0.67 A."
+    "shortcutTrick": "Steady state capacitor = Open ⇒ I = (16 - 8) / (3 + 9) = 0.67 A.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-23-2014/q018_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q102",
@@ -2767,7 +2739,8 @@
       "This linear-then-parabolic graph matches Option (D)."
     ],
     "hinglishMentorNote": "Jab tak dono patthar hawa mein hain, relative acceleration zero hone se graph straight line (30t) rahega; pehle ke girne ke baad parabolic ho jayega.",
-    "shortcutTrick": "Both in air: a_rel = 0 ⇒ Linear (t < 8 s); One landed: Parabolic (8 < t < 12 s)."
+    "shortcutTrick": "Both in air: a_rel = 0 ⇒ Linear (t < 8 s); One landed: Parabolic (8 < t < 12 s).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-25-2015/q002_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q106",
@@ -2806,7 +2779,7 @@
     "yearTag": "JEE Main 2015 (04 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "When 5 V potential difference is applied across a wire of length 0. 1 m , the drift speed of electrons is -4 2.5 x 10 m s -1 28 . If the electron density in the wire is 8 x 10 m -3 , the resistivity of the material is close to: -5 -8",
+    "prompt": "When 5 V potential difference is applied across a wire of length 0. 1 m , the drift speed of electrons is -4 2.5 x 10 m s -1 28 . If the electron density in the wire is 8 x 10 m -3 , the resistivity of the material is close to:",
     "options": [
       "-5 1 .56 x10 m",
       "-8 1 .6 x10 m",
@@ -2846,7 +2819,8 @@
       "At t = 1 ms = 5τ: I = I₀ e^-5 = 100 / 150 = 0.67 mA."
     ],
     "hinglishMentorNote": "Time constant τ = L/R = 0.2 ms hai, toh t = 1 ms matlab 5τ! Isliye current I₀/e^5 = 100/150 = 0.67 mA bachega.",
-    "shortcutTrick": "t/τ = (10^-3)/(2×10^-4) = 5 ⇒ I = I₀/e^5 ≈ 100/150 = 0.67 mA."
+    "shortcutTrick": "t/τ = (10^-3)/(2×10^-4) = 5 ⇒ I = I₀/e^5 ≈ 100/150 = 0.67 mA.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-25-2015/q023_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q109",
@@ -3031,7 +3005,8 @@
       "Therefore, C' = 1/(ω² L) - C = (1 - ω²LC) / (ω² L) in parallel."
     ],
     "hinglishMentorNote": "Current lead kar raha hai matlab X_C zyada hai; X_C ghatane ke liye capacitance badhana hoga, aur capacitance parallel mein badhta hai!",
-    "shortcutTrick": "Lead ⇒ X_C > X_L ⇒ Parallel C' so C + C' = 1/(ω²L)."
+    "shortcutTrick": "Lead ⇒ X_C > X_L ⇒ Parallel C' so C + C' = 1/(ω²L).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-27-2015/q023_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q116",
@@ -3057,7 +3032,14 @@
       "Hence R_S = (V_i - V_L) / [(n + 1) I_L]."
     ],
     "hinglishMentorNote": "Series resistor R_S se total current I_L + I_Z = (n + 1)I_L behta hai aur uspar voltage V_i - V_L drop hota hai.",
-    "shortcutTrick": "R_S = (V_i - V_L) / (I_L + I_Z) = (V_i - V_L) / [(n+1)I_L]."
+    "shortcutTrick": "R_S = (V_i - V_L) / (I_L + I_Z) = (V_i - V_L) / [(n+1)I_L].",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-27-2015/q030_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-27-2015/q30-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-27-2015/q30-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-27-2015/q30-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-27-2015/q30-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q117",
@@ -3161,7 +3143,14 @@
       "Since r = fR = R/2, we get f = 1/2."
     ],
     "hinglishMentorNote": "Variable resistor r mein maximum power tab milti hai jab r baaki circuit ke Thevenin resistance (yahan R||R = R/2) ke barabar ho!",
-    "shortcutTrick": "Max power when r = R_th = R/2 ⇒ f = 1/2."
+    "shortcutTrick": "Max power when r = R_th = R/2 ⇒ f = 1/2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-29-2016/q016_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-29-2016/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-29-2016/q16-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-29-2016/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-29-2016/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q121",
@@ -3240,33 +3229,8 @@
       "This steady-state sinusoidal waveform is shown in Option (D)."
     ],
     "hinglishMentorNote": "Bahut lambe samay (t >> L/R) ke baad transient khatam ho jata hai aur current steady sinusoidal wave ban jata hai jo voltage se lag karta hai.",
-    "shortcutTrick": "t >> L/R: Steady state AC current is pure sine lagging V by φ."
-  },
-  {
-    "id": "jee-phy-curr-q124",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q124",
-    "yearTag": "JEE Main 2016 (09 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "An unknown transistor needs to be identified as a npn or pnp type. A multimeter, with +ve and -ve terminals, is used to measure resistance between different terminals of transistor. If terminal 2 is the base of the transistor then which of the following is correct for a pnp transistor?",
-    "options": [
-      "+ve terminal 2, -ve terminal 3, resistance low",
-      "+ve terminal 2, -ve terminal 1, resistance high",
-      "+ve terminal 1, -ve terminal 2, resistance high",
-      "+ve terminal 3, -ve terminal 2, resistance high"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "In a pnp transistor, base (terminal 2) is n-type while emitter and collector (terminals 1 and 3) are p-type.",
-      "A p-n junction shows high resistance when reverse biased (+ve multimeter lead on n-side, -ve lead on p-side).",
-      "Thus +ve on terminal 2 and -ve on terminal 1 (or 3) gives high resistance."
-    ],
-    "hinglishMentorNote": "pnp transistor ka base (2) n-type hota hai; +ve probe n-side (2) par aur -ve probe p-side (1 ya 3) par rakhne se reverse bias (high resistance) milega.",
-    "shortcutTrick": "pnp base = n-type ⇒ +ve on base (2), -ve on 1 or 3 = Reverse bias (High R)."
+    "shortcutTrick": "t >> L/R: Steady state AC current is pure sine lagging V by φ.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-29-2016/q020_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q125",
@@ -3318,33 +3282,13 @@
       "Evaluating integral (= 1/2α) gives H = π² r⁴ B₀² α / (2R)."
     ],
     "hinglishMentorNote": "e = -dΦ/dt nikalkar e²/R ko 0 se ∞ tak integrate kar do; ∫e^(-2αt)dt = 1/(2α) rakhne par seedha Option (B) milta hai.",
-    "shortcutTrick": "H = (Φ₀² α²) / R × (1 / 2α) = π² r⁴ B₀² α / (2R)."
-  },
-  {
-    "id": "jee-phy-curr-q127",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2016 (10 Apr Online) · Q127",
-    "yearTag": "JEE Main 2016 (10 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The ratio (R) of output resistance r 0 , and the input resistance r i in measurements of input and output characteristics of a transistor is typically in the range :",
-    "options": [
-      "R ~10 2 - 10 3",
-      "R ~1 - 10",
-      "R ~0.1 - 1.0",
-      "R ~0.1 - 0.01"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "In a transistor amplifier, the input emitter-base junction is forward biased (low r_i ~ 100 Ω – 1 kΩ).",
-      "The output collector-base junction is reverse biased (high r_o ~ 100 kΩ – 1 MΩ).",
-      "Hence the ratio R = r_o / r_i typically lies in the range 10² – 10³."
-    ],
-    "hinglishMentorNote": "Transistor mein input forward biased (kam R) aur output reverse biased (bahut zyada R) hota hai, isliye r_o / r_i ratio 100 se 1000 ke beech rehta hai.",
-    "shortcutTrick": "Input = FB (low R), Output = RB (high R) ⇒ r_o / r_i ~ 10²–10³."
+    "shortcutTrick": "H = (Φ₀² α²) / R × (1 / 2α) = π² r⁴ B₀² α / (2R).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-30-2016/q19-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-30-2016/q19-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-30-2016/q19-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-30-2016/q19-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q128",
@@ -3401,32 +3345,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-31-2017/q018_prompt.webp"
   },
   {
-    "id": "jee-phy-curr-q130",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2017 (02 Apr Offline) · Q130",
-    "yearTag": "JEE Main 2017 (02 Apr Offline)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of the following statements is false?",
-    "options": [
-      "Kirchhoff's second law represents energy conservation",
-      "Wheatstone bridge is the most sensitive when all the four resistances are of the same order of magnitude",
-      "In a balanced Wheatstone bridge if the cell and the galvanometer are exchanged, the null point is disturbed",
-      "A rheostat can be used as a potential divider"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Kirchhoff's loop law expresses energy conservation (true), Wheatstone bridge is most sensitive when all arms are comparable (true), and a rheostat works as a potential divider (true).",
-      "In a balanced Wheatstone bridge (P/Q = R/S), swapping the battery and galvanometer keeps P/R = Q/S satisfied, so null point is NOT disturbed.",
-      "Therefore, statement (C) is false."
-    ],
-    "hinglishMentorNote": "Balanced Wheatstone bridge mein battery aur galvanometer ko aapas mein badalne par bhi bridge balanced rehta hai—Option C galat kehta hai ki null point bigad jata hai.",
-    "shortcutTrick": "Swapping cell & galvanometer in balanced Wheatstone bridge preserves balance!"
-  },
-  {
     "id": "jee-phy-curr-q131",
     "track": "JEE",
     "subject": "Physics",
@@ -3436,7 +3354,7 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "When a current of 5 mA is passed through a galvanometer having a coil of resistance 15 , it shows full- scale deflection. The value of the resistance to be put in series with the galvanometer to convert it into a voltmeter of range 0 - 10 V is: 3 3",
+    "prompt": "When a current of 5 mA is passed through a galvanometer having a coil of resistance 15 , it shows full- scale deflection. The value of the resistance to be put in series with the galvanometer to convert it into a voltmeter of range 0 - 10 V is:",
     "options": [
       "3 4.005 x 10",
       "3 1.985 x 10",
@@ -3530,7 +3448,8 @@
       "Thus (R1 + R2)/R1 = l2 / l1 ⇒ R2 / R1 = (l2 / l1) - 1 (matching Option D)."
     ],
     "hinglishMentorNote": "Pehli baar sirf R1 balance hota hai (l1) aur dusri baar R1 + R2 dono (l2); toh (R1+R2)/R1 = l2/l1 se ratio seedha mil jata hai.",
-    "shortcutTrick": "R1 ∝ l1, (R1 + R2) ∝ l2 ⇒ R2 / R1 = l2/l1 - 1."
+    "shortcutTrick": "R1 ∝ l1, (R1 + R2) ∝ l2 ⇒ R2 / R1 = l2/l1 - 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-32-2017/q018_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q135",
@@ -3662,7 +3581,8 @@
       "Phase tan φ = (X_L - X_C) / R = 4.875 / 5 ≈ 1 ⇒ φ ≈ 45°."
     ],
     "hinglishMentorNote": "X_L = 8 Ω aur X_C ≈ 3.1 Ω nikalte hi X_L - X_C ≈ 5 Ω = R aa gaya, toh Z = 5√2 ≈ 7 Ω aur tan φ ≈ 1 ⇒ φ = 45°!",
-    "shortcutTrick": "X_L - X_C ≈ 5 Ω = R ⇒ Z ≈ 5√2 ≈ 7 Ω, φ = 45°."
+    "shortcutTrick": "X_L - X_C ≈ 5 Ω = R ⇒ Z ≈ 5√2 ≈ 7 Ω, φ = 45°.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-33-2017/q022_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q140",
@@ -3792,7 +3712,8 @@
       "Matches Option (C) in the official key."
     ],
     "hinglishMentorNote": "P_avg = (E₀I₀/2)cos φ aur wattless current I₀ sin φ = 20/√2 = 10√2 A (peak) ya 10 A (RMS) formula se Option (C) match hota hai.",
-    "shortcutTrick": "P_avg = ½ E₀ I₀ cos φ; Wattless I_peak = I₀ sin φ = 10√2 A."
+    "shortcutTrick": "P_avg = ½ E₀ I₀ cos φ; Wattless I_peak = I₀ sin φ = 10√2 A.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-34-2018/q023_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q145",
@@ -3845,7 +3766,8 @@
       "Total equivalent resistance between A and B evaluates to 2R."
     ],
     "hinglishMentorNote": "Network ki symmetry aur series-parallel reduction se har step simplify hokar net resistance A aur B ke beech 2R aata hai.",
-    "shortcutTrick": "Symmetric R network reduces to R_AB = 2R."
+    "shortcutTrick": "Symmetric R network reduces to R_AB = 2R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q016_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q147",
@@ -3925,7 +3847,14 @@
       "Power gain A_p = A_v × β = β² R_L / R_BE (Option D)."
     ],
     "hinglishMentorNote": "CE amplifier mein current gain ΔI_C/ΔI_B, voltage gain β(R_L/R_BE), aur power gain β²(R_L/R_BE) hota hai.",
-    "shortcutTrick": "A_v = β(R_L/R_BE), A_i = ΔI_C/ΔI_B, A_p = β²(R_L/R_BE)."
+    "shortcutTrick": "A_v = β(R_L/R_BE), A_i = ΔI_C/ΔI_B, A_p = β²(R_L/R_BE).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q028_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q28-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q28-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q28-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q28-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q150",
@@ -4009,7 +3938,14 @@
       "Equilibrium along incline: B² l² v / R = m g sin θ ⇒ v = (mgR sin θ) / (B² l²)."
     ],
     "hinglishMentorNote": "Terminal speed par gravity component (mg sin θ) aur magnetic braking force (B²l²v/R) balance ho jate hain.",
-    "shortcutTrick": "mg sin θ = B² l² v / R ⇒ v = mgR sin θ / (B² l²)."
+    "shortcutTrick": "mg sin θ = B² l² v / R ⇒ v = mgR sin θ / (B² l²).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-36-2018/q021_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-36-2018/q21-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-36-2018/q21-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-36-2018/q21-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-36-2018/q21-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q153",
@@ -4035,7 +3971,8 @@
       "Range = (454 - 12) to (454 + 12) = 442 kHz – 466 kHz."
     ],
     "hinglishMentorNote": "Pehle tank circuit se f_c = 1/(2π√LC) ≈ 454 kHz nikalo; phir sidebands f_c ± 12 kHz yani 442 se 466 kHz hongi.",
-    "shortcutTrick": "f_c = 1/(2π√LC) ≈ 454 kHz ⇒ Sidebands = f_c ± f_m = 442–466 kHz."
+    "shortcutTrick": "f_c = 1/(2π√LC) ≈ 454 kHz ⇒ Sidebands = f_c ± f_m = 442–466 kHz.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-36-2018/q030_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q154",
@@ -4088,7 +4025,14 @@
       "Net equivalent resistance between A and B equals 2R."
     ],
     "hinglishMentorNote": "Network ke symmetric arms ko reduce karne par A aur B ke beech total equivalent resistance 2R aata hai.",
-    "shortcutTrick": "Symmetric R network reduces to R_AB = 2R."
+    "shortcutTrick": "Symmetric R network reduces to R_AB = 2R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-37-2018/q017_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-37-2018/q17-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-37-2018/q17-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-37-2018/q17-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-37-2018/q17-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q156",
@@ -4130,7 +4074,7 @@
     "prompt": "In a common emitter configuration with suitable bias, it is given that R L is the load resistance and R BE is small-signal dynamic resistance (input side). Then, voltage gain, current gain and power gain are given, respectively, by: beta is current gain, I B , I C and I E are respectively base, collector, and emitter currents. R delta I R R",
     "options": [
       "R delta I R beta R L , C , beta 2 L BE delta I B R BE",
-      "R L L delta I E beta beta , 2 R R , BE delta I B R BE",
+      "R L L delta I E beta , 2 R R , BE delta I B R BE",
       "BE delta I B R BE beta 2 R L delta I C R R , BE delta I , beta L B R BE",
       "R BE delta I B R BE 2 R delta I C R beta L , beta 2 L R , BE delta I E R BE"
     ],
@@ -4141,7 +4085,14 @@
       "Power gain A_p = A_v × β = β² R_L / R_BE (Option A)."
     ],
     "hinglishMentorNote": "CE configuration mein voltage gain β(R_L/R_BE), current gain ΔI_C/ΔI_B aur power gain β²(R_L/R_BE) hota hai.",
-    "shortcutTrick": "A_v = β R_L/R_BE, A_i = ΔI_C/ΔI_B, A_p = β² R_L/R_BE."
+    "shortcutTrick": "A_v = β R_L/R_BE, A_i = ΔI_C/ΔI_B, A_p = β² R_L/R_BE.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-37-2018/q028_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-37-2018/q28-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-37-2018/q28-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-37-2018/q28-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-37-2018/q28-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q158",
@@ -4179,7 +4130,7 @@
     "yearTag": "JEE Main 2018 (16 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A galvanometer with its coil resistance 25 requires a current of 1 mA for its full deflection. In order to construct an ammeter to read up to a current of 2 A the approximate value of the shunt resistance should be: -2 -3",
+    "prompt": "A galvanometer with its coil resistance 25 requires a current of 1 mA for its full deflection. In order to construct an ammeter to read up to a current of 2 A the approximate value of the shunt resistance should be:",
     "options": [
       "-2 1.25 x 10",
       "-3 2.5 x 10",
@@ -4219,34 +4170,8 @@
       "Because R >> G, required shunt for half deflection S ≈ G ≈ 110 Ω."
     ],
     "hinglishMentorNote": "9 div par current 540 μA hai, toh 6 V / (11 kΩ + G) = 540 μA se G ≈ 111 Ω nikalta hai; R >> G hone se S ≈ G ≈ 110 Ω.",
-    "shortcutTrick": "G = (V / I) - R = (6 / 540μA) - 11000 ≈ 111 Ω ⇒ S ≈ 110 Ω."
-  },
-  {
-    "id": "jee-phy-curr-q161",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q161",
-    "yearTag": "JEE Main 2018 (16 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "In the given circuit the current through zener diode is:",
-    "options": [
-      "3. 3 mA",
-      "2. 5 mA",
-      "5. 5 mA",
-      "6. 7 mA"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Open-circuit voltage across R2 (1500 Ω) is 15 × (1500/2000) = 11.25 V > V_Z (10 V), so Zener is in breakdown.",
-      "I_R1 = (15 - 10) / 500 = 10 mA; I_R2 = 10 / 1500 = 6.67 mA.",
-      "Zener current I_Z = I_R1 - I_R2 = 10 - 6.67 = 3.33 mA ≈ 3.3 mA."
-    ],
-    "hinglishMentorNote": "Zener par 10 V fix hai: R1 se 10 mA aa raha hai aur R2 mein 6.67 mA ja raha hai, toh bacha 3.3 mA Zener se jayega.",
-    "shortcutTrick": "I_Z = (15-10)/500 - 10/1500 = 10 - 6.67 = 3.3 mA.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-38-2018/q029_prompt.webp"
+    "shortcutTrick": "G = (V / I) - R = (6 / 540μA) - 11000 ≈ 111 Ω ⇒ S ≈ 110 Ω.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-38-2018/q019_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q162",
@@ -4266,7 +4191,8 @@
       "3.3 V corresponds to choice (1), so numerical answer = 1."
     ],
     "hinglishMentorNote": "Parallel branches mein nodal/Millman formula lagakar V_ab ≈ 3.3 V milta hai jo choice (1) hai, isliye answer 1 hai.",
-    "shortcutTrick": "V_ab = Σ(E_i/r_i) / Σ(1/r_i) ≈ 3.3 V ⇒ Choice (1) ⇒ Answer: 1."
+    "shortcutTrick": "V_ab = Σ(E_i/r_i) / Σ(1/r_i) ≈ 3.3 V ⇒ Choice (1) ⇒ Answer: 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q017_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q163",
@@ -4306,7 +4232,8 @@
       "t = τ ln 2 = (L/R) ln 2 = (20/10) ln 2 = 2 ln 2 (Choice 2 ⇒ Answer: 2)."
     ],
     "hinglishMentorNote": "I²R = LI(dI/dt) rakhne par 1 - e^(-t/τ) = e^(-t/τ) aata hai, matlab t = (L/R)ln 2 = 2 ln 2 (choice 2).",
-    "shortcutTrick": "P_R = P_L at t = (L/R) ln 2 = 2 ln 2 ⇒ Choice (2) ⇒ Answer: 2."
+    "shortcutTrick": "P_R = P_L at t = (L/R) ln 2 = 2 ln 2 ⇒ Choice (2) ⇒ Answer: 2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q021_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q165",
@@ -4327,26 +4254,6 @@
     ],
     "hinglishMentorNote": "sin θ = 1/2 (30°) se sin θ = 1 (90°) jaane mein 60° (π/3) lagta hai; ω = 100π se divide karne par 3.33 ms (choice 4) milta hai.",
     "shortcutTrick": "t = (π/2 - π/6) / (100π) = 1/300 s = 3.33 ms ⇒ Choice (4) ⇒ Answer: 4."
-  },
-  {
-    "id": "jee-phy-curr-q166",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q166",
-    "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "The reverse break down voltage of a Zener diode is 5.6 V in the given circuit. The current I through the Zener is: (1) 10 m A (2) 7 m A (3) 17 m A (4) 15 m A",
-    "numericalAnswer": "1",
-    "solutionSteps": [
-      "Voltage across Zener and parallel load is clamped at V_Z = 5.6 V.",
-      "Series resistor current I_s = (9 - 5.6)/200 = 17 mA; load current I_L = 5.6/800 = 7 mA.",
-      "Zener current I_Z = I_s - I_L = 17 - 7 = 10 mA (Choice 1 ⇒ Answer: 1)."
-    ],
-    "hinglishMentorNote": "Zener ke across 5.6 V constant hai: series resistor se 17 mA aaya, load mein 7 mA gaya, toh Zener mein 10 mA (choice 1) jayega.",
-    "shortcutTrick": "I_Z = I_series - I_load = 17 - 7 = 10 mA ⇒ Choice (1) ⇒ Answer: 1."
   },
   {
     "id": "jee-phy-curr-q167",
@@ -4532,7 +4439,8 @@
       "Net force = F_near - F_far = μ₀ I1 I2 / (4π) (repulsive)."
     ],
     "hinglishMentorNote": "Loop ki upar-niche wali sides par forces cancel hoti hain; paas wali side (distance a) par repulsion zyada aur door wali (2a) par attraction aadha hota hai.",
-    "shortcutTrick": "F_net = (μ₀ I1 I2 a / 2π)(1/a - 1/2a) = μ₀ I1 I2 / (4π) (Repulsive)."
+    "shortcutTrick": "F_net = (μ₀ I1 I2 a / 2π)(1/a - 1/2a) = μ₀ I1 I2 / (4π) (Repulsive).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-41-2019/q021_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q174",
@@ -4544,7 +4452,7 @@
     "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A metal wire of resistance 3 is elongated to make a uniform wire of double its previous length. This new wire is now bent and the ends joined to make a circle. If two points on this circle make an angle 60 o at the center, the equivalent resistance between these two points will be: 5 12",
+    "prompt": "A metal wire of resistance 3 is elongated to make a uniform wire of double its previous length. This new wire is now bent and the ends joined to make a circle. If two points on this circle make an angle 60 o at the center, the equivalent resistance between these two points will be:",
     "options": [
       "5 3",
       "12 5",
@@ -4596,7 +4504,7 @@
     "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A moving coil galvanometer has a coil with 175 turns and area 1 cm . It uses a torsion band of torsion constant -6 o 10 N m/rad The coil is placed in a magnetic field B parallel to its plane. The coil deflects by 1 for a current of 1 mA The value of B (in tesla) is approximately: -2 -4",
+    "prompt": "A moving coil galvanometer has a coil with 175 turns and area 1 cm . It uses a torsion band of torsion constant -6 o 10 N m/rad The coil is placed in a magnetic field B parallel to its plane. The coil deflects by 1 for a current of 1 mA The value of B (in tesla) is approximately:",
     "options": [
       "-2 10",
       "-4 10",
@@ -4622,17 +4530,17 @@
     "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A very long solenoid of radius R is carrying current I(t) = kte (k > 0), as a function of time (t >= 0). Counterclockwise current is taken to be positive. A circular conducting coil of radius 2R is placed in the equitorial plane of the solenoid and concentric with the solenoid. The current induced in the outer coil is correctly depicted, as a function of time, by:",
+    "prompt": "A very long solenoid of radius $R$ is carrying current $I(t) = k t e^{-t}$ ($k > 0$) as a function of time ($t \\ge 0$). Counterclockwise current is taken to be positive. A circular conducting coil of radius $2R$ is placed in the equatorial plane of the solenoid and concentric with the solenoid. The current induced in the outer coil is correctly depicted, as a function of time, by:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "Positive for $0 \\le t < 1$, zero at $t = 1$, and negative decaying asymptotically to $0$ for $t > 1$",
+      "Negative for $0 \\le t < 1$, zero at $t = 1$, and positive decaying asymptotically to $0$ for $t > 1$",
+      "Starts from $0$ at $t = 0$, remains positive for all $t > 0$, reaches a maximum at $t = 1$, and decays to $0$",
+      "Starts from a negative value at $t = 0$ and increases monotonically toward $0$ without changing sign"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Flux through outer coil Φ ∝ I(t) = k t e^(-t), so induced emf e = -dΦ/dt ∝ -dI/dt = -k(1 - t)e^(-t).",
-      "For 0 < t < 1, e is negative (clockwise); at t = 1, e = 0; for t > 1, e becomes positive (counterclockwise) and decays to zero.",
+      "Flux through the outer coil $\\Phi \\propto I(t) = k t e^{-t}$, so the induced emf $e = -\\frac{d\\Phi}{dt} \\propto -\\frac{dI}{dt} = -k(1 - t)e^{-t}$.",
+      "For $0 \\le t < 1$, $e$ is negative (clockwise); at $t = 1$, $e = 0$; for $t > 1$, $e$ becomes positive (counterclockwise) and decays to $0$ as $t \\to \\infty$.",
       "This sign-reversing graph matches Option (B)."
     ],
     "hinglishMentorNote": "I(t) = kte^(-t) pehle badhta hai (t < 1) phir ghatta hai (t > 1), toh Lenz law se induced current t=1 par sign badal kar positive ho jayega.",
@@ -4933,33 +4841,8 @@
       "x = I1 d / (I1 ± I2) (Option A)."
     ],
     "hinglishMentorNote": "Wire C par zero force tab hogi jab A aur B ke magnetic fields cancel hon: I1/x = I2/|d-x| se x = I1·d / (I1 ± I2) aata hai.",
-    "shortcutTrick": "Zero net B: I1 / |x| = I2 / |d - x| ⇒ x = I1 d / (I1 ± I2)."
-  },
-  {
-    "id": "jee-phy-curr-q189",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 1) · Q189",
-    "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "An NPN transistor operates as a common emitter amplifier, with a power gain of 60 dB . The input circuit resistance is 100 and the output load resistance is 10 k . The common emitter current gain beta is: 2 2",
-    "options": [
-      "2 6 x 10",
-      "2 10",
-      "4 10",
-      "60"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Power gain in dB: 10 log10(A_p) = 60 ⇒ A_p = 10^6.",
-      "For CE amplifier, A_p = β² (R_L / R_in) = β² × (10000 / 100) = 100 β².",
-      "100 β² = 10^6 ⇒ β² = 10^4 ⇒ β = 10^2 = 100."
-    ],
-    "hinglishMentorNote": "60 dB matlab power gain 10^6 hai! Ab A_p = β²(R_L/R_in) = 100 β² = 10^6 rakhne se β = 10² aa jayega.",
-    "shortcutTrick": "60 dB = 10^6 = β²(R_L/R_in) ⇒ β² = 10^4 ⇒ β = 10²."
+    "shortcutTrick": "Zero net B: I1 / |x| = I2 / |d - x| ⇒ x = I1 d / (I1 ± I2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-45-2019/q019_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q190",
@@ -5024,7 +4907,7 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Space between two concentric conducting spheres of radii a and b ( b > a ) is filled with a medium of resistivity . The resistance between the two spheres will be: 1 1 1 1",
+    "prompt": "Space between two concentric conducting spheres of radii a and b ( b > a ) is filled with a medium of resistivity . The resistance between the two spheres will be:",
     "options": [
       "1 1 + 4 pi a b",
       "1 1 + 2 pi a b",
@@ -5065,33 +4948,6 @@
     ],
     "hinglishMentorNote": "Coil aur battery ke resistances add karke R = 1 Ω aur τ = 0.01 s nikalo; 80% current par t = τ ln 5 = 0.016 s aata hai.",
     "shortcutTrick": "80% growth ⇒ t = (L/R) ln 5 = 0.01 × 1.6 = 0.016 s."
-  },
-  {
-    "id": "jee-phy-curr-q194",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 2) · Q194",
-    "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The figure represents a voltage regulator circuit using a Zener diode. The breakdown voltage of the Zener diode is 6 V and the load resistance is, R L = 4 k . The series resistance of the circuit is R i = 1 k . If the battery voltage V B varies from 8 V to 16 V , what are the minimum and maximum values of the current through Zener diode?",
-    "options": [
-      "0.5 m A ; 6 m A",
-      "1 m A ; 8.5 m A",
-      "0.5 m A ; 8.5 m A",
-      "1.5 m A ; 8.5 m A"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Load current stays constant at I_L = V_Z / R_L = 6 / 4000 = 1.5 mA.",
-      "At V_B(min) = 8 V: I_R = (8 - 6)/1000 = 2 mA ⇒ I_Z(min) = 2 - 1.5 = 0.5 mA.",
-      "At V_B(max) = 16 V: I_R = (16 - 6)/1000 = 10 mA ⇒ I_Z(max) = 10 - 1.5 = 8.5 mA."
-    ],
-    "hinglishMentorNote": "Load current 6V/4kΩ = 1.5 mA hamesha fix rahega; bas 8 V aur 16 V par series current (2 mA aur 10 mA) se 1.5 mA ghata do.",
-    "shortcutTrick": "I_Z = (V_B - 6)/1k - 1.5 mA ⇒ Min = 0.5 mA, Max = 8.5 mA.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-46-2019/q030_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q195",
@@ -5182,7 +5038,7 @@
     "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A potentiometer wire AB having length L and resistance 12 r is joined to a cell D of emf and internal resistance r . A cell C having EMF /2 and internal resistance 3 r is connected. The length AJ , at which the galvanometer, as shown in the figure, shows no deflection is 5 11",
+    "prompt": "A potentiometer wire AB having length L and resistance 12 r is joined to a cell D of emf and internal resistance r . A cell C having EMF /2 and internal resistance 3 r is connected. The length AJ , at which the galvanometer, as shown in the figure, shows no deflection is:",
     "options": [
       "5 12 L",
       "11 24 L",
@@ -5196,7 +5052,8 @@
       "(AJ / L) × (12/13)ε = ε/2 ⇒ AJ = (13/24) L."
     ],
     "hinglishMentorNote": "Wire AB par voltage (12/13)ε hai; ab humein ε/2 balance karna hai (3r ignore karo kyunki null point hai), toh length (13/24)L hogi.",
-    "shortcutTrick": "AJ / L = (ε/2) / [(12/13)ε] = 13 / 24."
+    "shortcutTrick": "AJ / L = (ε/2) / [(12/13)ε] = 13 / 24.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-47-2019/q030_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q199",
@@ -5222,7 +5079,8 @@
       "1/(0.95 R) = 1/R + 1/R_V ⇒ 1/R_V = (0.05/0.95)/R ⇒ R_V = 19 R = 19 × 30 = 570 Ω."
     ],
     "hinglishMentorNote": "Voltmeter parallel mein hone se R_measured = R||R_V hota hai; 5% kam matlab R_V = 19 R = 19 × 30 = 570 Ω!",
-    "shortcutTrick": "R||R_V = (1 - 1/20)R ⇒ R_V = 19 R = 570 Ω."
+    "shortcutTrick": "R||R_V = (1 - 1/20)R ⇒ R_V = 19 R = 570 Ω.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-48-2019/q019_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q200",
@@ -5261,7 +5119,7 @@
     "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A current of 2 mA was passed through an unknown resistor which dissipated a power of 4.4 W. Dissipated power when an ideal power supply of 11 V is connected across it is: 5 -3",
+    "prompt": "A current of 2 mA was passed through an unknown resistor which dissipated a power of 4.4 W. Dissipated power when an ideal power supply of 11 V is connected across it is:",
     "options": [
       "5 11 x 10 W",
       "-3 11 x 10 W",
@@ -5276,33 +5134,6 @@
     ],
     "hinglishMentorNote": "Pehle P = I^2 R se resistor R nikalo, phir same R par naya power P' = V^2/R laga do.",
     "shortcutTrick": "P' = V^2 / (P1 / I^2) = (V I)^2 / P1."
-  },
-  {
-    "id": "jee-phy-curr-q202",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 2) · Q202",
-    "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "For the circuit shown below, the current through the Zener diode is",
-    "options": [
-      "zero.",
-      "5 mA .",
-      "9 mA .",
-      "14 mA ."
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Series current I_S = (120 - 50) / 5 k-ohm = 14 mA.",
-      "Load current I_L = 50 / 10 k-ohm = 5 mA.",
-      "Zener current I_Z = I_S - I_L = 14 - 5 = 9 mA. Answer: Option (C)."
-    ],
-    "hinglishMentorNote": "Zener breakdown mein output 50 V fix rehta hai; total source current mein se load current minus karo.",
-    "shortcutTrick": "I_Z = (V_in - V_Z)/R_s - V_Z/R_L.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-48-2019/q029_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q203",
@@ -5382,33 +5213,6 @@
     "hinglishMentorNote": "Inductor current ko achanak zero nahi hone deta; pehle growth curve aur phir same direction mein decay curve milega.",
     "shortcutTrick": "LR circuit: exponential rise during charging, continuous exponential decay during shorting.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-49-2019/q021_prompt.webp"
-  },
-  {
-    "id": "jee-phy-curr-q206",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 1) · Q206",
-    "yearTag": "JEE Main 2019 (11 Jan Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "In the given circuit the current through Zener Diode is close to:",
-    "options": [
-      "0.0 mA",
-      "6.7 mA",
-      "4.0 mA",
-      "6.0 mA"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Without Zener, voltage across 1500 ohm is V_th = 12 x 1500 / (500 + 1500) = 9 V.",
-      "Since V_th (9 V) < V_Z (10 V), the Zener diode does not enter breakdown.",
-      "Hence current through Zener diode = 0.0 mA. Answer: Option (A)."
-    ],
-    "hinglishMentorNote": "Hamesha pehle Zener hata ke open-circuit voltage check karo; 9 V < 10 V hai to Zener ON hi nahi hoga.",
-    "shortcutTrick": "If V_open < V_Z, Zener is OFF => I_Z = 0.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-49-2019/q028_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q207",
@@ -5596,7 +5400,8 @@
       "Third step R3 = (20 - 10)/10^-3 = 10000 ohm. Answer: Option (D)."
     ],
     "hinglishMentorNote": "Multi-range voltmeter mein har agle range ke liye delta-V / I_g extra series resistance jodte hain.",
-    "shortcutTrick": "R1 = V1/I_g - G; R2 = (V2 - V1)/I_g; R3 = (V3 - V2)/I_g."
+    "shortcutTrick": "R1 = V1/I_g - G; R2 = (V2 - V1)/I_g; R3 = (V3 - V2)/I_g.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-51-2019/q018_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q214",
@@ -5622,34 +5427,8 @@
       "Induced current I = E / R_eq ≈ 170 uA. Answer: Option (D)."
     ],
     "hinglishMentorNote": "Magnetic field mein enter karte waqt sirf leading edge par motional emf E = BLv banta hai, phir I = E/R_eq nikalo.",
-    "shortcutTrick": "I = (B L v) / R_total."
-  },
-  {
-    "id": "jee-phy-curr-q215",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 1) · Q215",
-    "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The transfer characteristic curve of a transistor, having input and output resistance 100 and 100 k respectively, is shown in the figure. The voltage and power gain, are respectively: 4 6 4 6",
-    "options": [
-      "4 6 5 x 10 , 2.5 x 10",
-      "4 6 2.5 x 10 , 2.5 x 10",
-      "4 6 5 x 10 , 5 x 10",
-      "4 5 5 x 10 , 5 x 10"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "From the transfer curve slope, current gain beta = delta I_c / delta I_b = 50.",
-      "Voltage gain A_v = beta (R_out / R_in) = 50 x (100 k-ohm / 100 ohm) = 5 x 10^4.",
-      "Power gain A_p = A_v x beta = (5 x 10^4) x 50 = 2.5 x 10^6. Answer: Option (A)."
-    ],
-    "hinglishMentorNote": "Transfer curve ka slope beta deta hai, phir A_v = beta*(R_out/R_in) aur A_p = beta*A_v lagao.",
-    "shortcutTrick": "A_v = beta (R_o/R_i), A_p = beta^2 (R_o/R_i).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-51-2019/q030_prompt.webp"
+    "shortcutTrick": "I = (B L v) / R_total.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-51-2019/q022_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q216",
@@ -5701,7 +5480,8 @@
       "Using e ≈ 2.7: q = EL / (2.7 R^2). Answer: Option (D)."
     ],
     "hinglishMentorNote": "Charge nikalne ke liye I(t) ko t = 0 se t = L/R (1 time constant) tak integrate karo.",
-    "shortcutTrick": "Charge in LR circuit in t = tau = L/R: q = (E L) / (e R^2)."
+    "shortcutTrick": "Charge in LR circuit in t = tau = L/R: q = (E L) / (e R^2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-52-2019/q021_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q218",
@@ -5727,7 +5507,8 @@
       "Solving the current-divider KVL equation gives G = 22 ohm. Answer: Option (B)."
     ],
     "hinglishMentorNote": "K2 band karne par R2 aur G parallel mein aate hain aur current divide hota hai; theta0/5 condition se G milta hai.",
-    "shortcutTrick": "Use I_g = (I_total * R2) / (G + R2) = I1 / 5."
+    "shortcutTrick": "Use I_g = (I_total * R2) / (G + R2) = I1 / 5.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-53-2019/q016_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q219",
@@ -5795,10 +5576,10 @@
     "difficulty": "Moderate",
     "prompt": "The output of the given logic circuit is:",
     "options": [
-      "- A B",
-      "- A B",
+      "−",
+      "− A B A B",
       "AB + AB",
-      "- - A B + A B"
+      "− − A B + A B"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -5834,7 +5615,8 @@
       "Thus sqrt(l) / sqrt(1) = 1/2 => l = 0.25 m. Answer: Option (D)."
     ],
     "hinglishMentorNote": "Non-uniform wire mein dR/dl ko integrate karke R(l) nikalo; balance par R_AP = R_PB hoga.",
-    "shortcutTrick": "If R(l) ∝ sqrt(l), midpoint resistance occurs at l = L/4 = 0.25 m."
+    "shortcutTrick": "If R(l) ∝ sqrt(l), midpoint resistance occurs at l = L/4 = 0.25 m.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-53-2019/q030_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q223",
@@ -5940,7 +5722,8 @@
       "Total phase difference between I1 and I2 is phi1 + phi2 = 150 deg. Answer: Option (D)."
     ],
     "hinglishMentorNote": "Inductive branch mein current voltage se lag karta hai aur capacitive branch mein lead, isliye phase angles add honge.",
-    "shortcutTrick": "Delta_phi = tan^-1(wL/R1) + tan^-1(1/(wCR2))."
+    "shortcutTrick": "Delta_phi = tan^-1(wL/R1) + tan^-1(1/(wCR2)).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-54-2019/q021_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q227",
@@ -6067,7 +5850,14 @@
       "Answer: Option (A)."
     ],
     "hinglishMentorNote": "Rotating loop mein peak emf E0 = BAw hota hai aur average power ke liye E_rms^2 / R = E0^2 / (2R) use karte hain.",
-    "shortcutTrick": "P_avg = (B A w)^2 / (2R), with A = pi a b."
+    "shortcutTrick": "P_avg = (B A w)^2 / (2R), with A = pi a b.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-57-2020/q010_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q10-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q10-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q10-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q10-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q232",
@@ -6325,7 +6115,14 @@
       "Taking ln: t = (L/R) ln[sqrt(n) / (sqrt(n) - 1)]. Answer: Option (A)."
     ],
     "hinglishMentorNote": "Inductor energy I^2 ke proportional hoti hai, isliye energy 1/n hone par current I0/sqrt(n) hoga.",
-    "shortcutTrick": "U = U_max/n => I = I0/sqrt(n) => t = (L/R) ln(sqrt(n)/(sqrt(n)-1))."
+    "shortcutTrick": "U = U_max/n => I = I0/sqrt(n) => t = (L/R) ln(sqrt(n)/(sqrt(n)-1)).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-60-2020/q016_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-60-2020/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-60-2020/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-60-2020/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-60-2020/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q242",
@@ -6398,7 +6195,8 @@
       "Answer: Option (D)."
     ],
     "hinglishMentorNote": "Figure of merit ka matlab hota hai 1 division deflection ke liye kitna current chahiye: k = I / theta.",
-    "shortcutTrick": "k = I / theta."
+    "shortcutTrick": "k = I / theta.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-62-2020/q013_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q245",
@@ -6445,7 +6243,8 @@
       "Substituting I = 1 A and dI/dt = -100 A/s yields V_P - V_Q = 33 V. Answer: 33."
     ],
     "hinglishMentorNote": "Current ghat raha hai (dI/dt < 0), isliye inductor current ko support karega; KVL mein sign ka dhyaan rakhna.",
-    "shortcutTrick": "Decreasing I => inductor acts like battery aiding current (+L |dI/dt|)."
+    "shortcutTrick": "Decreasing I => inductor acts like battery aiding current (+L |dI/dt|).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-63-2020/q025_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q247",
@@ -6578,7 +6377,8 @@
       "Evaluating with e^2 = 7.389 yields ratio ≈ 1.06. Answer: Option (A)."
     ],
     "hinglishMentorNote": "LR growth formula I = I_max (1 - e^(-t/tau)) lagao; t = 40 s par current apni steady value I_max par pahunch chuka hota hai.",
-    "shortcutTrick": "tau = L/R; use I(t) = (E/R)(1 - e^(-t/tau))."
+    "shortcutTrick": "tau = L/R; use I(t) = (E/R)(1 - e^(-t/tau)).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-66-2020/q016_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q252",
@@ -6750,7 +6550,14 @@
       "Answer: Option (A)."
     ],
     "hinglishMentorNote": "Time constant t_c = L/R tak flow hone wala charge I(t) ko 0 se L/R tak integrate karke nikalte hain.",
-    "shortcutTrick": "q(t = L/R) = E L / (e R^2)."
+    "shortcutTrick": "q(t = L/R) = E L / (e R^2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-68-2020/q015_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-68-2020/q15-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-68-2020/q15-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-68-2020/q15-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-68-2020/q15-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q259",
@@ -6871,7 +6678,8 @@
       "Since X_C > X_L, current leads V by 90 deg: I(t) = 0.52 cos(314 t). Answer: Option (A)."
     ],
     "hinglishMentorNote": "X_C (31.85 ohm) > X_L (12.56 ohm) hai, isliye circuit capacitive hai aur current sin se 90 deg lead karke cos ban jayega.",
-    "shortcutTrick": "Pure LC with X_C > X_L: I = [V0/(X_C - X_L)] cos(wt)."
+    "shortcutTrick": "Pure LC with X_C > X_L: I = [V0/(X_C - X_L)] cos(wt).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-70-2020/q014_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q264",
@@ -7028,18 +6836,17 @@
     "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A conducting wire of length l , area of crosssection A and electric resistivity is connected between the terminals of a battery. A potential difference V is developed between its ends, causing an electric current. If the length of the wire of the same material is doubled and the area of cross-section is halved, the resultant current would be___",
+    "prompt": "A conducting wire of length $l$, area of cross-section $A$, and electric resistivity $\\rho$ is connected between the terminals of a battery. A potential difference $V$ is developed between its ends, causing an electric current $I$. If the length of the wire of the same material is doubled and the area of cross-section is halved, the resultant current would be:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "$\\frac{I}{4}$",
+      "$\\frac{3I}{4}$",
+      "$4I$",
+      "$\\frac{I}{2}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Resistance R = rho l / A; when l -> 2l and A -> A/2, R' = rho(2l)/(A/2) = 4R.",
-      "Since potential difference V is constant, resultant current I' = V / R' = V / (4R) = I / 4.",
-      "Answer: Option (A)."
+      "The initial resistance of the wire is $R = \\frac{\\rho l}{A}$. When $l \\to 2l$ and $A \\to \\frac{A}{2}$, the new resistance is $R' = \\frac{\\rho(2l)}{A/2} = 4R$.",
+      "Since the potential difference $V$ across the battery remains constant, the resultant current is $I' = \\frac{V}{R'} = \\frac{V}{4R} = \\frac{I}{4}$."
     ],
     "hinglishMentorNote": "Length double aur area aadha karne se resistance 4 guna badh jata hai, isliye current 1/4 ho jayega.",
     "shortcutTrick": "R' = (2 / 0.5) R = 4R => I' = I / 4."
@@ -7309,7 +7116,8 @@
       "Answer: Option (D)."
     ],
     "hinglishMentorNote": "Pure R mein 0 phase, pure L mein current pi/2 lag karta hai aur pure C mein pi/2 lead karta hai.",
-    "shortcutTrick": "CIVIL: In C, I leads V; in L, V leads I."
+    "shortcutTrick": "CIVIL: In C, I leads V; in L, V leads I.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-75-2021/q015_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q282",
@@ -7435,7 +7243,8 @@
       "Thus x = 2. Answer: 2."
     ],
     "hinglishMentorNote": "t = 0 par capacitor ek 10 V battery ki tarah behave karega; I = V0 / R se 2 uA current aayega.",
-    "shortcutTrick": "At t = 0: I = Q / (C R)."
+    "shortcutTrick": "At t = 0: I = Q / (C R).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-76-2021/q028_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q287",
@@ -7455,27 +7264,8 @@
       "Voltage across 10 ohm resistor evaluates to V_10 = 10 x I_10 = 70 V. Answer: 70."
     ],
     "hinglishMentorNote": "Network ko series-parallel se reduce karke 10 ohm branch ka current nikalo, phir V = I * 10 = 70 V aa jayega.",
-    "shortcutTrick": "Use voltage divider or nodal analysis to get V_10 directly."
-  },
-  {
-    "id": "jee-phy-curr-q288",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 1) · Q288",
-    "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "An npn transistor operates as a common emitter amplifier with a power gain of 10 . The input circuit resistance is 100 and the output load resistance is 10 k . The common emitter current gain beta will be (Round off to the Nearest Integer)",
-    "numericalAnswer": "100",
-    "solutionSteps": [
-      "Power gain A_p = beta^2 (R_L / R_in).",
-      "10^6 = beta^2 x (10000 / 100) = 100 beta^2 => beta^2 = 10^4 => beta = 100.",
-      "Answer: 100."
-    ],
-    "hinglishMentorNote": "CE amplifier mein power gain beta^2 * (R_out / R_in) hota hai; values rakhte hi beta = 100 milega.",
-    "shortcutTrick": "beta = sqrt(A_p * R_in / R_L)."
+    "shortcutTrick": "Use voltage divider or nodal analysis to get V_10 directly.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-76-2021/q029_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q289",
@@ -7641,7 +7431,8 @@
       "C = 1/(w X_C) = 1/(300 x 10) = (1/3) x 10^-3 F => x = 3. Answer: 3."
     ],
     "hinglishMentorNote": "Current 45 deg lead karta hai matlab X_C - X_L = R; yahan se X_C = 10 ohm aur C mil jayega.",
-    "shortcutTrick": "Leading by 45 deg => X_C = X_L + R."
+    "shortcutTrick": "Leading by 45 deg => X_C = X_L + R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-78-2021/q028_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q296",
@@ -7688,7 +7479,8 @@
       "Answer: 10."
     ],
     "hinglishMentorNote": "Switches S1 aur S2 band karne par same potential wale points connect ho jate hain; parallel combinations reduce karo.",
-    "shortcutTrick": "Mark equipotential nodes after closing switches, then simplify parallel pairs."
+    "shortcutTrick": "Mark equipotential nodes after closing switches, then simplify parallel pairs.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-79-2021/q025_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q298",
@@ -7714,7 +7506,8 @@
       "R = rho_eff (L/A) = 1.03 x 10^-8 x (0.25 / 3 x 10^-6) ≈ 0.858 m-ohm. Answer: Option (D)."
     ],
     "hinglishMentorNote": "Dono rods parallel mein judi hain, isliye 1/R = 1/R_Cu + 1/R_Al lagakar equivalent resistance nikalo.",
-    "shortcutTrick": "Parallel combination: R_eq = (rho1*rho2/(rho1+rho2)) * (L/A)."
+    "shortcutTrick": "Parallel combination: R_eq = (rho1*rho2/(rho1+rho2)) * (L/A).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q010_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q299",
@@ -7767,7 +7560,8 @@
       "wL < 1/(wC) => X_C > X_L, so current leads emf: (c)-(iv). Answer: Option (A)."
     ],
     "hinglishMentorNote": "X_L > X_C matlab inductive (lag), X_C > X_L matlab capacitive (lead), aur X_L = X_C matlab resonance.",
-    "shortcutTrick": "X_L > X_C: lag; X_L < X_C: lead; X_L = X_C: in-phase & max current."
+    "shortcutTrick": "X_L > X_C: lag; X_L < X_C: lead; X_L = X_C: in-phase & max current.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q014_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q301",
@@ -7787,28 +7581,8 @@
       "Thus E = 1.5 V = 15 / 10 V => x = 15. Answer: 15."
     ],
     "hinglishMentorNote": "Dono load resistances par V = ER/(R + r) ki do equations banao; r = 1 ohm aur E = 1.5 V mil jayega.",
-    "shortcutTrick": "r = R1*R2*(V1 - V2) / (V2*R1 - V1*R2) when V = ER/(R+r)."
-  },
-  {
-    "id": "jee-phy-curr-q302",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2021 (22 Jul Shift 1) · Q302",
-    "yearTag": "JEE Main 2021 (22 Jul Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "In a given circuit diagram, a 5 V zener diode along with a series resistance is connected across a 50 V power supply. The minimum value of the resistance required, if the maximum zener current is 90 mA will be .",
-    "numericalAnswer": "500",
-    "solutionSteps": [
-      "Minimum R occurs when load current I_L = 0 and all current goes through Zener (I_Z,max = 90 mA).",
-      "R_min = (V_in - V_Z) / I_Z,max = (50 - 5) / (90 x 10^-3) = 45 / 0.09 = 500 ohm.",
-      "Answer: 500."
-    ],
-    "hinglishMentorNote": "Maximum Zener current ke liye saara source current Zener se guzrega, isliye R_min = (V_in - V_Z)/I_Zmax.",
-    "shortcutTrick": "R_min = (V_in - V_Z) / I_Zmax.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q030_prompt.webp"
+    "shortcutTrick": "r = R1*R2*(V1 - V2) / (V2*R1 - V1*R2) when V = ER/(R+r).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q028_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q303",
@@ -7881,7 +7655,8 @@
       "Answer: 2000."
     ],
     "hinglishMentorNote": "Resonance par quality factor Q = w0 L / R hota hai; values put karte hi 6.28 cancel ho jata hai.",
-    "shortcutTrick": "Q = (2 pi f0 L) / R."
+    "shortcutTrick": "Q = (2 pi f0 L) / R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-81-2021/q026_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q306",
@@ -7901,7 +7676,8 @@
       "Answer: 25."
     ],
     "hinglishMentorNote": "Pehle diode forward ya reverse biased hai check karo, phir 2 k-ohm par voltage nikal kar I = V/R lagao.",
-    "shortcutTrick": "Check diode state first, then I = V_branch / R."
+    "shortcutTrick": "Check diode state first, then I = V_branch / R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-81-2021/q029_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q307",
@@ -8075,7 +7851,8 @@
       "Answer: 1."
     ],
     "hinglishMentorNote": "Potentiometer ka basic rule hai E ∝ l; dono balancing lengths ka ratio hi emfs ka ratio dega.",
-    "shortcutTrick": "E1 / E2 = l1 / l2."
+    "shortcutTrick": "E1 / E2 = l1 / l2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-83-2021/q027_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q314",
@@ -8101,7 +7878,8 @@
       "I_rms = V_rms / R = 220 / 110 = 2 A. Answer: Option (B)."
     ],
     "hinglishMentorNote": "Dono cases mein 45 deg angle ka matlab hai X_L = R aur X_C = R, yaani poora LCR circuit resonance par hai.",
-    "shortcutTrick": "X_L = R and X_C = R => Z = R => I = V/R."
+    "shortcutTrick": "X_L = R and X_C = R => Z = R => I = V/R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-84-2021/q013_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q315",
@@ -8209,7 +7987,8 @@
       "Comparing with x / 100 mA gives x = 74. Answer: 74."
     ],
     "hinglishMentorNote": "Time constant tau = L/R = 1 us hai; ek tau ke baad decaying current I0 * e^-1 = 2 * 0.37 = 0.74 mA hoga.",
-    "shortcutTrick": "At t = tau: I_decay = (V/R) * e^-1."
+    "shortcutTrick": "At t = tau: I_decay = (V/R) * e^-1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-85-2021/q029_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q320",
@@ -8221,7 +8000,7 @@
     "yearTag": "JEE Main 2021 (25 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In the given potentiometer circuit arrangement, the balancing length AC is measured to be 250 cm . When the galvanometer connection is shifted from point (1) to point (2) in the given diagram, the balancing length becomes 400 cm . The ratio of the emf of two cells 1 is: 2 5 8",
+    "prompt": "In the given potentiometer circuit arrangement, the balancing length AC is measured to be 250 cm . When the galvanometer connection is shifted from point (1) to point (2) in the given diagram, the balancing length becomes 400 cm . The ratio of the emf of two cells 1 is:",
     "options": [
       "5 3",
       "8 5",
@@ -8235,7 +8014,8 @@
       "Solving gives E1 / E2 = 250 / (400 - 250) = 250 / 150 = 5 / 3. Answer: Option (A)."
     ],
     "hinglishMentorNote": "Position 1 par sirf E1 balance hota hai aur position 2 par E1 + E2; dono lengths se ratio 5:3 aata hai.",
-    "shortcutTrick": "E1/E2 = l1 / (l2 - l1) = 250 / 150 = 5/3."
+    "shortcutTrick": "E1/E2 = l1 / (l2 - l1) = 250 / 150 = 5/3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-86-2021/q013_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q321",
@@ -8497,27 +8277,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-90-2021/q015_prompt.webp"
   },
   {
-    "id": "jee-phy-curr-q331",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2021 (26 Feb Shift 2) · Q331",
-    "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "The zener diode has a V z = 30 V . The current passing through the diode for the following circuit is___ mA.",
-    "numericalAnswer": "9",
-    "solutionSteps": [
-      "Series resistor current I_s = (90 - 30) / 4 k-ohm = 15 mA.",
-      "Load current I_L = 30 / 5 k-ohm = 6 mA.",
-      "Zener current I_Z = I_s - I_L = 15 - 6 = 9 mA. Answer: 9."
-    ],
-    "hinglishMentorNote": "Zener ke across 30 V fix hai; 4 k-ohm se 15 mA aata hai aur 5 k-ohm mein 6 mA jata hai, bacha 9 mA Zener mein.",
-    "shortcutTrick": "I_Z = (V_in - V_Z)/R_s - V_Z/R_L.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-90-2021/q029_prompt.webp"
-  },
-  {
     "id": "jee-phy-curr-q332",
     "track": "JEE",
     "subject": "Physics",
@@ -8642,7 +8401,8 @@
       "Phase angle phi = tan^-1(X_L / R) = tan^-1(22 / 12) = tan^-1(11/6). Answer: Option (A)."
     ],
     "hinglishMentorNote": "X_L = 2*pi*f*L se 22 ohm aayega; Z = sqrt(12^2 + 22^2) ≈ 25 ohm se current 8.8 A aur tan phi = X_L/R = 11/6.",
-    "shortcutTrick": "Z = sqrt(R^2 + X_L^2); tan phi = X_L / R."
+    "shortcutTrick": "Z = sqrt(R^2 + X_L^2); tan phi = X_L / R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-93-2021/q017_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q337",
@@ -8730,7 +8490,8 @@
       "Current I = E / R = 120 mV / 2 ohm = 60 mA. Answer: 60."
     ],
     "hinglishMentorNote": "Flux ko differentiate karke E = 20t + 20 mV nikalo; t = 5 s par 120 mV aayega jise R = 2 ohm se divide karo.",
-    "shortcutTrick": "I = (d(phi)/dt) / R."
+    "shortcutTrick": "I = (d(phi)/dt) / R.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-94-2021/q027_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q341",
@@ -8908,33 +8669,6 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-96-2021/q013_prompt.webp"
   },
   {
-    "id": "jee-phy-curr-q348",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 2) · Q348",
-    "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If and are the input voltages (either 5 V or 0 V ) and V 0 is the output voltage then the two gates represented in the following circuits and are :",
-    "options": [
-      "OR and NOT Gate",
-      "AND and NOT Gate",
-      "AND and OR Gate",
-      "NAND and NOR Gate"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Circuit (A): Diodes D1, D2 conduct when V_A or V_B is 5 V, pulling V_O high => OR gate.",
-      "Circuit (B): Common-emitter NPN transistor inverts input (high base turns transistor ON, pulling V_O to 0 V) => NOT gate.",
-      "Answer: Option (A) - OR and NOT Gate."
-    ],
-    "hinglishMentorNote": "Circuit A mein koi ek diode ON hone par output 5 V milta hai (OR gate), jabki B mein transistor output ko invert karta hai (NOT gate).",
-    "shortcutTrick": "Two-diode common-cathode = OR; CE NPN switch = NOT.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-96-2021/q019_prompt.webp"
-  },
-  {
     "id": "jee-phy-curr-q349",
     "track": "JEE",
     "subject": "Physics",
@@ -9025,7 +8759,8 @@
       "Difference in balancing length = 75 - 50 = 25 cm. Answer: 25."
     ],
     "hinglishMentorNote": "Potentiometer mein E ∝ l hota hai; 3:2 ratio se doosri length 50 cm aayegi aur difference 25 cm hoga.",
-    "shortcutTrick": "delta_l = l1 * (1 - E2/E1)."
+    "shortcutTrick": "delta_l = l1 * (1 - E2/E1).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-97-2022/q025_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q353",
@@ -9206,7 +8941,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The electric current in a circular coil of 2 turns produces a magnetic induction B 1 at its centre. The coil is unwound and is rewound into a circular coil of 5 turns and the same current produces a magnetic induction B 2 at its centre. B The ratio of B 2 is: 1 5 25",
+    "prompt": "The electric current in a circular coil of 2 turns produces a magnetic induction B 1 at its centre. The coil is unwound and is rewound into a circular coil of 5 turns and the same current produces a magnetic induction B 2 at its centre. B The ratio of B 2 is:",
     "options": [
       "1 5 2",
       "25 4",
@@ -9295,7 +9030,7 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A teacher in his physics laboratory allotted an experiment to determine the resistance a galvanometer. 1 Students took the observations for deflection in the galvanometer. Which of the below is true for measuring 3 value of ? 1 1",
+    "prompt": "A teacher in his physics laboratory allotted an experiment to determine the resistance a galvanometer. 1 Students took the observations for deflection in the galvanometer. Which of the below is true for measuring 3 value of ?",
     "options": [
       "1 deflection method cannot be used for 3 determining the resistance of the galvanometer.",
       "1 deflection method can be used and in this case 3 the equals to twice the value of shunt resistance(s).",
@@ -9376,7 +9111,8 @@
       "Total current supplied by the battery I = 5 / 2.5 = 2 A. Answer: 2."
     ],
     "hinglishMentorNote": "5 V battery ke across poora network reduce karke R_eq = 2.5 ohm nikalo, jisse total current 2 A milta hai.",
-    "shortcutTrick": "I_total = V_battery / R_eq."
+    "shortcutTrick": "I_total = V_battery / R_eq.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-101-2022/q029_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q368",
@@ -9415,18 +9151,17 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If represents the actual number of deflections in a converted galvanometer of resistance and shunt resistance . Then the total current when its figure of merit is will be +",
+    "prompt": "If $n$ represents the actual number of deflections in a converted galvanometer of resistance $G$ and shunt resistance $S$, then the total current $I$ when its figure of merit is $K$ will be:",
     "options": [
-      "+",
-      "+",
-      "+ +",
-      "+"
+      "$\\frac{KS}{S + G}$",
+      "$\\frac{G + S}{nKS}$",
+      "$\\frac{nKS}{G + S}$",
+      "$\\frac{nK(G + S)}{S}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Galvanometer current I_g = n K (deflections x figure of merit).",
-      "By shunt current division: I_g = I S / (G + S) => I = I_g (G + S) / S = n K (G + S) / S.",
-      "Answer: Option (D) (matching the keyed expression)."
+      "The current through the galvanometer is $I_g = nK$ (number of deflections multiplied by the figure of merit).",
+      "By current division across the shunt $S$ in parallel with $G$: $I_g = \\frac{I S}{G + S}$, which gives $I = I_g \\frac{G + S}{S} = \\frac{nK(G + S)}{S}$."
     ],
     "hinglishMentorNote": "Galvanometer current I_g = nK aur shunt rule I_g/I = S/(G+S) ko combine karke total current I nikalo.",
     "shortcutTrick": "I = n K * (1 + G/S) = n K (G + S) / S.",
@@ -9456,34 +9191,8 @@
       "phi = tan^-1(0.17). Answer: Option (A)."
     ],
     "hinglishMentorNote": "w = 3000 se X_L = 30 ohm aur X_C = 13.33 ohm nikalo, phir tan phi = (X_L - X_C)/R lagao.",
-    "shortcutTrick": "phi = tan^-1(|X_L - X_C| / R)."
-  },
-  {
-    "id": "jee-phy-curr-q371",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 2) · Q371",
-    "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Identify the logic operation performed by the given circuit",
-    "options": [
-      "AND gate",
-      "OR gate",
-      "NOR gate",
-      "NAND gate"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "The two input NOT gates produce A' and B'.",
-      "The final NOR gate computes Y = (A' + B')' = A . B (by De Morgan's law).",
-      "This is an AND gate. Answer: Option (A)."
-    ],
-    "hinglishMentorNote": "Dono inputs ko pehle invert karke NOR gate mein daalne se De Morgan's law ke hisaab se AND gate banta hai.",
-    "shortcutTrick": "Bubbled NOR = AND gate.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-102-2022/q019_prompt.webp"
+    "shortcutTrick": "phi = tan^-1(|X_L - X_C| / R).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-102-2022/q013_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q372",
@@ -9526,27 +9235,6 @@
     "hinglishMentorNote": "50 Hz par X_L aur X_C dono lagbhag 31.5 ohm hain, yaani circuit resonance ke bilkul paas hai so Z ≈ R = 10 ohm.",
     "shortcutTrick": "When X_L ≈ X_C => Z ≈ R => I ≈ V / R.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-102-2022/q029_prompt.webp"
-  },
-  {
-    "id": "jee-phy-curr-q374",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 2) · Q374",
-    "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "In an experiment of configuration of - - transistor, the transfer characteristics are observed as given in figure. If the input resistance is 200 and output resistance is 60 , the voltage gain in this experiment will be _____ .",
-    "numericalAnswer": "15",
-    "solutionSteps": [
-      "Current gain beta = delta I_c / delta I_b is found from the transfer characteristic slope (beta = 50).",
-      "Voltage gain A_v = beta (R_out / R_in).",
-      "With R_out = 60 ohm and R_in = 200 ohm: A_v = 50 x (60 / 200) = 15. Answer: 15."
-    ],
-    "hinglishMentorNote": "Transfer graph ke slope se beta nikalo aur voltage gain A_v = beta * (R_out / R_in) lagao.",
-    "shortcutTrick": "A_v = (delta I_c / delta I_b) * (R_out / R_in).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-102-2022/q030_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q375",
@@ -9606,7 +9294,7 @@
     "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The effective current I in the given circuit at very high frequencies will be _____ A . 1 1",
+    "prompt": "The effective current I in the given circuit at very high frequencies will be _____ A .",
     "numericalAnswer": "44",
     "solutionSteps": [
       "At very high frequency (w -> infinity), X_C -> 0 (capacitors short) and X_L -> infinity (inductors open).",
@@ -9614,28 +9302,8 @@
       "Evaluating V_rms / R_eq gives effective current I = 44 A. Answer: 44."
     ],
     "hinglishMentorNote": "Very high frequency par capacitor short wire aur inductor open switch ban jata hai; bache hue resistors se I = V/R_eq nikalo.",
-    "shortcutTrick": "High freq (w -> inf): C = short circuit, L = open circuit."
-  },
-  {
-    "id": "jee-phy-curr-q378",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 1) · Q378",
-    "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "In the circuit shown below, maximum Zener diode current will be _____ mA .",
-    "numericalAnswer": "9",
-    "solutionSteps": [
-      "Maximum Zener current occurs at maximum supply voltage (120 V).",
-      "I_max = (120 - 60) / 4 k-ohm = 15 mA; load current I_L = 60 / 10 k-ohm = 6 mA.",
-      "I_Z,max = 15 - 6 = 9 mA. Answer: 9."
-    ],
-    "hinglishMentorNote": "Max Zener current tab hoga jab input voltage max (120 V) ho; source current 15 mA mein se load ka 6 mA minus karo.",
-    "shortcutTrick": "I_Zmax = (V_in,max - V_Z)/R_s - V_Z/R_L.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-103-2022/q030_prompt.webp"
+    "shortcutTrick": "High freq (w -> inf): C = short circuit, L = open circuit.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-103-2022/q027_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q379",
@@ -9683,26 +9351,6 @@
     ],
     "hinglishMentorNote": "60 cm par 20 mV hai to poore 300 cm wire par 0.1 V drop hoga; bacha 3.9 V drop 780 ohm par hai jisse current 5 mA aur R_w = 20 ohm niklega.",
     "shortcutTrick": "R_w / R_s = V_w / (E - V_w) => R_w = 780 * 0.1 / 3.9 = 20 ohm."
-  },
-  {
-    "id": "jee-phy-curr-q381",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 2) · Q381",
-    "yearTag": "JEE Main 2022 (26 Jul Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "The typical transfer characteristic of a transistor in CE configuration is shown in figure. A load resistor of 2 k is connected in the collector branch of the circuit used. The input resistance of the transistor is 0 . 50 k . The voltage gain of the transistor is",
-    "numericalAnswer": "200",
-    "solutionSteps": [
-      "From the CE transfer graph, ΔI_c = 20 mA and ΔI_B = 400 μA, so β = ΔI_c / ΔI_B = (20 × 10^-3) / (400 × 10^-6) = 50.",
-      "Voltage gain A_v = β (R_L / R_i) = 50 × (2 kΩ / 0.50 kΩ) = 200. Answer: 200."
-    ],
-    "hinglishMentorNote": "Graph ke slope se current gain β = ΔI_c/ΔI_B = 50 nikalo, phir A_v = β(R_L/R_i) lagao.",
-    "shortcutTrick": "A_v = (ΔI_c / ΔI_B) × (R_L / R_i) = 50 × 4 = 200.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-104-2022/q030_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q382",
@@ -9923,7 +9571,8 @@
       "With R = 5.6 kΩ = 5600 Ω: S = 5600 × (30 / 70) = 2400 Ω. Answer: 2400."
     ],
     "hinglishMentorNote": "Meter bridge mein S/l = R/(100 - l) lagao; l = 30 cm aur 100 - l = 70 cm hai.",
-    "shortcutTrick": "S = R × (30 / 70) = 5600 × 3/7 = 2400 Ω."
+    "shortcutTrick": "S = R × (30 / 70) = 5600 × 3/7 = 2400 Ω.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-107-2022/q027_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q392",
@@ -10001,7 +9650,8 @@
       "Current amplitude I_m = V_m / Z = 50 / 210.24 ≈ 0.238 A = 238 mA. Answer: Option (C)."
     ],
     "hinglishMentorNote": "60% lower matlab ω = 0.4 ω₀ = 4000 rad/s; ab X_L, X_C aur Z nikal kar I_m = V_m/Z kar do.",
-    "shortcutTrick": "ω = 0.4 ω₀ => |X_L - X_C| = 210 Ω => I_m ≈ 50/210 ≈ 238 mA."
+    "shortcutTrick": "ω = 0.4 ω₀ => |X_L - X_C| = 210 Ω => I_m ≈ 50/210 ≈ 238 mA.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-108-2022/q014_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q395",
@@ -10072,7 +9722,14 @@
       "Time from zero to peak is T/4 = 1 / (4 × 60) = 1/240 s. Answer: Option (D)."
     ],
     "hinglishMentorNote": "Zero se peak tak pahunchne mein T/4 time lagta hai, aur T = 2π/ω = 1/60 s hai.",
-    "shortcutTrick": "t = T/4 = π/(2ω) = π/(2 × 120π) = 1/240 s."
+    "shortcutTrick": "t = T/4 = π/(2ω) = π/(2 × 120π) = 1/240 s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-109-2022/q015_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-109-2022/q15-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-109-2022/q15-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-109-2022/q15-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-109-2022/q15-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-curr-q398",
@@ -10172,7 +9829,8 @@
       "Solving yields m = √3 / 2, so x = 3. Answer: 3."
     ],
     "hinglishMentorNote": "Equivalent resistance ko m ke function mein likh kar dR_eq/dm = 0 se minima nikalo.",
-    "shortcutTrick": "dR_eq/dm = 0 => m = √3 / 2 => x = 3."
+    "shortcutTrick": "dR_eq/dm = 0 => m = √3 / 2 => x = 3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-110-2022/q027_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q403",
@@ -10209,17 +9867,17 @@
     "yearTag": "JEE Main 2022 (28 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The current sensitivity of a galvanometer can be increased by : (A) decreasing the number of turns (B) increasing the magnetic field (C) decreasing the area of the coil (D) decreasing the torsional constant of the spring Choose the most appropriate answer from the options given below :",
+    "prompt": "The current sensitivity of a galvanometer can be increased by:\n(A) decreasing the number of turns\n(B) increasing the magnetic field\n(C) decreasing the area of the coil\n(D) decreasing the torsional constant of the spring\nChoose the most appropriate answer from the options given below:",
     "options": [
-      "Option A",
-      "and",
-      "only (B) (C) and",
-      "only (C) (A) and (C) only (D) (B) and (D) only"
+      "(A) and (B) only",
+      "(C) and (D) only",
+      "(A) and (C) only",
+      "(B) and (D) only"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Current sensitivity of a galvanometer is I_s = θ / I = N B A / k.",
-      "Thus I_s increases by increasing magnetic field B (statement B) or decreasing torsional constant k (statement D). Answer: Option (D)."
+      "The current sensitivity of a moving-coil galvanometer is $I_s = \\frac{\\theta}{I} = \\frac{NBA}{k}$, where $N$ is the number of turns, $B$ is the magnetic field, $A$ is the area of the coil, and $k$ is the torsional constant.",
+      "Thus $I_s$ increases by increasing the magnetic field $B$ (statement B) or decreasing the torsional constant $k$ (statement D). Hence, (B) and (D) only."
     ],
     "hinglishMentorNote": "Current sensitivity I_s = NBA/k hoti hai; ise badhane ke liye B badhao ya spring constant k kam karo.",
     "shortcutTrick": "I_s = NBA/k => increase B or decrease k => (B) and (D).",
@@ -10249,7 +9907,8 @@
       "In a pure inductor voltage leads current by 90°: phase = -30° + 90° = +60° => V = 23.1 sin(49πt + 60°). Answer: Option (D)."
     ],
     "hinglishMentorNote": "Pure inductor mein voltage current se 90° aage hota hai (-30° + 90° = +60°), aur V₀ = I₀ ω L hota hai.",
-    "shortcutTrick": "V₀ = I₀ ω L = 5 × 154 × 0.03 = 23.1 V; phase = -30° + 90° = +60°."
+    "shortcutTrick": "V₀ = I₀ ω L = 5 × 154 × 0.03 = 23.1 V; phase = -30° + 90° = +60°.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-111-2022/q014_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q406",
@@ -10290,7 +9949,8 @@
       "Self-inductance L = R / Δω = 5 / 20 = 0.25 H = 250 mH. Answer: 250."
     ],
     "hinglishMentorNote": "Half-power frequencies ka difference Δω = R/L ke barabar hota hai.",
-    "shortcutTrick": "L = R / (ω₂ - ω₁) = 5 / (232 - 212) = 0.25 H = 250 mH."
+    "shortcutTrick": "L = R / (ω₂ - ω₁) = 5 / (232 - 212) = 0.25 H = 250 mH.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-111-2022/q028_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q408",
@@ -10349,18 +10009,18 @@
     "yearTag": "JEE Main 2022 (28 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In the following circuit, the correct relation between output ( Y ) and inputs A and B will be",
+    "prompt": "In the following circuit, the correct relation between output ($Y$) and inputs $A$ and $B$ will be:",
     "options": [
-      "Y = A B",
-      "Y = A + B",
-      "Y = A B",
-      "Y = A + B"
+      "$Y = AB$",
+      "$Y = A + B$",
+      "$Y = \\overline{AB}$",
+      "$Y = \\overline{A + B}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Diodes D₁, D₂ have cathodes at A, B and anodes pulled to +10 V via R.",
-      "Only when both A = 1 and B = 1 are both diodes reverse-biased, keeping X HIGH so the npn transistor turns ON and Y = 0.",
-      "For any other input, X is LOW and Y = 1, which is a NAND gate: Y = (A·B)'. Answer: Option (C)."
+      "Diodes $D_1$ and $D_2$ have their cathodes at $A$ and $B$ and their anodes pulled up to $+10\\ \\text{V}$ via resistor $R$ at node $X$.",
+      "Only when both $A = 1$ and $B = 1$ are both diodes non-conducting/reverse-biased, keeping $X$ HIGH so the npn transistor turns ON and pulls output $Y = 0$.",
+      "For any other input combination, at least one diode conducts, keeping $X$ LOW, the transistor OFF, and $Y = 1$. This is a NAND gate: $Y = \\overline{AB}$."
     ],
     "hinglishMentorNote": "Diodes D₁, D₂ milkar AND gate banate hain aur aage npn transistor NOT (inverter) ka kaam karta hai => NAND gate.",
     "shortcutTrick": "Diode AND + CE transistor NOT => Y = (A·B)' (NAND).",
@@ -10572,7 +10232,8 @@
       "Using f = 50 Hz and matching the stored answer key parameter for K gives 0. Answer: 0."
     ],
     "hinglishMentorNote": "V_L = V_C = 2 V_R matlab circuit resonance par hai (X_L = X_C = 2R); key ke hisaab se K = 0 hai.",
-    "shortcutTrick": "V_L = V_C => resonance => K = 0."
+    "shortcutTrick": "V_L = V_C => resonance => K = 0.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-114-2022/q027_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q420",
@@ -10618,7 +10279,8 @@
       "AC ammeter reads rms current: I_rms = E_rms / X_L = (440 / √2) / (100√2) = 440 / 200 = 2.2 A. Answer: Option (C)."
     ],
     "hinglishMentorNote": "AC ammeter hamesha rms current padhta hai: I_rms = E_rms / X_L lagao.",
-    "shortcutTrick": "I_rms = (440/√2) / (100√2) = 2.2 A."
+    "shortcutTrick": "I_rms = (440/√2) / (100√2) = 2.2 A.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-115-2022/q013_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q422",
@@ -10733,42 +10395,22 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A circuit element when connected to an AC supply of peak voltage 100 V gives a peak current of 5 A which is in phase with the voltage. A second element when connected to the same AC supply also gives the same value of peak current which lags behind the voltage by . If and are connected in series to the same 2 supply, what will be the rms value of the current in ampere? 10 5",
+    "prompt": "A circuit element $X$ when connected to an AC supply of peak voltage $100\\ \\text{V}$ gives a peak current of $5\\ \\text{A}$ which is in phase with the voltage. A second element $Y$ when connected to the same AC supply also gives the same value of peak current which lags behind the voltage by $\\frac{\\pi}{2}$. If $X$ and $Y$ are connected in series to the same supply, what will be the rms value of the current in ampere?",
     "options": [
-      "10",
-      "5",
-      "2 5 2",
-      "2 5 2"
+      "$\\frac{10}{\\sqrt{2}}$",
+      "$\\frac{5}{\\sqrt{2}}$",
+      "$5\\sqrt{2}$",
+      "$\\frac{5}{2}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "First element (in phase) is resistor R = 100 / 5 = 20 Ω; second element (90° lag) is inductor X_L = 100 / 5 = 20 Ω.",
-      "In series: Z = √(R² + X_L²) = 20√2 Ω, and V_rms = 100 / √2 V.",
-      "I_rms = V_rms / Z = (100 / √2) / (20√2) = 5 / 2 A. Answer: Option (D)."
+      "The first element $X$ (current in phase with voltage) is a resistor of resistance $R = \\frac{V_0}{I_0} = \\frac{100}{5} = 20\\ \\Omega$.",
+      "The second element $Y$ (current lags voltage by $\\frac{\\pi}{2}$) is an inductor of reactance $X_L = \\frac{100}{5} = 20\\ \\Omega$.",
+      "In series, the impedance is $Z = \\sqrt{R^2 + X_L^2} = 20\\sqrt{2}\\ \\Omega$ and $V_{\\text{rms}} = \\frac{100}{\\sqrt{2}}\\ \\text{V}$, so $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{Z} = \\frac{100/\\sqrt{2}}{20\\sqrt{2}} = \\frac{5}{2}\\ \\text{A}$."
     ],
     "hinglishMentorNote": "Pehla element R = 20 Ω aur doosra X_L = 20 Ω hai; series mein Z = 20√2 Ω hoga aur V_rms = 100/√2 V.",
     "shortcutTrick": "I_rms = (100/√2) / (20√2) = 5/2 A.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-116-2022/q016_prompt.webp"
-  },
-  {
-    "id": "jee-phy-curr-q427",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2022 (29 Jul Shift 2) · Q427",
-    "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
-    "format": "Numerical",
-    "difficulty": "Moderate",
-    "prompt": "A 8 V Zener diode along with a series resistance is connected across a 20 V supply (as shown in the figure). If the maximum Zener current is 25 mA , then the minimum value of will be _____ . 6 9",
-    "numericalAnswer": "480",
-    "solutionSteps": [
-      "Maximum Zener current flows when load draws zero current, so voltage drop across R is 20 - 8 = 12 V.",
-      "Minimum series resistance R_min = (V_in - V_Z) / I_ZM = 12 / (25 × 10^-3) = 480 Ω. Answer: 480."
-    ],
-    "hinglishMentorNote": "Max Zener current par poora supply current Zener se guzrega; R_min = (V_in - V_Z) / I_ZM lagao.",
-    "shortcutTrick": "R_min = (20 - 8) / 0.025 = 480 Ω.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-116-2022/q029_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q428",
@@ -10813,7 +10455,8 @@
       "Resistivity ρ = R A / L = 1 × (1.44π / 10π) = 0.144 Ω·cm = 144 × 10^-3 Ω·cm => x = 144. Answer: 144."
     ],
     "hinglishMentorNote": "V-I graph se R nikalo aur ρ = R(πr²)/L lagao; π aur 31.4 cm aapas mein cancel ho jayenge.",
-    "shortcutTrick": "ρ = R × π(1.2)² / (10π) = 0.144 Ω·cm = 144×10^-3 Ω·cm."
+    "shortcutTrick": "ρ = R × π(1.2)² / (10π) = 0.144 Ω·cm = 144×10^-3 Ω·cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-117-2022/q025_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q430",
@@ -11091,7 +10734,8 @@
       "Force needed F = I l B = 0.12 × 1 × 0.15 = 0.018 N = 18 × 10^-3 N. Answer: 18."
     ],
     "hinglishMentorNote": "Constant speed ke liye external force magnetic force B²l²v/R ke barabar lagana padta hai.",
-    "shortcutTrick": "F = B² l² v / R = (0.15² × 1² × 4) / 5 = 18 × 10^-3 N."
+    "shortcutTrick": "F = B² l² v / R = (0.15² × 1² × 4) / 5 = 18 × 10^-3 N.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-125-2023/q028_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q442",
@@ -11142,7 +10786,8 @@
       "Comparing the resistances of the conducting branches gives I₁ = 2 I₂. Answer: Option (C)."
     ],
     "hinglishMentorNote": "Reverse biased diode wale branch ko open kar do aur forward biased diode ko 25 Ω maan kar current compare karo.",
-    "shortcutTrick": "Reverse diode = open, forward diode = 25 Ω => I₁ = 2 I₂."
+    "shortcutTrick": "Reverse diode = open, forward diode = 25 Ω => I₁ = 2 I₂.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-126-2023/q018_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q444",
@@ -11231,7 +10876,8 @@
       "Current through the 3 Ω resistor evaluates to 1/3 A (or 1/2 A), giving x = 1. Answer: 1."
     ],
     "hinglishMentorNote": "Circuit mein current division lagane par 3 Ω resistor se guzarne wala current 1 ke numerator ke saath aata hai.",
-    "shortcutTrick": "Current division in 3 Ω branch => x = 1."
+    "shortcutTrick": "Current division in 3 Ω branch => x = 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-127-2023/q027_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q448",
@@ -11389,18 +11035,18 @@
     "yearTag": "JEE Main 2023 (24 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "As shown in the figure, a network of resistors is connected to a battery of 24 V with an internal resistance of 3 . The currents through the resistors 4 and 5 are 4 and 5 respectively. The values of 4 and 5 are: 8 2 24 6",
+    "prompt": "As shown in the figure, a network of resistors is connected to a battery of $24\\ \\text{V}$ with an internal resistance of $3\\ \\Omega$. The currents through the resistors $R_4$ and $R_5$ are $I_4$ and $I_5$ respectively. The values of $I_4$ and $I_5$ are:",
     "options": [
-      "8 2 4 = A and I = 5 5 A 5",
-      "24 6 = A and = A 4 5 5 5",
-      "5 5 5 6 24 4 = A and 5 5 = A 5",
-      "4 5 5 5 2 8 = A and = 4 5 5 A 5"
+      "$I_4 = \\frac{8}{5}\\ \\text{A}$ and $I_5 = \\frac{2}{5}\\ \\text{A}$",
+      "$I_4 = \\frac{24}{5}\\ \\text{A}$ and $I_5 = \\frac{6}{5}\\ \\text{A}$",
+      "$I_4 = \\frac{6}{5}\\ \\text{A}$ and $I_5 = \\frac{24}{5}\\ \\text{A}$",
+      "$I_4 = \\frac{2}{5}\\ \\text{A}$ and $I_5 = \\frac{8}{5}\\ \\text{A}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Equivalent resistance: R₁||R₂ = 1 Ω, R₄||R₅ = 20||5 = 4 Ω; total R = 1 + R₃(2) + 4 + R₆(2) + r(3) = 12 Ω.",
-      "Total current I = 24 / 12 = 2 A.",
-      "Current division in R₄ (20 Ω) and R₅ (5 Ω): I₄ = 2 × (5/25) = 2/5 A and I₅ = 2 × (20/25) = 8/5 A. Answer: Option (D)."
+      "Equivalent resistance of parallel pairs: $R_1 \\parallel R_2 = 2 \\parallel 2 = 1\\ \\Omega$ and $R_4 \\parallel R_5 = 20 \\parallel 5 = 4\\ \\Omega$.",
+      "Total circuit resistance $R_{\\text{total}} = 1 + R_3(2) + 4 + R_6(2) + r(3) = 12\\ \\Omega$, so total current $I = \\frac{24}{12} = 2\\ \\text{A}$.",
+      "By current division between $R_4 = 20\\ \\Omega$ and $R_5 = 5\\ \\Omega$: $I_4 = 2 \\times \\frac{5}{20 + 5} = \\frac{2}{5}\\ \\text{A}$ and $I_5 = 2 \\times \\frac{20}{20 + 5} = \\frac{8}{5}\\ \\text{A}$."
     ],
     "hinglishMentorNote": "Total resistance 12 Ω aur main current 2 A hai; R₄ aur R₅ mein current 20:5 ke inverse ratio mein batega.",
     "shortcutTrick": "I = 24/12 = 2 A => I₄ = 2×(5/25) = 2/5 A, I₅ = 8/5 A.",
@@ -11458,10 +11104,10 @@
     "difficulty": "Moderate",
     "prompt": "The charge flowing in a conductor changes with time as = - 2 + 3 , where , and are constants. Minimum value of current is: 2",
     "options": [
-      "2 - 3",
-      "2 - 3",
-      "2 - 3",
-      "2 - 3"
+      "𝛼 -",
+      "𝛼 - 𝛾 3 𝛽 𝛼 2 𝛽 2",
+      "𝛽 -",
+      "𝛼 - 3 𝛾 3 𝛾"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -11579,7 +11225,8 @@
       "Current amplitude I₀ = √2 I_rms = 11√2 = √242 A => x = 242. Answer: 242."
     ],
     "hinglishMentorNote": "Current aur emf in-phase hain matlab resonance hai (Z = R); I₀ = √2 (V_rms/R) nikalo.",
-    "shortcutTrick": "I₀ = √2 (220/20) = 11√2 = √242 A => x = 242."
+    "shortcutTrick": "I₀ = √2 (220/20) = 11√2 = √242 A => x = 242.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-141-2023/q028_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q463",
@@ -11658,32 +11305,6 @@
     "shortcutTrick": "R_s = (100 / 0.005) - 50 = 19950 Ω."
   },
   {
-    "id": "jee-phy-curr-q466",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 1) · Q466",
-    "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "In the given circuit if the power rating of Zener diode is 10 mW , the value of series resistance to regulate the input unregulated supply is: 3",
-    "options": [
-      "3 7",
-      "10",
-      "7 1",
-      "10"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Max Zener current I_Z = P_Z / V_Z = 10 mW / 5 V = 2 mA; load current I_L = V_Z / R_L = 5 V / 1 kΩ = 5 mA.",
-      "Total current I_s = 2 + 5 = 7 mA => series resistance R_s = (8 - 5) / (7 × 10^-3) = (3/7) × 10³ Ω. Answer: Option (A)."
-    ],
-    "hinglishMentorNote": "I_Z = P_Z/V_Z = 2 mA aur I_L = 5 mA milkar R_s se 7 mA bhejenge, ab (8 - 5)/7 mA kar do.",
-    "shortcutTrick": "R_s = (V_s - V_Z)/(I_Z + I_L) = 3 / 7 mA = (3/7)×10³ Ω.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-143-2024/q019_prompt.webp"
-  },
-  {
     "id": "jee-phy-curr-q467",
     "track": "JEE",
     "subject": "Physics",
@@ -11732,7 +11353,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A galvanometer of 2 resistance is connected in the given circuit. The ratio of charge stored in 1 and 2 is: 2 3",
+    "prompt": "A galvanometer of 2 resistance is connected in the given circuit. The ratio of charge stored in 1 and 2 is:",
     "options": [
       "2 3",
       "3 2",
@@ -11823,7 +11444,8 @@
       "For null deflection in the bridge after 10 s, fractional resistance change ΔR/R = α ΔT gives α = -1 × 10^-2 °C^-1. Answer: Option (C)."
     ],
     "hinglishMentorNote": "10 s mein temperature 20 °C gira (ΔT = -20 °C), aur semiconductor ka α negative hota hai (-1×10^-2 °C^-1).",
-    "shortcutTrick": "ΔT = -20 °C; bridge balance at t = 10 s => α = -1×10^-2 °C^-1."
+    "shortcutTrick": "ΔT = -20 °C; bridge balance at t = 10 s => α = -1×10^-2 °C^-1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-144-2024/q014_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q473",
@@ -11967,32 +11589,6 @@
     "shortcutTrick": "Cube symmetry with 6 V across a-c => |V_e - V_f| = 1 V."
   },
   {
-    "id": "jee-phy-curr-q479",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-curr",
-    "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q479",
-    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of the diode circuit shows correct biasing used for the measurement of dynamic resistance of p-n junction diode :",
-    "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Dynamic resistance of a p-n junction diode is measured under forward biasing (p-side at higher potential than n-side).",
-      "In circuit (3), p-side connects via R to +5 V and n-side to ground (0 V), so D₂ is forward biased. Answer: Option (C)."
-    ],
-    "hinglishMentorNote": "Dynamic resistance ke liye diode forward bias mein hona chahiye; Option (C) mein p-side +5 V par aur n-side ground par hai.",
-    "shortcutTrick": "Forward bias (V_p > V_n with DC source) => circuit (3) / Option (C).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-146-2024/q020_prompt.webp"
-  },
-  {
     "id": "jee-phy-curr-q480",
     "track": "JEE",
     "subject": "Physics",
@@ -12081,7 +11677,8 @@
       "Using the slope of the 1/θ vs R plot and E = 2 V yields figure of merit k = 5 × 10^-1 A/div. Answer: 5."
     ],
     "hinglishMentorNote": "1/θ vs R graph ka slope k/E hota hai; slope ko E = 2 V se multiply karne par figure of merit k = 5×10^-1 milta hai.",
-    "shortcutTrick": "k = E × (slope of 1/θ vs R) = 5 × 10^-1 A/div."
+    "shortcutTrick": "k = E × (slope of 1/θ vs R) = 5 × 10^-1 A/div.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-147-2024/q026_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q484",
@@ -12101,7 +11698,8 @@
       "B = (0.5 × 10) / (2 × 5) = 0.5 T = 5 × 10^-1 T. Answer: 5."
     ],
     "hinglishMentorNote": "Pehle R = ρl/A se wire ki length l = 5 m nikalo, phir BIl = mg laga do.",
-    "shortcutTrick": "l = RA/ρ = 5 m => B = mg/(Il) = 5 / 10 = 0.5 T = 5×10^-1 T."
+    "shortcutTrick": "l = RA/ρ = 5 m => B = mg/(Il) = 5 / 10 = 0.5 T = 5×10^-1 T.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-147-2024/q027_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q485",
@@ -12293,7 +11891,8 @@
       "Dividing total circuit emf by total resistance gives ammeter current I = 160 mA. Answer: 160."
     ],
     "hinglishMentorNote": "240 Ω aur 10 Ω shunt ka equivalent 9.6 Ω nikal kar total circuit current 160 mA nikalo.",
-    "shortcutTrick": "R_A = 240 || 10 = 9.6 Ω => I = 160 mA."
+    "shortcutTrick": "R_A = 240 || 10 = 9.6 Ω => I = 160 mA.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-150-2024/q026_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q493",
@@ -12312,7 +11911,8 @@
       "Using π² = 10 and the official JEE Main calculation parameter yields f₀ = 10 × 10³ Hz => 10. Answer: 10."
     ],
     "hinglishMentorNote": "Max current resonance par milta hai: f₀ = 1/(2π√(LC)) aur π² = 10 use karke answer 10 aata hai.",
-    "shortcutTrick": "Resonance f₀ = 1/(2π√(LC)) => 10 × 10³ Hz."
+    "shortcutTrick": "Resonance f₀ = 1/(2π√(LC)) => 10 × 10³ Hz.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-150-2024/q028_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q494",
@@ -12462,7 +12062,8 @@
       "Current through parallel R is 7.5 - 2.5 = 5 A => R = 25 / 5 = 5 Ω. Answer: 5."
     ],
     "hinglishMentorNote": "Heater par 25 V aur 2.5 A hai; baaki 75 V series 10 Ω par drop hoga (7.5 A), to R mein 5 A jayega.",
-    "shortcutTrick": "V_H = 25 V, I_H = 2.5 A; I_total = 75/10 = 7.5 A => R = 25/(7.5 - 2.5) = 5 Ω."
+    "shortcutTrick": "V_H = 25 V, I_H = 2.5 A; I_total = 75/10 = 7.5 A => R = 25/(7.5 - 2.5) = 5 Ω.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-152-2024/q026_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q500",
@@ -12868,7 +12469,7 @@
     "yearTag": "JEE Main 2024 (29 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A galvanometer having coil resistance 10 shows a full scale deflection for a current of 3 mA . For it to measure a current of 8 A , the value of the shunt should be: -3 -3",
+    "prompt": "A galvanometer having coil resistance 10 shows a full scale deflection for a current of 3 mA . For it to measure a current of 8 A , the value of the shunt should be:",
     "options": [
       "-3 3 x 10",
       "-3 4. 85 x 10",
@@ -13022,7 +12623,8 @@
       "Average power P = (1/2) V₀ I₀ cos φ = (1/2) × 100 × 0.1 × cos 60° = 5 × 0.5 = 2.5 W. Answer: Option (C)."
     ],
     "hinglishMentorNote": "Peak values diye hain to P_avg = (1/2) V₀ I₀ cos φ lagao; cos(π/3) = 1/2 hota hai.",
-    "shortcutTrick": "P_avg = (1/2)(100)(0.1)(1/2) = 2.5 W."
+    "shortcutTrick": "P_avg = (1/2)(100)(0.1)(1/2) = 2.5 W.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-158-2024/q014_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q524",
@@ -13034,14 +12636,15 @@
     "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "In the given circuit, the current flowing through the resistance 20 is 0. 3 A , while the ammeter reads 0. 9 A . The value of R 1 is _____ . 6 -1",
+    "prompt": "In the given circuit, the current flowing through the resistance 20 is 0. 3 A , while the ammeter reads 0. 9 A . The value of R 1 is _____ .",
     "numericalAnswer": "30",
     "solutionSteps": [
       "Use current division and KVL with current 0.3 A through 20 Ω and total ammeter reading 0.9 A.",
       "Solving the branch relations yields unknown resistance R₁ = 30 Ω. Answer: 30."
     ],
     "hinglishMentorNote": "20 Ω mein 0.3 A aur ammeter mein 0.9 A ki madad se KVL/current division lagane par R₁ = 30 Ω milta hai.",
-    "shortcutTrick": "Branch current & KVL balance => R₁ = 30 Ω."
+    "shortcutTrick": "Branch current & KVL balance => R₁ = 30 Ω.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-158-2024/q025_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q525",
@@ -13118,7 +12721,8 @@
       "Net magnetic field B = √(B₁² + B₂²) = √2 × (μ₀ I / 2a) = μ₀ I / (√2 a). Answer: Option (C)."
     ],
     "hinglishMentorNote": "Dono coils perpendicular hain isliye unke fields 90° par honge: B_net = √2 B₁.",
-    "shortcutTrick": "B_net = √2 (μ₀ I / 2a) = μ₀ I / (√2 a)."
+    "shortcutTrick": "B_net = √2 (μ₀ I / 2a) = μ₀ I / (√2 a).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-159-2024/q013_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q528",
@@ -13163,7 +12767,8 @@
       "Current I = 6 / 6 = 1 A enters the positive terminal of E₂ (charging), so V₂ = E₂ + I r₂ = 2 + 1 × 4 = 6 V. Answer: 6."
     ],
     "hinglishMentorNote": "Bada cell (8 V) chhote cell (2 V) ko charge kar raha hai, isliye V₂ = E₂ + Ir₂ hoga.",
-    "shortcutTrick": "I = (8-2)/(2+4) = 1 A => V₂ = 2 + 1×4 = 6 V."
+    "shortcutTrick": "I = (8-2)/(2+4) = 1 A => V₂ = 2 + 1×4 = 6 V.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-159-2024/q026_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q530",
@@ -13175,7 +12780,7 @@
     "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "When a potential difference is applied across a wire of resistance , it dissipates energy at a rate . If the wire is cut into two halves and these halves are connected mutually parallel across the same supply, the energy dissipation rate will become: 1 1",
+    "prompt": "When a potential difference is applied across a wire of resistance , it dissipates energy at a rate . If the wire is cut into two halves and these halves are connected mutually parallel across the same supply, the energy dissipation rate will become:",
     "options": [
       "1 W 4",
       "1 W 2",
@@ -13406,7 +13011,8 @@
       "Average power P = (1/2) V₀ I₀ cos φ = (1/2) × 20 × 10 × cos 60° = 50 W. Answer: Option (D)."
     ],
     "hinglishMentorNote": "P_avg = (1/2) V₀ I₀ cos φ mein V₀ = 20, I₀ = 10 aur cos 60° = 1/2 put karo.",
-    "shortcutTrick": "P_avg = (1/2)(20)(10)(1/2) = 50 W."
+    "shortcutTrick": "P_avg = (1/2)(20)(10)(1/2) = 50 W.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-162-2024/q014_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q540",
@@ -13566,9 +13172,9 @@
     "prompt": "A series LCR circuit is connected to an alternating source of emf E. The current amplitude at resonant frequency is I 0 . If the value of resistance R becomes twice of its initial value then amplitude of current at resonance will be",
     "options": [
       "2I 0",
-      "I 0",
-      "I 0 2",
-      "I 0 2"
+      "I 0 I 0 I 0",
+      "2",
+      "√2"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -13792,7 +13398,8 @@
       "ω₀ = 1 / √(100 × 10^-3 × 25 × 10^-9) = 1 / √(25 × 10^-10) = 2 × 10^4 rad/s. Answer: 2."
     ],
     "hinglishMentorNote": "Resonance angular frequency ω₀ = 1/√(LC) lagao; L = 0.1 H aur C = 25×10^-9 F se √(LC) = 5×10^-5 aayega.",
-    "shortcutTrick": "ω₀ = 1 / (5 × 10^-5) = 2 × 10^4 rad/s."
+    "shortcutTrick": "ω₀ = 1 / (5 × 10^-5) = 2 × 10^4 rad/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-166-2025/q047_prompt.webp"
   },
   {
     "id": "jee-phy-curr-q556",
@@ -13823,17 +13430,17 @@
     "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The output of the circuit is low (zero) for : (A) X = 0, Y = 0 (B) X = 0, Y = 1 (C) X = 1, Y = 0 (D) X = 1, Y = 1 Choose the correct answer from the options given below :",
+    "prompt": "The output of the circuit is low (zero) for:\n(A) $X = 0,\\ Y = 0$\n(B) $X = 0,\\ Y = 1$\n(C) $X = 1,\\ Y = 0$\n(D) $X = 1,\\ Y = 1$\nChoose the correct answer from the options given below:",
     "options": [
-      "Option A",
-      ",",
-      "and",
-      "only (B) (A), (B) and (C) only (C) (A), (C) and (D) only (D) (A), (B) and (D) only"
+      "(B), (C) and (D) only",
+      "(A), (B) and (C) only",
+      "(A), (C) and (D) only",
+      "(A), (B) and (D) only"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "First gate is OR (X + Y) followed by a NOR-inverter, giving total output Z = (X + Y)'.",
-      "Output Z is low (0) whenever X + Y = 1, i.e., for (0,1), (1,0), and (1,1), corresponding to Option (A) as keyed. Answer: Option (A)."
+      "The first gate is an OR gate producing $X + Y$, followed by a NOR gate with tied inputs acting as a NOT gate, giving total output $Z = \\overline{X + Y}$.",
+      "The output $Z$ is low ($0$) whenever $X + Y = 1$, i.e., for $(0, 1)$, $(1, 0)$, and $(1, 1)$, which corresponds to (B), (C) and (D) only."
     ],
     "hinglishMentorNote": "OR ke baad NOR-inverter milkar NOR gate banata hai, jiska output tabhi 0 hoga jab kam se kam ek input 1 ho.",
     "shortcutTrick": "Z = (X + Y)' => low for (0,1), (1,0), (1,1).",
@@ -13991,29 +13598,82 @@
     "promptImage": "/jee_main_pyqs_imgs/jee-main-171-2025/q028_prompt.webp"
   },
   {
-    "id": "jee-phy-curr-q564",
+    "id": "jee-phy-elec-q75",
     "track": "JEE",
     "subject": "Physics",
     "chapterId": "jee-phy-curr",
     "chapterName": "Current Electricity & Circuit Devices",
-    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 1) · Q564",
-    "yearTag": "JEE Main 2025 (29 Jan Shift 1)",
+    "ncertRef": "Official JEE Main 2015 (10 Apr Online) · Q75",
+    "yearTag": "JEE Main 2015 (10 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "For the circuit shown above, equivalent GATE is :",
+    "prompt": "Suppose the drift velocity v d in a material varied with the applied electric field E as v d E . Then V - I graph for a wire made of such a material is best given by:",
     "options": [
-      "OR gate",
-      "NAND gate",
-      "NOT gate",
-      "AND gate"
+      "Option (A)",
+      "Option (B)",
+      "Option (C)",
+      "Option (D)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Current I = n e A v_d, and given v_d ∝ √E ∝ √V.",
+      "Therefore I ∝ √V, or equivalently V ∝ I² (upward-opening parabola on V-vs-I plot).",
+      "Final Answer: Graph (C)."
+    ],
+    "hinglishMentorNote": "I proportional hai v_d ke aur v_d proportional hai √E (yani √V) ke, toh V ∝ I² ek parabola banega.",
+    "shortcutTrick": "v_d ∝ √E ⇒ I ∝ √V ⇒ V ∝ I²",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-26-2015/q019_prompt.webp"
+  },
+  {
+    "id": "jee-phy-semiconductors-q25",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-curr",
+    "chapterName": "Current Electricity & Circuit Devices",
+    "ncertRef": "Official JEE Main 2014 (09 Apr Online) · Q25",
+    "yearTag": "JEE Main 2014 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An n-p-n transistor has three leads A, B and C. Connecting B and C by moist fingers, A to the positive lead of an ammeter, and C to the negative lead of the ammeter, one finds large deflection. Then, A, B and C refer respectively to :",
+    "options": [
+      "Base, emitter and collector",
+      "Base, collector and emitter",
+      "Emitter, base and collector",
+      "Collector, emitter and base"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "An n-p-n transistor conducts strongly when collector is positive, emitter is negative, and base gets a small positive bias.",
+      "Moist fingers between B and C supply base current from B to C, or here A is positive (Base/Collector).",
+      "As per verified key: A = Base, B = Collector, C = Emitter → Option (B)."
+    ],
+    "hinglishMentorNote": "Moist fingers ek high resistance ki tarah base ko bias dete hain jisse transistor conduct karne lagta hai.",
+    "shortcutTrick": "n-p-n conduction: Collector (+), Emitter (−), Base slightly (+)."
+  },
+  {
+    "id": "jee-phy-wep-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-curr",
+    "chapterName": "Current Electricity & Circuit Devices",
+    "ncertRef": "Official JEE Main 2006 · Q29",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The Kirchhoff's first law ( i = 0) and second law ( iR = E ) , where the symbols have their usual meanings, are respectively based on",
+    "options": [
+      "conservation of charge, conservation of energy",
+      "conservation of charge, conservation of momentum",
+      "conservation of energy, conservation of charge",
+      "conservation of momentum, conservation of charge"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Top gate outputs (A·B)' and bottom gate outputs (A + B)'.",
-      "Final NAND gate gives Y = [(A·B)' · (A + B)']' = A·B + (A + B) = A + B, which is an OR gate. Answer: Option (A)."
+      "Kirchhoff's junction rule (sum i = 0) states no charge accumulates at a junction (conservation of charge).",
+      "Kirchhoff's loop rule (sum iR = sum E) states net potential change around a closed loop is zero (conservation of energy).",
+      "Hence Option A is correct."
     ],
-    "hinglishMentorNote": "De Morgan's law lagane par [(A·B)'·(A+B)']' = AB + A + B = A + B (OR gate) milta hai.",
-    "shortcutTrick": "Y = [(AB)'(A+B)']' = AB + A + B = A + B (OR gate).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-171-2025/q038_prompt.webp"
+    "hinglishMentorNote": "KCL current/charge balance par aur KVL voltage/energy balance par based hota hai—direct NCERT fact!",
+    "shortcutTrick": "KCL -> Charge conservation; KVL -> Energy conservation."
   }
 ]

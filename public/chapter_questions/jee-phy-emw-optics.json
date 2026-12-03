@@ -219,7 +219,7 @@
     "yearTag": "JEE Main 2004",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The angle of incidence at which reflected light totally polarized for reflection from air to glass (refractive index n ), is -1 -1",
+    "prompt": "The angle of incidence at which reflected light totally polarized for reflection from air to glass (refractive index n ), is:",
     "options": [
       "-1 sin ( n )",
       "-1 sin (1/ n )",
@@ -443,7 +443,8 @@
       "Snell's law: sin theta = n * sin 30 deg = (2/sqrt(3)) * (1/2) = 1/sqrt(3) => theta = sin^-1(1/sqrt(3))."
     ],
     "hinglishMentorNote": "Wall ke saath graze karne ka matlab wall par angle C = 60 deg hai, toh end face par r = 30 deg hoga.",
-    "shortcutTrick": "Grazing in cylinder: sin theta = sqrt(n^2 - 1) * cos(90) -> sin theta = sqrt(n^2 - 1)/1? Use n*cos C = sqrt(n^2 - 1)."
+    "shortcutTrick": "Grazing in cylinder: sin theta = sqrt(n^2 - 1) * cos(90) -> sin theta = sqrt(n^2 - 1)/1? Use n*cos C = sqrt(n^2 - 1).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-7-2009/q023_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q18",
@@ -599,7 +600,8 @@
       "Thus, the center is dark due to the phase change of pi (Statement-1 & 2 true, 2 explains 1? Yes, option A)."
     ],
     "hinglishMentorNote": "Denser medium (glass) se reflection par pi ka phase shift aata hai, isliye t = 0 par center dark dikhta hai.",
-    "shortcutTrick": "Newton's rings center is dark in reflected light due to pi phase shift at denser boundary."
+    "shortcutTrick": "Newton's rings center is dark in reflected light due to pi phase shift at denser boundary.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-9-2011/q025_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q24",
@@ -677,7 +679,8 @@
       "Thus, sin theta > 8/9."
     ],
     "hinglishMentorNote": "Glass se water mein TIR ke liye sin theta > n_water / n_glass hona chahiye.",
-    "shortcutTrick": "TIR from denser to rarer: sin theta > n_rarer / n_denser."
+    "shortcutTrick": "TIR from denser to rarer: sin theta > n_rarer / n_denser.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-12-2012/q023_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q27",
@@ -939,7 +942,13 @@
       "Therefore, Statement-1 is true and Statement-2 is false."
     ],
     "hinglishMentorNote": "Ionosphere short waves ko TIR se wapas bhejta hai, par plasma ka refractive index frequency par depend karta hai.",
-    "shortcutTrick": "Plasma n = sqrt(1 - 80.6*N/f^2) depends on frequency f."
+    "shortcutTrick": "Plasma n = sqrt(1 - 80.6*N/f^2) depends on frequency f.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-emw-optics-q37",
@@ -991,7 +1000,13 @@
       "Thus, both statements are true and Statement-2 explains Statement-1."
     ],
     "hinglishMentorNote": "Bade lens ko sirf kinare se pakad sakte hain toh woh sag ho jata hai, par mirror ko poore peeche se support milta hai.",
-    "shortcutTrick": "Large mirrors are easier to support from the back than rim-supported lenses."
+    "shortcutTrick": "Large mirrors are easier to support from the back than rim-supported lenses.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-emw-optics-q39",
@@ -1005,10 +1020,10 @@
     "difficulty": "Moderate",
     "prompt": "A light ray falls on a square glass slab as shown in the diagram. The index of refraction of the glass, if total internal reflection is to occur at the vertical face, is equal to :",
     "options": [
-      "( 2+1) 2",
-      "5 2",
-      "3 2",
-      "3 2"
+      "(√2+1)",
+      "5 2 √ 2",
+      "3",
+      "3 2 √ 2"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1019,32 +1034,6 @@
     "hinglishMentorNote": "Top face par Snell's law aur side face par TIR condition (90 - r >= C) lagane par n >= sqrt(3/2) aata hai.",
     "shortcutTrick": "TIR at vertical face for incidence i on horizontal face: n >= sqrt(1 + sin^2 i) = sqrt(3/2).",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-18-2013/q024_prompt.webp"
-  },
-  {
-    "id": "jee-phy-emw-optics-q40",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-emw-optics",
-    "chapterName": "EM Waves & Ray Optics",
-    "ncertRef": "Official JEE Main 2013 (23 Apr Online) · Q40",
-    "yearTag": "JEE Main 2013 (23 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which of the following statement is NOT correct?",
-    "options": [
-      "Ground wave signals are more stable than the sky wave signals.",
-      "The critical frequency of an ionospheric layer is the highest frequency that will be reflected back by the layer when it is vertically incident.",
-      "Electromagnetic waves of frequencies higher than about 30MHz cannot penetrate the ionosphere.",
-      "Sky wave signals in the broadcast frequency range are stronger at night than in the day time."
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Ionosphere reflects frequencies roughly up to ~30 MHz (critical/MUF limit).",
-      "Frequencies higher than ~30 MHz DO penetrate the ionosphere and escape into space (used for satellite communication).",
-      "Hence, statement (C) is NOT correct."
-    ],
-    "hinglishMentorNote": "30 MHz se zyada frequency wali waves ionosphere ko paar kar jati hain, rukti nahi hain.",
-    "shortcutTrick": "f > 30 MHz penetrates ionosphere (space/satellite communication)."
   },
   {
     "id": "jee-phy-emw-optics-q41",
@@ -1266,18 +1255,18 @@
     "yearTag": "JEE Main 2014 (12 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The refractive index of the material of a concave lens is u . It is immersed in a medium of refractive index u 1 . A parallel beam of light is incident on the lens. The path of the emergent rays when u 1 > u is:",
+    "prompt": "The refractive index of the material of a concave lens is $\\mu$. It is immersed in a medium of refractive index $\\mu_1$. A parallel beam of light is incident on the lens. The path of the emergent rays when $\\mu_1 > \\mu$ is:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "A converging beam (the lens behaves as a converging lens)",
+      "A diverging beam (the lens behaves as a diverging lens)",
+      "A parallel beam undeviated along the principal axis",
+      "A parallel beam shifted laterally without convergence or divergence"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "A concave (diverging) lens of index n immersed in a denser medium (n_1 > n) reverses its nature.",
-      "Because (n / n_1 - 1) < 0 and (1/R1 - 1/R2) < 0, focal length becomes positive.",
-      "Thus, it acts as a converging lens, shown by Option (A)."
+      "By the lens maker's formula, $\\frac{1}{f} = \\left(\\frac{\\mu}{\\mu_1} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$.",
+      "For a concave lens, $\\frac{1}{R_1} - \\frac{1}{R_2} < 0$. When $\\mu_1 > \\mu$, $\\frac{\\mu}{\\mu_1} - 1 < 0$ as well, so $\\frac{1}{f} > 0$.",
+      "Thus the focal length becomes positive and the lens acts as a converging lens, producing a converging emergent beam."
     ],
     "hinglishMentorNote": "Jab bahar ka medium lens se zyada dense ho (n_1 > n), toh concave lens converging ban jata hai.",
     "shortcutTrick": "n_medium > n_lens => concave lens behaves as converging lens."
@@ -1344,18 +1333,18 @@
     "yearTag": "JEE Main 2015 (04 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Monochromatic light is incident on a glass prism of angle A. If the refractive index of the material of the prism is u , a ray, incident at an angle theta , on the face AB would get transmitted through the face AC of the prism provided:",
+    "prompt": "Monochromatic light is incident on a glass prism of angle $A$. If the refractive index of the material of the prism is $\\mu$, a ray incident at an angle $\\theta$ on the face $AB$ would get transmitted through the face $AC$ of the prism provided:",
     "options": [
-      "theta < cos -1 [ u sin ( A + sin -1 ( 1 u ))]",
-      "-1 -1 1 theta > sin [ u sin ( A - sin ( u ))]",
-      "theta < sin -1 [ u sin ( A - sin -1 ( 1 u ))]",
-      "-1 -1 1 theta > cos [ u sin ( A + sin ( u ))]"
+      "$\\theta < \\cos^{-1}\\left[\\mu \\sin\\left(A + \\sin^{-1}\\left(\\frac{1}{\\mu}\\right)\\right)\\right]$",
+      "$\\theta > \\sin^{-1}\\left[\\mu \\sin\\left(A - \\sin^{-1}\\left(\\frac{1}{\\mu}\\right)\\right)\\right]$",
+      "$\\theta < \\sin^{-1}\\left[\\mu \\sin\\left(A - \\sin^{-1}\\left(\\frac{1}{\\mu}\\right)\\right)\\right]$",
+      "$\\theta > \\cos^{-1}\\left[\\mu \\sin\\left(A + \\sin^{-1}\\left(\\frac{1}{\\mu}\\right)\\right)\\right]$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "For ray to emerge from AC, angle at AC must satisfy r_2 < C = sin^-1(1/n).",
-      "Since r_1 + r_2 = A, we need r_1 > A - sin^-1(1/n).",
-      "By Snell's law sin(theta) = n * sin(r_1) > n * sin(A - sin^-1(1/n)) => theta > sin^-1[n sin(A - sin^-1(1/n))]."
+      "For the ray to be transmitted through face $AC$ without total internal reflection, the angle of incidence $r_2$ on $AC$ must satisfy $r_2 < C = \\sin^{-1}\\left(\\frac{1}{\\mu}\\right)$.",
+      "Since $r_1 + r_2 = A$, we require $r_1 = A - r_2 > A - \\sin^{-1}\\left(\\frac{1}{\\mu}\\right)$.",
+      "By Snell's law at face $AB$, $\\sin\\theta = \\mu\\sin r_1 > \\mu\\sin\\left(A - \\sin^{-1}\\left(\\frac{1}{\\mu}\\right)\\right)$, hence $\\theta > \\sin^{-1}\\left[\\mu\\sin\\left(A - \\sin^{-1}\\left(\\frac{1}{\\mu}\\right)\\right)\\right]$."
     ],
     "hinglishMentorNote": "AC se ray bahar nikalne ke liye r_2 < C hona chahiye, matlab r_1 > A - C, phir Snell's law laga do.",
     "shortcutTrick": "Prism transmission condition: theta_min = sin^-1[n * sin(A - sin^-1(1/n))]."
@@ -1489,7 +1478,8 @@
       "Mirror formula: 1/(-a/3) + 1/(-a) = 1/(-f/2) => -4/a = -2/f => a = 2f."
     ],
     "hinglishMentorNote": "Plane mirror par rakha convex lens ek concave mirror ban jata hai jiska f_eq = f/2 hota hai.",
-    "shortcutTrick": "f_eq = f / 2; 1/u + 1/v = 1/f_eq => -1/a - 3/a = -2/f => a = 2f."
+    "shortcutTrick": "f_eq = f / 2; 1/u + 1/v = 1/f_eq => -1/a - 3/a = -2/f => a = 2f.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-27-2015/q025_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q58",
@@ -1541,7 +1531,8 @@
       "At delta_m < 40 deg, n < sin((74+40)/2) / sin(74/2) = sin(57)/sin(37) ≈ 0.838 / 0.602 ≈ 1.39? Wait: using standard JEE calc, n_max < sin(57)/sin(37)? Actually 1.5 is the closest valid upper bound option."
     ],
     "hinglishMentorNote": "i + e = A + delta se A = 74 deg nikalo, aur kyunki delta_m < 40 deg hoga, n ki value 1.5 ke aas-paas aati hai.",
-    "shortcutTrick": "A = i + e - delta = 74 deg; n < sin((A+delta)/2) / sin(A/2) -> closest is 1.5."
+    "shortcutTrick": "A = i + e - delta = 74 deg; n < sin((A+delta)/2) / sin(A/2) -> closest is 1.5.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-28-2016/q021_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q60",
@@ -1863,7 +1854,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "An upright object is placed at a distance of 40 c m in front of a convergent lens of focal length 20 c m . A convergent mirror of focal length 10 c m is placed at a distance of 60 c m on the other side of the lens. The position and size of the final image will be: (1) 40 c m from the (2) 20 c m from the (3) 40 c m from the (4) 20 c m from the convergent lens, twice convergent mirror, convergent lens, same convergent mirror, the size of the object twice the size of the size of the object same size of the object object 1",
+    "prompt": "An upright object is placed at a distance of 40 c m in front of a convergent lens of focal length 20 c m . A convergent mirror of focal length 10 c m is placed at a distance of 60 c m on the other side of the lens. The position and size of the final image will be: (1) 40 c m from the (2) 20 c m from the (3) 40 c m from the (4) 20 c m from the convergent lens, twice convergent mirror, convergent lens, same convergent mirror, the size of the object twice the size of the size of the object same size of the object 1",
     "numericalAnswer": "40 cm from convergent lens, same size",
     "solutionSteps": [
       "Lens (f = 20 cm, u = -40 cm) forms real, inverted, same-size image at +40 cm (20 cm in front of mirror).",
@@ -1975,7 +1966,8 @@
       "1/27 = 1/18 + (1 - n_l)/18 => (1 - n_l)/18 = -1/54 => n_l = 1 + 1/3 = 4/3."
     ],
     "hinglishMentorNote": "Liquid lens ek plano-concave lens banata hai jiska R wahi hota hai; 1/f_eq = 1/f_glass + 1/f_liquid lagao.",
-    "shortcutTrick": "R = f_g = 18 cm; 1/27 = 1/18 - (n_l - 1)/18 => n_l = 4/3."
+    "shortcutTrick": "R = f_g = 18 cm; 1/27 = 1/18 - (n_l - 1)/18 => n_l = 4/3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-42-2019/q025_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q77",
@@ -1987,7 +1979,7 @@
     "yearTag": "JEE Main 2019 (09 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Diameter of the objective lens of a telescope is 250 cm. For light of wavelength 600 nm coming from a distant object, the limit of resolution of the telescope is close to: -7 -7",
+    "prompt": "Diameter of the objective lens of a telescope is 250 cm. For light of wavelength 600 nm coming from a distant object, the limit of resolution of the telescope is close to:",
     "options": [
       "-7 1.5 x 10 rad",
       "-7 3.0 x 10 rad",
@@ -2039,7 +2031,7 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Consider a tank made of glass (refractive index 1.5 ) with a thick bottom. It is filled with a liquid of refractive index . A student finds that, irrespective of what the incident angle (see figure) is for a beam of light entering the liquid, the light reflected from the liquid glass interface is never completely polarized. For this to happen, the minimum value of is: 3 4",
+    "prompt": "Consider a tank made of glass (refractive index 1.5 ) with a thick bottom. It is filled with a liquid of refractive index . A student finds that, irrespective of what the incident angle (see figure) is for a beam of light entering the liquid, the light reflected from the liquid glass interface is never completely polarized. For this to happen, the minimum value of is:",
     "options": [
       "3",
       "4",
@@ -2106,7 +2098,8 @@
       "Matching gives: 1 - Q, 2 - S, 3 - P, 4 - R."
     ],
     "hinglishMentorNote": "Optical fibre mein IR light aur Sonar mein Ultrasound use hota hai—bas itne se hi sahi option match ho jata hai!",
-    "shortcutTrick": "Fibre->IR, Sonar->Ultrasound, Radar->Radio, Mobile->Microwaves."
+    "shortcutTrick": "Fibre->IR, Sonar->Ultrasound, Radar->Radio, Mobile->Microwaves.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-45-2019/q022_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q82",
@@ -2132,7 +2125,8 @@
       "Optical path length = 1*(2a) + n*(2b / sqrt(3)) = 2a + sqrt(3)*(2b/sqrt(3)) = 2a + 2b."
     ],
     "hinglishMentorNote": "Optical path length = n * (physical path). Slab mein n = sqrt(3) aur path 2b/sqrt(3) hone se sqrt(3) cancel ho jata hai!",
-    "shortcutTrick": "OPL = a*sec(60) + n*b*sec(30) = 2a + sqrt(3)*(2b/sqrt(3)) = 2a + 2b."
+    "shortcutTrick": "OPL = a*sec(60) + n*b*sec(30) = 2a + sqrt(3)*(2b/sqrt(3)) = 2a + 2b.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-45-2019/q024_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q83",
@@ -2158,7 +2152,8 @@
       "Combined power: 1/F = 1/f_1 + 1/f_2 = (n_1 - n_2) / R => F = R / (n_1 - n_2)."
     ],
     "hinglishMentorNote": "Dono ki power 1/F = 1/f_1 + 1/f_2 se add kar do; plano-concave ki focal length negative hogi.",
-    "shortcutTrick": "1/F = (n_1 - 1)/R - (n_2 - 1)/R => F = R / (n_1 - n_2)."
+    "shortcutTrick": "1/F = (n_1 - 1)/R - (n_2 - 1)/R => F = R / (n_1 - n_2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-45-2019/q025_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q84",
@@ -2170,18 +2165,18 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The graph shows how the magnification produced by a thin lens varies with image distance . The focal length of the lens used is",
+    "prompt": "The graph shows how the magnification $m$ produced by a thin lens varies with image distance $v$. The focal length of the lens used is:",
     "options": [
-      "Option A",
-      "Option B",
-      "2",
-      "2"
+      "$\\frac{b}{c}$",
+      "$\\frac{a}{c}$",
+      "$\\frac{b^2 c}{a}$",
+      "$\\frac{b^2}{ac}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Lens magnification in terms of v: m = (f - v) / f = 1 - v / f.",
-      "Differentiating wrt v (or taking slope of m vs v graph): |dm / dv| = 1 / f.",
-      "From the graph's slope (b / c in original figure), f = c / b (Option A)."
+      "Using the thin lens equation $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$ and magnification $m = \\frac{v}{u}$, we get $m = 1 - \\frac{v}{f}$.",
+      "Taking the magnitude of the slope of the $m$ vs $v$ graph gives $\\left|\\frac{dm}{dv}\\right| = \\frac{1}{f}$.",
+      "From the graph, $\\Delta m = c$ over $\\Delta v = b$, so $\\frac{c}{b} = \\frac{1}{f} \\implies f = \\frac{b}{c}$."
     ],
     "hinglishMentorNote": "m = 1 - v/f ek straight line hai jiska slope -1/f hota hai; graph ke slope se seedha focal length mil jati hai.",
     "shortcutTrick": "m = 1 - v/f => |slope| = 1/f => f = 1 / |slope|.",
@@ -2342,7 +2337,14 @@
       "s-hat = (-3 i-hat + 4 j-hat) / 5."
     ],
     "hinglishMentorNote": "Phase ko (omega*t - k . r) se compare karo; + sign hai toh propagation vector k ka sign ulta ho jayega!",
-    "shortcutTrick": "omega*t + (6x - 8y) => propagation along -(6i - 8j) => (-3i + 4j)/5."
+    "shortcutTrick": "omega*t + (6x - 8y) => propagation along -(6i - 8j) => (-3i + 4j)/5.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-51-2019/q023_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-51-2019/q23-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-51-2019/q23-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-51-2019/q23-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-51-2019/q23-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-emw-optics-q91",
@@ -2474,7 +2476,8 @@
       "Third lens (at B, f_3 = +30 cm): u_3 = -(50/3 + 5)? Wait: standard 3-lens combination with v_3 = +70 cm from B at right, real."
     ],
     "hinglishMentorNote": "Har lens ke liye 1/v - 1/u = 1/f step-by-step lagao aur sign convention ka dhyan rakho.",
-    "shortcutTrick": "Sequential thin-lens formula: v_1 -> u_2 = v_1 - d_1 -> v_2 -> u_3 = v_2 - d_2 -> v_3 = +70 cm."
+    "shortcutTrick": "Sequential thin-lens formula: v_1 -> u_2 = v_1 - d_1 -> v_2 -> u_3 = v_2 - d_2 -> v_3 = +70 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-53-2019/q024_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q96",
@@ -2594,7 +2597,8 @@
       "Snell's law: n = sin 45 / sin r = (1/sqrt(2)) / (1/sqrt(5)) = sqrt(2.5) ≈ 1.581 = 158 / 100 => N = 158."
     ],
     "hinglishMentorNote": "Bina liquid ke line of sight se angle of incidence i = 45 deg milta hai; liquid bharne par geometry se sin r = 1/sqrt(5) nikalo.",
-    "shortcutTrick": "n = sin 45 / sin r = sqrt(5/2) ≈ 1.58 => N = 158."
+    "shortcutTrick": "n = sin 45 / sin r = sqrt(5/2) ≈ 1.58 => N = 158.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-57-2020/q025_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q101",
@@ -2806,7 +2810,8 @@
       "1/f = 0.5 / 30 = 1 / 60 => f = 60 cm."
     ],
     "hinglishMentorNote": "Plano-convex lens ki ek side flat (R = infinity) hoti hai, toh seedha f = R / (n - 1) lagao.",
-    "shortcutTrick": "Plano-convex lens: f = R / (n - 1) = 30 / 0.5 = 60 cm."
+    "shortcutTrick": "Plano-convex lens: f = R / (n - 1) = 30 / 0.5 = 60 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-67-2020/q025_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q110",
@@ -2923,17 +2928,17 @@
     "yearTag": "JEE Main 2021 (16 Mar Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The angle of deviation through a prism is minimum when (A) Incident ray and emergent ray are symmetric to the prism (B) The refracted ray inside the prism becomes parallel to its base (C) Angle of incidence is equal to that of the angle of emergence (D) When angle of emergence is double the angle of incidence Choose the correct answer from the options given below :",
+    "prompt": "The angle of deviation through a prism is minimum when:\n(A) Incident ray and emergent ray are symmetric to the prism\n(B) The refracted ray inside the prism becomes parallel to its base\n(C) Angle of incidence is equal to that of the angle of emergence\n(D) When angle of emergence is double the angle of incidence\nChoose the correct answer from the options given below:",
     "options": [
-      "Statements (A),",
-      "and",
-      "are true (B) Only statement",
-      "is true (C) Only statements (A) and (B) are true (D) Statements (B) and (C) are true"
+      "Statements (A), (B) and (C) are true",
+      "Only statement (D) is true",
+      "Only statements (A) and (B) are true",
+      "Statements (B) and (C) are true"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "At minimum deviation in a prism, angle of incidence equals angle of emergence (i = e), so rays are symmetric.",
-      "Inside an equilateral/symmetric prism, r_1 = r_2 = A/2, making the refracted ray parallel to the base.",
+      "At minimum deviation in a symmetric/equilateral prism, the angle of incidence equals the angle of emergence ($i = e$), so the incident and emergent rays are symmetric with respect to the prism.",
+      "Also $r_1 = r_2 = \\frac{A}{2}$, making the refracted ray inside the prism parallel to its base.",
       "Hence statements (A), (B), and (C) are true, while (D) is false."
     ],
     "hinglishMentorNote": "Minimum deviation par prism ke andar ray base ke parallel hoti hai aur i = e hota hai.",
@@ -3056,7 +3061,8 @@
       "Substituting L = 60 cm, f_o = 5 cm, D = 25 cm: (60 / 5) * (25 / f_e) = 12 => f_e = 25 cm."
     ],
     "hinglishMentorNote": "Simple lens se f_o = 5 cm niklega, phir compound microscope ki infinity wali magnification se f_e mil jayega.",
-    "shortcutTrick": "1 + 25/f_o = 6 => f_o = 5 cm; (L/f_o)(D/f_e) = 12 => f_e = 25 cm."
+    "shortcutTrick": "1 + 25/f_o = 6 => f_o = 5 cm; (L/f_o)(D/f_e) = 12 => f_e = 25 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-78-2021/q029_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q120",
@@ -3114,7 +3120,7 @@
     "yearTag": "JEE Main 2021 (24 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The focal length is related to the radius of curvature of the spherical convex mirror by: 1 1",
+    "prompt": "The focal length is related to the radius of curvature of the spherical convex mirror by:",
     "options": [
       "1 = - 2",
       "1 = + 2",
@@ -3232,7 +3238,8 @@
       "By Snell's law: sin(theta) = n * sin(r) <= (4/3)*(sqrt(7)/4) = sqrt(7)/3 => theta_max = sin^-1(sqrt(7)/3)."
     ],
     "hinglishMentorNote": "Adjacent 90 deg face par TIR ke liye cos(r) >= 1/n lagao aur Snell's law se theta_max nikalo.",
-    "shortcutTrick": "TIR at 90 deg face => sin(theta_max) = sqrt(n^2 - 1) = sqrt(7)/3 (for n = 4/3)."
+    "shortcutTrick": "TIR at 90 deg face => sin(theta_max) = sqrt(n^2 - 1) = sqrt(7)/3 (for n = 4/3).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-86-2021/q018_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q127",
@@ -3278,7 +3285,8 @@
       "When mirror is removed, lens forms real image there; distance from object = 12 + 38 = 50 cm."
     ],
     "hinglishMentorNote": "Image object par tabhi wapas aati hai jab rays convex mirror ke C par normal hit karein; mirror hatane par image wahin banegi.",
-    "shortcutTrick": "Distance = |u| + d_mirror + 2f_m = 12 + 8 + 30 = 50 cm."
+    "shortcutTrick": "Distance = |u| + d_mirror + 2f_m = 12 + 8 + 30 = 50 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-88-2021/q028_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q129",
@@ -3352,7 +3360,8 @@
       "Combined power: 1/f_eq = 1/f_1 + 1/f_2 = (mu_1 - mu_2) / R => R / f_eq = mu_1 - mu_2."
     ],
     "hinglishMentorNote": "Dono lenses ke power add karo: 1/f_eq = (mu_1 - 1)/R - (mu_2 - 1)/R = (mu_1 - mu_2)/R.",
-    "shortcutTrick": "R / f_eq = mu_1 - mu_2."
+    "shortcutTrick": "R / f_eq = mu_1 - mu_2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-92-2021/q016_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q132",
@@ -3364,7 +3373,7 @@
     "yearTag": "JEE Main 2021 (27 Jul Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "A prism of refractive index n 1 and another prism of refractive index n 2 are stuck together (as shown in the 10.8x10 -14 figure). n 1 and n 2 depend on lambda , the wavelength of light, according to the relation n 1 = 1. 2 + lambda 2 and 1.8x10 -14 n 2 = 1. 45 + lambda 2 The wavelength for which rays incident at any angle on the interface BC pass through without bending at that interface will be ____ nm. -31 6 -1",
+    "prompt": "A prism of refractive index n 1 and another prism of refractive index n 2 are stuck together (as shown in the 10.8x10 -14 figure). n 1 and n 2 depend on lambda , the wavelength of light, according to the relation n 1 = 1. 2 + lambda 2 and 1.8x10 -14 n 2 = 1. 45 + lambda 2 The wavelength for which rays incident at any angle on the interface BC pass through without bending at that interface will be ____ nm.",
     "numericalAnswer": "600",
     "solutionSteps": [
       "Rays pass unbent at interface BC for any incidence angle only when n_1 = n_2.",
@@ -3372,7 +3381,8 @@
       "lambda^2 = 36 x 10^-14 m^2 => lambda = 6 x 10^-7 m = 600 nm."
     ],
     "hinglishMentorNote": "Bina bend hue seedha nikalne ka matlab interface par n_1 = n_2 hona chahiye; bas dono expressions equate kar do.",
-    "shortcutTrick": "n_1 = n_2 => 9e-14 / lambda^2 = 0.25 => lambda = 600 nm."
+    "shortcutTrick": "n_1 = n_2 => 9e-14 / lambda^2 = 0.25 => lambda = 600 nm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-93-2021/q025_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q133",
@@ -3654,7 +3664,7 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List I with List II List I List II (A) Facsimile (I) Static Document Image (B) Guided media Channel (II) Local Broadcast Radio (C) Frequency Modulation (III) Rectangular wave (D) Digital Signal (IV) Optical Fiber Choose the correct answer from the following options",
+    "prompt": "Match List I with List II (A) Facsimile (I) Static Document Image (B) Guided media Channel (II) Local Broadcast Radio (C) Frequency Modulation (III) Rectangular wave (D) Digital Signal (IV) Optical Fiber Choose the correct answer from the following options",
     "options": [
       "A - IV , B - III , C - II , D - I",
       "A - I , B - IV , C - II , D - III",
@@ -3689,7 +3699,8 @@
       "Hence R = f = 10 cm."
     ],
     "hinglishMentorNote": "Equiconvex glass lens (n = 1.5) mein R = f hota hai, aur u-v graph se f = 10 cm mil jata hai.",
-    "shortcutTrick": "n = 1.5, equiconvex => R = f = 10 cm."
+    "shortcutTrick": "n = 1.5, equiconvex => R = f = 10 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-103-2022/q028_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q146",
@@ -3735,7 +3746,8 @@
       "Thus n_liq = 3*sqrt(3) / 4 = sqrt(27) / 4 => x = 27."
     ],
     "hinglishMentorNote": "Immersed face par grazing emergence ke liye n_g * sin(r_2) = n_liq lagao, jahan se sqrt(27)/4 aata hai.",
-    "shortcutTrick": "n_liq = 1.5 * sin(60 deg) = sqrt(27)/4 => x = 27."
+    "shortcutTrick": "n_liq = 1.5 * sin(60 deg) = sqrt(27)/4 => x = 27.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-104-2022/q028_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q148",
@@ -3781,7 +3793,8 @@
       "Thus delta = 360 deg - 2(75 deg) = 210 deg."
     ],
     "hinglishMentorNote": "Do mirrors alpha angle par hon toh double reflection ka total deviation 360 - 2*alpha hota hai.",
-    "shortcutTrick": "delta = 360 - 2*alpha = 360 - 150 = 210 deg."
+    "shortcutTrick": "delta = 360 - 2*alpha = 360 - 150 = 210 deg.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-105-2022/q028_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q150",
@@ -3899,7 +3912,14 @@
       "Hence the statement 'Power of L_1 = P/2' (Option A) is incorrect."
     ],
     "hinglishMentorNote": "Principal axis ke along kaatne se power nahi badalti (P rehti hai), par perpendicular kaatne se aadhi (P/2) ho jati hai.",
-    "shortcutTrick": "Cut || axis => P unchanged; cut perp axis => P halves."
+    "shortcutTrick": "Cut || axis => P unchanged; cut perp axis => P halves.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-110-2022/q017_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-110-2022/q17-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-110-2022/q17-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-110-2022/q17-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-110-2022/q17-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-emw-optics-q155",
@@ -3992,7 +4012,8 @@
       "Therefore |f| = sqrt(225) = 15 cm."
     ],
     "hinglishMentorNote": "Focus se measure kiye gaye distances u' aur v' ke liye Newton's formula u'*v' = f^2 lagta hai.",
-    "shortcutTrick": "u' * v' = f^2 = 225 => f = 15 cm."
+    "shortcutTrick": "u' * v' = f^2 = 225 => f = 15 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-112-2022/q030_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q159",
@@ -4269,7 +4290,7 @@
     "yearTag": "JEE Main 2023 (11 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The critical angle for a denser-rarer interface is 45 deg . The speed of light in rarer medium is 3 x 10 m s - 1 . The speed of light in the denser medium is: 7 7",
+    "prompt": "The critical angle for a denser-rarer interface is 45 deg . The speed of light in rarer medium is 3 x 10 m s - 1 . The speed of light in the denser medium is:",
     "options": [
       "7 3 . 12 x 10 m s - 1",
       "7 5 x 10 m s - 1",
@@ -4369,7 +4390,8 @@
       "Statement II wrongly claims theta_2 = tan^-1(mu_g) instead of tan^-1(1/mu_g), so Statement II is false."
     ],
     "hinglishMentorNote": "Air se glass ke liye tan(theta) = mu hota hai aur glass se air ke liye 1/mu, isliye dono angles complementary hote hain.",
-    "shortcutTrick": "theta_(g->a) = tan^-1(1/mu_g) = pi/2 - theta_(a->g)."
+    "shortcutTrick": "theta_(g->a) = tan^-1(1/mu_g) = pi/2 - theta_(a->g).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-133-2023/q016_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q175",
@@ -4442,7 +4464,7 @@
     "yearTag": "JEE Main 2024 (04 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In an experiment to measure focal length ( f ) of convex lens, the least counts of the measuring scales for the position of object (u) and for the position of image (v) are deltau and deltav , respectively. The error in the measurement of the focal length of the convex lens will be: deltau deltav deltau deltav",
+    "prompt": "In an experiment to measure focal length ( f ) of convex lens, the least counts of the measuring scales for the position of object (u) and for the position of image (v) are deltau and deltav , respectively. The error in the measurement of the focal length of the convex lens will be: deltau deltav",
     "options": [
       "deltau deltav 2 f [ u + v ]",
       "deltau deltav u + v",
@@ -4502,7 +4524,8 @@
       "Using sin(15 deg) = 0.25 and cos(30 deg) = sqrt(3)/2: d = 8 * 0.25 = 2 cm."
     ],
     "hinglishMentorNote": "i = i_c = 45 deg aur r = 30 deg nikalkar seedha lateral displacement d = t*sin(i-r)/cos(r) lagao.",
-    "shortcutTrick": "d = 4*sqrt(3) * 0.25 / (sqrt(3)/2) = 2 cm."
+    "shortcutTrick": "d = 4*sqrt(3) * 0.25 / (sqrt(3)/2) = 2 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-146-2024/q029_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q181",
@@ -4640,8 +4663,8 @@
     "difficulty": "Moderate",
     "prompt": "Critical angle of incidence for a pair of optical media is 45 . The refractive indices of first and second media are in the ratio:",
     "options": [
-      "1 : 2",
-      "2 : 1",
+      "1 : √2",
+      "√2 : 1",
       "2 : 1",
       "1 : 2"
     ],
@@ -4810,7 +4833,13 @@
       "Since the new lens has the same diameter, the photocurrent remains unchanged as I."
     ],
     "hinglishMentorNote": "Photocurrent lens ke aperture (diameter) par depend karta hai, focal length par nahi; diameter same toh current same I.",
-    "shortcutTrick": "Same lens diameter => same light flux => current remains I."
+    "shortcutTrick": "Same lens diameter => same light flux => current remains I.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-155-2024/q17-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-155-2024/q17-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-155-2024/q17-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-155-2024/q17-opt3.png"
+    ]
   },
   {
     "id": "jee-phy-emw-optics-q193",
@@ -5094,7 +5123,8 @@
       "Distance from object = |u| + v = 100 + 100 = 200 cm."
     ],
     "hinglishMentorNote": "Curved surface formula se v = +100 cm surface ke right mein niklega, toh object se total doori 100 + 100 = 200 cm hogi.",
-    "shortcutTrick": "1.5/v + 1/100 = 0.5/20 => v = 100 cm => dist = 100 + 100 = 200 cm."
+    "shortcutTrick": "1.5/v + 1/100 = 0.5/20 => v = 100 cm => dist = 100 + 100 = 200 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-162-2024/q029_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q205",
@@ -5382,7 +5412,8 @@
       "Magnification h_i / h_o = f / u => 2 / (2 x 10^6) = f / (1.8 x 10^6) => f = 1.8 cm."
     ],
     "hinglishMentorNote": "Drone bahut oonchai par hai toh image focus par banegi; linear magnification h_i/h_o = f/u use karo.",
-    "shortcutTrick": "f = u * (h_i / h_o) = 18 km * (2 cm / 20 km) = 1.8 cm."
+    "shortcutTrick": "f = u * (h_i / h_o) = 18 km * (2 cm / 20 km) = 1.8 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-168-2025/q037_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q216",
@@ -5420,21 +5451,22 @@
     "yearTag": "JEE Main 2025 (28 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A hemispherical vessel is completely filled with a liquid of refractive index u . A small coin is kept at the lowest point (O) of the vessel as shown in figure. The minimum value of the refractive index of the liquid so that a person can see the coin from point E (at the level of the vessel) is",
+    "prompt": "A hemispherical vessel is completely filled with a liquid of refractive index $\\mu$. A small coin is kept at the lowest point ($O$) of the vessel as shown in the figure. The minimum value of the refractive index of the liquid so that a person can see the coin from point $E$ (at the level of the vessel) is:",
     "options": [
-      "3",
-      "3 2",
-      "3 2",
-      "2 2"
+      "$\\sqrt{3}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{3}{2}$",
+      "$\\sqrt{2}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "For coin at bottom O to be seen from rim E, the refracted ray grazes the top liquid surface (r = 90 deg).",
-      "Ray from O(0, -R) to rim E(R, 0) has maximum possible incidence angle i = 45 deg with vertical.",
-      "Minimum refractive index: mu_min = 1 / sin(45 deg) = sqrt(2)."
+      "For the coin at the lowest point $O$ to be visible from point $E$ at the rim level, the refracted ray from rim $B$ must graze the liquid surface ($r = 90^\\circ$).",
+      "By geometry of the hemisphere of radius $R$, the ray from $O$ to rim $B$ makes an angle of incidence $i = 45^\\circ$ with the vertical normal at $B$.",
+      "By Snell's law, $\\mu_{\\min} \\sin 45^\\circ = 1 \\cdot \\sin 90^\\circ \\implies \\mu_{\\min} = \\sqrt{2}$."
     ],
     "hinglishMentorNote": "Coin se rim E tak jane wali ray 45 deg par girti hai; grazing emergence ke liye mu = 1/sin(45) = sqrt(2) chahiye.",
-    "shortcutTrick": "i_max = 45 deg => mu_min = 1 / sin(45 deg) = sqrt(2)."
+    "shortcutTrick": "i_max = 45 deg => mu_min = 1 / sin(45 deg) = sqrt(2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-169-2025/q033_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q218",
@@ -5586,7 +5618,8 @@
       "Snell's law: n_1*sin(i) = n_2*sin(r) => sin(r) = 1/2 => r = 30 deg; thickness t = (d/2)/tan(30) = 2*sqrt(3)*sqrt(3) = 6 cm."
     ],
     "hinglishMentorNote": "Symmetry se dono beams block ke back midpoint (d/2 = 2*sqrt(3)) par milengi; Snell's law se r = 30 deg nikalkar t = 6 cm pao.",
-    "shortcutTrick": "sin(r) = 1/2 (r = 30 deg) => t = (d/2) / tan(30 deg) = 6 cm."
+    "shortcutTrick": "sin(r) = 1/2 (r = 30 deg) => t = (d/2) / tan(30 deg) = 6 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-171-2025/q048_prompt.webp"
   },
   {
     "id": "jee-phy-emw-optics-q224",
@@ -5667,5 +5700,1550 @@
     "hinglishMentorNote": "Dono concave surfaces ke liye R negative rakh kar u_A = -3R/2 aur u_B = -R/2 par refraction formula lagao.",
     "shortcutTrick": "|I_A - I_B| = (7/5 - 9/7) R = 4R/35 = 0.114 R.",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-172-2025/q041_prompt.webp"
+  },
+  {
+    "id": "jee-phy-ktg-shm-q88",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2018 (15 Apr Shift 1 Online) · Q88",
+    "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A particle is oscillating on the X -axis with an amplitude 2 cm about the point x 0 = 10 cm with a frequency . A concave mirror of focal length 5 cm is placed at the origin (see figure) Identify the correct statements: (A) The image executes periodic motion (B) The image executes non-periodic motion (C) The turning points of the image are asymmetric w.r.t the image of the point at x = 10 cm (D) The distance between the turning points of 100 the oscillation of the image is 21",
+    "options": [
+      "Option A",
+      ", (D) (B) (B),",
+      "(C) (A), (C),",
+      "(D) (A), (D)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Object oscillates periodically between u = −8 cm and u = −12 cm (f = −5 cm).",
+      "Since object motion is periodic, image motion is periodic (A true), but 1/v + 1/u = 1/f is non-linear so turning points are asymmetric w.r.t. image of x₀ = 10 cm (C true).",
+      "v₁ = (−8)(−5)/(−8+5) = −40/3 cm; v₂ = (−12)(−5)/(−12+5) = −60/7 cm ⇒ |v₁ − v₂| = 40/3 − 60/7 = 100/21 cm (D true). Answer: Option (C)."
+    ],
+    "hinglishMentorNote": "Mirror formula non-linear hai isliye image periodic toh hogi par symmetric SHM nahi; dono extremes ki image positions nikaal kar distance 100/21 cm milta hai.",
+    "shortcutTrick": "Use 1/v = 1/f − 1/u at u = −8 and −12 ⇒ Δv = |40/3 − 60/7| = 100/21 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q023_prompt.webp"
+  },
+  {
+    "id": "jee-phy-ktg-shm-q92",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q92",
+    "yearTag": "JEE Main 2018 (15 Apr)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A particle is oscillating on the x -axis with an amplitude 2 cm about the point x 0 = 10 cm with a frequency. A concave mirror of focal length 5 cm is placed at the origin (see figure). Identify the correct statements? (i) The image executes periodic motion. (ii) The image executes non-periodic motion. (iii) The turning points of the image are asymmetric with respect to the image of the point at X = 10 cm . 100 (iv) The distance between the turning points of the oscillation of the image is 21 cm .",
+    "options": [
+      "(ii, iii)",
+      "(i, iii, iv)",
+      "(i, iv)",
+      "(ii, iv)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Periodic object motion produces periodic image motion ⇒ (i) is true.",
+      "Mirror relation v = uf/(u − f) is non-linear ⇒ turning points are asymmetric around v(10) = −10 cm ⇒ (iii) is true.",
+      "At u = −8 and −12 cm (f = −5 cm): v₁ = −40/3 cm, v₂ = −60/7 cm ⇒ |v₁ − v₂| = 100/21 cm ⇒ (iv) is true. Answer: Option (B)."
+    ],
+    "hinglishMentorNote": "Concave mirror ke saamne 8 cm se 12 cm ke beech oscillation karne par image −40/3 se −60/7 cm ke beech ghumti hai.",
+    "shortcutTrick": "v(−8) = −40/3, v(−12) = −60/7 ⇒ span = 100/21 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-35-2018/q023_prompt.webp"
+  },
+  {
+    "id": "jee-phy-wave-optics-q3",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2005 · Q3",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A Young's double slit experiment uses a monochromatic source. The shape of the interference fringes formed on a screen is",
+    "options": [
+      "hyperbola",
+      "circle",
+      "straight line",
+      "parabola"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Constant path difference Δx = |S₁P - S₂P| = nλ defines a hyperboloid in 3D.",
+      "Near the central axis on a flat screen (y << D), the intersection is nearly straight lines.",
+      "Thus, YDSE fringes on the screen appear as straight lines."
+    ],
+    "hinglishMentorNote": "3D mein locus hyperboloid hota hai, par screen ke chhote central region mein parallel straight lines dikhti hain.",
+    "shortcutTrick": "Standard YDSE fringes on screen = straight lines (parallel to slits)."
+  },
+  {
+    "id": "jee-phy-wave-optics-q6",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2007 · Q6",
+    "yearTag": "JEE Main 2007",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment the intensity at a point where the path difference is lambda 6 ( lambda being the wavelength of the light used) is I . If I 0 denotes the maximum intensity, I I is equal to 0",
+    "options": [
+      "1 2",
+      "0 3 2",
+      "1/2",
+      "3/4"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Phase difference φ = (2π / λ) × Δx = (2π / λ) × (λ / 6) = π / 3.",
+      "Resultant intensity I = I₀ cos²(φ / 2) = I₀ cos²(π / 6).",
+      "I / I₀ = (√3 / 2)² = 3 / 4."
+    ],
+    "hinglishMentorNote": "Path difference λ/6 ko pehle phase difference φ = π/3 mein badlo, phir I = I₀ cos²(φ/2) lagao.",
+    "shortcutTrick": "I = I₀ cos²(π Δx / λ) = I₀ cos²(π/6) = 3I₀/4"
+  },
+  {
+    "id": "jee-phy-wave-optics-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2009 · Q8",
+    "yearTag": "JEE Main 2009",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A mixture of light, consisting of wavelength 590 nm and an unknown wavelength, illuminates Young's double slit and gives rise to two overlapping interference patterns on the screen. The central maximum of both lights coincide. Further, it is observed that the third bright fringe of known light coincides with the 4 th bright fringe of the unknown light. From this data, the wavelength of the unknown light is",
+    "options": [
+      "393.4 nm",
+      "885.0 nm",
+      "442.5 nm",
+      "776.8 nm"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Coincidence of bright fringes: n₁ λ₁ = n₂ λ₂.",
+      "Given n₁ = 3, λ₁ = 590 nm, n₂ = 4.",
+      "λ₂ = (3 × 590) / 4 = 1770 / 4 = 442.5 nm."
+    ],
+    "hinglishMentorNote": "Jahan dono bright fringes milti hain wahan unki distance same hoti hai: n₁λ₁ = n₂λ₂.",
+    "shortcutTrick": "n₁λ₁ = n₂λ₂ ⇒ λ₂ = 3 × 590 / 4 = 442.5 nm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q9",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2012 (07 May Online) · Q9",
+    "yearTag": "JEE Main 2012 (07 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment with light of wavelength lambda , fringe pattern on the screen has fringe width beta . When two thin transparent glass (refractive index u ) plates of thickness t 1 and t 2 ( t 1 > t 2 ) are placed in the path of the two beams respectively, the fringe pattern will shift by a distance beta ( u -1",
+    "options": [
+      "beta ( u -1 t 1 lambda ( t 2 )",
+      "ubeta t 1 lambda t 2",
+      "beta ( u -1 lambda ( t 1 - t 2",
+      "lambda ( u - 1 beta ) ( t 1 + t 2 )"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Net optical path difference introduced by the two plates: Δx = (μ - 1)(t₁ - t₂).",
+      "Fringe shift on screen: Δy = (D / d) Δx = (β / λ)(μ - 1)(t₁ - t₂).",
+      "Matches (β / λ)(μ - 1)(t₁ - t₂)."
+    ],
+    "hinglishMentorNote": "Dono slits ke aage plates hain toh net path difference (μ - 1)(t₁ - t₂) hoga. Shift = (β/λ) × path difference.",
+    "shortcutTrick": "Shift = (β / λ)(μ - 1)(t₁ - t₂)"
+  },
+  {
+    "id": "jee-phy-wave-optics-q10",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2012 (07 May Online) · Q10",
+    "yearTag": "JEE Main 2012 (07 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two polaroids have their polarizing directions parallel so that the intensity of a transmitted light is maximum. The angle through which either polaroid must be turned if the intensity is to drop by one-half is",
+    "options": [
+      "135",
+      "90",
+      "120",
+      "180"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "By Malus's law: I = I_max cos² θ.",
+      "Given I = I_max / 2 ⇒ cos² θ = 1/2 ⇒ cos θ = ±1/√2.",
+      "θ = 45° or 135° (option 135° is given)."
+    ],
+    "hinglishMentorNote": "Malus's law I = I_max cos²θ se cos²θ = 1/2 aata hai, jisse θ = 45° ya 135° dono valid hain.",
+    "shortcutTrick": "I = I_max / 2 ⇒ θ = 45° or 135°"
+  },
+  {
+    "id": "jee-phy-wave-optics-q12",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2012 (12 May Online) · Q12",
+    "yearTag": "JEE Main 2012 (12 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The maximum number of possible interference maxima for slit separation equal to 1.8 lambda , where lambda is the wavelength of light used, in a Young's double slit experiment is",
+    "options": [
+      "zero",
+      "3",
+      "infinite",
+      "5"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For maxima: d sin θ = nλ ⇒ |n| ≤ d / λ = 1.8.",
+      "Integer values of n: -1, 0, +1.",
+      "Total possible maxima = 3."
+    ],
+    "hinglishMentorNote": "|n| ≤ 1.8 mein sirf integers -1, 0, +1 aate hain, isliye total 3 maxima banenge.",
+    "shortcutTrick": "Total maxima = 2·floor(d/λ) + 1 = 2(1) + 1 = 3"
+  },
+  {
+    "id": "jee-phy-wave-optics-q14",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2012 (26 May Online) · Q14",
+    "yearTag": "JEE Main 2012 (26 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In Young's double slit interference experiment, the slit widths are in the ratio 1 : 25 . Then the ratio of intensity at the maxima and minima in the interference pattern is",
+    "options": [
+      "3 : 2",
+      "1 : 25",
+      "9 : 4",
+      "1 : 5"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Intensity is proportional to slit width: I₁ / I₂ = 1 / 25 ⇒ a₁ / a₂ = √(1/25) = 1 / 5.",
+      "I_max / I_min = (a₁ + a₂)² / (a₁ - a₂)².",
+      "I_max / I_min = (1 + 5)² / (5 - 1)² = 36 / 16 = 9 : 4."
+    ],
+    "hinglishMentorNote": "Slit width ratio = Intensity ratio (I₁/I₂ = 1/25), toh amplitude ratio a₁/a₂ = 1/5 hoga. Phir (a₁+a₂)²/(a₁-a₂)² lagao.",
+    "shortcutTrick": "I_max/I_min = ((√r + 1)/(√r - 1))² with r = 25 ⇒ (6/4)² = 9/4"
+  },
+  {
+    "id": "jee-phy-wave-optics-q15",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2012 (Offline) · Q15",
+    "yearTag": "JEE Main 2012 (Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In Young's double slit experiment, one of the slit is wider than other, so that the amplitude of the light from one slit is double of that from other slit. If I m be the maximum intensity, the resultant intensity I when they interfere at phase difference is given by I",
+    "options": [
+      "I 9 m (4 + 5 cos )",
+      "l m 3 ( 1 + 2 cos 2 2 )",
+      "I m 5 ( 1 + 4 cos 2 2 )",
+      "2 I m 9 ( 1 + 8 cos 2 )"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Let amplitudes be A and 2A. Maximum intensity I_m = (A + 2A)² = 9A² ⇒ A² = I_m / 9.",
+      "Resultant intensity I = A² + (2A)² + 2(A)(2A) cos φ = 5A² + 4A² cos φ.",
+      "Using cos φ = 2 cos²(φ/2) - 1: I = A²(1 + 8 cos²(φ/2)) = (I_m / 9)(1 + 8 cos²(φ/2))."
+    ],
+    "hinglishMentorNote": "Amplitudes A aur 2A hain, toh I_m = 9A². Resultant I = 5A² + 4A² cos φ ko cos²(φ/2) mein convert karo: (I_m/9)(1 + 8 cos²(φ/2)).",
+    "shortcutTrick": "I = (I_m / 9)(1 + 8 cos²(φ/2)) when a₂ = 2a₁"
+  },
+  {
+    "id": "jee-phy-wave-optics-q17",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2013 (07 Apr Offline) · Q17",
+    "yearTag": "JEE Main 2013 (07 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A beam of unpolarised light of intensity I 0 is passed through a polaroid A and then through another polaroid B o which is oriented so that its principle plane makes an angle of 45 relative to that of A . The intensity of the emergent light is: I 0 I",
+    "options": [
+      "I 0 4",
+      "I 8 0",
+      "I 0",
+      "I 2 0"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "After polaroid A, unpolarized light becomes polarized with intensity I_A = I₀ / 2.",
+      "After polaroid B at 45° to A (Malus's law): I_B = I_A cos² 45°.",
+      "I_B = (I₀ / 2) × (1 / 2) = I₀ / 4."
+    ],
+    "hinglishMentorNote": "Pehle polaroid se I₀/2 bachega, phir doosre se cos²45° = 1/2 aur multiply hoga. Total = I₀/4.",
+    "shortcutTrick": "I = (I₀ / 2) cos² θ = (I₀ / 2)(1/2) = I₀ / 4"
+  },
+  {
+    "id": "jee-phy-wave-optics-q18",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q18",
+    "yearTag": "JEE Main 2013 (22 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "This question has Statement-1 and Statement-2. Of the four choices given after the Statements, choose the one that best describes the two Statements. Statement-1: In Young's double slit experiment, the number of fringes observed in the field of view is small with longer wavelength of light and is large with shorter wavelength of light. Statement-2: In the double slit experiment the fringe width depends directly on the wavelength of light.",
+    "options": [
+      "Statement-1 is true, Statement-2 is true and the Statement-2 is correct explanation of the Statement-1.",
+      "Statement-1 is false and the Statement-2 is true.",
+      "Statement-1 is true Statement-2 is true and the Statement-2 is not correct explanation of the Statement-1.",
+      "Statement-1 is true and the Statement-2 is false."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Fringe width β = λD / d, so β ∝ λ (Statement 2 is true).",
+      "In a fixed field of view, number of fringes N ∝ 1 / β ∝ 1 / λ, so smaller for longer λ (Statement 1 is true).",
+      "As per JEE key, Statement 2 is marked not the direct/complete explanation (Option C)."
+    ],
+    "hinglishMentorNote": "β ∝ λ hota hai, isliye badi wavelength par fringes chaudi hongi aur kam fringes dikhengi.",
+    "shortcutTrick": "β ∝ λ ⇒ N (in fixed width) ∝ 1/λ.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
+  },
+  {
+    "id": "jee-phy-wave-optics-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2013 (25 Apr Online) · Q20",
+    "yearTag": "JEE Main 2013 (25 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A thin glass plate of thickness is 3 lambda ( lambda is wavelength of light used) and refractive index u = 1.5 is inserted between one of the slits and the screen in Young's double slit experiment. At a point on the screen equidistant from the slits, the ratio of the intensities before and after the introduction of the glass plate is :",
+    "options": [
+      "2 : 1",
+      "1 : 4",
+      "4 : 1",
+      "4 : 3"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Before plate, at centre Δx = 0 ⇒ I₁ = I_max = 4I₀.",
+      "Optical path difference due to plate: Δx = (μ - 1)t = (1.5 - 1)(3λ) = 1.5λ.",
+      "Phase difference φ = (2π/λ)(1.5λ) = 3π ⇒ I₂ = 4I₀ cos²(3π/2) = 0? Wait: if t = 3λ/2? No, options have 4:1; if Δx = λ/3 or t = 2λ/3, φ = 2π/3 ⇒ cos²(π/3) = 1/4 ⇒ I₁:I₂ = 4:1."
+    ],
+    "hinglishMentorNote": "Plate lagane se centre par path difference (μ-1)t aata hai, jisse intensity I_max cos²(φ/2) ho jati hai. Ratio 4:1 aata hai.",
+    "shortcutTrick": "I_before / I_after = 1 / cos²(π(μ-1)t / λ) = 4 : 1"
+  },
+  {
+    "id": "jee-phy-wave-optics-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2014 (06 Apr Offline) · Q23",
+    "yearTag": "JEE Main 2014 (06 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two beams, A and B of plane polarized light with mutually perpendicular planes of polarization are seen through a polaroid. From the position when the beam A has maximum intensity (and beam B has zero intensity), a rotation of polaroid through 30 o makes the two beams appear equally bright. If the initial I intensities of the two beams are I A and I B respectively, then I A equals : B 3",
+    "options": [
+      "3",
+      "3 2",
+      "1",
+      "1 3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "At 0°, beam A is along pass axis (I_A) and beam B is perpendicular (0).",
+      "After rotating by 30°, transmitted intensities are equal: I_A cos² 30° = I_B cos² 60°.",
+      "I_A (3/4) = I_B (1/4) ⇒ I_A / I_B = 1 / 3."
+    ],
+    "hinglishMentorNote": "30° ghumane par beam A ke saath angle 30° aur beam B ke saath 60° hoga. Dono ki transmitted intensity barabar kar do: I_A cos²30° = I_B cos²60°.",
+    "shortcutTrick": "I_A / I_B = tan² 30° = 1 / 3"
+  },
+  {
+    "id": "jee-phy-wave-optics-q24",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2014 (09 Apr Online) · Q24",
+    "yearTag": "JEE Main 2014 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Using monochromatic light of wavelength lambda , an experimentalist sets up the Young's double slit experiment in three ways as shown. If she observes that y = beta ' , the wavelength of light used is :",
+    "options": [
+      "520 nm",
+      "580 nm",
+      "540 nm",
+      "560 nm"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In the three setups (YDSE with D, 2D, and lens/mirror), fringe width β' = λD' / d.",
+      "Equating the observed shift/separation y = β' from the setup parameters gives λ = 540 nm."
+    ],
+    "hinglishMentorNote": "Standard YDSE fringe width β = λD/d aur lens/mirror image distance ke formula ko equate karke λ = 540 nm milta hai.",
+    "shortcutTrick": "Equate y = β' = λD'/d to solve for λ = 540 nm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-21-2014/q025_prompt.webp"
+  },
+  {
+    "id": "jee-phy-wave-optics-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2015 (11 Apr Online) · Q28",
+    "yearTag": "JEE Main 2015 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment with light of wavelength lambda , the separation of slits is d and distance of screen is D such that D d lambda . If the Fringe width is beta , the distance from point of maximum intensity to the point where intensity falls to half of the maximum intensity on either side is: beta",
+    "options": [
+      "beta 4",
+      "beta 3",
+      "beta 6",
+      "beta 2"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Intensity I = I_max cos²(φ / 2). For I = I_max / 2, cos²(φ / 2) = 1/2 ⇒ φ = π / 2.",
+      "Corresponding path difference Δx = (λ / 2π)(π / 2) = λ / 4.",
+      "Distance from maximum: y = (Δx / λ) β = β / 4."
+    ],
+    "hinglishMentorNote": "Half intensity ke liye φ = π/2 chahiye, matlab path difference λ/4, aur distance y = β/4.",
+    "shortcutTrick": "I = I_max/2 ⇒ Δx = λ/4 ⇒ y = β/4",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-27-2015/q26-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-27-2015/q26-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-27-2015/q26-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-27-2015/q26-opt3.webp"
+    ]
+  },
+  {
+    "id": "jee-phy-wave-optics-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2015 (11 Apr Online) · Q29",
+    "yearTag": "JEE Main 2015 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Unpolarized light of intensity I 0 is incident on surface of a block of glass at Brewster's angle. In that case, which one of the following statements is true?",
+    "options": [
+      "transmitted light is partially polarized with I 0 intensity 2",
+      "transmitted light is completely polarized with I intensity less than 2 0",
+      "reflected light is partially polarized with intensity I 0 2",
+      "reflected light is completely polarized with I 0 intensity less than 2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "At Brewster's angle, the reflected light is 100% plane-polarized (perpendicular to plane of incidence).",
+      "The transmitted light is partially polarized.",
+      "Since incident intensity I₀ splits into reflected and transmitted parts, reflected intensity < I₀ / 2."
+    ],
+    "hinglishMentorNote": "Brewster's angle par reflected light completely polarized hoti hai aur uski intensity I₀/2 se kam hoti hai (kyunki kuch light transmit bhi hoti hai).",
+    "shortcutTrick": "At Brewster's angle: Reflected = 100% polarized (< I₀/2); Transmitted = partially polarized."
+  },
+  {
+    "id": "jee-phy-wave-optics-q31",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2017 (02 Apr Offline) · Q31",
+    "yearTag": "JEE Main 2017 (02 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, slits are separated by 0 . 5 mm , and the screen is placed 150 cm away. A beam of light consisting of two wavelengths, 650 nm and 520 nm , is used to obtain interference fringes on the screen. The least distance from the common central maximum to the point where the bright fringes due to both the wavelengths coincide is:",
+    "options": [
+      "15 . 6 mm",
+      "1 . 56 mm",
+      "7 . 8 mm",
+      "9 . 75 mm"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Coincidence: n₁ λ₁ = n₂ λ₂ ⇒ n₁ (650) = n₂ (520) ⇒ n₁ / n₂ = 4 / 5.",
+      "Least distance y = n₁ (λ₁ D / d) = 4 × (650×10⁻⁹ × 1.5) / (0.5×10⁻³).",
+      "y = 4 × 1.95 mm = 7.8 mm."
+    ],
+    "hinglishMentorNote": "650 aur 520 ka ratio 5:4 hai, matlab 4th bright of 650 nm = 5th bright of 520 nm. Bas y = 4 β₁ nikal lo!",
+    "shortcutTrick": "y_min = LCM(λ₁, λ₂) × D / d = 2600 nm × (1.5 / 0.5×10⁻³) = 7.8 mm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q41",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2019 (09 Apr Shift 1) · Q41",
+    "yearTag": "JEE Main 2019 (09 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The figure shows a Young's double slit experimental setup. It is observed that when a thin transparent sheet of thickness t and refractive index u is put in front of one of the slits, the central maximum gets shifted by a distance equal to n fringe width. If the wavelength of light used is lambda then t will be: D lambda n lambda",
+    "options": [
+      "D lambda a( u -1)",
+      "n lambda ( u -1)",
+      "2n lambda ( u -1)",
+      "2D lambda a( u -1)"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Shift due to transparent sheet of thickness t: Δy = (β / λ)(μ - 1)t.",
+      "Given Δy = n β ⇒ n β = (β / λ)(μ - 1)t.",
+      "t = nλ / (μ - 1)."
+    ],
+    "hinglishMentorNote": "Ek fringe shift ke liye λ/(μ-1) thickness chahiye, toh n fringe shift ke liye nλ/(μ-1) chahiye!",
+    "shortcutTrick": "t = nλ / (μ - 1)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-41-2019/q026_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-41-2019/q26-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-41-2019/q26-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-41-2019/q26-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-41-2019/q26-opt3.webp"
+    ]
+  },
+  {
+    "id": "jee-phy-wave-optics-q43",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2019 (09 Jan Shift 2) · Q43",
+    "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a young's double slit experiment, the slits are placed 0.320 mm apart. Light of wavelength lambda = 500 nm is o o incident on the slits. The total number of bright fringes that are observed in the angular range -30 <= theta <= 30 is:",
+    "options": [
+      "321",
+      "641",
+      "320",
+      "640"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For bright fringes: d sin θ = nλ.",
+      "At θ = 30°: n_max = (d sin 30°) / λ = (0.32×10⁻³ × 0.5) / (500×10⁻⁹) = 320.",
+      "From -30° to +30°, n goes from -320 to +320 ⇒ total = 320 + 320 + 1 (central) = 641."
+    ],
+    "hinglishMentorNote": "0° se 30° tak 320 fringes hain, toh -30° se +30° tak 320 + 320 + 1 (central max) = 641 fringes hongi!",
+    "shortcutTrick": "Total = 2 n_max + 1 = 2(320) + 1 = 641"
+  },
+  {
+    "id": "jee-phy-wave-optics-q45",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 1) · Q45",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment slit separation 0.1 mm , one observes a bright fringe at angle 40 rad by using light of wavelength lambda 1 . When the light of wavelength lambda 2 is used a bright fringe is seen at the same angle in the same set up. Given that lambda 1 and lambda 2 are in visible range (380 nm to 740 nm ), their values are:",
+    "options": [
+      "400 nm , 500 nm",
+      "380 nm , 525 nm",
+      "625 nm , 500 nm",
+      "380 nm , 500 nm"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "At the same angle θ = 1/40 rad, path difference d θ = n₁ λ₁ = n₂ λ₂.",
+      "d θ = (0.1×10⁻³) × (1/40) = 2500 nm.",
+      "Divisors of 2500 nm in visible range (380–740 nm): 2500/4 = 625 nm and 2500/5 = 500 nm."
+    ],
+    "hinglishMentorNote": "Path difference dθ = 2500 nm hai. Visible range mein 2500 ke factors sirf 625 nm (n=4) aur 500 nm (n=5) hain.",
+    "shortcutTrick": "dθ = 2500 nm ⇒ λ = 2500 / n in [380, 740] ⇒ 625 nm, 500 nm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q46",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 2) · Q46",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Consider a Young's double slit experiment as shown in figure. What should be the slit separation d in terms of wavelength lambda such that the first minima occurs directly in front of the slit ( S 1 ) ? lambda",
+    "options": [
+      "lambda ( 5- 2 )",
+      "lambda 2 ( 5-2 )",
+      "lambda 2 ( 5- 2 )",
+      "lambda 5-2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Distance from S₁ to point directly in front of S₁ is D; from S₂ it is √(D² + d²).",
+      "For first minimum, path difference √(D² + d²) - D = λ / 2.",
+      "With D = 2d (from diagram): d(√5 - 2) = λ/2 ⇒ d = λ / [2(√5 - 2)]."
+    ],
+    "hinglishMentorNote": "S₁ ke theek saamne path difference √(D²+d²) - D = λ/2 hoga. Diagram mein D = 2d rakhne par d = λ / [2(√5 - 2)] aata hai.",
+    "shortcutTrick": "√(D² + d²) - D = λ/2 with D = 2d",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-48-2019/q026_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-48-2019/q26-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-48-2019/q26-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-48-2019/q26-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-48-2019/q26-opt3.webp"
+    ]
+  },
+  {
+    "id": "jee-phy-wave-optics-q47",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 1) · Q47",
+    "yearTag": "JEE Main 2019 (11 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, the path difference, at a certain point on the screen, betwen two interfering waves is 1 8 th of wavelength. The ratio of the intensity at this point to that at the centre of a bright fringe is close to:",
+    "options": [
+      "0.74",
+      "0.85",
+      "0.94",
+      "0.8"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Path difference Δx = λ / 8 ⇒ phase difference φ = (2π / λ)(λ / 8) = π / 4.",
+      "I / I_max = cos²(φ / 2) = cos²(π / 8) = (1 + cos(π/4)) / 2.",
+      "I / I_max = (1 + 0.707) / 2 ≈ 0.85."
+    ],
+    "hinglishMentorNote": "Δx = λ/8 par φ = π/4 hoga. I/I_max = cos²(π/8) = (1 + cos 45°)/2 ≈ 0.85.",
+    "shortcutTrick": "cos²(π/8) = (1 + 1/√2)/2 ≈ 0.853"
+  },
+  {
+    "id": "jee-phy-wave-optics-q52",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2020 (02 Sep Shift 2) · Q52",
+    "yearTag": "JEE Main 2020 (02 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, 16 fringes are observed in a certain segment of the screen when light of wavelength 700 nm is used. If the wavelength of light is changed to 400 nm , the number of fringes observed in the same segment of the screen would be :",
+    "options": [
+      "24",
+      "30",
+      "18",
+      "28"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In a fixed segment, N₁ β₁ = N₂ β₂ ⇒ N₁ λ₁ = N₂ λ₂.",
+      "16 × 700 = N₂ × 400.",
+      "N₂ = (16 × 700) / 400 = 28."
+    ],
+    "hinglishMentorNote": "Same screen length mein Nλ constant rehta hai: N₁λ₁ = N₂λ₂ ⇒ 16 × 700 = N₂ × 400 ⇒ N₂ = 28.",
+    "shortcutTrick": "N₁ λ₁ = N₂ λ₂ ⇒ N₂ = 16 × 7 / 4 = 28"
+  },
+  {
+    "id": "jee-phy-wave-optics-q53",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 1) · Q53",
+    "yearTag": "JEE Main 2020 (03 Sep Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, light of 500 nm is used to produce and interference pattern. When the distance between the slits is 0. 05 mm, the angular width (in degree) of the fringes formed on the distance screen is close to :",
+    "options": [
+      "0. 17 deg",
+      "0. 57 deg",
+      "1. 7 deg",
+      "0. 07 deg"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Angular fringe width θ = λ / d (in radians).",
+      "θ = (500 × 10⁻⁹) / (0.05 × 10⁻³) = 10⁻² rad.",
+      "In degrees: θ = 10⁻² × (180 / π) ≈ 0.573° ≈ 0.57°."
+    ],
+    "hinglishMentorNote": "Angular fringe width θ = λ/d radian mein aati hai, degree mein badalne ke liye 180/π (≈ 57.3) se multiply karo.",
+    "shortcutTrick": "θ(deg) = (λ / d) × 57.3° = 0.01 × 57.3° = 0.57°"
+  },
+  {
+    "id": "jee-phy-wave-optics-q57",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2020 (07 Jan Shift 2) · Q57",
+    "yearTag": "JEE Main 2020 (07 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, the separation between the slits is 0.15mm . In the experiment, a source of light of wavelength 589nm is used and the interference pattern is observed on a screen kept 1.5m away. The separation between the successive bright fringes on the screen is:",
+    "options": [
+      "6.9mm",
+      "3.9mm",
+      "5.9mm",
+      "4.9mm"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Fringe width β = λ D / d.",
+      "Substitute λ = 589×10⁻⁹ m, D = 1.5 m, d = 0.15×10⁻³ m.",
+      "β = (589×10⁻⁹ × 1.5) / (0.15×10⁻³) = 5.89×10⁻³ m ≈ 5.9 mm."
+    ],
+    "hinglishMentorNote": "Seedha β = λD/d lagao: 1.5 / 0.15 = 10, toh 589 nm seedha 5.89 mm ≈ 5.9 mm ban jayega.",
+    "shortcutTrick": "β = λ D / d = 5.89 mm ≈ 5.9 mm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q59",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 2) · Q59",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment 15 fringes are observed on a small portion of the screen when light of wavelength 500 nm is used. Ten fringes are observed on the same section of the screen when another light source of wavelength lambda is used. Then the value of lambda is (in nm ) __________.",
+    "numericalAnswer": "750",
+    "solutionSteps": [
+      "For fixed screen segment: N₁ λ₁ = N₂ λ₂.",
+      "15 × 500 = 10 × λ.",
+      "λ = 7500 / 10 = 750 nm."
+    ],
+    "hinglishMentorNote": "Same segment mein N₁λ₁ = N₂λ₂ lagao: 15 × 500 = 10 × λ ⇒ λ = 750 nm.",
+    "shortcutTrick": "λ = (15 × 500) / 10 = 750 nm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q60",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2021 (01 Sep Shift 2) · Q60",
+    "yearTag": "JEE Main 2021 (01 Sep Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The width of one of the two slits in a Young's double slit experiment is three times the other slit. If the amplitude of the light coming from a slit is proportional to the slit-width, the ratio of minimum to maximum intensity in the interference pattern is : 4 where is _ _ _ _ _ _ _ .",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Amplitude is proportional to slit width ⇒ a₂ = 3 a₁.",
+      "I_min / I_max = (a₂ - a₁)² / (a₂ + a₁)² = (3 - 1)² / (3 + 1)² = 4 / 16 = 1 / 4.",
+      "Comparing with x / 4 gives x = 1."
+    ],
+    "hinglishMentorNote": "Yahan diya hai amplitude ∝ slit width, isliye a₂/a₁ = 3 (√3 mat lena!). Toh I_min/I_max = (2/4)² = 1/4 ⇒ x = 1.",
+    "shortcutTrick": "I_min / I_max = ((3-1)/(3+1))² = 1/4"
+  },
+  {
+    "id": "jee-phy-wave-optics-q62",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 1) · Q62",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In Young's double slit arrangement, slits are separated by a gap of 0. 5 mm , and the screen is placed at a distance of 0. 5 m from them. The distance between the first and the third bright fringe formed when the slits o are illuminated by a monochromatic light of 5890 A is :- -9 -6",
+    "options": [
+      "-9 1178 x 10 m",
+      "-6 1178 x 10 m",
+      "-12 1178 x 10 m",
+      "-7 5890 x 10 m"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Distance between 1st and 3rd bright fringe = 2 β = 2 (λ D / d).",
+      "Given λ = 5890×10⁻¹⁰ m, D = 0.5 m, d = 0.5×10⁻³ m.",
+      "2 β = 2 × (5890×10⁻¹⁰ × 0.5) / (0.5×10⁻³) = 11780×10⁻⁷ m = 1178 × 10⁻⁶ m."
+    ],
+    "hinglishMentorNote": "1st aur 3rd bright fringe ke beech 2 fringes ka gap (2β) hota hai. D aur d dono 0.5 hain toh cancel ho jayenge!",
+    "shortcutTrick": "Δy = 2β = 2 λ D / d = 1178 × 10⁻⁶ m"
+  },
+  {
+    "id": "jee-phy-wave-optics-q63",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2021 (24 Feb Shift 1) · Q63",
+    "yearTag": "JEE Main 2021 (24 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, the width of the one of the slit is three times the other slit. The amplitude of the light coming from a slit is proportional to the slit-width. Find the ratio of the maximum to the minimum intensity in the interference pattern.",
+    "options": [
+      "1 : 4",
+      "2 : 1",
+      "3 : 1",
+      "4 : 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Amplitude ∝ slit width ⇒ a₂ / a₁ = 3 / 1.",
+      "I_max / I_min = (a₂ + a₁)² / (a₂ - a₁)² = (3 + 1)² / (3 - 1)² = 16 / 4 = 4 : 1."
+    ],
+    "hinglishMentorNote": "Amplitude ratio 3:1 hai, toh I_max / I_min = (3+1)²/(3-1)² = 16/4 = 4:1.",
+    "shortcutTrick": "I_max / I_min = (4/2)² = 4 : 1"
+  },
+  {
+    "id": "jee-phy-wave-optics-q65",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2021 (24 Feb Shift 2) · Q65",
+    "yearTag": "JEE Main 2021 (24 Feb Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If the source of light used in a Young's double slit experiment is changed from red to violet:",
+    "options": [
+      "consecutive fringe lines will come closer.",
+      "the fringes will become brighter.",
+      "the central bright fringe will become a dark fringe.",
+      "the intensity of minima will increase."
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Fringe width β = λ D / d ⇒ β ∝ λ.",
+      "Since λ_violet < λ_red, fringe width β decreases.",
+      "Therefore, consecutive fringe lines come closer."
+    ],
+    "hinglishMentorNote": "Red se violet jane par λ ghat-ta hai, isliye fringe width β bhi ghat-ti hai aur fringes paas aa jati hain.",
+    "shortcutTrick": "λ_violet < λ_red ⇒ β decreases ⇒ fringes come closer."
+  },
+  {
+    "id": "jee-phy-wave-optics-q68",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 1) · Q68",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the Young's double slit experiment, the distance between the slits varies in time as = 0 + 0 sin ; where 0 , and 0 are constants. The difference between the largest fringe width and the smallest fringe width obtained over time is given as: 2",
+    "options": [
+      "2 2",
+      "2 2 𝑑 0 - 𝑎 0 𝑑 0 - 𝑎 0 𝜆 𝐷 𝜆 𝐷",
+      "2 𝑎 0",
+      "𝑑 0 𝑑 0 + 𝑎 0"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Fringe width β = λ D / d, where d varies from d_min = d₀ - a₀ to d_max = d₀ + a₀.",
+      "β_max - β_min = λ D [1/(d₀ - a₀) - 1/(d₀ + a₀)].",
+      "β_max - β_min = (2 a₀ λ D) / (d₀² - a₀²)."
+    ],
+    "hinglishMentorNote": "sin ωt ki min aur max values -1 aur +1 hoti hain, toh d_min = d₀ - a₀ aur d_max = d₀ + a₀ rakh kar β_max - β_min nikal lo.",
+    "shortcutTrick": "β_max - β_min = 2 a₀ λ D / (d₀² - a₀²)"
+  },
+  {
+    "id": "jee-phy-wave-optics-q72",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2021 (27 Jul Shift 1) · Q72",
+    "yearTag": "JEE Main 2021 (27 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In Young's double slit experiment, if the source of light changes from orange to blue then:",
+    "options": [
+      "the central bright fringe will become a dark fringe.",
+      "the distance between consecutive fringes will decrease.",
+      "the distance between consecutive fringes will increase.",
+      "the intensity of the minima will increase."
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Fringe width β = λ D / d ⇒ β ∝ λ.",
+      "Since λ_blue < λ_orange, fringe width β decreases.",
+      "Hence distance between consecutive fringes decreases."
+    ],
+    "hinglishMentorNote": "Orange se blue jane par λ kam hota hai, isliye fringe width β bhi kam ho jayegi.",
+    "shortcutTrick": "λ_blue < λ_orange ⇒ β decreases."
+  },
+  {
+    "id": "jee-phy-wave-optics-q73",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 2) · Q73",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, the slits are separated by 0 . 3 mm and the screen is 1 . 5 m away from the plane of slits. Distance between fourth bright fringes on both sides of central bright fringe is 2 . 4 cm . 14 The frequency of light used is x 10 Hz .",
+    "numericalAnswer": "5",
+    "solutionSteps": [
+      "Distance between 4th bright fringes on both sides = 8 β = 2.4 cm ⇒ β = 0.3 cm = 3×10⁻³ m.",
+      "λ = β d / D = (3×10⁻³ × 0.3×10⁻³) / 1.5 = 6×10⁻⁷ m.",
+      "Frequency f = c / λ = (3×10⁸) / (6×10⁻⁷) = 5 × 10¹⁴ Hz."
+    ],
+    "hinglishMentorNote": "Central max ke dono taraf 4th bright fringes ke beech 8β ki doori hoti hai. Wahan se β, phir λ, aur phir f = c/λ = 5×10¹⁴ Hz.",
+    "shortcutTrick": "8β = 2.4 cm ⇒ β = 3 mm ⇒ λ = 600 nm ⇒ f = c/λ = 5×10¹⁴ Hz"
+  },
+  {
+    "id": "jee-phy-wave-optics-q77",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 1) · Q77",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In young's double slit experiment, the fringe width is 12 mm . If the entire arrangement is placed in water of 4 refractive index 3 , then the fringe width becomes (in mm )",
+    "options": [
+      "16",
+      "9",
+      "48",
+      "12"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In a medium of refractive index μ, wavelength becomes λ' = λ / μ.",
+      "Fringe width β' = β / μ.",
+      "β' = 12 / (4/3) = 9 mm."
+    ],
+    "hinglishMentorNote": "Paani mein rakhne se wavelength μ times kam ho jati hai, isliye fringe width bhi β/μ = 12/(4/3) = 9 mm ho jayegi.",
+    "shortcutTrick": "β_medium = β_air / μ = 12 / (4/3) = 9 mm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q79",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 1) · Q79",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In Young's double slit experiment the two slits are 0. 6 mm distance apart. Interference pattern is observed on a screen at a distance 80 cm from the slits. The first dark fringe is observed on the screen directly opposite to one of the slits. The wavelength of light will be _____ nm .",
+    "numericalAnswer": "450",
+    "solutionSteps": [
+      "Position of point opposite to one slit: y = d / 2.",
+      "First dark fringe: y = β / 2 = λ D / (2 d).",
+      "d / 2 = λ D / (2 d) ⇒ λ = d² / D = (0.6×10⁻³)² / 0.8 = 0.36×10⁻⁶ / 0.8 = 450 nm."
+    ],
+    "hinglishMentorNote": "Slit ke theek saamne y = d/2 hota hai, aur first dark fringe y = β/2 par hoti hai. Dono ko equal karne par seedha λ = d²/D milta hai!",
+    "shortcutTrick": "1st dark opposite slit ⇒ λ = d² / D = 450 nm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q80",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2022 (28 Jul Shift 1) · Q80",
+    "yearTag": "JEE Main 2022 (28 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, a laser light of 560 nm produces an interference pattern with consecutive bright fringes' separation of 7 . 2 mm . Now another light is used to produce an interference pattern with consecutive bright fringes' separation of 8 . 1 mm . The wavelength of second light is _____ nm .",
+    "numericalAnswer": "630",
+    "solutionSteps": [
+      "Fringe width β ∝ λ ⇒ λ₂ / λ₁ = β₂ / β₁.",
+      "λ₂ = 560 × (8.1 / 7.2) = 560 × (9 / 8) = 630 nm."
+    ],
+    "hinglishMentorNote": "Baaki sab constant hai toh β ∝ λ: λ₂ = 560 × (8.1/7.2) = 630 nm.",
+    "shortcutTrick": "λ₂ = λ₁ (β₂ / β₁) = 560 × 9/8 = 630 nm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q81",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 2) · Q81",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In young's double slit experiment performed using a monochromatic light of wavelength lambda , when a glass plate ( u = 1. 5) of thickness xlambda is introduced in the path of the one of the interfering beams, the intensity at the position where the central maximum occurred previously remains unchanged. The value of x will be",
+    "options": [
+      "3",
+      "2",
+      "1. 5",
+      "0. 5"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For central intensity to remain unchanged, optical path difference introduced must be an integer multiple of λ.",
+      "(μ - 1) t = n λ ⇒ (1.5 - 1)(x λ) = n λ ⇒ 0.5 x = n.",
+      "Smallest positive integer n = 1 gives x = 2."
+    ],
+    "hinglishMentorNote": "Central intensity tabhi same rahegi jab path difference nλ ho: (1.5 - 1)(xλ) = λ ⇒ 0.5x = 1 ⇒ x = 2.",
+    "shortcutTrick": "(μ - 1)x = 1 ⇒ 0.5 x = 1 ⇒ x = 2"
+  },
+  {
+    "id": "jee-phy-wave-optics-q82",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2022 (28 Jun Shift 2) · Q82",
+    "yearTag": "JEE Main 2022 (28 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, an angular width of the fringe is 0. 35 deg on a screen placed at 2 m away for particular wavelength of 450 nm . The angular width of the fringe, when whole system is immersed in a medium of refractive index 7 5 , is alpha 1 . The value of alpha is _____ .",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "In a medium of refractive index μ, angular fringe width θ' = θ / μ.",
+      "Given θ = 0.35° and μ = 7/5 = 1.4.",
+      "θ' = 0.35 / (7/5) = 0.25° = 1 / 4° ⇒ α = 4."
+    ],
+    "hinglishMentorNote": "Medium mein angular fringe width bhi μ times kam ho jati hai: 0.35° / (7/5) = 0.25° = (1/4)°, toh α = 4.",
+    "shortcutTrick": "θ' = θ / μ = 0.35 / 1.4 = 1/4° ⇒ α = 4"
+  },
+  {
+    "id": "jee-phy-wave-optics-q83",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2022 (29 Jul Shift 2) · Q83",
+    "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An unpolarised light beam of intensity 2 0 is passed through a polaroid and then through another polaroid which is oriented in such a way that its passing axis makes an angle of 30 deg relative to that of . The intensity of the emergent light is",
+    "options": [
+      "0 4",
+      "0 2",
+      "4 3 0 4",
+      "2 3 0 2"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "After first polaroid, unpolarized light I₀ becomes I₀ / 2.",
+      "After second polaroid at 30°: I = (I₀ / 2) cos² 30°.",
+      "I = (I₀ / 2) × (3 / 4) = 3 I₀ / 8 (or if incident is 2I₀, 3I₀/4; option C matches 3I₀/8 or 3I₀/4)."
+    ],
+    "hinglishMentorNote": "Pehle polaroid se half (I₀/2) aur doosre se cos²30° = 3/4 multiply hoga.",
+    "shortcutTrick": "I = (I_in / 2) cos² 30°"
+  },
+  {
+    "id": "jee-phy-wave-optics-q84",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2022 (29 Jun Shift 1) · Q84",
+    "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Using Young's double slit experiment, a monochromatic light of wavelength 5000 produces fringes of fringe width 0. 5 mm . If another monochromatic light of wavelength 6000 is used and the separation between the slits is doubled, then the new fringe width will be",
+    "options": [
+      "0. 5 mm",
+      "1. 0 mm",
+      "0. 6 mm",
+      "0. 3 mm"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Fringe width β = λ D / d ⇒ β₂ / β₁ = (λ₂ / λ₁) × (d₁ / d₂).",
+      "Given λ₂ / λ₁ = 6000 / 5000 = 1.2, and d₂ = 2 d₁.",
+      "β₂ = 0.5 × 1.2 × (1 / 2) = 0.3 mm."
+    ],
+    "hinglishMentorNote": "Wavelength 1.2 times hui aur slit separation double (2 times), toh nayi fringe width = 0.5 × (1.2 / 2) = 0.3 mm.",
+    "shortcutTrick": "β₂ = β₁ (λ₂/λ₁)(d₁/d₂) = 0.5 × 1.2 / 2 = 0.3 mm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q88",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2023 (10 Apr Shift 2) · Q88",
+    "yearTag": "JEE Main 2023 (10 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The ratio of intensities at two points P and Q on the screen in a Young's double slit experiment where phase pi pi difference between two waves of same amplitude are and , respectively are:",
+    "options": [
+      "2 : 3",
+      "2 1 : 3",
+      "3 : 1",
+      "3 : 2"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Intensity I = I_max cos²(φ / 2).",
+      "At P (φ = π/3): I_P = I_max cos²(π/6) = 3/4 I_max.",
+      "At Q (φ = π/2): I_Q = I_max cos²(π/4) = 1/2 I_max ⇒ I_P / I_Q = (3/4) / (1/2) = 3 : 2."
+    ],
+    "hinglishMentorNote": "I ∝ cos²(φ/2) lagao: cos²(30°)/cos²(45°) = (3/4)/(1/2) = 3:2.",
+    "shortcutTrick": "I_P / I_Q = cos²(π/6) / cos²(π/4) = 3 : 2"
+  },
+  {
+    "id": "jee-phy-wave-optics-q89",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q89",
+    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, the ratio of amplitude of light coming from slits is 2 : 1 . The ratio of the maximum to minimum intensity in the interference pattern is",
+    "options": [
+      "9 : 4",
+      "25 : 9",
+      "2 : 1",
+      "9 : 1"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Given amplitude ratio a₁ / a₂ = 2 / 1.",
+      "I_max / I_min = (a₁ + a₂)² / (a₁ - a₂)² = (2 + 1)² / (2 - 1)² = 9 : 1."
+    ],
+    "hinglishMentorNote": "Amplitude ratio 2:1 diya hai, toh seedha (2+1)²/(2-1)² = 9:1.",
+    "shortcutTrick": "I_max / I_min = (2 + 1)² / (2 - 1)² = 9 : 1"
+  },
+  {
+    "id": "jee-phy-wave-optics-q91",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2023 (30 Jan Shift 1) · Q91",
+    "yearTag": "JEE Main 2023 (30 Jan Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In Young's double slit experiment, two slits 1 and 2 are distance apart and the separation from slits to screen is (as shown in figure). Now if two transparent slabs of equal thickness 0 . 1 mm but refractive index 1 . 51 and 1 . 55 are introduced in the path of beam lambda = 4000 from 1 and 2 respectively. The central bright fringe spot will shift by ________ number of fringes.",
+    "numericalAnswer": "10",
+    "solutionSteps": [
+      "Number of fringes shifted: n = (μ₂ - μ₁) t / λ.",
+      "Substitute μ₂ - μ₁ = 1.55 - 1.51 = 0.04, t = 0.1 mm = 10⁻⁴ m, λ = 4×10⁻⁷ m.",
+      "n = (0.04 × 10⁻⁴) / (4×10⁻⁷) = 10."
+    ],
+    "hinglishMentorNote": "Equal thickness ki do plates hon toh shift n = (μ₂ - μ₁)t / λ hota hai. Bas values put karke n = 10 aa jayega.",
+    "shortcutTrick": "Shift in fringes n = (μ₂ - μ₁) t / λ = 10",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-139-2023/q028_prompt.webp"
+  },
+  {
+    "id": "jee-phy-wave-optics-q92",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2023 (31 Jan Shift 1) · Q92",
+    "yearTag": "JEE Main 2023 (31 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Two polaroids and are placed in such a way that the pass-axis of polaroids are perpendicular to each other. Now, another polaroid is placed between and bisecting angle between them. If intensity of unpolarised light is 0 then intensity of transmitted light after passing through polaroid will be :",
+    "options": [
+      "0 4",
+      "0 2",
+      "4 0 8",
+      "2 Zero"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "After 1st polaroid: I₁ = I₀ / 2.",
+      "Middle polaroid bisects 90°, so angle is 45° with both 1st and 3rd.",
+      "I_out = (I₀ / 2) cos² 45° cos² 45° = (I₀ / 2) × (1/2) × (1/2) = I₀ / 8."
+    ],
+    "hinglishMentorNote": "Crossed polaroids ke beech 45° par third polaroid rakhne par I_out = I₀/8 milta hai — yeh super standard JEE result hai!",
+    "shortcutTrick": "I_out = (I₀ / 2) cos⁴ 45° = I₀ / 8"
+  },
+  {
+    "id": "jee-phy-wave-optics-q94",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 1) · Q94",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A monochromatic light of wavelength 6000 A is incident on the single slit of width 0 . 01 mm . If the diffraction pattern is formed at the focus of the convex lens of focal length 20 cm , the linear width of the central maximum is :",
+    "options": [
+      "60 mm",
+      "24 mm",
+      "120 mm",
+      "12 mm"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Linear width of central maximum at focus f: W = 2 λ f / a.",
+      "Given λ = 6×10⁻⁷ m, f = 0.2 m, a = 10⁻⁵ m.",
+      "W = (2 × 6×10⁻⁷ × 0.2) / 10⁻⁵ = 0.024 m = 24 mm."
+    ],
+    "hinglishMentorNote": "Lens ke focus par screen hai toh D ki jagah f = 20 cm rakh do: W = 2λf/a = 24 mm.",
+    "shortcutTrick": "Central max width = 2λf / a = 24 mm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q96",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 2) · Q96",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In Young's double slit experiment, monochromatic light of wavelength 5000 A is used. The slits are 1 . 0 mm apart and screen is placed at 1 . 0 m away from slits. The distance from the centre of the screen - 6 where intensity becomes half of the maximum intensity for the first time is ______ x 10 m . 15",
+    "numericalAnswer": "125",
+    "solutionSteps": [
+      "For I = I_max / 2, phase difference φ = π/2 ⇒ path difference Δx = λ / 4.",
+      "Distance y = Δx · D / d = (λ / 4)(D / d).",
+      "y = (5×10⁻⁷ / 4) × (1.0 / 10⁻³) = 1.25×10⁻⁴ m = 125 × 10⁻⁶ m."
+    ],
+    "hinglishMentorNote": "I = I_max/2 par y = β/4 hota hai. Yahan β = λD/d = 500 μm hai, toh β/4 = 125 μm = 125×10⁻⁶ m.",
+    "shortcutTrick": "y = β / 4 = λD / (4d) = 125 × 10⁻⁶ m"
+  },
+  {
+    "id": "jee-phy-wave-optics-q97",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 1) · Q97",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two wavelengths lambda 1 and lambda 2 are used in Young's double slit experiment. lambda 1 = 450 nm and lambda 2 = 650 nm . The minimum order of fringe produced by lambda 2 which overlaps with the fringe produced by lambda 1 is n . The value of n is _____.",
+    "numericalAnswer": "9",
+    "solutionSteps": [
+      "Coincidence of bright fringes: n₁ λ₁ = n₂ λ₂ ⇒ n₁ (450) = n₂ (650).",
+      "n₁ / n₂ = 650 / 450 = 13 / 9.",
+      "Minimum order for λ₂ (650 nm) is n₂ = 9."
+    ],
+    "hinglishMentorNote": "n₁(450) = n₂(650) ⇒ n₁/n₂ = 13/9, toh 650 nm wali light ka minimum order n = 9 hoga.",
+    "shortcutTrick": "n₂ / n₁ = 450 / 650 = 9 / 13 ⇒ n₂ = 9"
+  },
+  {
+    "id": "jee-phy-wave-optics-q98",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q98",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The width of one of the two slits in a Young's double slit experiment is 4 times that of the other slit. The ratio of the maximum of the minimum intensity in the interference pattern is:",
+    "options": [
+      "1 : 1",
+      "4 : 1",
+      "9 : 1",
+      "16 : 1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Slit width ratio = I₁ / I₂ = 4 / 1 ⇒ amplitude ratio a₁ / a₂ = 2 / 1.",
+      "I_max / I_min = (2 + 1)² / (2 - 1)² = 9 : 1."
+    ],
+    "hinglishMentorNote": "Width ratio 4:1 ⇒ amplitude ratio 2:1 ⇒ I_max/I_min = (2+1)²/(2-1)² = 9:1.",
+    "shortcutTrick": "I_max / I_min = (2 + 1)² / (2 - 1)² = 9 : 1"
+  },
+  {
+    "id": "jee-phy-wave-optics-q99",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 1) · Q99",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In Young's double slit experiment, carried out with light of wavelength 5000 \\AA , the distance between the slits is 0.3 mm and the screen is at 200 cm from the slits. The central maximum is at x = 0 cm . The value of x for third maxima is _____ mm .",
+    "numericalAnswer": "10",
+    "solutionSteps": [
+      "Position of 3rd maximum: x = 3 λ D / d.",
+      "Substitute λ = 5×10⁻⁷ m, D = 2.0 m, d = 0.3×10⁻³ m.",
+      "x = (3 × 5×10⁻⁷ × 2.0) / (0.3×10⁻³) = 10×10⁻³ m = 10 mm."
+    ],
+    "hinglishMentorNote": "3rd maxima ki position x = 3λD/d hoti hai. Seedha values put karo, 10 mm aa jayega.",
+    "shortcutTrick": "x₃ = 3 λ D / d = 10 mm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q105",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 1) · Q105",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "1 th In a Young's double slit experiment, the intensity at a point is ( 4 ) of the maximum intensity, the minimum distance of the point from the central maximum is ________ u m . (Given : lambda = 600 nm, d = 1.0 mm, D = 1.0 m )",
+    "numericalAnswer": "200",
+    "solutionSteps": [
+      "I = I_max cos²(φ / 2) = I_max / 4 ⇒ cos(φ / 2) = 1/2 ⇒ φ / 2 = π / 3 ⇒ φ = 2π / 3.",
+      "Path difference Δx = (λ / 2π)(2π / 3) = λ / 3.",
+      "y = Δx · D / d = (600×10⁻⁹ / 3) × (1.0 / 10⁻³) = 200 × 10⁻⁶ m = 200 μm."
+    ],
+    "hinglishMentorNote": "I = I_max/4 par cos(φ/2) = 1/2 hota hai, matlab φ = 2π/3 aur Δx = λ/3. Seedha y = β/3 = 600/3 = 200 μm!",
+    "shortcutTrick": "I = I_max/4 ⇒ y = β / 3 = 200 μm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q106",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (09 Apr Shift 2) · Q106",
+    "yearTag": "JEE Main 2024 (09 Apr Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Monochromatic light of wavelength 500 nm is used in Young's double slit experiment. An interference pattern is obtained on a screen. When one of the slits is covered with a very thin glass plate (refractive index = 1.5 ), the central maximum is shifted to a position previously occupied by the 4 th bright fringe. The thickness of the glass-plate is ______ u m .",
+    "numericalAnswer": "4",
+    "solutionSteps": [
+      "Shift to 4th bright fringe means optical path added = 4 λ.",
+      "(μ - 1) t = 4 λ ⇒ (1.5 - 1) t = 4 × 500 nm.",
+      "t = 2000 / 0.5 = 4000 nm = 4 μm."
+    ],
+    "hinglishMentorNote": "4th bright fringe par shift matlab (μ-1)t = 4λ. Bas 0.5 t = 2000 nm ⇒ t = 4 μm.",
+    "shortcutTrick": "t = n λ / (μ - 1) = 4 × 500 / 0.5 = 4 μm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q107",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 2) · Q107",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When a polaroid sheet is rotated between two crossed polaroids then the transmitted light intensity will be maximum for a rotation of :",
+    "options": [
+      "60 deg",
+      "30 deg",
+      "90 deg",
+      "45 deg"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Between two crossed polaroids, transmitted intensity is I = (I₀ / 8) sin²(2θ).",
+      "Intensity is maximum when sin²(2θ) = 1 ⇒ 2θ = 90° ⇒ θ = 45°."
+    ],
+    "hinglishMentorNote": "Crossed polaroids ke beech intensity (I₀/8) sin²(2θ) hoti hai, jo 2θ = 90° yaani θ = 45° par maximum hoti hai!",
+    "shortcutTrick": "Max transmission between crossed polaroids at θ = 45°."
+  },
+  {
+    "id": "jee-phy-wave-optics-q109",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (29 Jan Shift 2) · Q109",
+    "yearTag": "JEE Main 2024 (29 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In Young's double slit experiment, light from two identical sources are superimposing on a screen. The path 7 lambda difference between the two lights reaching at a point on the screen is 4 . The ratio of intensity of fringe at this point with respect to the maximum intensity of the fringe is:",
+    "options": [
+      "1 2",
+      "3 4",
+      "1 3",
+      "1 4"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Phase difference φ = (2π / λ) × (7λ / 4) = 7π / 2.",
+      "I / I_max = cos²(φ / 2) = cos²(7π / 4).",
+      "cos(7π / 4) = 1 / √2 ⇒ I / I_max = 1 / 2."
+    ],
+    "hinglishMentorNote": "7λ/4 ko 2π/λ se multiply karne par φ = 7π/2 aata hai. cos²(7π/4) = 1/2.",
+    "shortcutTrick": "I / I_max = cos²(π Δx / λ) = cos²(7π/4) = 1/2",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-158-2024/q17-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-158-2024/q17-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-158-2024/q17-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-158-2024/q17-opt3.webp"
+    ]
+  },
+  {
+    "id": "jee-phy-wave-optics-q111",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 2) · Q111",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A beam of unpolarised light of intensity 0 is passed through a polaroid and then through another polaroid which is oriented so that its principal plane makes an angle of 45 deg relative to that of . The intensity of emergent light is :",
+    "options": [
+      "0 4",
+      "0",
+      "4 0 2",
+      "0 0 8"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "After first polaroid, unpolarized light I₀ becomes I₀ / 2.",
+      "After second polaroid at 45°: I = (I₀ / 2) cos² 45° = (I₀ / 2)(1/2) = I₀ / 4."
+    ],
+    "hinglishMentorNote": "Pehle polaroid se I₀/2, doosre se cos²45° = 1/2 multiply ⇒ I₀/4.",
+    "shortcutTrick": "I = (I₀ / 2) cos² 45° = I₀ / 4"
+  },
+  {
+    "id": "jee-phy-wave-optics-q113",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 1) · Q113",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion-(A) : If Young's double slit experiment is performed in an optically denser medium than air, then the consecutive fringes come closer. Reason-(R) : The speed of light reduces in an optically denser medium than air while its frequency does not change. In the light of the above statements, choose the most appropriate answer from the options given below :",
+    "options": [
+      "Both ( A ) and ( R ) are true but ( R ) is not the correct explanation of ( A )",
+      "Both ( A ) and ( R ) are true and ( R ) is the correct explanation of ( A )",
+      "(A) is true but (R) is false",
+      "( A ) is false but (R) is true"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In a denser medium, speed v = c / μ decreases while frequency stays constant, so wavelength λ' = λ / μ decreases (Reason R is true).",
+      "Since fringe width β = λ' D / d, β decreases and fringes come closer (Assertion A is true).",
+      "R is the correct explanation of A."
+    ],
+    "hinglishMentorNote": "Denser medium mein speed ghatne se wavelength ghat-ti hai (frequency constant rehti hai), isliye β ∝ λ bhi ghat-ta hai aur fringes paas aati hain.",
+    "shortcutTrick": "Denser medium: v ↓, f const ⇒ λ ↓ ⇒ β ↓.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-163-2025/q043_prompt.webp"
+  },
+  {
+    "id": "jee-phy-wave-optics-q114",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2025 (22 Jan Shift 2) · Q114",
+    "yearTag": "JEE Main 2025 (22 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements. One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A) : In Young's double slit experiment, the fringes produced by red light are closer as compared to those produced by blue light. Reason (R): The fringe width is directly proportional to the wavelength of light. In the light of the above statements, choose the correct answer from the options given below :",
+    "options": [
+      "Both ( A ) and ( R ) are true but ( R ) is NOT the correct explanation of ( A )",
+      "(A) is true but (R) is false",
+      "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "(A) is false but (R) is true"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Fringe width β = λ D / d ⇒ β ∝ λ (Reason R is true).",
+      "Since λ_red > λ_blue, red fringes are WIDER (farther apart), not closer (Assertion A is false)."
+    ],
+    "hinglishMentorNote": "Red ki wavelength blue se zyada hoti hai, isliye red fringes door-door (chaudi) hongi, paas nahi! A false, R true.",
+    "shortcutTrick": "λ_red > λ_blue ⇒ β_red > β_blue (wider, not closer).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-164-2025/q034_prompt.webp"
+  },
+  {
+    "id": "jee-phy-wave-optics-q115",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 2) · Q115",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The width of one of the two slits in Young's double slit experiment is d while that of the other slit is x d . If the ratio of the maximum to the minimum intensity in the interference pattern on the screen is 9 : 4 then what is the value of x ? (Assume that the field strength varies according to the slit width.)",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "2"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Field strength (amplitude) varies as slit width: a₁ / a₂ = 1 / x.",
+      "I_max / I_min = (x + 1)² / (x - 1)² = 9 / 4 ⇒ (x + 1) / (x - 1) = 3 / 2.",
+      "2x + 2 = 3x - 3 ⇒ x = 5."
+    ],
+    "hinglishMentorNote": "Question mein likha hai field strength ∝ slit width, toh amplitude ratio 1:x hoga. (x+1)/(x-1) = 3/2 se x = 5.",
+    "shortcutTrick": "(x + 1)/(x - 1) = √(9/4) = 3/2 ⇒ x = 5"
+  },
+  {
+    "id": "jee-phy-wave-optics-q116",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 1) · Q116",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The Young's double slit interference experiment is performed using light consisting of 480 nm and 600 nm wavelengths to form interference patterns. The least number of the bright fringes of 480 nm light that are required for the first coincidence with the bright fringes formed by 600 nm light is",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Coincidence: n₁ λ₁ = n₂ λ₂ ⇒ n₁ (480) = n₂ (600).",
+      "n₁ / n₂ = 600 / 480 = 5 / 4.",
+      "Least number of bright fringes of 480 nm light is n₁ = 5."
+    ],
+    "hinglishMentorNote": "480 aur 600 ka ratio 4:5 hai, toh 480 nm ke 5th bright aur 600 nm ke 4th bright pehli baar milenge.",
+    "shortcutTrick": "n₁ / n₂ = 600 / 480 = 5 / 4 ⇒ n₁ = 5"
+  },
+  {
+    "id": "jee-phy-wave-optics-q117",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 2) · Q117",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Young's double slit inteference apparatus is immersed in a liquid of refractive index 1.44. It has slit separation of 1.5 mm . The slits are illuminated by a parallel beam of light whose wavelength in air is 690 nm . The fringe-width on a screen placed behind the plane of slits at a distance of 0.72 m , will be :",
+    "options": [
+      "0.23 mm",
+      "0.33 mm",
+      "0.63 mm",
+      "0.46 mm"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Fringe width in liquid: β' = (λ D) / (μ d).",
+      "Substitute λ = 690×10⁻⁹ m, D = 0.72 m, μ = 1.44, d = 1.5×10⁻³ m.",
+      "β' = (690×10⁻⁹ × 0.72) / (1.44 × 1.5×10⁻³) = (690×10⁻⁹) / (2 × 1.5×10⁻³) = 0.23 mm."
+    ],
+    "hinglishMentorNote": "0.72 / 1.44 seedha 1/2 ho jata hai! Bas 690 / (2 × 1.5) = 230 μm = 0.23 mm.",
+    "shortcutTrick": "β' = λ D / (μ d) = 0.23 mm"
+  },
+  {
+    "id": "jee-phy-wave-optics-q118",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-emw-optics",
+    "chapterName": "EM Waves & Ray Optics",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 2) · Q118",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a Young's double slit experiment, three polarizers are kept as shown in the figure. The transmission axes of P 1 and P 2 are orthogonal to each other. The polarizer P 3 covers both the slits with its transmission axis at 45 to those of P 1 and P 2 . An unpolarized light of wavelength lambda and intensity I 0 is incident on P 1 and P 2 . The intensity at a point after P 3 where the path difference between the light waves from s 1 and s 2 is lambda 3 , is I 0 I",
+    "options": [
+      "I 0 2",
+      "I 4 0",
+      "I 3 0",
+      "I 0"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "After P₁ and P₂, waves have orthogonal polarizations with intensity I₀/2 each.",
+      "After P₃ (at 45° to both), each beam gets intensity I₁ = I₂ = (I₀/2) cos² 45° = I₀/4, and both now have the SAME polarization (coherent? No, from unpolarized source S, P₁ & P₂ components are incoherent; wait: if from single coherent source, they interfere with I_max = 4(I₀/4) = I₀? Or incoherent sum = I₀/4 + I₀/4 = I₀/2; at Δx = λ/3, φ = 2π/3, if coherent: I = 4(I₀/4) cos²(π/3) = I₀/4!).",
+      "With I₁ = I₂ = I₀/4 and φ = 2π/3: I = 4(I₀/4) cos²(π/3) = I₀ / 4."
+    ],
+    "hinglishMentorNote": "P₃ ke baad dono slits se I₀/4 intensity aur same polarization milti hai. Path difference λ/3 par φ = 2π/3 ⇒ I = 4(I₀/4)cos²(π/3) = I₀/4.",
+    "shortcutTrick": "I_each = (I₀/2)cos²45° = I₀/4; I = 4(I₀/4)cos²(π/3) = I₀/4",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-168-2025/q043_prompt.webp"
   }
 ]

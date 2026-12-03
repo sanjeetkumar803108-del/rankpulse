@@ -147,27 +147,26 @@ export function generateThreeDayPlan(
   const negLost = Math.max(0, latestAttempt.negativeMarksLost ?? 0);
   const targetJump = Math.min(latestAttempt.maxScore, latestAttempt.score + (isNeet ? 40 : 24));
   const resolvedNextTitle = nextExamTitle?.trim() || `Next ${track} Live Exam`;
+  const mistakeBatch = Math.min(10, trackMistakeCount);
 
   return [
     {
       day: 1,
-      label: 'Day 1 · Recovery',
+      label: 'Day 1 · Weak Fix',
       headline: hasWeak
-        ? `Fix Top Weak Chapter: ${weakNames[0]}`
-        : `High-Yield Accuracy Drill: ${weakNames[0]}`,
+        ? `Fix ${weakNames[0]}`
+        : `High-Yield Drill: ${weakNames[0]}`,
       focusSummary:
         negLost > 0
-          ? `Pichle test (${latestAttempt.examTitle}) mein -${negLost} marks negatives mein gaye. Pehle ${weakNames[0]} aur saved mistakes fix karo.`
-          : `Pichle test (${latestAttempt.examTitle}) mein 0 negative marks! Ab speed aur accuracy aur strong karo.`,
+          ? `Recover -${negLost} negative marks from ${latestAttempt.examTitle} in ~45 mins.`
+          : `Build speed & accuracy in ${weakNames[0]} in ~45 mins.`,
       tasks: [
         {
           id: `${idPrefix}d1-t1`,
-          title: hasWeak
-            ? `Solve Targeted PYQs: ${weakNames[0]}`
-            : `High-Yield Practice: ${weakNames[0]}`,
-          subtitle: 'Exact chapter PYQs solve karke weak concept aur speed lock karo.',
-          tag: hasWeak ? 'Top Weak Chapter' : 'High-Yield PYQs',
-          durationMin: 35,
+          title: `Solve 20 Targeted PYQs: ${weakNames[0]}`,
+          subtitle: 'Read AI Notes first (5m), then solve 20 PYQs to lock concepts.',
+          tag: 'Step 1 · Weak Chapter',
+          durationMin: 30,
           actionType: 'practice_weak',
           chapterId: weakIds[0],
           chapterName: weakNames[0],
@@ -175,18 +174,17 @@ export function generateThreeDayPlan(
         trackMistakeCount > 0
           ? {
               id: `${idPrefix}d1-t2`,
-              title: `Clear Mistake Bank (${trackMistakeCount} Saved)`,
-              subtitle:
-                'Jo questions ab tak galat hue hain, unhe dobara solve karke negative traps khatam karo.',
-              tag: 'Negative Control',
-              durationMin: 20,
+              title: `Re-solve ${mistakeBatch} Saved Mistakes`,
+              subtitle: `Fix ${mistakeBatch} of ${trackMistakeCount} saved mistakes to stop negative traps.`,
+              tag: 'Step 2 · Mistake Fix',
+              durationMin: 15,
               actionType: 'mistake_drill',
             }
           : {
               id: `${idPrefix}d1-t2`,
-              title: `Accuracy & Speed Drill (${track})`,
-              subtitle: 'Mixed timed questions solve karke question selection aur speed sharp karo.',
-              tag: 'Speed Check',
+              title: `Solve 15 Timed Accuracy Questions`,
+              subtitle: `Mixed ${track} drill to sharpen speed and question selection.`,
+              tag: 'Step 2 · Speed',
               durationMin: 20,
               actionType: 'booster_quiz',
             },
@@ -194,16 +192,15 @@ export function generateThreeDayPlan(
     },
     {
       day: 2,
-      label: 'Day 2 · Concept Patch',
-      headline: `Concept Reinforcement: ${weakNames[1] ?? defaultChapters[1].name}`,
-      focusSummary:
-        'Aaj second priority chapter ke PYQs aur mixed subject transitions par focus karo taaki silly errors band hon.',
+      label: 'Day 2 · Speed',
+      headline: `Strengthen ${weakNames[1] ?? defaultChapters[1].name}`,
+      focusSummary: 'Patch your second priority chapter & practice fast subject switching (~50 mins).',
       tasks: [
         {
           id: `${idPrefix}d2-t1`,
-          title: `Solve PYQs: ${weakNames[1] ?? defaultChapters[1].name}`,
-          subtitle: 'Concept traps aur multi-step questions par pakad mazboot karo.',
-          tag: 'Concept Patch',
+          title: `Solve 20 PYQs: ${weakNames[1] ?? defaultChapters[1].name}`,
+          subtitle: 'Review AI Notes, then solve 20 multi-step PYQs.',
+          tag: 'Step 1 · Concept Patch',
           durationMin: 30,
           actionType: 'practice_weak',
           chapterId: weakIds[1] ?? defaultChapters[1].id,
@@ -211,26 +208,25 @@ export function generateThreeDayPlan(
         },
         {
           id: `${idPrefix}d2-t2`,
-          title: `Mixed Subject Drill (${track})`,
-          subtitle: 'Alag-alag subjects ke beech fast mental switch karne ki practice.',
-          tag: 'Accuracy Builder',
-          durationMin: 25,
+          title: `Solve 15 Mixed Subject Questions`,
+          subtitle: `Cross-subject ${track} sprint to prevent silly transition errors.`,
+          tag: 'Step 2 · Speed',
+          durationMin: 20,
           actionType: 'booster_quiz',
         },
       ],
     },
     {
       day: 3,
-      label: 'Day 3 · Pre-Exam Sprint',
-      headline: 'Final Revision & Exam-Mode Warmup',
-      focusSummary:
-        'Agle live exam se pehle aakhri priority chapter revise karo aur mixed full-syllabus warmup set lagao.',
+      label: 'Day 3 · Re-Test',
+      headline: 'Final Revision & Exam Warmup',
+      focusSummary: 'Revise your 3rd priority chapter and warm up with 15 mixed questions (~45 mins).',
       tasks: [
         {
           id: `${idPrefix}d3-t1`,
-          title: `Final Revision: ${weakNames[2] ?? defaultChapters[2].name}`,
-          subtitle: 'High-ROI PYQs solve karke exam se pehle confidence lock karo.',
-          tag: 'Final Revision',
+          title: `Solve 20 Revision PYQs: ${weakNames[2] ?? defaultChapters[2].name}`,
+          subtitle: 'Quick AI Notes recap followed by 20 high-yield PYQs.',
+          tag: 'Step 1 · Revision',
           durationMin: 25,
           actionType: 'practice_weak',
           chapterId: weakIds[2] ?? defaultChapters[2].id,
@@ -238,9 +234,9 @@ export function generateThreeDayPlan(
         },
         {
           id: `${idPrefix}d3-t2`,
-          title: `Full-Syllabus Exam Warmup (${track})`,
-          subtitle: 'Exam rhythm set karne ke liye 15 mixed high-yield questions solve karo.',
-          tag: 'Exam Warmup',
+          title: `Solve 15 Full-Syllabus Warmup Qs`,
+          subtitle: 'Timed 15-question warmup to set your exam-hall rhythm.',
+          tag: 'Step 2 · Warmup',
           durationMin: 20,
           actionType: 'booster_quiz',
         },
@@ -248,9 +244,9 @@ export function generateThreeDayPlan(
     },
     {
       day: 4,
-      label: 'Day 4 · Next Exam Day',
+      label: 'Mock Day',
       headline: `Appear in ${resolvedNextTitle}`,
-      focusSummary: `Target: ${latestAttempt.score}/${latestAttempt.maxScore} se badhkar ${targetJump}/${latestAttempt.maxScore}+ score karna aur silly mistakes rokna!`,
+      focusSummary: `Target score: ${targetJump}/${latestAttempt.maxScore}+ with minimal negative marks.`,
       tasks: [],
     },
   ];

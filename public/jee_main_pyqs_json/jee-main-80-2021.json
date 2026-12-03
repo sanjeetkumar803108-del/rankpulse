@@ -59,17 +59,19 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "The motion of a mass on a spring, with spring constant K is as shown in figure. The equation of motion is given by, x ( t ) = A sin ωt + B cos ω t with ω = √ K . m Suppose that at time t = 0, the position of mass is x (0) and velocity v (0), then its displacement can also be represented as x ( t ) = C cos( ωt − ϕ ), where C and ϕ are",
+    "prompt": "The motion of a mass on a spring, with spring constant $K$, is as shown in the figure. The equation of motion is given by $x(t) = A\\sin\\omega t + B\\cos\\omega t$ with $\\omega = \\sqrt{\\frac{K}{m}}$. Suppose that at time $t = 0$, the position of the mass is $x(0)$ and velocity is $v(0)$, then its displacement can also be represented as $x(t) = C\\cos(\\omega t - \\phi)$, where $C$ and $\\phi$ are:",
     "options": [
-      "2v(0) 2 2 −1 v (0)",
-      "2v(0) 2 x (0) ω C = √ 2 + x (0) , ϕ = tan ( ) C = √ + x ( 0 ) 2 , ϕ = tan −1 ( ) ω x (0) ω ω 2 2v(0)",
-      "v(0) 2 2 −1 x (0) ω",
-      "v(0) 2 2 −1 v (0) C = √ ω 2 + x ( 0 ) , ϕ = tan ( v (0) ) C = √ ω 2 + x ( 0 ) , ϕ = tan ( x (0) ω )"
+      "$C = \\sqrt{\\left(\\frac{2v(0)}{\\omega}\\right)^2 + x(0)^2},\\; \\phi = \\tan^{-1}\\left(\\frac{v(0)}{x(0)\\omega}\\right)$",
+      "$C = \\sqrt{\\left(\\frac{2v(0)}{\\omega}\\right)^2 + x(0)^2},\\; \\phi = \\tan^{-1}\\left(\\frac{x(0)\\omega}{2v(0)}\\right)$",
+      "$C = \\sqrt{\\frac{v(0)^2}{\\omega^2} + x(0)^2},\\; \\phi = \\tan^{-1}\\left(\\frac{x(0)\\omega}{v(0)}\\right)$",
+      "$C = \\sqrt{\\frac{v(0)^2}{\\omega^2} + x(0)^2},\\; \\phi = \\tan^{-1}\\left(\\frac{v(0)}{x(0)\\omega}\\right)$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (22 Jul Shift 1) (Question 3).",
-      "Verified NTA Answer Key: Option (4)."
+      "From $x(t) = C\\cos(\\omega t - \\phi)$ and $v(t) = -C\\omega\\sin(\\omega t - \\phi)$, at $t = 0$: $x(0) = C\\cos\\phi$ and $v(0) = C\\omega\\sin\\phi$.",
+      "Squaring and adding $x(0)^2 + \\left(\\frac{v(0)}{\\omega}\\right)^2 = C^2 \\implies C = \\sqrt{\\frac{v(0)^2}{\\omega^2} + x(0)^2}$.",
+      "Dividing gives $\\tan\\phi = \\frac{v(0)}{x(0)\\omega} \\implies \\phi = \\tan^{-1}\\left(\\frac{v(0)}{x(0)\\omega}\\right)$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (22 Jul Shift 1) ka authentic Official CBT Question #3 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)",
@@ -135,7 +137,7 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "A body is projected vertically upwards from the surface of earth with a velocity sufficient enough to carry it to infinity. The time taken by it to reach height h is S . 3 3",
+    "prompt": "A body is projected vertically upwards from the surface of earth with a velocity sufficient enough to carry it to infinity. The time taken by it to reach height h is S .",
     "options": [
       "R e h 2",
       "2 R e h 2 √ 2 g [ ( 1 + R ) − 1 ] √ g [ ( 1 + R ) − 1 ] e e 3 3",

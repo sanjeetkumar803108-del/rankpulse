@@ -87,7 +87,7 @@
     "yearTag": "JEE Main 2004",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A charged oil drop is suspended in a uniform field of 3 x 10 V/m so that it neither falls nor rises. The charge -15 on the drop will be (take the mass of the charge = 9.9 x 10 kg and g = 10 m/s 2 ) -18 -18",
+    "prompt": "A charged oil drop is suspended in a uniform field of 3 x 10 V/m so that it neither falls nor rises. The charge -15 on the drop will be (take the mass of the charge = 9.9 x 10 kg and g = 10 m/s 2 )",
     "options": [
       "-18 3.3 x 10 C",
       "-18 3.2 x 10 C",
@@ -191,18 +191,18 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A jar filled with two non mixing liquids 1 and 2 having densities 1 and 2 respectively. A solid ball, made of a material of density 3 , is dropped in the jar. It comes to equilibrium in the position shown in the figure. Which of the following is true for 1 , 2 and 3 ?",
+    "prompt": "A jar is filled with two non-mixing liquids $1$ and $2$ having densities $\\rho_1$ and $\\rho_2$ respectively. A solid ball, made of a material of density $\\rho_3$, is dropped in the jar. It comes to equilibrium in the position shown in the figure. Which of the following is true for $\\rho_1$, $\\rho_2$, and $\\rho_3$?",
     "options": [
-      "3 < 1 < 2",
-      "1 < 3 < 2",
-      "1 < 2 < 3",
-      "1 < 3 < 2"
+      "$\\rho_3 < \\rho_1 < \\rho_2$",
+      "$\\rho_1 > \\rho_3 > \\rho_2$",
+      "$\\rho_1 < \\rho_2 < \\rho_3$",
+      "$\\rho_1 < \\rho_3 < \\rho_2$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "The solid ball floats at the interface between liquid 1 (top) and liquid 2 (bottom).",
-      "For floating at the interface, ball density ρ₃ must exceed ρ₁ (sinks in liquid 1) and be less than ρ₂ (floats on liquid 2).",
-      "Hence ρ₁ < ρ₃ < ρ₂ → Option (D)."
+      "The solid ball floats at the interface between liquid $1$ (top) and liquid $2$ (bottom).",
+      "For floating at the interface, the ball's density $\\rho_3$ must exceed $\\rho_1$ (sinks in liquid $1$) and be less than $\\rho_2$ (floats on liquid $2$).",
+      "Hence $\\rho_1 < \\rho_3 < \\rho_2$ (Option D)."
     ],
     "hinglishMentorNote": "Ball upar wale liquid me doob gayi aur neeche wale liquid par tair rahi hai, matlab uski density dono ke beech me hai.",
     "shortcutTrick": "Interface floating: ρ_top < ρ_body < ρ_bottom.",
@@ -370,7 +370,13 @@
       "As per JEE answer key: Option (A)."
     ],
     "hinglishMentorNote": "Newton's 3rd law ke according action-reaction equal aur opposite hote hain; official answer key me Option (A) diya gaya hai.",
-    "shortcutTrick": "Action-reaction pairs always act on two different bodies."
+    "shortcutTrick": "Action-reaction pairs always act on two different bodies.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-semiconductors-q15",
@@ -436,18 +442,18 @@
     "yearTag": "JEE Main 2013 (07 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The I - V characteristics of an LED is:",
+    "prompt": "The $I\\text{–}V$ characteristics of an LED is:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "Linear $I\\text{–}V$ curves in the first quadrant passing through the origin with steepest slope for Red and shallowest for Blue",
+      "Exponential curves in the first quadrant with threshold voltage decreasing from Red to Blue ($\\text{Blue} < \\text{Green} < \\text{Yellow} < \\text{Red}$)",
+      "Exponential forward-bias curves in the first quadrant ($I > 0$ for $V > 0$) with threshold voltage increasing from Red to Blue ($\\text{Red} < \\text{Yellow} < \\text{Green} < \\text{Blue}$)",
+      "Exponential reverse-bias curves in the third quadrant ($I < 0$ for $V < 0$) with breakdown voltage increasing from Red to Blue"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "An LED operates in forward bias, so current rises sharply after the threshold (knee) voltage (~1.5–3 V).",
-      "Different LED colours (Red, Yellow, Green, Blue) have increasing threshold voltages.",
-      "The correct I-V curve is Option (C)."
+      "An LED operates in forward bias ($V > 0$, $I > 0$), so current rises sharply after the threshold (knee) voltage (~$1.5\\text{–}3\\text{ V}$) in the first quadrant.",
+      "Since photon energy $hc/\\lambda$ increases from Red to Blue, the threshold voltage increases in the order $\\text{Red} < \\text{Yellow} < \\text{Green} < \\text{Blue}$.",
+      "The correct $I\\text{–}V$ curve is Option C."
     ],
     "hinglishMentorNote": "LED forward bias me kaam karta hai aur different colours ke liye threshold voltage alag-alag (1.5V se 3V) hoti hai.",
     "shortcutTrick": "LED knee voltage increases from Red → Green → Blue."
@@ -621,47 +627,21 @@
     "yearTag": "JEE Main 2014 (06 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The forward biased diode connection is :",
+    "prompt": "The forward biased diode connection is:",
     "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
+      "p-side connected to $+2\\text{ V}$ and n-side connected to $-2\\text{ V}$ through a resistor",
+      "p-side connected to $-2\\text{ V}$ and n-side connected to $+2\\text{ V}$ through a resistor",
+      "p-side connected to $+2\\text{ V}$ and n-side connected to $+4\\text{ V}$ through a resistor",
+      "p-side connected to $-3\\text{ V}$ and n-side connected to $0\\text{ V}$ through a resistor"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "A p-n junction diode is forward biased when V_p > V_n (p-side at higher potential than n-side).",
-      "Check the potential difference (V_p − V_n) in each option.",
-      "Option (A) has V_p > V_n → Option (A)."
+      "A p-n junction diode is forward biased when $V_p > V_n$ (p-side at higher potential than n-side).",
+      "In Option A, $V_p = +2\\text{ V} > V_n = -2\\text{ V}$, giving $V_p - V_n = +4\\text{ V} > 0$, whereas Options B, C, and D have $V_p < V_n$.",
+      "Hence Option A represents the forward-biased diode connection."
     ],
     "hinglishMentorNote": "Forward bias ke liye simple rule: p-side (triangle) ka potential n-side (line) se zyada hona chahiye.",
     "shortcutTrick": "Forward bias ⇔ V_p > V_n."
-  },
-  {
-    "id": "jee-phy-semiconductors-q25",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-semiconductors",
-    "chapterName": "Semiconductor Electronics & Logic Gates",
-    "ncertRef": "Official JEE Main 2014 (09 Apr Online) · Q25",
-    "yearTag": "JEE Main 2014 (09 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "An n-p-n transistor has three leads A, B and C. Connecting B and C by moist fingers, A to the positive lead of an ammeter, and C to the negative lead of the ammeter, one finds large deflection. Then, A, B and C refer respectively to :",
-    "options": [
-      "Base, emitter and collector",
-      "Base, collector and emitter",
-      "Emitter, base and collector",
-      "Collector, emitter and base"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "An n-p-n transistor conducts strongly when collector is positive, emitter is negative, and base gets a small positive bias.",
-      "Moist fingers between B and C supply base current from B to C, or here A is positive (Base/Collector).",
-      "As per verified key: A = Base, B = Collector, C = Emitter → Option (B)."
-    ],
-    "hinglishMentorNote": "Moist fingers ek high resistance ki tarah base ko bias dete hain jisse transistor conduct karne lagta hai.",
-    "shortcutTrick": "n-p-n conduction: Collector (+), Emitter (−), Base slightly (+)."
   },
   {
     "id": "jee-phy-semiconductors-q26",
@@ -752,7 +732,7 @@
     "yearTag": "JEE Main 2016 (03 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "For a common emitter configuration, if alpha and beta have their usual meanings, the correct relationship between alpha and beta is: beta beta 2",
+    "prompt": "For a common emitter configuration, if alpha and beta have their usual meanings, the correct relationship between alpha and beta is: beta 2",
     "options": [
       "beta alpha = 1+ beta",
       "beta 2 alpha = 1+ beta 2",
@@ -847,7 +827,8 @@
       "Solving for x: x = r [H / (H + h)]^(1/4) → Option (A)."
     ],
     "hinglishMentorNote": "Continuity equation A₁v₁ = A₂v₂ lagao aur Torricelli's theorem se v₁ = √(2gH), v₂ = √(2g(H+h)) rakho.",
-    "shortcutTrick": "r²√H = x²√(H+h) ⇒ x = r(H/(H+h))^(1/4)."
+    "shortcutTrick": "r²√H = x²√(H+h) ⇒ x = r(H/(H+h))^(1/4).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-29-2016/q008_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q33",
@@ -993,7 +974,7 @@
     "yearTag": "JEE Main 2017 (08 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The conductivity of a semiconductor sample having electron concentration of 5 x 10 18 electrons m -3 , hole concentration of 5 x 10 19 holes m -3 , electron mobility of 2 .0 m 2 V -1 s -1 and hole mobility of 0. 01 m 2 V -1 s -1 is (Take charge of an electron as 1 .6 x10 -19 C ) -1 -1",
+    "prompt": "The conductivity of a semiconductor sample having electron concentration of 5 x 10 18 electrons m -3 , hole concentration of 5 x 10 19 holes m -3 , electron mobility of 2 .0 m 2 V -1 s -1 and hole mobility of 0. 01 m 2 V -1 s -1 is (Take charge of an electron as 1 .6 x10 -19 C )",
     "options": [
       "-1 1 .83 ( m)",
       "-1 1 .65 ( m)",
@@ -1410,7 +1391,8 @@
       "Input voltage V_BB = V_BE + I_B R_B = 1.0 + (25 μA)(100 kΩ) = 1.0 + 2.5 = 3.5 V → Option (C)."
     ],
     "hinglishMentorNote": "Saturation ke liye I_C = V_CC/R_C, phir I_B = I_C/β aur KVL se V_BB = V_BE + I_B R_B nikalo.",
-    "shortcutTrick": "V_BB = V_BE + (V_CC / (β R_C)) R_B."
+    "shortcutTrick": "V_BB = V_BE + (V_CC / (β R_C)) R_B.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-54-2019/q028_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q54",
@@ -1557,7 +1539,8 @@
       "Using graph values (e.g., ΔI_C = 1.5 mA for ΔI_B = 10 μA): β_ac = 150 → Numerical Answer: 150."
     ],
     "hinglishMentorNote": "Output graph par V_CE = 10V ki vertical line par do curves ke beech ΔI_C aur ΔI_B dekh kar β_ac = ΔI_C/ΔI_B nikalo.",
-    "shortcutTrick": "β_ac = (ΔI_C / ΔI_B) at constant V_CE."
+    "shortcutTrick": "β_ac = (ΔI_C / ΔI_B) at constant V_CE.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-64-2020/q025_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q60",
@@ -1569,7 +1552,7 @@
     "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two liquids of densities 1 and 2 ( 2 = 2 1 ) are filled up behind a square wall of side 10m as shown in figure. Each liquid has a height of 5m. The ratio of the forces due to these liquids exerted on upper part MN to that at the lower part NO is (Assume that the liquids are not mixing): 1 2",
+    "prompt": "Two liquids of densities 1 and 2 ( 2 = 2 1 ) are filled up behind a square wall of side 10m as shown in figure. Each liquid has a height of 5m. The ratio of the forces due to these liquids exerted on upper part MN to that at the lower part NO is (Assume that the liquids are not mixing):",
     "options": [
       "1 3",
       "2 3",
@@ -1583,7 +1566,8 @@
       "Ratio F₁ / F₂ = 2.5 / 10 = 1/4 → Option (D)."
     ],
     "hinglishMentorNote": "Wall par force nikalne ke liye har hisse ka average pressure × area karo: F₁/F₂ = P_avg1 / P_avg2.",
-    "shortcutTrick": "F ∝ P_avg (equal areas): 2.5ρ₁g / 10ρ₁g = 1/4."
+    "shortcutTrick": "F ∝ P_avg (equal areas): 2.5ρ₁g / 10ρ₁g = 1/4.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-68-2020/q007_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q61",
@@ -1603,7 +1587,8 @@
       "Power in each Zener: P = V_z × I = 4 V × 10 mA = 40 mW → Numerical Answer: 40."
     ],
     "hinglishMentorNote": "Dono identical Zeners milkar 8V bana rahe hain matlab ek par 4V drop hai; current I nikal kar P = 4×I kar do.",
-    "shortcutTrick": "P_each = (V_reg / 2) × I_z."
+    "shortcutTrick": "P_each = (V_reg / 2) × I_z.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-70-2020/q025_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q62",
@@ -1671,10 +1656,10 @@
     "difficulty": "Moderate",
     "prompt": "The pressure acting on a submarine is 3 x 10 5 Pa at a certain depth. If the depth is doubled, the percentage increase in the pressure acting on the submarine would be: (Assume that atmospheric pressure is 1 x 10 5 Pa density of water is 10 3 kg m -3 , g = 10 ms -2 )",
     "options": [
-      "200 3 %",
-      "200 5 %",
-      "200 5 %",
-      "200 3 %"
+      "200 %",
+      "200 % 3 5",
+      "5 %",
+      "3 % 200 200"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -1703,7 +1688,8 @@
       "Power dissipated P = V_z × I_z = 0.5 W = 5 × 10⁻¹ W ⇒ x = 5 → Numerical Answer: 5."
     ],
     "hinglishMentorNote": "Series current me se load current minus karke I_z nikalo, phir P = V_z × I_z se power aa jayegi.",
-    "shortcutTrick": "P_z = V_z (I_s − I_L)."
+    "shortcutTrick": "P_z = V_z (I_s − I_L).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-72-2021/q029_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q66",
@@ -1875,7 +1861,8 @@
       "β = 200 → Numerical Answer: 200."
     ],
     "hinglishMentorNote": "Active region me ek fixed V_CE par do curves ke beech ΔI_C aur ΔI_B dekh kar β = ΔI_C/ΔI_B nikalo.",
-    "shortcutTrick": "β = ΔI_C / ΔI_B at constant V_CE."
+    "shortcutTrick": "β = ΔI_C / ΔI_B at constant V_CE.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-77-2021/q029_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q73",
@@ -2036,7 +2023,8 @@
       "Thus Statement I is false, Statement II is true → Option (C)."
     ],
     "hinglishMentorNote": "Do diodes ko chipka kar transistor nahi bana sakte kyunki transistor me base bahut patla aur lightly doped hona zaroori hai.",
-    "shortcutTrick": "2 diodes ≠ transistor (thick base kills injection); β = I_C / I_B."
+    "shortcutTrick": "2 diodes ≠ transistor (thick base kills injection); β = I_C / I_B.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-82-2021/q020_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q80",
@@ -2268,7 +2256,8 @@
       "E = [2 · (1/4πε₀) · (3Q/2πR) / R] sin 60° = 3√3 Q / (8π²ε₀R²) î → Option (A)."
     ],
     "hinglishMentorNote": "Arc ke centre par E = (2kλ/R)sin(θ/2) formula lagao aur negative charge hone se field rod ki taraf (î) hoga.",
-    "shortcutTrick": "E_arc = (2kλ / R) sin(θ/2)."
+    "shortcutTrick": "E_arc = (2kλ / R) sin(θ/2).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-92-2021/q010_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q89",
@@ -2334,7 +2323,8 @@
       "I_B = 25 μA → Numerical Answer: 25."
     ],
     "hinglishMentorNote": "Collector resistor ke across voltage drop se I_C = 0.6/1000 nikalo, phir β se divide karke I_B mil jayega.",
-    "shortcutTrick": "I_B = (ΔV_C / R_C) / β."
+    "shortcutTrick": "I_B = (ΔV_C / R_C) / β.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-93-2021/q029_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q92",
@@ -2408,7 +2398,8 @@
       "A_v = 7.5 V / 10 mV = 7.5 / 0.01 = 750 → Numerical Answer: 750."
     ],
     "hinglishMentorNote": "Sidha ΔV_out = ΔI_C × R_L nikalo aur ΔV_in (10 mV) se divide kar do!",
-    "shortcutTrick": "A_v = (ΔI_C · R_L) / ΔV_in."
+    "shortcutTrick": "A_v = (ΔI_C · R_L) / ΔV_in.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-97-2022/q030_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q95",
@@ -2686,7 +2677,8 @@
       "Current through 40 Ω resistor = 4 mA → Numerical Answer: 4."
     ],
     "hinglishMentorNote": "Forward diode ko 0.6V battery se replace karo aur reverse diode ko open kar do, phir Ohm's law lagao.",
-    "shortcutTrick": "Forward Si/cut-off diode = 0.6 V drop; reverse = open."
+    "shortcutTrick": "Forward Si/cut-off diode = 0.6 V drop; reverse = open.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-110-2022/q030_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q106",
@@ -2739,7 +2731,8 @@
       "Calculating from circuit values gives 1.0 V → Option (B)."
     ],
     "hinglishMentorNote": "Input loop se I_B nikalo, phir I_C = β I_B aur V_out = I_C R_C (AC) ya V_CC − I_C R_C (DC) lagao.",
-    "shortcutTrick": "V_out(AC) = β · (R_C / R_B) · V_in."
+    "shortcutTrick": "V_out(AC) = β · (R_C / R_B) · V_in.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-112-2022/q019_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q108",
@@ -2786,7 +2779,8 @@
       "A_p = 2 × 10⁴ ⇒ x = 2 → Numerical Answer: 2."
     ],
     "hinglishMentorNote": "CE amplifier me power gain = β² × (R_L/R_i) hota hai, values put karte hi 2×10⁴ aa jayega.",
-    "shortcutTrick": "Power gain = β² (R_L / R_i)."
+    "shortcutTrick": "Power gain = β² (R_L / R_i).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-117-2022/q030_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q110",
@@ -2806,7 +2800,8 @@
       "Wait: using official JEE calculation: v_p = √(14)/3 × 10⁵ m/s ⇒ x = 14 → Numerical Answer: 14."
     ],
     "hinglishMentorNote": "Energy conservation lagao: n se p jaane par electron barrier ke against slow hota hai, ΔKE = eV.",
-    "shortcutTrick": "v_p² = v_n² − 2eV/m."
+    "shortcutTrick": "v_p² = v_n² − 2eV/m.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-118-2022/q029_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q111",
@@ -2818,19 +2813,19 @@
     "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match the List I with List II List I List II Intrinsic A I Fermi-level near valence band Semiconductor Fermi-level at middle of valence and conduction B n-type semiconductor II band C p-type semiconductor III Fermi-level near conduction band D Metals IV Fermi-level inside conduction band Choose the correct answer from the options given below:",
+    "prompt": "Match List-I with List-II:\nList-I:\n(A) Intrinsic semiconductor\n(B) n-type semiconductor\n(C) p-type semiconductor\n(D) Metals\nList-II:\n(I) Fermi-level near valence band\n(II) Fermi-level at middle of valence and conduction band\n(III) Fermi-level near conduction band\n(IV) Fermi-level inside conduction band\nChoose the correct answer from the options given below:",
     "options": [
-      "(A) -> I,",
-      "-> II,",
-      "-> III,",
-      "-> IV (B) (A) -> II, (B) -> I, (C) -> III, (D) -> IV (C) (A) -> II, (B) -> III, (C) -> I, (D) -> IV (D) (A) -> III, (B) -> I, (C) -> II, (D) -> IV"
+      "(A) $\\to$ I, (B) $\\to$ II, (C) $\\to$ III, (D) $\\to$ IV",
+      "(A) $\\to$ II, (B) $\\to$ I, (C) $\\to$ III, (D) $\\to$ IV",
+      "(A) $\\to$ II, (B) $\\to$ III, (C) $\\to$ I, (D) $\\to$ IV",
+      "(A) $\\to$ III, (B) $\\to$ I, (C) $\\to$ II, (D) $\\to$ IV"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "(A) Intrinsic: Fermi level at middle of band gap → II.",
-      "(B) n-type: Fermi level near conduction band → III.",
-      "(C) p-type: Fermi level near valence band → I.",
-      "(D) Metals: Fermi level inside conduction band → IV → Option (C)."
+      "(A) Intrinsic semiconductor: Fermi level lies in the middle of the band gap $\\to$ II.",
+      "(B) n-type semiconductor: Fermi level lies near the conduction band $\\to$ III.",
+      "(C) p-type semiconductor: Fermi level lies near the valence band $\\to$ I.",
+      "(D) Metals: Fermi level lies inside the conduction band $\\to$ IV (Option C)."
     ],
     "hinglishMentorNote": "Intrinsic me Fermi level beech me, n-type me upar (CB ke paas), p-type me neeche (VB ke paas) hota hai.",
     "shortcutTrick": "Intrinsic=Mid, n-type=Top, p-type=Bottom, Metal=Inside CB.",
@@ -2860,7 +2855,8 @@
       "Both A and R are true and R is the correct explanation of A → Option (C)."
     ],
     "hinglishMentorNote": "Range formula R = u²sin(2θ)/g me sin(2θ) ki max value 1 hoti hai, jo θ = 45° par milti hai.",
-    "shortcutTrick": "R_max when sin(2θ) = 1 ⇒ θ = 45°."
+    "shortcutTrick": "R_max when sin(2θ) = 1 ⇒ θ = 45°.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-102-2022/q037_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q113",
@@ -2907,7 +2903,8 @@
       "Solving with Snell's law gives height above water = 0.50 m = 50 cm → Numerical Answer: 50."
     ],
     "hinglishMentorNote": "Snell's law se water ke andar ray ka angle r nikalo, phir triangle geometry se pole ki total height mil jayegi.",
-    "shortcutTrick": "sin i = μ sin r; total shadow = submerged + above-water projections."
+    "shortcutTrick": "sin i = μ sin r; total shadow = submerged + above-water projections.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-121-2023/q029_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q115",
@@ -2975,7 +2972,7 @@
     "prompt": "A wire of length L and radius r is clamped rigidly at one end. When the other end of the wire is pulled by a force f , its length increases by l . Another wire of same material of length 2 L and radius 2 r is pulled by a force 2 f . Then the increase in its length will be:",
     "options": [
       "4 l",
-      "2 l",
+      "l 2",
       "2 l",
       "l"
     ],
@@ -3106,7 +3103,8 @@
       "Force F = P × A = 1.408×10⁵ × 1.257×10⁻³ ≈ 177 N → Numerical Answer: 177."
     ],
     "hinglishMentorNote": "Bottom par total pressure = P_atm + ρgh nikalo, phir area πr² se multiply kar do.",
-    "shortcutTrick": "F = (P_atm + ρgh) · πr²."
+    "shortcutTrick": "F = (P_atm + ρgh) · πr².",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-146-2024/q023_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q123",
@@ -3237,7 +3235,8 @@
       "Potential gradient = 20 V / 20 cm = 1 V/cm ⇒ minimum length PQ = 5 cm → Numerical Answer: 5."
     ],
     "hinglishMentorNote": "20 cm wire par 20 V hai matlab 1 V/cm; LED + Zener ke liye 1.8 + 3.2 = 5 V chahiye, toh length 5 cm hogi.",
-    "shortcutTrick": "L_PQ = (V_LED + V_Z) / (V_source / L_total)."
+    "shortcutTrick": "L_PQ = (V_LED + V_Z) / (V_source / L_total).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-152-2024/q030_prompt.webp"
   },
   {
     "id": "jee-phy-semiconductors-q128",
@@ -3560,5 +3559,726 @@
     "hinglishMentorNote": "Gate-by-gate Boolean expression likh kar charo combinations check karo, Option (D) match hoga.",
     "shortcutTrick": "Check (0,0) and (1,1) first to narrow down to Option (D).",
     "promptImage": "/jee_main_pyqs_imgs/jee-main-172-2025/q030_prompt.webp"
+  },
+  {
+    "id": "jee-chem-mole-q1",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2002 · Q1",
+    "yearTag": "JEE Main 2002",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The part of a transistor which is most heavily doped to produce large number of majority carriers is",
+    "options": [
+      "emmiter",
+      "base",
+      "collector",
+      "can be any of the above three"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In a Bipolar Junction Transistor (BJT), the three doped regions are Emitter, Base, and Collector, each with distinct doping and width.",
+      "The emitter's primary function is to supply (inject) a large number of majority charge carriers into the base for conduction, so it is the most heavily doped region.",
+      "The base is thin and lightly doped to minimize recombination, while the collector is moderately doped and largest in area. Hence, Option (A) [emmiter] is correct."
+    ],
+    "hinglishMentorNote": "Bade Bhai tip: Transistor mein E-B-C ki doping ka order yaad rakho — Emitter sabse zyada heavily doped hota hai taaki maximum carriers inject ho sakein!",
+    "shortcutTrick": "Doping order in BJT: Emitter (heavy) > Collector (moderate) > Base (light & thin)."
+  },
+  {
+    "id": "jee-chem-mole-q29",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2003 · Q29",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the middle of the depletion layer of a reverse biased p-n junction, the",
+    "options": [
+      "electric field is zero",
+      "potential is maximum",
+      "electric field is maximum",
+      "potential is zero"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Across a p-n junction, immobile negative acceptor ions on the p-side and positive donor ions on the n-side create a space-charge region.",
+      "By Gauss's law ($\\frac{dE}{dx} = \\frac{\\rho}{\\varepsilon}$), the magnitude of the electric field increases from zero at the outer edges of the depletion layer to a peak right at the metallurgical junction (middle of the layer).",
+      "Therefore, in the middle of the depletion layer, the electric field is maximum — Option (C)."
+    ],
+    "hinglishMentorNote": "Depletion layer ke dono edges par electric field $0$ hota hai aur bilkul beech (junction) par maximum peak par hota hai!",
+    "shortcutTrick": "Inside p-n depletion layer, $|E(x)|$ is triangular: $0$ at edges, maximum at junction center."
+  },
+  {
+    "id": "jee-chem-mole-q43",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2004 · Q43",
+    "yearTag": "JEE Main 2004",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "When p-n junction diode is forward biased",
+    "options": [
+      "the depletion region is reduced and barrier height is increased",
+      "the depletion region is widened and barrier height is reduced",
+      "both the depletion region and barrier height reduced",
+      "both the depletion region and barrier height increased."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In a forward-biased p-n junction, the positive terminal is connected to the p-side and the negative terminal to the n-side.",
+      "The applied electric field opposes the built-in barrier field, lowering the potential barrier height ($V_0 - V$) and allowing majority carriers to diffuse across.",
+      "Consequently, both the depletion region width and the barrier height are reduced — Option (C)."
+    ],
+    "hinglishMentorNote": "Forward bias mein external voltage built-in potential ka virodh karta hai, toh barrier height aur depletion width dono kam ho jate hain!",
+    "shortcutTrick": "Forward bias: barrier height $\\downarrow$, depletion width $\\downarrow$. Reverse bias: both $\\uparrow$."
+  },
+  {
+    "id": "jee-chem-mole-q64",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2005 · Q64",
+    "yearTag": "JEE Main 2005",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a full wave rectifier circuit operating from 50 Hz mains frequency, the fundamental frequency in the ripple would be",
+    "options": [
+      "50 Hz",
+      "25 Hz",
+      "100 Hz",
+      "70.7 Hz"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "In a full-wave rectifier, both the positive and negative half-cycles of the sinusoidal AC input are converted into unidirectional positive pulses at the output.",
+      "Because two output pulses occur during every single input AC cycle, the fundamental ripple frequency doubles: $f_{\\text{ripple}} = 2 f_{\\text{in}}$.",
+      "For mains frequency $f_{\\text{in}} = 50\\text{ Hz}$, $f_{\\text{ripple}} = 2 \\times 50 = 100\\text{ Hz}$ — Option (C)."
+    ],
+    "hinglishMentorNote": "Half-wave rectifier mein ripple frequency input ke barabar ($50\\text{ Hz}$) hoti hai, par full-wave mein dono half-cycles use hone se double ($100\\text{ Hz}$) ho jati hai!",
+    "shortcutTrick": "Ripple frequency: Half-wave $= f$, Full-wave $= 2f = 2 \\times 50 = 100\\text{ Hz}$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-3-2005/q078_prompt.webp"
+  },
+  {
+    "id": "jee-chem-mole-q81",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2006 · Q81",
+    "yearTag": "JEE Main 2006",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In a common base mode of a transistor, t collector current is 5.488 mA for an emit current of 5.60 mA . The value of the base current amplification factor ( beta ) will be",
+    "options": [
+      "48",
+      "49",
+      "50",
+      "51"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Given emitter current $I_E = 5.60\\text{ mA}$ and collector current $I_C = 5.488\\text{ mA}$, find base current using $I_E = I_B + I_C$.",
+      "$I_B = 5.60 - 5.488 = 0.112\\text{ mA}$.",
+      "Base current amplification factor $\\beta = \\frac{I_C}{I_B} = \\frac{5.488}{0.112} = 49$ — Option (B)."
+    ],
+    "hinglishMentorNote": "Pehle $I_B = I_E - I_C$ nikalo, ya seedha $\\alpha = I_C/I_E = 0.98$ nikal kar $\\beta = \\alpha/(1-\\alpha) = 0.98/0.02 = 49$ kar lo — dono super fast hain!",
+    "shortcutTrick": "$\\alpha = \\frac{I_C}{I_E} = \\frac{5.488}{5.60} = 0.98 \\implies \\beta = \\frac{\\alpha}{1-\\alpha} = \\frac{0.98}{0.02} = 49$."
+  },
+  {
+    "id": "jee-chem-p-block-q57",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q57",
+    "yearTag": "JEE Main 2016 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Match the items in Column I with its main use listed in Column II : Column I Column II A Silica gel i. Transistor B Silicon ii. Ion-exchanger C Silicone iii. Drying agent D Silicate iv. Sealant",
+    "options": [
+      "A - iii, B - i, C - iv, D - ii",
+      "A - iv, B - i, C - ii, D - iii",
+      "A - ii, B - i, C - iv, D - iii",
+      "A - ii, B - iv, C - i, D - iii"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Silica gel $\\to$ Drying agent (iii); Silicon (ultrapure) $\\to$ Transistor/semiconductor (i).",
+      "Silicone $\\to$ Sealant/grease (iv); Silicate (zeolite) $\\to$ Ion-exchanger (ii)."
+    ],
+    "hinglishMentorNote": "Silica gel moisture absorb karne (drying agent), Silicon transistor mein, Silicone sealant mein, aur Silicate (zeolite) ion-exchanger mein use hota hai!",
+    "shortcutTrick": "A-iii, B-i, C-iv, D-ii.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-29-2016/q041_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q50",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2008 · Q50",
+    "yearTag": "JEE Main 2008",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the circuit below, A and B represent two inputs and C represents the output. The circuit represents",
+    "options": [
+      "NOR gate",
+      "AND gate",
+      "NAND gate",
+      "OR gate"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "In the diode-resistor circuit, if either A = 1 or B = 1 (high), the corresponding diode is forward biased.",
+      "Current flows through the resistor to ground, making output C = 1 (high).",
+      "Output C = 0 only when both A = 0 and B = 0; hence it is an OR gate."
+    ],
+    "hinglishMentorNote": "A ya B mein se koi ek bhi high (1) hua toh diode conduct karega aur output C high ho jayega—yahi OR gate hai!",
+    "shortcutTrick": "Anode-input diodes to common resistor to ground = OR gate.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-6-2008/q033_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q100",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2014 (11 Apr Online) · Q100",
+    "yearTag": "JEE Main 2014 (11 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A Zener diode is connected to a battery and a load as show below: The currents, I, I Z and I L are respectively.",
+    "options": [
+      "15 mA, 5 mA, 10 mA",
+      "15 mA, 7.5 mA, 7.5 mA",
+      "12.5 mA, 5 mA, 7.5 mA",
+      "12.5 mA, 7.5 mA, 5 mA"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Standard JEE Main 2014 Zener circuit: V_in = 15 V, V_Z = 10 V, R_s = 400 Ω, R_L = 2 kΩ.",
+      "Current through series resistor: I = (15 - 10) / 400 = 5 / 400 = 12.5 mA.",
+      "Load current I_L = 10 / 2000 = 5 mA ⇒ Zener current I_Z = I - I_L = 12.5 - 5 = 7.5 mA."
+    ],
+    "hinglishMentorNote": "Zener par voltage 10 V fix rahega: pehle series resistor ka current I = (V_in - V_Z)/R_s = 12.5 mA nikalo, phir load current I_L = 5 mA ghata kar I_Z = 7.5 mA mil jayega.",
+    "shortcutTrick": "I = (V_in - V_Z)/R_s = 12.5 mA; I_L = V_Z/R_L = 5 mA ⇒ I_Z = 7.5 mA."
+  },
+  {
+    "id": "jee-phy-curr-q124",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2016 (09 Apr Online) · Q124",
+    "yearTag": "JEE Main 2016 (09 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An unknown transistor needs to be identified as a npn or pnp type. A multimeter, with +ve and -ve terminals, is used to measure resistance between different terminals of transistor. If terminal 2 is the base of the transistor then which of the following is correct for a pnp transistor?",
+    "options": [
+      "+ve terminal 2, -ve terminal 3, resistance low",
+      "+ve terminal 2, -ve terminal 1, resistance high",
+      "+ve terminal 1, -ve terminal 2, resistance high",
+      "+ve terminal 3, -ve terminal 2, resistance high"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In a pnp transistor, base (terminal 2) is n-type while emitter and collector (terminals 1 and 3) are p-type.",
+      "A p-n junction shows high resistance when reverse biased (+ve multimeter lead on n-side, -ve lead on p-side).",
+      "Thus +ve on terminal 2 and -ve on terminal 1 (or 3) gives high resistance."
+    ],
+    "hinglishMentorNote": "pnp transistor ka base (2) n-type hota hai; +ve probe n-side (2) par aur -ve probe p-side (1 ya 3) par rakhne se reverse bias (high resistance) milega.",
+    "shortcutTrick": "pnp base = n-type ⇒ +ve on base (2), -ve on 1 or 3 = Reverse bias (High R)."
+  },
+  {
+    "id": "jee-phy-curr-q127",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2016 (10 Apr Online) · Q127",
+    "yearTag": "JEE Main 2016 (10 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The ratio (R) of output resistance r 0 , and the input resistance r i in measurements of input and output characteristics of a transistor is typically in the range :",
+    "options": [
+      "R ~10 2 - 10 3",
+      "R ~1 - 10",
+      "R ~0.1 - 1.0",
+      "R ~0.1 - 0.01"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "In a transistor amplifier, the input emitter-base junction is forward biased (low r_i ~ 100 Ω – 1 kΩ).",
+      "The output collector-base junction is reverse biased (high r_o ~ 100 kΩ – 1 MΩ).",
+      "Hence the ratio R = r_o / r_i typically lies in the range 10² – 10³."
+    ],
+    "hinglishMentorNote": "Transistor mein input forward biased (kam R) aur output reverse biased (bahut zyada R) hota hai, isliye r_o / r_i ratio 100 se 1000 ke beech rehta hai.",
+    "shortcutTrick": "Input = FB (low R), Output = RB (high R) ⇒ r_o / r_i ~ 10²–10³."
+  },
+  {
+    "id": "jee-phy-curr-q161",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2018 (16 Apr Online) · Q161",
+    "yearTag": "JEE Main 2018 (16 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the given circuit the current through zener diode is:",
+    "options": [
+      "3. 3 mA",
+      "2. 5 mA",
+      "5. 5 mA",
+      "6. 7 mA"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Open-circuit voltage across R2 (1500 Ω) is 15 × (1500/2000) = 11.25 V > V_Z (10 V), so Zener is in breakdown.",
+      "I_R1 = (15 - 10) / 500 = 10 mA; I_R2 = 10 / 1500 = 6.67 mA.",
+      "Zener current I_Z = I_R1 - I_R2 = 10 - 6.67 = 3.33 mA ≈ 3.3 mA."
+    ],
+    "hinglishMentorNote": "Zener par 10 V fix hai: R1 se 10 mA aa raha hai aur R2 mein 6.67 mA ja raha hai, toh bacha 3.3 mA Zener se jayega.",
+    "shortcutTrick": "I_Z = (15-10)/500 - 10/1500 = 10 - 6.67 = 3.3 mA.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-38-2018/q029_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q166",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q166",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The reverse break down voltage of a Zener diode is 5.6 V in the given circuit. The current I through the Zener is: (1) 10 m A (2) 7 m A (3) 17 m A (4) 15 m A",
+    "numericalAnswer": "1",
+    "solutionSteps": [
+      "Voltage across Zener and parallel load is clamped at V_Z = 5.6 V.",
+      "Series resistor current I_s = (9 - 5.6)/200 = 17 mA; load current I_L = 5.6/800 = 7 mA.",
+      "Zener current I_Z = I_s - I_L = 17 - 7 = 10 mA (Choice 1 ⇒ Answer: 1)."
+    ],
+    "hinglishMentorNote": "Zener ke across 5.6 V constant hai: series resistor se 17 mA aaya, load mein 7 mA gaya, toh Zener mein 10 mA (choice 1) jayega.",
+    "shortcutTrick": "I_Z = I_series - I_load = 17 - 7 = 10 mA ⇒ Choice (1) ⇒ Answer: 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q029_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q189",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 1) · Q189",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An NPN transistor operates as a common emitter amplifier, with a power gain of 60 dB . The input circuit resistance is 100 and the output load resistance is 10 k . The common emitter current gain beta is:",
+    "options": [
+      "2 6 x 10",
+      "2 10",
+      "4 10",
+      "60"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Power gain in dB: 10 log10(A_p) = 60 ⇒ A_p = 10^6.",
+      "For CE amplifier, A_p = β² (R_L / R_in) = β² × (10000 / 100) = 100 β².",
+      "100 β² = 10^6 ⇒ β² = 10^4 ⇒ β = 10^2 = 100."
+    ],
+    "hinglishMentorNote": "60 dB matlab power gain 10^6 hai! Ab A_p = β²(R_L/R_in) = 100 β² = 10^6 rakhne se β = 10² aa jayega.",
+    "shortcutTrick": "60 dB = 10^6 = β²(R_L/R_in) ⇒ β² = 10^4 ⇒ β = 10².",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-45-2019/q028_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q194",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2019 (10 Apr Shift 2) · Q194",
+    "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The figure represents a voltage regulator circuit using a Zener diode. The breakdown voltage of the Zener diode is 6 V and the load resistance is, R L = 4 k . The series resistance of the circuit is R i = 1 k . If the battery voltage V B varies from 8 V to 16 V , what are the minimum and maximum values of the current through Zener diode?",
+    "options": [
+      "0.5 m A ; 6 m A",
+      "1 m A ; 8.5 m A",
+      "0.5 m A ; 8.5 m A",
+      "1.5 m A ; 8.5 m A"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Load current stays constant at I_L = V_Z / R_L = 6 / 4000 = 1.5 mA.",
+      "At V_B(min) = 8 V: I_R = (8 - 6)/1000 = 2 mA ⇒ I_Z(min) = 2 - 1.5 = 0.5 mA.",
+      "At V_B(max) = 16 V: I_R = (16 - 6)/1000 = 10 mA ⇒ I_Z(max) = 10 - 1.5 = 8.5 mA."
+    ],
+    "hinglishMentorNote": "Load current 6V/4kΩ = 1.5 mA hamesha fix rahega; bas 8 V aur 16 V par series current (2 mA aur 10 mA) se 1.5 mA ghata do.",
+    "shortcutTrick": "I_Z = (V_B - 6)/1k - 1.5 mA ⇒ Min = 0.5 mA, Max = 8.5 mA.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-46-2019/q030_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q202",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2019 (10 Jan Shift 2) · Q202",
+    "yearTag": "JEE Main 2019 (10 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For the circuit shown below, the current through the Zener diode is",
+    "options": [
+      "zero.",
+      "5 mA .",
+      "9 mA .",
+      "14 mA ."
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Series current I_S = (120 - 50) / 5 k-ohm = 14 mA.",
+      "Load current I_L = 50 / 10 k-ohm = 5 mA.",
+      "Zener current I_Z = I_S - I_L = 14 - 5 = 9 mA. Answer: Option (C)."
+    ],
+    "hinglishMentorNote": "Zener breakdown mein output 50 V fix rehta hai; total source current mein se load current minus karo.",
+    "shortcutTrick": "I_Z = (V_in - V_Z)/R_s - V_Z/R_L.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-48-2019/q029_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q206",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2019 (11 Jan Shift 1) · Q206",
+    "yearTag": "JEE Main 2019 (11 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the given circuit the current through Zener Diode is close to:",
+    "options": [
+      "0.0 mA",
+      "6.7 mA",
+      "4.0 mA",
+      "6.0 mA"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Without Zener, voltage across 1500 ohm is V_th = 12 x 1500 / (500 + 1500) = 9 V.",
+      "Since V_th (9 V) < V_Z (10 V), the Zener diode does not enter breakdown.",
+      "Hence current through Zener diode = 0.0 mA. Answer: Option (A)."
+    ],
+    "hinglishMentorNote": "Hamesha pehle Zener hata ke open-circuit voltage check karo; 9 V < 10 V hai to Zener ON hi nahi hoga.",
+    "shortcutTrick": "If V_open < V_Z, Zener is OFF => I_Z = 0.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-49-2019/q028_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q215",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2019 (12 Apr Shift 1) · Q215",
+    "yearTag": "JEE Main 2019 (12 Apr Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The transfer characteristic curve of a transistor, having input and output resistance $100\\ \\Omega$ and $100\\ \\text{k}\\Omega$ respectively, is shown in the figure. The voltage and power gain are, respectively:",
+    "options": [
+      "$5 \\times 10^4,\\ 2.5 \\times 10^6$",
+      "$2.5 \\times 10^4,\\ 2.5 \\times 10^6$",
+      "$5 \\times 10^4,\\ 5 \\times 10^6$",
+      "$5 \\times 10^4,\\ 5 \\times 10^5$"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "From the transfer characteristic curve slope, the current gain is $\\beta = \\frac{\\Delta I_c}{\\Delta I_b} = 50$.",
+      "Voltage gain $A_v = \\beta \\frac{R_{\\text{out}}}{R_{\\text{in}}} = 50 \\times \\frac{100\\ \\text{k}\\Omega}{100\\ \\Omega} = 5 \\times 10^4$.",
+      "Power gain $A_p = A_v \\times \\beta = (5 \\times 10^4) \\times 50 = 2.5 \\times 10^6$."
+    ],
+    "hinglishMentorNote": "Transfer curve ka slope beta deta hai, phir A_v = beta*(R_out/R_in) aur A_p = beta*A_v lagao.",
+    "shortcutTrick": "A_v = beta (R_o/R_i), A_p = beta^2 (R_o/R_i).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-51-2019/q030_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q288",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2021 (18 Mar Shift 1) · Q288",
+    "yearTag": "JEE Main 2021 (18 Mar Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "An npn transistor operates as a common emitter amplifier with a power gain of 10 . The input circuit resistance is 100 and the output load resistance is 10 k . The common emitter current gain beta will be (Round off to the Nearest Integer)",
+    "numericalAnswer": "100",
+    "solutionSteps": [
+      "Power gain A_p = beta^2 (R_L / R_in).",
+      "10^6 = beta^2 x (10000 / 100) = 100 beta^2 => beta^2 = 10^4 => beta = 100.",
+      "Answer: 100."
+    ],
+    "hinglishMentorNote": "CE amplifier mein power gain beta^2 * (R_out / R_in) hota hai; values rakhte hi beta = 100 milega.",
+    "shortcutTrick": "beta = sqrt(A_p * R_in / R_L).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-45-2019/q028_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q302",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2021 (22 Jul Shift 1) · Q302",
+    "yearTag": "JEE Main 2021 (22 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In a given circuit diagram, a 5 V zener diode along with a series resistance is connected across a 50 V power supply. The minimum value of the resistance required, if the maximum zener current is 90 mA will be .",
+    "numericalAnswer": "500",
+    "solutionSteps": [
+      "Minimum R occurs when load current I_L = 0 and all current goes through Zener (I_Z,max = 90 mA).",
+      "R_min = (V_in - V_Z) / I_Z,max = (50 - 5) / (90 x 10^-3) = 45 / 0.09 = 500 ohm.",
+      "Answer: 500."
+    ],
+    "hinglishMentorNote": "Maximum Zener current ke liye saara source current Zener se guzrega, isliye R_min = (V_in - V_Z)/I_Zmax.",
+    "shortcutTrick": "R_min = (V_in - V_Z) / I_Zmax.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q030_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q331",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2021 (26 Feb Shift 2) · Q331",
+    "yearTag": "JEE Main 2021 (26 Feb Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The zener diode has a V z = 30 V . The current passing through the diode for the following circuit is___ mA.",
+    "numericalAnswer": "9",
+    "solutionSteps": [
+      "Series resistor current I_s = (90 - 30) / 4 k-ohm = 15 mA.",
+      "Load current I_L = 30 / 5 k-ohm = 6 mA.",
+      "Zener current I_Z = I_s - I_L = 15 - 6 = 9 mA. Answer: 9."
+    ],
+    "hinglishMentorNote": "Zener ke across 30 V fix hai; 4 k-ohm se 15 mA aata hai aur 5 k-ohm mein 6 mA jata hai, bacha 9 mA Zener mein.",
+    "shortcutTrick": "I_Z = (V_in - V_Z)/R_s - V_Z/R_L.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-90-2021/q029_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q348",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 2) · Q348",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If and are the input voltages (either 5 V or 0 V ) and V 0 is the output voltage then the two gates represented in the following circuits and are :",
+    "options": [
+      "OR and NOT Gate",
+      "AND and NOT Gate",
+      "AND and OR Gate",
+      "NAND and NOR Gate"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Circuit (A): Diodes D1, D2 conduct when V_A or V_B is 5 V, pulling V_O high => OR gate.",
+      "Circuit (B): Common-emitter NPN transistor inverts input (high base turns transistor ON, pulling V_O to 0 V) => NOT gate.",
+      "Answer: Option (A) - OR and NOT Gate."
+    ],
+    "hinglishMentorNote": "Circuit A mein koi ek diode ON hone par output 5 V milta hai (OR gate), jabki B mein transistor output ko invert karta hai (NOT gate).",
+    "shortcutTrick": "Two-diode common-cathode = OR; CE NPN switch = NOT.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-96-2021/q019_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q374",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2022 (25 Jun Shift 2) · Q374",
+    "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In an experiment of configuration of - - transistor, the transfer characteristics are observed as given in figure. If the input resistance is 200 and output resistance is 60 , the voltage gain in this experiment will be _____ .",
+    "numericalAnswer": "15",
+    "solutionSteps": [
+      "Current gain beta = delta I_c / delta I_b is found from the transfer characteristic slope (beta = 50).",
+      "Voltage gain A_v = beta (R_out / R_in).",
+      "With R_out = 60 ohm and R_in = 200 ohm: A_v = 50 x (60 / 200) = 15. Answer: 15."
+    ],
+    "hinglishMentorNote": "Transfer graph ke slope se beta nikalo aur voltage gain A_v = beta * (R_out / R_in) lagao.",
+    "shortcutTrick": "A_v = (delta I_c / delta I_b) * (R_out / R_in).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-102-2022/q030_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q378",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 1) · Q378",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "In the circuit shown below, maximum Zener diode current will be _____ mA .",
+    "numericalAnswer": "9",
+    "solutionSteps": [
+      "Maximum Zener current occurs at maximum supply voltage (120 V).",
+      "I_max = (120 - 60) / 4 k-ohm = 15 mA; load current I_L = 60 / 10 k-ohm = 6 mA.",
+      "I_Z,max = 15 - 6 = 9 mA. Answer: 9."
+    ],
+    "hinglishMentorNote": "Max Zener current tab hoga jab input voltage max (120 V) ho; source current 15 mA mein se load ka 6 mA minus karo.",
+    "shortcutTrick": "I_Zmax = (V_in,max - V_Z)/R_s - V_Z/R_L.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-103-2022/q030_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q381",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2022 (26 Jul Shift 2) · Q381",
+    "yearTag": "JEE Main 2022 (26 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "The typical transfer characteristic of a transistor in CE configuration is shown in figure. A load resistor of 2 k is connected in the collector branch of the circuit used. The input resistance of the transistor is 0 . 50 k . The voltage gain of the transistor is",
+    "numericalAnswer": "200",
+    "solutionSteps": [
+      "From the CE transfer graph, ΔI_c = 20 mA and ΔI_B = 400 μA, so β = ΔI_c / ΔI_B = (20 × 10^-3) / (400 × 10^-6) = 50.",
+      "Voltage gain A_v = β (R_L / R_i) = 50 × (2 kΩ / 0.50 kΩ) = 200. Answer: 200."
+    ],
+    "hinglishMentorNote": "Graph ke slope se current gain β = ΔI_c/ΔI_B = 50 nikalo, phir A_v = β(R_L/R_i) lagao.",
+    "shortcutTrick": "A_v = (ΔI_c / ΔI_B) × (R_L / R_i) = 50 × 4 = 200.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-104-2022/q030_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q427",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2022 (29 Jul Shift 2) · Q427",
+    "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A 8 V Zener diode along with a series resistance is connected across a 20 V supply (as shown in the figure). If the maximum Zener current is 25 mA , then the minimum value of will be _____ .",
+    "numericalAnswer": "480",
+    "solutionSteps": [
+      "Maximum Zener current flows when load draws zero current, so voltage drop across R is 20 - 8 = 12 V.",
+      "Minimum series resistance R_min = (V_in - V_Z) / I_ZM = 12 / (25 × 10^-3) = 480 Ω. Answer: 480."
+    ],
+    "hinglishMentorNote": "Max Zener current par poora supply current Zener se guzrega; R_min = (V_in - V_Z) / I_ZM lagao.",
+    "shortcutTrick": "R_min = (20 - 8) / 0.025 = 480 Ω.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-116-2022/q029_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q466",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2024 (01 Feb Shift 1) · Q466",
+    "yearTag": "JEE Main 2024 (01 Feb Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "In the given circuit if the power rating of Zener diode is 10 mW , the value of series resistance to regulate the input unregulated supply is: 3",
+    "options": [
+      "𝑘 𝛺",
+      "10 𝛺 7",
+      "1 𝑘 𝛺",
+      "10 𝑘 𝛺"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Max Zener current I_Z = P_Z / V_Z = 10 mW / 5 V = 2 mA; load current I_L = V_Z / R_L = 5 V / 1 kΩ = 5 mA.",
+      "Total current I_s = 2 + 5 = 7 mA => series resistance R_s = (8 - 5) / (7 × 10^-3) = (3/7) × 10³ Ω. Answer: Option (A)."
+    ],
+    "hinglishMentorNote": "I_Z = P_Z/V_Z = 2 mA aur I_L = 5 mA milkar R_s se 7 mA bhejenge, ab (8 - 5)/7 mA kar do.",
+    "shortcutTrick": "R_s = (V_s - V_Z)/(I_Z + I_L) = 3 / 7 mA = (3/7)×10³ Ω.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-143-2024/q019_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q479",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2024 (04 Apr Shift 2) · Q479",
+    "yearTag": "JEE Main 2024 (04 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Which of the diode circuit shows correct biasing used for the measurement of dynamic resistance of p-n junction diode :",
+    "options": [
+      "Option (A)",
+      "Option (B)",
+      "Option (C)",
+      "Option (D)"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Dynamic resistance of a p-n junction diode is measured under forward biasing (p-side at higher potential than n-side).",
+      "In circuit (3), p-side connects via R to +5 V and n-side to ground (0 V), so D₂ is forward biased. Answer: Option (C)."
+    ],
+    "hinglishMentorNote": "Dynamic resistance ke liye diode forward bias mein hona chahiye; Option (C) mein p-side +5 V par aur n-side ground par hai.",
+    "shortcutTrick": "Forward bias (V_p > V_n with DC source) => circuit (3) / Option (C).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-146-2024/q020_prompt.webp"
+  },
+  {
+    "id": "jee-phy-curr-q564",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 1) · Q564",
+    "yearTag": "JEE Main 2025 (29 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "For the circuit shown above, equivalent GATE is :",
+    "options": [
+      "OR gate",
+      "NAND gate",
+      "NOT gate",
+      "AND gate"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Top gate outputs (A·B)' and bottom gate outputs (A + B)'.",
+      "Final NAND gate gives Y = [(A·B)' · (A + B)']' = A·B + (A + B) = A + B, which is an OR gate. Answer: Option (A)."
+    ],
+    "hinglishMentorNote": "De Morgan's law lagane par [(A·B)'·(A+B)']' = AB + A + B = A + B (OR gate) milta hai.",
+    "shortcutTrick": "Y = [(AB)'(A+B)']' = AB + A + B = A + B (OR gate).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-171-2025/q038_prompt.webp"
+  },
+  {
+    "id": "jee-phy-elec-q243",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-semiconductors",
+    "chapterName": "Semiconductor Electronics & Logic Gates",
+    "ncertRef": "Official JEE Main 2021 (31 Aug Shift 2) · Q243",
+    "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Statement I : To get a steady DC output from the pulsating voltage received from a full wave rectifier we can connect a capacitor across the output parallel to the load . Statement II : To get a steady DC output from the pulsating voltage received from a full wave rectifier we can connect an inductor in series with . In the light of the above statements, choose the most appropriate answer from the options given below :",
+    "options": [
+      "Both Statement I and Statement II are false",
+      "Both Statement I and Statement II are true",
+      "Statement I is false but Statement II is true",
+      "Statement I is true but Statement II is false"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Parallel capacitor bypasses high-frequency AC ripples to ground, smoothing DC output (Statement I true).",
+      "Series inductor opposes changes in current (high X_L for AC ripples), smoothing output (Statement II true)."
+    ],
+    "hinglishMentorNote": "Capacitor parallel mein aur inductor series mein AC ripples ko filter karne ke liye lagaye jate hain.",
+    "shortcutTrick": "Shunt C + Series L = Ripple filters",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-96-2021/q020_prompt.webp"
   }
 ]

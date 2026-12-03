@@ -113,9 +113,9 @@
     "prompt": "Four identical particles of equal masses 1 kg made to move along the circumference of a circle of radius 1 m under the action of their own mutual gravitational attraction. The speed of each particle will be:",
     "options": [
       "𝐺 1 + 2 2",
-      "𝐺  √  1 + 2 √ 2 2",
+      "𝐺 √ 1 + 2 √ 2 2",
       "𝐺",
-      " 1 + 2 √ 2 𝐺  2 √ 2 - 1 2 2"
+      "1 + 2 √ 2 𝐺 2 √ 2 - 1 2 2"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -138,9 +138,9 @@
     "prompt": "Two stars of masses 𝑚 and 2 𝑚 at a distance 𝑑 rotate about their common centre of mass in free space. The period of revolution is",
     "options": [
       "𝑑 3",
-      "3 𝐺 𝑚 2 𝜋  2 𝜋  3 3 𝐺 𝑚 𝑑",
+      "3 𝐺 𝑚 2 𝜋 2 𝜋 3 3 𝐺 𝑚 𝑑",
       "1 3 𝐺 𝑚",
-      "1 𝑑 3 2 𝜋  𝑑 3  2 𝜋 3 𝐺 𝑚"
+      "1 𝑑 3 2 𝜋 𝑑 3 2 𝜋 3 𝐺 𝑚"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -210,7 +210,7 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Match List I with List II . List I List II (a) Isothermal (i) Pressure constant (b) Isochoric (ii) Temperature constant (c) Adiabatic (iii) Volume constant (d) Isobaric (iv) Heat content is constant Choose the correct answer from the options given below:",
+    "prompt": "Match List I with List II . List II (a) Isothermal (i) Pressure constant (b) Isochoric (ii) Temperature constant (c) Adiabatic (iii) Volume constant (d) Isobaric (iv) Heat content is constant Choose the correct answer from the options given below:",
     "options": [
       "( a ) → ( ii ) , ( b ) → ( iii ) , ( c ) → ( iv ) , ( d ) → ( i )",
       "( a ) → ( iii ) , ( b ) → ( ii ) , ( c ) → ( i ) , ( d ) → ( iv )",
@@ -265,9 +265,9 @@
     "prompt": "In the given figure, a mass 𝑀 is attached to a horizontal spring which is fixed on one side to a rigid support. The spring constant of the spring is 𝑘 . The mass oscillates on a frictionless surface with time period 𝑇 and amplitude 𝐴 . When the mass is in equilibrium position, as shown in the figure, another mass 𝑚 is gently fixed upon it. The new amplitude of oscillation will be:",
     "options": [
       "𝑀 + 𝑚",
-      "𝑀 𝐴  𝐴  𝑀 𝑀 - 𝑚",
+      "𝑀 𝐴 𝐴 𝑀 𝑀 - 𝑚",
       "𝑀 - 𝑚",
-      "𝑀 𝐴  𝐴  𝑀 𝑀 + 𝑚"
+      "𝑀 𝐴 𝐴 𝑀 𝑀 + 𝑚"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -288,17 +288,20 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "A cube of side 𝑎 has point charges + Q located at each of its vertices except at the origin where the charge is - Q . The electric field at the centre of cube is: - 𝑄 ^ ^ ^ 𝑄 ^ ^ ^",
+    "prompt": "A cube of side $a$ has point charges $+Q$ located at each of its vertices except at the origin where the charge is $-Q$. The electric field at the centre of the cube is:",
     "options": [
-      "2 𝑥 + 𝑦 + 𝑧",
-      "2 𝑥 + 𝑦 + 𝑧 3 √ 3 𝜋 𝜀 0 𝑎 3 √ 3 𝜋 𝜀 0 𝑎 - 2 𝑄 ^ ^ ^ 2 𝑄 ^ ^ ^",
-      "2 𝑥 + 𝑦 + 𝑧",
-      "2 𝑥 + 𝑦 + 𝑧 3 √ 3 𝜋 𝜀 0 𝑎 3 √ 3 𝜋 𝜀 0 𝑎"
+      "$-\\frac{Q}{3\\sqrt{3}\\pi\\varepsilon_0 a^2}(\\hat{x} + \\hat{y} + \\hat{z})$",
+      "$\\frac{Q}{3\\sqrt{3}\\pi\\varepsilon_0 a^2}(\\hat{x} + \\hat{y} + \\hat{z})$",
+      "$-\\frac{2Q}{3\\sqrt{3}\\pi\\varepsilon_0 a^2}(\\hat{x} + \\hat{y} + \\hat{z})$",
+      "$\\frac{2Q}{3\\sqrt{3}\\pi\\varepsilon_0 a^2}(\\hat{x} + \\hat{y} + \\hat{z})$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
       "Official Paper: JEE Main 2021 (24 Feb Shift 1) (Question 12).",
-      "Verified NTA Answer Key: Option (3)."
+      "If all $8$ vertices had charge $+Q$, the net electric field at the centre would be zero by symmetry.",
+      "Having $-Q$ at the origin is equivalent to superimposing an additional charge $-2Q$ at $(0, 0, 0)$.",
+      "The position vector of the centre $\\left(\\frac{a}{2}, \\frac{a}{2}, \\frac{a}{2}\\right)$ from the origin is $\\vec{r} = \\frac{a}{2}(\\hat{x} + \\hat{y} + \\hat{z})$ with $r = \\frac{\\sqrt{3}a}{2}$.",
+      "$\\vec{E} = \\frac{-2Q\\,\\vec{r}}{4\\pi\\varepsilon_0 r^3} = \\frac{-2Q \\cdot \\frac{a}{2}(\\hat{x} + \\hat{y} + \\hat{z})}{4\\pi\\varepsilon_0 \\left(\\frac{\\sqrt{3}a}{2}\\right)^3} = -\\frac{2Q}{3\\sqrt{3}\\pi\\varepsilon_0 a^2}(\\hat{x} + \\hat{y} + \\hat{z})$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2021 (24 Feb Shift 1) ka authentic Official CBT Question #12 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"
@@ -389,7 +392,7 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The focal length 𝑓 is related to the radius of curvature 𝑟 of the spherical convex mirror by: 1 1",
+    "prompt": "The focal length 𝑓 is related to the radius of curvature 𝑟 of the spherical convex mirror by:",
     "options": [
       "𝑓 = - 𝑟",
       "𝑓 = + 𝑟 2 2",
@@ -474,7 +477,7 @@
     "prompt": "In the given figure, the energy levels of hydrogen atom have been shown along with some transitions marked 𝐴 , 𝐵 , 𝐶 , 𝐷 and 𝐸 . The transitions 𝐴 , 𝐵 and 𝐶 respectively represent",
     "options": [
       "The ionization potential of hydrogen, second",
-      "The series limit of Lyman series, second member member of Balmer series and third member of of Balmer series and second member of Paschen Paschen series. series.",
+      "The series limit of Lyman series, second member of Balmer series and third member of of Balmer series and second member of Paschen series. series.",
       "The series limit of Lyman series, third member of",
       "The first member of the Lyman series, third Balmer series and second member of Paschen member of Balmer series and second member of series. Paschen series."
     ],
@@ -906,7 +909,7 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "In Freundlich adsorption isotherm, slope of AB line is: 1 1",
+    "prompt": "In Freundlich adsorption isotherm, slope of AB line is:",
     "options": [
       "with = 0 to 1",
       "n with n = 0 . 1 to 0 . 5 n n 1",
@@ -1417,22 +1420,18 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A scientific committee is to be formed from 6 Indians and 8 foreigners, which includes at least 2 Indians and double the number of foreigners as Indians. Then the number of ways, the committee can be formed, is:",
+    "prompt": "A scientific committee is to be formed from $6$ Indians and $8$ foreigners, which includes at least $2$ Indians and double the number of foreigners as Indians. Then the number of ways the committee can be formed is:",
     "options": [
-      "1050",
-      "1625",
-      "575",
-      "560 cos 2 𝑥 + cos 4 𝑥 + cos 6 𝑥 + . . . . ∞ log 2 2 2 sin 𝑥"
+      "$1050$",
+      "$1625$",
+      "$575$",
+      "$560$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Pool: 6 Indians, 8 Foreigners. Condition: at least 2 Indians and double foreigners as Indians.",
-      "Let number of Indians = k ≥ 2. Then number of foreigners = 2k.",
-      "Since foreigners ≤ 8, 2k ≤ 8 ⇒ k ≤ 4. So k can be 2, 3, or 4.",
-      "Case 1 (k = 2): 2 Indians, 4 Foreigners: ⁶C₂ × ⁸C₄ = 15 × 70 = 1050.",
-      "Case 2 (k = 3): 3 Indians, 6 Foreigners: ⁶C₃ × ⁸C₆ = 20 × 28 = 560.",
-      "Case 3 (k = 4): 4 Indians, 8 Foreigners: ⁶C₄ × ⁸C₈ = 15 × 1 = 15.",
-      "Total ways = 1050 + 560 + 15 = 1625."
+      "Official Paper: JEE Main 2021 (24 Feb Shift 1).",
+      "Let the number of Indians be $k \\ge 2$. Then the number of foreigners is $2k \\le 8 \\implies k \\in \\{2, 3, 4\\}$.",
+      "Total ways $= \\binom{6}{2}\\binom{8}{4} + \\binom{6}{3}\\binom{8}{6} + \\binom{6}{4}\\binom{8}{8} = 15 \\times 70 + 20 \\times 28 + 15 \\times 1 = 1050 + 560 + 15 = 1625$."
     ],
     "hinglishMentorNote": "Foreigners = 2 × Indians. k = 2 (1050) + k = 3 (560) + k = 4 (15). Teeno cases ko add karke 1625 ways milte hain!",
     "shortcutTrick": "1050 + 560 + 15 = 1625."
@@ -1598,7 +1597,7 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "The system of linear equations 3 𝑥 - 2 𝑦 - 𝑘 𝑧 = 10 2 𝑥 - 4 𝑦 - 2 𝑧 = 6 𝑥 + 2 𝑦 - 𝑧 = 5 𝑚 is inconsistent if : 4 4",
+    "prompt": "The system of linear equations 3 𝑥 - 2 𝑦 - 𝑘 𝑧 = 10 2 𝑥 - 4 𝑦 - 2 𝑧 = 6 𝑥 + 2 𝑦 - 𝑧 = 5 𝑚 is inconsistent if :",
     "options": [
       "𝑘 = 3 , 𝑚 ≠",
       "𝑘 = 3 , 𝑚 = 5 5 4",
@@ -1676,7 +1675,7 @@
     "yearTag": "JEE Main 2021",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "The function 𝑓 𝑥 = - 2 sin 𝑥 + 2 𝑥 - 1 cos 𝑥 : 6 1 1",
+    "prompt": "The function 𝑓 𝑥 = - 2 sin 𝑥 + 2 𝑥 - 1 cos 𝑥 :",
     "options": [
       "increases in , ∞",
       "decreases in - ∞ , 2 2 1 1",
@@ -1876,7 +1875,7 @@
     "yearTag": "JEE Main 2021",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "An ordinary dice is rolled for a certain number of times. If the probability of getting an odd number 2 times is equal to the probability of getting an even number 3 times, then the probability of getting an odd number for odd number of times is: 1 5",
+    "prompt": "An ordinary dice is rolled for a certain number of times. If the probability of getting an odd number 2 times is equal to the probability of getting an even number 3 times, then the probability of getting an odd number for odd number of times is:",
     "numericalAnswer": "4",
     "solutionSteps": [
       "Given repeated trial / binomial experiment: An ordinary dice is rolled for a certain number of times. If the probability of getting an odd ....",
@@ -1954,7 +1953,7 @@
     "yearTag": "JEE Main 2021",
     "format": "Numerical",
     "difficulty": "Tough",
-    "prompt": "3 - 1 - 2 Let 𝑃 = 2 0 𝛼 , where 𝛼 ∈ 𝑅 . Suppose 𝑄 = 𝑞 𝑖 𝑗 is a matrix satisfying 𝑃 𝑄 = 𝑘 𝐼 3 for 3 - 5 0 𝑘 𝑘 2 2 2 some non-zero 𝑘 ∈ 𝑅 . If 𝑞 23 = - and 𝑄 = , then 𝛼 + 𝑘 is equal to_________. 8 2",
+    "prompt": "3 - 1 - 2 Let 𝑃 = 2 0 𝛼 , where 𝛼 ∈ 𝑅 . Suppose 𝑄 = 𝑞 𝑖 𝑗 is a matrix satisfying 𝑃 𝑄 = 𝑘 𝐼 3 for 3 - 5 0 𝑘 𝑘 2 2 2 some non-zero 𝑘 ∈ 𝑅 . If 𝑞 23 = - and 𝑄 = , then 𝛼 + 𝑘 is equal to_________.",
     "numericalAnswer": "17",
     "solutionSteps": [
       "Analyze the matrix/determinant system: apply standard consistency criteria (Cramer's rule: Δ, Δx, Δy, Δz).",

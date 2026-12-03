@@ -23,7 +23,8 @@
       "Therefore cos φ = R / (R² + ω²L²)¹/²"
     ],
     "hinglishMentorNote": "Series RL circuit mein power factor hamesha R/Z hota hai, jahan Z = √(R² + ω²L²).",
-    "shortcutTrick": "cos φ = R / √(R² + X_L²) with X_L = ωL"
+    "shortcutTrick": "cos φ = R / √(R² + X_L²) with X_L = ωL",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-0-2002/q059_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q2",
@@ -206,7 +207,13 @@
       "Hence actual L < μ₀ N² πr² / l; Statement 2 correctly explains Statement 1."
     ],
     "hinglishMentorNote": "Finite solenoid ke ends par B-field kam ho jata hai, isliye total flux aur self-inductance ideal value (μ₀N²πr²/l) se thoda kam hota hai.",
-    "shortcutTrick": "End-effects reduce B at solenoid ends ⇒ actual L < ideal L."
+    "shortcutTrick": "End-effects reduce B at solenoid ends ⇒ actual L < ideal L.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-emi-ac-q9",
@@ -457,7 +464,7 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A series AC circuit containing an inductor (20 mH), a capacitor (120 u F) and a resistor (60 ) is driven by an AC source of 24 V/50 Hz. The energy dissipated in the circuit in 60 s is: 2 3",
+    "prompt": "A series AC circuit containing an inductor (20 mH), a capacitor (120 u F) and a resistor (60 ) is driven by an AC source of 24 V/50 Hz. The energy dissipated in the circuit in 60 s is:",
     "options": [
       "2 5.17 x 10 J",
       "3 3.39 x 10 J",
@@ -471,7 +478,8 @@
       "Average power P = V² R / Z² = 24² × 60 / 63.32² ≈ 8.62 W; Energy in 60 s = P × 60 ≈ 517 J = 5.17 × 10² J."
     ],
     "hinglishMentorNote": "Pehle X_L aur X_C nikal kar impedance Z nikalo, phir P_avg = V_rms² R / Z² se power aur E = P × t se energy.",
-    "shortcutTrick": "Energy = (V_rms² R / Z²) × t"
+    "shortcutTrick": "Energy = (V_rms² R / Z²) × t",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-44-2019/q022_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q19",
@@ -627,7 +635,8 @@
       "Induced current i = e / R = μ₀ I l v / (2π R r)."
     ],
     "hinglishMentorNote": "Sliding rod mein motional emf e = Blv lagao, jahan B wire ki wajah se μ₀I/(2πr) hai.",
-    "shortcutTrick": "i = Blv / R = (μ₀ I / 2πr) · (lv / R)"
+    "shortcutTrick": "i = Blv / R = (μ₀ I / 2πr) · (lv / R)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-62-2020/q016_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q25",
@@ -673,7 +682,8 @@
       "For unity power factor, X_C = X_L = 75 Ω ⇒ 1/(2π×50×C) = 75 ⇒ C = 1/(7500π) F = 400/(3π) μF ⇒ n = 400."
     ],
     "hinglishMentorNote": "Power factor 1 karne ke liye resonance chahiye, matlab X_C = X_L. Pehle P aur cos φ se Z aur X_L nikalo, phir X_C = X_L kar do.",
-    "shortcutTrick": "At unity PF: X_C = X_L = (V²/P) cosφ sinφ"
+    "shortcutTrick": "At unity PF: X_C = X_L = (V²/P) cosφ sinφ",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-64-2020/q023_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q27",
@@ -791,18 +801,17 @@
     "yearTag": "JEE Main 2021 (18 Mar Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In a series LCR circuit, the inductive reactance ( X L ) is 10 and the capacitive reactance ( X C ) is 4 . The resistance ( R ) in the circuit is 6 . The power factor of the circuit is : 1 1",
+    "prompt": "In a series $LCR$ circuit, the inductive reactance ($X_L$) is $10\\ \\Omega$ and the capacitive reactance ($X_C$) is $4\\ \\Omega$. The resistance ($R$) in the circuit is $6\\ \\Omega$. The power factor of the circuit is:",
     "options": [
-      "1 2",
-      "1 2 2",
-      "1 2",
-      "2 2 3 2"
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{2\\sqrt{2}}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{\\sqrt{3}}{2}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Impedance Z = √(R² + (X_L - X_C)²) = √(6² + (10 - 4)²) = √(36 + 36) = 6√2 Ω.",
-      "Power factor cos φ = R / Z.",
-      "cos φ = 6 / (6√2) = 1 / √2."
+      "The impedance of the series $LCR$ circuit is $Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{6^2 + (10 - 4)^2} = 6\\sqrt{2}\\ \\Omega$.",
+      "The power factor is $\\cos\\phi = \\frac{R}{Z} = \\frac{6}{6\\sqrt{2}} = \\frac{1}{\\sqrt{2}}$."
     ],
     "hinglishMentorNote": "Net reactance X = X_L - X_C = 10 - 4 = 6 Ω, aur R bhi 6 Ω hai. Jab R = |X_L - X_C| ho toh power factor 1/√2 hota hai.",
     "shortcutTrick": "R = |X_L - X_C| ⇒ φ = 45° ⇒ cos φ = 1/√2",
@@ -818,7 +827,7 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match List I with List II. List I List II (a) Rectifier (i) Used either for stepping up or stepping down the A.C. voltage (b) Stabilizer (ii) Used to convert A.C. voltage into D.C. voltage (c) Transformer (iii) Used to remove any ripple in the rectified output voltage Used for constant output voltage even when the input voltage (d) Filter (iv) or load current change Choose the correct answer from the options given below:",
+    "prompt": "Match List I with List II. List II (a) Rectifier (i) Used either for stepping up or stepping down the A.C. voltage (b) Stabilizer (ii) Used to convert A.C. voltage into D.C. voltage (c) Transformer (iii) Used to remove any ripple in the rectified output voltage Used for constant output voltage even when the input voltage (d) Filter (iv) or load current change Choose the correct answer from the options given below:",
     "options": [
       "(a) - (ii), (b) - (iv), (c) - (i), (d) - (iii)",
       "(a) - (ii), (b) - (i), (c) - (iv), (d) - (iii)",
@@ -893,18 +902,18 @@
     "yearTag": "JEE Main 2021 (31 Aug Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A small square loop of side a and one turn is placed inside a larger square loop of side b and one turn ( b a ). The two loops are coplanar with their centres coinciding. If a current I is passed in the square loop of side b , then the coefficient of mutual inductance between the two loops is : u 0 a 2 u 0 b 2",
+    "prompt": "A small square loop of side $a$ and one turn is placed inside a larger square loop of side $b$ and one turn ($b \\gg a$). The two loops are coplanar with their centres coinciding. If a current $I$ is passed in the square loop of side $b$, then the coefficient of mutual inductance between the two loops is:",
     "options": [
-      "u 0 a 2 4 pi 8 2 b",
-      "u 0 b 2 4 pi 8 2 a",
-      "u 0 8 2 4 pi b",
-      "u 0 8 2 4 pi a"
+      "$\\frac{\\mu_0}{4\\pi} \\cdot 8\\sqrt{2}\\frac{a^2}{b}$",
+      "$\\frac{\\mu_0}{4\\pi} \\cdot 8\\sqrt{2}\\frac{b^2}{a}$",
+      "$\\frac{\\mu_0}{4\\pi} \\cdot \\frac{8\\sqrt{2}}{b}$",
+      "$\\frac{\\mu_0}{4\\pi} \\cdot \\frac{8\\sqrt{2}}{a}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Magnetic field at centre of square loop of side b carrying current I: B = (2√2 μ₀ I) / (π b).",
-      "Flux through inner small square loop (a << b): Φ = B · a² = (2√2 μ₀ I a²) / (π b) = (μ₀ / 4π) · (8√2 a² / b) I.",
-      "Hence mutual inductance M = Φ / I = (μ₀ / 4π) · (8√2 a² / b)."
+      "The magnetic field at the centre of the larger square loop of side $b$ carrying current $I$ is $B = 4 \\times \\frac{\\mu_0 I}{4\\pi (b/2)}(\\sin 45^\\circ + \\sin 45^\\circ) = \\frac{2\\sqrt{2}\\mu_0 I}{\\pi b}$.",
+      "Since $a \\ll b$, the magnetic flux through the inner square loop is $\\Phi = B a^2 = \\frac{2\\sqrt{2}\\mu_0 a^2}{\\pi b}I = \\frac{\\mu_0}{4\\pi}\\left(\\frac{8\\sqrt{2}a^2}{b}\\right)I$.",
+      "Hence the mutual inductance is $M = \\frac{\\Phi}{I} = \\frac{\\mu_0}{4\\pi} \\cdot 8\\sqrt{2}\\frac{a^2}{b}$."
     ],
     "hinglishMentorNote": "Square loop ke centre par B = 2√2 μ₀ I / (π b) hota hai. Chhote loop ka area a² multiply karo aur μ₀/4π form mein likh do.",
     "shortcutTrick": "M = (μ₀ / 4π) · (8√2 a² / b) for coplanar concentric squares (a << b)"
@@ -975,7 +984,8 @@
       "Peak current I₀ = V₀ / X_L = 220√2 / (20π) = 11√2 / π = √242 / π A ⇒ a = 242."
     ],
     "hinglishMentorNote": "AC source ki di gayi value (220 V) rms hoti hai! Peak voltage V₀ = 220√2 lena mat bhoolna, tabhi 11√2 = √242 aayega.",
-    "shortcutTrick": "I₀ = (√2 V_rms) / (2πfL) = √(2 × 11²) / π = √242 / π"
+    "shortcutTrick": "I₀ = (√2 V_rms) / (2πfL) = √(2 × 11²) / π = √242 / π",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-97-2022/q026_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q39",
@@ -1027,7 +1037,14 @@
       "Thus mutual inductance M = 2√2 μ₀ l² / (π L)."
     ],
     "hinglishMentorNote": "Large square ke centre par B = 2√2 μ₀ I / (π L) hota hai, usko chhote square ke area l² se multiply kar do.",
-    "shortcutTrick": "M = 2√2 μ₀ l² / (π L)"
+    "shortcutTrick": "M = 2√2 μ₀ l² / (π L)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-99-2022/q013_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-99-2022/q13-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-99-2022/q13-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-99-2022/q13-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-99-2022/q13-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-emi-ac-q41",
@@ -1173,7 +1190,8 @@
       "L = 1 / (4π² f² C) = 1 / (4 × 10 × 25×10⁴ × 10⁻⁶) = 1 / 10 = 0.1 H = 100 mH (using π² = 10)."
     ],
     "hinglishMentorNote": "Minimum impedance = resonance condition (ω²LC = 1). Pehle total capacitance C = 100 × 0.01 = 1 μF nikalo, phir L.",
-    "shortcutTrick": "L = 1 / (4π² f² C) with π² = 10"
+    "shortcutTrick": "L = 1 / (4π² f² C) with π² = 10",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-113-2022/q030_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q47",
@@ -1205,7 +1223,7 @@
     "yearTag": "JEE Main 2023 (01 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Match the List-I with List-II. List I List II A AC generator I Presence of both L and C B Transformer II Electromagnetic Induction C Resonance phenomenon to occur III Quality factor D Sharpness of resonance IV Mutual Inductance Choose the correct answer from the options given below:",
+    "prompt": "Match the List-I with List-II. List II A AC generator I Presence of both L and C B Transformer II Electromagnetic Induction C Resonance phenomenon to occur III Quality factor D Sharpness of resonance IV Mutual Inductance Choose the correct answer from the options given below:",
     "options": [
       "A-IV, B-II, C-I, D-III",
       "A-II, B-I, C-III, D-IV",
@@ -1240,7 +1258,8 @@
       "2π × 50 × 79.6 = 100 × 250 = 25000 ⇒ C = 1 / 25000 F = 40 μF."
     ],
     "hinglishMentorNote": "Average power tab maximum hoti hai jab resonance ho (X_C = X_L). 2π × 79.6 ≈ 500 hota hai, calculation aasaan ho jayegi!",
-    "shortcutTrick": "C = 1 / (2π f X_L); 2π × 79.6 ≈ 500"
+    "shortcutTrick": "C = 1 / (2π f X_L); 2π × 79.6 ≈ 500",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-119-2023/q028_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q50",
@@ -1275,10 +1294,10 @@
     "difficulty": "Moderate",
     "prompt": "As per the given graph, choose the correct representation for curve and curve {Where = Reactance of pure capacitive circuit connected with A.C. source = Reactance of pure inductive circuit connected with A.C. source = Impedance of pure resistive circuit connected with A.C. source = Impedance of the series circuit }",
     "options": [
-      "= , =",
-      "= , =",
-      "= , =",
-      "= , ="
+      "𝐴 = 𝑋 𝐶 , 𝐵 = 𝑅",
+      "𝐴 = 𝑋 𝐿 , 𝐵 = 𝑅",
+      "𝐴 = 𝑋 𝐿 , 𝐵 = 𝑍",
+      "𝐴 = 𝑋 𝐶 , 𝐵 = 𝑋 𝐿 8 - 1"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1360,7 +1379,8 @@
       "I_rms = √(6² + 56 / 2) = √(36 + 28) = √64 = 8 A."
     ],
     "hinglishMentorNote": "Jab DC aur AC dono milke current banate hain, toh I_rms = √(I_dc² + I_ac,rms²) hota hai.",
-    "shortcutTrick": "I_rms = √(I_dc² + I₀²/2) = √(36 + 28) = 8 A"
+    "shortcutTrick": "I_rms = √(I_dc² + I₀²/2) = √(36 + 28) = 8 A",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-145-2024/q028_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q55",
@@ -1386,7 +1406,8 @@
       "Mutual inductance M = Φ / I = π μ₀ r² / (2R) (Option D)."
     ],
     "hinglishMentorNote": "Bade circular loop ke centre par B = μ₀I/(2R) hota hai, usko chhote loop ke area πr² se multiply kar do.",
-    "shortcutTrick": "M = π μ₀ r² / (2R) for concentric coplanar circles (r << R)"
+    "shortcutTrick": "M = π μ₀ r² / (2R) for concentric coplanar circles (r << R)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-147-2024/q015_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q56",
@@ -1406,7 +1427,8 @@
       "Potential difference across capacitor V_C = I_rms × X_C = 50 V."
     ],
     "hinglishMentorNote": "Series LCR mein pehle I_rms = V_rms / Z nikalo, phir capacitor ke across voltage V_C = I_rms × X_C kar do.",
-    "shortcutTrick": "V_C = (V_rms / Z) × X_C"
+    "shortcutTrick": "V_C = (V_rms / Z) × X_C",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-147-2024/q028_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q57",
@@ -1426,7 +1448,8 @@
       "L = (12×10⁻³) / 3 = 4×10⁻³ H = 4 mH."
     ],
     "hinglishMentorNote": "I = 3t + 8 ko differentiate karne par dI/dt = 3 aata hai. Seedha L = e / (dI/dt) = 12 mV / 3 = 4 mH.",
-    "shortcutTrick": "L = e / (dI/dt) = 12 mV / 3 = 4 mH"
+    "shortcutTrick": "L = e / (dI/dt) = 12 mV / 3 = 4 mH",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-148-2024/q028_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q58",
@@ -1533,7 +1556,8 @@
       "At resonance, Z = R ⇒ power factor cos φ = R / Z = 1."
     ],
     "hinglishMentorNote": "Jab X_L = X_C (resonance) ho jata hai, toh impedance Z = R ho jata hai aur power factor = 1.",
-    "shortcutTrick": "At resonance (X_L = X_C): cos φ = 1"
+    "shortcutTrick": "At resonance (X_L = X_C): cos φ = 1",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-156-2024/q028_prompt.webp"
   },
   {
     "id": "jee-phy-emi-ac-q63",
@@ -1545,7 +1569,7 @@
     "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A series LR circuit connected with an ac source E = (25 sin 1000 t ) V has a power factor of . If the source 2 of emf is changed to E = (20 sin 2000t) V , the new power factor of the circuit will be : 1 1",
+    "prompt": "A series LR circuit connected with an ac source E = (25 sin 1000 t ) V has a power factor of . If the source 2 of emf is changed to E = (20 sin 2000t) V , the new power factor of the circuit will be :",
     "options": [
       "1 2",
       "1 3",
@@ -1559,7 +1583,14 @@
       "New power factor cos φ₂ = R / √(R² + (2R)²) = 1 / √5."
     ],
     "hinglishMentorNote": "ω = 1000 par cos φ = 1/√2 tha matlab X_L = R. Frequency double (2000) karne par X_L double (2R) ho jayega, toh cos φ = R/√(R²+4R²) = 1/√5.",
-    "shortcutTrick": "X_L ∝ ω; X_L1 = R ⇒ X_L2 = 2R ⇒ cos φ₂ = 1/√(1 + 2²) = 1/√5"
+    "shortcutTrick": "X_L ∝ ω; X_L1 = R ⇒ X_L2 = 2R ⇒ cos φ₂ = 1/√(1 + 2²) = 1/√5",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-159-2024/q014_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-159-2024/q14-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-159-2024/q14-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-159-2024/q14-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-159-2024/q14-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-emi-ac-q64",
@@ -1651,6 +1682,12 @@
       "e₁ = -L₁ (dI₁/dt) - M₁₂ (dI₂/dt)."
     ],
     "hinglishMentorNote": "Coil 1 mein apni current I₁ ki wajah se self-induced emf (-L₁ dI₁/dt) aur coil 2 ki current I₂ ki wajah se mutually induced emf (-M₁₂ dI₂/dt) dono aayenge.",
-    "shortcutTrick": "e₁ = -L₁(dI₁/dt) - M₁₂(dI₂/dt)"
+    "shortcutTrick": "e₁ = -L₁(dI₁/dt) - M₁₂(dI₂/dt)",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-171-2025/q43-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-171-2025/q43-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-171-2025/q43-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-171-2025/q43-opt3.webp"
+    ]
   }
 ]

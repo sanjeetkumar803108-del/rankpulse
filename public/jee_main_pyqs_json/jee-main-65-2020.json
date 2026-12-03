@@ -86,7 +86,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The radius of gyration of a uniform rod of length l , about an axis passing through a point 4 away from the centre of the rod, and perpendicular to it, is: 1 1",
+    "prompt": "The radius of gyration of a uniform rod of length l , about an axis passing through a point 4 away from the centre of the rod, and perpendicular to it, is:",
     "options": [
       "4 l",
       "8 l",
@@ -375,17 +375,20 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "If the magnetic field in a plane electromagnetic wave is given by → −8 3 10 B = 3 × 10 sin ( 1.6 × 10 x + 48 × 10 t ) ˆ jT , then what will be expression for electric field ?",
+    "prompt": "If the magnetic field in a plane electromagnetic wave is given by $\\vec{B} = 3 \\times 10^{-8} \\sin(1.6 \\times 10^3 x + 48 \\times 10^{10} t)\\,\\hat{j}\\text{ T}$, then what will be the expression for the electric field?",
     "options": [
-      "→ 3 10 V",
-      "→ 3 10 V E = ( 60 sin ( 1.6 × 10 x + 48 × 10 t ) ˆ k ) E = ( 9 sin ( 1.6 × 10 x + 48 × 10 t ) ˆ k ) m m",
-      "→ −8 3 10 V",
-      "→ −8 3 10 V E = ( 3 × 10 sin ( 1.6 × 10 x + 48 × 10 t ) ˆ j ) E = ( 3 × 10 sin ( 1.6 × 10 x + 48 × 10 t ) ˆ i ) m m"
+      "$\\vec{E} = \\left(60 \\sin(1.6 \\times 10^3 x + 48 \\times 10^{10} t)\\,\\hat{k}\\right)\\text{ V/m}$",
+      "$\\vec{E} = \\left(9 \\sin(1.6 \\times 10^3 x + 48 \\times 10^{10} t)\\,\\hat{k}\\right)\\text{ V/m}$",
+      "$\\vec{E} = \\left(3 \\times 10^{-8} \\sin(1.6 \\times 10^3 x + 48 \\times 10^{10} t)\\,\\hat{j}\\right)\\text{ V/m}$",
+      "$\\vec{E} = \\left(3 \\times 10^{-8} \\sin(1.6 \\times 10^3 x + 48 \\times 10^{10} t)\\,\\hat{i}\\right)\\text{ V/m}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
       "Official Paper: JEE Main 2020 (07 Jan Shift 1) (Question 15).",
-      "Verified NTA Answer Key: Option (2)."
+      "Amplitude of electric field: $E_0 = c B_0 = (3 \\times 10^8)(3 \\times 10^{-8}) = 9\\text{ V/m}$.",
+      "From the phase $(1.6 \\times 10^3 x + 48 \\times 10^{10} t)$, the wave propagates along $-\\hat{i}$.",
+      "Since $\\hat{E} \\times \\hat{B} = \\hat{v} = -\\hat{i}$ and $\\hat{B} = \\hat{j}$, we get $\\hat{E} = \\hat{k}$ (as $\\hat{k} \\times \\hat{j} = -\\hat{i}$).",
+      "Hence $\\vec{E} = \\left(9 \\sin(1.6 \\times 10^3 x + 48 \\times 10^{10} t)\\,\\hat{k}\\right)\\text{ V/m}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (07 Jan Shift 1) ka authentic Official CBT Question #15 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"
@@ -972,7 +975,7 @@
     "prompt": "The IUPAC name of the complex [Pt(NH 3 ) 2 Cl(NH 2 CH 3 )]Cl is",
     "options": [
       "Diamminechlorido (methanamine) platinum (II)",
-      "Diammine(methanamine)chlorido platinum (II) chloride chloride",
+      "Diammine(methanamine)chlorido platinum (II) chloride",
       "Diamminechlorido (aminomethane) platinum (II)",
       "Bisammine (methanamine) chlorido platinum chloride (II) chloride"
     ],

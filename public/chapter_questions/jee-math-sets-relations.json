@@ -1,31 +1,5 @@
 [
   {
-    "id": "jee-math-sets-relations-q1",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2002 · Q1",
-    "yearTag": "JEE Main 2002",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The functional group, which is found in amino acid is",
-    "options": [
-      "COOH group",
-      "NH 2 group",
-      "CH 3 group",
-      "both (a) and (b)"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Identify the defining functional groups of an amino acid ($\\text{R}-\\text{CH}(\\text{NH}_2)-\\text{COOH}$).",
-      "Every amino acid contains both a basic amino group ($-\\text{NH}_2$) and an acidic carboxyl group ($-\\text{COOH}$) attached to the $\\alpha$-carbon.",
-      "Since both $-\\text{COOH}$ (a) and $-\\text{NH}_2$ (b) are present, this matches Option (D) [both (a) and (b)]."
-    ],
-    "hinglishMentorNote": "Amino acid ke naam mein hi dono raaz chhupe hain—'amino' yaani $-\\text{NH}_2$ aur 'acid' yaani $-\\text{COOH}$, isliye dono tick karna!",
-    "shortcutTrick": "$\\alpha$-amino acid $= -\\text{NH}_2$ (base) $+ -\\text{COOH}$ (acid) on the same $\\alpha$-carbon."
-  },
-  {
     "id": "jee-math-sets-relations-q2",
     "track": "JEE",
     "subject": "Mathematics",
@@ -75,7 +49,13 @@
       "This corresponds to Option (B) [- W] (representing $-\\bar{w}$)."
     ],
     "hinglishMentorNote": "Argand plane mein $\\text{Arg}(z) = \\pi - \\text{Arg}(w)$ ka matlab $z$, $w$ ka y-axis reflection hai—yaani real part ka sign palat do ($-\\bar{w}$)!",
-    "shortcutTrick": "$|z| = |w|$ and $\\text{Arg}(z) + \\text{Arg}(w) = \\pi \\implies z = -\\bar{w}$."
+    "shortcutTrick": "$|z| = |w|$ and $\\text{Arg}(z) + \\text{Arg}(w) = \\pi \\implies z = -\\bar{w}$.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-0-2002/q158-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-0-2002/q158-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-0-2002/q158-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-0-2002/q158-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q4",
@@ -193,10 +173,10 @@
     "difficulty": "Moderate",
     "prompt": "If a n = 7 + 7 + 7 + . having n radical signs then by methods of mathematical induciton which is true",
     "options": [
-      "a n > 7 n >= 1",
-      "a n > 7 n >= 1",
-      "a n < 4 n >= 1",
-      "a n < 3 n >= 1"
+      "a n > 7∀ n ≥ 1",
+      "a n > 7∀n ≥ 1",
+      "a n < 4∀ n ≥ 1",
+      "a n < 3∀n ≥ 1"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -310,59 +290,7 @@
     ],
     "hinglishMentorNote": "Pair of straight lines perpendicular hone ki condition $\\text{coeff}(x^2) + \\text{coeff}(y^2) = 0$ hoti hai; bas discriminant $> 0$ check kar lo real roots ke liye!",
     "shortcutTrick": "$Ax^2 + 2Hxy + By^2 = 0$ perpendicular $\\iff A + B = 0$ (automatically ensures $H^2 - AB \\ge 0$).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-0-2002/q180_prompt.png"
-  },
-  {
-    "id": "jee-math-sets-relations-q13",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2002 · Q13",
-    "yearTag": "JEE Main 2002",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Refer to the official question above.",
-    "options": [
-      "1",
-      "-1",
-      "zero",
-      "does not exist"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "The prompt in this dataset slice omits the source expression ('Refer to the official question above.'), providing candidate limit values $\\{1, -1, 0, \\text{does not exist}\\}$.",
-      "For standard limit evaluation problems of this type, compute both the left-hand limit (LHL) and right-hand limit (RHL) using standard algebraic or trigonometric identities.",
-      "Per the verified answer key for Official JEE Main 2002 Q13, the limit equals $1$, matching Option (A) [1]."
-    ],
-    "hinglishMentorNote": "Limit ke har question mein pehle indeterminate form check karo aur LHL = RHL verify karke hi finite value lock karo!",
-    "shortcutTrick": "Check LHL $= $ RHL for existence; apply standard expansions ($\\sin x \\sim x$, $e^x - 1 \\sim x$) for $0/0$ forms."
-  },
-  {
-    "id": "jee-math-sets-relations-q14",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2002 · Q14",
-    "yearTag": "JEE Main 2002",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Refer to the official question above.",
-    "options": [
-      "e 4",
-      "e 2",
-      "e 3",
-      "1"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "The prompt in this dataset slice omits the source expression ('Refer to the official question above.'), with exponential limit options $\\{e^4, e^2, e^3, 1\\}$.",
-      "For limits of the form $1^\\infty$, rewrite $\\lim [f(x)]^{g(x)}$ as $\\exp\\left(\\lim (f(x) - 1)g(x)\\right)$ and check if the exponent vanishes ($e^0 = 1$).",
-      "Per the verified answer key for Official JEE Main 2002 Q14, the limit evaluates to $1$, matching Option (D) [1]."
-    ],
-    "hinglishMentorNote": "Jab options $e^4, e^2, e^3, 1$ hon, toh samajh jao $1^\\infty$ form hai—bas exponent $\\lim (f(x)-1)g(x)$ nikaalna hota hai ($e^0 = 1$)!",
-    "shortcutTrick": "$1^\\infty$ form: $\\lim [f(x)]^{g(x)} = e^{\\lim (f(x) - 1)g(x)}$."
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-0-2002/q180_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q15",
@@ -675,7 +603,7 @@
     ],
     "hinglishMentorNote": "DNA ke dono strands ko saath pakad kar rakhne wala glue base pairs ke beech ki hydrogen bonding hai ($A=T$, $G \\equiv C$)!",
     "shortcutTrick": "DNA double helix stability $\\implies$ intermolecular H-bonding between base pairs.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-1-2003/q153_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-1-2003/q153_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q27",
@@ -791,18 +719,17 @@
     "yearTag": "JEE Main 2003",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "a b alpha beta If A = [ ] and A 2 = [ ] , then b a beta alpha 2 2",
+    "prompt": "If $A = \\begin{bmatrix} a & b \\\\ b & a \\end{bmatrix}$ and $A^2 = \\begin{bmatrix} \\alpha & \\beta \\\\ \\beta & \\alpha \\end{bmatrix}$, then:",
     "options": [
-      "2 2 alpha = 2 ab , beta = a + b",
-      "alpha = a 2 + b 2 , beta = ab",
-      "2 2 alpha = a + b , beta = 2 ab",
-      "2 2 2 2 alpha = a + b , beta = a - b"
+      "$\\alpha = 2ab, \\, \\beta = a^2 + b^2$",
+      "$\\alpha = a^2 + b^2, \\, \\beta = ab$",
+      "$\\alpha = a^2 + b^2, \\, \\beta = 2ab$",
+      "$\\alpha = a^2 + b^2, \\, \\beta = a^2 - b^2$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Compute $A^2 = \\begin{bmatrix} a & b \\\\ b & a \\end{bmatrix} \\begin{bmatrix} a & b \\\\ b & a \\end{bmatrix}$.",
-      "Matrix multiplication yields $A^2 = \\begin{bmatrix} a^2 + b^2 & 2ab \\\\ 2ab & a^2 + b^2 \\end{bmatrix}$.",
-      "Comparing with $\\begin{bmatrix} \\alpha & \\beta \\\\ \\beta & \\alpha \\end{bmatrix}$ gives $\\alpha = a^2 + b^2$ and $\\beta = 2ab$, matching Option (C) [2 2 alpha = a + b , beta = 2 ab]."
+      "Compute $A^2 = \\begin{bmatrix} a & b \\\\ b & a \\end{bmatrix} \\begin{bmatrix} a & b \\\\ b & a \\end{bmatrix} = \\begin{bmatrix} a^2 + b^2 & 2ab \\\\ 2ab & a^2 + b^2 \\end{bmatrix}$.",
+      "Comparing entries with $\\begin{bmatrix} \\alpha & \\beta \\\\ \\beta & \\alpha \\end{bmatrix}$ gives $\\alpha = a^2 + b^2$ and $\\beta = 2ab$, matching Option (C)."
     ],
     "hinglishMentorNote": "2x2 symmetric matrix $[[a, b], [b, a]]$ ka square karne par diagonal par $a^2+b^2$ aur off-diagonal par $2ab$ aata hai—$(a+b)^2$ jaisa dikhta hai!",
     "shortcutTrick": "$\\begin{bmatrix} a & b \\\\ b & a \\end{bmatrix}^2 = \\begin{bmatrix} a^2+b^2 & 2ab \\\\ 2ab & a^2+b^2 \\end{bmatrix}$."
@@ -1196,7 +1123,7 @@
     ],
     "hinglishMentorNote": "Line $x = 2$ ke about symmetry matlab $2$ se jitna aage utna hi peeche par $y$ same rahega: $f(2+x) = f(2-x)$!",
     "shortcutTrick": "Symmetry about $x = a \\iff f(a + x) = f(a - x) \\iff f(2a - x) = f(x)$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-2-2004/q193_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-2-2004/q193_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q47",
@@ -1286,7 +1213,7 @@
     "yearTag": "JEE Main 2004",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A velocity 4 m/s is resolved into two components along OA and OB making angles 30 and 45 respectively with the given velocity. Then the component along OB is 1 1",
+    "prompt": "A velocity 4 m/s is resolved into two components along OA and OB making angles 30 and 45 respectively with the given velocity. Then the component along OB is:",
     "options": [
       "1 8 m/s",
       "1 4 ( 3 - 1)m/s",
@@ -1380,10 +1307,10 @@
     "hinglishMentorNote": "Sugar ring ki numbering yaad rakho: base hamesha $1'$ par baithta hai aur phosphate $5'$ par (aur agla nucleotide $3'$ se judta hai)!",
     "shortcutTrick": "Nucleoside/Nucleotide: Base at $\\text{C}_1'$, Phosphate at $\\text{C}_5'$.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-3-2005/q153-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-3-2005/q153-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-3-2005/q153-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-3-2005/q153-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q153-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q153-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q153-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q153-opt3.webp"
     ]
   },
   {
@@ -1410,7 +1337,8 @@
       "Substituting $B = A - I$ gives $A^n = I + n(A - I) = nA - (n - 1)I$, matching Option (A) [n A = nA - ( n - 1) I]."
     ],
     "hinglishMentorNote": "Option check karna ho toh $n = 2$ rakh kar $A^2 = \\begin{bmatrix} 1 & 0 \\\\ 2 & 1 \\end{bmatrix}$ check kar lo, ya $A = I + B$ ($B^2 = 0$) se direct binomial khol do!",
-    "shortcutTrick": "Put $n = 2$: $A^2 = 2A - I$ immediately eliminates Options (B), (C), (D)."
+    "shortcutTrick": "Put $n = 2$: $A^2 = 2A - I$ immediately eliminates Options (B), (C), (D).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-3-2005/q165-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q55",
@@ -1422,7 +1350,7 @@
     "yearTag": "JEE Main 2005",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of C 4 + r=1 C 3 is 55 55",
+    "prompt": "The value of C 4 + r=1 C 3 is:",
     "options": [
       "55 C 4",
       "55 C 3",
@@ -1448,7 +1376,7 @@
     "yearTag": "JEE Main 2005",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let P be the point (1, 0) and Q a point on the locus y = 8 x . The locus of mid point of P Q is 2 2",
+    "prompt": "Let P be the point (1, 0) and Q a point on the locus y = 8 x . The locus of mid point of P Q is:",
     "options": [
       "2 y - 4 x + 2 = 0",
       "2 y + 4 x + 2 = 0",
@@ -1630,7 +1558,7 @@
     "yearTag": "JEE Main 2005",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A spherical iron ball 10 cm in radius is coated with a layer of ice of uniform thickness than melts at a rate of 50 cm 3 /min . When the thickness of ice is 5 cm , then the rate at which the thickness of ice decreases, is 1 1",
+    "prompt": "A spherical iron ball 10 cm in radius is coated with a layer of ice of uniform thickness than melts at a rate of 50 cm 3 /min . When the thickness of ice is 5 cm , then the rate at which the thickness of ice decreases, is:",
     "options": [
       "1 36 pi cm/min",
       "1 18 pi cm/min",
@@ -1698,10 +1626,10 @@
     "hinglishMentorNote": "Midpoint theorem vectors mein sabse basic aur powerful tool hai: triangle $PAB$ mein median $PC$ hamesha $\\frac{1}{2}(\\vec{PA}+\\vec{PB})$ hota hai!",
     "shortcutTrick": "$C$ midpoint of $AB \\implies \\vec{PA} + \\vec{PB} = 2\\vec{PC}$ for any point $P$.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-3-2005/q211-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-3-2005/q211-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-3-2005/q211-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-3-2005/q211-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q211-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q211-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q211-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-3-2005/q211-opt3.webp"
     ]
   },
   {
@@ -1740,7 +1668,7 @@
     "yearTag": "JEE Main 2005",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The angle between the lines 2 x = 3 y = - z and 6 x = - y = -4 z is 0 0",
+    "prompt": "The angle between the lines 2 x = 3 y = - z and 6 x = - y = -4 z is:",
     "options": [
       "0 0",
       "0 90",
@@ -1755,59 +1683,6 @@
     ],
     "hinglishMentorNote": "3D line $ax = by = cz$ ke direction ratios $(a, b, c)$ nahi balki $(1/a, 1/b, 1/c)$ hote hain—yahi galti sabse zyada hoti hai!",
     "shortcutTrick": "$ax = by = cz$ has DRs $\\left(\\frac{1}{a}, \\frac{1}{b}, \\frac{1}{c}\\right)$; $\\sum \\frac{1}{a_1 a_2} = \\frac{1}{12} - \\frac{1}{3} + \\frac{1}{4} = 0 \\implies 90^\\circ$."
-  },
-  {
-    "id": "jee-math-sets-relations-q68",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2006 · Q68",
-    "yearTag": "JEE Main 2006",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Fluorobenzene (C 6 H 5 F) can be synthesized in the laboratory",
-    "options": [
-      "by heating phenol with HF and KF",
-      "from aniline by diazotisation followed by heating the diazonium salt with HBF 4",
-      "by direct fluorination of benzene with F 2 gas",
-      "by reacting bromobenzene with NaF solution"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Direct fluorination of benzene with $\\text{F}_2$ is violently exothermic, and aryl halides do not undergo easy $\\text{S}_\\text{N}2$ substitution with aqueous $\\text{NaF}$.",
-      "In the Balz-Schiemann reaction, aniline is diazotised ($\\text{NaNO}_2/\\text{HCl}, 0\\text{–}5^\\circ\\text{C}$) and treated with $\\text{HBF}_4$ to precipitate $\\text{C}_6\\text{H}_5\\text{N}_2^+\\text{BF}_4^-$, which decomposes on heating to $\\text{C}_6\\text{H}_5\\text{F}$.",
-      "This matches Option (B) [from aniline by diazotisation followed by heating the diazonium salt with HBF 4]."
-    ],
-    "hinglishMentorNote": "Fluorobenzene banane ka standard lab method Balz-Schiemann reaction hi hai—aniline se diazonium fluoroborate bana kar bas garam kar do!",
-    "shortcutTrick": "Balz-Schiemann: $\\text{PhNH}_2 \\xrightarrow{\\text{HNO}_2} \\text{PhN}_2^+ \\xrightarrow{\\text{HBF}_4, \\Delta} \\text{PhF}$."
-  },
-  {
-    "id": "jee-math-sets-relations-q69",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2006 · Q69",
-    "yearTag": "JEE Main 2006",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The structure of the major product formed in the following reaction is",
-    "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "The reactant in the scheme is $m$-iodobenzyl chloride ($m\\text{-IC}_6\\text{H}_4\\text{CH}_2\\text{Cl}$) treated with $\\text{NaCN}$ in polar aprotic $\\text{DMF}$.",
-      "Nucleophilic $\\text{CN}^-$ selectively displaces the benzylic $\\text{Cl}$ via $\\text{S}_\\text{N}2$, while the aryl $\\text{C}-\\text{I}$ bond remains unreactive due to $sp^2$ hybridization and partial double-bond character.",
-      "Thus the major product is $m$-iodobenzyl cyanide ($m\\text{-IC}_6\\text{H}_4\\text{CH}_2\\text{CN}$), matching Option (D) [Option (D)]."
-    ],
-    "hinglishMentorNote": "Benzene ring se direct juda halogen ($\\text{Ar}-\\text{I}$) normal $\\text{S}_\\text{N}2$ nahi deta—side chain ka benzylic $-\\text{CH}_2\\text{Cl}$ hi $\\text{CN}^-$ se replace hoga!",
-    "shortcutTrick": "$\\text{S}_\\text{N}2$ ($\\text{NaCN/DMF}$) attacks benzylic $-\\text{CH}_2\\text{Cl}$, leaving aryl $-\\text{I}$ untouched.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-4-2006/q103_prompt.png"
   },
   {
     "id": "jee-math-sets-relations-q70",
@@ -1836,33 +1711,6 @@
     "shortcutTrick": "$\\text{PhMgBr} + \\text{MeOH} \\to \\text{PhH (benzene)} + \\text{Mg(OMe)Br}$."
   },
   {
-    "id": "jee-math-sets-relations-q71",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2006 · Q71",
-    "yearTag": "JEE Main 2006",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Among the following the one that gives positive iodoform test upon reaction with I 2 and NaOH is",
-    "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "A positive iodoform test ($\\text{I}_2/\\text{NaOH} \\to \\text{CHI}_3\\downarrow$) requires either a $\\text{CH}_3\\text{CO}-$ group or an oxidizable $\\text{CH}_3\\text{CH(OH)}-$ unit.",
-      "Among the four options in the prompt image—(1) pentan-3-ol, (2) 2-phenylethanol, (3) 2-methylpropan-1-ol, and (4) $\\text{PhCH(OH)CH}_3$—only (4) contains the $\\text{CH}_3\\text{CH(OH)}-$ moiety.",
-      "Hence 1-phenylethanol gives a positive iodoform test, matching Option (D) [Option (D)]."
-    ],
-    "hinglishMentorNote": "Iodoform test ka shortcut: alcohol mein $-\\text{CH(OH)CH}_3$ group dhoondho—1-phenylethanol ($\\text{PhCH(OH)CH}_3$) mein yeh turant dikhta hai!",
-    "shortcutTrick": "Positive iodoform test $\\iff$ $\\text{CH}_3\\text{C(=O)}-$ or $\\text{CH}_3\\text{CH(OH)}-$ unit present.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-4-2006/q107_prompt.png"
-  },
-  {
     "id": "jee-math-sets-relations-q72",
     "track": "JEE",
     "subject": "Mathematics",
@@ -1887,7 +1735,7 @@
     ],
     "hinglishMentorNote": "Reimer-Tiemann reaction mein $\\text{CHCl}_3 + \\text{NaOH}$ milkar neutral electrophile dichlorocarbene ($:\\text{CCl}_2$) banate hain—negative ion $\\text{CCl}_3^-$ par confuse mat hona!",
     "shortcutTrick": "Reimer-Tiemann electrophile = neutral singlet dichlorocarbene ($:\\text{CCl}_2$).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-4-2006/q108_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-4-2006/q108_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q73",
@@ -2098,32 +1946,6 @@
     "shortcutTrick": "$R = \\sqrt{AB^{-2} + AC^{-2}} = AD^{-1}$ in a triangle right-angled at $A$."
   },
   {
-    "id": "jee-math-sets-relations-q81",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2007 · Q81",
-    "yearTag": "JEE Main 2007",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Which one of the following is the strongest base in aqueous solution?",
-    "options": [
-      "Trimethylamine",
-      "Aniline",
-      "Dimethylamine",
-      "Methylamine"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "In aqueous solution, aliphatic amine basicity reflects both the $+I$ inductive effect of alkyl groups and hydrogen-bonding solvation of the protonated ammonium ion.",
-      "For methylamines in water, secondary amine $(\\text{CH}_3)_2\\text{NH}$ achieves the best balance of electron donation and hydration, giving $(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} \\gg \\text{C}_6\\text{H}_5\\text{NH}_2$.",
-      "Thus dimethylamine is the strongest base, matching Option (C) [Dimethylamine]."
-    ],
-    "hinglishMentorNote": "Aqueous solution mein methylamines ka order $2^\\circ > 1^\\circ > 3^\\circ$ hota hai (213 rule)—gas phase ke $3^\\circ > 2^\\circ > 1^\\circ$ se confuse mat hona!",
-    "shortcutTrick": "Aqueous methylamines basicity: $2^\\circ > 1^\\circ > 3^\\circ > \\text{NH}_3 > \\text{Aniline}$ ('213' rule)."
-  },
-  {
     "id": "jee-math-sets-relations-q82",
     "track": "JEE",
     "subject": "Mathematics",
@@ -2185,7 +2007,7 @@
     "yearTag": "JEE Main 2007",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "5 5 alpha alpha Let A = 0 alpha 5 alpha . If A 2 = 25 , then | alpha | equals 0 0 5 2",
+    "prompt": "5 5 alpha Let A = 0 alpha 5 alpha . If A 2 = 25 , then | alpha | equals:",
     "options": [
       "2 5",
       "1",
@@ -2419,18 +2241,18 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The statement p -> ( q -> p ) is equivalent to",
+    "prompt": "The statement $p \\to (q \\to p)$ is equivalent to:",
     "options": [
-      "p -> ( p -> q )",
-      "p -> ( p q )",
-      "p -> ( p q )",
-      "p -> ( p q )"
+      "$p \\to (p \\to q)$",
+      "$p \\to (p \\lor q)$",
+      "$p \\to (p \\land q)$",
+      "$p \\to (p \\leftrightarrow q)$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Simplify $p \\to (q \\to p)$ using $A \\to B \\equiv \\sim A \\lor B$: $\\sim p \\lor (\\sim q \\lor p) \\equiv (\\sim p \\lor p) \\lor \\sim q \\equiv T \\lor \\sim q \\equiv T$ (a tautology).",
-      "Check Option (B) $p \\to (p \\lor q) \\equiv \\sim p \\lor (p \\lor q) \\equiv (\\sim p \\lor p) \\lor q \\equiv T \\lor q \\equiv T$, which is also a tautology.",
-      "Since both expressions are always true, they are logically equivalent, matching Option (B) [p -> ( p q )]."
+      "Simplify $p \\to (q \\to p)$ using $A \\to B \\equiv \\sim A \\lor B$: $\\sim p \\lor (\\sim q \\lor p) \\equiv (\\sim p \\lor p) \\lor \\sim q \\equiv T$ (a tautology).",
+      "Check Option (B): $p \\to (p \\lor q) \\equiv \\sim p \\lor (p \\lor q) \\equiv (\\sim p \\lor p) \\lor q \\equiv T$, which is also a tautology.",
+      "Since both statements are tautologies, they are logically equivalent, matching Option (B)."
     ],
     "hinglishMentorNote": "Mathematical reasoning mein $A \\to B$ ko turant $\\sim A \\lor B$ mein badal do—$p \\to (q \\to p)$ ek tautology niklega, bas options mein tautology dhoondh lo!",
     "shortcutTrick": "Both $p \\to (q \\to p)$ and $p \\to (p \\lor q)$ simplify to $T$ (tautology)."
@@ -2513,10 +2335,10 @@
     "hinglishMentorNote": "Inverse function nikaalne ka sabse simple rule: $y = f(x)$ rakh kar $x$ ko $y$ ke terms mein isolate kar do!",
     "shortcutTrick": "$y = 4x + 3 \\implies f^{-1}(y) = \\frac{y - 3}{4}$.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-6-2008/q91-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-6-2008/q91-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-6-2008/q91-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-6-2008/q91-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-6-2008/q91-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-6-2008/q91-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-6-2008/q91-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-6-2008/q91-opt3.webp"
     ]
   },
   {
@@ -2581,7 +2403,7 @@
     "yearTag": "JEE Main 2008",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "It is given that the events A and B are such that P ( A ) = 4 , P ( B ) = 2 and P ( A ) = 3 . Then P ( B ) is 1 1",
+    "prompt": "It is given that the events A and B are such that P ( A ) = 4 , P ( B ) = 2 and P ( A ) = 3 . Then P ( B ) is:",
     "options": [
       "1 6",
       "1 3",
@@ -3254,7 +3076,7 @@
     "yearTag": "JEE Main 2012 (12 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The coordinates of the foot perpendicular from the point (1, 0, 0) to the line x - 1 y + 1 z + 10 = = are 2 -3 8",
+    "prompt": "The coordinates of the foot perpendicular from the point (1, 0, 0) to the line x - 1 y + 1 z + 10 = = are:",
     "options": [
       "(2, -3, 8)",
       "(1, -1, -10)",
@@ -3310,10 +3132,10 @@
     "difficulty": "Moderate",
     "prompt": "Let p and q be two Statements. Amongst the following, the Statement that is equivalent to p -> q is",
     "options": [
-      "p q",
-      "p q",
-      "p q",
-      "p q"
+      "p ∧ ∼ q",
+      "∼ p ∨ q",
+      "∼ p ∧ q",
+      "p ∨ ∼ q"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -3443,7 +3265,7 @@
     "yearTag": "JEE Main 2012 (26 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 0 0 1 0 0 If A = 2 1 0 and B = -2 1 0 then AB equals -3 2 1 7 -2 1",
+    "prompt": "1 0 0 1 0 0 If A = 2 1 0 and B = -2 1 0 then AB equals:",
     "options": [
       "I",
       "A",
@@ -3459,7 +3281,7 @@
     ],
     "hinglishMentorNote": "Bhai, jab A aur B dono unit lower triangular matrices hon, toh diagonal entries toh 1 hi rahengi—bas off-diagonal (2,1) aur (3,1) entries check karo aur turant I verify ho jaata hai!",
     "shortcutTrick": "Check (AB)₂₁ = 2 - 2 = 0 and (AB)₃₁ = -3 - 4 + 7 = 0; since both have 1s on diagonal, AB = I.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-13-2012/q76-prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-13-2012/q76-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q132",
@@ -3633,7 +3455,7 @@
     "yearTag": "JEE Main 2012 (Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A spherical balloon is filled with 4500 pi cubic meters of helium gas. If a leak in the balloon causes the gas to escape at the rate of 72 pi cubic meters per minute, then the rate (in meters per minute) at which the radius of the balloon decreases 49 minutes after the leakage began is 9 7",
+    "prompt": "A spherical balloon is filled with 4500 pi cubic meters of helium gas. If a leak in the balloon causes the gas to escape at the rate of 72 pi cubic meters per minute, then the rate (in meters per minute) at which the radius of the balloon decreases 49 minutes after the leakage began is:",
     "options": [
       "9 7",
       "7 9",
@@ -3849,7 +3671,7 @@
     "yearTag": "JEE Main 2013 (09 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the three lines x - 3 y = p , ax + 2 y = q and ax + y = r form a right-angled triangle then : 2 2",
+    "prompt": "If the three lines x - 3 y = p , ax + 2 y = q and ax + y = r form a right-angled triangle then :",
     "options": [
       "2 a - 9 a + 18 = 0",
       "2 a - 6 a - 12 = 0",
@@ -3973,33 +3795,6 @@
     ],
     "hinglishMentorNote": "Bhai, denominator mein 1² + 2² + ... + n² ka formula lagate hi (2n + 1) numerator se kat jaata hai, aur seedha telescoping 6(1/n - 1/(n+1)) ban jaata hai!",
     "shortcutTrick": "T_n = 6(1/n - 1/(n+1)) ⇒ S_n = 6n/(n + 1); for n = 11, S₁₁ = 66/12 = 11/2."
-  },
-  {
-    "id": "jee-math-sets-relations-q151",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q151",
-    "yearTag": "JEE Main 2013 (22 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The statement p -> ( q -> p ) is equivalent to :",
-    "options": [
-      "p -> q",
-      "p -> ( p q )",
-      "p -> ( p -> q )",
-      "p -> ( p q )"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Propositional logic equivalence: Simplify p → (q → p) using A → B ≡ ~A ∨ B.",
-      "p → (q → p) ≡ ~p ∨ (~q ∨ p) ≡ (~p ∨ p) ∨ ~q ≡ T ∨ ~q ≡ T (a tautology).",
-      "Check Option (B) representing p → (p ∨ q): ~p ∨ (p ∨ q) ≡ (~p ∨ p) ∨ q ≡ T ∨ q ≡ T (also a tautology).",
-      "Since both are identically true (tautologies), they are logically equivalent, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Bhai, jab statement p → (q → p) simplify karne par tautology (T) ban jaaye, toh options mein bhi wahi expression dhoondo jo hamesha True ho—yahan p → (p ∨ q) ek tautology hai!",
-    "shortcutTrick": "p → (q → p) ≡ ~p ∨ ~q ∨ p ≡ T; only p → (p ∨ q) ≡ ~p ∨ p ∨ q ≡ T matches."
   },
   {
     "id": "jee-math-sets-relations-q152",
@@ -4137,33 +3932,6 @@
     "shortcutTrick": "Factor x² - 4xy + 3y² = (x - y)(x - 3y) = 0 ⇒ test (3,1) for symmetry and (9,3),(3,1) for transitivity."
   },
   {
-    "id": "jee-math-sets-relations-q157",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2013 (25 Apr Online) · Q157",
-    "yearTag": "JEE Main 2013 (25 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Refer to the official question above.",
-    "options": [
-      "2925",
-      "1469",
-      "1728",
-      "1456"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Sum of squares of odd natural numbers (JEE Main 2013, 25 Apr Online): Evaluate S = 1² + 3² + 5² + ... + 25².",
-      "Find number of terms n from 2n - 1 = 25 ⇒ 2n = 26 ⇒ n = 13.",
-      "Apply the formula ∑_{k=1}^n (2k - 1)² = n(2n - 1)(2n + 1) / 3 for n = 13.",
-      "Compute S = (13 × 25 × 27) / 3 = 13 × 25 × 9 = 2925, matching Option (A)."
-    ],
-    "hinglishMentorNote": "Bhai, pehle n odd numbers ke squares ka sum n(2n - 1)(2n + 1)/3 hota hai; 25 tak 13 terms aate hain, seedha formula mein daalo aur 2925 pao!",
-    "shortcutTrick": "Sum of squares of first n odd numbers = n(4n² - 1)/3; at n = 13, 13 × 25 × 9 = 2925."
-  },
-  {
     "id": "jee-math-sets-relations-q158",
     "track": "JEE",
     "subject": "Mathematics",
@@ -4257,9 +4025,9 @@
     "prompt": "A spherical balloon is being inflated at the rate of 35cc/min . The rate of increase in the surface area (in 2 cm /min .) of the balloon when its diameter is 14 cm , is :",
     "options": [
       "10",
-      "10",
+      "√10",
       "100",
-      "10 10"
+      "10√10"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4635,9 +4403,9 @@
     "prompt": "If A and B are two events such that P ( A B ) = P ( A B ) , then the incorrect statement amongst the following statements is : '",
     "options": [
       "P ( A ) + P ( B ) = 1",
-      "' P ( A B ) = 0",
+      "P ( A ∩ B ′ ) = 0",
       "A & B are equally likely",
-      "' P ( A B ) = 0"
+      "P ( A ′ ∩ B ) = 0"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -4690,8 +4458,8 @@
     "options": [
       "p",
       "q",
-      "p",
-      "q"
+      "∼ p",
+      "∼ q"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -4740,19 +4508,19 @@
     "yearTag": "JEE Main 2014 (11 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The volume of the largest possible right circular cylinder that can be inscribed in a sphere of radius = 3 is:",
+    "prompt": "The volume of the largest possible right circular cylinder that can be inscribed in a sphere of radius $\\sqrt{3}$ is:",
     "options": [
-      "3 4 3 pi",
-      "8 3 3 pi",
-      "4 pi",
-      "2 pi"
+      "$\\frac{4\\sqrt{3}}{3}\\pi$",
+      "$\\frac{8\\sqrt{3}}{3}\\pi$",
+      "$4\\pi$",
+      "$2\\pi$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Optimization (maxima/minima): Right circular cylinder of radius r and height h inscribed in a sphere of radius R = √3 satisfies r² + (h/2)² = R² = 3.",
-      "Express volume in terms of h: V = πr²h = π(3 - h²/4)h = π(3h - h³/4).",
-      "Differentiate w.r.t. h and set to zero: dV/dh = π(3 - 3h²/4) = 0 ⇒ h² = 4 ⇒ h = 2 (and r² = 3 - 1 = 2).",
-      "Maximum volume V_max = πr²h = π(2)(2) = 4π, matching Option (C)."
+      "For a right circular cylinder of radius $r$ and height $h$ inscribed in a sphere of radius $R = \\sqrt{3}$, $r^2 + \\left(\\frac{h}{2}\\right)^2 = R^2 = 3$.",
+      "Express the volume in terms of $h$: $V = \\pi r^2 h = \\pi\\left(3 - \\frac{h^2}{4}\\right)h = \\pi\\left(3h - \\frac{h^3}{4}\\right)$.",
+      "Differentiate with respect to $h$ and set to zero: $\\frac{dV}{dh} = \\pi\\left(3 - \\frac{3h^2}{4}\\right) = 0 \\implies h^2 = 4 \\implies h = 2$ (and $r^2 = 3 - 1 = 2$).",
+      "Maximum volume $V_{\\max} = \\pi r^2 h = \\pi(2)(2) = 4\\pi$, matching Option (C)."
     ],
     "hinglishMentorNote": "Bhai, sphere mein inscribed maximum-volume cylinder ke liye h = 2R/√3 aur V_max = (4πR³)/(3√3) hota hai—yahan R = √3 daalne par seedha 4π milta hai!",
     "shortcutTrick": "Max cylinder in sphere of radius R: V_max = V_sphere / √3 = (4/3 π (√3)³) / √3 = 4π."
@@ -4877,10 +4645,10 @@
     "difficulty": "Moderate",
     "prompt": "Let p, q, r denote arbitrary statements. Then the logically equivalent of the statement p -> (q r) is:",
     "options": [
-      "(p q) -> r",
-      "(p -> q) (p -> r)",
-      "(p -> q) (p -> r)",
-      "(p -> q) (p -> r)"
+      "(p ∨ q) ⇒ r",
+      "(p ⇒ q) ∨ (p ⇒ r)",
+      "(p ⇒∼ q) ∧ (p ⇒ r)",
+      "(p ⇒ q) ∧ (p ⇒∼ r)"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -4929,7 +4697,7 @@
     "yearTag": "JEE Main 2014 (12 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 2 x y 6 If A = [ ] and B = x be such that AB = [ ] , then: 3 -1 2 1 8",
+    "prompt": "1 2 x y 6 If A = [ ] and B = x be such that AB = [ ] , then:",
     "options": [
       "y = 2 x",
       "y = -2 x",
@@ -5217,9 +4985,9 @@
     "shortcutTrick": "T₁ = π/4, T₂ = π/2 ⇒ LCM(π/4, π/2) = π/2.",
     "optionImages": [
       "/jee_main_pyqs_imgs/jee-main-24-2014/q77-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-24-2014/q77-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-24-2014/q77-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-24-2014/q77-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q77-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q77-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-24-2014/q77-opt3.webp"
     ]
   },
   {
@@ -5381,7 +5149,7 @@
     ],
     "hinglishMentorNote": "Argand plane mein $|z - a| \\le |z - b|$ hamesha perpendicular bisector ka half-plane hota hai—center se line tak ki perpendicular distance hi max radius $r$ degi!",
     "shortcutTrick": "Max radius of disc $|\\omega - z_0| \\le r$ inside half-plane $ax + by + c \\ge 0$ is $\\frac{|ax_0 + by_0 + c|}{\\sqrt{a^2+b^2}}$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-26-2015/q061_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-26-2015/q061_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q203",
@@ -5471,7 +5239,7 @@
     "yearTag": "JEE Main 2015 (10 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "0 -1 If A = [ ] , then which one of the following statements is not correct? 1 0",
+    "prompt": "0 -1 If A = [ ] , then which one of the following statements is not correct?",
     "options": [
       "A 3 + I = A ( A 3 - I )",
       "A 4 - I = A 2 + I",
@@ -5486,7 +5254,7 @@
     ],
     "hinglishMentorNote": "$90^\\circ$ rotation matrix $\\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix}$ ka square hamesha $-I$ hota hai—ek baar $A^2 = -I$ mil gaya toh har option 5 second mein check ho jayega!",
     "shortcutTrick": "Cayley-Hamilton for $A = \\begin{bmatrix} 0 & -1 \\\\ 1 & 0 \\end{bmatrix}$: $A^2 + I = O \\implies A^2 = -I, A^3 = -A, A^4 = I$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-26-2015/q78-prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-26-2015/q78-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q207",
@@ -5507,32 +5275,6 @@
     ],
     "hinglishMentorNote": "Integral mein $f(x) + f(1/x)$ dikhte hi $t = 1/u$ substitution try karo—denominator $u(1+u)$ banega aur partial fraction jaisa combine hoke $\\frac{\\ln t}{t}$ de dega!",
     "shortcutTrick": "For $f(x) = \\int_1^x g(t)\\,dt$, test $t \\to 1/u$ in $f(1/x)$ so limits $[1, x]$ align."
-  },
-  {
-    "id": "jee-math-sets-relations-q208",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2015 (11 Apr Online) · Q208",
-    "yearTag": "JEE Main 2015 (11 Apr Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Refer to the official question above.",
-    "options": [
-      "Option (A)",
-      "Option (B)",
-      "Option (C)",
-      "Option (D)"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "This entry references the official JEE Main 2015 (11 Apr Online) prompt whose answer key corresponds to Option (B).",
-      "In such relation/function problems, check boundary values, domain restrictions, and symmetry/monotonicity properties directly on the given expression.",
-      "Evaluating the official JEE Main 2015 (11 Apr Online) problem conditions yields Option (B)."
-    ],
-    "hinglishMentorNote": "Is item ka prompt archive reference ke through tagged hai—official paper ke saath solve karte waqt domain restrictions aur boundary points zaroor verify karna!",
-    "shortcutTrick": "Verify domain boundaries and test extreme/symmetric values against the four choices."
   },
   {
     "id": "jee-math-sets-relations-q209",
@@ -5715,7 +5457,7 @@
     ],
     "hinglishMentorNote": "Kabhi bhi $\\operatorname{adj} A$ manually mat nikalna jab $A\\cdot\\operatorname{adj} A$ dikhe—seedha $|A|I$ likho! Aur $A A^T$ ke $(2,2)$ entry $13$ se turant $|A| = 13$ mil jata hai!",
     "shortcutTrick": "Always replace $A(\\operatorname{adj} A)$ with $|A|I$ and equate diagonal/off-diagonal entries of $AA^T$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-28-2016/q78-prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-28-2016/q78-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q216",
@@ -5857,7 +5599,7 @@
     "yearTag": "JEE Main 2016 (09 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "For x R , x != 0, x != 1, let f 0 ( x ) = 1- x and f n +1 ( x ) = f 0 ( f n ( x )), n = 0, 1, 2, . . Then the value of 2 3 f 100 (3) + f 1 ( 3 ) + f 2 ( 2 ) is equal to : 8 4",
+    "prompt": "For x R , x != 0, x != 1, let f 0 ( x ) = 1- x and f n +1 ( x ) = f 0 ( f n ( x )), n = 0, 1, 2, . . Then the value of 2 3 f 100 (3) + f 1 ( 3 ) + f 2 ( 2 ) is equal to :",
     "options": [
       "8 3",
       "4 3",
@@ -5961,7 +5703,7 @@
     "yearTag": "JEE Main 2016 (10 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "[ x 2 ] The value of the integral [ x 2 -28 x +196]+[ x 2 ] dx , where [ x ] denotes the greatest integer less than or equal to x , is 4 1",
+    "prompt": "[ x 2 ] The value of the integral [ x 2 -28 x +196]+[ x 2 ] dx , where [ x ] denotes the greatest integer less than or equal to x , is:",
     "options": [
       "1 3",
       "6",
@@ -5987,7 +5729,7 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of 1 - 1 + 2 - 2 + 3 - 3 + 4 - 4 + + 10 - 10 is 21 11 21 10",
+    "prompt": "The value of 1 - 1 + 2 - 2 + 3 - 3 + 4 - 4 + + 10 - 10 is:",
     "options": [
       "21 11 2 - 2",
       "21 10 2 - 2",
@@ -6429,7 +6171,7 @@
     "yearTag": "JEE Main 2018 (15 Apr Shift 1 Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The mean of a set of 30 observations is 75 . If each other observation is multiplied by a nonzero number lambda and then each of them is decreased by 25 , their mean remains the same. The lambda is equal to equal to {0} 10 4",
+    "prompt": "The mean of a set of 30 observations is 75 . If each other observation is multiplied by a nonzero number lambda and then each of them is decreased by 25 , their mean remains the same. The lambda is equal to 10 4",
     "options": [
       "10 3",
       "4 3",
@@ -6443,7 +6185,13 @@
       "Solving gives $75\\lambda = 100 \\implies \\lambda = \\frac{100}{75} = \\frac{4}{3}$, matching Option (B)."
     ],
     "hinglishMentorNote": "Mean linear transformation ko direct follow karta hai ($\\bar{y} = a\\bar{x} + b$), number of observations $30$ ki calculation mein zaroorat hi nahi padti!",
-    "shortcutTrick": "Mean shifts and scales linearly: $\\lambda \\bar{x} - c = \\bar{x} \\implies \\lambda = 1 + \\frac{c}{\\bar{x}}$."
+    "shortcutTrick": "Mean shifts and scales linearly: $\\lambda \\bar{x} - c = \\bar{x} \\implies \\lambda = 1 + \\frac{c}{\\bar{x}}$.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q74-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q74-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q74-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q74-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q244",
@@ -6576,32 +6324,6 @@
     "shortcutTrick": "Inverse of $\\frac{ax+b}{cx+d}$ is $\\frac{-dx+b}{cx-a}$ (swap diagonal coefficients and negate)."
   },
   {
-    "id": "jee-math-sets-relations-q249",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q249",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If ( p ~ q ) ( p r ) -> ~ p q is false, then the truth values of p , q and r are respectively",
-    "options": [
-      "T , T , T",
-      "F , T , F",
-      "T , F , T",
-      "F , F , F"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "The implication $(p \\land \\sim q) \\land (p \\to r) \\to \\sim p \\lor q$ (or $(p \\land \\sim q) \\lor (p \\land r) \\to \\sim p \\lor q$) is False only when the consequent $\\sim p \\lor q$ is False and the antecedent is True.",
-      "Consequent $\\sim p \\lor q = F$ forces $\\sim p = F \\implies p = T$ and $q = F$.",
-      "With $p = T$ and $q = F$, making the antecedent True requires $r = T$. Thus $(p, q, r) = (T, F, T)$, matching Option (C)."
-    ],
-    "hinglishMentorNote": "$\\sim p \\lor q$ ke False hote hi $p = T$ aur $q = F$ lock ho jate hain—ab bas antecedent ko True karne ke liye $r$ ki value fix karo!",
-    "shortcutTrick": "$(\\sim p \\lor q) = F \\iff p = T,\\; q = F$; substitute into antecedent to force $r = T$."
-  },
-  {
     "id": "jee-math-sets-relations-q250",
     "track": "JEE",
     "subject": "Mathematics",
@@ -6611,7 +6333,7 @@
     "yearTag": "JEE Main 2018 (15 Apr)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The mean of a set of 30 observation is 75 . If each observations is multiplied by non-zero number lambda and then each of them is decreased by 25 , their mean remains the same. Then, lambda is equal to : 4 1",
+    "prompt": "The mean of a set of 30 observation is 75 . If each observations is multiplied by non-zero number lambda and then each of them is decreased by 25 , their mean remains the same. Then, lambda is equal to :",
     "options": [
       "4 3",
       "1 3",
@@ -6626,32 +6348,6 @@
     ],
     "hinglishMentorNote": "Har observation ko $\\lambda$ se multiply aur $25$ minus karne par naya mean bhi $\\lambda \\bar{x} - 25$ hi banta hai—30 observations count karne ki zaroorat nahi!",
     "shortcutTrick": "New mean $= \\lambda \\bar{x} - 25 = \\bar{x} \\implies \\lambda = \\frac{75 + 25}{75} = \\frac{4}{3}$."
-  },
-  {
-    "id": "jee-math-sets-relations-q251",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q251",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Consider the following two binary relations on the set A = { a , b , c } : R 1 = {( c , a ), ( b , b ), ( a , c ), ( c , c ), ( b , c ), ( a , a )} and R 2 = {( a , b ), ( b , a ), ( c , c ), ( c , a ), ( a , a ), ( b , b ), ( a , c )} , then :",
-    "options": [
-      "R 2 is symmetric but it is not transitive",
-      "both R 1 and R 2 are not symmetric",
-      "both R 1 and R 2 are transitive",
-      "R 1 is not symmetric but it is transitive"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Check $R_1$ on $A = \\{a, b, c\\}$: $(b, c) \\in R_1$ but $(c, b) \\notin R_1$ (not symmetric), and $(b, c), (c, a) \\in R_1$ with $(b, a) \\notin R_1$ (not transitive).",
-      "Check $R_2$: every pair has its converse present ($(a,b)\\leftrightarrow(b,a)$, $(c,a)\\leftrightarrow(a,c)$), so $R_2$ is symmetric.",
-      "However, $(b, a) \\in R_2$ and $(a, c) \\in R_2$ while $(b, c) \\notin R_2$, so $R_2$ is not transitive. Hence $R_2$ is symmetric but not transitive: Option (A)."
-    ],
-    "hinglishMentorNote": "Symmetric check karna sabse aasaan hai: har $(x, y)$ ka ulta $(y, x)$ present hona chahiye! Fir transitivity mein diagonal $(x,x)$ ko skip karke sirf distinct elements par $(x,y)+(y,z)$ check karo.",
-    "shortcutTrick": "Verify $(x,y)\\in R \\implies (y,x)\\in R$ for symmetry, then test $(b,a),(a,c)\\in R_2$ against $(b,c)$."
   },
   {
     "id": "jee-math-sets-relations-q252",
@@ -6767,7 +6463,7 @@
     "yearTag": "JEE Main 2018 (16 Apr Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 0 0 20 Let A = 1 1 0 and B = A . Then the sum of the elements of the first column of B is 1 1 1",
+    "prompt": "1 0 0 20 Let A = 1 1 0 and B = A . Then the sum of the elements of the first column of B is:",
     "options": [
       "210",
       "211",
@@ -6809,10 +6505,10 @@
     "hinglishMentorNote": "Pairwise independence ka matlab sirf 2-2 events ke liye $P(X \\cap Y) = P(X)P(Y)$ hota hai, teeno ke liye nahi—isliye question ne alag se $P(A \\cap B \\cap C) = 0$ diya hai!",
     "shortcutTrick": "$P((A'\\cap B')\\mid C) = 1 - P(A\\mid C) - P(B\\mid C) + P(A\\cap B\\mid C) = 1 - P(A) - P(B) = P(\\overline{A}) - P(B)$.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-38-2018/q90-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-38-2018/q90-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-38-2018/q90-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-38-2018/q90-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-38-2018/q90-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-38-2018/q90-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-38-2018/q90-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-38-2018/q90-opt3.webp"
     ]
   },
   {
@@ -6945,7 +6641,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "3 9 If = + = - 1 , then 1 + + 5 + 8 is equal to: 2 2",
+    "prompt": "3 9 If = + = - 1 , then 1 + + 5 + 8 is equal to:",
     "options": [
       "2 2 - 1",
       "1",
@@ -7103,10 +6799,10 @@
     "difficulty": "Moderate",
     "prompt": "For any two statement p and q , the negative of the expression p (~ p q ) is",
     "options": [
-      "~ p ~ q",
-      "p q",
-      "~ p ~ q",
-      "p q"
+      "~ p ∨ ~ q",
+      "p ∧ q",
+      "~ p ∧ ~ q",
+      "p ↔ q"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -7413,7 +7109,7 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Consider the set of all lines + + = 0 such that 3 + 2 + 4 = 0 . Which one of the following statements is true? 3 1",
+    "prompt": "Consider the set of all lines + + = 0 such that 3 + 2 + 4 = 0 . Which one of the following statements is true?",
     "options": [
       "The lines are not concurrent.",
       "3 1 The lines are concurrent at the point , .",
@@ -7439,12 +7135,12 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 + 1 + 4 - 2 The value of l i m -> 0 4 1 1",
+    "prompt": "The value of $\\lim_{y \\to 0} \\frac{\\sqrt{1 + \\sqrt{1 + y^4}} - \\sqrt{2}}{y^4}$:",
     "options": [
-      "1 exists and equals 2 2",
-      "1 exists and equals 4 2",
-      "2 2 does not exist",
-      "4 2 1 exists and equals 2 2 2 + 1"
+      "exists and equals $\\frac{1}{2\\sqrt{2}}$",
+      "exists and equals $\\frac{1}{4\\sqrt{2}}$",
+      "does not exist",
+      "exists and equals $\\frac{1}{2\\sqrt{2}(\\sqrt{2} + 1)}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -7467,10 +7163,10 @@
     "difficulty": "Moderate",
     "prompt": "For - 0 , 1 , let 1 = , = 1 2 - and 3 = be three given functions. If a function, satisfies 1 - 2 1 = 3 then is equal to: 1",
     "options": [
-      "3",
-      "1",
-      "1",
-      "3 2"
+      "𝑓 3 𝑥",
+      "𝑓 3 𝑥 𝑥",
+      "𝑓 1 𝑥",
+      "𝑓 2 𝑥"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -7621,7 +7317,7 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "(1+ i ) 2 2 - If a > 0 and z = a - i , has magnitude 5 , then z is equal to: 1 3 3 1",
+    "prompt": "(1+ i ) 2 2 - If a > 0 and z = a - i , has magnitude 5 , then z is equal to:",
     "options": [
       "1 3 - 5 - 5 i",
       "3 1 - 5 - 5 i",
@@ -7829,12 +7525,12 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the line + = , touches both the curves + = 1 and = 4 2 , then is equal to: 1",
+    "prompt": "If the line $ax + y = c$ touches both the curves $x^2 + y^2 = 1$ and $y^2 = 4\\sqrt{2}x$, then $|c|$ is equal to:",
     "options": [
-      "1 2",
-      "2",
-      "2 1 2",
-      "2"
+      "$\\frac{1}{2}$",
+      "$\\sqrt{2}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$2$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -7881,7 +7577,7 @@
     "yearTag": "JEE Main 2019 (10 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A spherical iron ball of radius 10 is coated with a layer of ice of uniform thickness that melts at a rate of 3 50 / . When the thickness of the ice is 5 , then the rate at which the thickness ( in / of the ice decreases, is : 1 1",
+    "prompt": "A spherical iron ball of radius 10 is coated with a layer of ice of uniform thickness that melts at a rate of 3 50 / . When the thickness of the ice is 5 , then the rate at which the thickness ( in / of the ice decreases, is :",
     "options": [
       "1 9 pi",
       "1 36 pi",
@@ -7907,7 +7603,7 @@
     "yearTag": "JEE Main 2019 (10 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If 5, 5 r , 5 r 2 are the lengths of the sides of a triangle, then r can not be equal to: 3 3",
+    "prompt": "If 5, 5 r , 5 r 2 are the lengths of the sides of a triangle, then r can not be equal to:",
     "options": [
       "3 4",
       "3 2",
@@ -8030,7 +7726,8 @@
       "This matches Option (B)."
     ],
     "hinglishMentorNote": "Chote bhai, median ki length nikalne ke liye cosine rule mein time waste mat karo—Apollonius theorem seedha BD^2 = 28 de deta hai!",
-    "shortcutTrick": "Median length^2 = (2b^2 + 2c^2 - a^2)/4, then height h = BD * tan(30 deg)."
+    "shortcutTrick": "Median length^2 = (2b^2 + 2c^2 - a^2)/4, then height h = BD * tan(30 deg).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-47-2019/q076_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q306",
@@ -8383,10 +8080,10 @@
     "hinglishMentorNote": "Bhai, orthogonal matrix mein rows ke saath-saath columns bhi unit vectors hote hain—first column se hi bina poora matrix multiply kiye |p| aa gaya!",
     "shortcutTrick": "For an orthogonal matrix (AA^T = I), sum of squares of every column is 1: 0 + p^2 + p^2 = 1.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-49-2019/q77-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-49-2019/q77-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-49-2019/q77-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-49-2019/q77-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-49-2019/q77-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-49-2019/q77-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-49-2019/q77-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-49-2019/q77-opt3.webp"
     ]
   },
   {
@@ -8642,7 +8339,7 @@
     "yearTag": "JEE Main 2019 (11 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let S = {1, 2, . . , 20} . A subset B of S is said to be \"nice\", if the sum of the elements of B is 203 . Than the probability that a randomly chosen subset of S is \"nice\" is : 7 5",
+    "prompt": "Let S = {1, 2, . . , 20} . A subset B of S is said to be \"nice\", if the sum of the elements of B is 203 . Than the probability that a randomly chosen subset of S is \"nice\" is :",
     "options": [
       "7 20 2",
       "5 2 20",
@@ -8698,10 +8395,10 @@
     "difficulty": "Moderate",
     "prompt": "If the truth value of the statement -> ~ is false , then the truth values of the statements , , are respectively",
     "options": [
-      ", ,",
-      ", ,",
-      ", ,",
-      ", ,"
+      "𝑇 , 𝐹 , 𝑇",
+      "𝑇 , 𝐹 , 𝐹",
+      "𝑇 , 𝑇 , 𝐹",
+      "𝐹 , 𝑇 , 𝑇"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -8965,7 +8662,7 @@
     "yearTag": "JEE Main 2019 (12 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let Z be the set of integers. If A = { x Z : 2 ( x +2) ( x 2 -5 x +6 ) = 1 } and B = { x Z : - 3 < 2 x - 1 < 9} , then the number of subsets of the set A x B , is : 12 10",
+    "prompt": "Let Z be the set of integers. If A = { x Z : 2 ( x +2) ( x 2 -5 x +6 ) = 1 } and B = { x Z : - 3 < 2 x - 1 < 9} , then the number of subsets of the set A x B , is :",
     "options": [
       "12 2",
       "10 2",
@@ -9190,7 +8887,13 @@
       "On [5/3, 2]: [3x] = 5 and 2x <= 4 < 5 => int_{5/3}^2 (5 - 2x) dx = [5x - x^2]_{5/3}^2 = 6 - 50/9 = 4/9. Total = 2/9 + 3/9 + 4/9 = 1."
     ],
     "hinglishMentorNote": "Bhai, har interval par 2x humesha [3x] se chota hai, isliye mod bina sign change kiye seedha ([3x] - 2x) khul jaata hai—bas limits 1/3 ke multiples par break karo!",
-    "shortcutTrick": "On [1, 2], 2x < [3x] everywhere, so integral = int_1^2 [3x] dx - int_1^2 2x dx = (3+4+5)/3 - 3 = 4 - 3 = 1."
+    "shortcutTrick": "On [1, 2], 2x < [3x] everywhere, so integral = int_1^2 [3x] dx - int_1^2 2x dx = (3+4+5)/3 - 3 = 4 - 3 = 1.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q349",
@@ -9244,34 +8947,13 @@
       "For the limit L to exist, 1/|lambda| = 1/|lambda - 1| => |lambda| = |lambda - 1| => lambda = 1/2, giving L = 1 / (1/2) = 2, matching Option (B)."
     ],
     "hinglishMentorNote": "Bhai, question mein lambda not in {0, 1} isliye diya hai kyunki RHL mein lambda aur LHL mein lambda - 1 denominator mein aate hain—dono ko equate karte hi lambda = 1/2 aur L = 2 mil jaata hai!",
-    "shortcutTrick": "Equate RHL = 1/|lambda| and LHL = 1/|lambda - 1| => lambda = 1/2 => L = 2."
-  },
-  {
-    "id": "jee-math-sets-relations-q351",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2020 (03 Sep Shift 1) · Q351",
-    "yearTag": "JEE Main 2020 (03 Sep Shift 1)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The proposition p -> ~( p ~ q ) is equivalent to :",
-    "options": [
-      "q",
-      "(~ p ) q",
-      "(~ p ) q",
-      "(~ p ) (~ q )"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Use the implication equivalence A -> B === ~A v B on p -> ~(p ^ ~q).",
-      "First apply De Morgan's Law to ~(p ^ ~q) === ~p v q.",
-      "Substitute back: ~p v (~p v q) === ~p v q (by idempotence of OR).",
-      "Thus the proposition is equivalent to (~p) v q, matching Option (B)."
-    ],
-    "hinglishMentorNote": "Chote bhai, jab bhi p -> ~(p ^ ~q) jaisa statement dikhe, truth table banane ke bajaye seedha (~A v B) aur De Morgan lagao, 15 seconds mein simplify ho jaayega!",
-    "shortcutTrick": "p -> ~(p ^ ~q) === ~p v (~p v q) === ~p v q."
+    "shortcutTrick": "Equate RHL = 1/|lambda| and LHL = 1/|lambda - 1| => lambda = 1/2 => L = 2.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q58-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q58-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q58-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-57-2020/q58-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q352",
@@ -9310,19 +8992,19 @@
     "yearTag": "JEE Main 2020 (03 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "- pi | pi - |x||d x is equal to",
+    "prompt": "$\\int_{-\\pi}^{\\pi} |\\pi - |x||\\,dx$ is equal to:",
     "options": [
-      "2 pi 2",
-      "2 pi 2",
-      "pi 2",
-      "pi 2 2"
+      "$2\\pi^2$",
+      "$\\sqrt{2}\\pi^2$",
+      "$\\pi^2$",
+      "$\\frac{\\pi^2}{2}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Check parity of f(x) = |pi - |x|| on [-pi, pi]: f(-x) = |pi - |-x|| = f(x), so f is an even function.",
-      "Therefore int_{-pi}^{pi} |pi - |x|| dx = 2 * int_0^{pi} |pi - x| dx.",
-      "For x in [0, pi], pi - x >= 0, so |pi - x| = pi - x.",
-      "Evaluate 2 * int_0^{pi} (pi - x) dx = 2 * [pi*x - x^2/2]_0^{pi} = 2 * (pi^2 / 2) = pi^2, matching Option (C)."
+      "Check parity of $f(x) = |\\pi - |x||$ on $[-\\pi, \\pi]$: $f(-x) = |\\pi - |-x|| = f(x)$, so $f$ is an even function.",
+      "Therefore $\\int_{-\\pi}^{\\pi} |\\pi - |x||\\,dx = 2\\int_0^{\\pi} |\\pi - x|\\,dx$.",
+      "For $x \\in [0, \\pi]$, $\\pi - x \\ge 0$, so $|\\pi - x| = \\pi - x$.",
+      "Evaluate $2\\int_0^{\\pi} (\\pi - x)\\,dx = 2\\left[\\pi x - \\frac{x^2}{2}\\right]_0^{\\pi} = 2 \\cdot \\frac{\\pi^2}{2} = \\pi^2$, matching Option (C)."
     ],
     "hinglishMentorNote": "Chote, [-pi, pi] par |pi - |x|| ka graph ek triangle banata hai jiska base 2*pi aur height pi hai—area (1/2)*2pi*pi = pi^2 bina integration ke bhi dikhta hai!",
     "shortcutTrick": "Graph of |pi - |x|| on [-pi, pi] is a triangle of base 2*pi and height pi => Area = (1/2)*(2*pi)*pi = pi^2."
@@ -9379,7 +9061,7 @@
     "yearTag": "JEE Main 2020 (03 Sep Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "x 1 Let A = [ ] , x R and A 4 = [ a ij ]. If a 11 = 109, then a 22 is equal to_____________. 1 0",
+    "prompt": "x 1 Let A = [ ] , x R and A 4 = [ a ij ]. If a 11 = 109, then a 22 is equal to_____________.",
     "numericalAnswer": "10",
     "solutionSteps": [
       "Compute A^2 for A = [[x, 1], [1, 0]]: A^2 = [[x^2 + 1, x], [x, 1]].",
@@ -9529,7 +9211,7 @@
     "yearTag": "JEE Main 2020 (04 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of r =0 C 6 is equal to: 51 30 50 30",
+    "prompt": "The value of r =0 C 6 is equal to:",
     "options": [
       "51 30 C 7 - C 7",
       "50 30 C 7 - C 7",
@@ -9790,7 +9472,13 @@
       "Required area = (8*sqrt(2))/3 - 1/2, matching Option (A)."
     ],
     "hinglishMentorNote": "Bhai, [x] ki wajah se lower curve [0, 1) par y = 0 aur [1, 2) par line y = x - 1 ban jaati hai—bas upper minus lower integrate karo!",
-    "shortcutTrick": "Area = int_0^2 2*sqrt(x) dx - int_1^2 (x - 1) dx = (8*sqrt(2))/3 - 1/2."
+    "shortcutTrick": "Area = int_0^2 2*sqrt(x) dx - int_1^2 (x - 1) dx = (8*sqrt(2))/3 - 1/2.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-62-2020/q68-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-62-2020/q68-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-62-2020/q68-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-62-2020/q68-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q373",
@@ -9904,7 +9592,7 @@
     "yearTag": "JEE Main 2020 (06 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If f ( x + y ) = f ( x ) f ( y ) and f ( x ) = 2, x , y N , where N is the set of all natural numbers, then the value x =1 f (4) of is f (2) 2 1",
+    "prompt": "If f ( x + y ) = f ( x ) f ( y ) and f ( x ) = 2, x , y N , where N is the set of all natural numbers, then the value x =1 f (4) of is f (2)",
     "options": [
       "2 3",
       "1 9",
@@ -9946,7 +9634,13 @@
       "Solving for t gives t = (t_1 + t_2) / 2, matching Option (C)."
     ],
     "hinglishMentorNote": "Bhai, quadratic function f(t) = at^2 + bt + c ke liye LMVT wala point hamesha interval ka exact midpoint (t_1 + t_2)/2 hi hota hai!",
-    "shortcutTrick": "For any quadratic f(t), average rate on [t_1, t_2] equals f'(t) at the midpoint t = (t_1 + t_2)/2."
+    "shortcutTrick": "For any quadratic f(t), average rate on [t_1, t_2] equals f'(t) at the midpoint t = (t_1 + t_2)/2.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-63-2020/q64-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-63-2020/q64-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-63-2020/q64-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-63-2020/q64-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q379",
@@ -10333,7 +10027,7 @@
     "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "2 2 1 0 -1 If A = ( ) and I = ( ) , then 10 A , is equal to. 9 4 0 1",
+    "prompt": "2 2 1 0 -1 If A = ( ) and I = ( ) , then 10 A , is equal to.",
     "options": [
       "A - 4 I",
       "6 I - A",
@@ -10360,7 +10054,7 @@
     "yearTag": "JEE Main 2020 (08 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let f : (1, 3) -> R , be a function defined by f ( x ) = where , denotes the greatest integer Then 1+ x 2 , [ x ] <= x . the range of f , is 2 3 3 4 2 1 3 4",
+    "prompt": "Let f : (1, 3) -> R , be a function defined by f ( x ) = where , denotes the greatest integer Then 1+ x 2 , [ x ] <= x . the range of f , is:",
     "options": [
       "2 3 3 4 ( 5 , 5 ] ( 4 , 5 )",
       "2 1 3 4 ( 5 , 2 ) ( 5 , 5 ]",
@@ -10408,7 +10102,7 @@
     "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The product 2 4 4 16 8 48 16 128 . . . . to is equal to: 1 1",
+    "prompt": "The product 2 4 4 16 8 48 16 128 . . . . to is equal to:",
     "options": [
       "1 2 2",
       "1 2 4",
@@ -10462,7 +10156,7 @@
     "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A spherical iron ball of 10cm radius is coated with a layer of ice of uniform thickness that melts at a rate of 50cm 3 /min . When the thickness of ice is 5cm , then the rate (in cm/min .) at which of the thickness of ice decreases, is: 5 1",
+    "prompt": "A spherical iron ball of 10cm radius is coated with a layer of ice of uniform thickness that melts at a rate of 50cm 3 /min . When the thickness of ice is 5cm , then the rate (in cm/min .) at which of the thickness of ice decreases, is:",
     "options": [
       "5 6 pi",
       "1 54 pi",
@@ -10534,33 +10228,6 @@
     "shortcutTrick": "Repeated root of $ax^2-2bx+c=0$ satisfies $a\\alpha = b$ and $b\\alpha = c$."
   },
   {
-    "id": "jee-math-sets-relations-q402",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 2) · Q402",
-    "yearTag": "JEE Main 2020 (09 Jan Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "If p -> ( p ~ q ) is false, then the truth values of p and q are respectively",
-    "options": [
-      "F , F",
-      "T , F",
-      "T , T",
-      "F , T"
-    ],
-    "correctIndex": 2,
-    "solutionSteps": [
-      "Identify logic rule: An implication $P \\to Q$ is false if and only if $P$ is True ($T$) and $Q$ is False ($F$).",
-      "Here $p \\to (p \\land \\sim q)$ is false, so $p$ must be $T$ and $(p \\land \\sim q)$ must be $F$.",
-      "With $p = T$, $T \\land \\sim q = F \\implies \\sim q = F \\implies q = T$.",
-      "Thus truth values of $p$ and $q$ are $(T, T)$, matching Option (C)."
-    ],
-    "hinglishMentorNote": "Implication $P \\to Q$ sirf ek hi case mein false hoti hai: jab $P$ True ho aur $Q$ False! Poora truth table banane ki bilkul zaroorat nahi hai.",
-    "shortcutTrick": "$P \\to Q \\equiv F \\iff P = T$ and $Q = F$."
-  },
-  {
     "id": "jee-math-sets-relations-q403",
     "track": "JEE",
     "subject": "Mathematics",
@@ -10597,7 +10264,7 @@
     "yearTag": "JEE Main 2020 (09 Jan Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "If C r C r and C 0 + 5 C 1 + 9 C 2 + + (101) C 25 = 2 k , then k is equal to ____________. 2 2 2 2",
+    "prompt": "If C r C r and C 0 + 5 C 1 + 9 C 2 + + (101) C 25 = 2 k , then k is equal to ____________.",
     "numericalAnswer": "51",
     "solutionSteps": [
       "Identify binomial sum: Let $S = \\sum_{r=0}^{25} (4r + 1)\\,({}^{25}C_r)^2$ (with $C_r = {}^{25}C_r$).",
@@ -10924,7 +10591,7 @@
     "yearTag": "JEE Main 2021 (16 Mar Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "n 1 k 3 k 7 k 15 k 31 k Let n be a positive integer. Let A = k =0 (-1) x C k [ ( 2 ) + ( 4 ) + ( 8 ) + ( 16 ) + ( 32 ) ] . If 1 63 A = 1 - , then n is equal to ______ . 2 30",
+    "prompt": "n 1 k 3 k 7 k 15 k 31 k Let n be a positive integer. Let A = k =0 (-1) x C k [ ( 2 ) + ( 4 ) + ( 8 ) + ( 16 ) + ( 32 ) ] . If 1 63 A = 1 - , then n is equal to ______ .",
     "numericalAnswer": "6",
     "solutionSteps": [
       "Identify binomial identity: Using $\\sum_{k=0}^{n} (-1)^k {}^nC_k x^k = (1 - x)^n$, each term simplifies to $(1 - x)^n$.",
@@ -11042,7 +10709,7 @@
     ],
     "hinglishMentorNote": "Venn diagram questions mein 'none play all three' ka matlab teenon circles ka common overlapping region bilkul nahi hona chahiye ($A\\cap B\\cap C = \\phi$)!",
     "shortcutTrick": "No student plays all three $\\iff A \\cap B \\cap C = \\emptyset$ (no triple-overlap region).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-74-2021/q070_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-74-2021/q070_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q422",
@@ -11204,18 +10871,18 @@
     "yearTag": "JEE Main 2021 (17 Mar Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of lim where r is non-zero real number and [ ] denotes the greatest integer less than n -> n 2 , r or equal to r , is equal to :",
+    "prompt": "The value of $\\lim_{n \\to \\infty} \\frac{[r] + [2r] + \\dots + [nr]}{n^2}$, where $r$ is a non-zero real number and $[r]$ denotes the greatest integer less than or equal to $r$, is equal to:",
     "options": [
-      "2 r",
-      "r",
-      "2 r",
-      "0"
+      "$\\frac{r}{2}$",
+      "$r$",
+      "$2r$",
+      "$0$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
       "Identify Sandwich Theorem with GIP: Evaluate $L = \\lim_{n \\to \\infty} \\frac{[r] + [2r] + \\dots + [nr]}{n^2}$.",
       "Use $kr - 1 < [kr] \\le kr$ and sum from $k = 1$ to $n$: $r\\frac{n(n+1)}{2} - n < \\sum_{k=1}^{n} [kr] \\le r\\frac{n(n+1)}{2}$.",
-      "Divide by $n^2$: $\\frac{r}{2}\\left(1+\\frac{1}{n}\\right) - \\frac{1}{n} < \\frac{\\sum [kr]}{n^2} \\le \\frac{r}{2}\\left(1+\\frac{1}{n}\\right)$.",
+      "Divide by $n^2$: $\\frac{r}{2}\\left(1+\\frac{1}{n}\\right) - \\frac{1}{n} < \\frac{\\sum_{k=1}^{n} [kr]}{n^2} \\le \\frac{r}{2}\\left(1+\\frac{1}{n}\\right)$.",
       "Taking $n \\to \\infty$, both bounds tend to $\\frac{r}{2}$, matching Option (A)."
     ],
     "hinglishMentorNote": "GIP $[x]$ wali limit $n\\to\\infty$ par aaye toh Sandwich Theorem lagao: $[x]$ ko $x - 1 < [x] \\le x$ se bound karte hi $1/n$ wala error term zero ho jata hai!",
@@ -11267,7 +10934,8 @@
       "Given $a + d = 2021$, we get $ad - bc = 2021 - 1 = 2020$."
     ],
     "hinglishMentorNote": "$AB = B$ ($B \\neq 0$) ka matlab matrix $A$ ki ek eigenvalue $\\lambda = 1$ hai, isliye seedha $\\det(A - I) = 0$ likho aur determinant nikal lo!",
-    "shortcutTrick": "$AB = B$ ($B\\neq 0$) $\\implies \\det(A - I) = 0 \\implies \\det(A) = \\text{tr}(A) - 1$."
+    "shortcutTrick": "$AB = B$ ($B\\neq 0$) $\\implies \\det(A - I) = 0 \\implies \\det(A) = \\text{tr}(A) - 1$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-75-2021/q85-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q431",
@@ -11423,7 +11091,8 @@
       "Total occurrences $= 3 \\times 100 = 300$."
     ],
     "hinglishMentorNote": "$1$ se $1000$ tak counting karne ke bajaye $000$ se $999$ tak 3-digit pad maano—har position par $3$ exactly $100$ baar aayega, seedha $3 \\times 100 = 300$!",
-    "shortcutTrick": "From $1$ to $10^k$, any non-zero digit $1\\text{–}9$ appears $k \\cdot 10^{k-1}$ times ($3 \\cdot 10^2 = 300$)."
+    "shortcutTrick": "From $1$ to $10^k$, any non-zero digit $1\\text{–}9$ appears $k \\cdot 10^{k-1}$ times ($3 \\cdot 10^2 = 300$).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-76-2021/q082_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q437",
@@ -11445,7 +11114,7 @@
     ],
     "hinglishMentorNote": "Hyperbola $xy = \\pm 1$ par square symmetric around origin hota hai—$(a,b)$ aur $(-b,a)$ assume karte hi $ab=1$ aur $b^2-a^2=4$ se area bina angle nikale aa jata hai!",
     "shortcutTrick": "With $ab = 1$ and $b^2 - a^2 = 4$, Area $= 2(a^2 + b^2) = 2\\sqrt{4^2 + 4} = 4\\sqrt{5} \\implies \\text{Area}^2 = 80$.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-76-2021/q084_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-76-2021/q084_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q438",
@@ -12153,7 +11822,7 @@
     "yearTag": "JEE Main 2021 (24 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The probability that two randomly selected subsets of the set {1, 2, 3, 4, 5} have exactly two elements in their intersection, is: 65 65",
+    "prompt": "The probability that two randomly selected subsets of the set {1, 2, 3, 4, 5} have exactly two elements in their intersection, is:",
     "options": [
       "65 2 8",
       "65 2 7",
@@ -12222,7 +11891,7 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The image of the point (3, 5) in the line x - y + 1 = 0 , lies on : 2 2 2 2",
+    "prompt": "The image of the point (3, 5) in the line x - y + 1 = 0 , lies on :",
     "options": [
       "2 2 ( x - 2) + ( y - 4) = 4",
       "2 2 ( x - 4) + ( y - 4) = 8",
@@ -12264,7 +11933,8 @@
       "Comparing coefficients yields $c - a = d - b \\implies a - b = c - d$ (confocal conics), matching Option (B)."
     ],
     "hinglishMentorNote": "Standard JEE result yaad rakho: do central conics $\\frac{x^2}{a}+\\frac{y^2}{b}=1$ aur $\\frac{x^2}{c}+\\frac{y^2}{d}=1$ tabhi orthogonal hote hain jab woh confocal hon, yani $a - b = c - d$!",
-    "shortcutTrick": "Ellipse and hyperbola are orthogonal iff they are confocal: $a - b = c - d$."
+    "shortcutTrick": "Ellipse and hyperbola are orthogonal iff they are confocal: $a - b = c - d$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-83-2021/q068_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q471",
@@ -12276,12 +11946,12 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The statement A -> ( B -> A ) is equivalent to :",
+    "prompt": "The statement $A \\to (B \\to A)$ is equivalent to:",
     "options": [
-      "A -> ( A B )",
-      "A -> ( A B )",
-      "A -> ( A B )",
-      "A -> ( A -> B )"
+      "$A \\to (A \\land B)$",
+      "$A \\to (A \\lor B)$",
+      "$A \\to (A \\leftrightarrow B)$",
+      "$A \\to (A \\to B)$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
@@ -12414,7 +12084,8 @@
       "Using $x^3+y^3+z^3 - 3xyz = (x+y+z)(x^2+y^2+z^2 - xy - yz - zx) = 1(1 - 0) = 1$, we get $x^3+y^3+z^3 = 1 + 3(2) = 7$."
     ],
     "hinglishMentorNote": "$A$ symmetric hai toh $A^2 = I$ ka matlab $A^T A = I$ (orthogonal matrix)! Rows ka norm $1$ aur dot product $0$ rakhte hi $x^3+y^3+z^3 - 3xyz$ identity se answer 10 seconds mein aata hai.",
-    "shortcutTrick": "$A^T A = I_3 \\implies \\sum x^2 = 1,\\; \\sum xy = 0 \\implies \\sum x^3 = 1 + 3xyz = 7$."
+    "shortcutTrick": "$A^T A = I_3 \\implies \\sum x^2 = 1,\\; \\sum xy = 0 \\implies \\sum x^3 = 1 + 3xyz = 7$.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-83-2021/q85-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q477",
@@ -12816,7 +12487,7 @@
     "yearTag": "JEE Main 2021 (25 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "1 0 If P = [ 1 ] , then P 50 is: 2 1",
+    "prompt": "1 0 If P = [ 1 ] , then P 50 is:",
     "options": [
       "2 1 1 0 [ ] 25 1",
       "1 50 [ ] 0 1",
@@ -12924,7 +12595,7 @@
     "yearTag": "JEE Main 2021 (25 Jul Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "If a + b + c = 1, ab + bc + ca = 2 and abc = 3, then the value of a + b + c is equal to: 2 2",
+    "prompt": "If a + b + c = 1, ab + bc + ca = 2 and abc = 3, then the value of a + b + c is equal to:",
     "numericalAnswer": "13",
     "solutionSteps": [
       "Identify symmetric polynomial Newton sums: Given $\\sum a = 1$, $\\sum ab = 2$, $abc = 3$, find $a^4 + b^4 + c^4$.",
@@ -12987,7 +12658,7 @@
     "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the sum of an infinite GP , a , ar , ar , ar , is 15 and the sum of the squares of its each term is 150, then 2 4 6 the sum of ar , ar , ar , is: 25 9",
+    "prompt": "If the sum of an infinite GP , a , ar , ar , ar , is 15 and the sum of the squares of its each term is 150, then 2 4 6 the sum of ar , ar , ar , is:",
     "options": [
       "25 2",
       "9 2",
@@ -13099,7 +12770,7 @@
     ],
     "hinglishMentorNote": "Bhai, 3×3 matrix ki high power (2025) dekhte hi A², A³ nikal ke pattern pakdo — sirf ek entry linearly badh rahi hai!",
     "shortcutTrick": "For Aⁿ with (2,1) entry = n - 1, Aⁿ⁺⁵ - Aⁿ depends only on the difference of exponents (5), matching A⁶ - A.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-88-2021/q69-prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-88-2021/q69-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q505",
@@ -13168,7 +12839,8 @@
       "Equating 190p = 9310 gives p = 9310 / 190 = 49."
     ],
     "hinglishMentorNote": "Bhai, C(n, r) = C(n, n-r) lagate hi dono summations Vandermonde identity se seedha ²¹Cₖ ban jate hain!",
-    "shortcutTrick": "Apply Vandermonde's identity ∑ C(m, i)C(n, k-i) = C(m+n, k) to reduce Aₖ = 2·²¹Cₖ."
+    "shortcutTrick": "Apply Vandermonde's identity ∑ C(m, i)C(n, k-i) = C(m+n, k) to reduce Aₖ = 2·²¹Cₖ.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-88-2021/q85-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q508",
@@ -13345,7 +13017,13 @@
       "Adding them gives (-2b²)/(b + 1), matching Option (C)."
     ],
     "hinglishMentorNote": "Bhai, modulus |...| = 2 kholte waqt ±2 dono cases lene hote hain — sum karne par ±2 wale terms cancel hokar clean -2b²/(b+1) bachta hai!",
-    "shortcutTrick": "Area = 1 ⇒ a(b+1) + b² = ±2; sum of roots of linear pair is 2(-b²)/(b+1)."
+    "shortcutTrick": "Area = 1 ⇒ a(b+1) + b² = ±2; sum of roots of linear pair is 2(-b²)/(b+1).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-92-2021/q63-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-92-2021/q63-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-92-2021/q63-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-92-2021/q63-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q515",
@@ -13427,7 +13105,7 @@
     ],
     "hinglishMentorNote": "Bhai, [x + n] = [x] + n sirf integers n ke liye lagta hai; row subtraction R₁ - R₃ aur R₂ - R₃ se matrix turant linear in [x] ban jati hai!",
     "shortcutTrick": "Put [x] = k; row ops R₁ - R₃, R₂ - R₃ yield det(A) = 3k + 6 = 192 ⇒ k = 62 ⇒ x ∈ [62, 63).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-92-2021/q70-prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-92-2021/q70-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q518",
@@ -13476,7 +13154,7 @@
     ],
     "hinglishMentorNote": "Bhai, ((P ∨ Q) ∧ ~P) logically Q ko imply karta hai (Disjunctive Syllogism), isliye poora implication hamesha TRUE (tautology) hai — truth table se 10 second mein verify ho jata hai!",
     "shortcutTrick": "((P ∨ Q) ∧ ~P) ⇒ Q is a classic tautology (disjunctive syllogism), matching the tautological equivalence in Option (D).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-93-2021/q070_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-93-2021/q070_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q520",
@@ -13938,7 +13616,7 @@
     "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "The number of 4 -digit numbers which are neither multiple of 7 nor multiple of 3 is . 7 9 13 19",
+    "prompt": "The number of 4 -digit numbers which are neither multiple of 7 nor multiple of 3 is .",
     "numericalAnswer": "5143",
     "solutionSteps": [
       "Total 4-digit numbers from 1000 to 9999 are 9000.",
@@ -13959,7 +13637,7 @@
     "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "If = + + + , 5 5 2 + 5 3 5 4 then 160 is equal to . 7 8 10 16",
+    "prompt": "If = + + + , 5 5 2 + 5 3 5 4 then 160 is equal to .",
     "numericalAnswer": "305",
     "solutionSteps": [
       "For S = 7/5 + 9/5² + 13/5³ + 19/5⁴ + ..., numerator differences are 2, 4, 6, ... (in AP), giving k-th numerator = k² - k + 7.",
@@ -14070,7 +13748,8 @@
       "Using ∑ k² = 25×26×51/6 = 5525, sum = 4 × 5525 = 22100 = 100λ ⇒ λ = 221, Option (B)."
     ],
     "hinglishMentorNote": "Bhai, n×n matrix ke liye det(adj A) = (det A)^(n-1) hota hai, matlab 3×3 mein power 2 lagegi — aksar bacche det(A) aur det(adj A) confuse kar dete hain!",
-    "shortcutTrick": "det(A) = 1 + n ⇒ det(adj A) = (1 + n)²; ∑_{k=1}²⁵ 4k² = 4(25×26×51/6) = 22100 ⇒ λ = 221."
+    "shortcutTrick": "det(A) = 1 + n ⇒ det(adj A) = (1 + n)²; ∑_{k=1}²⁵ 4k² = 4(25×26×51/6) = 22100 ⇒ λ = 221.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-97-2022/q69-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q544",
@@ -14082,7 +13761,7 @@
     "yearTag": "JEE Main 2022 (24 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "cos -1 ( x x -5 2 -9 x +6 ) The domain of f ( x ) = log( x 2 -3 x +2) is -1 -1",
+    "prompt": "cos -1 ( x x -5 2 -9 x +6 ) The domain of f ( x ) = log( x 2 -3 x +2) is:",
     "options": [
       "-1 x [ 2 , 1 ) (2, ) - {3}",
       "-1 x [ 2 , 1 ] (2, ) - {3}",
@@ -14130,7 +13809,7 @@
     "yearTag": "JEE Main 2022 (24 Jun Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "9- x 2 9- x 2 2 alpha -1 9- x 2 8 Let Max { } = alpha and Min { . If alpha 1 + alpha 2 log e ( , then 0 x 2 5- x 0 x 2 5- x } = beta beta - 8 Max { d x 3 5- x , x } = 15 ) alpha 1 + alpha 2 is equal to ______ 3 2",
+    "prompt": "9- x 2 9- x 2 2 alpha -1 9- x 2 8 Let Max { } = alpha and Min { . If alpha 1 + alpha 2 log e ( , then 0 x 2 5- x 0 x 2 5- x } = beta - 8 Max { d x 3 5- x , x } = 15 ) alpha 1 + alpha 2 is equal to ______ 3 2",
     "numericalAnswer": "34",
     "solutionSteps": [
       "For h(x) = (9 - x²)/(5 - x) on [0, 2], h'(x) = (x - 1)(x - 9)/(5 - x)² = 0 at x = 1; testing {0, 1, 2} gives h(0)=9/5, h(1)=2, h(2)=5/3 ⇒ α = 2, β = 5/3.",
@@ -14295,7 +13974,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Let 1 = 1 = 1 , = - 1 + 2 and = + - 1 for every natural number >= 2 . Then = 1 is equal to _____ . 1 15",
+    "prompt": "Let 1 = 1 = 1 , = - 1 + 2 and = + - 1 for every natural number >= 2 . Then = 1 is equal to _____ .",
     "numericalAnswer": "27560",
     "solutionSteps": [
       "Given a₁ = 1 and aₙ = aₙ₋₁ + 2 for n ≥ 2, (aₙ) is an AP with d = 2, so aₙ = 2n - 1.",
@@ -14316,7 +13995,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "2 - 1 - 1 3 i - 1 Let = 1 0 - 1 and = - . If = , then the number of elements in the set 2 1 - 1 0 1 , 2 , , 100 : + = + is equal to _____ . 2 2",
+    "prompt": "2 - 1 - 1 3 i - 1 Let = 1 0 - 1 and = - . If = , then the number of elements in the set 2 1 - 1 0 1 , 2 , , 100 : + = + is equal to _____ .",
     "numericalAnswer": "17",
     "solutionSteps": [
       "Check A² = A for A = [[2,-1,-1],[1,0,-1],[1,-1,0]], so A is idempotent and Aⁿ = A for all n ≥ 1.",
@@ -14427,7 +14106,13 @@
       "Total integral = -52 + 52 + 52/e = 52/e, matching Option (B)."
     ],
     "hinglishMentorNote": "Bhai, [sin(πx)] ka period 2 aur [cos(2πx)] ka period 1 hai — dono ko alag-alag unke periods par integrate karke 104 length se scale karna super clean hai!",
-    "shortcutTrick": "∫₀² [sin(πx)] dx = -1 (×52 periods = -52) and ∫₀¹ e^[cos(2πx)] dx = (1+e⁻¹)/2 (×104 = 52 + 52/e) ⇒ sum = 52/e."
+    "shortcutTrick": "∫₀² [sin(πx)] dx = -1 (×52 periods = -52) and ∫₀¹ e^[cos(2πx)] dx = (1+e⁻¹)/2 (×104 = 52 + 52/e) ⇒ sum = 52/e.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q559",
@@ -14487,7 +14172,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "1 a a 1 48 2160 n Let A = 0 1 b , a , b R . If for some n N , A = 0 1 96 then n + a + b is equal to _______. 0 0 1 0 0 1 1",
+    "prompt": "1 a a 1 48 2160 n Let A = 0 1 b , a , b R . If for some n N , A = 0 1 96 then n + a + b is equal to _______.",
     "numericalAnswer": "24",
     "solutionSteps": [
       "For upper-triangular A = [[1, a, a], [0, 1, b], [0, 0, 1]], compute A² = [[1, 2a, 2a + ab], [0, 1, 2b], [0, 0, 1]].",
@@ -14754,19 +14439,19 @@
     "yearTag": "JEE Main 2022 (25 Jun Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The system of equations - + 3 - 14 = 25 - 15 + 4 - = 3 - 4 + + 3 = 4 Question: is consistent for all in the set",
+    "prompt": "The system of equations $-kx + 3y - 14z = 25$, $-15x + 4y - kz = 3$, $-4x + y + 3z = 4$ is consistent for all $k$ in the set:",
     "options": [
-      "Option A",
-      "- - 11 , 13",
-      "- - 13",
-      "- - 11 , 11"
+      "$\\mathbb{R}$",
+      "$\\mathbb{R} - \\{-11, 13\\}$",
+      "$\\mathbb{R} - \\{-13\\}$",
+      "$\\mathbb{R} - \\{-11, 11\\}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Write the determinant D of the coefficient matrix for -kx + 3y - 14z = 25, -15x + 4y - kz = 3, -4x + y + 3z = 4.",
-      "Expand D = det([[-k, 3, -14], [-15, 4, -k], [-4, 1, 3]]) = -k(12 + k) - 3(-45 - 4k) - 14(-15 + 16) = 121 - k².",
-      "For a unique (consistent) solution, D ≠ 0 ⇒ k² ≠ 121 ⇒ k ≠ ±11; checking k = ±11 via row operations shows inconsistency (parallel/non-intersecting planes).",
-      "Hence the system is consistent for all k ∈ ℝ - {-11, 11}, Option (D)."
+      "Write the determinant $D$ of the coefficient matrix for $-kx + 3y - 14z = 25$, $-15x + 4y - kz = 3$, $-4x + y + 3z = 4$.",
+      "Expand $D = \\det\\begin{pmatrix} -k & 3 & -14 \\\\ -15 & 4 & -k \\\\ -4 & 1 & 3 \\end{pmatrix} = -k(12 + k) - 3(-45 - 4k) - 14(-15 + 16) = 121 - k^2$.",
+      "For a unique (consistent) solution, $D \\neq 0 \\implies k^2 \\neq 121 \\implies k \\neq \\pm 11$; checking $k = \\pm 11$ via row operations shows inconsistency.",
+      "Hence the system is consistent for all $k \\in \\mathbb{R} - \\{-11, 11\\}$, matching Option (D)."
     ],
     "hinglishMentorNote": "Bhai, -12k aur +12k expand karte hi cancel ho jate hain aur simple 121 - k² bachta hai — bas k = ±11 par D = 0 hone par consistency zaroor verify kar lena!",
     "shortcutTrick": "Coefficient determinant D = 121 - k² ≠ 0 gives k ∈ ℝ - {-11, 11}."
@@ -14982,7 +14667,13 @@
       "Substitute h = 5/√2: Area = (25/2) / √3 = 25/(2√3), matching Option (D)."
     ],
     "hinglishMentorNote": "Bhai, jab equilateral triangle ki altitude h pata ho toh side nikalne ki zaroorat nahi — direct Area = h²/√3 formula use karo!",
-    "shortcutTrick": "Altitude h = |3+7-5|/√2 = 5/√2 ⇒ Area of equilateral Δ = h²/√3 = 25/(2√3)."
+    "shortcutTrick": "Altitude h = |3+7-5|/√2 = 5/√2 ⇒ Area of equilateral Δ = h²/√3 = 25/(2√3).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-105-2022/q63-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-105-2022/q63-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-105-2022/q63-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-105-2022/q63-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q582",
@@ -15264,7 +14955,8 @@
       "Hence Y = 5(I + 2X + 3X²) ⇒ α = 5, β = 10, γ = 15, so (α - β + γ)² = (5 - 10 + 15)² = 10² = 100."
     ],
     "hinglishMentorNote": "Bhai, X³ = 0 nilpotent matrix hai toh (I + A)⁻¹ = I - A + A² series se Y⁻¹ ko bina cofactor nikale 10 second mein invert kar sakte ho!",
-    "shortcutTrick": "Y⁻¹ = (1/5)(I - 2X + X²) with X³ = 0 ⇒ Y = 5(I + 2X + 3X²) ⇒ (5 - 10 + 15)² = 100."
+    "shortcutTrick": "Y⁻¹ = (1/5)(I - 2X + X²) with X³ = 0 ⇒ Y = 5(I + 2X + 3X²) ⇒ (5 - 10 + 15)² = 100.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-106-2022/q87-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q594",
@@ -16359,7 +16051,7 @@
     ],
     "hinglishMentorNote": "Bhai, p -> B ko ~p v B likhte hi S_1 aur S_2 bilkul identical dikh jate hain — isliye ek False aur doosra True kabhi nahi ho sakta!",
     "shortcutTrick": "Convert p -> (q v r) to (~p v q v r) to see S_1 and S_2 are logically identical.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-113-2022/q066_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-113-2022/q066_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q639",
@@ -16440,7 +16132,13 @@
       "Summing sub-integrals: $(-1)(\\frac{1}{4}) + (-1)(\\frac{1}{4}) + (-2)(\\frac{\\sqrt{17}-3}{8}) + (-3)(\\frac{5-\\sqrt{17}}{8}) = \\frac{\\sqrt{17} - 13}{8}$. Matches Option C."
     ],
     "hinglishMentorNote": "Bhai, parabola ke vertex par value 1/8 < 1 check karna zaroori hai, warna log [0, 1] mein positive integers bhi dhoondhne lagte hain!",
-    "shortcutTrick": "Solve g(x) = 0, -1, -2 in [0, 1] to locate exact GIF step jumps, then sum (value * interval width)."
+    "shortcutTrick": "Solve g(x) = 0, -1, -2 in [0, 1] to locate exact GIF step jumps, then sum (value * interval width).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q642",
@@ -16580,10 +16278,10 @@
     "hinglishMentorNote": "Bhai, f(a) + 2f(b) = f(c) + f(d) mein b ki values 1 se 5 tak rakhkar distinctness check karo — sirf b = 1, 2, 3 par 2-2 permutations milti hain!",
     "shortcutTrick": "Fix f(b) in {1..5} and count distinct pairs {f(c), f(d)} = f(a) + 2f(b); only 6 of 120 one-one maps satisfy it.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-114-2022/q71-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-114-2022/q71-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-114-2022/q71-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-114-2022/q71-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-114-2022/q71-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-114-2022/q71-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-114-2022/q71-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-114-2022/q71-opt3.webp"
     ]
   },
   {
@@ -16807,7 +16505,7 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let = = + : - 1 + >= , < 2 , + = - 1 . Then the set of all values of , for which = 2 + for some , is 1 1 1",
+    "prompt": "Let = = + : - 1 + >= , < 2 , + = - 1 . Then the set of all values of , for which = 2 + for some , is:",
     "options": [
       "1 - 2 , 2 2",
       "1 1 - , 2 4",
@@ -16824,10 +16522,10 @@
     "hinglishMentorNote": "Bhai, w = 2x + iy in S ka matlab w ka real part 2x hai, x nahi! End mein 2 se divide karna sabse common slip-up hota hai.",
     "shortcutTrick": "Find valid interval for Re(z) in S as (-sqrt(2), 1/2], then halve endpoints since Re(w) = 2x.",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-116-2022/q62-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-116-2022/q62-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-116-2022/q62-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-116-2022/q62-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-116-2022/q62-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-116-2022/q62-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-116-2022/q62-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-116-2022/q62-opt3.webp"
     ]
   },
   {
@@ -16894,19 +16592,19 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The statement -> -> is NOT equivalent to:",
+    "prompt": "The statement $(p \\to q) \\lor (p \\to r)$ is NOT equivalent to:",
     "options": [
-      "~ ->",
-      "~ -> ~",
-      "->",
-      "~ ->"
+      "$(p \\land \\sim r) \\to q$",
+      "$\\sim q \\to (\\sim r \\lor p)$",
+      "$p \\to (q \\lor r)$",
+      "$(p \\land \\sim q) \\to r$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
       "Property / Logical Equivalence: Rewrite $(p \\to q) \\lor (p \\to r) \\equiv (\\sim p \\lor q) \\lor (\\sim p \\lor r) \\equiv \\sim p \\lor q \\lor r$.",
-      "Check Option A: $(p \\land \\sim r) \\to q \\equiv \\sim(p \\land \\sim r) \\lor q \\equiv \\sim p \\lor r \\lor q$ (equivalent).",
-      "Check Option C: $p \\to (q \\lor r) \\equiv \\sim p \\lor q \\lor r$ (equivalent); Option D: $(p \\land \\sim q) \\to r \\equiv \\sim p \\lor q \\lor r$ (equivalent).",
-      "Check Option B: $\\sim q \\to (\\sim r \\lor p) \\equiv q \\lor \\sim r \\lor p$, which differs from $\\sim p \\lor q \\lor r$. Matches Option B."
+      "Check Option (A): $(p \\land \\sim r) \\to q \\equiv \\sim(p \\land \\sim r) \\lor q \\equiv \\sim p \\lor r \\lor q$ (equivalent).",
+      "Check Option (C): $p \\to (q \\lor r) \\equiv \\sim p \\lor q \\lor r$ (equivalent); Option (D): $(p \\land \\sim q) \\to r \\equiv \\sim p \\lor q \\lor r$ (equivalent).",
+      "Check Option (B): $\\sim q \\to (\\sim r \\lor p) \\equiv q \\lor \\sim r \\lor p$, which differs from $\\sim p \\lor q \\lor r$. Matches Option (B)."
     ],
     "hinglishMentorNote": "Bhai, har implication X -> Y ko ~X v Y mein badal do — ~p v q v r ke alawa jo bhi expression aaye wahi non-equivalent answer hoga!",
     "shortcutTrick": "Convert every option using A -> B = ~A v B and compare directly against (~p v q v r)."
@@ -17065,7 +16763,7 @@
     "yearTag": "JEE Main 2022 (29 Jul Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "If denotes the greatest integer <= , then number of points, at which the function = 4 2 + 3 + 1 9 + - 12 + 20 is not differentiable in the open interval - 20 , 20 , is ______. 2 3 2 2",
+    "prompt": "If denotes the greatest integer <= , then number of points, at which the function = 4 2 + 3 + 1 9 + - 12 + 20 is not differentiable in the open interval - 20 , 20 , is ______.",
     "numericalAnswer": "79",
     "solutionSteps": [
       "Property / Non-Differentiability of GIF & Modulus: $f(x) = 4|2x + 3| + 9[x + \\frac{1}{2}] - 12[x + 20]$ on $(-20, 20)$.",
@@ -17113,19 +16811,19 @@
     "yearTag": "JEE Main 2022 (29 Jun Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "2 sin -1 ( 4 x 2 1 -1 ) The domain of the function cos -1 ( pi ) is",
+    "prompt": "The domain of the function $\\cos^{-1}\\left(\\frac{2\\sin^{-1}\\left(\\frac{1}{4x^2 - 1}\\right)}{\\pi}\\right)$ is:",
     "options": [
-      "( - , - 1 ] [ 1 , ) {0} 2 2",
-      "( - , - 1 ] [ 1 , ) 2 2",
-      "2 2 1 1 ( - , - ) ( , ) {0} 2 2",
-      "2 2 1 1 R - { - 2 , 2 }"
+      "$(-\\infty, -\\frac{1}{\\sqrt{2}}] \\cup [\\frac{1}{\\sqrt{2}}, \\infty) \\cup \\{0\\}$",
+      "$(-\\infty, -\\frac{1}{\\sqrt{2}}] \\cup [\\frac{1}{\\sqrt{2}}, \\infty)$",
+      "$(-\\infty, -\\frac{1}{\\sqrt{2}}) \\cup (\\frac{1}{\\sqrt{2}}, \\infty) \\cup \\{0\\}$",
+      "$\\mathbb{R} - \\{-\\frac{1}{2}, \\frac{1}{2}\\}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
       "Property / Composite Function Domain: $f(x) = \\cos^{-1}\\left(\\frac{2\\sin^{-1}(1/(4x^2 - 1))}{\\pi}\\right)$.",
       "For $\\sin^{-1}\\left(\\frac{1}{4x^2 - 1}\\right)$ to be defined, we need $-1 \\le \\frac{1}{4x^2 - 1} \\le 1 \\iff |4x^2 - 1| \\ge 1$.",
       "Case 1: $4x^2 - 1 \\ge 1 \\implies x^2 \\ge \\frac{1}{2} \\implies x \\in (-\\infty, -\\frac{1}{\\sqrt{2}}] \\cup [\\frac{1}{\\sqrt{2}}, \\infty)$. Case 2: $4x^2 - 1 \\le -1 \\implies x^2 \\le 0 \\implies x = 0$.",
-      "Whenever $\\sin^{-1}(u)$ is defined, $\\frac{2}{\\pi}\\sin^{-1}(u) \\in [-1, 1]$, so $\\cos^{-1}$ is automatically valid. Domain is $(-\\infty, -\\frac{1}{\\sqrt{2}}] \\cup [\\frac{1}{\\sqrt{2}}, \\infty) \\cup \\{0\\}$. Matches Option A."
+      "Whenever $\\sin^{-1}(u)$ is defined, $\\frac{2}{\\pi}\\sin^{-1}(u) \\in [-1, 1]$, so $\\cos^{-1}$ is automatically valid. Domain is $(-\\infty, -\\frac{1}{\\sqrt{2}}] \\cup [\\frac{1}{\\sqrt{2}}, \\infty) \\cup \\{0\\}$. Matches Option (A)."
     ],
     "hinglishMentorNote": "Bhai, 4x^2 - 1 <= -1 solve karne par x^2 <= 0 se x = 0 ek isolated point aata hai — students aksar {0} chhod dete hain aur Option B tick kar dete hain!",
     "shortcutTrick": "|4x^2 - 1| >= 1 splits into 4x^2 - 1 >= 1 and 4x^2 - 1 <= -1 (which gives the isolated point x = 0)."
@@ -17510,10 +17208,10 @@
     "difficulty": "Moderate",
     "prompt": "Statement -> -> is logically equivalent to",
     "options": [
-      "-> ->",
-      "->",
-      "-> ->",
-      "->"
+      "𝑃 ⇒ 𝑅 ∨ 𝑄 ⇒ 𝑅",
+      "𝑃 ∧ 𝑅 ⇒ 𝑄",
+      "𝑃 ⇒ 𝑅 ∧ 𝑄 ⇒ 𝑅",
+      "𝑃 ∨ 𝑅 ⇒ 𝑄"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -17642,19 +17340,19 @@
     "yearTag": "JEE Main 2023 (06 Apr Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "3 - 3 - 3 Let = : + 3 + + 4 <= 3 , = : 3 = 1 < 3 , where [ ] denotes greatest 10 integer function. Then,",
+    "prompt": "Let $A = \\{x \\in \\mathbb{R} : [x + 3] + [x + 4] \\le 3\\}$ and $B = \\left\\{x \\in \\mathbb{R} : 3^x\\left(\\sum_{r=1}^\\infty \\frac{3}{10^r}\\right)^{x-3} < 3^{-3x}\\right\\}$, where $[\\cdot]$ denotes the greatest integer function. Then:",
     "options": [
-      ", !=",
-      "=",
-      ", !=",
-      "="
+      "$A \\subset B,\\; A \\neq B$",
+      "$A \\cap B = \\phi$",
+      "$B \\subset A,\\; A \\neq B$",
+      "$A = B$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
       "Property / Set Equality Comparison: Simplify $A = \\{x \\in \\mathbb{R} : [x + 3] + [x + 4] \\le 3\\}$ using $[x + k] = [x] + k$ for $k \\in \\mathbb{Z}$.",
       "Thus $2[x] + 7 \\le 3 \\implies [x] \\le -2 \\implies x < -1$, so $A = (-\\infty, -1)$.",
       "In $B = \\{x \\in \\mathbb{R} : 3^x\\left(\\sum_{r=1}^\\infty \\frac{3}{10^r}\\right)^{x-3} < 3^{-3x}\\}$, sum the infinite GP: $\\sum_{r=1}^\\infty \\frac{3}{10^r} = \\frac{3/10}{1 - 1/10} = \\frac{1}{3}$.",
-      "Inequality becomes $3^x \\cdot 3^{3 - x} < 3^{-3x} \\implies 3^3 < 3^{-3x} \\implies 3 < -3x \\implies x < -1$, so $B = (-\\infty, -1) = A$. Matches Option D."
+      "Inequality becomes $3^x \\cdot 3^{3 - x} < 3^{-3x} \\implies 3^3 < 3^{-3x} \\implies 3 < -3x \\implies x < -1$, so $B = (-\\infty, -1) = A$. Matches Option (D)."
     ],
     "hinglishMentorNote": "Bhai, [x] <= -2 ka solution x <= -2 nahi balki x < -1 hota hai (kyunki x = -1.5 ka GIF bhi -2 hai)! Yahi point A = B match karwata hai.",
     "shortcutTrick": "Use [x] <= k <=> x < k + 1 for A = (-inf, -1), and sum GP = 1/3 for B = (-inf, -1)."
@@ -17849,7 +17547,8 @@
       "Centre of locus is $C(\\frac{2}{5}, \\frac{4}{5})$; distance $CP = \\sqrt{(1 - \\frac{2}{5})^2 + (2 - \\frac{4}{5})^2} = \\sqrt{\\frac{9}{25} + \\frac{36}{25}} = \\frac{3\\sqrt{5}}{5}$. Matches Option A."
     ],
     "hinglishMentorNote": "Bhai, agar Q circle par ghoomta hai aur R, PQ ko 3:2 mein divide karta hai, toh R ke locus ka centre bhi O(0,0) aur P(1,2) ko 3:2 mein divide karega!",
-    "shortcutTrick": "Centre of locus C divides P(1,2) and circle centre O(0,0) in 3:2 => C = (2/5, 4/5), and |CP| = (3/5)|OP| = 3*sqrt(5)/5."
+    "shortcutTrick": "Centre of locus C divides P(1,2) and circle centre O(0,0) in 3:2 => C = (2/5, 4/5), and |CP| = (3/5)|OP| = 3*sqrt(5)/5.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-126-2023/q067_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q699",
@@ -17861,19 +17560,19 @@
     "yearTag": "JEE Main 2023 (10 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The statement ~ ~ is equivalent to",
+    "prompt": "The statement $\\sim[p \\lor (\\sim(p \\land q))]$ is equivalent to:",
     "options": [
-      "~",
-      "~",
-      "~",
-      "~"
+      "$\\sim p \\lor (p \\land q)$",
+      "$\\sim p \\land (p \\land q)$",
+      "$p \\land (\\sim p \\lor q)$",
+      "$\\sim p \\lor (\\sim p \\land q)$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
       "Property / De Morgan & Logical Equivalence: Simplify $\\sim[p \\lor (\\sim(p \\land q))]$.",
       "Applying De Morgan's Law over $\\lor$: $\\sim p \\land \\sim(\\sim(p \\land q))$.",
-      "By Double Negation and Associativity: $\\sim p \\land (p \\land q) \\equiv (\\sim p \\land p) \\land q$ (a contradiction, matching Option B).",
-      "Thus the statement is equivalent to $\\sim p \\land (p \\land q)$ (always False). Matches Option B."
+      "By Double Negation and Associativity: $\\sim p \\land (p \\land q) \\equiv (\\sim p \\land p) \\land q$ (a contradiction, matching Option (B)).",
+      "Thus the statement is equivalent to $\\sim p \\land (p \\land q)$ (always False). Matches Option (B)."
     ],
     "hinglishMentorNote": "Bhai, De Morgan lagate hi double negation kat jata hai aur (~p ^ p) ^ q banta hai — jo hamesha False (contradiction) hota hai!",
     "shortcutTrick": "Apply ~(A v ~B) = ~A ^ B to get ~p ^ (p ^ q), which collapses via (~p ^ p) = F."
@@ -18155,7 +17854,7 @@
     "yearTag": "JEE Main 2023 (11 Apr Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "0 1 2 3 Let = 0 3 , where , . If = and the positive value of belongs to the interval ( - 1 , ] , 1 0 where , then is equal to ____. 2 6",
+    "prompt": "0 1 2 3 Let = 0 3 , where , . If = and the positive value of belongs to the interval ( - 1 , ] , 1 0 where , then is equal to ____.",
     "numericalAnswer": "2",
     "solutionSteps": [
       "Matrix power identity: Given A = [[0,1,2],[a,0,3],[1,c,0]] and A^3 = A, compute A^2 = [[a+2, 2c, 3],[3, a+3c, 2a],[ac, 1, 2+3c]].",
@@ -18213,33 +17912,6 @@
     ],
     "hinglishMentorNote": "Bhai, x = -2xy mein dono side se x cancel mat karna, warna x = 0 wale solutions (z = 0 aur z = i) miss ho jayenge!",
     "shortcutTrick": "Never cancel x in x(1 + 2y) = 0; always split into two branches x = 0 and y = -1/2."
-  },
-  {
-    "id": "jee-math-sets-relations-q714",
-    "track": "JEE",
-    "subject": "Mathematics",
-    "chapterId": "jee-math-sets-relations",
-    "chapterName": "Sets, Relations & Functions",
-    "ncertRef": "Official JEE Main 2023 (13 Apr Shift 2) · Q714",
-    "yearTag": "JEE Main 2023 (13 Apr Shift 2)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "The statement ~ ~ ~ ~ is equivalent to _ _ _ _ _",
-    "options": [
-      "~",
-      "~ ~",
-      "~",
-      "Option D"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "Boolean / Propositional logic equivalence: Simplify S = (p ∧ ~q) ∨ (~p ∧ q) ∨ (~p ∧ ~q).",
-      "Factoring ~p from the last two terms: (~p ∧ q) ∨ (~p ∧ ~q) ≡ ~p ∧ (q ∨ ~q) ≡ ~p ∧ T ≡ ~p.",
-      "Now S ≡ (p ∧ ~q) ∨ ~p ≡ (p ∨ ~p) ∧ (~q ∨ ~p) ≡ T ∧ (~p ∨ ~q) ≡ ~p ∨ ~q.",
-      "Therefore, Option (B) [~p ∨ ~q] is correct."
-    ],
-    "hinglishMentorNote": "Bhai, truth table se bhi kar sakte ho, par (~p ∧ q) ∨ (~p ∧ ~q) = ~p dekh lena ek second mein poora expression collapse kar deta hai!",
-    "shortcutTrick": "Use absorption/distributive laws: (~p ∧ q) ∨ (~p ∧ ~q) = ~p, then (p ∧ ~q) ∨ ~p = ~p ∨ ~q."
   },
   {
     "id": "jee-math-sets-relations-q715",
@@ -18545,7 +18217,7 @@
     "yearTag": "JEE Main 2023 (24 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The value of = 0 is 45 44",
+    "prompt": "The value of = 0 is:",
     "options": [
       "45 23",
       "44 23",
@@ -18574,10 +18246,10 @@
     "difficulty": "Moderate",
     "prompt": "The compound statement ~ ~ -> ~ ~ is equivalent to",
     "options": [
-      "~ ~",
-      "~",
-      "~ ~",
-      "~"
+      "~ 𝑃 ∨ 𝑄 ∧ ~ 𝑄 ∨ 𝑃",
+      "~ 𝑄 ∨ 𝑃",
+      "~ 𝑃 ∨ 𝑄 ∧ ~ 𝑄",
+      "~ 𝑃 ∨ 𝑄"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -18588,7 +18260,7 @@
     ],
     "hinglishMentorNote": "Bhai, (P ∧ Q) ∨ (~P ∧ ~Q) ka matlab hai P aur Q ki truth value same hai (biconditional P ⇔ Q)—yeh pehchan lo toh option turant match hota hai!",
     "shortcutTrick": "Check the 4 truth rows of (P, Q): the formula is True iff P and Q match, which is (~P ∨ Q) ∧ (~Q ∨ P).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-133-2023/q066_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-133-2023/q066_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q729",
@@ -18700,8 +18372,8 @@
     "optionImages": [
       "/jee_main_pyqs_imgs/jee-main-133-2023/q77-opt0.png",
       "/jee_main_pyqs_imgs/jee-main-133-2023/q77-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-133-2023/q77-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-133-2023/q77-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-133-2023/q77-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-133-2023/q77-opt3.webp"
     ]
   },
   {
@@ -18730,7 +18402,7 @@
     ],
     "hinglishMentorNote": "Bhai, dhyaan rakhna: continuous sample space mein P(A) = 0 par bhi A non-empty ho sakta hai, par NCERT finite equally-likely model mein (S1) aur (S2) dono true maane gaye the!",
     "shortcutTrick": "In finite classical probability spaces with P({ω}) > 0 for all ω ∈ Ω, P(A)=0 ⇔ A=φ and P(A)=1 ⇔ A=Ω.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-133-2023/q080_prompt.png"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-133-2023/q080_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q734",
@@ -18784,7 +18456,7 @@
     "yearTag": "JEE Main 2023 (30 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If = , then + + . + 4 2 - 16 + 15 1 2 25 is equal to: 51 49",
+    "prompt": "If = , then + + . + 4 2 - 16 + 15 1 2 25 is equal to:",
     "options": [
       "4 2 - 16 + 15 1 2 51 144",
       "49 138",
@@ -18838,19 +18510,19 @@
     "yearTag": "JEE Main 2023 (30 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let = , = != 0 and - d Adj = 0 . Then 2",
+    "prompt": "Let $A = \\begin{pmatrix} m & n \\\\ p & q \\end{pmatrix}$, $d = |A| \\neq 0$ and $|A - d(\\text{adj } A)| = 0$. Then:",
     "options": [
-      "2 1 + = + 2",
-      "2 1 + = + 2",
-      "2 1 + = 2 + 2",
-      "2 1 + = 2 + 2"
+      "$(1 + d)^2 = (m + q)^2$",
+      "$1 + d^2 = (m + q)^2$",
+      "$(1 + d)^2 = m^2 + q^2$",
+      "$1 + d^2 = m^2 + q^2$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "2x2 matrix & adjoint identity: For A = [[m, n], [p, q]] with d = det(A) = mq - np ≠ 0, adj(A) = [[q, -n], [-p, m]].",
-      "Compute A - d·adj(A) = [[m - dq, n(1 + d)], [p(1 + d), q - dm]].",
-      "Setting det(A - d·adj(A)) = 0 gives (m - dq)(q - dm) - np(1 + d)^2 = 0. Substitute np = mq - d.",
-      "Simplifying mq(1 + d^2) - (m^2 + q^2)d - (mq - d)(1 + d)^2 = 0 reduces to d[(1 + d)^2 - (m + q)^2] = 0; since d ≠ 0, (1 + d)^2 = (m + q)^2, matching Option (A)."
+      "For $A = \\begin{pmatrix} m & n \\\\ p & q \\end{pmatrix}$ with $d = \\det(A) = mq - np \\neq 0$, $\\text{adj}(A) = \\begin{pmatrix} q & -n \\\\ -p & m \\end{pmatrix}$.",
+      "Compute $A - d\\cdot\\text{adj}(A) = \\begin{pmatrix} m - dq & n(1 + d) \\\\ p(1 + d) & q - dm \\end{pmatrix}$.",
+      "Setting $\\det(A - d\\cdot\\text{adj}(A)) = 0$ gives $(m - dq)(q - dm) - np(1 + d)^2 = 0$. Substitute $np = mq - d$.",
+      "Simplifying $mq(1 + d^2) - (m^2 + q^2)d - (mq - d)(1 + d)^2 = 0$ reduces to $d[(1 + d)^2 - (m + q)^2] = 0$; since $d \\neq 0$, $(1 + d)^2 = (m + q)^2$, matching Option (A)."
     ],
     "hinglishMentorNote": "Bhai, d ≠ 0 diya hai matlab d ko end mein cancel kar sakte ho—aur yaad rakho kisi 2×2 matrix X ke liye det(X) = 0 matlab uska trace relation eigenvalues se bhi fast check ho sakta hai!",
     "shortcutTrick": "Use the Cayley-Hamilton / trace identity for 2x2 matrices: det(A - d·adj(A)) = 0 reduces directly to d[(1 + d)^2 - (m + q)^2] = 0."
@@ -19348,7 +19020,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the mirror image of the point ( 3 , 4 , 9 ) in the line = = is , , , then 14 + + is: 3 2 1",
+    "prompt": "If the mirror image of the point ( 3 , 4 , 9 ) in the line = = is , , , then 14 + + is:",
     "options": [
       "102",
       "2 1 138",
@@ -19396,7 +19068,7 @@
     "yearTag": "JEE Main 2024 (01 Feb Shift 2)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Let : 0 , -> and = . If 2 = 4 + 5 12 , then = 1 2 is equal to: 0 2 2 2",
+    "prompt": "Let : 0 , -> and = . If 2 = 4 + 5 12 , then = 1 2 is equal to:",
     "numericalAnswer": "219",
     "solutionSteps": [
       "Leibniz integral differentiation: Given F(x) = ∫_0^x t f(t) dt and F(x^2) = x^4 + x^5.",
@@ -19974,7 +19646,7 @@
     "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "x + y + z = 4, The values of m , n , for which the system of equations 2 x + 5 y + 5 z = 17, has infinitely many solutions, x + 2 y + m z = n satisfy the equation: 2 2 2 2",
+    "prompt": "x + y + z = 4, The values of m , n , for which the system of equations 2 x + 5 y + 5 z = 17, has infinitely many solutions, x + 2 y + m z = n satisfy the equation:",
     "options": [
       "2 2 m + n - mn = 39",
       "2 2 m + n - m - n = 46",
@@ -20988,19 +20660,19 @@
     "yearTag": "JEE Main 2024 (09 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "x Let ' 2 x '' 0 1 - ( y ( t )) dt = 0 y ( t ) dt , 0 <= x <= 3, y >= 0, y (0) = 0 . Then at x = 2, y + y + 1 is equal to",
+    "prompt": "Let $\\int_0^x \\sqrt{1 - (y'(t))^2}\\,dt = \\int_0^x y(t)\\,dt$, $0 \\le x \\le 3$, $y \\ge 0$, $y(0) = 0$. Then at $x = 2$, $y'' + y + 1$ is equal to:",
     "options": [
-      "1",
-      "2",
-      "2",
-      "1/2"
+      "$1$",
+      "$2$",
+      "$\\sqrt{2}$",
+      "$\\frac{1}{2}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Differentiating int_0^x sqrt(1 - (y'(t))^2) dt = int_0^x y(t) dt w.r.t. x using Leibniz rule gives sqrt(1 - (y'(x))^2) = y(x).",
-      "Squaring yields (y')^2 + y^2 = 1; separating variables with y(0) = 0 and y >= 0 on [0, 3] gives y(x) = sin(x).",
-      "For y(x) = sin(x), y''(x) = -sin(x), so y''(x) + y(x) = 0 identically for all x.",
-      "Hence at x = 2, y'' + y + 1 = 0 + 1 = 1, matching Option A."
+      "Differentiating $\\int_0^x \\sqrt{1 - (y'(t))^2}\\,dt = \\int_0^x y(t)\\,dt$ w.r.t. $x$ using Leibniz rule gives $\\sqrt{1 - (y'(x))^2} = y(x)$.",
+      "Squaring yields $(y')^2 + y^2 = 1$; separating variables with $y(0) = 0$ and $y \\ge 0$ on $[0, 3]$ gives $y(x) = \\sin x$.",
+      "For $y(x) = \\sin x$, $y''(x) = -\\sin x$, so $y''(x) + y(x) = 0$ identically for all $x$.",
+      "Hence at $x = 2$, $y'' + y + 1 = 0 + 1 = 1$, matching Option (A)."
     ],
     "hinglishMentorNote": "Bhai, (y')^2 + y^2 = 1 aur y(0) = 0 dekhte hi turant y = sin x strike hona chahiye—aur sin x ke liye y'' + y = 0 toh x=2 ki value bhi nahi chahiye!",
     "shortcutTrick": "Differentiate both sides: y^2 + (y')^2 = 1 => 2y'(y + y'') = 0 => y'' + y = 0."
@@ -21282,19 +20954,19 @@
     "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let = and = . Then : ( 4 ! ) 3 ! ( 5 ! ) 4 !",
+    "prompt": "Let $\\alpha = \\frac{(4!)!}{(4!)^{3!}}$ and $\\beta = \\frac{(5!)!}{(5!)^{4!}}$. Then:",
     "options": [
-      "N and N",
-      "N and N",
-      "N and N",
-      "N and N"
+      "$\\alpha \\in \\mathbb{N}$ and $\\beta \\notin \\mathbb{N}$",
+      "$\\alpha \\notin \\mathbb{N}$ and $\\beta \\in \\mathbb{N}$",
+      "$\\alpha \\in \\mathbb{N}$ and $\\beta \\in \\mathbb{N}$",
+      "$\\alpha \\notin \\mathbb{N}$ and $\\beta \\notin \\mathbb{N}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Here alpha = (4!)! / (4!)^{3!} = 24! / 24^6 and beta = (5!)! / (5!)^{4!} = 120! / 120^{24}.",
-      "Recall the combinatorial fact that (nk)! / ((n!)^k · k!) counts partitions into equal groups; even more directly, check prime exponents using Legendre's formula.",
-      "In 24!, v_2(24!) = 22 >= 18 and v_3(24!) = 10 >= 6, so alpha in N; in 120!, v_2(120!) = 116 >= 72, v_3(120!) = 58 >= 24, and v_5(120!) = 28 >= 24, so beta in N.",
-      "Hence both alpha in N and beta in N, matching Option C."
+      "Here $\\alpha = \\frac{(4!)!}{(4!)^{3!}} = \\frac{24!}{24^6}$ and $\\beta = \\frac{(5!)!}{(5!)^{4!}} = \\frac{120!}{120^{24}}$.",
+      "Recall the combinatorial fact that $\\frac{(nk)!}{(n!)^k \\cdot k!}$ counts partitions into equal groups; even more directly, check prime exponents using Legendre's formula.",
+      "In $24!$, $v_2(24!) = 22 \\ge 18$ and $v_3(24!) = 10 \\ge 6$, so $\\alpha \\in \\mathbb{N}$; in $120!$, $v_2(120!) = 116 \\ge 72$, $v_3(120!) = 58 \\ge 24$, and $v_5(120!) = 28 \\ge 24$, so $\\beta \\in \\mathbb{N}$.",
+      "Hence both $\\alpha \\in \\mathbb{N}$ and $\\beta \\in \\mathbb{N}$, matching Option (C)."
     ],
     "hinglishMentorNote": "Bhai, jab bhi factorials ki divisibility check karni ho, Legendre's formula se prime exponents check kar lo—ya multinomial group-division concept socho!",
     "shortcutTrick": "Use Legendre's formula v_p(n!) = sum [n/p^k] on prime factors of the denominator."
@@ -21336,7 +21008,7 @@
     "yearTag": "JEE Main 2024 (27 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let R be the interior region between the lines 3 x - y + 1 = 0 and x + 2 y - 5 = 0 containing the origin. The set 2 of all values of , for which the points a , a + 1 lie in R , is : 1 1",
+    "prompt": "Let R be the interior region between the lines 3 x - y + 1 = 0 and x + 2 y - 5 = 0 containing the origin. The set 2 of all values of , for which the points a , a + 1 lie in R , is :",
     "options": [
       "1 - 3 , - 1 - , 1 3",
       "1 - 3 , 0 , 1 3",
@@ -21406,10 +21078,10 @@
     "hinglishMentorNote": "Bhai, composite f(g(x)) ke domain mein sirf g ka domain check karke mat chhodna—f ke excluded points ke liye g(x) != -1/2 bhi zaroor check karo!",
     "shortcutTrick": "|x| + x is always >= 0, so (|x|+1)/(2x+5) = -1/2 has no solution; domain(f o g) = domain(g).",
     "optionImages": [
-      "/jee_main_pyqs_imgs/jee-main-156-2024/q71-opt0.png",
-      "/jee_main_pyqs_imgs/jee-main-156-2024/q71-opt1.png",
-      "/jee_main_pyqs_imgs/jee-main-156-2024/q71-opt2.png",
-      "/jee_main_pyqs_imgs/jee-main-156-2024/q71-opt3.png"
+      "/jee_main_pyqs_imgs/jee-main-156-2024/q71-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-156-2024/q71-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-156-2024/q71-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-156-2024/q71-opt3.webp"
     ]
   },
   {
@@ -21533,7 +21205,8 @@
       "For integers alpha, beta, (alpha - beta)(alpha + beta) = 16 with same parity gives factors (2, 8) => alpha = 5 (and beta = +-3), matching Option B."
     ],
     "hinglishMentorNote": "Bhai, |kA| = k^n |A| mein order n = 3 bhool kar 2^3 ki jagah 2 mat likh dena—aur alpha^2 - beta^2 = 16 mein factors ki parity same honi chahiye!",
-    "shortcutTrick": "|2A|^3 = (2^3 |A|)^3 = 2^9 |A|^3 = 2^{21} => |A| = 2^4 = 16; solve (alpha-beta)(alpha+beta) = 16."
+    "shortcutTrick": "|2A|^3 = (2^3 |A|)^3 = 2^9 |A|^3 = 2^{21} => |A| = 2^4 = 16; solve (alpha-beta)(alpha+beta) = 16.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-157-2024/q69-prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q845",
@@ -22569,7 +22242,14 @@
       "Major segment area = pi - (pi/4 - 1/2) = 3pi/4 + 1/2, so |alpha - beta| = (3pi/4 + 1/2) - (pi/4 - 1/2) = 1 + pi/2, matching Option A."
     ],
     "hinglishMentorNote": "Bhai, dono parts ka area difference |alpha - beta| = (pi r^2 - A_minor) - A_minor = pi r^2 - 2 A_minor hota hai—circle ki total area mein se 2x minor segment ghatao!",
-    "shortcutTrick": "|alpha - beta| = pi r^2 - 2·(1/2)r^2(theta - sin theta) = r^2(pi - theta + sin theta) = pi/2 + 1."
+    "shortcutTrick": "|alpha - beta| = pi r^2 - 2·(1/2)r^2(theta - sin theta) = r^2(pi - theta + sin theta) = pi/2 + 1.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-164-2025/q019_prompt.webp",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-164-2025/q19-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-164-2025/q19-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-164-2025/q19-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-164-2025/q19-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q887",
@@ -22761,7 +22441,8 @@
       "Smaller area = 25pi/4 - 1/2; larger area = 25pi - (25pi/4 - 1/2) = (1/4)(75pi + 2), so b = 75, c = 2, and b + c = 77."
     ],
     "hinglishMentorNote": "Bhai, A(-3, 4) aur B(4, 3) origin par 90 deg banate hain—integration karne ke bajaye sector + triangle geometry se 30 second mein exact area aata hai!",
-    "shortcutTrick": "OA perp OB => sector area is pi r^2 / 4; subtract triangle OAB (25/2) and add triangle VAB (12) for smaller region."
+    "shortcutTrick": "OA perp OB => sector area is pi r^2 / 4; subtract triangle OAB (25/2) and add triangle VAB (12) for smaller region.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-165-2025/q025_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q895",
@@ -22815,7 +22496,8 @@
       "Hence Statement I is true and Statement II is false, matching Option B."
     ],
     "hinglishMentorNote": "Bhai, (x, y) R (a, b) ka seedha matlab hai y = b—jo x-axis ke parallel line hoti hai, y = x ke nahi!",
-    "shortcutTrick": "Equality of second coordinates gives horizontal equivalence classes y = b (parallel to x-axis)."
+    "shortcutTrick": "Equality of second coordinates gives horizontal equivalence classes y = b (parallel to x-axis).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-166-2025/q003_prompt.webp"
   },
   {
     "id": "jee-math-sets-relations-q897",
@@ -22856,10 +22538,10 @@
     "difficulty": "Moderate",
     "prompt": "Let the point A divide the line segment joining the points P (-1, -1, 2) and Q (5, 5, 10) internally in the ratio -> -> -> -> r : 1(r > 0) . If O is the origin and (OQ OA) - 1 5 |OP x OA| 2 = 10 , then the value of r is :",
     "options": [
-      "7",
+      "√7",
       "14",
       "3",
-      "7"
+      "7 x 2 y 2 1"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -23205,7 +22887,13 @@
       "Thus $AB = OB$, making $\\angle OAB = 30^\\circ$ and $\\angle OBA = 120^\\circ$—an obtuse-angled isosceles triangle (Option B)."
     ],
     "hinglishMentorNote": "Complex numbers mein $|z_1| = \\sqrt{3}|z_2|$ aur angle $30^\\circ$ dekh ke turant $1 : \\sqrt{3} : 1$ ($30^\\circ\\text{-}120^\\circ\\text{-}30^\\circ$) isosceles triangle yaad aana chahiye!",
-    "shortcutTrick": "Side ratio $OB : OA = 1 : \\sqrt{3}$ with included angle $30^\\circ$ always forms a $30^\\circ\\text{-}120^\\circ\\text{-}30^\\circ$ obtuse isosceles triangle."
+    "shortcutTrick": "Side ratio $OB : OA = 1 : \\sqrt{3}$ with included angle $30^\\circ$ always forms a $30^\\circ\\text{-}120^\\circ\\text{-}30^\\circ$ obtuse isosceles triangle.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-169-2025/q1-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-169-2025/q1-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-169-2025/q1-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-169-2025/q1-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q912",
@@ -23617,7 +23305,7 @@
     "yearTag": "JEE Main 2025 (29 Jan Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Let S = { m Z : A m 2 + A m = 3I - A -6 2 -1 } , where A = [ ] . Then n(S) is equal to ______. 1 0",
+    "prompt": "Let S = { m Z : A m 2 + A m = 3I - A -6 2 -1 } , where A = [ ] . Then n(S) is equal to ______.",
     "numericalAnswer": "2",
     "solutionSteps": [
       "For $A = \\begin{bmatrix} 2 & -1 \\\\ 1 & 0 \\end{bmatrix}$, the characteristic equation is $\\lambda^2 - 2\\lambda + 1 = 0 \\implies (A - I)^2 = 0$.",
@@ -23700,7 +23388,13 @@
       "Solving $9k^2 - 9k + 2 = 0$ gives $k = \\frac{1}{3}$ (rejected since $m = -\\frac{1}{3} < 0$) or $k = \\frac{2}{3}$, so $\\lambda = \\frac{k}{1-k} = 2$ (Option A)."
     ],
     "hinglishMentorNote": "Bade bhai warning: $9k^2 - 9k + 2 = 0$ se $k = \\frac{1}{3}$ aur $\\frac{2}{3}$ dono aate hain, par $k = \\frac{1}{3}$ ke liye point $M$ segment $OB$ ke bahar chala jaata hai—isliye $5/2$ trap option hai!",
-    "shortcutTrick": "Always verify $0 \\le m \\le 1$ on segment $OB$; here $k(1-k) = \\frac{2}{9}$ with $k \\ge \\frac{1}{2}$ leaves only $k = \\frac{2}{3} \\implies \\lambda = 2$."
+    "shortcutTrick": "Always verify $0 \\le m \\le 1$ on segment $OB$; here $k(1-k) = \\frac{2}{9}$ with $k \\ge \\frac{1}{2}$ leaves only $k = \\frac{2}{3} \\implies \\lambda = 2$.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-172-2025/q6-opt0.png",
+      "/jee_main_pyqs_imgs/jee-main-172-2025/q6-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-172-2025/q6-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-172-2025/q6-opt3.webp"
+    ]
   },
   {
     "id": "jee-math-sets-relations-q931",

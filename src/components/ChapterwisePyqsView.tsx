@@ -23,6 +23,7 @@ import { FEATURE_ICONS } from '../assets/featureIcons';
 import { OFFICIAL_NEET_PAPERS, OfficialPaper } from '../data/officialPapers';
 import { JEE_MAIN_PAPERS } from '../data/jeeMainPapers';
 import { ExamStreamType } from './ExamGoalViews';
+import { useBackHandler } from '../lib/backNavigation';
 import {
   ChapterInfo,
   ExamTrack,
@@ -110,6 +111,31 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
   const [selectedChapterIds, setSelectedChapterIds] = useState<string[]>([]);
   const [loadingId, setLoadingId] = useState<string | null>(null);
   const [loadedPreviewQs, setLoadedPreviewQs] = useState<Question[] | null>(null);
+  const [visibleAllCount, setVisibleAllCount] = useState(50);
+
+  useBackHandler(
+    true,
+    () => {
+      if (searchOpen) {
+        setSearchOpen(false);
+        return true;
+      }
+      if (selectedChapter) {
+        setSelectedChapter(null);
+        setLoadedPreviewQs(null);
+        return true;
+      }
+      if (selectedSubject) {
+        setSelectedSubject(null);
+        setSelectMode(false);
+        setSelectedChapterIds([]);
+        return true;
+      }
+      onBack();
+      return true;
+    },
+    20
+  );
 
   const subjectList = useMemo(() => getSubjectsForStream(activeStream), [activeStream]);
 
@@ -149,6 +175,7 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
   const handleOpenChapterDetail = async (ch: ChapterInfo) => {
     setSelectedChapter(ch);
     setChapterTab('overview');
+    setVisibleAllCount(50);
     setLoadedPreviewQs(null);
     const qs = await fetchChapterQs(ch);
     setLoadedPreviewQs(qs);
@@ -495,39 +522,64 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
             {chQs.length === 0 ? (
               <div className="py-12 text-center text-xs text-[#64748B]">Loading chapter questions...</div>
             ) : (
-              chQs.slice(0, 50).map((q, idx) => (
-                <div
-                  key={q.id}
-                  onClick={() => handleChapterAction(selectedChapter, 'practice', idx)}
-                  className="w-full text-left p-3.5 rounded-2xl bg-white dark:bg-[#0A0C10] border border-slate-200 dark:border-white/10 hover:border-sky-400 transition-colors space-y-1.5 cursor-pointer relative group"
-                >
-                  <div className="flex items-center justify-between text-[11px] font-mono text-sky-400">
-                    <span>Q{idx + 1} · {q.yearTag}</span>
+              <>
+                {chQs.slice(0, visibleAllCount).map((q, idx) => (
+                  <div
+                    key={q.id}
+                    onClick={() => handleChapterAction(selectedChapter, 'practice', idx)}
+                    className="w-full text-left p-3.5 rounded-2xl bg-white dark:bg-[#0A0C10] border border-slate-200 dark:border-white/10 hover:border-sky-400 transition-colors space-y-1.5 cursor-pointer relative group"
+                  >
+                    <div className="flex items-center justify-between text-[11px] font-mono text-sky-400">
+                      <span>Q{idx + 1} · {q.yearTag}</span>
+                      <div className="flex items-center gap-2">
+                        <span>{q.format}</span>
+                        {onToggleBookmark && (
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              onToggleBookmark(q.id, q);
+                            }}
+                            className={`p-1 rounded-lg transition-colors ${
+                              bookmarks?.includes(q.id)
+                                ? 'text-amber-500 fill-amber-500'
+                                : 'text-[#64748B] hover:text-amber-500'
+                            }`}
+                            title={bookmarks?.includes(q.id) ? 'Bookmarked' : 'Bookmark Question'}
+                            aria-label="Bookmark Question"
+                          >
+                            <Bookmark className={`w-3.5 h-3.5 ${bookmarks?.includes(q.id) ? 'fill-current' : ''}`} />
+                          </button>
+                        )}
+                      </div>
+                    </div>
+                    <p className="text-xs leading-relaxed break-words"><MathText text={q.prompt} /></p>
+                  </div>
+                ))}
+                {visibleAllCount < chQs.length && (
+                  <div className="pt-2 pb-4 flex flex-col items-center gap-2">
+                    <span className="text-[11px] text-[#64748B]">
+                      Showing {Math.min(visibleAllCount, chQs.length)} of {chQs.length} Questions
+                    </span>
                     <div className="flex items-center gap-2">
-                      <span>{q.format}</span>
-                      {onToggleBookmark && (
-                        <button
-                          type="button"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            onToggleBookmark(q.id, q);
-                          }}
-                          className={`p-1 rounded-lg transition-colors ${
-                            bookmarks?.includes(q.id)
-                              ? 'text-amber-500 fill-amber-500'
-                              : 'text-[#64748B] hover:text-amber-500'
-                          }`}
-                          title={bookmarks?.includes(q.id) ? 'Bookmarked' : 'Bookmark Question'}
-                          aria-label="Bookmark Question"
-                        >
-                          <Bookmark className={`w-3.5 h-3.5 ${bookmarks?.includes(q.id) ? 'fill-current' : ''}`} />
-                        </button>
-                      )}
+                      <button
+                        type="button"
+                        onClick={() => setVisibleAllCount((c) => Math.min(chQs.length, c + 100))}
+                        className="px-4 py-2 rounded-xl bg-sky-500 text-white text-xs font-semibold hover:bg-sky-600 transition-colors"
+                      >
+                        Load 100 More
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setVisibleAllCount(chQs.length)}
+                        className="px-4 py-2 rounded-xl border border-slate-200 dark:border-white/15 text-xs font-semibold hover:border-sky-400 transition-colors"
+                      >
+                        Show All ({chQs.length})
+                      </button>
                     </div>
                   </div>
-                  <p className="text-xs leading-relaxed line-clamp-2"><MathText text={q.prompt} /></p>
-                </div>
-              ))
+                )}
+              </>
             )}
           </div>
         )}
@@ -562,7 +614,7 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
                       )}
                     </div>
                     {matchedQ ? (
-                      <p className="text-xs leading-relaxed line-clamp-2">{matchedQ.prompt}</p>
+                      <p className="text-xs leading-relaxed break-words">{matchedQ.prompt}</p>
                     ) : (
                       <div className="text-[#64748B] mt-0.5">Question ID: {m.questionId}</div>
                     )}

@@ -7,31 +7,31 @@ interface RankPulseSplashProps {
 }
 
 const BRAND_LETTERS = [
-  { char: 'R', delay: '0.08s' },
-  { char: 'a', delay: '0.145s' },
-  { char: 'n', delay: '0.21s' },
-  { char: 'k', delay: '0.275s' },
-  { char: 'P', delay: '0.36s' },
-  { char: 'u', delay: '0.425s' },
-  { char: 'l', delay: '0.49s' },
-  { char: 's', delay: '0.555s' },
-  { char: 'e', delay: '0.62s' },
+  { char: 'R', delay: '0.04s' },
+  { char: 'a', delay: '0.08s' },
+  { char: 'n', delay: '0.12s' },
+  { char: 'k', delay: '0.16s' },
+  { char: 'P', delay: '0.21s' },
+  { char: 'u', delay: '0.25s' },
+  { char: 'l', delay: '0.29s' },
+  { char: 's', delay: '0.33s' },
+  { char: 'e', delay: '0.37s' },
 ];
 
 const LINE_SPARKLES = [
-  { left: '16%', delay: '1.27s', size: 10 },
-  { left: '42%', delay: '1.50s', size: 12 },
-  { left: '68%', delay: '1.74s', size: 10 },
-  { left: '89%', delay: '1.94s', size: 11 },
+  { left: '18%', delay: '0.68s', size: 10 },
+  { left: '46%', delay: '0.82s', size: 12 },
+  { left: '72%', delay: '0.96s', size: 10 },
+  { left: '90%', delay: '1.08s', size: 11 },
 ];
 
 const INFINITY_SPARKLES = [
-  { top: '16%', left: '22%', delay: '2.70s', size: 12 },
-  { top: '20%', left: '78%', delay: '2.82s', size: 14 },
-  { top: '76%', left: '18%', delay: '2.92s', size: 11 },
-  { top: '80%', left: '76%', delay: '3.00s', size: 13 },
-  { top: '8%', left: '50%', delay: '2.86s', size: 15 },
-  { top: '88%', left: '50%', delay: '3.06s', size: 12 },
+  { top: '16%', left: '22%', delay: '1.46s', size: 12 },
+  { top: '20%', left: '78%', delay: '1.54s', size: 13 },
+  { top: '76%', left: '18%', delay: '1.60s', size: 11 },
+  { top: '80%', left: '76%', delay: '1.66s', size: 12 },
+  { top: '8%', left: '50%', delay: '1.56s', size: 14 },
+  { top: '88%', left: '50%', delay: '1.70s', size: 11 },
 ];
 
 const INFINITY_PATH =
@@ -45,29 +45,21 @@ function FourPointStar({ size }: { size: number }) {
       viewBox="0 0 24 24"
       fill="none"
       aria-hidden="true"
-      className="drop-shadow-[0_0_6px_rgba(255,255,255,0.9)]"
     >
       <path
         d="M12 1L14.3 9.7L23 12L14.3 14.3L12 23L9.7 14.3L1 12L9.7 9.7L12 1Z"
-        fill="url(#sparkStarGrad)"
+        fill="#e0f2fe"
       />
-      <defs>
-        <linearGradient id="sparkStarGrad" x1="1" y1="1" x2="23" y2="23" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#ffffff" />
-          <stop offset="55%" stopColor="#7dd3fc" />
-          <stop offset="100%" stopColor="#c4b5fd" />
-        </linearGradient>
-      </defs>
     </svg>
   );
 }
 
 /**
- * Full-screen premium launch splash:
- * 1) Bold "RankPulse" entrance
- * 2) Word-by-word "Learn to Infinity" + traveling magic miracle line
- * 3) Symmetrical glowing Infinity (∞) emblem with orbiting light pulse
- * 4) Radiant portal burst synchronizing with center-out home page reveal
+ * 60fps GPU-composited launch splash (zero blur/clip-path/feGaussianBlur repaints):
+ * 1) Crisp "RankPulse" entrance
+ * 2) Word-by-word "Learn to Infinity" + miracle line
+ * 3) Neon glowing Infinity (∞) emblem with orbiting light pulse
+ * 4) Smooth portal burst fading directly into the already-mounted Home screen
  */
 export function RankPulseSplash({ stage, onStartReveal, onComplete }: RankPulseSplashProps) {
   const onStartRevealRef = useRef(onStartReveal);
@@ -80,8 +72,8 @@ export function RankPulseSplash({ stage, onStartReveal, onComplete }: RankPulseS
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    const revealDelay = prefersReduced ? 400 : 3380;
-    const completeDelay = prefersReduced ? 700 : 4180;
+    const revealDelay = prefersReduced ? 320 : 1880;
+    const completeDelay = prefersReduced ? 560 : 2320;
 
     const revealTimer = window.setTimeout(() => {
       onStartRevealRef.current();
@@ -99,61 +91,66 @@ export function RankPulseSplash({ stage, onStartReveal, onComplete }: RankPulseS
 
   return (
     <div
-      className="fixed inset-0 z-[120] pointer-events-none flex items-center justify-center overflow-hidden select-none p-6"
+      className={`fixed inset-0 z-[120] flex items-center justify-center overflow-hidden select-none p-6 ${
+        stage === 'revealing'
+          ? 'pointer-events-none animate-splash-fade-out'
+          : 'pointer-events-auto'
+      }`}
+      style={{
+        backgroundColor: '#000000',
+        contain: 'layout style paint',
+        willChange: 'opacity',
+      }}
       aria-label="RankPulse launching"
     >
-      {/* Subtle Ambient Cosmic Aura (pure AMOLED black around outer edges) */}
+      {/* Lightweight Static Ambient Cosmic Radial Glow (zero blur filter) */}
       <div
-        className={`absolute inset-0 transition-opacity duration-500 ${
-          stage === 'revealing' ? 'opacity-0' : 'opacity-100'
-        }`}
+        className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            'radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.13) 0%, rgba(139, 92, 246, 0.09) 26%, rgba(0, 0, 0, 0) 62%)',
+            'radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.14) 0%, rgba(139, 92, 246, 0.09) 26%, rgba(0, 0, 0, 0) 60%)',
         }}
         aria-hidden="true"
       />
 
-      {/* Act 1 & Act 2: 3D Letter-by-Letter RankPulse + "Learn to Infinity" + Magic Miracle Line */}
+      {/* Act 1 & Act 2: RankPulse + "Learn to Infinity" + Miracle Line */}
       <div className="relative z-10 flex flex-col items-center justify-center animate-brand-dissolve">
-        <div style={{ perspective: '900px', transformStyle: 'preserve-3d' }}>
-          <h1
-            className="flex items-center justify-center font-display font-black text-[52px] sm:text-6xl tracking-[0.02em]"
-            aria-label="RankPulse"
-          >
-            {BRAND_LETTERS.map((item, idx) => (
-              <span
-                key={idx}
-                className="inline-block text-white animate-letter-emerge"
-                style={{ animationDelay: item.delay }}
-              >
-                {item.char}
-              </span>
-            ))}
-          </h1>
-        </div>
+        <h1
+          className="flex items-center justify-center font-display font-black text-[50px] sm:text-6xl tracking-[0.02em]"
+          aria-label="RankPulse"
+        >
+          {BRAND_LETTERS.map((item, idx) => (
+            <span
+              key={idx}
+              className="inline-block text-white animate-letter-emerge"
+              style={{ animationDelay: item.delay }}
+            >
+              {item.char}
+            </span>
+          ))}
+        </h1>
 
-        <p className="mt-3.5 flex items-center justify-center gap-2.5 text-sm sm:text-base font-semibold tracking-[0.26em] uppercase">
+        <p className="mt-3 flex items-center justify-center gap-2.5 text-sm sm:text-base font-semibold tracking-[0.26em] uppercase">
           <span className="inline-block text-slate-200 animate-tagline-word-1">Learn</span>
           <span className="inline-block text-slate-300 animate-tagline-word-2">to</span>
-          <span className="inline-block bg-gradient-to-r from-cyan-300 via-white to-violet-300 bg-clip-text text-transparent drop-shadow-[0_0_12px_rgba(56,189,248,0.55)] animate-tagline-word-3">
+          <span className="inline-block bg-gradient-to-r from-cyan-300 via-white to-violet-300 bg-clip-text text-transparent animate-tagline-word-3">
             Infinity
           </span>
         </p>
 
-        {/* Magic Miracle Line with Comet Spark & Stardust */}
+        {/* Miracle Line with GPU-translated Spark & Stardust */}
         <div className="mt-3 relative w-56 sm:w-64 h-5 flex items-center justify-center">
-          <div className="h-[2px] w-full rounded-full bg-gradient-to-r from-transparent via-cyan-300 to-violet-400 shadow-[0_0_12px_rgba(56,189,248,0.85),0_0_24px_rgba(168,85,247,0.5)] animate-miracle-line" />
+          <div className="h-[2px] w-full rounded-full bg-gradient-to-r from-transparent via-cyan-300 to-violet-400 animate-miracle-line" />
 
-          {/* Traveling Comet Spark Head */}
-          <div className="absolute top-1/2 left-0 animate-miracle-spark flex items-center justify-center">
-            <span className="block w-2.5 h-2.5 rounded-full bg-white shadow-[0_0_10px_#ffffff,0_0_22px_#38bdf8,0_0_36px_#a855f7]" />
-            <span className="absolute">
-              <FourPointStar size={14} />
-            </span>
+          <div className="absolute inset-y-0 left-0 w-full flex items-center pointer-events-none">
+            <div className="animate-miracle-spark flex items-center justify-center">
+              <span className="block w-2 h-2 rounded-full bg-white" />
+              <span className="absolute">
+                <FourPointStar size={14} />
+              </span>
+            </div>
           </div>
 
-          {/* Subtle Stardust Twinkles Along Line */}
           {LINE_SPARKLES.map((sp, i) => (
             <span
               key={i}
@@ -166,8 +163,8 @@ export function RankPulseSplash({ stage, onStartReveal, onComplete }: RankPulseS
         </div>
       </div>
 
-      {/* Act 3 & Act 4: Center Miracle Infinity Sign (∞) */}
-      <div className="absolute inset-0 flex items-center justify-center z-20">
+      {/* Act 3 & Act 4: Center Neon Infinity Sign (∞) — layered strokes instead of heavy feGaussianBlur */}
+      <div className="absolute inset-0 flex items-center justify-center z-20 pointer-events-none">
         <div
           className={
             stage === 'revealing'
@@ -176,12 +173,12 @@ export function RankPulseSplash({ stage, onStartReveal, onComplete }: RankPulseS
           }
         >
           <div className={stage === 'active' ? 'relative animate-infinity-pulse' : 'relative'}>
-            {/* Soft Centered Halo behind ∞ */}
+            {/* Soft Static Radial Halo behind ∞ (no CSS blur filter) */}
             <div
-              className="absolute inset-0 -m-6 rounded-full blur-2xl opacity-75"
+              className="absolute -inset-12 rounded-full pointer-events-none"
               style={{
                 background:
-                  'radial-gradient(circle, rgba(56,189,248,0.32) 0%, rgba(167,139,250,0.22) 45%, rgba(0,0,0,0) 75%)',
+                  'radial-gradient(circle, rgba(56,189,248,0.28) 0%, rgba(167,139,250,0.16) 42%, rgba(0,0,0,0) 70%)',
               }}
               aria-hidden="true"
             />
@@ -203,54 +200,51 @@ export function RankPulseSplash({ stage, onStartReveal, onComplete }: RankPulseS
                   <stop offset="80%" stopColor="#34d399" />
                   <stop offset="100%" stopColor="#38bdf8" />
                 </linearGradient>
-
-                <filter id="infinityGlow" x="-40%" y="-40%" width="180%" height="180%">
-                  <feGaussianBlur stdDeviation="5" result="blur" />
-                  <feMerge>
-                    <feMergeNode in="blur" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-
-                <filter id="infinityAura" x="-50%" y="-50%" width="200%" height="200%">
-                  <feGaussianBlur stdDeviation="10" />
-                </filter>
               </defs>
 
-              {/* Layer A: Ethereal Outer Aura */}
+              {/* Layer A: Wide Soft Outer Neon Glow (no feGaussianBlur!) */}
               <path
                 d={INFINITY_PATH}
                 pathLength={100}
                 strokeDasharray="100"
                 stroke="url(#infinityStrokeGrad)"
-                strokeWidth="10"
+                strokeWidth="16"
                 strokeLinecap="round"
-                opacity="0.55"
-                filter="url(#infinityAura)"
+                opacity="0.16"
                 className="animate-infinity-draw"
               />
 
-              {/* Layer B: Crisp Luminous Primary Stroke */}
+              {/* Layer B: Mid Neon Bloom */}
               <path
                 d={INFINITY_PATH}
                 pathLength={100}
                 strokeDasharray="100"
                 stroke="url(#infinityStrokeGrad)"
-                strokeWidth="3.5"
+                strokeWidth="8.5"
                 strokeLinecap="round"
-                filter="url(#infinityGlow)"
+                opacity="0.34"
                 className="animate-infinity-draw"
               />
 
-              {/* Layer C: Living Orbiting Light-Pulse */}
+              {/* Layer C: Crisp Luminous Primary Stroke */}
+              <path
+                d={INFINITY_PATH}
+                pathLength={100}
+                strokeDasharray="100"
+                stroke="url(#infinityStrokeGrad)"
+                strokeWidth="3.8"
+                strokeLinecap="round"
+                className="animate-infinity-draw"
+              />
+
+              {/* Layer D: Orbiting White Light-Pulse */}
               <path
                 d={INFINITY_PATH}
                 pathLength={100}
                 strokeDasharray="16 84"
                 stroke="#ffffff"
-                strokeWidth="4.5"
+                strokeWidth="4.2"
                 strokeLinecap="round"
-                filter="url(#infinityGlow)"
                 className="animate-infinity-orbit"
               />
             </svg>
@@ -269,10 +263,10 @@ export function RankPulseSplash({ stage, onStartReveal, onComplete }: RankPulseS
         </div>
       </div>
 
-      {/* Act 4: Radiant Center-Out Portal Shockwave Ring */}
+      {/* Act 4: GPU-composited Portal Ring */}
       {stage === 'revealing' && (
         <div
-          className="absolute w-40 h-40 rounded-full border-2 border-cyan-300/80 shadow-[0_0_40px_rgba(56,189,248,0.75),inset_0_0_30px_rgba(168,85,247,0.5)] animate-portal-ring"
+          className="absolute w-36 h-36 rounded-full border-2 border-cyan-300/75 animate-portal-ring pointer-events-none"
           aria-hidden="true"
         />
       )}

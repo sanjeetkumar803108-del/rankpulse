@@ -1,0 +1,12 @@
+const fs = require('fs');
+let content = fs.readFileSync('generate_neet_mock_set04.cjs', 'utf-8');
+content = content.replace(/SET_04_QUESTIONS/g, 'SET_05_QUESTIONS');
+content = content.replace(/neet_set04_data\.cjs/g, 'neet_set05_data.cjs');
+content = content.replace(/Set 04/g, 'Set 05');
+content = content.replace(/SET 04/g, 'SET 05');
+content = content.replace(/RP-NEET-04/g, 'RP-NEET-05');
+content = content.replace(/RP-04/g, 'RP-05');
+content = content.replace(/buildSet04Pdf/g, 'buildSet05Pdf');
+content = content.replace(/RankPulse_NEET_2026_All_India_Practice_Set_04\.pdf/g, 'RankPulse_NEET_2026_All_India_Practice_Set_05.pdf');
+fs.writeFileSync('generate_neet_mock_set05.cjs', content, 'utf-8');
+console.log('generate_neet_mock_set05.cjs written successfully!');

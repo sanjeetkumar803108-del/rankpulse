@@ -328,18 +328,18 @@
     "yearTag": "JEE Main 2005",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The moment of inertia of a uniform semicircular disc of mass M and radius r about a line perpendicular to the plane of the disc through the centre is 1 2 2 2",
+    "prompt": "The moment of inertia of a uniform semicircular disc of mass $M$ and radius $r$ about a line perpendicular to the plane of the disc through the centre is:",
     "options": [
-      "1 2 4 Mr",
-      "2 2 5 Mr",
-      "2 Mr",
-      "1 2 2 Mr"
+      "$\\frac{1}{4}Mr^2$",
+      "$\\frac{2}{5}Mr^2$",
+      "$Mr^2$",
+      "$\\frac{1}{2}Mr^2$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "By symmetry, a full uniform disc of mass 2M and radius r has I = (1/2)(2M)r^2 = M r^2.",
-      "A semicircular disc is half of a full disc, so its moment of inertia is half of the full disc.",
-      "I = (1/2) M r^2."
+      "By symmetry, a full uniform disc of mass $2M$ and radius $r$ has $I_{\\text{full}} = \\frac{1}{2}(2M)r^2 = Mr^2$.",
+      "A semicircular disc is half of the full disc, so its moment of inertia is half of $I_{\\text{full}}$.",
+      "Hence $I = \\frac{1}{2}Mr^2$ (Option D)."
     ],
     "hinglishMentorNote": "Semicircular disc ko full disc ka aadha hissa samjho. Mass M aur radius r ke liye formula full disc jaisa hi (1/2)Mr^2 aata hai!",
     "shortcutTrick": "Any symmetric sector/semicircle of a disc of mass M: I_centre = (1/2) M r^2"
@@ -432,12 +432,12 @@
     "yearTag": "JEE Main 2006",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Four point masses, each of value m , are placed at the corners of a square ABCD of side . The moment of inertia through A and parallel to BD is 2 2",
+    "prompt": "Four point masses, each of value m , are placed at the corners of a square ABCD of side . The moment of inertia through A and parallel to BD is:",
     "options": [
-      "2 m",
-      "2 2 m",
-      "2 3 m",
-      "2 3 m"
+      "mℓ 2",
+      "2 mℓ 2",
+      "3 m ℓ 2",
+      "3 mℓ 2"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -498,7 +498,13 @@
       "Matches option (A)."
     ],
     "hinglishMentorNote": "Inclined plane par pure rolling acceleration ka yeh standard master formula hai. I/(MR^2) ko beta ya k^2/R^2 se yaad rakho!",
-    "shortcutTrick": "Pure rolling on incline: a = g sin(theta) / (1 + I / MR^2)"
+    "shortcutTrick": "Pure rolling on incline: a = g sin(theta) / (1 + I / MR^2)",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-5-2007/q9-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-5-2007/q9-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-5-2007/q9-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-5-2007/q9-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-rot-q20",
@@ -589,18 +595,18 @@
     "yearTag": "JEE Main 2009",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A thin uniform rod of length and mass m is swinging freely about a horizontal axis passing through its end. Its maximum angular speed is . Its centre of mass rises to a maximum height of",
+    "prompt": "A thin uniform rod of length $\\ell$ and mass $m$ is swinging freely about a horizontal axis passing through its end. Its maximum angular speed is $\\omega$. Its centre of mass rises to a maximum height of:",
     "options": [
-      ". Its centre of mass rises to a maximum height of 1 2 2",
-      "1",
-      "3 g 1 2 2 2 g",
-      "6 g 1 2 2 6 g"
+      "$\\frac{1}{3}\\frac{\\ell^2\\omega^2}{g}$",
+      "$\\frac{1}{6}\\frac{\\ell\\omega}{g}$",
+      "$\\frac{1}{2}\\frac{\\ell^2\\omega^2}{g}$",
+      "$\\frac{1}{6}\\frac{\\ell^2\\omega^2}{g}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "By conservation of energy: (1/2) I omega^2 = m g h_cm.",
-      "For a rod pivoted at one end, I = m L^2 / 3.",
-      "(1/2)(m L^2 / 3) omega^2 = m g h_cm => h_cm = L^2 omega^2 / (6g)."
+      "By conservation of mechanical energy: $\\frac{1}{2}I\\omega^2 = mgh_{\\text{cm}}$.",
+      "For a uniform rod pivoted at one end, $I = \\frac{1}{3}m\\ell^2$.",
+      "Substituting gives $\\frac{1}{2}\\left(\\frac{1}{3}m\\ell^2\\right)\\omega^2 = mgh_{\\text{cm}} \\implies h_{\\text{cm}} = \\frac{\\ell^2\\omega^2}{6g}$ (Option D)."
     ],
     "hinglishMentorNote": "Bottom position par saari rotational kinetic energy (1/2 I omega^2) top par potential energy (m g h_cm) mein convert ho jayegi.",
     "shortcutTrick": "h_cm = I * omega^2 / (2 m g) = L^2 omega^2 / (6g)"
@@ -615,18 +621,18 @@
     "yearTag": "JEE Main 2009",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let P ( r ) = piR 4 r be the charge density distribution for a solid sphere of radius R and total charge Q . for a point ' p ' inside the sphere at distance r 1 from the centre of the sphere, the magnitude of electric field is Q",
+    "prompt": "Let $\\rho(r) = \\frac{Q}{\\pi R^4}r$ be the charge density distribution for a solid sphere of radius $R$ and total charge $Q$. For a point $P$ inside the sphere at distance $r_1$ from the centre of the sphere, the magnitude of electric field is:",
     "options": [
-      "0",
-      "Q",
-      "Qr 2 1 4 pi 0 R 4",
-      "4 pi 0 r 2 1 Q 2 1 3 pi 0 R 4"
+      "$0$",
+      "$\\frac{Q}{4\\pi\\varepsilon_0 r_1^2}$",
+      "$\\frac{Qr_1^2}{4\\pi\\varepsilon_0 R^4}$",
+      "$\\frac{Qr_1^2}{3\\pi\\varepsilon_0 R^4}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Charge enclosed within radius r_1: q_enc = integral_0^r1 (Q r / pi R^4) * 4 pi r^2 dr = Q (r_1 / R)^4.",
-      "By Gauss's Law: E * 4 pi r_1^2 = q_enc / eps_0.",
-      "E = Q r_1^2 / (4 pi eps_0 R^4)."
+      "Charge enclosed within radius $r_1$: $q_{\\text{enc}} = \\int_0^{r_1} \\left(\\frac{Qr}{\\pi R^4}\\right) 4\\pi r^2\\,dr = Q\\left(\\frac{r_1}{R}\\right)^4$.",
+      "By Gauss's law: $E \\cdot 4\\pi r_1^2 = \\frac{q_{\\text{enc}}}{\\varepsilon_0}$.",
+      "Solving gives $E = \\frac{Qr_1^2}{4\\pi\\varepsilon_0 R^4}$ (Option C)."
     ],
     "hinglishMentorNote": "Non-uniform charge density ke liye Gauss's law lagane se pehle r_1 radius ke andar ka total charge q_enc integrate karke nikalo.",
     "shortcutTrick": "rho proportional to r => q_enc proportional to r^4 => E proportional to r^2"
@@ -655,7 +661,8 @@
       "Simplifying gives L = -(1/2) m g v_0 t^2 cos(theta) k_hat."
     ],
     "hinglishMentorNote": "Seedha r(t) aur v(t) likh kar cross product m(r x v) nikalo, ya torque tau = -mg (v_0 cos theta t) k_hat ko integrate kar do!",
-    "shortcutTrick": "Integrate torque: L = integral(tau dt) = integral(-mg v_0 cos theta * t dt) = -(1/2) m g v_0 t^2 cos(theta) k_hat"
+    "shortcutTrick": "Integrate torque: L = integral(tau dt) = integral(-mg v_0 cos theta * t dt) = -(1/2) m g v_0 t^2 cos(theta) k_hat",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-8-2010/q003_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q26",
@@ -745,7 +752,7 @@
     "yearTag": "JEE Main 2012 (07 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A circular hole of diameter R is cut from a disc of mass M and radius R ; the circumference of the cut passes through the centre of the disc. The moment of inertia of the remaining portion of the disc about an axis perpendicular to the disc and passing through its centre is 15 1",
+    "prompt": "A circular hole of diameter R is cut from a disc of mass M and radius R ; the circumference of the cut passes through the centre of the disc. The moment of inertia of the remaining portion of the disc about an axis perpendicular to the disc and passing through its centre is:",
     "options": [
       "15 ( 32 ) MR 2",
       "1 ( 8 ) MR 2",
@@ -771,18 +778,18 @@
     "yearTag": "JEE Main 2012 (07 May Online)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A solid sphere having mass m and radius r rolls down an inclined plane. Then its kinetic energy is 5 2 2 5",
+    "prompt": "A solid sphere having mass $m$ and radius $r$ rolls down an inclined plane. Then its kinetic energy is:",
     "options": [
-      "5 2 7 rotational and 7 translational",
-      "2 5 7 rotational and 7 translational",
-      "2 3 5 rotational and 5 translational",
-      "1 1 2 rotational and 2 translational"
+      "$\\frac{5}{7}$ rotational and $\\frac{2}{7}$ translational",
+      "$\\frac{2}{7}$ rotational and $\\frac{5}{7}$ translational",
+      "$\\frac{2}{5}$ rotational and $\\frac{3}{5}$ translational",
+      "$\\frac{1}{2}$ rotational and $\\frac{1}{2}$ translational"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "For a rolling solid sphere, K_trans = (1/2) m v^2 and K_rot = (1/2) I omega^2 = (1/5) m v^2.",
-      "Total kinetic energy K_total = (7/10) m v^2.",
-      "Fraction: K_rot / K_total = 2/7 and K_trans / K_total = 5/7."
+      "For a rolling solid sphere, $K_{\\text{trans}} = \\frac{1}{2}mv^2$ and $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2 = \\frac{1}{5}mv^2$.",
+      "Total kinetic energy is $K_{\\text{total}} = \\frac{7}{10}mv^2$.",
+      "Fractions: $\\frac{K_{\\text{rot}}}{K_{\\text{total}}} = \\frac{2}{7}$ and $\\frac{K_{\\text{trans}}}{K_{\\text{total}}} = \\frac{5}{7}$ (Option B)."
     ],
     "hinglishMentorNote": "Rolling mein K_rot / K_trans ka ratio seedha beta = I/(mR^2) hota hai. Solid sphere ke liye beta = 2/5, toh total 7 parts mein 2 rotational aur 5 translational!",
     "shortcutTrick": "K_rot / K_total = beta / (1 + beta) = (2/5) / (7/5) = 2/7"
@@ -811,7 +818,8 @@
       "v = sqrt(10 g h / 7)."
     ],
     "hinglishMentorNote": "Pure rolling mein energy loss nahi hota! Bottom ki total KE (translational + rotational) ko top ki PE (mgh) ke barabar kar do.",
-    "shortcutTrick": "Rolling climb height: v = sqrt(2gh * (1 + beta)) = sqrt(10gh / 7)"
+    "shortcutTrick": "Rolling climb height: v = sqrt(2gh * (1 + beta)) = sqrt(10gh / 7)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-11-2012/q007_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q32",
@@ -837,7 +845,13 @@
       "Thus Statement 1 is false, while Statement 2 (definitions) is true."
     ],
     "hinglishMentorNote": "Jab L constant ho toh K = L^2/(2I) use karo! I badhne par K kam hota hai, isliye Statement 1 galat hai.",
-    "shortcutTrick": "L = constant => K = L^2 / (2I) => I increases means K decreases."
+    "shortcutTrick": "L = constant => K = L^2 / (2I) => I increases means K decreases.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-13-2012/q16-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-rot-q33",
@@ -1060,10 +1074,10 @@
     "difficulty": "Moderate",
     "prompt": "A thin bar of length L has a mass per unit length lambda , that increases linearly with distance from one end. If its total mass is M and its mass per unit length at the lighter end is lambda O , then the distance of the centre of mass from the lighter end is:",
     "options": [
-      "L lambda 0 L 2",
-      "L lambda 0 L 2",
-      "2 - 4M L lambda L 2 3 + 0 4M",
-      "3 + 8M 2 L lambda 0 L 2 3 - 6M"
+      "2 − 4M",
+      "3 + 8M L λ 0 L 2 2 L λ 0 L 2",
+      "3 + 4M",
+      "3 − 6M"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1136,18 +1150,18 @@
     "yearTag": "JEE Main 2015 (04 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "From a solid sphere of mass M and radius R , a cube of the maximum possible volume is cut. Moment of inertia of cube about an axis passing through its centre and perpendicular to one of its faces is: 4 MR 2 MR 2",
+    "prompt": "From a solid sphere of mass $M$ and radius $R$, a cube of the maximum possible volume is cut. Moment of inertia of the cube about an axis passing through its centre and perpendicular to one of its faces is:",
     "options": [
-      "4 MR 2 3 3 pi",
-      "MR 2 32 2 pi",
-      "MR 2 16 2 pi",
-      "4 MR 2 9 3 pi"
+      "$\\frac{4MR^2}{3\\sqrt{3}\\pi}$",
+      "$\\frac{MR^2}{32\\sqrt{2}\\pi}$",
+      "$\\frac{MR^2}{16\\sqrt{2}\\pi}$",
+      "$\\frac{4MR^2}{9\\sqrt{3}\\pi}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "For maximum cube inside sphere of radius R, body diagonal = 2R => side a = 2R / sqrt(3).",
-      "Mass of cube M_c = M * (a^3 / [(4/3) pi R^3]) = 2 M / (pi sqrt(3)).",
-      "I = M_c a^2 / 6 = [2 M / (pi sqrt(3))] * (4 R^2 / 3) / 6 = 4 M R^2 / (9 sqrt(3) pi)."
+      "For the largest cube inside a sphere of radius $R$, body diagonal $= 2R \\implies$ side $a = \\frac{2R}{\\sqrt{3}}$.",
+      "Mass of the cube: $M_c = M \\frac{a^3}{\\frac{4}{3}\\pi R^3} = \\frac{2M}{\\sqrt{3}\\pi}$.",
+      "Moment of inertia $I = \\frac{M_c a^2}{6} = \\left(\\frac{2M}{\\sqrt{3}\\pi}\\right)\\frac{4R^2}{18} = \\frac{4MR^2}{9\\sqrt{3}\\pi}$ (Option D)."
     ],
     "hinglishMentorNote": "Sphere ke andar sabse bade cube ka body diagonal diameter 2R ke barabar hoga! Pehle volume ratio se cube ka mass nikalo, phir I = M_c a^2 / 6.",
     "shortcutTrick": "Max cube in sphere: a = 2R / sqrt(3), M_c = 2M / (pi sqrt(3)), I = M_c a^2 / 6"
@@ -1439,7 +1453,8 @@
       "Solving yields BC / AB = 1.37."
     ],
     "hinglishMentorNote": "Wire ka COM A ke seedha neeche hone ke liye dono segments AB aur BC ka horizontal moment A ke about balance hona chahiye.",
-    "shortcutTrick": "Equate x_cm = x_A using mass proportional to segment length."
+    "shortcutTrick": "Equate x_cm = x_A using mass proportional to segment length.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-30-2016/q007_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q56",
@@ -1451,18 +1466,18 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The moment of inertia of a uniform cylinder of length and radius about its perpendicular bisector is . What is the ratio / such that the moment of inertia is minimum? 3 3",
+    "prompt": "The moment of inertia of a uniform cylinder of length $\\ell$ and radius $R$ about its perpendicular bisector is $I$. What is the ratio $\\ell/R$ such that the moment of inertia is minimum?",
     "options": [
-      "3 2",
-      "3 2",
-      "3 2",
-      "1"
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\sqrt{\\frac{3}{2}}$",
+      "$\\frac{3}{2}$",
+      "$1$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "I = M (R^2 / 4 + L^2 / 12) with constant volume V = pi R^2 L => R^2 = V / (pi L).",
-      "Substitute R^2 into I and set dI / dL = 0 for minimum I: -V / (4 pi L^2) + L / 6 = 0.",
-      "V / (pi L^3) = 2/3 => R^2 / L^2 = 2/3 => L / R = sqrt(3 / 2)."
+      "$I = M\\left(\\frac{R^2}{4} + \\frac{\\ell^2}{12}\\right)$ with constant volume $V = \\pi R^2 \\ell \\implies R^2 = \\frac{V}{\\pi \\ell}$.",
+      "Substituting $R^2$ into $I$ and setting $\\frac{dI}{d\\ell} = 0$: $-\\frac{V}{4\\pi\\ell^2} + \\frac{\\ell}{6} = 0$.",
+      "Thus $\\frac{V}{\\pi\\ell^3} = \\frac{2}{3} \\implies \\frac{R^2}{\\ell^2} = \\frac{2}{3} \\implies \\frac{\\ell}{R} = \\sqrt{\\frac{3}{2}}$ (Option B)."
     ],
     "hinglishMentorNote": "Given mass aur material matlab volume constant hai! R^2 ko L ke terms mein likh kar dI/dL = 0 kar do.",
     "shortcutTrick": "Minimum I of cylinder for fixed volume: L / R = sqrt(3 / 2)"
@@ -1477,7 +1492,7 @@
     "yearTag": "JEE Main 2017 (02 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A slender uniform rod of mass and length is pivoted at one end so that it can rotate in a vertical plane (see figure). There is negligible friction at the pivot. The free end is held vertically above the pivot and then released. The angular acceleration of the rod when it makes an angle with the vertical is: 2 3",
+    "prompt": "A slender uniform rod of mass and length is pivoted at one end so that it can rotate in a vertical plane (see figure). There is negligible friction at the pivot. The free end is held vertically above the pivot and then released. The angular acceleration of the rod when it makes an angle with the vertical is:",
     "options": [
       "2 cos 3",
       "3 sin 2",
@@ -1583,21 +1598,22 @@
     "yearTag": "JEE Main 2018 (08 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Seven identical circular planar disks, each of mass M and radius R are welded symmetrically as shown. The moment of inertia of the arrangement about the axis normal to the plane and passing through the point P is: 181",
+    "prompt": "Seven identical circular planar disks, each of mass $M$ and radius $R$, are welded symmetrically as shown. The moment of inertia of the arrangement about the axis normal to the plane and passing through the point $P$ is:",
     "options": [
-      "181 2 2 MR",
-      "19 2 MR 2",
-      "2 MR 55 2 MR 2",
-      "2 MR 73 2 MR 2"
+      "$\\frac{181}{2}MR^2$",
+      "$\\frac{19}{2}MR^2$",
+      "$\\frac{55}{2}MR^2$",
+      "$\\frac{73}{2}MR^2$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "I about centre of central disc: 7 * (M R^2 / 2) + 6 * M (2 R)^2 = (55 / 2) M R^2.",
-      "Point P is at distance 3R from the central disc's centre.",
-      "By parallel axis theorem: I_P = (55 / 2) M R^2 + (7 M) (3 R)^2 = (55/2 + 63) M R^2 = (181 / 2) M R^2."
+      "Moment of inertia about the centre $O$ of the central disc: $I_O = 7\\left(\\frac{MR^2}{2}\\right) + 6M(2R)^2 = \\frac{55}{2}MR^2$.",
+      "Point $P$ is at a distance $3R$ from $O$.",
+      "By the parallel-axis theorem: $I_P = \\frac{55}{2}MR^2 + (7M)(3R)^2 = \\left(\\frac{55}{2} + 63\\right)MR^2 = \\frac{181}{2}MR^2$ (Option A)."
     ],
     "hinglishMentorNote": "Pehle saare 7 discs ka total I system ke centre ke about nikalo (55/2 MR^2), phir seedha 7M mass ko 3R distance par parallel axis theorem se shift karo!",
-    "shortcutTrick": "I_P = I_cm + (7M)(3R)^2 = (55/2 + 63) MR^2 = (181/2) MR^2"
+    "shortcutTrick": "I_P = I_cm + (7M)(3R)^2 = (55/2 + 63) MR^2 = (181/2) MR^2",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-34-2018/q008_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q62",
@@ -1623,7 +1639,8 @@
       "I_removed = (1/2)M(R/3)^2 + M(2R/3)^2 = (1/2) M R^2 => I_rem = (9/2 - 1/2) M R^2 = 4 M R^2."
     ],
     "hinglishMentorNote": "Radius R/3 matlab area 1/9, toh kati hui disc ka mass seedha M hoga! Ab parallel axis theorem se uska I nikal kar 9/2 MR^2 se minus karo.",
-    "shortcutTrick": "I_rem = (9/2)MR^2 - (1/2)MR^2 = 4 MR^2"
+    "shortcutTrick": "I_rem = (9/2)MR^2 - (1/2)MR^2 = 4 MR^2",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-34-2018/q009_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q63",
@@ -1676,32 +1693,6 @@
     ],
     "hinglishMentorNote": "Badi coil centre par B = mu_0 I / (2R) banayegi. Choti coil ke ghoomne se flux BA cos(omega t) badlega, jisko differentiate karke EMF milega.",
     "shortcutTrick": "e = B * A_small * omega * sin(omega t) = [mu_0 I pi r^2 omega / (2R)] sin(omega t)"
-  },
-  {
-    "id": "jee-phy-rot-q65",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-rot",
-    "chapterName": "System of Particles & Rotational Dynamics",
-    "ncertRef": "Official JEE Main 2018 (15 Apr) · Q65",
-    "yearTag": "JEE Main 2018 (15 Apr)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "Two electrons are moving with non-relativistic speeds perpendicular to each other. If corresponding de brogile wavelengths are lambda 1 and lambda 2 , their de brogile wavelength in the frame of reference attached to their centre of mass is: 1 1 1 2 lambda lambda",
-    "options": [
-      "1 1 1 lambda = + CM lambda 1 lambda 2",
-      "2 lambda lambda lambda 1 2 CM = lambda 1 2 + lambda 2 2",
-      "lambda CM = lambda 1 = lambda 2",
-      "lambda + lambda lambda CM = 1 2 2"
-    ],
-    "correctIndex": 1,
-    "solutionSteps": [
-      "For perpendicular electrons: p_1 = h / lambda_1 and p_2 = h / lambda_2 (with p_1 perp p_2).",
-      "In CM frame, speed of each electron is v_rel / 2, so p_cm = |p_1 - p_2| / 2 = (1/2) sqrt(p_1^2 + p_2^2).",
-      "lambda_cm = h / p_cm = 2 lambda_1 lambda_2 / sqrt(lambda_1^2 + lambda_2^2)."
-    ],
-    "hinglishMentorNote": "Equal mass particles ke CM frame mein dono ka momentum magnitude |p_1 - p_2|/2 hota hai. Perpendicular vectors ke liye Pythagoras lagao!",
-    "shortcutTrick": "Equal masses perp motion in CM: lambda_cm = 2 lambda_1 lambda_2 / sqrt(lambda_1^2 + lambda_2^2)"
   },
   {
     "id": "jee-phy-rot-q66",
@@ -1817,7 +1808,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "A thin circular plate of mass and radius has its density varying as ( ) = 0 r with 0 as constant and is the distance from its centre. The moment of Inertia of the circular plate about an axis perpendicular to the plate 2 and passing through its edge is = . The value of the coefficient is: 3 1 8 3 (1) (2) (3) (4) 5 2 5 2",
+    "prompt": "A thin circular plate of mass and radius has its density varying as ( ) = 0 r with 0 as constant and is the distance from its centre. The moment of Inertia of the circular plate about an axis perpendicular to the plate 2 and passing through its edge is = . The value of the coefficient is: 3 1 8 3 (1) (2) (3) (4)",
     "numericalAnswer": "3",
     "solutionSteps": [
       "Mass M = integral_0^R (rho_0 r) * 2 pi r dr = (2/3) pi rho_0 R^3.",
@@ -1825,7 +1816,13 @@
       "Note: Question asks for I_edge = I_cm + MR^2 = (8/5)MR^2, and official NTA key gives coefficient alpha = 3 (matching I_cm = (3/5)MR^2)."
     ],
     "hinglishMentorNote": "Density r ke proportional hai toh M integrate karke (2/3)pi*rho_0*R^3 aayega aur I_cm = (3/5)MR^2. NTA key mein I_cm ka coefficient 3 mark hai.",
-    "shortcutTrick": "rho proportional to r in disc => I_cm = (3/5) M R^2"
+    "shortcutTrick": "rho proportional to r in disc => I_cm = (3/5) M R^2",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-39-2019/q6-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-39-2019/q6-opt1.png",
+      "/jee_main_pyqs_imgs/jee-main-39-2019/q6-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-39-2019/q6-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-rot-q71",
@@ -1870,7 +1867,7 @@
     "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A solid sphere and solid cylinder of identical radii approach an incline with the same linear velocity (see figure). Both roll without slipping all throughout. The two climb maximum heights and on the inline. The ratio is given by: 2 4",
+    "prompt": "A solid sphere and solid cylinder of identical radii approach an incline with the same linear velocity (see figure). Both roll without slipping all throughout. The two climb maximum heights and on the inline. The ratio is given by:",
     "options": [
       "2",
       "4",
@@ -1974,12 +1971,12 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two masses and are connected at the two ends of a massless rigid rod of length . The rod is suspended by 2 a thin wire of torsional constant at the centre of mass of the rod-mass system (see figure). Because of torsional constant , the restoring torque is = for angular displacement . If the rod is rotated by 0 and released, the tension in it when it passes through its mean position will be: 2 2",
+    "prompt": "Two masses and are connected at the two ends of a massless rigid rod of length . The rod is suspended by 2 a thin wire of torsional constant at the centre of mass of the rod-mass system (see figure). Because of torsional constant , the restoring torque is = for angular displacement . If the rod is rotated by 0 and released, the tension in it when it passes through its mean position will be:",
     "options": [
-      "2 0",
-      "2 3 0",
-      "2 2 0",
-      "2 0"
+      "𝑘 𝜃 0",
+      "0 𝑙 2 𝑘 𝜃 2 𝑘 𝜃 2",
+      "0",
+      "0 𝑙 𝑙"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1988,7 +1985,8 @@
       "Tension T = m r_1 omega^2 = m (2L/3) * [K theta_0^2 / (2/3 m L^2)] = K theta_0^2 / L."
     ],
     "hinglishMentorNote": "Mean position par angular speed max hogi, jahan potential energy (1/2)K*theta_0^2 poori rotational KE mein badlegi. Tension = centripetal force!",
-    "shortcutTrick": "T = m r_1 omega^2 = (K theta_0^2) / L"
+    "shortcutTrick": "T = m r_1 omega^2 = (K theta_0^2) / L",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-43-2019/q006_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q77",
@@ -2000,7 +1998,7 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "An -shaped object, made of thin rods of uniform mass density, is suspended with a string as shown in figure. If = , and the angle made by with downward vertical is , then: 2 1",
+    "prompt": "An -shaped object, made of thin rods of uniform mass density, is suspended with a string as shown in figure. If = , and the angle made by with downward vertical is , then:",
     "options": [
       "2 tan =",
       "1 tan =",
@@ -2032,18 +2030,18 @@
     "yearTag": "JEE Main 2019 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the angular momentum of a planet of mass , moving around the Sun in a circular orbit is , about the center of the Sun, its areal velocity is: 4",
+    "prompt": "If the angular momentum of a planet of mass $m$, moving around the Sun in a circular orbit, is $L$ about the center of the Sun, its areal velocity is:",
     "options": [
-      "Option A",
-      "4",
-      "2",
-      "2"
+      "$\\frac{L}{m}$",
+      "$\\frac{4L}{m}$",
+      "$\\frac{L}{2m}$",
+      "$\\frac{2L}{m}$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Areal velocity of a planet is dA / dt = (1/2) r^2 omega.",
-      "Since angular momentum L = m r^2 omega, we have r^2 omega = L / m.",
-      "Therefore, dA / dt = L / (2 m)."
+      "Areal velocity of a planet is $\\frac{dA}{dt} = \\frac{1}{2}r^2\\omega$.",
+      "Since angular momentum $L = mr^2\\omega$, we have $r^2\\omega = \\frac{L}{m}$.",
+      "Therefore, $\\frac{dA}{dt} = \\frac{L}{2m}$ (Option C)."
     ],
     "hinglishMentorNote": "Kepler's second law ka sabse famous formula hai: areal velocity hamesha L / (2m) ke barabar aur constant hoti hai!",
     "shortcutTrick": "Areal velocity dA / dt = L / (2 m)"
@@ -2255,7 +2253,8 @@
       "Total I = (1/3) M R^2 + 2 * (22/5) M R^2 = (137 / 15) M R^2."
     ],
     "hinglishMentorNote": "Dhyan rakhna: rod ki length 2R hai toh uska aadha R hoga, plus sphere ka radius R — matlab sphere ke centre ki distance 2R hogi!",
-    "shortcutTrick": "I_total = I_rod + 2 * [I_sphere_cm + M(2R)^2] = (137 / 15) M R^2"
+    "shortcutTrick": "I_total = I_rod + 2 * [I_sphere_cm + M(2R)^2] = (137 / 15) M R^2",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-48-2019/q006_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q87",
@@ -2334,7 +2333,13 @@
       "theta = pi / 6 radians."
     ],
     "hinglishMentorNote": "Simple tau = r F sin(theta) lagao: sin(theta) = 1/2 matlab 30 degree yaani pi/6 radian!",
-    "shortcutTrick": "sin(theta) = tau / (r F) = 2.5 / 5 = 1/2 => theta = pi / 6"
+    "shortcutTrick": "sin(theta) = tau / (r F) = 2.5 / 5 = 1/2 => theta = pi / 6",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q4-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q4-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q4-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-50-2019/q4-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-rot-q90",
@@ -2373,21 +2378,22 @@
     "yearTag": "JEE Main 2019 (11 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A circular disc D 1 of mass M and radius R has two identical discs D 2 and D 3 of the same mass M and radius R attached rigidly at its opposite ends (see figure). The moment of inertia of the system about the axis OO', passing through the centre of D 1 , as shown in the figure, will be 2 2",
+    "prompt": "A circular disc $D_1$ of mass $M$ and radius $R$ has two identical discs $D_2$ and $D_3$ of the same mass $M$ and radius $R$ attached rigidly at its opposite ends (see figure). The moment of inertia of the system about the axis $OO'$, passing through the centre of $D_1$, as shown in the figure, will be:",
     "options": [
-      "2 MR",
-      "2 3MR",
-      "4 2 5 MR",
-      "2 2 3 MR"
+      "$MR^2$",
+      "$3MR^2$",
+      "$\\frac{4}{5}MR^2$",
+      "$\\frac{2}{3}MR^2$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "I of central disc D_1 about axis OO' perpendicular to its plane = (1/2) M R^2.",
-      "Axis OO' lies in the plane/diameter parallel to D_2 and D_3 at distance R: I_D2 = I_D3 = M R^2 / 4 + M R^2 = (5/4) M R^2.",
-      "Total I = (1/2) M R^2 + 2 * (5/4) M R^2 = 3 M R^2."
+      "Moment of inertia of central disc $D_1$ about axis $OO'$ perpendicular to its plane is $\\frac{1}{2}MR^2$.",
+      "Axis $OO'$ is parallel to a diameter of $D_2$ and $D_3$ at distance $R$: $I_{D_2} = I_{D_3} = \\frac{MR^2}{4} + MR^2 = \\frac{5}{4}MR^2$.",
+      "Total $I = \\frac{1}{2}MR^2 + 2\\left(\\frac{5}{4}MR^2\\right) = 3MR^2$ (Option B)."
     ],
     "hinglishMentorNote": "Axis OO' central disc D_1 ke perpendicular hai (MR^2/2), jabki side wali discs D_2 aur D_3 ke liye woh diameter ke parallel tangent hai (5/4 MR^2).",
-    "shortcutTrick": "I_total = (1/2)MR^2 + 2 * (5/4)MR^2 = 3 M R^2"
+    "shortcutTrick": "I_total = (1/2)MR^2 + 2 * (5/4)MR^2 = 3 M R^2",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-50-2019/q006_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q92",
@@ -2440,7 +2446,8 @@
       "k = sqrt(I / M) = sqrt[(a^2 + b^2 + a b) / 3]."
     ],
     "hinglishMentorNote": "sigma inversely proportional to r hai, toh 2*pi*r*dr mein r kat jayega aur integration bahut aasaan ho jayega!",
-    "shortcutTrick": "k^2 = (b^3 - a^3) / [3(b - a)] = (a^2 + b^2 + a b) / 3"
+    "shortcutTrick": "k^2 = (b^3 - a^3) / [3(b - a)] = (a^2 + b^2 + a b) / 3",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-51-2019/q007_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q94",
@@ -2452,18 +2459,18 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Three particles of masses 50 g 100 g , and 150 g are placed at the vertices of an equilateral triangle of side 1 m (as shown in the figure). The (x, y) coordinates of the centre of mass will be:",
+    "prompt": "Three particles of masses $50\\text{ g}$, $100\\text{ g}$, and $150\\text{ g}$ are placed at the vertices of an equilateral triangle of side $1\\text{ m}$ (as shown in the figure). The $(x, y)$ coordinates of the centre of mass will be:",
     "options": [
-      "7 3 ( 12 m, 4 m )",
-      "7 3 ( 12 m, 8 m )",
-      "( 3 5 4 m, 12 m )",
-      "3 7 ( 8 m, 12 m )"
+      "$\\left(\\frac{7}{12}\\text{ m},\\,\\frac{\\sqrt{3}}{4}\\text{ m}\\right)$",
+      "$\\left(\\frac{7}{12}\\text{ m},\\,\\frac{\\sqrt{3}}{8}\\text{ m}\\right)$",
+      "$\\left(\\frac{\\sqrt{3}}{4}\\text{ m},\\,\\frac{5}{12}\\text{ m}\\right)$",
+      "$\\left(\\frac{\\sqrt{3}}{8}\\text{ m},\\,\\frac{7}{12}\\text{ m}\\right)$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Place 50g at (0,0), 100g at (1,0), and 150g at (1/2, sqrt(3)/2). Total mass = 300g.",
-      "x_cm = [0 + 100(1) + 150(0.5)] / 300 = 175 / 300 = 7/12 m.",
-      "y_cm = [150 * sqrt(3)/2] / 300 = sqrt(3) / 4 m."
+      "Place $50\\text{ g}$ at $(0, 0)$, $100\\text{ g}$ at $(1, 0)$, and $150\\text{ g}$ at $(1/2, \\sqrt{3}/2)$. Total mass $= 300\\text{ g}$.",
+      "$x_{\\text{cm}} = \\frac{0 + 100(1) + 150(0.5)}{300} = \\frac{175}{300} = \\frac{7}{12}\\text{ m}$.",
+      "$y_{\\text{cm}} = \\frac{150(\\sqrt{3}/2)}{300} = \\frac{\\sqrt{3}}{4}\\text{ m}$ (Option A)."
     ],
     "hinglishMentorNote": "Equilateral triangle ke vertices ke coordinates (0,0), (1,0) aur (1/2, sqrt(3)/2) set karke seedha x_cm aur y_cm nikal lo.",
     "shortcutTrick": "x_cm = sum(m_i x_i) / M, y_cm = sum(m_i y_i) / M",
@@ -2493,7 +2500,8 @@
       "With theta = 30 deg (cos 30 = sqrt(3)/2): omega^2 = 2 g / (r sqrt(3))."
     ],
     "hinglishMentorNote": "Bead par lagne wale normal N ke do components lo: horizontal component centripetal force dega aur vertical component mg ko balance karega.",
-    "shortcutTrick": "Bead on rotating vertical ring: omega^2 = g / (r cos theta)"
+    "shortcutTrick": "Bead on rotating vertical ring: omega^2 = g / (r cos theta)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-52-2019/q006_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q96",
@@ -2684,12 +2692,12 @@
     "yearTag": "JEE Main 2020 (03 Sep Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Moment of inertia of a cylinder of mass m, length L and radius R about an axis passing through its centre and R 2 L 2 perpendicular to the axis of the cylinder is I = M ( 4 + 12 ) . If such a cylinder is to be made for a given mass L of a material, the ratio R for it to have minimum possible I is: 2 3",
+    "prompt": "Moment of inertia of a cylinder of mass m, length L and radius R about an axis passing through its centre and R 2 L 2 perpendicular to the axis of the cylinder is I = M ( 4 + 12 ) . If such a cylinder is to be made for a given mass L of a material, the ratio R for it to have minimum possible I is:",
     "options": [
-      "2 3",
-      "3 2",
-      "3 2",
-      "2 3"
+      "2",
+      "3 3 2",
+      "√ 3",
+      "√ 2 2 3"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -2744,7 +2752,8 @@
       "Equating and simplifying gives cos(theta) = 3 g / (2 L omega^2)."
     ],
     "hinglishMentorNote": "Sawal mein hi hint diya hai: CM ke about dL/dt ko F_H aur F_v ke torque ke barabar kar do!",
-    "shortcutTrick": "Rotating pivoted rod: cos(theta) = 3 g / (2 L omega^2)"
+    "shortcutTrick": "Rotating pivoted rod: cos(theta) = 3 g / (2 L omega^2)",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-58-2020/q005_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q106",
@@ -2790,7 +2799,8 @@
       "I = m(0)^2 + m a^2 + m (a/2)^2 = (5/4) m a^2 = (25 / 20) m a^2 => N = 25."
     ],
     "hinglishMentorNote": "Line EX side EG ke perpendicular hai, toh G ki distance a hogi aur F ki distance a*cos(60) = a/2 hogi!",
-    "shortcutTrick": "I = m a^2 + m (a/2)^2 = (5/4) m a^2 = (25/20) m a^2"
+    "shortcutTrick": "I = m a^2 + m (a/2)^2 = (5/4) m a^2 = (25/20) m a^2",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-58-2020/q022_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q108",
@@ -2869,12 +2879,12 @@
     "yearTag": "JEE Main 2020 (05 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A ring is hung on a nail. It can oscillate, without slipping or sliding (i) in its plane with a time period T 1 and (ii) T back and forth in a direction perpendicular to its plane, with a period T 2 . The ratio T 1 will be : 2 2 2",
+    "prompt": "A ring is hung on a nail. It can oscillate, without slipping or sliding (i) in its plane with a time period T 1 and (ii) T back and forth in a direction perpendicular to its plane, with a period T 2 . The ratio T 1 will be :",
     "options": [
-      "2 3",
-      "2 2 3",
-      "3 2",
-      "2 3"
+      "2",
+      "2 √3 3",
+      "3",
+      "√2 √2 3"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -2954,18 +2964,18 @@
     "yearTag": "JEE Main 2020 (06 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The linear mass density of a thin rod AB of length L varies from A to B as lambda (x) = lambda 0 ( 1 + L ) , where x is the distance from A . If M is the mass of the rod then its moment of inertia about an axis passing through A and perpendicular to the rod : 5 2 7 2",
+    "prompt": "The linear mass density of a thin rod $AB$ of length $L$ varies from $A$ to $B$ as $\\lambda(x) = \\lambda_0\\left(1 + \\frac{x}{L}\\right)$, where $x$ is the distance from $A$. If $M$ is the mass of the rod, then its moment of inertia about an axis passing through $A$ and perpendicular to the rod is:",
     "options": [
-      "5 2 12 ML",
-      "7 2 18 ML",
-      "2 2 5 ML",
-      "3 2 7 ML"
+      "$\\frac{5}{12}ML^2$",
+      "$\\frac{7}{18}ML^2$",
+      "$\\frac{2}{5}ML^2$",
+      "$\\frac{3}{7}ML^2$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Total mass M = ∫₀ᴸ λ₀(1 + x/L) dx = (3/2)λ₀L ⇒ λ₀ = 2M/(3L).",
-      "I = ∫₀ᴸ x² λ₀(1 + x/L) dx = λ₀(L³/3 + L³/4) = (7/12)λ₀L³.",
-      "Substitute λ₀: I = (7/12)(2M/3L)L³ = (7/18)ML²."
+      "Total mass $M = \\int_0^L \\lambda_0\\left(1 + \\frac{x}{L}\\right)dx = \\frac{3}{2}\\lambda_0 L \\implies \\lambda_0 = \\frac{2M}{3L}$.",
+      "$I = \\int_0^L x^2 \\lambda_0\\left(1 + \\frac{x}{L}\\right)dx = \\lambda_0\\left(\\frac{L^3}{3} + \\frac{L^3}{4}\\right) = \\frac{7}{12}\\lambda_0 L^3$.",
+      "Substituting $\\lambda_0$: $I = \\frac{7}{12}\\left(\\frac{2M}{3L}\\right)L^3 = \\frac{7}{18}ML^2$ (Option B)."
     ],
     "hinglishMentorNote": "Non-uniform rod mein pehle integrate karke M aur λ₀ ka relation nikalo, phir I = ∫x²dm integrate karo.",
     "shortcutTrick": "λ(x) = λ₀(1 + x/L) gives I_end = (7/18)ML²."
@@ -3052,7 +3062,7 @@
     "yearTag": "JEE Main 2020 (07 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The radius of gyration of a uniform rod of length l , about an axis passing through a point 4 away from the centre of the rod, and perpendicular to it, is: 1 1",
+    "prompt": "The radius of gyration of a uniform rod of length l , about an axis passing through a point 4 away from the centre of the rod, and perpendicular to it, is:",
     "options": [
       "1 4 l",
       "1 8 l",
@@ -3128,7 +3138,7 @@
     "yearTag": "JEE Main 2020 (08 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "r 2 Consider a solid sphere of radius R and mass density ( r ) = 0 ( 1 - ) , 0 < <= . R 2 r R The minimum density of a liquid in which it will float is: 0 0",
+    "prompt": "r 2 Consider a solid sphere of radius R and mass density ( r ) = 0 ( 1 - ) , 0 < <= . R 2 r R The minimum density of a liquid in which it will float is:",
     "options": [
       "0 3",
       "0 5",
@@ -3181,7 +3191,7 @@
     "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Three solid spheres each of mass m and diameter d are stuck together such that the lines connecting the centres I form an equilateral triangle of side of length d . The ratio I 0 of moment of inertia I of the system about an A 0 axis passing the centroid and about center of any of the spheres I A and perpendicular to the plane of the triangle is: 13 15",
+    "prompt": "Three solid spheres each of mass m and diameter d are stuck together such that the lines connecting the centres I form an equilateral triangle of side of length d . The ratio I 0 of moment of inertia I of the system about an A 0 axis passing the centroid and about center of any of the spheres I A and perpendicular to the plane of the triangle is:",
     "options": [
       "13 23",
       "15 13",
@@ -3233,7 +3243,7 @@
     "yearTag": "JEE Main 2020 (09 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A uniformly thick wheel with moment of inertia I and radius R is free to rotate about its centre of mass (see fig). A massless string is wrapped over its rim and two blocks of masses m 1 and m 2 ( m 1 > m 2 ) are attached to the ends of the string. The system Is released from rest. The angular speed of the wheel when m 1 descends by a distance h is: 1 1",
+    "prompt": "A uniformly thick wheel with moment of inertia I and radius R is free to rotate about its centre of mass (see fig). A massless string is wrapped over its rim and two blocks of masses m 1 and m 2 ( m 1 > m 2 ) are attached to the ends of the string. The system Is released from rest. The angular speed of the wheel when m 1 descends by a distance h is:",
     "options": [
       "1 2( m 1 - m 2 ) gh 2 [ ( m 1 + m 2 ) R 2 + I ]",
       "1 2( m 1 + m 2 ) gh 2 [ ( m 1 + m 2 ) R 2 + I ]",
@@ -3264,7 +3274,7 @@
       "ml 2",
       "2 ml 2",
       "3 ml 2",
-      "3 ml 2"
+      "√3 ml 2"
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -3298,7 +3308,8 @@
       "Statement II: At θ = 45°, v_max = √[rg(μ + tan45°)/(1 - μtan45°)] = √[2×9.8×1.2/0.8] = 5.42 m/s = 19.5 km/h > 18.5 km/h (True)."
     ],
     "hinglishMentorNote": "Dono statements mein given speed ko v_max se compare karo: unbanked par √(μrg) aur banked par √[rg(μ+tanθ)/(1-μtanθ)].",
-    "shortcutTrick": "v₁ (1.94) < √(μrg) (1.98) and v₂ (18.5) < v_max,banked (19.5) ⇒ Both True."
+    "shortcutTrick": "v₁ (1.94) < √(μrg) (1.98) and v₂ (18.5) < v_max,banked (19.5) ⇒ Both True.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-73-2021/q003_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q128",
@@ -3438,7 +3449,8 @@
       "Comparing with (xa/(3π), xa/(3π)), we get x = 4."
     ],
     "hinglishMentorNote": "Semi-circular disc ka COM 4R/(3π) par hota hai, aur quarter disc ka dono axes se 4R/(3π) par hota hai.",
-    "shortcutTrick": "Quarter disc COM = (4a/3π, 4a/3π) ⇒ x = 4."
+    "shortcutTrick": "Quarter disc COM = (4a/3π, 4a/3π) ⇒ x = 4.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-75-2021/q023_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q134",
@@ -3463,7 +3475,13 @@
       "Mr²ω = (M + 2m)r²ω' ⇒ ω' = Mω / (M + 2m)."
     ],
     "hinglishMentorNote": "External torque zero hai, isliye I₁ω₁ = I₂ω₂ lagao. Do particles r distance par add hone se I = Mr² + 2mr² ho jayega.",
-    "shortcutTrick": "ω' = I₁ω₁/I₂ = Mω / (M + 2m)."
+    "shortcutTrick": "ω' = I₁ω₁/I₂ = Mω / (M + 2m).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-76-2021/q4-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-76-2021/q4-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-76-2021/q4-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-76-2021/q4-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-rot-q135",
@@ -3626,7 +3644,8 @@
       "Comparing with (0, xR/π), we get |x| = 2."
     ],
     "hinglishMentorNote": "Semicircular wire (ring) ka COM 2R/π par hota hai, aur semicircular disc ka 4R/(3π) par.",
-    "shortcutTrick": "Semicircular wire COM = 2R/π ⇒ |x| = 2."
+    "shortcutTrick": "Semicircular wire COM = 2R/π ⇒ |x| = 2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-80-2021/q023_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q142",
@@ -3664,12 +3683,12 @@
     "yearTag": "JEE Main 2021 (24 Feb Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two stars of masses and 2 at a distance rotate about their common centre of mass in free space. The period of revolution is 3 3",
+    "prompt": "Two stars of masses and 2 at a distance rotate about their common centre of mass in free space. The period of revolution is:",
     "options": [
-      "3 2 3",
-      "3 2 3",
-      "1 3 2 3",
-      "3 1 2 3"
+      "𝑑 3",
+      "3 𝐺 𝑚 2 𝜋 2 𝜋 3 3 𝐺 𝑚 𝑑",
+      "1 3 𝐺 𝑚",
+      "1 𝑑 3 2 𝜋 𝑑 3 2 𝜋 3 𝐺 𝑚"
     ],
     "correctIndex": 0,
     "solutionSteps": [
@@ -3689,7 +3708,7 @@
     "yearTag": "JEE Main 2021 (24 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A circular hole of radius ( 2 ) is cut out of a circular disc of radius a as shown in figure. The centroid of the remaining circular portion with respect to point O will be: 2 5",
+    "prompt": "A circular hole of radius ( 2 ) is cut out of a circular disc of radius a as shown in figure. The centroid of the remaining circular portion with respect to point O will be:",
     "options": [
       "2 3 a",
       "5 6 a",
@@ -3788,7 +3807,8 @@
       "Total I = 9.25Mr² + 42.75Mr² = 52Mr²."
     ],
     "hinglishMentorNote": "Handle aur circular ring dono par alag-alag parallel axis theorem lagao axis r/2 from A ke about aur add kar do.",
-    "shortcutTrick": "I = (3 + 6.25)Mr² + (0.5 + 42.25)Mr² = 52Mr²."
+    "shortcutTrick": "I = (3 + 6.25)Mr² + (0.5 + 42.25)Mr² = 52Mr².",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-87-2021/q023_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q149",
@@ -3961,7 +3981,7 @@
     "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A solid cylinder and a solid sphere, having same mass and radius , roll down the same inclined plane from top without slipping. They start from rest. The ratio of velocity of the solid cylinder to that of the solid sphere, with which they reach the ground, will be 5 4",
+    "prompt": "A solid cylinder and a solid sphere, having same mass and radius , roll down the same inclined plane from top without slipping. They start from rest. The ratio of velocity of the solid cylinder to that of the solid sphere, with which they reach the ground, will be:",
     "options": [
       "5 3",
       "4 5",
@@ -4083,7 +4103,8 @@
       "Given L = 10√3 m ⇒ k = 10√3 / (2√3) = 5 m."
     ],
     "hinglishMentorNote": "Rod ke centre se perpendicular axis ke about k = L/√12 hota hai.",
-    "shortcutTrick": "k = L/√12 = 10√3 / (2√3) = 5 m."
+    "shortcutTrick": "k = L/√12 = 10√3 / (2√3) = 5 m.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-104-2022/q022_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q161",
@@ -4169,7 +4190,7 @@
     "yearTag": "JEE Main 2022 (27 Jul Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "A pulley of radius 1. 5 m is rotated about its axis by a force F = ( 12 t - 3 t 2 ) N applied tangentially (while t is measured in seconds). If moment of inertia of the pulley about its axis of rotation is 4. 5 kg m 2 , the number of K rotations made by the pulley before its direction of motion is reversed, will be pi . The value of K is _____ . 9 -2",
+    "prompt": "A pulley of radius 1. 5 m is rotated about its axis by a force F = ( 12 t - 3 t 2 ) N applied tangentially (while t is measured in seconds). If moment of inertia of the pulley about its axis of rotation is 4. 5 kg m 2 , the number of K rotations made by the pulley before its direction of motion is reversed, will be pi . The value of K is _____ .",
     "numericalAnswer": "18",
     "solutionSteps": [
       "α = τ/I = RF/I = (1.5/4.5)(12t - 3t²) = 4t - t².",
@@ -4196,7 +4217,8 @@
       "h = 3v² / (4g) = 3(4)² / (4 × 10) = 1.2 m = 120 cm."
     ],
     "hinglishMentorNote": "Unwinding cylinder ki motion bilkul pure rolling jaisi hoti hai: mgh = ¾mv² lagao aur answer cm mein nikalo.",
-    "shortcutTrick": "h = 3v²/(4g) = 3(16)/40 = 1.2 m = 120 cm."
+    "shortcutTrick": "h = 3v²/(4g) = 3(16)/40 = 1.2 m = 120 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-108-2022/q022_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q166",
@@ -4215,7 +4237,8 @@
       "Summing the four contributions gives I = (3/4)md² (or 3 times the unit factor) ⇒ x = 3."
     ],
     "hinglishMentorNote": "Charon discs ke liye unke centre se axis ki distance dekh kar I_cm + mh² lagao aur add karo.",
-    "shortcutTrick": "Parallel axis theorem on 4 discs gives coefficient 3."
+    "shortcutTrick": "Parallel axis theorem on 4 discs gives coefficient 3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-111-2022/q023_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q167",
@@ -4379,7 +4402,8 @@
       "Using v = ωR and m = 1 kg: L_O = (2/3)R²ω + R²ω = (5/3)R²ω ⇒ a = 5."
     ],
     "hinglishMentorNote": "Origin O ke about total angular momentum L_cm + r_cm × p hota hai: (2/3 + 1)mR²ω = (5/3)mR²ω.",
-    "shortcutTrick": "L_O = (I/mR² + 1)mR²ω = (5/3)R²ω ⇒ a = 5."
+    "shortcutTrick": "L_O = (I/mR² + 1)mR²ω = (5/3)R²ω ⇒ a = 5.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-117-2022/q007_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q174",
@@ -4418,7 +4442,8 @@
       "For solid cylinder (k²/R² = 1/2): v = √[2gh / (1 + ½)] = √[4 × 10 × 0.3 / 3] = √4 = 2 m/s."
     ],
     "hinglishMentorNote": "h = L sin30° = 0.3 m nikalo aur rolling speed v = √[2gh / (1 + 1/2)] lagao.",
-    "shortcutTrick": "v = √(4gh/3) = √(4 × 10 × 0.3 / 3) = 2 m/s."
+    "shortcutTrick": "v = √(4gh/3) = √(4 × 10 × 0.3 / 3) = 2 m/s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-119-2023/q022_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q176",
@@ -4589,7 +4614,7 @@
     "yearTag": "JEE Main 2023 (30 Jan Shift 1)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two isolated metallic solid spheres of radii and 2 are charged such that both have same charge density . ' The spheres are then connected by a thin conducting wire. If the new charge density of the bigger sphere is . ' The ratio is : 9 4",
+    "prompt": "Two isolated metallic solid spheres of radii and 2 are charged such that both have same charge density . ' The spheres are then connected by a thin conducting wire. If the new charge density of the bigger sphere is . ' The ratio is :",
     "options": [
       "9 4",
       "4 3",
@@ -4745,7 +4770,8 @@
       "h₁ / h₂ = (7/5) / 2 = 7/10 ⇒ n = 7."
     ],
     "hinglishMentorNote": "Same initial speed v se upar jaane par maximum height (1 + k²/R²) ke proportional hoti hai.",
-    "shortcutTrick": "h₁/h₂ = (1 + 2/5)/(1 + 1) = 7/10 ⇒ n = 7."
+    "shortcutTrick": "h₁/h₂ = (1 + 2/5)/(1 + 1) = 7/10 ⇒ n = 7.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-145-2024/q022_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q192",
@@ -4891,7 +4917,7 @@
     "yearTag": "JEE Main 2024 (08 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A thin circular disc of mass M and radius R is rotating in a horizontal plane about an axis passing through its centre and perpendicular to its plane with angular velocity . If another disc of same dimensions but of mass M/2 is placed gently on the first disc co-axially, then the new angular velocity of the system is : 3 5",
+    "prompt": "A thin circular disc of mass M and radius R is rotating in a horizontal plane about an axis passing through its centre and perpendicular to its plane with angular velocity . If another disc of same dimensions but of mass M/2 is placed gently on the first disc co-axially, then the new angular velocity of the system is :",
     "options": [
       "3 2",
       "5 4",
@@ -4923,7 +4949,8 @@
       "Integrating from r₁ = 1 m to r₂ = 3 m: v²/2 = ω²(3² - 1²)/2 ⇒ v = ω√8 = 2√2 m/s ⇒ x = 2."
     ],
     "hinglishMentorNote": "Smooth groove mein ball par sirf centrifugal force mω²r lagti hai, v dv = ω²r dr integrate karo.",
-    "shortcutTrick": "v = ω√(r₂² - r₁²) = 1×√(9 - 1) = 2√2 m/s ⇒ x = 2."
+    "shortcutTrick": "v = ω√(r₂² - r₁²) = 1×√(9 - 1) = 2√2 m/s ⇒ x = 2.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-152-2024/q022_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q200",
@@ -4954,7 +4981,7 @@
     "yearTag": "JEE Main 2024 (27 Jan Shift 1)",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "Four particles, each of mass 1 kg are placed at four corners of a square of side 2 m . The moment of inertia of 2 the system about an axis perpendicular to its plane and passing through one of its vertex is ______ kg m . 9 -2",
+    "prompt": "Four particles, each of mass 1 kg are placed at four corners of a square of side 2 m . The moment of inertia of 2 the system about an axis perpendicular to its plane and passing through one of its vertex is ______ kg m .",
     "numericalAnswer": "16",
     "solutionSteps": [
       "Distances of the 4 masses (1 kg each) from one vertex: 0, 2 m, 2 m, and 2√2 m.",
@@ -5127,7 +5154,8 @@
       "Using |v_A| = |v_B| and v_A · v_B = 0, determine n and p, then compute L = m(r_A - r_B) × (v_A - v_B) = 90."
     ],
     "hinglishMentorNote": "Pehle |v_A| = |v_B| aur v_A · v_B = 0 se n aur p nikalo, phir relative r aur relative v ka cross product lo.",
-    "shortcutTrick": "Find n, p from |v_A|=|v_B| and v_A·v_B=0, then L = |(r_A-r_B)×(v_A-v_B)|."
+    "shortcutTrick": "Find n, p from |v_A|=|v_B| and v_A·v_B=0, then L = |(r_A-r_B)×(v_A-v_B)|.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-163-2025/q048_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q210",
@@ -5211,8 +5239,8 @@
     "difficulty": "Moderate",
     "prompt": "A solid sphere of mass ' m ' and radius ' r ' is allowed to roll without slipping from the highest point of an inclined plane of length ' L ' and makes an angle 30 with the horizontal. The speed of the particle at the bottom of the plane is v 1 . If the angle of inclination is increased to 45 while keeping L constant. Then the new speed of the sphere at the bottom of the plane is v 2 . The ratio v 2 1 : v 2 2 is",
     "options": [
-      "1 : 2",
-      "1 : 3",
+      "1 : √2",
+      "1 : √3",
       "1 : 3",
       "1 : 2"
     ],
@@ -5261,10 +5289,10 @@
     "difficulty": "Moderate",
     "prompt": "N equally spaced charges each of value q , are placed on a circle of radius R . The circle rotates about its axis with an angular velocity as shown in the figure. A bigger Amperian loop B encloses the whole circle where as a smaller Amperian loop A encloses a small segment. The difference between enclosed currents, I A - I B , for the given Amperian loops is",
     "options": [
-      "2 N pi q",
-      "N 2 2 pi q",
-      "N pi q",
-      "2 N pi q"
+      "N qω",
+      "2 π q ω",
+      "N q ω",
+      "N q ω π 2 π"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -5272,7 +5300,8 @@
       "By Ampere's law on the two loops, the difference in enclosed currents |I_A - I_B| = Nqω / (2π)."
     ],
     "hinglishMentorNote": "N charges circle par ω speed se ghoom rahe hain, toh equivalent current I = Nq(ω/2π) hoga.",
-    "shortcutTrick": "I = Q/T = Nqω / (2π)."
+    "shortcutTrick": "I = Q/T = Nqω / (2π).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-168-2025/q035_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q216",
@@ -5341,7 +5370,8 @@
       "Solid sphere of radius R_d about diameter: I_sph = (2/5)MR_d² = (2/5)M(5R_r²) = 2MR_r² = 4(½MR_r²) = 4 I_ring ⇒ n = 4."
     ],
     "hinglishMentorNote": "Disc aur ring ke radii alag hain! Pehle relation se R_d² = 5R_r² nikalo, phir sphere ke I mein put karo.",
-    "shortcutTrick": "R_d² = 5R_r² ⇒ I_sph = (2/5)(5)MR_r² = 4(MR_r²/2) ⇒ n = 4."
+    "shortcutTrick": "R_d² = 5R_r² ⇒ I_sph = (2/5)(5)MR_r² = 4(MR_r²/2) ⇒ n = 4.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-169-2025/q050_prompt.webp"
   },
   {
     "id": "jee-phy-rot-q219",
@@ -5476,5 +5506,621 @@
     ],
     "hinglishMentorNote": "Circular orbit mein L = m√(GMR) hota hai, toh L_B/L_A = (m_B/m_A)√(R_B/R_A) lagao.",
     "shortcutTrick": "L_B/L_A = (4√2) × √2 = 8."
+  },
+  {
+    "id": "jee-phy-gravitation-q157",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2025 (23 Jan Shift 2) · Q157",
+    "yearTag": "JEE Main 2025 (23 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A satellite of mass M 2 is revolving around earth in a circular orbit at a height of R 3 from earth surface. The angular momentum of the satellite is M GMR x . The value of x is ______ , where M and R are the mass and radius of earth, respectively. ( G is the gravitational constant)",
+    "numericalAnswer": "3",
+    "solutionSteps": [
+      "Orbital radius r = R + R/3 = 4R/3; satellite mass m = M/2.",
+      "Angular momentum L = m * v_o * r = m * sqrt(G*M*r) = (M/2) * sqrt(G*M*(4R/3)).",
+      "L = M * sqrt(G*M*R / 3) => x = 3."
+    ],
+    "hinglishMentorNote": "Circular orbit mein angular momentum m*sqrt(GMr) hota hai; bas m = M/2 aur r = 4R/3 put kar do.",
+    "shortcutTrick": "L = m * sqrt(G * M * r)."
+  },
+  {
+    "id": "jee-phy-gravitation-q161",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2025 (29 Jan Shift 2) · Q161",
+    "yearTag": "JEE Main 2025 (29 Jan Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Three equal masses m are kept at vertices (A, B, C) of an equilateral triangle of side a in free space. At t = 0 , -> -> -> -> -> -> they are given an initial velocity V -> A = V 0 AC , V -> B = V 0 BA and V -> C = V 0 CB . Here, AC , CB and BA are unit vectors along the edges of the triangle. If the three masses interact gravitationally, then the magnitude of the net angular momentum of the system at the point of collision is :",
+    "options": [
+      "3amV",
+      "3 a mV 0 2 0",
+      "√3",
+      "1 a mV 2 a mV 0 2 0"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Only internal gravitational forces act, so net angular momentum L about the centroid O is conserved.",
+      "Perpendicular distance from centroid O to each side of equilateral triangle is r_perp = a / (2*sqrt(3)).",
+      "L = 3 * m * V_0 * (a / (2*sqrt(3))) = (sqrt(3) / 2) * a * m * V_0."
+    ],
+    "hinglishMentorNote": "External torque zero hai toh collision ke waqt bhi angular momentum wahi rahega jo t=0 par centroid ke about tha!",
+    "shortcutTrick": "Conserve L about centroid: L = 3 * m * V_0 * (a / (2*sqrt(3)))."
+  },
+  {
+    "id": "jee-phy-kinematics-q192",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2014 (19 Apr Online) · Q192",
+    "yearTag": "JEE Main 2014 (19 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A ball of mass 160 g is thrown up at an angle of 60 deg to the horizontal at a speed of 10 m s . The angular momentum of the ball at the highest point of the trajectory with respect to the point from which the ball is -2 thrown is nearly ( g = 10 m s )",
+    "options": [
+      "1. 73 kg m 2 s -1",
+      "3. 46 kg m 2 s -1",
+      "3. 0 kg m 2 s -1",
+      "6. 0 kg m 2 s -1"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "At highest point, speed v = u*cos(60) = 10 * 0.5 = 5 m/s (horizontal).",
+      "Maximum height H = u^2 * sin^2(60) / (2g) = 100 * (3/4) / 20 = 3.75 m.",
+      "Angular momentum L = m * v * H = 0.16 * 5 * 3.75 = 3.0 kg m^2/s (Option C)."
+    ],
+    "hinglishMentorNote": "Highest point par velocity horizontal (u cos 60) hoti hai, toh launch point se perpendicular distance seedha H_max hogi! L = m * (u cos 60) * H_max.",
+    "shortcutTrick": "L_top = m * (u cos theta) * H_max = 0.16 * 5 * 3.75 = 3.0 kg m^2/s."
+  },
+  {
+    "id": "jee-phy-kinematics-q394",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2020 (09 Jan Shift 1) · Q394",
+    "yearTag": "JEE Main 2020 (09 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "-> A charged particle of mass ' m ' and charge ' q ' moving under the influence of uniform electric field E i and a -> uniform magnetic field B k follows a trajectory from point P to Q as shown in figure. The velocities at P and Q -> -> are respectively, v i and -2v j . Then which of the following statements (A, B, C, D) are the correct? (Trajectory shown is schematic and not to scale) 3 mv 2 (A) E = 2 ( qa ) 3 mv 3 (B) Rate of work done by the electric field at P is 2 ( a ) (C) Rate of work done by both the fields at Q is zero (D) The difference between the magnitude of angular momentum of the particle at P and Q is 2mav .",
+    "options": [
+      "( A ), ( C ), ( D )",
+      "( B ), ( C ), ( D )",
+      "( A ), ( B ), ( C )",
+      "( A ), ( B ), ( C ), ( D )"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "Magnetic force does zero work; by work-energy theorem from P(0, a) to Q(2a, 0): E = (3*m*v^2) / (2*q*a) (Statement A).",
+      "Power delivered by electric field at P = q*E*v = (3*m*v^3) / (2*a) (Statement B).",
+      "At Q, velocity is along -j while E is along +i (F_E perp v) and F_B perp v, so total power = 0 (Statement C).",
+      "Thus statements (A), (B), and (C) are correct (Option C)."
+    ],
+    "hinglishMentorNote": "Magnetic force kabhi work nahi karta! P se Q tak work-energy lagao aur Q par velocity -j direction mein hai jabki E +i mein hai, toh Q par power zero hogi.",
+    "shortcutTrick": "W_B = 0; at Q, v along -j perp E(i) => P_Q = 0 => (A), (B), (C).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-69-2020/q015_prompt.webp"
+  },
+  {
+    "id": "jee-phy-kinematics-q797",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 1) · Q797",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A particle of mass m projected with a velocity u making an angle of 30 deg with the horizontal. The magnitude of angular momentum of the projectile about the point of projection when the particle is at its maximum height h is : 3",
+    "options": [
+      "3 mu 3 16 g",
+      "3 mu 2 2 g",
+      "mu 3 2 g",
+      "zero"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "At maximum height H = u^2 * sin^2(30) / (2*g) = u^2 / (8*g), velocity is horizontal: v = u*cos(30) = (sqrt(3)/2)*u.",
+      "Angular momentum about origin: L = m * v * H.",
+      "L = m * (sqrt(3)*u / 2) * (u^2 / 8g) = sqrt(3)*m*u^3 / (16*g) (Option A)."
+    ],
+    "hinglishMentorNote": "Highest point par velocity sirf horizontal (u cos 30) hoti hai aur origin se perpendicular doori H hoti hai, bas L = m*v_x*H kar do!",
+    "shortcutTrick": "L_max_H = m*(u*cos30)*(u^2*sin^2(30)/2g) = sqrt(3)*m*u^3 / (16*g)."
+  },
+  {
+    "id": "jee-phy-kinematics-q826",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2025 (24 Jan Shift 1) · Q826",
+    "yearTag": "JEE Main 2025 (24 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "An object of mass ' m ' is projected from origin in a vertical xy plane at an angle 45 with the x axis with an initial velocity v 0 . The magnitude and direction of the angular momentum of the object with respect to origin, when it reaches at the maximum height, will be [ g is acceleration due to gravity]",
+    "options": [
+      "mv 3 o along negative z -axis 2 2 g",
+      "mv 3 o along positive z -axis 4 2 g",
+      "mv 3 o along negative z -axis 4 2 g",
+      "mv 3 o along positive z -axis 2 2 g"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "At maximum height H = v0^2*sin^2(45)/(2g) = v0^2/(4g), velocity is v = (v0/sqrt(2)) i^ and position is r = (R/2) i^ + H j^.",
+      "Angular momentum L = m*(r x v) = m * (H j^ x (v0/sqrt(2)) i^).",
+      "Since j^ x i^ = -k^, L = m*v0^3 / (4*sqrt(2)*g) along negative z-axis (Option C)."
+    ],
+    "hinglishMentorNote": "Max height par r_y = H (along +y) aur v = v_x (along +x) hai; right-hand rule se j^ x i^ = -k^ yani negative z-axis direction milegi!",
+    "shortcutTrick": "L = -m*v0^3*sin^2(theta)*cos(theta)/(2g) k^ = -mv0^3/(4*sqrt(2)*g) k^."
+  },
+  {
+    "id": "jee-phy-ktg-shm-q79",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2017 (02 Apr Offline) · Q79",
+    "yearTag": "JEE Main 2017 (02 Apr Offline)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A magnetic needle of magnetic moment 6 .7 x 10 A m 2 6 and moment of inertia 7 .5 x 10 kg m 2 is performing simple harmonic oscillations in a magnetic field of 0 . 01 T . Time taken for 10 complete oscillations is:",
+    "options": [
+      "8 . 76 s",
+      "6 . 65 s",
+      "8 . 89 s",
+      "6 . 98 s"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Time period of magnetic needle: T = 2π√(I/(MB)).",
+      "T = 2π√(7.5×10⁻⁶ / (6.7×10⁻² × 0.01)) = 2π√(0.01119) ≈ 0.665 s.",
+      "Time for 10 oscillations = 10T ≈ 6.65 s. Answer: Option (B)."
+    ],
+    "hinglishMentorNote": "Magnetic needle ke liye T = 2π√(I/MB) lagao aur 10 se multiply kar do.",
+    "shortcutTrick": "t = 10 × 2π√(I/(MB)) ≈ 6.65 s."
+  },
+  {
+    "id": "jee-phy-magnetism-q96",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q96",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A circular coil has moment of inertia 0. 8 kg m around any diameter and is carrying current to produce a 2 magnetic moment of 20 Am . The coil is kept initially in a vertical position and it can rotate freely around a horizontal diameter. When a uniform magnetic field of 4 T is applied along the vertical, it starts rotating o around its horizontal diameter. The angular speed the coil acquires after rotating by 60 will be :",
+    "options": [
+      "-1 10 rad s",
+      "-1 10 pi rad s",
+      "-1 20 pi rad s",
+      "-1 20 rad s"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Gain in rotational kinetic energy equals loss in magnetic potential energy: (1/2) I ω² = M B (1 - cos 60°).",
+      "0.5 × 0.8 × ω² = 20 × 4 × 0.5 ⇒ 0.4 ω² = 40 ⇒ ω = 10 rad/s."
+    ],
+    "hinglishMentorNote": "Energy conservation lagao: ½ I ω² = MB(1 - cos 60°), jisse ω² = 100 yaani ω = 10 rad/s milta hai.",
+    "shortcutTrick": "ω = √[2MB(1 - cosθ) / I] = √[80 / 0.8] = 10 rad/s"
+  },
+  {
+    "id": "jee-phy-modern-q224",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2022 (25 Jul Shift 1) · Q224",
+    "yearTag": "JEE Main 2022 (25 Jul Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The magnetic moment of an electron revolving in an orbit around nucleus with an orbital angular momentum is given by -> ->",
+    "options": [
+      "-> = 2",
+      "-> = - 2",
+      "2 -> -> = -",
+      "2 -> -> 2 ="
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "For a revolving charge q with angular momentum L, magnetic moment mu = (q / 2m) L.",
+      "Since an electron has negative charge q = -e, vector mu is opposite to vector L.",
+      "Thus vec(mu) = -(e / 2m) vec(L) (Option B)."
+    ],
+    "hinglishMentorNote": "Electron ka charge negative (-e) hota hai, isliye orbital magnetic moment aur angular momentum vectors opposite direction mein honge.",
+    "shortcutTrick": "vec(mu) = -(e / 2m) vec(L)."
+  },
+  {
+    "id": "jee-phy-modern-q246",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2022 (27 Jun Shift 1) · Q246",
+    "yearTag": "JEE Main 2022 (27 Jun Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A hydrogen atom in its ground state absorbs 10. 2 eV of energy. The angular momentum of electron of the hydrogen atom will increase by the value of (Given, Planck's constant = 6. 6 x 10 -34 Js ).",
+    "options": [
+      "2. 10 x 10 -34 Js",
+      "1. 05 x 10 -34 Js",
+      "3. 15 x 10 -34 Js",
+      "4. 2 x 10 -34 Js"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "Absorbing 10.2 eV excites H-atom from ground state (n = 1) to first excited state (n = 2).",
+      "Change in angular momentum: Delta L = L_2 - L_1 = 2*(h / 2*pi) - 1*(h / 2*pi) = h / (2*pi).",
+      "Delta L = (6.6 x 10^-34) / (2 * 3.14) ≈ 1.05 x 10^-34 J-s (Option B)."
+    ],
+    "hinglishMentorNote": "10.2 eV energy electron ko n=1 se n=2 mein bhejti hai, aur do adjacent orbits mein angular momentum ka difference h/(2*pi) hota hai.",
+    "shortcutTrick": "n = 1 -> 2 => Delta L = h / (2*pi) ≈ 1.05 x 10^-34 J-s."
+  },
+  {
+    "id": "jee-phy-modern-q299",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2024 (05 Apr Shift 2) · Q299",
+    "yearTag": "JEE Main 2024 (05 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The angular momentum of an electron in a hydrogen atom is proportional to : (Where r is the radius of orbit of electron)",
+    "options": [
+      "r",
+      "√r",
+      "1",
+      "1 √r r"
+    ],
+    "correctIndex": 1,
+    "solutionSteps": [
+      "In Bohr's model, L = n h / (2*pi) => L ∝ n.",
+      "Orbit radius r = n^2 a_0 => n ∝ sqrt(r).",
+      "Therefore angular momentum L is proportional to sqrt(r) (Option B)."
+    ],
+    "hinglishMentorNote": "L ∝ n aur radius r ∝ n^2 hota hai, matlab n ∝ sqrt(r), isliye L ∝ sqrt(r).",
+    "shortcutTrick": "L ∝ n and r ∝ n^2 => L ∝ sqrt(r)."
+  },
+  {
+    "id": "jee-phy-nlom-q20",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2011 · Q20",
+    "yearTag": "JEE Main 2011",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A pulley of radius 2 m is rotated about its axis by a force F = ( 20t - 5t 2 ) Newton (where t is measured in seconds) applied tangentially. If the moment of inertia of the pulley about its axis of rotation made by the pulley before its direction of motion if reversed, is :",
+    "options": [
+      "more than 3 but less than 6",
+      "more than 6 but less than 9",
+      "more than 9",
+      "less than 3"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Torque τ = F × R = 2(20t - 5t²) = 40t - 10t²; angular acceleration α = τ/I.",
+      "Pulley reverses direction when ω = ∫α dt = 0 ⇒ ∫(40t - 10t²)dt = 0 ⇒ 20t² - (10/3)t³ = 0 ⇒ t = 6 s.",
+      "Total angle θ = ∫₀⁶ ω dt; number of rotations n = θ/(2π) lies between 3 and 6 (Option A)."
+    ],
+    "hinglishMentorNote": "Pehle ω = 0 hone ka time t nikaalo (direction reversal), fir 0 se t tak integrate karke total angle θ aur rotations θ/2π nikaalo.",
+    "shortcutTrick": "Reversal occurs when ∫τ dt = 0; rotations n = (∫₀^t ω dt) / 2π."
+  },
+  {
+    "id": "jee-phy-nlom-q23",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2012 (26 May Online) · Q23",
+    "yearTag": "JEE Main 2012 (26 May Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A stone of mass m , tied to the end of a string, is whirled around in a circle on a horizontal frictionless table. The length of the string is reduced gradually keeping the angular momentum of the stone about the centre of the circle constant. Then, the tension in the string is given by T = Ar n , where A is a constant, r is the instantaneous radius of the circle. The value of n is equal to",
+    "options": [
+      "-1",
+      "-2",
+      "-4",
+      "-3"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Angular momentum L = mvr is constant, so v = L / (mr).",
+      "Tension T = mv²/r = m(L/mr)² / r = L² / (mr³) ∝ r⁻³.",
+      "Comparing with T = Arⁿ gives n = -3 (Option D)."
+    ],
+    "hinglishMentorNote": "Angular momentum L constant hai toh v ∝ 1/r hoga, isliye centripetal force mv²/r ∝ 1/r³ aayega.",
+    "shortcutTrick": "Constant L circular motion: T = L² / (mr³) ⇒ n = -3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-13-2012/q006_prompt.webp"
+  },
+  {
+    "id": "jee-phy-units-q19",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2013 (22 Apr Online) · Q19",
+    "yearTag": "JEE Main 2013 (22 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "The dimensions of angular momentum, latent heat and capacitance are, respectively:",
+    "options": [
+      "$ML^2T^1A^2,\\; L^2T^{-2},\\; M^{-1}L^2T^2$",
+      "$ML^2T^{-2},\\; L^2T^{-2},\\; M^{-1}L^2T^4A^2$",
+      "$ML^2T^{-1},\\; L^2T^{-2},\\; ML^2TA^2$",
+      "$ML^2T^{-1},\\; L^2T^{-2},\\; M^{-1}L^{-2}T^4A^2$"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Angular momentum L = mvr → [ML²T⁻¹].",
+      "Latent heat L_h = Q/m → [L²T⁻²].",
+      "Capacitance C = Q² / (2U) → [A²T² / ML²T⁻²] = [M⁻¹L⁻²T⁴A²]."
+    ],
+    "hinglishMentorNote": "Latent heat mein mass kat jata hai ([L²T⁻²]), aur Capacitance ke liye C = Q²/2U use karna sabse aasaan hai.",
+    "shortcutTrick": "L = [ML²T⁻¹], Latent heat = [L²T⁻²], C = [M⁻¹L⁻²T⁴A²]."
+  },
+  {
+    "id": "jee-phy-units-q28",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2017 (08 Apr Online) · Q28",
+    "yearTag": "JEE Main 2017 (08 Apr Online)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Time ( T ) , velocity ( C ) and angular momentum ( h ) are chosen as fundamental quantities instead of mass, length and time. In terms of these, the dimensions of mass would be:",
+    "options": [
+      "[M] = [ T -1 C -2 h ]",
+      "[ M ] = [ T -1 C 2 h ]",
+      "[M] = [ T -1 C -2 h -1 ]",
+      "[ M ] = [ TC -2 h ]"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Angular momentum h = mvr ⇒ [m] = [h / (vr)] = [h / (C · CT)].",
+      "Here r has dimensions of [C · T].",
+      "Thus [M] = [T⁻¹C⁻²h]."
+    ],
+    "hinglishMentorNote": "h = mvr mein r ki jagah [C·T] aur v ki jagah [C] rakho, mass M turant [T⁻¹C⁻²h] nikal aayega.",
+    "shortcutTrick": "[M] = [h / (C²T)] = [T⁻¹C⁻²h]."
+  },
+  {
+    "id": "jee-phy-units-q39",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2019 (08 Apr Shift 2) · Q39",
+    "yearTag": "JEE Main 2019 (08 Apr Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If Surface tension ( S ) , Moment of Inertia ( I ) and Planck's constant ( h ) , were to be taken as the fundamental units, the dimensional formula for linear momentum would be: 1 / 2 1 / 2 0 1 / 2 3 / 2 - 1",
+    "options": [
+      "1 / 2 1 / 2 0 S I h",
+      "1 / 2 3 / 2 - 1 S I h",
+      "3 / 2 1 / 2 0 S I h",
+      "1 / 2 1 / 2 - 1 S I h"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Dimensions: [S] = [MT⁻²], [I] = [ML²], [h] = [ML²T⁻¹].",
+      "Multiply S and I: [S · I] = [M²L²T⁻²] = [p²].",
+      "Taking square root gives [p] = [S¹/² I¹/² h⁰]."
+    ],
+    "hinglishMentorNote": "S aur I ko multiply karte hi [M²L²T⁻²] milta hai, jiska under-root seedha momentum [MLT⁻¹] hai—h ki zaroorat hi nahi padi!",
+    "shortcutTrick": "√(S · I) = √(MT⁻² · ML²) = MLT⁻¹ = [p].",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q3-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q3-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q3-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-40-2019/q3-opt3.webp"
+    ]
+  },
+  {
+    "id": "jee-phy-units-q61",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q61",
+    "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A quantity x is given by ( 1 F v 2 / W L 4 ) in terms of moment of inertia I , force F , velocity v , work W and length L . The dimensional formula for x is same as that of :",
+    "options": [
+      "planck's constant",
+      "force constant",
+      "energy density",
+      "coefficient of viscosity"
+    ],
+    "correctIndex": 2,
+    "solutionSteps": [
+      "[x] = [I F v²] / [W L⁴] = ([ML²][MLT⁻²][L²T⁻²]) / ([ML²T⁻²][L⁴]).",
+      "Canceling [ML²T⁻²] (since [W] = [ML²T⁻²]) leaves [MLT⁻²] / [L²].",
+      "[x] = [ML⁻¹T⁻²], which is the dimension of energy density (or pressure)."
+    ],
+    "hinglishMentorNote": "I·v² aur W·L² ke terms cancel karne par F/L² bachta hai, jo Pressure ya Energy Density ka dimension hai.",
+    "shortcutTrick": "[x] = [F / L²] = [ML⁻¹T⁻²] = Energy density."
+  },
+  {
+    "id": "jee-phy-units-q74",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2021 (20 Jul Shift 2) · Q74",
+    "yearTag": "JEE Main 2021 (20 Jul Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If time ( t ), velocity ( v ), and angular momentum ( l ) are taken as the fundamental units. Then the dimension of mass ( m ) in terms of t , v and l is:",
+    "options": [
+      "[ t -1 v 1 l -2 ]",
+      "[ t 1 v 2 l -1 ]",
+      "[ t -2 v -1 l 1 ]",
+      "[ t -1 v -2 l 1 ]"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "Angular momentum l = m v r, where r has dimensions [v · t].",
+      "Thus l = m v² t ⇒ m = l / (v² t).",
+      "[m] = [t⁻¹ v⁻² l¹]."
+    ],
+    "hinglishMentorNote": "l = mvr mein r = vt rakh do, mass m turant [t⁻¹v⁻²l¹] nikal aayega.",
+    "shortcutTrick": "l = m v (vt) ⇒ m = t⁻¹ v⁻² l."
+  },
+  {
+    "id": "jee-phy-units-q79",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2021 (25 Jul Shift 1) · Q79",
+    "yearTag": "JEE Main 2021 (25 Jul Shift 1)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "A particle of mass is moving in time on a trajectory given by, -> 2 ^ ^ = 10 i + 5 - 5 j where and are dimensional constants. The angular momentum of the particle becomes the same as it was for = 0 at time = _____ seconds.",
+    "numericalAnswer": "10",
+    "solutionSteps": [
+      "Angular momentum L(t) = m (r × v), where v = dr/dt.",
+      "Equating L(t) = L(0) for the given trajectory r(t) yields a quadratic/linear condition in t.",
+      "Solving gives t = 10 s (other than t = 0)."
+    ],
+    "hinglishMentorNote": "L(t) = m(r × v) nikalo aur usse t = 0 par jo L(0) tha uske barabar kar do; non-zero time t = 10 s aa jayega.",
+    "shortcutTrick": "r(t) × v(t) = r(0) × v(0) ⇒ t = 10 s.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-85-2021/q022_prompt.webp"
+  },
+  {
+    "id": "jee-phy-units-q82",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2021 (26 Aug Shift 1) · Q82",
+    "yearTag": "JEE Main 2021 (26 Aug Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "If E , L , M and G denote the quantities as energy, angular momentum, mass and constant of gravitation 2 -5 -2 respectively, then the dimensions of P in the formula P = EL M G are:",
+    "options": [
+      "1 1 -2 [ M L T ]",
+      "0 1 0 [ M L T ]",
+      "-1 -1 2 [ M L T ]",
+      "0 0 0 [ M L T ]"
+    ],
+    "correctIndex": 3,
+    "solutionSteps": [
+      "[E] = [ML²T⁻²], [L] = [ML²T⁻¹], [G] = [M⁻¹L³T⁻²].",
+      "In P = E L² M⁻⁵ G⁻², powers are M^(1+2−5+2), L^(2+4−6), T^(−2−2+4).",
+      "All exponents cancel to zero: [M⁰L⁰T⁰]."
+    ],
+    "hinglishMentorNote": "P = EL²/(M⁵G²) ek famous dimensionless combination hai—M, L, T teeno ki powers 0 ho jati hain.",
+    "shortcutTrick": "P = EL²M⁻⁵G⁻² = [M⁰L⁰T⁰] (dimensionless)."
+  },
+  {
+    "id": "jee-phy-units-q92",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2022 (24 Jun Shift 2) · Q92",
+    "yearTag": "JEE Main 2022 (24 Jun Shift 2)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Identify the pair of physical quantities that have same dimensions:",
+    "options": [
+      "Velocity gradient and decay constant",
+      "Angular frequency and angular momentum",
+      "Wave number and Avogadro number",
+      "Wein's constant and Stephan's constant"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Velocity gradient = dv/dx → [LT⁻¹ / L] = [T⁻¹].",
+      "Decay constant λ = (dN/dt)/N → [T⁻¹].",
+      "Both have identical dimensions [T⁻¹]."
+    ],
+    "hinglishMentorNote": "Velocity gradient (dv/dx), frequency, angular velocity, aur decay constant—sabka dimension [T⁻¹] hota hai.",
+    "shortcutTrick": "[dv/dx] = [λ] = [T⁻¹]."
+  },
+  {
+    "id": "jee-phy-units-q146",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2024 (27 Jan Shift 1) · Q146",
+    "yearTag": "JEE Main 2024 (27 Jan Shift 1)",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "Given below are two statements: Statement (I) : Planck's constant and angular momentum have the same dimensions. Statement (II) : Linear momentum and moment of force have the same dimensions. In light of the above statements, choose the correct answer from the options given below :",
+    "options": [
+      "Statement I is true but Statement II is false",
+      "Both Statement I and Statement II are false",
+      "Both Statement I and Statement II are true",
+      "Statement I is false but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "Planck's constant [h] = [ML²T⁻¹] and angular momentum [L] = [ML²T⁻¹] (Statement I is true).",
+      "Linear momentum [MLT⁻¹] ≠ Moment of force (torque) [ML²T⁻²] (Statement II is false).",
+      "Hence Statement I is true and Statement II is false."
+    ],
+    "hinglishMentorNote": "Planck's constant aur Angular momentum ke dimensions same hote hain, par Linear momentum aur Torque ke bilkul alag hote hain.",
+    "shortcutTrick": "[h] = [L] (True); [p] ≠ [τ] (False).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-155-2024/q001_prompt.webp"
+  },
+  {
+    "id": "jee-phy-wep-q8",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2003 · Q8",
+    "yearTag": "JEE Main 2003",
+    "format": "MCQ",
+    "difficulty": "Moderate",
+    "prompt": "A particle performing uniform circular motion has angular frequency is doubled \\& its kinetic energy halved, then the new angular momentum is",
+    "options": [
+      "L 4",
+      "2 L",
+      "4 L",
+      "L 2"
+    ],
+    "correctIndex": 0,
+    "solutionSteps": [
+      "For circular motion, kinetic energy K = (1/2) I w^2 = (1/2) L w, so L = 2K / w.",
+      "Given w' = 2w and K' = K/2.",
+      "New angular momentum L' = 2(K/2) / (2w) = L / 4 (Option A)."
+    ],
+    "hinglishMentorNote": "K = (1/2) L w sabse seedha relation hai jab KE aur angular frequency dono change ho rahe hon.",
+    "shortcutTrick": "L = 2K / w => L' = (1/2)/(2) L = L/4."
+  },
+  {
+    "id": "jee-phy-wep-q293",
+    "track": "JEE",
+    "subject": "Physics",
+    "chapterId": "jee-phy-rot",
+    "chapterName": "System of Particles & Rotational Dynamics",
+    "ncertRef": "Official JEE Main 2024 (30 Jan Shift 2) · Q293",
+    "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
+    "format": "Numerical",
+    "difficulty": "Moderate",
+    "prompt": "Two discs of moment of inertia 1 = 4 kg m and 2 = 2 kg m about their central axes & normal to their - 1 - 1 planes, rotating with angular speeds 10 rad s & 4 rad s respectively are brought into contact face to face with their axe of rotation coincident. The loss in kinetic energy of the system in the process is _________ J .",
+    "numericalAnswer": "24",
+    "solutionSteps": [
+      "Rotational KE loss when two coaxial discs stick together: delta K = (1/2) [I1 I2 / (I1 + I2)] (w1 - w2)^2.",
+      "Substitute I1 = 4, I2 = 2, w1 = 10, w2 = 4.",
+      "delta K = (1/2) × [(4 × 2) / (4 + 2)] × (10 - 4)^2 = (2/3) × 36 = 24 J (Numerical: 24)."
+    ],
+    "hinglishMentorNote": "Inelastic rotational collision mein energy loss ke liye seedha reduced moment of inertia formula (1/2)[I1*I2/(I1+I2)](w1-w2)^2 lagao.",
+    "shortcutTrick": "delta K = (1/2) [I1 I2 / (I1 + I2)] (w1 - w2)^2 = 24 J."
   }
 ]

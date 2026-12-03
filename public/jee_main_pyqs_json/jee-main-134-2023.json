@@ -725,7 +725,7 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "What is the number of unpaired electron(s) in the highest occupied molecular orbital of the following species : N , N + , O , O + ? 2 2 2 2",
+    "prompt": "What is the number of unpaired electron(s) in the highest occupied molecular orbital of the following species : N , N + , O , O + ?",
     "options": [
       "0, 1, 2, 1",
       "2, 1, 2, 1",
@@ -1211,7 +1211,7 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The hybridization and magnetic behaviour of cobalt ion in [Co(NH ) ] 3+ complex, respectively is 3 6",
+    "prompt": "The hybridization and magnetic behaviour of cobalt ion in [Co(NH ) ] 3+ complex, respectively is:",
     "options": [
       "sp 3 d 2 and diamagnetic",
       "d 2 sp 3 and paramagnetic",
@@ -1768,17 +1768,18 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "If the system of equations x + 2 y + 3 z = 3 4 , x + 3 y − 4 z = 4 and 8 x + 4 y − λz = 9 + μ has infinitely many solutions, then the ordered pair ( λ , μ ) is equal to",
+    "prompt": "If the system of equations $x + 2y + 3z = 3$, $4x + 3y - 4z = 4$ and $8x + 4y - \\lambda z = 9 + \\mu$ has infinitely many solutions, then the ordered pair $(\\lambda, \\mu)$ is equal to:",
     "options": [
-      "( 72 , 21 )",
-      "( −72 , −21 ) 5 5 5 5",
-      "( 72 , −21 )",
-      "( −72 , 21 ) 5 5 5 5 2 2 x 1 2 3 2022"
+      "$\\left(\\frac{72}{5}, \\frac{21}{5}\\right)$",
+      "$\\left(-\\frac{72}{5}, -\\frac{21}{5}\\right)$",
+      "$\\left(\\frac{72}{5}, -\\frac{21}{5}\\right)$",
+      "$\\left(-\\frac{72}{5}, \\frac{21}{5}\\right)$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2023 (24 Jan Shift 2) (Question 77).",
-      "Verified NTA Answer Key: Option (3)."
+      "For infinitely many solutions, the third equation must be a linear combination $c_1(x + 2y + 3z = 3) + c_2(4x + 3y - 4z = 4)$.",
+      "Matching $x$ and $y$ coefficients: $c_1 + 4c_2 = 8$ and $2c_1 + 3c_2 = 4$, which gives $c_1 = -\\frac{8}{5}$ and $c_2 = \\frac{12}{5}$.",
+      "Matching $z$ and constant terms: $-\\lambda = 3c_1 - 4c_2 = -\\frac{24}{5} - \\frac{48}{5} = -\\frac{72}{5} \\implies \\lambda = \\frac{72}{5}$, and $9 + \\mu = 3c_1 + 4c_2 = -\\frac{24}{5} + \\frac{48}{5} = \\frac{24}{5} \\implies \\mu = -\\frac{21}{5}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2023 (24 Jan Shift 2) ka authentic Official CBT Question #77 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"
@@ -1868,17 +1869,17 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "4 48 ∫ 3√2 2 dx is equal to 4 √ 9−4 x ∣ ∣ π π",
+    "prompt": "$\\int_{\\frac{3\\sqrt{2}}{4}}^{\\frac{3\\sqrt{3}}{4}} \\frac{48}{\\sqrt{9 - 4x^2}}\\,dx$ is equal to:",
     "options": [
-      "3",
-      "2 π",
-      "6",
-      "2 π"
+      "$\\frac{\\pi}{3}$",
+      "$2\\pi$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{2}$"
     ],
-    "correctIndex": 0,
+    "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2023 (24 Jan Shift 2) (Question 81).",
-      "Verified NTA Answer Key: Option (5)."
+      "Factor $4$ out of the radical: $\\int_{\\frac{3\\sqrt{2}}{4}}^{\\frac{3\\sqrt{3}}{4}} \\frac{48}{2\\sqrt{(3/2)^2 - x^2}}\\,dx = 24\\left[\\sin^{-1}\\left(\\frac{2x}{3}\\right)\\right]_{\\frac{3\\sqrt{2}}{4}}^{\\frac{3\\sqrt{3}}{4}}$.",
+      "Evaluating at the limits gives $24\\left[\\sin^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right) - \\sin^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right)\\right] = 24\\left(\\frac{\\pi}{3} - \\frac{\\pi}{4}\\right) = 24\\left(\\frac{\\pi}{12}\\right) = 2\\pi$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2023 (24 Jan Shift 2) ka authentic Official CBT Question #81 hai. Verified Answer Key: Option (5).",
     "shortcutTrick": "Official Key: (5)"

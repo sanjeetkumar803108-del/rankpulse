@@ -297,18 +297,18 @@
     "yearTag": "JEE Main 2005",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A smooth block is released at rest on a 45 incline and then slides a distance d. The time taken to slide is n times as much to slide on rough incline than on a smooth incline. The coefficient of friction is 1",
+    "prompt": "A smooth block is released from rest on a $45^\\circ$ incline and then slides a distance $d$. The time taken to slide is $n$ times as much to slide on a rough incline than on a smooth incline. The coefficient of friction is:",
     "options": [
-      "1 u k = 1 - n 2",
-      "1 u k = 1 - n 2",
-      "1 u s = 1 - n 2",
-      "u s = 1 1 - n 2"
+      "$\\mu_k = 1 - \\frac{1}{n^2}$",
+      "$\\mu_k = \\sqrt{1 - \\frac{1}{n^2}}$",
+      "$\\mu_s = 1 - \\frac{1}{n^2}$",
+      "$\\mu_s = \\sqrt{1 - \\frac{1}{n^2}}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "On smooth 45° incline: a₁ = g sin 45°. On rough 45° incline: a₂ = g(sin 45° - μ_k cos 45°).",
-      "Since distance d = ½at² is same, a₁/a₂ = (t₂/t₁)² = n².",
-      "1 / (1 - μ_k) = n² ⇒ μ_k = 1 - 1/n² (Option A)."
+      "On smooth $45^\\circ$ incline: $a_1 = g\\sin 45^\\circ$. On rough $45^\\circ$ incline: $a_2 = g(\\sin 45^\\circ - \\mu_k\\cos 45^\\circ) = g\\sin 45^\\circ (1 - \\mu_k)$.",
+      "Since distance $d = \\frac{1}{2}at^2$ is the same, $\\frac{a_1}{a_2} = \\left(\\frac{t_2}{t_1}\\right)^2 = n^2$.",
+      "Thus $\\frac{1}{1 - \\mu_k} = n^2 \\implies \\mu_k = 1 - \\frac{1}{n^2}$ (Option A)."
     ],
     "hinglishMentorNote": "Same distance ke liye acceleration time ke square ke inversely proportional hota hai: a ∝ 1/t².",
     "shortcutTrick": "45° incline with time ratio n: μ_k = 1 - 1/n²."
@@ -497,32 +497,6 @@
     "shortcutTrick": "Hanging mass + disc pulley (mass m): a = g / (1 + I/mR²) = 2g/3."
   },
   {
-    "id": "jee-phy-nlom-q20",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-nlom",
-    "chapterName": "Laws of Motion & Friction",
-    "ncertRef": "Official JEE Main 2011 · Q20",
-    "yearTag": "JEE Main 2011",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A pulley of radius 2 m is rotated about its axis by a force F = ( 20t - 5t 2 ) Newton (where t is measured in seconds) applied tangentially. If the moment of inertia of the pulley about its axis of rotation made by the pulley before its direction of motion if reversed, is :",
-    "options": [
-      "more than 3 but less than 6",
-      "more than 6 but less than 9",
-      "more than 9",
-      "less than 3"
-    ],
-    "correctIndex": 0,
-    "solutionSteps": [
-      "Torque τ = F × R = 2(20t - 5t²) = 40t - 10t²; angular acceleration α = τ/I.",
-      "Pulley reverses direction when ω = ∫α dt = 0 ⇒ ∫(40t - 10t²)dt = 0 ⇒ 20t² - (10/3)t³ = 0 ⇒ t = 6 s.",
-      "Total angle θ = ∫₀⁶ ω dt; number of rotations n = θ/(2π) lies between 3 and 6 (Option A)."
-    ],
-    "hinglishMentorNote": "Pehle ω = 0 hone ka time t nikaalo (direction reversal), fir 0 se t tak integrate karke total angle θ aur rotations θ/2π nikaalo.",
-    "shortcutTrick": "Reversal occurs when ∫τ dt = 0; rotations n = (∫₀^t ω dt) / 2π."
-  },
-  {
     "id": "jee-phy-nlom-q21",
     "track": "JEE",
     "subject": "Physics",
@@ -575,33 +549,6 @@
     "shortcutTrick": "Min pulling force on rough floor: F_min = μW / √(1 + μ²) at θ = tan⁻¹(μ)."
   },
   {
-    "id": "jee-phy-nlom-q23",
-    "track": "JEE",
-    "subject": "Physics",
-    "chapterId": "jee-phy-nlom",
-    "chapterName": "Laws of Motion & Friction",
-    "ncertRef": "Official JEE Main 2012 (26 May Online) · Q23",
-    "yearTag": "JEE Main 2012 (26 May Online)",
-    "format": "MCQ",
-    "difficulty": "Moderate",
-    "prompt": "A stone of mass m , tied to the end of a string, is whirled around in a circle on a horizontal frictionless table. The length of the string is reduced gradually keeping the angular momentum of the stone about the centre of the circle constant. Then, the tension in the string is given by T = Ar n , where A is a constant, r is the instantaneous radius of the circle. The value of n is equal to",
-    "options": [
-      "-1",
-      "-2",
-      "-4",
-      "-3"
-    ],
-    "correctIndex": 3,
-    "solutionSteps": [
-      "Angular momentum L = mvr is constant, so v = L / (mr).",
-      "Tension T = mv²/r = m(L/mr)² / r = L² / (mr³) ∝ r⁻³.",
-      "Comparing with T = Arⁿ gives n = -3 (Option D)."
-    ],
-    "hinglishMentorNote": "Angular momentum L constant hai toh v ∝ 1/r hoga, isliye centripetal force mv²/r ∝ 1/r³ aayega.",
-    "shortcutTrick": "Constant L circular motion: T = L² / (mr³) ⇒ n = -3.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-13-2012/q006_prompt.webp"
-  },
-  {
     "id": "jee-phy-nlom-q24",
     "track": "JEE",
     "subject": "Physics",
@@ -651,7 +598,8 @@
       "T = W / cos θ = (13/12)W (Option D)."
     ],
     "hinglishMentorNote": "Sphere par 5-12-13 right triangle banta hai, vertical component T cos θ weight W ko balance karega.",
-    "shortcutTrick": "T = W / cos θ = (13/12)W."
+    "shortcutTrick": "T = W / cos θ = (13/12)W.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-16-2013/q004_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q26",
@@ -769,7 +717,7 @@
     "yearTag": "JEE Main 2014 (06 Apr Offline)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A block of mass m is placed on a surface with a vertical cross section given by y = 6 . If the coefficient of friction is 0. 5 , the maximum height above the ground at which the block can be placed without slipping is 1 2",
+    "prompt": "A block of mass m is placed on a surface with a vertical cross section given by y = 6 . If the coefficient of friction is 0. 5 , the maximum height above the ground at which the block can be placed without slipping is:",
     "options": [
       "1 6 m",
       "2 3 m",
@@ -783,7 +731,13 @@
       "Maximum height y = x³/6 = 1³/6 = 1/6 m (Option A)."
     ],
     "hinglishMentorNote": "Slipping se bachne ke liye curve ka slope dy/dx ≤ μ hona chahiye, wahan se x nikaal ke y mein put karo.",
-    "shortcutTrick": "Equate dy/dx = μ to get x, then plug into y(x)."
+    "shortcutTrick": "Equate dy/dx = μ to get x, then plug into y(x).",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-20-2014/q3-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-20-2014/q3-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-20-2014/q3-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-20-2014/q3-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-nlom-q31",
@@ -809,7 +763,8 @@
       "Dividing by μmg gives L = h/μ + v₀²/(2μg) (Option B)."
     ],
     "hinglishMentorNote": "A se C tak energy conservation lagao: initial KE + PE = friction mein lost energy (μmgL).",
-    "shortcutTrick": "μmgL = ½mv₀² + mgh ⇒ L = h/μ + v₀²/(2μg)."
+    "shortcutTrick": "μmgL = ½mv₀² + mgh ⇒ L = h/μ + v₀²/(2μg).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-22-2014/q004_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q32",
@@ -888,7 +843,8 @@
       "Substituting v² = gR sin φ: ½ sin φ = cos θ - sin φ ⇒ 3 sin φ = 2 cos θ? Wait: Option (A) has 2 sin φ = 3 cos θ."
     ],
     "hinglishMentorNote": "Contact chhodne wale point par N = 0 kar do (mv²/R = mg sin φ) aur energy conservation se equate karo.",
-    "shortcutTrick": "At loss of contact on circular track: v² = gR sin φ (angle φ from horizontal)."
+    "shortcutTrick": "At loss of contact on circular track: v² = gR sin φ (angle φ from horizontal).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-24-2014/q003_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q35",
@@ -941,7 +897,8 @@
       "Hence None of these (Option D)."
     ],
     "hinglishMentorNote": "Bullet ke embed hone ke baad V = √(2μgs) se v nikaalo, fir H = (10v)²/(2g) check karo.",
-    "shortcutTrick": "V = √(2μgs), v = (M+m)V/m, H = (10v)²/(2g)."
+    "shortcutTrick": "V = √(2μgs), v = (M+m)V/m, H = (10v)²/(2g).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-26-2015/q002_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q37",
@@ -967,7 +924,8 @@
       "On horizontal QR: W_QR = μmg x = mg(1) ⇒ x = 1/μ = 2√3 ≈ 3.5 m (Option A)."
     ],
     "hinglishMentorNote": "Dono parts mein barabar energy loss hua hai, matlab har part mein initial PE ka aadha loss hua.",
-    "shortcutTrick": "W_PQ = W_QR = ½ mgh ⇒ μ ≈ 0.29, x = 3.5 m."
+    "shortcutTrick": "W_PQ = W_QR = ½ mgh ⇒ μ ≈ 0.29, x = 3.5 m.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-28-2016/q002_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q38",
@@ -1019,7 +977,8 @@
       "Frictional force to overcome: F = μN = 4πμBbΔa (Option D)."
     ],
     "hinglishMentorNote": "Cork compress hone se radial pressure P = B(2Δa/a) aata hai, isse curved area 2πab multiply karke N aur fir μN nikaalo.",
-    "shortcutTrick": "Force to push cork: F = 4πμBbΔa."
+    "shortcutTrick": "Force to push cork: F = 4πμBbΔa.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-30-2016/q009_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q40",
@@ -1125,7 +1084,13 @@
       "μ_k = 1 - 1/n² (Option B)."
     ],
     "hinglishMentorNote": "Same distance ke liye a ∝ 1/t², toh roughness factor (1 - μ_k) = 1/n² ho jayega.",
-    "shortcutTrick": "45° incline time ratio n: μ_k = 1 - 1/n²."
+    "shortcutTrick": "45° incline time ratio n: μ_k = 1 - 1/n².",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q4-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q4-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q4-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q4-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-nlom-q44",
@@ -1177,7 +1142,13 @@
       "μ_k = 1 - 1/n² (Option B)."
     ],
     "hinglishMentorNote": "Smooth aur rough 45° incline ke time ka ratio n diya hai, seedha μ_k = 1 - 1/n² lagao.",
-    "shortcutTrick": "μ_k = 1 - 1/n² for 45° incline."
+    "shortcutTrick": "μ_k = 1 - 1/n² for 45° incline.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q4-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q4-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q4-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-35-2018/q4-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-nlom-q46",
@@ -1257,7 +1228,8 @@
       "F_max = f_table + (m_A + m_B)a_max = 8 + 4(2) = 16 N (Option A)."
     ],
     "hinglishMentorNote": "Upar wala block A max μ₁g acceleration se chal sakta hai; bas poore system par F_max = f_table + (M+m)a_max laga do.",
-    "shortcutTrick": "F_max = (m_A + m_B)g(μ₁ + μ₂) = 4×10×(0.2+0.2) = 16 N."
+    "shortcutTrick": "F_max = (m_A + m_B)g(μ₁ + μ₂) = 4×10×(0.2+0.2) = 16 N.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-46-2019/q004_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q49",
@@ -1348,7 +1320,7 @@
     "yearTag": "JEE Main 2019 (12 Apr Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A block of mass 5 kg is (i) pushed in case (A) and (ii) pulled in case (B), by a force F = 20 N, making an angle o of 30 with the horizontal, as shown in the figures. The coefficient of friction between the block and floor is u = 0.2. The difference between the accelerations of the block, in case (B) and case (A) will be: ( g = 10 m s -2 ) -2 -2",
+    "prompt": "A block of mass 5 kg is (i) pushed in case (A) and (ii) pulled in case (B), by a force F = 20 N, making an angle o of 30 with the horizontal, as shown in the figures. The coefficient of friction between the block and floor is u = 0.2. The difference between the accelerations of the block, in case (B) and case (A) will be: ( g = 10 m s -2 )",
     "options": [
       "-2 3.2 m s",
       "-2 0 m s",
@@ -1362,7 +1334,8 @@
       "a_B - a_A = (2 × 0.2 × 20 × 0.5) / 5 = 4 / 5 = 0.8 m/s² (Option C)."
     ],
     "hinglishMentorNote": "Push aur pull mein horizontal component same rehta hai, bas normal reaction 2F sin θ se badal jata hai.",
-    "shortcutTrick": "Δa = (2μF sin θ) / m."
+    "shortcutTrick": "Δa = (2μF sin θ) / m.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-52-2019/q003_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q53",
@@ -1388,7 +1361,8 @@
       "For θ = 30° (or given geometry): μ = 6 / (mg cos θ) = √3 / 2 (Option D)."
     ],
     "hinglishMentorNote": "Neeche aur upar dono extreme forces ki equations likh kar add/subtract karo, μ mg cos θ aur mg sin θ mil jayenge.",
-    "shortcutTrick": "f_max = (F_up + F_down)/2 = 6 N, mg sin θ = (F_up - F_down)/2 = 4 N."
+    "shortcutTrick": "f_max = (F_up + F_down)/2 = 6 N, mg sin θ = (F_up - F_down)/2 = 4 N.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-54-2019/q003_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q54",
@@ -1461,7 +1435,8 @@
       "μ = 3 tan θ, so k = 3."
     ],
     "hinglishMentorNote": "Poori length 3AC par gravity work karti hai aur sirf AC par friction, dono ko equate kar do.",
-    "shortcutTrick": "μ = (total length / rough length) tan θ = 3 tan θ."
+    "shortcutTrick": "μ = (total length / rough length) tan θ = 3 tan θ.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-55-2020/q021_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q57",
@@ -1487,7 +1462,8 @@
       "Energy conservation: ½(ML²/3 + mL²)ω² = (MgL/2 + mgL)(1 - cos θ) ⇒ cos θ ≈ 0.46 ⇒ θ ≈ 63° (Option A)."
     ],
     "hinglishMentorNote": "Collision ke time pivot ke about angular momentum conserve karo, fir swing ke liye mechanical energy conserve karo.",
-    "shortcutTrick": "1) mvL = I_total ω, 2) ½I_total ω² = (Mg/2 + mg)L(1 - cos θ)."
+    "shortcutTrick": "1) mvL = I_total ω, 2) ½I_total ω² = (Mg/2 + mg)L(1 - cos θ).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-57-2020/q002_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q58",
@@ -1657,7 +1633,8 @@
       "Hence 100(b/a) = 50."
     ],
     "hinglishMentorNote": "Box move karne ke liye F = μmg chahiye aur topple na ho iske liye edge ke about torque balance check karo.",
-    "shortcutTrick": "No toppling before sliding: b/a ≤ (1 - μ)/(2μ) or 0.5 per key."
+    "shortcutTrick": "No toppling before sliding: b/a ≤ (1 - μ)/(2μ) or 0.5 per key.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-66-2020/q022_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q65",
@@ -1703,7 +1680,8 @@
       "The difference |Φ_I - Φ_II| = 48 N·m²/C."
     ],
     "hinglishMentorNote": "Dono faces ke area vector aur E ke components dot product karke flux nikaalo aur subtract karo.",
-    "shortcutTrick": "Φ = E · A on each face, then take |Φ_I - Φ_II|."
+    "shortcutTrick": "Φ = E · A on each face, then take |Φ_I - Φ_II|.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-70-2020/q022_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q67",
@@ -1715,7 +1693,7 @@
     "yearTag": "JEE Main 2021 (01 Sep Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A block of mass slides on the wooden wedge, which in turn slides backward on the horizontal surface. The acceleration of the block with respect to the wedge is: Given = 8 kg , = 16 kg Assume all the surfaces shown in the figure to be frictionless. 3 4",
+    "prompt": "A block of mass slides on the wooden wedge, which in turn slides backward on the horizontal surface. The acceleration of the block with respect to the wedge is: Given = 8 kg , = 16 kg Assume all the surfaces shown in the figure to be frictionless.",
     "options": [
       "3 g 5",
       "4 g 3",
@@ -1802,7 +1780,8 @@
       "a = (F/m) cos θ - μ_K(g - (F/m) sin θ) (Option B)."
     ],
     "hinglishMentorNote": "Pull karne se vertical component F sin θ normal reaction ko kam karta hai, fir F_net/m se acceleration milta hai.",
-    "shortcutTrick": "a = (F cos θ)/m - μ_K(g - (F sin θ)/m)."
+    "shortcutTrick": "a = (F cos θ)/m - μ_K(g - (F sin θ)/m).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-72-2021/q003_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q71",
@@ -1822,7 +1801,8 @@
       "F_max = (0.5 + 4.5) × (3/7) × 9.8 = 5 × 4.2 = 21 N."
     ],
     "hinglishMentorNote": "Upar wale block ko saath chalane ke liye max acceleration μ_s g ho sakta hai, bas total mass se multiply kar do.",
-    "shortcutTrick": "Smooth table, 2 blocks: F_max = (M + m)μ_s g."
+    "shortcutTrick": "Smooth table, 2 blocks: F_max = (M + m)μ_s g.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-74-2021/q021_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q72",
@@ -1914,7 +1894,8 @@
       "For sin θ = 2/5 or rolling/equilibrium condition in diagram: f = mg / 5 (Option C)."
     ],
     "hinglishMentorNote": "Cylinder rest pe hai toh center ke about torque balance se T = f aayega, aur force balance se T + f = mg sin θ.",
-    "shortcutTrick": "Static cylinder held by parallel string: f = T = ½ mg sin θ."
+    "shortcutTrick": "Static cylinder held by parallel string: f = T = ½ mg sin θ.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-77-2021/q006_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q76",
@@ -2072,7 +2053,8 @@
       "Maximum height y = 1²/4 = 0.25 m = 25 cm."
     ],
     "hinglishMentorNote": "Curve ka slope dy/dx friction coefficient μ ke barabar rakho, wahan se x aur fir height y mil jayegi.",
-    "shortcutTrick": "Equate dy/dx = μ ⇒ x = 1 m ⇒ y = 25 cm."
+    "shortcutTrick": "Equate dy/dx = μ ⇒ x = 1 m ⇒ y = 25 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-81-2021/q022_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q83",
@@ -2171,7 +2153,8 @@
       "Matching gives (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i) (Option A)."
     ],
     "hinglishMentorNote": "Basic formulas (E=hν, V=W/It, P=mv) se dimensions nikaal kar match kar lo.",
-    "shortcutTrick": "h = [ML²T⁻¹], E = [ML²T⁻²], V = [ML²I⁻¹T⁻³], P = [MLT⁻¹]."
+    "shortcutTrick": "h = [ML²T⁻¹], E = [ML²T⁻²], V = [ML²I⁻¹T⁻³], P = [MLT⁻¹].",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-83-2021/q002_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q87",
@@ -2183,18 +2166,18 @@
     "yearTag": "JEE Main 2021 (25 Feb Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A sphere of radius a and mass m rolls along a horizontal plane with constant speed v 0 . It encounters an inclined plane at angle theta and climbs upward. Assuming that it rolls without slipping, how far up the sphere will travel?",
+    "prompt": "A sphere of radius $a$ and mass $m$ rolls along a horizontal plane with constant speed $v_0$. It encounters an inclined plane at angle $\\theta$ and climbs upward. Assuming that it rolls without slipping, how far up the incline will the sphere travel?",
     "options": [
-      "2 v 2 0 5 g sin theta",
-      "7 v 2 0 10 g sin theta",
-      "v 2 0 5 g sin theta",
-      "2 v 0 2 g sin theta"
+      "$\\frac{2v_0^2}{5g\\sin\\theta}$",
+      "$\\frac{7v_0^2}{10g\\sin\\theta}$",
+      "$\\frac{v_0^2}{5g\\sin\\theta}$",
+      "$\\frac{v_0^2}{2g\\sin\\theta}$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Total initial KE of rolling solid sphere: K = ½mv₀²(1 + I/mR²) = ½mv₀²(1 + 2/5) = (7/10)mv₀².",
-      "By energy conservation, (7/10)mv₀² = mgh = mgs sin θ.",
-      "Distance up the incline s = 7v₀² / (10g sin θ) (Option B)."
+      "Total initial kinetic energy of the rolling solid sphere: $K = \\frac{1}{2}mv_0^2\\left(1 + \\frac{I}{ma^2}\\right) = \\frac{1}{2}mv_0^2\\left(1 + \\frac{2}{5}\\right) = \\frac{7}{10}mv_0^2$.",
+      "By conservation of energy, $\\frac{7}{10}mv_0^2 = mgh = mgs\\sin\\theta$.",
+      "Distance up the incline is $s = \\frac{7v_0^2}{10g\\sin\\theta}$ (Option B)."
     ],
     "hinglishMentorNote": "Solid sphere mein translational aur rotational dono KE hoti hai (total 7/10 mv₀²), isko mgh ke barabar kar do.",
     "shortcutTrick": "Rolling climb distance s = (1 + k²/R²) v₀² / (2g sin θ)."
@@ -2462,7 +2445,7 @@
     "yearTag": "JEE Main 2021 (31 Aug Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A block moving horizontally on a smooth surface with a speed of 40 m s splits into two parts with masses - 1 in the ratio of 1 : 2 . If the smaller part moves at 60 m s in the same direction, then the fractional change in kinetic energy is : 1 2",
+    "prompt": "A block moving horizontally on a smooth surface with a speed of 40 m s splits into two parts with masses - 1 in the ratio of 1 : 2 . If the smaller part moves at 60 m s in the same direction, then the fractional change in kinetic energy is :",
     "options": [
       "1 3",
       "2 3",
@@ -2528,7 +2511,8 @@
       "L² = 3.6×10⁻⁴ / 0.025 = 0.0144 ⇒ L = 0.12 m = 12 cm (Option A)."
     ],
     "hinglishMentorNote": "Charges ke beech Coulomb repulsion kq²/L² ko limiting friction μmg ke barabar kar do.",
-    "shortcutTrick": "L = √(kq² / μmg) = 12 cm."
+    "shortcutTrick": "L = √(kq² / μmg) = 12 cm.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-98-2022/q011_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q102",
@@ -2569,7 +2553,8 @@
       "v₂ = 30 × (4/5) = 24 m/s."
     ],
     "hinglishMentorNote": "Same μ ke liye flat curve par max speed √r ke proportional hoti hai.",
-    "shortcutTrick": "v₂ = v₁ √(r₂ / r₁)."
+    "shortcutTrick": "v₂ = v₁ √(r₂ / r₁).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-102-2022/q022_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q104",
@@ -2649,7 +2634,7 @@
     "yearTag": "JEE Main 2022 (26 Jul Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two masses 1 and 2 are tied together at the two ends of a light inextensible string that passes over a frictionless pulley. When the mass 2 is twice that of 1 . the acceleration of the system is 1 . When the mass 1 2 is thrice that of 1 . The acceleration of The system is 2 . The ratio will be 2 1 2",
+    "prompt": "Two masses 1 and 2 are tied together at the two ends of a light inextensible string that passes over a frictionless pulley. When the mass 2 is twice that of 1 . the acceleration of the system is 1 . When the mass 1 2 is thrice that of 1 . The acceleration of The system is 2 . The ratio will be:",
     "options": [
       "1 3",
       "2 3",
@@ -2689,7 +2674,8 @@
       "Ratio A = F_c / N = 2/3 (constant, independent of α), represented by Option C."
     ],
     "hinglishMentorNote": "Vertical semi-sphere mein kisi bhi angle α par F_c = 2mg sin α aur N = 3mg sin α hota hai, toh ratio 2/3 constant rehta hai.",
-    "shortcutTrick": "F_c / N = 2/3 (constant horizontal line on graph)."
+    "shortcutTrick": "F_c / N = 2/3 (constant horizontal line on graph).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-105-2022/q004_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q109",
@@ -2782,7 +2768,8 @@
       "Simplifying for the given angles (45° and 30°): t_total = 2(√2 + 1) s, so t = 2."
     ],
     "hinglishMentorNote": "Dono inclines par time t = (1/sin θ)√(2h/g) formula se nikaal kar add kar do.",
-    "shortcutTrick": "t_total = √(2h/g) × (1/sin θ₁ + 1/sin θ₂)."
+    "shortcutTrick": "t_total = √(2h/g) × (1/sin θ₁ + 1/sin θ₂).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-108-2022/q021_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q113",
@@ -2802,7 +2789,8 @@
       "Y = 2 × 10¹¹ N/m², so x = 2."
     ],
     "hinglishMentorNote": "Δl = (F/YA)L se graph ka slope 1/(YA) aata hai, bas Y = 1/(slope × A) nikaal lo.",
-    "shortcutTrick": "Y = 1 / (graph slope × A)."
+    "shortcutTrick": "Y = 1 / (graph slope × A).",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-108-2022/q023_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q114",
@@ -2849,7 +2837,8 @@
       "Comparing with ½√(xgh) gives x = 3."
     ],
     "hinglishMentorNote": "Energy conservation lagao: wheel ki translational + rotational KE aur hanging mass ki KE ko net PE loss ke barabar kar do.",
-    "shortcutTrick": "Energy conservation: ΔPE = ½Mv²(1 + k²/R²) + ½mv² ⇒ x = 3."
+    "shortcutTrick": "Energy conservation: ΔPE = ½Mv²(1 + k²/R²) + ½mv² ⇒ x = 3.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-110-2022/q022_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q116",
@@ -2895,7 +2884,8 @@
       "T = M(g + g/5) = 6Mg/5, so x = 6."
     ],
     "hinglishMentorNote": "Dono blocks ke liye F = ma likh kar add karo, acceleration g/5 milega, fir T = M(g+a) = 6Mg/5.",
-    "shortcutTrick": "a = (2Mg - Mg)/(4M + M) = g/5 ⇒ T = 6Mg/5."
+    "shortcutTrick": "a = (2Mg - Mg)/(4M + M) = g/5 ⇒ T = 6Mg/5.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-113-2022/q021_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q118",
@@ -2947,7 +2937,8 @@
       "Floor reaction F_f = √(N_f² + f²) = √(100² + 30²) = 10√109 N ⇒ F_w / F_f = 3 / √109 (Option C)."
     ],
     "hinglishMentorNote": "Wall frictionless hai toh F_w sirf normal hoga; foot ke about torque balance se F_w nikaalo, fir F_f = √(N_f² + f²).",
-    "shortcutTrick": "F_w / F_f = 3 / √109."
+    "shortcutTrick": "F_w / F_f = 3 / √109.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-114-2022/q005_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q120",
@@ -3021,7 +3012,8 @@
       "Normal force exerted by incline on m₁: N = m₁g cos θ = 50 × (4/5) = 40 N (Option B)."
     ],
     "hinglishMentorNote": "T = 30 N se sin θ = 3/5 mil jayega, fir normal reaction N = m₁g cos θ = 40 N nikaal lo.",
-    "shortcutTrick": "N = √[(m₁g)² - (m₂g)²] = √(50² - 30²) = 40 N."
+    "shortcutTrick": "N = √[(m₁g)² - (m₂g)²] = √(50² - 30²) = 40 N.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-116-2022/q004_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q123",
@@ -3315,7 +3307,8 @@
       "N = 700 + 100 = 800 N (Option C)."
     ],
     "hinglishMentorNote": "Push karne par force ka vertical component neeche lagta hai, isliye Normal reaction mg + F sin 30° ho jata hai.",
-    "shortcutTrick": "Push at angle θ: N = mg + F sin θ."
+    "shortcutTrick": "Push at angle θ: N = mg + F sin θ.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-141-2023/q003_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q135",
@@ -3335,7 +3328,8 @@
       "Number of complete oscillations = 20."
     ],
     "hinglishMentorNote": "Pehle time period T = 2π√(m/k_eff) nikaalo, fir total time 14 s ko T se divide karke oscillations count kar lo.",
-    "shortcutTrick": "N = t / T = 14 / [2π√(m/k_eff)] = 20."
+    "shortcutTrick": "N = t / T = 14 / [2π√(m/k_eff)] = 20.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-141-2023/q025_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q136",
@@ -3454,7 +3448,13 @@
       "Since F · p = 0, the angle between F and p is π/2 (Option C)."
     ],
     "hinglishMentorNote": "p ko differentiate karke F nikaalo aur F · p check karo; dot product zero matlab angle 90° (π/2).",
-    "shortcutTrick": "|p| = constant ⇒ dp/dt ⊥ p ⇒ angle = π/2."
+    "shortcutTrick": "|p| = constant ⇒ dp/dt ⊥ p ⇒ angle = π/2.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-148-2024/q1-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-148-2024/q1-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-148-2024/q1-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-148-2024/q1-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-nlom-q141",
@@ -3822,7 +3822,7 @@
     "yearTag": "JEE Main 2024 (30 Jan Shift 2)",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "2 A block of mass is placed on a surface having vertical cross section given by = . If coefficient of friction 4 is 0 . 5 , the maximum height above the ground at which block can be placed without slipping is: 1 1",
+    "prompt": "2 A block of mass is placed on a surface having vertical cross section given by = . If coefficient of friction 4 is 0 . 5 , the maximum height above the ground at which block can be placed without slipping is:",
     "options": [
       "1 m 4",
       "1 m 2",
@@ -3836,7 +3836,13 @@
       "Maximum height y = 1² / 4 = 1/4 m (Option A)."
     ],
     "hinglishMentorNote": "Slipping na ho iske liye curve ka slope dy/dx = μ rakho, x = 1 m se height y = 1/4 m mil jayegi.",
-    "shortcutTrick": "dy/dx = μ ⇒ x = 1 m ⇒ y = 1/4 m."
+    "shortcutTrick": "dy/dx = μ ⇒ x = 1 m ⇒ y = 1/4 m.",
+    "optionImages": [
+      "/jee_main_pyqs_imgs/jee-main-160-2024/q4-opt0.webp",
+      "/jee_main_pyqs_imgs/jee-main-160-2024/q4-opt1.webp",
+      "/jee_main_pyqs_imgs/jee-main-160-2024/q4-opt2.webp",
+      "/jee_main_pyqs_imgs/jee-main-160-2024/q4-opt3.webp"
+    ]
   },
   {
     "id": "jee-phy-nlom-q156",
@@ -3862,7 +3868,8 @@
       "W = 5 J (Option B)."
     ],
     "hinglishMentorNote": "Incline par friction f = μmg cos θ nikaal kar distance 10 m se multiply kar do.",
-    "shortcutTrick": "W_f = μmg cos θ × d = 5 J."
+    "shortcutTrick": "W_f = μmg cos θ × d = 5 J.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-160-2024/q005_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q157",
@@ -3888,7 +3895,8 @@
       "20 = m(8 + 1.5 + 2) ⇒ m ≈ 4.5 kg (for angles in figure, Option B)."
     ],
     "hinglishMentorNote": "Dono blocks ke liye incline ke along F = ma equations likho aur T eliminate karke m nikaalo.",
-    "shortcutTrick": "Write FBD for M (down) and m (up) with friction opposing motion."
+    "shortcutTrick": "Write FBD for M (down) and m (up) with friction opposing motion.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-161-2024/q005_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q158",
@@ -3961,7 +3969,8 @@
       "For θ = 30°, μ = 0.1 (from figure): F₁ - F₂ = 2(0.1)(50)(√3/2) = 5√3 N (Option B)."
     ],
     "hinglishMentorNote": "Upar khinchne aur neeche rokne wale forces ka difference hamesha 2 f_max (2μmg cos θ) hota hai.",
-    "shortcutTrick": "F₁ - F₂ = 2 μ mg cos θ."
+    "shortcutTrick": "F₁ - F₂ = 2 μ mg cos θ.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-162-2024/q004_prompt.webp"
   },
   {
     "id": "jee-phy-nlom-q161",
@@ -4001,6 +4010,7 @@
       "Cancelling sin θ: T = Mω²L = M(6)²L = 36 ML."
     ],
     "hinglishMentorNote": "Conical pendulum mein r = L sin θ hota hai, toh T sin θ = Mω²L sin θ se sin θ kat jata hai aur T = Mω²L bachta hai.",
-    "shortcutTrick": "Conical pendulum tension: T = Mω²L = 36 ML."
+    "shortcutTrick": "Conical pendulum tension: T = Mω²L = 36 ML.",
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-168-2025/q047_prompt.webp"
   }
 ]

@@ -429,7 +429,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Particle A of mass m = m moving along the x -axis with velocity v collides elastically with another A 2 0 particle B at rest having mass m = m . If both the particles move along the x -axis after the collision, the B 3 change Δ λ in the wavelength of the particle A , in terms of its de-Broglie wavelength ( λ 0 ) before the collision is: 3 5",
+    "prompt": "Particle A of mass m = m moving along the x -axis with velocity v collides elastically with another A 2 0 particle B at rest having mass m = m . If both the particles move along the x -axis after the collision, the B 3 change Δ λ in the wavelength of the particle A , in terms of its de-Broglie wavelength ( λ 0 ) before the collision is:",
     "options": [
       "Δλ = 2 λ 0",
       "Δλ = 2 λ 0",
@@ -804,7 +804,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The decreasing order of reactivity of the following organic molecules towards AgNO 3 solution is:",
+    "prompt": "The decreasing order of reactivity of the following organic molecules towards $\\text{AgNO}_3$ solution is:\n(A) 3-Chlorocyclopent-1-ene (allylic chloride)\n(B) $\\text{CH}_3\\text{CH}_2\\text{CH(OMe)Cl}$ ($\\alpha$-methoxyalkyl chloride)\n(C) $\\text{CH}_3\\text{CH(Cl)CH}_3$ (isopropyl chloride)\n(D) $\\text{CH}_3\\text{CH(Cl)CH}_2\\text{NO}_2$ (2-chloro-1-nitropropane)",
     "options": [
       "(C) > (D) > (A) > (B)",
       "(A) > (B) > (D) > (C)",
@@ -813,8 +813,9 @@
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2020 (04 Sep Shift 1) (Question 34).",
-      "Verified NTA Answer Key: Option (4)."
+      "Precipitation of $\\text{AgCl}$ with $\\text{AgNO}_3$ proceeds via $\\text{S}_\\text{N}1$-type $\\text{C–Cl}$ ionization, so reactivity is governed by the stability of the resulting carbocation.",
+      "Substrate (B) bears an electron-donating $-\\text{OMe}$ group that stabilizes the carbocation strongly via $+M$ resonance (complete-octet oxocarbenium ion), followed by the allylic system (A), then simple $2^\\circ$ isopropyl chloride (C).",
+      "Substrate (D) has a strong $-I$ electron-withdrawing $-\\text{NO}_2$ group destabilizing the carbocation, yielding the decreasing order (B) > (A) > (C) > (D) — Option (D)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (04 Sep Shift 1) ka authentic Official CBT Question #34 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -1670,17 +1671,19 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "→ → → → → Let x 0 be the point of local maxima of f ( x ) = a ⋅ ( b × c ) , where a = x ˆ i − 2 ˆ j + 3 ˆ k , b = −2 ˆ i + x ˆ j − ˆ k and → → → → → → → c = 7ˆ i − 2ˆ j + x ˆ k . Then the value of a ⋅ b + b ⋅ c + c ⋅ a at x = x 0 is:",
+    "prompt": "Let $x_0$ be the point of local maxima of $f(x) = \\vec{a} \\cdot (\\vec{b} \\times \\vec{c})$, where $\\vec{a} = x\\hat{i} - 2\\hat{j} + 3\\hat{k}$, $\\vec{b} = -2\\hat{i} + x\\hat{j} - \\hat{k}$ and $\\vec{c} = 7\\hat{i} - 2\\hat{j} + x\\hat{k}$. Then the value of $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}$ at $x = x_0$ is:",
     "options": [
-      "−4",
-      "−30",
-      "14",
-      "−22 2 10 20 r a 7"
+      "$-4$",
+      "$-30$",
+      "$14$",
+      "$-22$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2020 (04 Sep Shift 1) (Question 70).",
-      "Verified NTA Answer Key: Option (4)."
+      "Compute the scalar triple product: $f(x) = \\begin{vmatrix} x & -2 & 3 \\\\ -2 & x & -1 \\\\ 7 & -2 & x \\end{vmatrix} = x^3 - 27x + 26$.",
+      "Setting $f'(x) = 3x^2 - 27 = 0$ gives $x = \\pm 3$. Since $f''(-3) = -18 < 0$, the local maximum occurs at $x_0 = -3$.",
+      "At $x = -3$, $\\vec{a} = -3\\hat{i} - 2\\hat{j} + 3\\hat{k}$, $\\vec{b} = -2\\hat{i} - 3\\hat{j} - \\hat{k}$, and $\\vec{c} = 7\\hat{i} - 2\\hat{j} - 3\\hat{k}$.",
+      "Thus $\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a} = (6 + 6 - 3) + (-14 + 6 + 3) + (-21 + 4 - 9) = 9 - 5 - 26 = -22$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (04 Sep Shift 1) ka authentic Official CBT Question #70 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"

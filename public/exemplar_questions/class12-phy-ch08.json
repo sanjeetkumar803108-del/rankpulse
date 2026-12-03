@@ -35,12 +35,12 @@
     "yearTag": "Exemplar · MCQ",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A linearly polarized electromagnetic wave given as ( ) ˆcos – t o E kz ω = E i is incident normally on a perfectly reflecting infinite wall at z = a. Assuming that the material of the wall is optically inactive, the reflected wave will be given as",
+    "prompt": "A linearly polarized electromagnetic wave given as E⃗ = E₀ î cos(kz − ωt) is incident normally on a perfectly reflecting infinite wall at z = a. Assuming that the material of the wall is optically inactive, the reflected wave will be given as",
     "options": [
-      "( ) ˆ – cos – t r o E kz ω = E i .",
-      "( ) ˆcos t o E kz ω = + E i r .",
-      "( ) ˆ – cos t o E kz ω = + E i r .",
-      "( ) ˆsin – t o E kz ω = E i r ."
+      "E⃗ᵣ = −E₀ î cos(kz − ωt)",
+      "E⃗ᵣ = E₀ î cos(kz + ωt)",
+      "E⃗ᵣ = −E₀ î cos(kz + ωt)",
+      "E⃗ᵣ = E₀ î sin(kz − ωt)"
     ],
     "solutionSteps": [
       "The incident linearly polarized electromagnetic wave $\\vec{E} = E_0 \\hat{i} \\cos(kz - \\omega t)$ propagates along the $+z$-direction with its electric field oscillating along the $\\hat{i}$ (x-axis) direction.",
@@ -191,10 +191,10 @@
     "yearTag": "Exemplar · MCQ Multiple",
     "format": "MCQ Multiple",
     "difficulty": "Moderate",
-    "prompt": "An electromognetic wave travels in vacuum along z direction: ( ) ( ) ˆ ˆ cos 1 2 E + E kz t ω = − E i j . Choose the correct options from the following:",
+    "prompt": "An electromagnetic wave travels in vacuum along z direction: E⃗ = (E₁ î + E₂ ĵ) cos(kz − ωt). Choose the correct options from the following:",
     "options": [
-      "The associated magnetic field is given as ( ) 1 ˆ ˆ c 1 2 E – E = B i j cos (kz-ωt).",
-      "The associated magnetic field is given as ( ) ˆ ˆ 1 2 1 E – E c = B i j cos (kz-ωt).",
+      "The associated magnetic field is given as B⃗ = (1/c)(E₁ ĵ − E₂ î) cos(kz − ωt).",
+      "The associated magnetic field is given as B⃗ = (1/c)(E₁ î − E₂ ĵ) cos(kz − ωt).",
       "The given electromagnetic field is circularly polarised.",
       "The given electromagnetic wave is plane polarised."
     ],
@@ -455,7 +455,7 @@
     "prompt": "Poynting vectors S is defined as a vector whose magnitude is equal to the wave intensity and whose direction is along the direction of wave propogation. Mathematically, it is given by 0 1 µ = × S E B . Show the nature of S vs t graph. 51",
     "numericalAnswer": "T=2 / \u0016 \u0018 S t BZ Ey",
     "solutionSteps": [
-      "T=2 / \u0016 \u0018 S t BZ Ey"
+      "T=2 / S t BZ Ey"
     ],
     "hinglishMentorNote": "Subjective tip (Electromagnetic Waves Q8.19): Pehle rough diagram/free-body sketch banao, phir step-by-step equation lagao!",
     "shortcutTrick": "Break Electromagnetic Waves Q8.19 into independent components/steps before substituting values.",

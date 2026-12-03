@@ -35,7 +35,7 @@
     "yearTag": "JEE Main 2025",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "→ → If the components of a = α ^ i + β ^ j + γ k ^ along and perpendicular to b = 3 ^ i + ^ j − k ^ respectively, are 16 (3^ i + ^ j − k ^ ) and 1 (−4^ i − 5^ j − 17 k ^ ) , then α 2 + β 2 + γ 2 is equal to : 11 11",
+    "prompt": "→ → If the components of a = α ^ i + β ^ j + γ k ^ along and perpendicular to b = 3 ^ i + ^ j − k ^ respectively, are 16 (3^ i + ^ j − k ^ ) and 1 (−4^ i − 5^ j − 17 k ^ ) , then α 2 + β 2 + γ 2 is equal to :",
     "options": [
       "26",
       "18",
@@ -314,17 +314,19 @@
     "yearTag": "JEE Main 2025",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Let f : R − {0} → (−∞, 1) be a polynomial of degree 2, satisfying f ( x ) f ( 1 ) = f ( x ) + f ( 1 ) . If x x f ( K ) = −2 K , then the sum of squares of all possible values of K is :",
+    "prompt": "Let $f : \\mathbb{R} - \\{0\\} \\to (-\\infty, 1)$ be a polynomial of degree $2$, satisfying $f(x)f\\left(\\frac{1}{x}\\right) = f(x) + f\\left(\\frac{1}{x}\\right)$. If $f(K) = -2K$, then the sum of squares of all possible values of $K$ is :",
     "options": [
-      "7",
-      "6",
-      "1",
-      "9 2 2 x 2 y 2"
+      "$7$",
+      "$6$",
+      "$1$",
+      "$9$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2025 (28 Jan Shift 2) (Question 13).",
-      "Verified NTA Answer Key: Option (2)."
+      "A degree-$2$ polynomial satisfying $f(x)f\\left(\\frac{1}{x}\\right) = f(x) + f\\left(\\frac{1}{x}\\right)$ has the form $f(x) = 1 \\pm x^2$.",
+      "Since the codomain is $(-\\infty, 1)$, we must have $f(x) = 1 - x^2$.",
+      "Then $f(K) = -2K \\implies 1 - K^2 = -2K \\implies K^2 - 2K - 1 = 0$.",
+      "For roots $K_1, K_2$, $K_1 + K_2 = 2$ and $K_1 K_2 = -1$, so $K_1^2 + K_2^2 = (K_1 + K_2)^2 - 2K_1 K_2 = 4 + 2 = 6$ (Option B)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2025 (28 Jan Shift 2) ka authentic Official CBT Question #13 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"
@@ -389,19 +391,18 @@
     "yearTag": "JEE Main 2025",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The area of the region bounded by the curves x ( 1 + y 2 ) = 1 and y 2 = 2 x is:",
+    "prompt": "The area of the region bounded by the curves $x(1 + y^2) = 1$ and $y^2 = 2x$ is :",
     "options": [
-      "2 ( π − 1 )",
-      "π − 1 2 3 2 3",
-      "π − 1",
-      "1 ( π − 1 ) 4 3 2 2 3 15 32 x +1 y +3 z +5"
+      "$\\frac{2}{3}(\\pi - 1)$",
+      "$\\frac{\\pi}{2} - \\frac{1}{3}$",
+      "$\\frac{\\pi}{4} - \\frac{1}{3}$",
+      "$\\frac{1}{2}\\left(\\frac{\\pi}{2} - \\frac{1}{3}\\right)$"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Curves: x(1 + y²) = 1 ⇒ x = 1/(1 + y²) and y² = 2x ⇒ x = y²/2.",
-      "Intersection: 1/(1 + y²) = y²/2 ⇒ y²(1 + y²) = 2 ⇒ y⁴ + y² - 2 = 0 ⇒ (y² + 2)(y² - 1) = 0 ⇒ y = ±1.",
-      "Area = ∫₋₁¹ [1/(1 + y²) - y²/2] dy = 2 [tan⁻¹ y - y³/6]₀¹.",
-      "= 2 [π/4 - 1/6] = π/2 - 1/3 sq. units."
+      "Curves: $x = \\frac{1}{1 + y^2}$ and $x = \\frac{y^2}{2}$.",
+      "Intersection: $\\frac{1}{1 + y^2} = \\frac{y^2}{2} \\implies y^4 + y^2 - 2 = 0 \\implies (y^2 + 2)(y^2 - 1) = 0 \\implies y = \\pm 1$.",
+      "Area $= \\int_{-1}^{1} \\left(\\frac{1}{1 + y^2} - \\frac{y^2}{2}\\right) dy = 2\\left[\\tan^{-1} y - \\frac{y^3}{6}\\right]_0^1 = 2\\left(\\frac{\\pi}{4} - \\frac{1}{6}\\right) = \\frac{\\pi}{2} - \\frac{1}{3}$ (Option B)."
     ],
     "hinglishMentorNote": "y-axis ke along limits y = -1 se 1 tak integrate karo: 2 [tan⁻¹(1) - 1/6] = 2(π/4 - 1/6) = π/2 - 1/3!",
     "shortcutTrick": "2 [π/4 - 1/6] = π/2 - 1/3.",
@@ -771,17 +772,18 @@
     "yearTag": "JEE Main 2025",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "An infinite wire has a circular bend of radius a, and carrying a current I as shown in figure. The magnitude of magnetic field at the origin O of the arc is given by : μ 0 I π μ 0 I 3 π",
+    "prompt": "An infinite wire has a circular bend of radius $a$, carrying a current $I$ as shown in figure. The magnitude of magnetic field at the origin $O$ of the arc is given by :",
     "options": [
-      "4 π a [ 2 + 1 ]",
-      "4 π a [ 2 + 2 ] μ 0 I π μ 0 I 3 π",
-      "2 π a [ 2 + 2 ]",
-      "4 π a [ 2 + 1 ]"
+      "$\\frac{\\mu_0 I}{4\\pi a}\\left[\\frac{\\pi}{2} + 1\\right]$",
+      "$\\frac{\\mu_0 I}{4\\pi a}\\left[\\frac{3\\pi}{2} + 2\\right]$",
+      "$\\frac{\\mu_0 I}{2\\pi a}\\left[\\frac{\\pi}{2} + 2\\right]$",
+      "$\\frac{\\mu_0 I}{4\\pi a}\\left[\\frac{3\\pi}{2} + 1\\right]$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2025 (28 Jan Shift 2) (Question 32).",
-      "Verified NTA Answer Key: Option (4)."
+      "The lower semi-infinite straight wire lies at perpendicular distance $a$ from $O$ and produces a field $\\frac{\\mu_0 I}{4\\pi a}$ into the plane of the page.",
+      "The three-quarter circular arc subtends an angle $\\frac{3\\pi}{2}$ at $O$ and carries clockwise current, producing a field $\\frac{\\mu_0 I}{4\\pi a}\\left(\\frac{3\\pi}{2}\\right)$ also into the plane of the page.",
+      "The upper semi-infinite straight wire is collinear with $O$, contributing zero field at $O$. Thus $B = \\frac{\\mu_0 I}{4\\pi a}\\left(\\frac{3\\pi}{2} + 1\\right)$ (Option D)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2025 (28 Jan Shift 2) ka authentic Official CBT Question #32 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)",
@@ -858,7 +860,7 @@
       "(A) is false but (R) is true",
       "(A) is true but (R) is false",
       "Both (A) and (R) are true but (R) is NOT the",
-      "Both ( A ) and ( R ) are true and ( R ) is the correct correct explanation of (A) explanation of ( A )"
+      "Both ( A ) and ( R ) are true and ( R ) is the correct explanation of (A) explanation of ( A )"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1704,17 +1706,19 @@
     "yearTag": "JEE Main 2025",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Identify correct conversion during acidic hydrolysis from the following : (A) starch gives galactose. (B) cane sugar gives equal amount of glucose and fructose. (C) milk sugar gives glucose and galactose. (D) amylopectin gives glucose and fructose. (E) amylose gives only glucose. Choose the correct answer from the options given below :",
+    "prompt": "Identify the correct conversions during acidic hydrolysis from the following:\n(A) Starch gives galactose.\n(B) Cane sugar gives equal amounts of glucose and fructose.\n(C) Milk sugar gives glucose and galactose.\n(D) Amylopectin gives glucose and fructose.\n(E) Amylose gives only glucose.\n\nChoose the correct answer from the options given below:",
     "options": [
-      "(A), (B) and (C) only",
+      "(A), (C) and (D) only",
       "(B), (C) and (E) only",
       "(C), (D) and (E) only",
       "(B), (C) and (D) only"
     ],
     "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2025 (28 Jan Shift 2) (Question 70).",
-      "Verified NTA Answer Key: Option (2)."
+      "Evaluate each carbohydrate acidic hydrolysis conversion based on NCERT Biomolecules: Statement (A): Starch is a polymer composed exclusively of $\\alpha$-D-glucose units; its complete acidic hydrolysis yields solely D-glucose, never galactose (incorrect).",
+      "Statement (B): Cane sugar (sucrose) is a disaccharide that hydrolyzes to yield an equimolar mixture of D-(+)-glucose and D-(-)-fructose (correct). Statement (C): Milk sugar (lactose) is a disaccharide of $\\beta$-D-galactose and $\\beta$-D-glucose; acidic hydrolysis yields D-glucose and D-galactose (correct).",
+      "Statement (D): Amylopectin is the branched component of starch consisting entirely of glucose; it yields only D-glucose, not fructose (incorrect). Statement (E): Amylose is the unbranched component of starch consisting solely of $\\alpha$-D-glucose; its complete hydrolysis yields only D-glucose (correct).",
+      "Therefore, statements (B), (C), and (E) only are correct, corresponding to Option (B)."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2025 (28 Jan Shift 2) ka authentic Official CBT Question #70 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)",

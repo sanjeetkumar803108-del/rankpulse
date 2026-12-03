@@ -1289,17 +1289,18 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "The value of ( 2 ⋅ 1 P − 3 ⋅ 2 P + 4 ⋅ 3 P −. . . . . . . . up to 51 th term) + 1! − 2! + 3!−. . . . . . . ( up to 51 th term) is 0 1 2 equal to",
+    "prompt": "The value of $\\left(2 \\cdot {}^1P_0 - 3 \\cdot {}^2P_1 + 4 \\cdot {}^3P_2 - \\dots \\text{ up to } 51\\text{st term}\\right) + \\left(1! - 2! + 3! - \\dots \\text{ up to } 51\\text{st term}\\right)$ is equal to:",
     "options": [
-      "1 − 51(51)!",
-      "1 + (51)!",
-      "1 + (52)!",
-      "1 1 1 n"
+      "$1 - 51(51)!$",
+      "$1 + 51!$",
+      "$1 + 52!$",
+      "$1$"
     ],
     "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2020 (03 Sep Shift 1) (Question 54).",
-      "Verified NTA Answer Key: Option (3)."
+      "Since ${}^r P_{r-1} = r!$, the $k$-th term of the first series is $(-1)^{k-1}(k + 1)k! = (-1)^{k-1}(k + 1)!$.",
+      "So the first series is $2! - 3! + 4! - \\dots - 51! + 52!$, and the second series is $1! - 2! + 3! - \\dots + 51!$.",
+      "Adding the two series, all intermediate terms from $2!$ to $51!$ cancel out, leaving $1! + 52! = 1 + 52!$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2020 (03 Sep Shift 1) ka authentic Official CBT Question #54 hai. Verified Answer Key: Option (3).",
     "shortcutTrick": "Official Key: (3)"
@@ -1500,7 +1501,7 @@
     "yearTag": "JEE Main 2020",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "2 π − ( sin −1 4 + sin −1 5 + sin −1 16 ) is equal to : 5 13 65",
+    "prompt": "2 π − ( sin −1 4 + sin −1 5 + sin −1 16 ) is equal to :",
     "options": [
       "π",
       "5 π 2 4",
@@ -1811,7 +1812,7 @@
     "yearTag": "JEE Main 2020",
     "format": "Numerical",
     "difficulty": "Tough",
-    "prompt": "x 1 4 Let A = [ ] , x ε R and A = [ a ij ]. If a 11 = 109, then a 22 is equal to_____________. 1 0",
+    "prompt": "x 1 4 Let A = [ ] , x ε R and A = [ a ij ]. If a 11 = 109, then a 22 is equal to_____________.",
     "numericalAnswer": "10",
     "solutionSteps": [
       "Official Paper: JEE Main 2020 (03 Sep Shift 1) (Question 75).",

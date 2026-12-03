@@ -361,17 +361,18 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "Four point charges −q, + q, + q and −q are placed on y-axis at y = −2d, y = −d, and y = +2d, respectively. The magnitude of the electric field E at a point on the x-axis at x = D, with D ≫ d, will behave as:",
+    "prompt": "Four point charges $-q, +q, +q$ and $-q$ are placed on the $y$-axis at $y = -2d,\\ y = -d,\\ y = +d$ and $y = +2d$, respectively. The magnitude of the electric field $E$ at a point on the $x$-axis at $x = D$, with $D \\gg d$, will behave as:",
     "options": [
-      "E ∝ 1",
-      "E ∝ 1 D 4 D",
-      "E ∝ 1",
-      "E ∝ 1 D 3 D 2"
+      "$E \\propto \\frac{1}{D^4}$",
+      "$E \\propto \\frac{1}{D}$",
+      "$E \\propto \\frac{1}{D^3}$",
+      "$E \\propto \\frac{1}{D^2}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (09 Apr Shift 2) (Question 15).",
-      "Verified NTA Answer Key: Option (1)."
+      "The system has zero net charge ($-q + q + q - q = 0$) and zero net dipole moment by symmetry about the origin.",
+      "Along the $x$-axis at $x = D \\gg d$, the $y$-components cancel by symmetry and $E = E_x = \\frac{2kqD}{(D^2 + d^2)^{3/2}} - \\frac{2kqD}{(D^2 + 4d^2)^{3/2}}$.",
+      "Expanding for $D \\gg d$: $E \\approx \\frac{2kq}{D^2}\\left[\\left(1 - \\frac{3d^2}{2D^2}\\right) - \\left(1 - \\frac{6d^2}{D^2}\\right)\\right] = \\frac{9kqd^2}{D^4}$, so $E \\propto \\frac{1}{D^4}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (09 Apr Shift 2) ka authentic Official CBT Question #15 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"
@@ -1861,7 +1862,7 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Tough",
-    "prompt": "The mean and the median of the following ten numbers in increasing order y 10, 22, 26, 29, 34, x , 42, 67, 70, y are 42 and 35 respectively, then x is equal to: 9 7",
+    "prompt": "The mean and the median of the following ten numbers in increasing order y 10, 22, 26, 29, 34, x , 42, 67, 70, y are 42 and 35 respectively, then x is equal to:",
     "options": [
       "4",
       "3",
@@ -2074,17 +2075,18 @@
     "yearTag": "JEE Main 2019",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "The value of the integral ∫ 0 x cot ( 1 − x + x ) dx is",
+    "prompt": "The value of the integral $\\int_0^1 x\\cot^{-1}(1 - x^2 + x^4)\\,dx$ is:",
     "options": [
-      "π − 1 log 2",
-      "π − log 2 4 2 e 4 e",
-      "π − log 2",
-      "π − 1 log 2 2 e 2 2 e f ( x ) 2 tdt"
+      "$\\frac{\\pi}{4} - \\frac{1}{2}\\log_e 2$",
+      "$\\frac{\\pi}{4} - \\log_e 2$",
+      "$\\frac{\\pi}{2} - \\log_e 2$",
+      "$\\frac{\\pi}{2} - \\frac{1}{2}\\log_e 2$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Official Paper: JEE Main 2019 (09 Apr Shift 2) (Question 83).",
-      "Verified NTA Answer Key: Option (1)."
+      "Substitute $x^2 = t \\implies 2x\\,dx = dt$. The integral becomes $I = \\frac{1}{2}\\int_0^1 \\cot^{-1}(1 - t + t^2)\\,dt = \\frac{1}{2}\\int_0^1 \\tan^{-1}\\left(\\frac{1}{1 + t(t - 1)}\\right)dt$.",
+      "Using $\\tan^{-1}\\left(\\frac{t - (t - 1)}{1 + t(t - 1)}\\right) = \\tan^{-1} t - \\tan^{-1}(t - 1)$, we get $I = \\frac{1}{2}\\int_0^1 \\left[\\tan^{-1} t + \\tan^{-1}(1 - t)\\right]dt$.",
+      "By symmetry $\\int_0^1 \\tan^{-1}(1 - t)\\,dt = \\int_0^1 \\tan^{-1} t\\,dt$, so $I = \\int_0^1 \\tan^{-1} t\\,dt = \\left[t\\tan^{-1} t - \\frac{1}{2}\\log_e(1 + t^2)\\right]_0^1 = \\frac{\\pi}{4} - \\frac{1}{2}\\log_e 2$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2019 (09 Apr Shift 2) ka authentic Official CBT Question #83 hai. Verified Answer Key: Option (1).",
     "shortcutTrick": "Official Key: (1)"

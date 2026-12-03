@@ -1,14 +1,39 @@
-import React, { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { AiStudyPlanView } from './components/AiStudyPlanView';
+import { ChapterwisePyqsView } from './components/ChapterwisePyqsView';
+import { CustomTestBuilderView } from './components/CustomTestBuilderView';
+import { DailyGoalsView } from './components/DailyGoalsView';
+import { ErrorBoundary } from './components/ErrorBoundary';
 import type { ExamStreamType } from './components/ExamGoalViews';
+import {
+  BookmarksView,
+  ExamSyllabusView,
+  MyTestsHistoryView,
+  PreparationTrackerView,
+  SettingsView,
+  TodaysProgressView,
+} from './components/ExamGoalViews';
+import { ExamHallView } from './components/ExamHallView';
+import { ExamResultView } from './components/ExamResultView';
+import { ExemplarHubView } from './components/ExemplarHubView';
+import { FormulaRevisionView } from './components/FormulaRevisionView';
 import { HomeDashboard } from './components/HomeDashboard';
 import { LayoutShell } from './components/LayoutShell';
+import { LegalDocsView } from './components/LegalDocsView';
+import { LiveExamsView } from './components/LiveExamsView';
 import { LoginRequiredView } from './components/LoginRequiredView';
 import { LoginView } from './components/LoginView';
+import { MistakeBankView } from './components/MistakeBankView';
 import { OnboardingView } from './components/OnboardingView';
+import { OwnerAdminPortal } from './components/OwnerAdminPortal';
+import { PracticeSessionView } from './components/PracticeSessionView';
+import { PricingModal } from './components/PricingModal';
 import { ProfileDrawer } from './components/ProfileDrawer';
 import { ProfileView } from './components/ProfileView';
+import { PyqHubView } from './components/PyqHubView';
 import { RankPulseLoader } from './components/RankPulseLoader';
 import { RankPulseSplash } from './components/RankPulseSplash';
+import { SundayMegaTestView } from './components/SundayMegaTestView';
 import { MIXED_SETS } from './data/chapters';
 import { getSundayMegaExamMeta, LIVE_EXAMS } from './data/liveExams';
 import { OfficialPaper } from './data/officialPapers';
@@ -17,69 +42,12 @@ import { loadFullQuestionBank, QUESTIONS } from './data/questions';
 import { DEFAULT_SETTINGS, useAppStore } from './store/useAppStore';
 import { ExamAttempt, LiveExamMeta, NavTab, Question, StudyTask } from './types';
 import { getCloudUserKey } from './lib/cloudSync';
+import { useBackHandler } from './lib/backNavigation';
 import {
   extractUnitMap,
   shuffleExamQuestions,
   stripQuestionAnswers,
 } from './utils/antiCheat';
-
-const AiStudyPlanView = lazy(() =>
-  import('./components/AiStudyPlanView').then((m) => ({ default: m.AiStudyPlanView }))
-);
-const ChapterwisePyqsView = lazy(() =>
-  import('./components/ChapterwisePyqsView').then((m) => ({ default: m.ChapterwisePyqsView }))
-);
-const DailyGoalsView = lazy(() =>
-  import('./components/DailyGoalsView').then((m) => ({ default: m.DailyGoalsView }))
-);
-const BookmarksView = lazy(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.BookmarksView }))
-);
-const ExamSyllabusView = lazy(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.ExamSyllabusView }))
-);
-const MyTestsHistoryView = lazy(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.MyTestsHistoryView }))
-);
-const PreparationTrackerView = lazy(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.PreparationTrackerView }))
-);
-const SettingsView = lazy(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.SettingsView }))
-);
-const TodaysProgressView = lazy(() =>
-  import('./components/ExamGoalViews').then((m) => ({ default: m.TodaysProgressView }))
-);
-const ExamHallView = lazy(() =>
-  import('./components/ExamHallView').then((m) => ({ default: m.ExamHallView }))
-);
-const ExamResultView = lazy(() =>
-  import('./components/ExamResultView').then((m) => ({ default: m.ExamResultView }))
-);
-const LiveExamsView = lazy(() =>
-  import('./components/LiveExamsView').then((m) => ({ default: m.LiveExamsView }))
-);
-const OwnerAdminPortal = lazy(() =>
-  import('./components/OwnerAdminPortal').then((m) => ({ default: m.OwnerAdminPortal }))
-);
-const PracticeSessionView = lazy(() =>
-  import('./components/PracticeSessionView').then((m) => ({ default: m.PracticeSessionView }))
-);
-const PricingModal = lazy(() =>
-  import('./components/PricingModal').then((m) => ({ default: m.PricingModal }))
-);
-const PyqHubView = lazy(() =>
-  import('./components/PyqHubView').then((m) => ({ default: m.PyqHubView }))
-);
-const SundayMegaTestView = lazy(() =>
-  import('./components/SundayMegaTestView').then((m) => ({ default: m.SundayMegaTestView }))
-);
-const ExemplarHubView = lazy(() =>
-  import('./components/ExemplarHubView').then((m) => ({ default: m.ExemplarHubView }))
-);
-const LegalDocsView = lazy(() =>
-  import('./components/LegalDocsView').then((m) => ({ default: m.LegalDocsView }))
-);
 
 export function App() {
   const {
@@ -96,6 +64,8 @@ export function App() {
     toggleBookmarkMastered,
     recordAnswer,
     tagMistakeReason,
+    removeMistake,
+    clearAllMistakes,
     submitLiveExam,
     toggleTaskComplete,
     updateProfile,
@@ -128,6 +98,9 @@ export function App() {
     | 'syllabus'
     | 'history'
     | 'bookmarks'
+    | 'mistakes'
+    | 'formulas'
+    | 'custom-test'
     | 'tracker'
     | 'today'
     | 'goals'
@@ -157,6 +130,11 @@ export function App() {
   const [activeExam, setActiveExam] = useState<LiveExamMeta | null>(null);
   const [activeExamQuestionsOverride, setActiveExamQuestionsOverride] = useState<Question[] | null>(null);
   const [activeResult, setActiveResult] = useState<ExamAttempt | null>(null);
+  const [activeResultReview, setActiveResultReview] = useState<{
+    examId: string;
+    questions: Question[];
+    responses: Record<string, string | number>;
+  } | null>(null);
   const [pricingOpen, setPricingOpen] = useState(false);
   const [profileOpen, setProfileOpen] = useState(false);
   const [ownerPortalOpen, setOwnerPortalOpen] = useState(false);
@@ -172,6 +150,19 @@ export function App() {
   const planTaskSolvedRef = useRef(false);
   const mainRef = useRef<HTMLElement>(null);
   const savedScrollRef = useRef<number>(0);
+
+  // Always scroll the main workspace to the top when opening any feature, tab, or result view
+  useEffect(() => {
+    const resetScroll = () => {
+      if (mainRef.current) {
+        mainRef.current.scrollTop = 0;
+      }
+      window.scrollTo(0, 0);
+    };
+    resetScroll();
+    const rafId = window.requestAnimationFrame(resetScroll);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [activeTab, activeSection, chapterwiseOpen, practiceSetsOpen, activeResult]);
 
   const runWithLoader = async (
     label: string,
@@ -266,6 +257,86 @@ export function App() {
     setToast(msg);
     window.setTimeout(() => setToast(null), 2800);
   };
+
+  const lastRootBackAtRef = useRef(0);
+
+  // Global top-most overlays/modals (Priority 40)
+  useBackHandler(
+    pricingOpen || ownerPortalOpen || profileOpen,
+    () => {
+      if (pricingOpen) {
+        setPricingOpen(false);
+        return true;
+      }
+      if (ownerPortalOpen) {
+        setOwnerPortalOpen(false);
+        return true;
+      }
+      if (profileOpen) {
+        setProfileOpen(false);
+        return true;
+      }
+      return false;
+    },
+    40
+  );
+
+  // App-wide step-by-step back navigation & double-back root exit (Priority 10)
+  useBackHandler(
+    true,
+    () => {
+      if (splashStage !== 'done' || loadingOverlay) {
+        return true;
+      }
+
+      if (!state.isAuthenticated) {
+        if (loginSkipped) {
+          setLoginSkipped(false);
+          return true;
+        }
+      } else if (state.onboarded) {
+        if (activeExam) {
+          setActiveExam(null);
+          setActiveExamQuestionsOverride(null);
+          return true;
+        }
+        if (activePractice) {
+          closePracticeSession();
+          return true;
+        }
+        if (activeResult) {
+          closeResultView();
+          return true;
+        }
+        if (chapterwiseOpen) {
+          setChapterwiseOpen(false);
+          return true;
+        }
+        if (practiceSetsOpen) {
+          setPracticeSetsOpen(false);
+          return true;
+        }
+        if (activeSection !== null) {
+          setActiveSection(null);
+          return true;
+        }
+        if (activeTab !== 'home') {
+          setActiveTab('home');
+          return true;
+        }
+      }
+
+      const now = Date.now();
+      if (now - lastRootBackAtRef.current < 2000) {
+        lastRootBackAtRef.current = 0;
+        return false;
+      }
+      lastRootBackAtRef.current = now;
+      showToast('App band karne ke liye ek baar aur Back dabayein');
+      return true;
+    },
+    10
+  );
 
   const [loadedBank, setLoadedBank] = useState<Question[]>(QUESTIONS);
   const bankLoadedRef = useRef(false);
@@ -636,6 +707,7 @@ export function App() {
     return (
       <>
         <LayoutShell
+        mainRef={mainRef}
         showHeader={isHomePage}
         showBottomNav={showBottomBar}
         activeTab={activeTab}
@@ -685,6 +757,29 @@ export function App() {
               attempt={activeResult}
               examMeta={allLiveExams.find((e) => e.id === activeResult.examId)}
               showPredictedPercentile={appSettings.showPredictedPercentile}
+              reviewQuestions={
+                activeResultReview?.examId === activeResult.examId
+                  ? activeResultReview.questions
+                  : undefined
+              }
+              reviewResponses={
+                activeResultReview?.examId === activeResult.examId
+                  ? activeResultReview.responses
+                  : undefined
+              }
+              onPracticeChapter={(chapterId, chapterName) => {
+                setActiveResult(null);
+                handleExecutePlanTask({
+                  id: `weak-${chapterId}`,
+                  title: `Practice ${chapterName}`,
+                  subtitle: 'Targeted weak-chapter drill',
+                  tag: 'Focus',
+                  durationMin: 15,
+                  actionType: 'practice_weak',
+                  chapterId,
+                  chapterName,
+                });
+              }}
               onBack={closeResultView}
               onOpenStudyPlan={() => {
                 setActiveResult(null);
@@ -696,7 +791,15 @@ export function App() {
           </Suspense>
         )}
 
-        <Suspense fallback={<RankPulseLoader visible label="Loading View..." />}>
+        <ErrorBoundary
+          onReset={() => {
+            setActiveSection(null);
+            setChapterwiseOpen(false);
+            setPracticeSetsOpen(false);
+            setActiveTab('home');
+          }}
+        >
+          <Suspense fallback={<RankPulseLoader visible label="Loading View..." />}>
           <div className={isOverlayOpen ? 'hidden' : 'space-y-3.5'}>
           {activeSection === 'pyqs' || chapterwiseOpen || activeTab === 'pyqs' ? (
             <ChapterwisePyqsView
@@ -767,6 +870,99 @@ export function App() {
               onClearAllBookmarks={clearAllBookmarks}
               onPracticeBookmarks={(qs, initialIndex = 0) =>
                 openPracticeSession('Bookmarked Questions', qs, initialIndex)
+              }
+              onBack={() => setActiveSection(null)}
+            />
+          ) : activeSection === 'mistakes' ? (
+            <MistakeBankView
+              mistakes={state.mistakes}
+              questions={allQuestions}
+              onTagMistakeReason={tagMistakeReason}
+              onRemoveMistake={removeMistake}
+              onClearAllMistakes={clearAllMistakes}
+              onPracticeMistakes={(qs, initialIndex = 0) =>
+                openPracticeSession('Mistake Bank Practice', qs, initialIndex)
+              }
+              onGoToPractice={() => setActiveSection('pyqs')}
+              onBack={() => setActiveSection(null)}
+            />
+          ) : activeSection === 'formulas' ? (
+            <FormulaRevisionView
+              track={state.track}
+              studentName={state.studentName}
+              mistakes={state.mistakes}
+              attempts={trackAttempts}
+              onPracticeWeakChapters={async (chaps) => {
+                await runWithLoader('Building Weak-Topic Drill', 'Picking 10 targeted PYQs...', async () => {
+                  const collected: Question[] = [];
+                  const seen = new Set<string>();
+                  for (const ch of chaps.slice(0, 4)) {
+                    if (ch.chapterId) {
+                      try {
+                        const res = await fetch(`/chapter_questions/${ch.chapterId}.json`);
+                        if (res.ok) {
+                          const data: Question[] = await res.json();
+                          for (const q of data.slice(0, 4)) {
+                            if (!seen.has(q.id)) {
+                              seen.add(q.id);
+                              collected.push(q);
+                            }
+                          }
+                        }
+                      } catch {
+                        // fallback below
+                      }
+                    }
+                  }
+                  const fallback = Object.values(state.mistakes)
+                    .map((m) => m.question)
+                    .filter((q): q is Question => Boolean(q));
+                  for (const q of fallback) {
+                    if (collected.length >= 10) break;
+                    if (!seen.has(q.id)) {
+                      seen.add(q.id);
+                      collected.push(q);
+                    }
+                  }
+                  const finalQs = collected.slice(0, 10);
+                  if (finalQs.length > 0) {
+                    openPracticeSession('Weak-Topic Revision Drill', finalQs);
+                  } else {
+                    openPracticeSession(`${state.track} Formula Booster`, trackQuestions.slice(0, 10));
+                  }
+                });
+              }}
+              onPracticeSheetChapter={(chapterId, chapterName) => {
+                const resolvedId =
+                  state.track === 'NEET' && chapterId.startsWith('jee-')
+                    ? chapterId.replace(/^jee-/, 'neet-')
+                    : chapterId;
+                handleExecutePlanTask({
+                  id: `formula-${resolvedId}`,
+                  title: chapterName,
+                  subtitle: 'Formula sheet practice',
+                  tag: 'Formula Drill',
+                  durationMin: 15,
+                  actionType: 'practice_weak',
+                  chapterId: resolvedId,
+                  chapterName,
+                });
+              }}
+              onGoToPyqs={() => setActiveSection('pyqs')}
+              onBack={() => setActiveSection(null)}
+            />
+          ) : activeSection === 'custom-test' ? (
+            <CustomTestBuilderView
+              track={state.track}
+              solvedQuestionIds={state.solvedQuestionIds}
+              fallbackQuestions={trackQuestions}
+              onStartTimedTest={(title, qs, durationMin) =>
+                handleStartChapterwiseExam(title, qs, durationMin, 'Custom Mini-Test CBT')
+              }
+              onStartPracticeSet={(title, qs) =>
+                runWithLoader('Launching Practice', `${title} · ${qs.length} Questions`, () =>
+                  openPracticeSession(title, qs)
+                )
               }
               onBack={() => setActiveSection(null)}
             />
@@ -912,6 +1108,7 @@ export function App() {
           )}
           </div>
         </Suspense>
+        </ErrorBoundary>
       </LayoutShell>
 
       {/* Full-Screen Distraction-Free Practice Session Overlay (Matching Screenshot 1 Layout) */}
@@ -964,6 +1161,11 @@ export function App() {
                     spentMin,
                     antiCheat
                   );
+                  setActiveResultReview({
+                    examId: activeExam.id,
+                    questions: activeExamRawQuestions,
+                    responses,
+                  });
                   setActiveExam(null);
                   setActiveExamQuestionsOverride(null);
                   openResultView(newAttempt);
@@ -1060,37 +1262,16 @@ export function App() {
     );
   };
 
-  if (splashStage === 'done') {
-    return <>{renderAppContent()}</>;
-  }
-
   return (
     <>
-      {/* Layer 0: Pure AMOLED Black Backdrop behind expanding portal */}
-      <div className="fixed inset-0 z-[100] bg-[#000000]" aria-hidden="true" />
-
-      {/* Layer 1: Live App / Home Page clipped to center point, then opening from middle */}
-      <div
-        className={
-          splashStage === 'revealing'
-            ? 'fixed inset-0 z-[110] pointer-events-none animate-portal-reveal'
-            : 'fixed inset-0 z-[110] pointer-events-none opacity-0'
-        }
-        style={
-          splashStage === 'active'
-            ? { clipPath: 'circle(0% at 50% 50%)', WebkitClipPath: 'circle(0% at 50% 50%)' }
-            : undefined
-        }
-      >
-        {renderAppContent()}
-      </div>
-
-      {/* Layer 2: Premium Splash Foreground ("RankPulse" -> "Learn to Infinity" + miracle line -> ∞ -> Portal Ring) */}
-      <RankPulseSplash
-        stage={splashStage}
-        onStartReveal={handleSplashStartReveal}
-        onComplete={handleSplashComplete}
-      />
+      {renderAppContent()}
+      {splashStage !== 'done' && (
+        <RankPulseSplash
+          stage={splashStage}
+          onStartReveal={handleSplashStartReveal}
+          onComplete={handleSplashComplete}
+        />
+      )}
     </>
   );
 }

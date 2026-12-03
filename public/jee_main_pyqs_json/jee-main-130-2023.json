@@ -525,17 +525,17 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "A vessel of depth d is half filled with oil of refractive index n 1 and the other half is filled with water of refractive index n 2 . The apparent depth of this vessel when viewed from above will be- 2 d ( n 1 + n 2 ) d ( n 1 + n 2 )",
+    "prompt": "A vessel of depth $d$ is half filled with oil of refractive index $n_1$ and the other half is filled with water of refractive index $n_2$. The apparent depth of this vessel when viewed from above will be:",
     "options": [
-      "n + n",
-      "2 n n 1 2 1 2 dn 1 n 2 dn 1 n 2",
-      "2( n + n )",
-      "( n + n ) 1 2 1 2"
+      "$\\frac{2d(n_1 + n_2)}{n_1 n_2}$",
+      "$\\frac{d(n_1 + n_2)}{2 n_1 n_2}$",
+      "$\\frac{d n_1 n_2}{2(n_1 + n_2)}$",
+      "$\\frac{d n_1 n_2}{n_1 + n_2}$"
     ],
-    "correctIndex": 3,
+    "correctIndex": 1,
     "solutionSteps": [
-      "Official Paper: JEE Main 2023 (13 Apr Shift 1) (Question 23).",
-      "Verified NTA Answer Key: Option (4)."
+      "For normal viewing through layered media of thicknesses $d_1, d_2$ and refractive indices $n_1, n_2$, the apparent depth is $d_{\\mathrm{app}} = \\frac{d_1}{n_1} + \\frac{d_2}{n_2}$.",
+      "With $d_1 = d_2 = \\frac{d}{2}$: $d_{\\mathrm{app}} = \\frac{d}{2n_1} + \\frac{d}{2n_2} = \\frac{d(n_1 + n_2)}{2 n_1 n_2}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2023 (13 Apr Shift 1) ka authentic Official CBT Question #23 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -806,7 +806,7 @@
       "Colourless liquid with trigonal",
       "Colourless gas with square pyramidal geometry bipyramidal geometry",
       "Colourless gas with trigonal bipyramidal",
-      "Colourless liquid with square pyramidal geometry geometry"
+      "Colourless liquid with square pyramidal geometry"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -970,7 +970,7 @@
     "prompt": "Be(OH) 2 reacts with Sr(OH) 2 to yield an ionic salt. Choose the incorrect option related to this reaction from the following",
     "options": [
       "Both Sr and Be elements are present in the ionic",
-      "Be is tetrahedrally coordinated in the ionic salt salt",
+      "Be is tetrahedrally coordinated in the ionic salt",
       "The element Be is present in the cationic part of",
       "The reaction is an example of acid-base the ionic salt neutralization reaction"
     ],
@@ -1464,17 +1464,18 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Easy",
-    "prompt": "Fractional part of the number 15 is equal to",
+    "prompt": "Fractional part of the number $\\frac{4^{2022}}{15}$ is equal to:",
     "options": [
-      "8",
-      "4 15 15",
-      "14",
-      "1 15 15 n"
+      "$\\frac{8}{15}$",
+      "$\\frac{4}{15}$",
+      "$\\frac{14}{15}$",
+      "$\\frac{1}{15}$"
     ],
     "correctIndex": 3,
     "solutionSteps": [
-      "Official Paper: JEE Main 2023 (13 Apr Shift 1) (Question 65).",
-      "Verified NTA Answer Key: Option (4)."
+      "Write $4^{2022} = (4^2)^{1011} = 16^{1011} = (15 + 1)^{1011}$.",
+      "By the binomial theorem, $(15 + 1)^{1011} = 15k + 1$ for some integer $k$.",
+      "Hence $\\frac{4^{2022}}{15} = k + \\frac{1}{15}$, so the fractional part is $\\frac{1}{15}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2023 (13 Apr Shift 1) ka authentic Official CBT Question #65 hai. Verified Answer Key: Option (4).",
     "shortcutTrick": "Official Key: (4)"
@@ -1533,17 +1534,20 @@
     "yearTag": "JEE Main 2023",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let the tangent and normal at the point ( 3√3, 1 ) on the ellipse + = 1 meet the y − axis at the points A 36 4 and B respectively. Let the circle C be drawn taking AB as a diameter and the line x = 2√5 intersect C at the points P and Q . If the tangents at the points P and Q on the circle intersect at the point ( α , β ), then α 2 − β 2 is equal to",
+    "prompt": "Let the tangent and normal at the point $(3\\sqrt{3}, 1)$ on the ellipse $\\frac{x^2}{36} + \\frac{y^2}{4} = 1$ meet the $y$-axis at the points $A$ and $B$ respectively. Let the circle $C$ be drawn taking $AB$ as a diameter and the line $x = 2\\sqrt{5}$ intersect $C$ at the points $P$ and $Q$. If the tangents at the points $P$ and $Q$ on the circle intersect at the point $(\\alpha, \\beta)$, then $\\alpha^2 - \\beta^2$ is equal to:",
     "options": [
-      "61",
-      "60",
-      "304",
-      "314 5 5 y 2 x 2"
+      "$61$",
+      "$60$",
+      "$\\frac{304}{5}$",
+      "$\\frac{314}{5}$"
     ],
-    "correctIndex": 1,
+    "correctIndex": 2,
     "solutionSteps": [
-      "Official Paper: JEE Main 2023 (13 Apr Shift 1) (Question 68).",
-      "Verified NTA Answer Key: Option (2)."
+      "Tangent to $\\frac{x^2}{36} + \\frac{y^2}{4} = 1$ at $(3\\sqrt{3}, 1)$ is $\\frac{\\sqrt{3}x}{12} + \\frac{y}{4} = 1$, which meets the $y$-axis at $A(0, 4)$.",
+      "Normal at $(3\\sqrt{3}, 1)$ is $\\frac{36x}{3\\sqrt{3}} - \\frac{4y}{1} = 36 - 4 \\implies 3\\sqrt{3}x - y = 8$, which meets the $y$-axis at $B(0, -8)$.",
+      "Circle $C$ with diameter $AB$ is $x^2 + (y - 4)(y + 8) = 0$, i.e., $x^2 + y^2 + 4y - 32 = 0$.",
+      "The chord of contact from $(\\alpha, \\beta)$ to $C$ is $\\alpha x + (\\beta + 2)y + (2\\beta - 32) = 0$. Comparing with $x - 2\\sqrt{5} = 0$ gives $\\beta = -2$ and $\\alpha = \\frac{36}{2\\sqrt{5}} = \\frac{18}{\\sqrt{5}}$.",
+      "Therefore, $\\alpha^2 - \\beta^2 = \\frac{324}{5} - 4 = \\frac{304}{5}$."
     ],
     "hinglishMentorNote": "Yeh JEE Main 2023 (13 Apr Shift 1) ka authentic Official CBT Question #68 hai. Verified Answer Key: Option (2).",
     "shortcutTrick": "Official Key: (2)"

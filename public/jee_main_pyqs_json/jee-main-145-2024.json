@@ -529,7 +529,7 @@
     "yearTag": "JEE Main 2024",
     "format": "Numerical",
     "difficulty": "Moderate",
-    "prompt": "A solid sphere and a hollow cylinder roll up without slipping on same inclined plane with same initial speed v . The sphere and the cylinder reaches upto maximum heights h 1 and h 2 , respectively, above the initial level. The ratio h : h is n . The value of n is______. 1 2 10",
+    "prompt": "A solid sphere and a hollow cylinder roll up without slipping on same inclined plane with same initial speed v . The sphere and the cylinder reaches upto maximum heights h 1 and h 2 , respectively, above the initial level. The ratio h : h is n . The value of n is______.",
     "numericalAnswer": "7",
     "solutionSteps": [
       "Official Paper: JEE Main 2024 (04 Apr Shift 1) (Question 22).",
@@ -861,9 +861,9 @@
     "prompt": "Which among the following is incorrect statement?",
     "options": [
       "Electromeric effect dominates over inductive",
-      "The electromeric effect is, temporary effect effect",
+      "The electromeric effect is, temporary effect",
       "Hydrogen ion (H + ) shows negative electromeric",
-      "The organic compound shows electromeric effect effect in the presence of the reagent only."
+      "The organic compound shows electromeric effect in the presence of the reagent only."
     ],
     "correctIndex": 2,
     "solutionSteps": [
@@ -1082,7 +1082,7 @@
       "X = dil.aq. NaOH, 20 ∘ C, Y = Br /CHCl",
       "X = conc.alc. NaOH, 80 ∘ C, Y = Br /CHCl 2 3 2 3",
       "X = dil.aq. NaOH, 20 ∘ C, Y = HBr /acetic",
-      "X = conc.alc. NaOH, 80 ∘ C, Y = HBr/ acetic acid acid"
+      "X = conc.alc. NaOH, 80 ∘ C, Y = HBr/ acetic acid"
     ],
     "correctIndex": 3,
     "solutionSteps": [
@@ -1194,7 +1194,7 @@
     "yearTag": "JEE Main 2024",
     "format": "Numerical",
     "difficulty": "Tough",
-    "prompt": "The de-Broglie's wavelength of an electron in the 4 th orbit is π a ⋅ (a = Bohr's radius ) 0 0",
+    "prompt": "The de-Broglie's wavelength of an electron in the 4 th orbit is π a ⋅ (a = Bohr's radius )",
     "numericalAnswer": "8",
     "solutionSteps": [
       "Official Paper: JEE Main 2024 (04 Apr Shift 1) (Question 51).",
@@ -1876,18 +1876,18 @@
     "yearTag": "JEE Main 2024",
     "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Three urns A, B and C contain 7 red, 5 black; 5 red, 7 black and 6 red, 6 black balls, respectively. One of the urn is selected at random and a ball is drawn from it. If the ball drawn is black, then the probability that it is drawn from urn A is : 5 5",
+    "prompt": "Three urns $A$, $B$ and $C$ contain $7$ red, $5$ black; $5$ red, $7$ black and $6$ red, $6$ black balls, respectively. One of the urns is selected at random and a ball is drawn from it. If the ball drawn is black, then the probability that it is drawn from urn $A$ is :",
     "options": [
-      "18",
-      "16",
-      "4",
-      "7 17 18 2 C 2 3 C 2 4 C 2 1 C 0 + 1 C 1 2 C 0 + 2 C 1 + 2 C 2 3 C 0 + 3 C 1 + 3 C 2 + 3 C 3"
+      "$\\frac{5}{18}$",
+      "$\\frac{5}{16}$",
+      "$\\frac{4}{17}$",
+      "$\\frac{7}{18}$"
     ],
     "correctIndex": 0,
     "solutionSteps": [
-      "Given conditional probability / urn problem: Three urns A, B and C contain 7 red, 5 black; 5 red, 7 black and 6 red, 6 black balls, respecti....",
-      "Identify the mutually exclusive and exhaustive prior events $E_1, E_2, \\dots$ and the observed event $A$. Apply Bayes' Theorem: $P(E_i | A) = \\frac{P(E_i) P(A | E_i)}{\\sum_k P(E_k) P(A | E_k)}$. For simple conditional probability, use $P(A | B) = \\frac{P(A \\cap B)}{P(B)}$.",
-      "Calculate the prior probabilities and conditional likelihoods, then substitute into Bayes' formula to obtain the verified answer: Option (A) [5 18]."
+      "Each urn is equally likely to be chosen: $P(A) = P(B) = P(C) = \\frac{1}{3}$.",
+      "The conditional probabilities of drawing a black ball are $P(\\text{Black} \\mid A) = \\frac{5}{12}$, $P(\\text{Black} \\mid B) = \\frac{7}{12}$, and $P(\\text{Black} \\mid C) = \\frac{6}{12}$.",
+      "By Bayes' Theorem, $P(A \\mid \\text{Black}) = \\frac{\\frac{1}{3}\\cdot\\frac{5}{12}}{\\frac{1}{3}\\left(\\frac{5}{12} + \\frac{7}{12} + \\frac{6}{12}\\right)} = \\frac{5}{18}$ (Option A)."
     ],
     "hinglishMentorNote": "Bayes' theorem mein pehle tree diagram visualize karo: Total probability denominator mein aayegi aur favorable branch numerator mein!",
     "shortcutTrick": "Bayes' Theorem: $P(E_i|A) = \\frac{P(E_i)P(A|E_i)}{\\sum P(E_k)P(A|E_k)}$."

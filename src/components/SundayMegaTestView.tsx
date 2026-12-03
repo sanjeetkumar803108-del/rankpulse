@@ -69,31 +69,18 @@ export const SundayMegaTestView: React.FC<SundayMegaTestViewProps> = ({
   return (
     <div className="space-y-5 pb-10">
       {/* Sticky Top Bar */}
-      <div className="sticky top-0 z-20 -mx-3.5 px-3.5 pt-3 pb-2.5 -mt-3.5 bg-[#FAFAFB]/95 dark:bg-[#070B16]/95 backdrop-blur-md border-b border-slate-200/70 dark:border-[#17233B]/80 flex items-center justify-between gap-2">
-        <div className="flex items-center gap-2.5 min-w-0">
-          <button
-            type="button"
-            onClick={onBack}
-            aria-label="Back"
-            className="w-8 h-8 rounded-full bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] flex items-center justify-center text-[#0F172A] dark:text-white shrink-0"
-          >
-            <ArrowLeft className="w-4 h-4" />
-          </button>
-          <h1 className="font-display font-bold text-base text-[#0F172A] dark:text-white truncate">
-            Sunday Mega Test
-          </h1>
-        </div>
-
+      <div className="sticky top-0 z-20 -mx-3.5 px-3.5 pt-3 pb-2.5 -mt-3.5 bg-[#FAFAFB]/95 dark:bg-[#070B16]/95 backdrop-blur-md border-b border-slate-200/70 dark:border-[#17233B]/80 flex items-center gap-2.5">
         <button
           type="button"
-          onClick={() => setLeaderboardOpen(true)}
-          aria-label="Leaderboard"
-          title="Leaderboard"
-          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-500 text-xs font-semibold shrink-0"
+          onClick={onBack}
+          aria-label="Back"
+          className="w-8 h-8 rounded-full bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] flex items-center justify-center text-[#0F172A] dark:text-white shrink-0"
         >
-          <Trophy className="w-3.5 h-3.5" />
-          <span>Ranks</span>
+          <ArrowLeft className="w-4 h-4" />
         </button>
+        <h1 className="font-display font-bold text-base text-[#0F172A] dark:text-white truncate">
+          Sunday Mega Test
+        </h1>
       </div>
 
       {/* Hero Event Card */}

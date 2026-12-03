@@ -22,6 +22,7 @@ import {
 } from 'lucide-react';
 import { MistakeEntry, MistakeReason, PlanTier, Question } from '../types';
 import { checkNumericalAnswer, extractExpectedUnit } from '../utils/numericalAnswer';
+import { isOmrQuestion } from '../utils/omr';
 import { useBackHandler } from '../lib/backNavigation';
 import { AskAiMentorSheet } from './AskAiMentorSheet';
 
@@ -78,6 +79,10 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
   const [showMentor, setShowMentor] = useState(false);
   const [aiSheetOpen, setAiSheetOpen] = useState(false);
   const [finished, setFinished] = useState(false);
+  const finishedRef = useRef(false);
+  finishedRef.current = finished;
+  const [summaryTab, setSummaryTab] = useState<'summary' | 'mistakes'>('summary');
+  const [expandedSummarySolIds, setExpandedSummarySolIds] = useState<Record<string, boolean>>({});
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [omrOpen, setOmrOpen] = useState(false);
   const [exitConfirmOpen, setExitConfirmOpen] = useState(false);
@@ -86,17 +91,20 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
   const [failedImgs, setFailedImgs] = useState<Record<string, boolean>>({});
   const isExitingRef = useRef(false);
 
-  // Practice session timer (elapsed or countdown - standard 3 hours practice timer like Screenshot 1: 03:19:59)
-  const [secondsLeft, setSecondsLeft] = useState(() =>
-    Math.max(3600, questions.length * 120) // 2 mins per question
+  // Practice session countdown timer (pauses cleanly when summary screen is open)
+  const initialTotalSeconds = useMemo(
+    () => Math.max(3600, questions.length * 120),
+    [questions.length]
   );
+  const [secondsLeft, setSecondsLeft] = useState(initialTotalSeconds);
 
   useEffect(() => {
+    if (finished) return;
     const timerId = window.setInterval(() => {
       setSecondsLeft((s) => (s > 0 ? s - 1 : 0));
     }, 1000);
     return () => window.clearInterval(timerId);
-  }, []);
+  }, [finished]);
 
   const hrs = String(Math.floor(secondsLeft / 3600)).padStart(2, '0');
   const mins = String(Math.floor((secondsLeft % 3600) / 60)).padStart(2, '0');
@@ -106,12 +114,23 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
     window.history.pushState({ practiceGuard: true }, '');
     const handlePopState = () => {
       if (isExitingRef.current) return;
+      if (finishedRef.current) {
+        isExitingRef.current = true;
+        onExit();
+        return;
+      }
       window.history.pushState({ practiceGuard: true }, '');
       setExitConfirmOpen(true);
     };
     const handleHardwareBack = (e: Event) => {
       e.preventDefault();
-      if (!isExitingRef.current) setExitConfirmOpen(true);
+      if (isExitingRef.current) return;
+      if (finishedRef.current) {
+        isExitingRef.current = true;
+        onExit();
+        return;
+      }
+      setExitConfirmOpen(true);
     };
     window.addEventListener('popstate', handlePopState);
     document.addEventListener('backbutton', handleHardwareBack);
@@ -325,46 +344,501 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
   if (finished) {
     const totalAttempted = Object.keys(submittedMap).length;
     const correctNum = Object.values(resultMap).filter(Boolean).length;
-    const wrongNum = totalAttempted - correctNum;
+    const wrongNum = Math.max(0, totalAttempted - correctNum);
     const netScore = correctNum * 4 - wrongNum;
+    const accuracyPct =
+      totalAttempted > 0 ? Math.round((correctNum / totalAttempted) * 100) : 0;
+
+    const elapsedSec = Math.max(1, initialTotalSeconds - secondsLeft);
+    const elapsedMinPart = Math.floor(elapsedSec / 60);
+    const elapsedSecPart = elapsedSec % 60;
+    const elapsedLabel =
+      elapsedMinPart > 0 ? `${elapsedMinPart}m ${elapsedSecPart}s` : `${elapsedSecPart}s`;
+    const avgSecPerQ = totalAttempted > 0 ? Math.round(elapsedSec / totalAttempted) : 0;
+    const progressPct =
+      questions.length > 0 ? Math.round((totalAttempted / questions.length) * 100) : 0;
+
+    const radius = 44;
+    const circumference = 2 * Math.PI * radius;
+    const strokeDashoffset = circumference - (accuracyPct / 100) * circumference;
+    const ringStrokeColor =
+      accuracyPct >= 70 ? '#10B981' : accuracyPct >= 40 ? '#2563EB' : '#F59E0B';
+
+    const difficultyStats = (['Easy', 'Moderate', 'Tough'] as const).map((diff) => {
+      let att = 0;
+      let cor = 0;
+      for (const q of questions) {
+        if (!submittedMap[q.id]) continue;
+        if ((q.difficulty ?? 'Moderate') === diff) {
+          att += 1;
+          if (resultMap[q.id]) cor += 1;
+        }
+      }
+      return {
+        diff,
+        att,
+        cor,
+        pct: att > 0 ? Math.round((cor / att) * 100) : 0,
+      };
+    });
+
+    const attemptedItems = questions
+      .map((q, origIdx) => ({
+        origIdx,
+        q,
+        isSubmittedQ: Boolean(submittedMap[q.id]),
+        isCorrectQ: Boolean(resultMap[q.id]),
+        userResp: responses[q.id],
+      }))
+      .filter((item) => item.isSubmittedQ);
+
+    const reviewList =
+      wrongNum > 0 ? attemptedItems.filter((item) => !item.isCorrectQ) : attemptedItems;
+
+    const formatUserAnswer = (
+      q: Question,
+      resp: string | number | number[] | undefined
+    ): string => {
+      if (resp === undefined || resp === '') return 'Not answered';
+      if (q.format === 'Subjective') return 'Self-reviewed';
+      if (q.format === 'Numerical') return String(resp);
+      if (Array.isArray(resp)) {
+        if (resp.length === 0) return 'Not answered';
+        return resp
+          .map((i) => `(${String.fromCharCode(65 + i)}) ${q.options?.[i] ?? ''}`)
+          .join(', ');
+      }
+      const idx = Number(resp);
+      return `(${String.fromCharCode(65 + idx)}) ${q.options?.[idx] ?? ''}`;
+    };
+
+    const formatCorrectAnswer = (q: Question): string => {
+      if (q.format === 'Numerical' || q.format === 'Subjective') {
+        return q.numericalAnswer ?? q.solutionSteps?.[q.solutionSteps.length - 1] ?? '—';
+      }
+      if (q.format === 'MCQ Multiple' && q.correctIndices && q.correctIndices.length > 0) {
+        return q.correctIndices
+          .map((i) => `(${String.fromCharCode(65 + i)}) ${q.options?.[i] ?? ''}`)
+          .join(', ');
+      }
+      if (q.correctIndex !== undefined) {
+        return `(${String.fromCharCode(65 + q.correctIndex)}) ${q.options?.[q.correctIndex] ?? ''}`;
+      }
+      return '—';
+    };
+
+    const handleContinuePractice = () => {
+      const nextUnattemptedIdx = questions.findIndex((q) => !submittedMap[q.id]);
+      setFinished(false);
+      if (nextUnattemptedIdx >= 0) {
+        setIndex(nextUnattemptedIdx);
+      }
+    };
+
+    const toggleSummarySolution = (qId: string) => {
+      setExpandedSummarySolIds((prev) => ({ ...prev, [qId]: !prev[qId] }));
+    };
 
     return (
-      <div className="h-full w-full bg-[#FAFAFB] dark:bg-[#0B0D10] text-[#0F172A] dark:text-[#F8FAFC] flex flex-col p-5 overflow-y-auto">
-        <div className="max-w-md mx-auto my-auto w-full p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] space-y-6 shadow-xl">
-          <div className="text-center">
-            <div className="w-14 h-14 rounded-2xl bg-emerald-500/10 text-emerald-500 flex items-center justify-center mx-auto mb-3">
-              <CheckCircle2 className="w-8 h-8" />
-            </div>
-            <h2 className="font-display text-xl font-bold">Practice Complete!</h2>
-            <p className="text-xs text-[#64748B] mt-1 truncate">{title}</p>
-          </div>
-
-          <div className="grid grid-cols-3 gap-3 text-center">
-            <div className="p-3.5 rounded-2xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834]">
-              <div className="text-[11px] text-[#64748B]">Correct (+4)</div>
-              <div className="font-mono text-lg font-bold text-emerald-500 tabular-nums">
-                {correctNum}
-              </div>
-            </div>
-            <div className="p-3.5 rounded-2xl bg-[#FAFAFB] dark:bg-[#0B0D10] border border-[#E5E7EB] dark:border-[#222834]">
-              <div className="text-[11px] text-[#64748B]">Wrong (-1)</div>
-              <div className="font-mono text-lg font-bold text-rose-500 tabular-nums">{wrongNum}</div>
-            </div>
-            <div className="p-3.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/30">
-              <div className="text-[11px] text-emerald-600 dark:text-emerald-400 font-semibold">Net Score</div>
-              <div className="font-mono text-lg font-bold text-emerald-600 dark:text-emerald-400 tabular-nums">
-                {netScore}/{questions.length * 4}
-              </div>
-            </div>
-          </div>
-
+      <div className="h-full w-full bg-[#F8FAFC] dark:bg-[#0B0E14] text-slate-900 dark:text-slate-100 flex flex-col overflow-hidden">
+        {/* 1. Minimal Top Header */}
+        <header className="shrink-0 h-13 px-4 py-2.5 bg-[#F8FAFC]/95 dark:bg-[#0B0E14]/95 backdrop-blur-md border-b border-slate-200/70 dark:border-white/[0.06] flex items-center justify-between">
           <button
             type="button"
-            onClick={onExit}
-            className="w-full py-3.5 rounded-xl bg-accent hover:bg-accent-hover text-white text-sm font-bold transition-all shadow-md active:scale-[0.98]"
+            onClick={handleConfirmedExit}
+            className="inline-flex items-center gap-1.5 px-2 py-1 -ml-2 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-colors"
           >
-            Back to Dashboard
+            <ArrowLeft className="w-4 h-4" />
+            <span>Back</span>
           </button>
+
+          <span className="font-display text-xs font-semibold tracking-wide text-slate-500 dark:text-slate-400">
+            Practice Summary
+          </span>
+
+          <div className="w-14" />
+        </header>
+
+        {/* 2. Scrollable Summary Body */}
+        <div className="flex-1 overflow-y-auto px-4 pt-4 pb-6">
+          <div className="max-w-md mx-auto w-full space-y-4">
+            {/* Compact Hero Card */}
+            <div className="p-5 rounded-2xl bg-white dark:bg-[#131722] border border-slate-200/80 dark:border-white/[0.07] space-y-4">
+              <div>
+                <h1 className="font-display text-[15px] font-bold leading-snug text-slate-900 dark:text-white">
+                  {title}
+                </h1>
+                <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
+                  {totalAttempted} of {questions.length} practiced · {elapsedLabel}
+                </p>
+              </div>
+
+              {/* Accuracy Ring + Session Net Score Side-by-Side */}
+              <div className="flex items-center gap-5">
+                <div className="relative w-24 h-24 shrink-0 flex items-center justify-center">
+                  <svg className="w-24 h-24 -rotate-90" viewBox="0 0 100 100">
+                    <circle
+                      cx="50"
+                      cy="50"
+                      r={radius}
+                      stroke="currentColor"
+                      strokeWidth="7.5"
+                      fill="none"
+                      className="text-slate-100 dark:text-white/[0.07]"
+                    />
+                    <circle
+                      cx="50"
+                      cy="50"
+                      r={radius}
+                      stroke={ringStrokeColor}
+                      strokeWidth="7.5"
+                      strokeLinecap="round"
+                      fill="none"
+                      strokeDasharray={circumference}
+                      strokeDashoffset={strokeDashoffset}
+                      className="transition-all duration-500"
+                    />
+                  </svg>
+                  <div className="absolute inset-0 flex flex-col items-center justify-center">
+                    <span className="font-mono text-2xl font-bold text-slate-900 dark:text-white tabular-nums leading-none">
+                      {accuracyPct}%
+                    </span>
+                    <span className="text-[10px] font-medium text-slate-400 dark:text-slate-500 mt-1">
+                      Accuracy
+                    </span>
+                  </div>
+                </div>
+
+                <div className="flex-1 min-w-0 space-y-1">
+                  <div className="text-[10px] font-medium uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                    Session Score
+                  </div>
+                  <div
+                    className={`font-mono text-xl font-bold tabular-nums ${
+                      netScore >= 0
+                        ? 'text-emerald-600 dark:text-emerald-400'
+                        : 'text-rose-500'
+                    }`}
+                  >
+                    {netScore >= 0 ? `+${netScore}` : netScore}{' '}
+                    <span className="text-xs font-normal text-slate-400">pts</span>
+                  </div>
+                  <div className="text-[11px] text-slate-500 dark:text-slate-400">
+                    {totalAttempted} question{totalAttempted === 1 ? '' : 's'} checked
+                  </div>
+                </div>
+              </div>
+
+              {/* 3 Crisp Tiles */}
+              <div className="grid grid-cols-3 gap-2 pt-3 border-t border-slate-100 dark:border-white/[0.06]">
+                <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-white/[0.03] text-center">
+                  <div className="font-mono text-base font-bold text-emerald-600 dark:text-emerald-400 tabular-nums">
+                    {correctNum}
+                  </div>
+                  <div className="text-[10px] font-medium text-slate-500 dark:text-slate-400">
+                    Correct
+                  </div>
+                  <div className="text-[10px] font-mono text-emerald-600/80 dark:text-emerald-400/80 tabular-nums mt-0.5">
+                    +{correctNum * 4} marks
+                  </div>
+                </div>
+
+                <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-white/[0.03] text-center">
+                  <div
+                    className={`font-mono text-base font-bold tabular-nums ${
+                      wrongNum > 0
+                        ? 'text-rose-600 dark:text-rose-400'
+                        : 'text-slate-700 dark:text-slate-300'
+                    }`}
+                  >
+                    {wrongNum}
+                  </div>
+                  <div className="text-[10px] font-medium text-slate-500 dark:text-slate-400">
+                    Wrong
+                  </div>
+                  <div
+                    className={`text-[10px] font-mono tabular-nums mt-0.5 ${
+                      wrongNum > 0
+                        ? 'text-rose-600/80 dark:text-rose-400/80'
+                        : 'text-slate-400 dark:text-slate-500'
+                    }`}
+                  >
+                    {wrongNum > 0 ? `-${wrongNum} marks` : '0 lost'}
+                  </div>
+                </div>
+
+                <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-white/[0.03] text-center">
+                  <div className="font-mono text-base font-bold text-slate-900 dark:text-white tabular-nums">
+                    {totalAttempted > 0 ? `${avgSecPerQ}s` : '—'}
+                  </div>
+                  <div className="text-[10px] font-medium text-slate-500 dark:text-slate-400">
+                    Avg Speed
+                  </div>
+                  <div className="text-[10px] font-mono text-slate-400 dark:text-slate-500 mt-0.5">
+                    per Q
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Lightweight 2-Tab Control */}
+            <div className="p-1 rounded-xl bg-slate-200/70 dark:bg-[#131722] border border-slate-200/80 dark:border-white/[0.06] grid grid-cols-2 gap-1">
+              <button
+                type="button"
+                onClick={() => setSummaryTab('summary')}
+                className={`py-2 px-3 rounded-lg text-xs font-semibold transition-all ${
+                  summaryTab === 'summary'
+                    ? 'bg-white dark:bg-[#1E2433] text-slate-900 dark:text-white shadow-sm'
+                    : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                }`}
+              >
+                Summary
+              </button>
+              <button
+                type="button"
+                onClick={() => setSummaryTab('mistakes')}
+                className={`py-2 px-3 rounded-lg text-xs font-semibold transition-all ${
+                  summaryTab === 'mistakes'
+                    ? 'bg-white dark:bg-[#1E2433] text-slate-900 dark:text-white shadow-sm'
+                    : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200'
+                }`}
+              >
+                {wrongNum > 0 ? `Mistakes (${wrongNum})` : `Attempted (${totalAttempted})`}
+              </button>
+            </div>
+
+            {summaryTab === 'summary' ? (
+              <div className="space-y-4">
+                {/* Chapter Completion Progress */}
+                <div className="p-4 rounded-2xl bg-white dark:bg-[#131722] border border-slate-200/80 dark:border-white/[0.07] space-y-2.5">
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="font-display font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                      Chapter Progress
+                    </span>
+                    <span className="font-mono font-semibold text-slate-700 dark:text-slate-200 tabular-nums">
+                      {totalAttempted}/{questions.length} ({progressPct}%)
+                    </span>
+                  </div>
+                  <div className="h-2 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
+                    <div
+                      className="h-full rounded-full bg-blue-600 dark:bg-blue-500 transition-all duration-500"
+                      style={{ width: `${progressPct}%` }}
+                    />
+                  </div>
+                </div>
+
+                {/* Difficulty Breakdown */}
+                <div className="p-4 rounded-2xl bg-white dark:bg-[#131722] border border-slate-200/80 dark:border-white/[0.07] space-y-3.5">
+                  <h2 className="font-display text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">
+                    Difficulty Breakdown
+                  </h2>
+                  <div className="space-y-3">
+                    {difficultyStats.map((d) => {
+                      const dotCls =
+                        d.diff === 'Easy'
+                          ? 'bg-emerald-500'
+                          : d.diff === 'Moderate'
+                            ? 'bg-amber-500'
+                            : 'bg-rose-500';
+                      const barCls =
+                        d.diff === 'Easy'
+                          ? 'bg-emerald-500'
+                          : d.diff === 'Moderate'
+                            ? 'bg-amber-500'
+                            : 'bg-rose-500';
+                      return (
+                        <div key={d.diff} className="space-y-1.5">
+                          <div className="flex items-center justify-between text-xs">
+                            <div className="flex items-center gap-2">
+                              <span className={`w-2 h-2 rounded-full ${dotCls}`} />
+                              <span className="font-semibold text-slate-800 dark:text-slate-100">
+                                {d.diff}
+                              </span>
+                            </div>
+                            <span className="font-mono tabular-nums text-slate-500 dark:text-slate-400">
+                              {d.att > 0 ? (
+                                <>
+                                  <strong className="text-slate-900 dark:text-white">{d.cor}</strong>/
+                                  {d.att} correct
+                                </>
+                              ) : (
+                                '0 attempted'
+                              )}
+                            </span>
+                          </div>
+                          <div className="h-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] overflow-hidden">
+                            <div
+                              className={`h-full rounded-full transition-all duration-500 ${barCls}`}
+                              style={{ width: `${d.pct}%` }}
+                            />
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <div className="space-y-3">
+                {reviewList.length === 0 ? (
+                  <div className="p-6 rounded-2xl bg-white dark:bg-[#131722] border border-slate-200/80 dark:border-white/[0.07] text-center space-y-2">
+                    <div className="text-sm font-semibold text-slate-800 dark:text-slate-200">
+                      No questions attempted yet
+                    </div>
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                      Tap Continue Practice below to solve questions and see instant step-by-step solutions.
+                    </p>
+                  </div>
+                ) : (
+                  reviewList.map(({ origIdx, q, isCorrectQ, userResp }) => {
+                    const isOpen = Boolean(expandedSummarySolIds[q.id]);
+                    const userLabel = formatUserAnswer(q, userResp);
+                    const correctLabel = formatCorrectAnswer(q);
+                    return (
+                      <div
+                        key={q.id}
+                        className="p-4 rounded-2xl bg-white dark:bg-[#131722] border border-slate-200/80 dark:border-white/[0.07] space-y-3"
+                      >
+                        <div className="flex items-center justify-between gap-2">
+                          <div className="flex items-center gap-2">
+                            <span className="font-mono text-xs font-bold text-slate-900 dark:text-white">
+                              Q{origIdx + 1}
+                            </span>
+                            {q.difficulty && (
+                              <span className="text-[10px] font-medium px-2 py-0.5 rounded-md bg-slate-100 dark:bg-white/[0.05] text-slate-500 dark:text-slate-400">
+                                {q.difficulty}
+                              </span>
+                            )}
+                          </div>
+                          {isCorrectQ ? (
+                            <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-600 dark:text-emerald-400">
+                              <CheckCircle2 className="w-3.5 h-3.5" /> +4
+                            </span>
+                          ) : (
+                            <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-rose-500">
+                              <XCircle className="w-3.5 h-3.5" /> -1
+                            </span>
+                          )}
+                        </div>
+
+                        <div className="text-xs leading-relaxed text-slate-800 dark:text-slate-200">
+                          <MathText text={q.prompt} />
+                        </div>
+
+                        <div className="grid grid-cols-1 gap-1.5 text-[11px]">
+                          <div className="px-3 py-2 rounded-xl bg-slate-50 dark:bg-white/[0.03] flex items-start gap-2">
+                            <span className="text-slate-400 shrink-0">Your answer:</span>
+                            <span
+                              className={
+                                isCorrectQ
+                                  ? 'text-emerald-600 dark:text-emerald-400 font-medium'
+                                  : 'text-rose-500 font-medium'
+                              }
+                            >
+                              <MathText text={userLabel} />
+                            </span>
+                          </div>
+                          <div className="px-3 py-2 rounded-xl bg-emerald-500/[0.07] flex items-start gap-2">
+                            <span className="text-emerald-700 dark:text-emerald-400 shrink-0 font-medium">
+                              Correct:
+                            </span>
+                            <span className="text-emerald-800 dark:text-emerald-300 font-medium">
+                              <MathText text={correctLabel} />
+                            </span>
+                          </div>
+                        </div>
+
+                        {q.solutionSteps && q.solutionSteps.length > 0 && (
+                          <div>
+                            <button
+                              type="button"
+                              onClick={() => toggleSummarySolution(q.id)}
+                              className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+                            >
+                              <Lightbulb className="w-3.5 h-3.5" />
+                              <span>{isOpen ? 'Hide Solution' : 'View Solution'}</span>
+                              {isOpen ? (
+                                <ChevronUp className="w-3.5 h-3.5" />
+                              ) : (
+                                <ChevronDown className="w-3.5 h-3.5" />
+                              )}
+                            </button>
+
+                            {isOpen && (
+                              <div className="mt-2.5 p-3 rounded-xl bg-slate-50 dark:bg-white/[0.03] border border-slate-100 dark:border-white/[0.06] space-y-2">
+                                {q.solutionImage && (
+                                  <img
+                                    src={q.solutionImage}
+                                    alt="Solution diagram"
+                                    className="max-h-48 w-auto mx-auto rounded-lg border border-slate-200 dark:border-white/10"
+                                  />
+                                )}
+                                {q.solutionSteps.map((step, sIdx) => (
+                                  <div
+                                    key={sIdx}
+                                    className="flex items-start gap-2 text-xs leading-relaxed text-slate-700 dark:text-slate-300"
+                                  >
+                                    <span className="shrink-0 w-4 h-4 rounded-full bg-blue-500/15 text-blue-600 dark:text-blue-400 font-mono text-[10px] font-bold flex items-center justify-center mt-0.5">
+                                      {sIdx + 1}
+                                    </span>
+                                    <div className="flex-1 min-w-0">
+                                      <MathText text={step} />
+                                    </div>
+                                  </div>
+                                ))}
+                              </div>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })
+                )}
+              </div>
+            )}
+          </div>
+        </div>
+
+        {/* 3. Sticky Bottom Action Bar */}
+        <div className="shrink-0 px-4 py-3 bg-[#F8FAFC]/95 dark:bg-[#0B0E14]/95 backdrop-blur-md border-t border-slate-200/80 dark:border-white/[0.07]">
+          <div className="max-w-md mx-auto flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={handleConfirmedExit}
+              className="flex-1 py-3 px-3 rounded-xl bg-white dark:bg-[#131722] border border-slate-200 dark:border-white/[0.1] text-slate-800 dark:text-slate-100 font-semibold text-xs hover:bg-slate-50 dark:hover:bg-white/[0.05] transition-colors"
+            >
+              Done
+            </button>
+
+            {wrongNum > 0 && summaryTab !== 'mistakes' ? (
+              <button
+                type="button"
+                onClick={() => setSummaryTab('mistakes')}
+                className="flex-[1.35] py-3 px-3.5 rounded-xl bg-accent hover:bg-accent-hover text-white font-semibold text-xs flex items-center justify-center gap-1.5 shadow-sm transition-colors"
+              >
+                <span>Review {wrongNum} Mistakes</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+              </button>
+            ) : totalAttempted < questions.length ? (
+              <button
+                type="button"
+                onClick={handleContinuePractice}
+                className="flex-[1.35] py-3 px-3.5 rounded-xl bg-accent hover:bg-accent-hover text-white font-semibold text-xs flex items-center justify-center gap-1.5 shadow-sm transition-colors"
+              >
+                <span>Continue Practice</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={handleConfirmedExit}
+                className="flex-[1.35] py-3 px-3.5 rounded-xl bg-accent hover:bg-accent-hover text-white font-semibold text-xs flex items-center justify-center gap-1.5 shadow-sm transition-colors"
+              >
+                <span>Back to Chapters</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+              </button>
+            )}
+          </div>
         </div>
       </div>
     );
@@ -969,45 +1443,52 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
             </div>
 
             <div className="flex-1 overflow-y-auto divide-y divide-[#E5E7EB] dark:divide-[#222834] mt-3">
-              {questions.map((q, idx) => {
-                const chosen = responses[q.id];
-                return (
-                  <div key={q.id} className="py-2.5 flex items-center justify-between">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setIndex(idx);
-                        setOmrOpen(false);
-                      }}
-                      className="font-mono text-xs font-bold w-8 text-left hover:text-accent"
-                    >
-                      Q.{idx + 1}
-                    </button>
-                    <div className="flex items-center gap-2.5">
-                      {['A', 'B', 'C', 'D'].map((lbl, optIdx) => {
-                        const filled = chosen === optIdx;
-                        return (
-                          <button
-                            key={lbl}
-                            type="button"
-                            onClick={() => {
-                              handleSelectOption(optIdx);
-                              setResponses((prev) => ({ ...prev, [q.id]: optIdx }));
-                            }}
-                            className={`w-8 h-8 rounded-full font-mono text-xs font-bold border-2 transition-all ${
-                              filled
-                                ? 'bg-[#0F172A] dark:bg-emerald-500 text-white border-[#0F172A] dark:border-emerald-500'
-                                : 'border-[#CBD5E1] dark:border-[#334155] text-[#64748B] hover:border-accent-solid'
-                            }`}
-                          >
-                            {lbl}
-                          </button>
-                        );
-                      })}
+              {questions.some(isOmrQuestion) ? (
+                questions.map((q, idx) => {
+                  if (!isOmrQuestion(q)) return null;
+                  const chosen = responses[q.id];
+                  return (
+                    <div key={q.id} className="py-2.5 flex items-center justify-between">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setIndex(idx);
+                          setOmrOpen(false);
+                        }}
+                        className="font-mono text-xs font-bold w-8 text-left hover:text-accent"
+                      >
+                        Q.{idx + 1}
+                      </button>
+                      <div className="flex items-center gap-2.5">
+                        {['A', 'B', 'C', 'D'].map((lbl, optIdx) => {
+                          const filled = chosen === optIdx;
+                          return (
+                            <button
+                              key={lbl}
+                              type="button"
+                              onClick={() => {
+                                handleSelectOption(optIdx);
+                                setResponses((prev) => ({ ...prev, [q.id]: optIdx }));
+                              }}
+                              className={`w-8 h-8 rounded-full font-mono text-xs font-bold border-2 transition-all ${
+                                filled
+                                  ? 'bg-[#0F172A] dark:bg-emerald-500 text-white border-[#0F172A] dark:border-emerald-500'
+                                  : 'border-[#CBD5E1] dark:border-[#334155] text-[#64748B] hover:border-accent-solid'
+                              }`}
+                            >
+                              {lbl}
+                            </button>
+                          );
+                        })}
+                      </div>
                     </div>
-                  </div>
-                );
-              })}
+                  );
+                })
+              ) : (
+                <div className="py-10 text-center text-xs text-[#64748B]">
+                  Is set mein koi MCQ option-based question nahi hai.
+                </div>
+              )}
             </div>
           </div>
         </div>

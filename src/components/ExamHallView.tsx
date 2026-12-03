@@ -22,6 +22,7 @@ import {
 import { LiveExamMeta, Question, Subject } from '../types';
 import { AntiCheatReport, evaluateAntiCheatFlags } from '../utils/antiCheat';
 import { extractExpectedUnit } from '../utils/numericalAnswer';
+import { isOmrQuestion } from '../utils/omr';
 import { useBackHandler } from '../lib/backNavigation';
 import { MathText } from './MathText';
 
@@ -1148,42 +1149,49 @@ export const ExamHallView: React.FC<ExamHallViewProps> = ({
             </div>
 
             <div className="flex-1 overflow-y-auto divide-y divide-[#E5E7EB] dark:divide-[#222834] mt-3">
-              {questions.map((q, idx) => {
-                const chosen = responses[q.id];
-                return (
-                  <div key={q.id} className="py-2.5 flex items-center justify-between">
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setCurrentIdx(idx);
-                        setOmrOpen(false);
-                      }}
-                      className="font-mono text-xs font-bold w-8 text-left hover:text-accent"
-                    >
-                      Q.{idx + 1}
-                    </button>
-                    <div className="flex items-center gap-2.5">
-                      {['A', 'B', 'C', 'D'].map((lbl, optIdx) => {
-                        const filled = chosen === optIdx;
-                        return (
-                          <button
-                            key={lbl}
-                            type="button"
-                            onClick={() => handleSelectOption(q.id, optIdx)}
-                            className={`w-8 h-8 rounded-full font-mono text-xs font-bold border-2 transition-all ${
-                              filled
-                                ? 'bg-[#0F172A] dark:bg-emerald-500 text-white border-[#0F172A] dark:border-emerald-500'
-                                : 'border-[#CBD5E1] dark:border-[#334155] text-[#64748B] hover:border-accent-solid'
-                            }`}
-                          >
-                            {lbl}
-                          </button>
-                        );
-                      })}
+              {questions.some(isOmrQuestion) ? (
+                questions.map((q, idx) => {
+                  if (!isOmrQuestion(q)) return null;
+                  const chosen = responses[q.id];
+                  return (
+                    <div key={q.id} className="py-2.5 flex items-center justify-between">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setCurrentIdx(idx);
+                          setOmrOpen(false);
+                        }}
+                        className="font-mono text-xs font-bold w-8 text-left hover:text-accent"
+                      >
+                        Q.{idx + 1}
+                      </button>
+                      <div className="flex items-center gap-2.5">
+                        {['A', 'B', 'C', 'D'].map((lbl, optIdx) => {
+                          const filled = chosen === optIdx;
+                          return (
+                            <button
+                              key={lbl}
+                              type="button"
+                              onClick={() => handleSelectOption(q.id, optIdx)}
+                              className={`w-8 h-8 rounded-full font-mono text-xs font-bold border-2 transition-all ${
+                                filled
+                                  ? 'bg-[#0F172A] dark:bg-emerald-500 text-white border-[#0F172A] dark:border-emerald-500'
+                                  : 'border-[#CBD5E1] dark:border-[#334155] text-[#64748B] hover:border-accent-solid'
+                              }`}
+                            >
+                              {lbl}
+                            </button>
+                          );
+                        })}
+                      </div>
                     </div>
-                  </div>
-                );
-              })}
+                  );
+                })
+              ) : (
+                <div className="py-10 text-center text-xs text-[#64748B]">
+                  Is exam mein koi MCQ option-based question nahi hai.
+                </div>
+              )}
             </div>
           </div>
         </div>

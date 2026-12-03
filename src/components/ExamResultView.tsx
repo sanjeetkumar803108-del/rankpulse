@@ -11,6 +11,7 @@ import {
   X,
 } from 'lucide-react';
 import { formatIndianNumber, predictRank } from '../data/rankPredictor';
+import { useBackHandler } from '../lib/backNavigation';
 import { ExamAttempt, LiveExamMeta } from '../types';
 import { LeaderboardSheet } from './LeaderboardSheet';
 
@@ -38,6 +39,23 @@ export const ExamResultView: React.FC<ExamResultViewProps> = ({
   const [leaderboardOpen, setLeaderboardOpen] = useState(false);
   const [extraBoost, setExtraBoost] = useState(
     attempt.track === 'NEET' ? 44 : 24
+  );
+
+  useBackHandler(
+    true,
+    () => {
+      if (leaderboardOpen) {
+        setLeaderboardOpen(false);
+        return true;
+      }
+      if (shareModalOpen) {
+        setShareModalOpen(false);
+        return true;
+      }
+      onBack();
+      return true;
+    },
+    30
   );
 
   const rankInfo = predictRank(attempt.track, attempt.score);

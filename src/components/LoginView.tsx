@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ArrowLeft, Eye, EyeOff, Lock, Mail, User, X } from 'lucide-react';
+import { useBackHandler } from '../lib/backNavigation';
 import { LegalDocsView } from './LegalDocsView';
 
 interface LoginViewProps {
@@ -80,6 +81,28 @@ export const LoginView: React.FC<LoginViewProps> = ({ onAuthSuccess, onSkip }) =
 
   // Legal modal state
   const [legalModal, setLegalModal] = useState<'privacy' | 'terms' | null>(null);
+
+  useBackHandler(
+    Boolean(legalModal) || googleModalOpen || mode !== 'login',
+    () => {
+      if (legalModal) {
+        setLegalModal(null);
+        return true;
+      }
+      if (googleModalOpen) {
+        setGoogleModalOpen(false);
+        return true;
+      }
+      if (mode !== 'login') {
+        setMode('login');
+        setError(null);
+        setInfoMsg(null);
+        return true;
+      }
+      return false;
+    },
+    40
+  );
 
   const savedAccounts = loadAccounts();
   const googleSavedAccounts = savedAccounts.filter((a) => a.provider === 'google');

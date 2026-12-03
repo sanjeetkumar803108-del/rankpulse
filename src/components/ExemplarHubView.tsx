@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ArrowLeft, BookOpen, ChevronRight } from 'lucide-react';
 import { Question } from '../types';
+import { useBackHandler } from '../lib/backNavigation';
 import { EXEMPLAR_BOOK_COVERS } from '../assets/exemplarCovers';
 import {
   EXEMPLAR_BOOKS,
@@ -41,6 +42,19 @@ export const ExemplarHubView: React.FC<ExemplarHubViewProps> = ({
 }) => {
   const [selectedBook, setSelectedBook] = useState<ExemplarBookMeta | null>(null);
   const [loadingId, setLoadingId] = useState<string | null>(null);
+
+  useBackHandler(
+    true,
+    () => {
+      if (selectedBook) {
+        setSelectedBook(null);
+        return true;
+      }
+      onBack();
+      return true;
+    },
+    20
+  );
 
   useEffect(() => {
     const mainEl = document.querySelector('main');

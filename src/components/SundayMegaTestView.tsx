@@ -13,6 +13,7 @@ import {
   X,
 } from 'lucide-react';
 import { getNextSundayTarget } from '../data/liveExams';
+import { useBackHandler } from '../lib/backNavigation';
 import { ExamAttempt, ExamTrack, LiveExamMeta } from '../types';
 import { LeaderboardSheet } from './LeaderboardSheet';
 
@@ -57,6 +58,23 @@ export const SundayMegaTestView: React.FC<SundayMegaTestViewProps> = ({
   const [nowMs, setNowMs] = useState(() => Date.now());
   const [leaderboardOpen, setLeaderboardOpen] = useState(false);
   const [termsOpen, setTermsOpen] = useState(false);
+
+  useBackHandler(
+    true,
+    () => {
+      if (leaderboardOpen) {
+        setLeaderboardOpen(false);
+        return true;
+      }
+      if (termsOpen) {
+        setTermsOpen(false);
+        return true;
+      }
+      onBack();
+      return true;
+    },
+    20
+  );
 
   useEffect(() => {
     const id = window.setInterval(() => setNowMs(Date.now()), 1000);

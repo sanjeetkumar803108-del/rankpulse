@@ -39,6 +39,7 @@ import { loadFullQuestionBank, QUESTIONS } from './data/questions';
 import { DEFAULT_SETTINGS, useAppStore } from './store/useAppStore';
 import { ExamAttempt, LiveExamMeta, NavTab, Question, StudyTask } from './types';
 import { getCloudUserKey } from './lib/cloudSync';
+import { useBackHandler } from './lib/backNavigation';
 import {
   extractUnitMap,
   shuffleExamQuestions,
@@ -137,6 +138,19 @@ export function App() {
   const mainRef = useRef<HTMLElement>(null);
   const savedScrollRef = useRef<number>(0);
 
+  // Always scroll the main workspace to the top when opening any feature, tab, or result view
+  useEffect(() => {
+    const resetScroll = () => {
+      if (mainRef.current) {
+        mainRef.current.scrollTop = 0;
+      }
+      window.scrollTo(0, 0);
+    };
+    resetScroll();
+    const rafId = window.requestAnimationFrame(resetScroll);
+    return () => window.cancelAnimationFrame(rafId);
+  }, [activeTab, activeSection, chapterwiseOpen, practiceSetsOpen, activeResult]);
+
   const runWithLoader = async (
     label: string,
     sublabel: string,
@@ -230,6 +244,86 @@ export function App() {
     setToast(msg);
     window.setTimeout(() => setToast(null), 2800);
   };
+
+  const lastRootBackAtRef = useRef(0);
+
+  // Global top-most overlays/modals (Priority 40)
+  useBackHandler(
+    pricingOpen || ownerPortalOpen || profileOpen,
+    () => {
+      if (pricingOpen) {
+        setPricingOpen(false);
+        return true;
+      }
+      if (ownerPortalOpen) {
+        setOwnerPortalOpen(false);
+        return true;
+      }
+      if (profileOpen) {
+        setProfileOpen(false);
+        return true;
+      }
+      return false;
+    },
+    40
+  );
+
+  // App-wide step-by-step back navigation & double-back root exit (Priority 10)
+  useBackHandler(
+    true,
+    () => {
+      if (splashStage !== 'done' || loadingOverlay) {
+        return true;
+      }
+
+      if (!state.isAuthenticated) {
+        if (loginSkipped) {
+          setLoginSkipped(false);
+          return true;
+        }
+      } else if (state.onboarded) {
+        if (activeExam) {
+          setActiveExam(null);
+          setActiveExamQuestionsOverride(null);
+          return true;
+        }
+        if (activePractice) {
+          closePracticeSession();
+          return true;
+        }
+        if (activeResult) {
+          closeResultView();
+          return true;
+        }
+        if (chapterwiseOpen) {
+          setChapterwiseOpen(false);
+          return true;
+        }
+        if (practiceSetsOpen) {
+          setPracticeSetsOpen(false);
+          return true;
+        }
+        if (activeSection !== null) {
+          setActiveSection(null);
+          return true;
+        }
+        if (activeTab !== 'home') {
+          setActiveTab('home');
+          return true;
+        }
+      }
+
+      const now = Date.now();
+      if (now - lastRootBackAtRef.current < 2000) {
+        lastRootBackAtRef.current = 0;
+        return false;
+      }
+      lastRootBackAtRef.current = now;
+      showToast('App band karne ke liye ek baar aur Back dabayein');
+      return true;
+    },
+    10
+  );
 
   const [loadedBank, setLoadedBank] = useState<Question[]>(QUESTIONS);
   const bankLoadedRef = useRef(false);
@@ -600,6 +694,7 @@ export function App() {
     return (
       <>
         <LayoutShell
+        mainRef={mainRef}
         showHeader={isHomePage}
         showBottomNav={showBottomBar}
         activeTab={activeTab}

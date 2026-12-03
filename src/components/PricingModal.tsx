@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Check, Crown, ShieldCheck, Smartphone, X } from 'lucide-react';
 import { PlanTier } from '../types';
+import { useBackHandler } from '../lib/backNavigation';
 
 interface PricingModalProps {
   currentTier: PlanTier;
@@ -15,6 +16,19 @@ export const PricingModal: React.FC<PricingModalProps> = ({
 }) => {
   const [checkoutTier, setCheckoutTier] = useState<'PYQ_49' | 'PRO_499' | 'ULTRA_999' | null>(null);
   const [upiApp, setUpiApp] = useState<'PhonePe' | 'GPay' | 'Paytm'>('PhonePe');
+
+  useBackHandler(
+    true,
+    () => {
+      if (checkoutTier) {
+        setCheckoutTier(null);
+        return true;
+      }
+      onClose();
+      return true;
+    },
+    45
+  );
 
   const handleConfirmDemoPay = () => {
     if (!checkoutTier) return;

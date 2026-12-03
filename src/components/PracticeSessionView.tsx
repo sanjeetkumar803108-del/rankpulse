@@ -22,6 +22,7 @@ import {
 } from 'lucide-react';
 import { MistakeEntry, MistakeReason, PlanTier, Question } from '../types';
 import { checkNumericalAnswer, extractExpectedUnit } from '../utils/numericalAnswer';
+import { useBackHandler } from '../lib/backNavigation';
 import { AskAiMentorSheet } from './AskAiMentorSheet';
 
 interface PracticeSessionViewProps {
@@ -125,6 +126,44 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
     setExitConfirmOpen(false);
     onExit();
   };
+
+  useBackHandler(
+    true,
+    () => {
+      if (isExitingRef.current) return false;
+      if (zoomedImage) {
+        setZoomedImage(null);
+        return true;
+      }
+      if (aiSheetOpen) {
+        setAiSheetOpen(false);
+        return true;
+      }
+      if (exitConfirmOpen) {
+        setExitConfirmOpen(false);
+        return true;
+      }
+      if (confirmSubmitOpen) {
+        setConfirmSubmitOpen(false);
+        return true;
+      }
+      if (paletteOpen) {
+        setPaletteOpen(false);
+        return true;
+      }
+      if (omrOpen) {
+        setOmrOpen(false);
+        return true;
+      }
+      if (finished) {
+        handleConfirmedExit();
+        return true;
+      }
+      setExitConfirmOpen(true);
+      return true;
+    },
+    30
+  );
 
   const currentQ = questions[index];
   const questionStartRef = useRef<number>(Date.now());

@@ -28,6 +28,7 @@ import {
   RecoveryNotesSheet,
 } from '../lib/recoveryNotes';
 import { ExamAttempt, ExamTrack, LiveExamMeta, MistakeEntry, StudyTask } from '../types';
+import { useBackHandler } from '../lib/backNavigation';
 import { MathText } from './MathText';
 
 interface AiStudyPlanViewProps {
@@ -110,6 +111,15 @@ export const AiStudyPlanView: React.FC<AiStudyPlanViewProps> = ({
   const [noteErrorByTaskId, setNoteErrorByTaskId] = useState<Record<string, string>>({});
   const [cachedFlagByTaskId, setCachedFlagByTaskId] = useState<Record<string, boolean>>({});
   const [offlineFlagByTaskId, setOfflineFlagByTaskId] = useState<Record<string, boolean>>({});
+
+  useBackHandler(
+    openNoteTaskId !== null,
+    () => {
+      setOpenNoteTaskId(null);
+      return true;
+    },
+    20
+  );
 
   const handleToggleAiNotes = async (task: StudyTask, forceRefresh = false) => {
     const chapterName = task.chapterName?.trim();

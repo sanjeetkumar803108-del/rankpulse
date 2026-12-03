@@ -21,6 +21,7 @@ import {
   X,
 } from 'lucide-react';
 import { FEATURE_ICONS } from '../assets/featureIcons';
+import { useBackHandler } from '../lib/backNavigation';
 import { ExamStreamType } from './ExamGoalViews';
 import { ExamTrack, NavTab, PlanTier } from '../types';
 
@@ -42,6 +43,7 @@ interface LayoutShellProps {
   ) => void;
   showHeader?: boolean;
   showBottomNav?: boolean;
+  mainRef?: React.RefObject<HTMLElement>;
   children: React.ReactNode;
 }
 
@@ -59,10 +61,27 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
   onOpenSection,
   showHeader = true,
   showBottomNav = true,
+  mainRef,
   children,
 }) => {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [streamPickerOpen, setStreamPickerOpen] = useState(false);
+
+  useBackHandler(
+    drawerOpen || streamPickerOpen,
+    () => {
+      if (streamPickerOpen) {
+        setStreamPickerOpen(false);
+        return true;
+      }
+      if (drawerOpen) {
+        setDrawerOpen(false);
+        return true;
+      }
+      return false;
+    },
+    40
+  );
 
   const allStreams: { id: ExamStreamType; label: string; subtitle: string }[] = [
     { id: 'NEET', label: 'NEET UG', subtitle: 'Medical · Physics, Chemistry, Biology' },
@@ -214,6 +233,7 @@ export const LayoutShell: React.FC<LayoutShellProps> = ({
 
         {/* Scrollable Content Workspace */}
         <main
+          ref={mainRef}
           className={`flex-1 w-full overflow-y-auto overscroll-contain px-3.5 ${
             showHeader ? 'pt-3' : 'pt-3'
           } ${showBottomNav ? 'pb-24' : 'pb-8'}`}

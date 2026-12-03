@@ -23,6 +23,7 @@ import { FEATURE_ICONS } from '../assets/featureIcons';
 import { OFFICIAL_NEET_PAPERS, OfficialPaper } from '../data/officialPapers';
 import { JEE_MAIN_PAPERS } from '../data/jeeMainPapers';
 import { ExamStreamType } from './ExamGoalViews';
+import { useBackHandler } from '../lib/backNavigation';
 import {
   ChapterInfo,
   ExamTrack,
@@ -110,6 +111,30 @@ export const ChapterwisePyqsView: React.FC<ChapterwisePyqsViewProps> = ({
   const [selectedChapterIds, setSelectedChapterIds] = useState<string[]>([]);
   const [loadingId, setLoadingId] = useState<string | null>(null);
   const [loadedPreviewQs, setLoadedPreviewQs] = useState<Question[] | null>(null);
+
+  useBackHandler(
+    true,
+    () => {
+      if (searchOpen) {
+        setSearchOpen(false);
+        return true;
+      }
+      if (selectedChapter) {
+        setSelectedChapter(null);
+        setLoadedPreviewQs(null);
+        return true;
+      }
+      if (selectedSubject) {
+        setSelectedSubject(null);
+        setSelectMode(false);
+        setSelectedChapterIds([]);
+        return true;
+      }
+      onBack();
+      return true;
+    },
+    20
+  );
 
   const subjectList = useMemo(() => getSubjectsForStream(activeStream), [activeStream]);
 

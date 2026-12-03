@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ArrowLeft, BookOpen, ChevronRight } from 'lucide-react';
 import { Question } from '../types';
 import { EXEMPLAR_BOOK_COVERS } from '../assets/exemplarCovers';
@@ -7,6 +7,28 @@ import {
   ExemplarBookMeta,
   ExemplarChapterMeta,
 } from '../data/exemplarCatalog';
+
+interface ExemplarHeaderProps {
+  title: string;
+  backLabel: string;
+  onBack: () => void;
+}
+
+const ExemplarHeader: React.FC<ExemplarHeaderProps> = ({ title, backLabel, onBack }) => (
+  <div className="flex items-center gap-3 px-1">
+    <button
+      type="button"
+      onClick={onBack}
+      className="w-9 h-9 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] flex items-center justify-center shrink-0 hover:bg-slate-50 dark:hover:bg-[#1A2029] active:scale-95 transition-all"
+      aria-label={backLabel}
+    >
+      <ArrowLeft className="w-4 h-4" />
+    </button>
+    <h1 className="font-display font-bold text-lg sm:text-xl text-[#0F172A] dark:text-white truncate min-w-0">
+      {title}
+    </h1>
+  </div>
+);
 
 interface ExemplarHubViewProps {
   onLaunchPractice: (title: string, questions: Question[], initialIndex?: number) => void;
@@ -19,6 +41,11 @@ export const ExemplarHubView: React.FC<ExemplarHubViewProps> = ({
 }) => {
   const [selectedBook, setSelectedBook] = useState<ExemplarBookMeta | null>(null);
   const [loadingId, setLoadingId] = useState<string | null>(null);
+
+  useEffect(() => {
+    const mainEl = document.querySelector('main');
+    if (mainEl) mainEl.scrollTop = 0;
+  }, [selectedBook]);
 
   const handleOpenChapter = async (ch: ExemplarChapterMeta) => {
     if (!ch.ready || !ch.fileId || loadingId) return;
@@ -50,24 +77,11 @@ export const ExemplarHubView: React.FC<ExemplarHubViewProps> = ({
 
     return (
       <div className="space-y-4">
-        <div className="flex items-center gap-3 px-1">
-          <button
-            type="button"
-            onClick={() => setSelectedBook(null)}
-            className="w-9 h-9 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] flex items-center justify-center shrink-0 hover:bg-slate-50 dark:hover:bg-[#1A2029] active:scale-95 transition-all"
-            aria-label="Back to Books"
-          >
-            <ArrowLeft className="w-4 h-4" />
-          </button>
-          <div className="min-w-0">
-            <h1 className="font-display font-bold text-lg sm:text-xl text-[#0F172A] dark:text-white truncate">
-              {selectedBook.title} - Chapters
-            </h1>
-            <p className="text-xs text-[#64748B]">
-              NCERT Exemplar · Hidden Answers + View Solution
-            </p>
-          </div>
-        </div>
+        <ExemplarHeader
+          title={`${selectedBook.title} - Chapters`}
+          backLabel="Back to Books"
+          onBack={() => setSelectedBook(null)}
+        />
 
         <div className="space-y-5">
           {sections.map((sec) => (
@@ -122,24 +136,7 @@ export const ExemplarHubView: React.FC<ExemplarHubViewProps> = ({
   // SCREEN 1: "Books"
   return (
     <div className="space-y-4">
-      <div className="flex items-center gap-3 px-1">
-        <button
-          type="button"
-          onClick={onBack}
-          className="w-9 h-9 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] flex items-center justify-center shrink-0 hover:bg-slate-50 dark:hover:bg-[#1A2029] active:scale-95 transition-all"
-          aria-label="Back to Home"
-        >
-          <ArrowLeft className="w-4 h-4" />
-        </button>
-        <div className="min-w-0">
-          <h1 className="font-display font-bold text-lg sm:text-xl text-[#0F172A] dark:text-white truncate">
-            Books
-          </h1>
-          <p className="text-xs text-[#64748B]">
-            NCERT Exemplar · Class XI &amp; XII (6,556 Questions)
-          </p>
-        </div>
-      </div>
+      <ExemplarHeader title="Books" backLabel="Back to Home" onBack={onBack} />
 
       <div className="space-y-3">
         {EXEMPLAR_BOOKS.map((book) => {

@@ -1128,37 +1128,16 @@ export function App() {
     );
   };
 
-  if (splashStage === 'done') {
-    return <>{renderAppContent()}</>;
-  }
-
   return (
     <>
-      {/* Layer 0: Pure AMOLED Black Backdrop behind expanding portal */}
-      <div className="fixed inset-0 z-[100] bg-[#000000]" aria-hidden="true" />
-
-      {/* Layer 1: Live App / Home Page clipped to center point, then opening from middle */}
-      <div
-        className={
-          splashStage === 'revealing'
-            ? 'fixed inset-0 z-[110] pointer-events-none animate-portal-reveal'
-            : 'fixed inset-0 z-[110] pointer-events-none opacity-0'
-        }
-        style={
-          splashStage === 'active'
-            ? { clipPath: 'circle(0% at 50% 50%)', WebkitClipPath: 'circle(0% at 50% 50%)' }
-            : undefined
-        }
-      >
-        {renderAppContent()}
-      </div>
-
-      {/* Layer 2: Premium Splash Foreground ("RankPulse" -> "Learn to Infinity" + miracle line -> ∞ -> Portal Ring) */}
-      <RankPulseSplash
-        stage={splashStage}
-        onStartReveal={handleSplashStartReveal}
-        onComplete={handleSplashComplete}
-      />
+      {renderAppContent()}
+      {splashStage !== 'done' && (
+        <RankPulseSplash
+          stage={splashStage}
+          onStartReveal={handleSplashStartReveal}
+          onComplete={handleSplashComplete}
+        />
+      )}
     </>
   );
 }

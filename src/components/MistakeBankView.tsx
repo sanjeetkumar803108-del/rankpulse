@@ -2,7 +2,6 @@ import React, { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle,
   ArrowLeft,
-  BookOpen,
   CheckCircle2,
   ChevronDown,
   ChevronUp,
@@ -15,10 +14,10 @@ import {
   Search,
   Sparkles,
   Tag,
-  Trash2,
   X,
 } from 'lucide-react';
 import { MathText } from './MathText';
+import { useBackHandler } from '../lib/backNavigation';
 import { MistakeEntry, MistakeReason, Question } from '../types';
 
 interface MistakeBankViewProps {
@@ -28,7 +27,7 @@ interface MistakeBankViewProps {
   onRemoveMistake: (questionId: string) => void;
   onClearAllMistakes: () => void;
   onPracticeMistakes: (qs: Question[], initialIndex?: number) => void;
-  onGoToPractice: () => void;
+  onGoToPractice?: () => void;
   onBack: () => void;
 }
 
@@ -77,7 +76,6 @@ export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
   onRemoveMistake,
   onClearAllMistakes,
   onPracticeMistakes,
-  onGoToPractice,
   onBack,
 }) => {
   const [selectedSubject, setSelectedSubject] = useState<string>('ALL');
@@ -86,6 +84,15 @@ export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
   const [viewMode, setViewMode] = useState<'grouped' | 'list'>('grouped');
   const [expandedSolutions, setExpandedSolutions] = useState<Record<string, boolean>>({});
   const [clearConfirmOpen, setClearConfirmOpen] = useState(false);
+
+  useBackHandler(
+    clearConfirmOpen,
+    () => {
+      setClearConfirmOpen(false);
+      return true;
+    },
+    25
+  );
   const [dynamicQs, setDynamicQs] = useState<Record<string, Question>>({});
 
   const mistakeEntries = useMemo(
@@ -428,64 +435,21 @@ export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
           >
             <ArrowLeft className="w-4 h-4" />
           </button>
-          <div className="min-w-0">
-            <h1 className="font-display font-bold text-lg sm:text-xl text-[#0F172A] dark:text-white truncate">
-              Mistake Bank
-            </h1>
-            <p className="text-xs text-[#64748B] truncate">
-              Review, tag &amp; re-attempt your wrong questions
-            </p>
-          </div>
+          <h1 className="font-display font-bold text-lg sm:text-xl text-[#0F172A] dark:text-white truncate">
+            Mistake Bank
+          </h1>
         </div>
-
-        {mistakeEntries.length > 0 && (
-          <div className="flex items-center gap-1.5 shrink-0">
-            <button
-              type="button"
-              onClick={() => setClearConfirmOpen(true)}
-              className="w-9 h-9 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-500/10 flex items-center justify-center active:scale-95 transition-all"
-              title="Clear all mistakes"
-              aria-label="Clear all mistakes"
-            >
-              <Trash2 className="w-4 h-4" />
-            </button>
-            {practiceableQuestions.length > 0 && (
-              <button
-                type="button"
-                onClick={() => onPracticeMistakes(practiceableQuestions, 0)}
-                className="px-3.5 py-2 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs font-bold inline-flex items-center gap-1.5 shadow-sm active:scale-95 transition-all"
-              >
-                <Play className="w-3.5 h-3.5 fill-current" />
-                <span>Retry ({practiceableQuestions.length})</span>
-              </button>
-            )}
-          </div>
-        )}
       </div>
 
       {/* Empty State */}
       {mistakeEntries.length === 0 ? (
-        <div className="rounded-3xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] p-7 text-center space-y-4 shadow-sm">
-          <div className="w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 flex items-center justify-center mx-auto">
-            <CheckCircle2 className="w-7 h-7" />
+        <div className="py-20 text-center space-y-3">
+          <div className="w-16 h-16 rounded-2xl bg-emerald-500/10 flex items-center justify-center mx-auto text-emerald-500">
+            <CheckCircle2 className="w-8 h-8" />
           </div>
-          <div className="space-y-1.5 max-w-xs mx-auto">
-            <h2 className="font-display font-bold text-base text-[#0F172A] dark:text-white">
-              Zero Saved Mistakes Yet!
-            </h2>
-            <p className="text-xs text-[#64748B] leading-relaxed">
-              Whenever you get a question wrong in PYQs, Exemplar, or Mock Tests, it is
-              automatically saved here so you can fix your weak spots and stop negative marks.
-            </p>
-          </div>
-          <button
-            type="button"
-            onClick={onGoToPractice}
-            className="px-5 py-2.5 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs font-bold inline-flex items-center gap-2 shadow-sm active:scale-95 transition-all"
-          >
-            <BookOpen className="w-4 h-4" />
-            <span>Start Practicing PYQs</span>
-          </button>
+          <h2 className="font-display font-bold text-base text-[#0F172A] dark:text-white">
+            Zero Saved Mistakes Yet
+          </h2>
         </div>
       ) : (
         <>
@@ -686,7 +650,7 @@ export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
                           className="px-3 py-1 rounded-lg bg-accent/10 hover:bg-accent/20 text-accent text-[11px] font-bold inline-flex items-center gap-1 shrink-0 transition-colors"
                         >
                           <Play className="w-3 h-3 fill-current" />
-                          <span>Retry Chapter</span>
+                          <span>Retry All</span>
                         </button>
                       )}
                     </div>

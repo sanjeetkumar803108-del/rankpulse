@@ -3257,17 +3257,23 @@
     "chapterName": "Vector Algebra & 3D Geometry",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q125",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The magnitude of the projection of the vector 2 ^ + 3 ^ + ^ on the vector perpendicular to the plane containing the vectors ^ + ^ + ^ and ^ + 2 ^ + 3 ^ , is: (1) 3 6 (2) 3 (3) 6 (4) 3 2 2 + 3 - 2",
-    "numericalAnswer": "2",
+    "prompt": "The magnitude of the projection of the vector 2 ^ + 3 ^ + ^ on the vector perpendicular to the plane containing the vectors ^ + ^ + ^ and ^ + 2 ^ + 3 ^ , is:",
     "solutionSteps": [
       "A vector perpendicular to the plane of $\\vec{u} = \\hat{i} + \\hat{j} + \\hat{k}$ and $\\vec{v} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$ is $\\vec{n} = \\vec{u} \\times \\vec{v} = \\hat{i} - 2\\hat{j} + \\hat{k}$, with $|\\vec{n}| = \\sqrt{6}$.",
       "For $\\vec{w} = 2\\hat{i} + 3\\hat{j} + \\hat{k}$, the magnitude of its projection on $\\vec{n}$ is $\\frac{|\\vec{w}\\cdot\\vec{n}|}{|\\vec{n}|} = \\frac{|2(1) + 3(-2) + 1(1)|}{\\sqrt{6}} = \\frac{3}{\\sqrt{6}} = \\sqrt{\\frac{3}{2}}$.",
       "This matches choice (2) (`numericalAnswer = 2`)."
     ],
     "hinglishMentorNote": "Plane ke perpendicular vector matlab seedha $\\vec{u} \\times \\vec{v}$ nikalna hai, aur projection ke liye $\\frac{|\\vec{w}\\cdot\\vec{n}|}{|\\vec{n}|}$—denominator mein $|\\vec{n}|$ lena mat bhoolna!",
-    "shortcutTrick": "Projection of $\\vec{w}$ on normal $\\vec{u}\\times\\vec{v}$ equals $\\frac{|[\\vec{w}\\ \\vec{u}\\ \\vec{v}]|}{|\\vec{u}\\times\\vec{v}|}$."
+    "shortcutTrick": "Projection of $\\vec{w}$ on normal $\\vec{u}\\times\\vec{v}$ equals $\\frac{|[\\vec{w}\\ \\vec{u}\\ \\vec{v}]|}{|\\vec{u}\\times\\vec{v}|}$.",
+    "options": [
+      "3 6",
+      "3",
+      "6",
+      "3 2 2 + 3 - 2"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "jee-math-vectors-3d-q126",
@@ -3277,17 +3283,23 @@
     "chapterName": "Vector Algebra & 3D Geometry",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q126",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The equation of a plane containing the line of intersection of the planes 2 - - 4 = 0 and + 2 - 4 = 0 and passing through the point 1,1 , 0 is (1) - 3 - 2 = - 2 (2) + 3 + = 4 (3) - - = 0 (4) 2 - = 2",
-    "numericalAnswer": "3",
+    "prompt": "The equation of a plane containing the line of intersection of the planes 2 - - 4 = 0 and + 2 - 4 = 0 and passing through the point 1,1 , 0 is",
     "solutionSteps": [
       "Equation of any plane through the line of intersection of $2x - y - 4 = 0$ and $y + 2z - 4 = 0$ is $(2x - y - 4) + \\lambda(y + 2z - 4) = 0$.",
       "Since it passes through $(1, 1, 0)$: $(2 - 1 - 4) + \\lambda(1 + 0 - 4) = 0 \\Rightarrow -3 - 3\\lambda = 0 \\Rightarrow \\lambda = -1$.",
       "Substituting $\\lambda = -1$ yields $2x - 2y - 2z = 0 \\Rightarrow x - y - z = 0$, corresponding to choice (3) (`numericalAnswer = 3`)."
     ],
     "hinglishMentorNote": "Family of planes $P_1 + \\lambda P_2 = 0$ mein point $(1,1,0)$ seedha daalo—$\\lambda = -1$ aate hi equation $x - y - z = 0$ turant nikal aati hai!",
-    "shortcutTrick": "Plug $(1,1,0)$ into $P_1 + \\lambda P_2 = 0$: $\\lambda = -\\frac{P_1(1,1,0)}{P_2(1,1,0)} = -\\frac{-3}{-3} = -1$."
+    "shortcutTrick": "Plug $(1,1,0)$ into $P_1 + \\lambda P_2 = 0$: $\\lambda = -\\frac{P_1(1,1,0)}{P_2(1,1,0)} = -\\frac{-3}{-3} = -1$.",
+    "options": [
+      "- 3 - 2 = - 2",
+      "+ 3 + = 4",
+      "- - = 0",
+      "2 - = 2"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "jee-math-vectors-3d-q127",

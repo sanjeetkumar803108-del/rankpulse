@@ -2763,10 +2763,9 @@
     "chapterName": "Probability & Statistics",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q103",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The mean and variance for seven observations are 8 and 16 respectively. If 5 of the observations are 2 , 4 , 10 , 12 , 14 , then the product of the remaining two observations is (1) 48 (2) 45 (3) 49 (4) 40",
-    "numericalAnswer": "1",
+    "prompt": "The mean and variance for seven observations are 8 and 16 respectively. If 5 of the observations are 2 , 4 , 10 , 12 , 14 , then the product of the remaining two observations is",
     "solutionSteps": [
       "Concept: Mean and Variance of ungrouped data ($\\sigma^2 = \\frac{\\sum x_i^2}{n} - \\bar{x}^2$). Let the two unknown observations be $x$ and $y$.",
       "From mean $= 8$: $2 + 4 + 10 + 12 + 14 + x + y = 7 \\times 8 = 56 \\implies x + y = 14$.",
@@ -2774,7 +2773,14 @@
       "Thus $xy = \\frac{(x+y)^2 - (x^2+y^2)}{2} = \\frac{196 - 100}{2} = 48$, which is choice (1), so the numerical answer is 1."
     ],
     "hinglishMentorNote": "Bhai, jab do missing observations ka product $xy$ maange, toh unhe alag-alag solve karne ki zaroorat nahi — seedha $(x+y)^2 - (x^2+y^2) = 2xy$ lagao!",
-    "shortcutTrick": "$xy = \\frac{(x+y)^2 - (x^2+y^2)}{2}$ directly after getting $\\sum x_i = n\\bar{x}$ and $\\sum x_i^2 = n(\\sigma^2 + \\bar{x}^2)$."
+    "shortcutTrick": "$xy = \\frac{(x+y)^2 - (x^2+y^2)}{2}$ directly after getting $\\sum x_i = n\\bar{x}$ and $\\sum x_i^2 = n(\\sigma^2 + \\bar{x}^2)$.",
+    "options": [
+      "48",
+      "45",
+      "49",
+      "40"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-prob-stats-q104",

@@ -882,17 +882,23 @@
     "chapterName": "Units, Dimensions & Errors",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q36",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In S I units, the dimensions of 0 u 0 is: (1) A T 2 M - 1 L - 1 (2) A 2 T 3 M - 1 L - 2 (3) A - 1 T M L 3 (4) A T - 3 M L 3 / 2",
-    "numericalAnswer": "2",
+    "prompt": "In S I units, the dimensions of 0 u 0 is:",
     "solutionSteps": [
       "√(ε₀ / μ₀) = 1 / Z₀, where Z₀ is the impedance (resistance) of free space.",
       "[R] = [ML²T⁻³A⁻²], so [1/R] = [M⁻¹L⁻²T³A²].",
       "This matches option (2): A²T³M⁻¹L⁻²."
     ],
     "hinglishMentorNote": "√(μ₀/ε₀) resistance hota hai, toh √(ε₀/μ₀) conductance (1/R) hoga—seedha 1/R ka dimension likho.",
-    "shortcutTrick": "[√(ε₀/μ₀)] = [1/R] = [A²T³M⁻¹L⁻²]."
+    "shortcutTrick": "[√(ε₀/μ₀)] = [1/R] = [A²T³M⁻¹L⁻²].",
+    "options": [
+      "A T 2 M - 1 L - 1",
+      "A 2 T 3 M - 1 L - 2",
+      "A - 1 T M L 3",
+      "A T - 3 M L 3 / 2"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "jee-phy-units-q37",
@@ -902,10 +908,9 @@
     "chapterName": "Units, Dimensions & Errors",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q37",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A particle moves in one dimension from rest under the influence of a force that varies with the distance traveled by the particle as shown in the figure. The kinetic energy of the particle after it has traveled 3 m is: (1) 4 J (2) 2.5 J (3) 6.5 J (4) 5 J 22 - 26",
-    "numericalAnswer": "3",
+    "prompt": "A particle moves in one dimension from rest under the influence of a force that varies with the distance traveled by the particle as shown in the figure. The kinetic energy of the particle after it has traveled 3 m is:",
     "solutionSteps": [
       "By Work-Energy theorem, ΔKE = Work done = Area under F-x graph from x = 0 to 3 m.",
       "Summing the areas of the geometric regions under the F-x curve gives 6.5 J.",
@@ -913,7 +918,14 @@
     ],
     "hinglishMentorNote": "Force-displacement graph ka area seedha Kinetic Energy mein change deta hai (Work-Energy Theorem).",
     "shortcutTrick": "KE = Area under F-x graph = 6.5 J.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q003_prompt.webp"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q003_prompt.webp",
+    "options": [
+      "4 J",
+      "2.5 J",
+      "6.5 J",
+      "5 J 22 - 26"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "jee-phy-units-q38",

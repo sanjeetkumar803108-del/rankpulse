@@ -831,16 +831,22 @@
     "chapterName": "Mechanical Properties of Solids & Fluids",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q33",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A steel wire having a radius of 2.0 m m , carrying a load of 4 k g , is hanging from a ceiling. Given that g = 3.1 pi m s - 2 , what will be the tensile stress that would be developed in the wire? 6 6 (1) 5.2 x 10 N m - 2 (2) 6.2 x 10 N m - 2 6 6 (3) 4 . 8 x 10 N m - 2 (4) 3.1 x 10 N m - 2",
-    "numericalAnswer": "4",
+    "prompt": "A steel wire having a radius of 2.0 m m , carrying a load of 4 k g , is hanging from a ceiling. Given that g = 3.1 pi m s - 2 , what will be the tensile stress that would be developed in the wire? 6 6",
     "solutionSteps": [
       "Tensile stress = F / A = (m * g) / (pi * r^2).",
       "Stress = (4 * 3.1*pi) / (pi * (2*10^-3)^2) = 3.1 * 10^6 N/m^2, matching option (4)."
     ],
     "hinglishMentorNote": "Stress = mg / (pi*r^2) lagao; pi se pi cut jayega aur seedha 3.1 * 10^6 aayega.",
-    "shortcutTrick": "Stress = mg / (pi * r^2)."
+    "shortcutTrick": "Stress = mg / (pi * r^2).",
+    "options": [
+      "5.2 x 10 N m - 2",
+      "6.2 x 10 N m - 2 6 6",
+      "4 . 8 x 10 N m - 2",
+      "3.1 x 10 N m - 2"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-phy-solids-fluids-q34",
@@ -850,16 +856,22 @@
     "chapterName": "Mechanical Properties of Solids & Fluids",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q34",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Water from a pipe is coming at a rate of 100 liters per minute. If the radius of the pipe is 5 c m , the Reynolds number for the flow is of the order of: (density of water = 100 k g / m 3 , coefficient of viscosity of water = 1 m P a s ) 2 4 3 6 (1) 10 (2) 10 (3) 10 (4) 10",
-    "numericalAnswer": "2",
+    "prompt": "Water from a pipe is coming at a rate of 100 liters per minute. If the radius of the pipe is 5 c m , the Reynolds number for the flow is of the order of: (density of water = 100 k g / m 3 , coefficient of viscosity of water = 1 m P a s ) 2 4 3 6",
     "solutionSteps": [
       "Re = rho*v*d / eta = 2*rho*Q / (pi*r*eta).",
       "Q = 100 L/min = 0.1/60 m^3/s => Re = 2*1000*(0.1/60) / (pi*0.05*10^-3) ≈ 2.1 * 10^4 ~ 10^4 (option 2)."
     ],
     "hinglishMentorNote": "Order of magnitude nikalna hai: Re = 2*rho*Q / (pi*r*eta) se ~10^4 aata hai.",
-    "shortcutTrick": "Re = 2*rho*Q / (pi*r*eta)."
+    "shortcutTrick": "Re = 2*rho*Q / (pi*r*eta).",
+    "options": [
+      "10",
+      "10",
+      "10",
+      "10"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "jee-phy-solids-fluids-q35",

@@ -1958,17 +1958,23 @@
     "chapterName": "Application of Derivatives (AOD & Tangents)",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q94",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If 1 and 2 are respectively the sets of local minimum and local maximum points of the function, = 9 4 + 12 3 - 36 2 + 25 , , then (1) 1 = - 2 ; 2 = 0,1 (2) 1 = - 1 ; 2 = 0,2 (3) 1 = - 2,0 ; 2 = 1 (4) 1 = - 2,1 ; 2 = 0",
-    "numericalAnswer": "4",
+    "prompt": "If 1 and 2 are respectively the sets of local minimum and local maximum points of the function, = 9 4 + 12 3 - 36 2 + 25 , , then",
     "solutionSteps": [
       "Differentiate $f(x) = 9x^4 + 12x^3 - 36x^2 + 25$: $f'(x) = 36x^3 + 36x^2 - 72x = 36x(x + 2)(x - 1)$.",
       "Using the wavy-curve method, $f'(x)$ changes sign $- \\to +$ at $x = -2$ and $x = 1$ (local minima), and $+ \\to -$ at $x = 0$ (local maximum).",
       "Thus $S_1 = \\{-2, 1\\}$ and $S_2 = \\{0\\}$, corresponding to Option (4) (`numericalAnswer`: 4)."
     ],
     "hinglishMentorNote": "4-degree polynomial mein 3 distinct critical points aayein aur leading coeff positive ho, toh beech wala point ($x=0$) hamesha local maxima aur dono side wale local minima hote hain!",
-    "shortcutTrick": "$f'(x) = 36x(x+2)(x-1)$ gives minima at $\\{-2, 1\\}$ and max at $\\{0\\}$."
+    "shortcutTrick": "$f'(x) = 36x(x+2)(x-1)$ gives minima at $\\{-2, 1\\}$ and max at $\\{0\\}$.",
+    "options": [
+      "1 = - 2 ; 2 = 0,1",
+      "1 = - 1 ; 2 = 0,2",
+      "1 = - 2,0 ; 2 = 1",
+      "1 = - 2,1 ; 2 = 0"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-math-derivatives-q95",
@@ -1978,17 +1984,23 @@
     "chapterName": "Application of Derivatives (AOD & Tangents)",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q95",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let : 0 , 2 -> be a twice differentiable function such that ' ' > 0 , for all 0 , 2 . If = + 2 - , then is (1) decreasing on 0,2 (2) increasing on 0,2 (3) increasing on ( 0,1 ) (4) decreasing on 0,1 and and decreasing on 1,2 increasing on ( 1,2 ) 5",
-    "numericalAnswer": "4",
+    "prompt": "Let : 0 , 2 -> be a twice differentiable function such that ' ' > 0 , for all 0 , 2 . If = + 2 - , then is",
     "solutionSteps": [
       "Differentiate $\\phi(x) = f(x) + f(2 - x)$: $\\phi'(x) = f'(x) - f'(2 - x)$, so $\\phi'(1) = 0$.",
       "Differentiating again: $\\phi''(x) = f''(x) + f''(2 - x) > 0$ for all $x \\in (0, 2)$ since $f'' > 0$.",
       "Hence $\\phi'(x)$ is strictly increasing, meaning $\\phi'(x) < 0$ on $(0, 1)$ (decreasing) and $\\phi'(x) > 0$ on $(1, 2)$ (increasing), corresponding to Option (4) (`numericalAnswer`: 4)."
     ],
     "hinglishMentorNote": "$\\phi''(x) = f''(x) + f''(2-x) > 0$ dikhata hai ki $\\phi$ convex hai aur $x = 1$ par $\\phi'(1) = 0$ hai — toh $1$ ke left mein decreasing aur right mein increasing!",
-    "shortcutTrick": "$\\phi'(1) = 0$ and $\\phi''(x) > 0 \\implies \\phi$ decreases on $(0,1)$ and increases on $(1,2)$."
+    "shortcutTrick": "$\\phi'(1) = 0$ and $\\phi''(x) > 0 \\implies \\phi$ decreases on $(0,1)$ and increases on $(1,2)$.",
+    "options": [
+      "decreasing on 0,2",
+      "increasing on 0,2",
+      "increasing on ( 0,1 )",
+      "decreasing on 0,1 and and decreasing on 1,2 increasing on ( 1,2 ) 5"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-math-derivatives-q96",

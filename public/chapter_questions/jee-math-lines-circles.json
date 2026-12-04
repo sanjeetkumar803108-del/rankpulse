@@ -2205,17 +2205,23 @@
     "chapterName": "Straight Lines & Circles",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q94",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A point on the straight line, 3 + 5 = 15 which is equidistant from the coordinate axes will lie only in: (1) 1 and 2 quadrants (2) 1 , 2 and 4 th (3) 1 quadrant (4) 4 quadrant quadrants",
-    "numericalAnswer": "1",
+    "prompt": "A point on the straight line, 3 + 5 = 15 which is equidistant from the coordinate axes will lie only in:",
     "solutionSteps": [
       "A point $(x, y)$ equidistant from the coordinate axes satisfies $|x| = |y|$, i.e., $y = x$ or $y = -x$.",
       "For $y = x$ on $3x + 5y = 15$: $8x = 15 \\implies \\left(\\frac{15}{8}, \\frac{15}{8}\\right)$ (1st quadrant).",
       "For $y = -x$ on $3x + 5y = 15$: $-2x = 15 \\implies \\left(-\\frac{15}{2}, \\frac{15}{2}\\right)$ (2nd quadrant). Hence the point lies only in the 1st and 2nd quadrants, Choice (1)."
     ],
     "hinglishMentorNote": "Axes se equidistant matlab $y = \\pm x$! Dono lines ko $3x + 5y = 15$ ke saath solve karke quadrants check kar lo.",
-    "shortcutTrick": "Intersect $3x+5y=15$ with $y=x$ (Q1) and $y=-x$ (Q2) $\\implies$ Choice 1."
+    "shortcutTrick": "Intersect $3x+5y=15$ with $y=x$ (Q1) and $y=-x$ (Q2) $\\implies$ Choice 1.",
+    "options": [
+      "1 and 2 quadrants",
+      "1 , 2 and 4 th",
+      "1 quadrant",
+      "4 quadrant quadrants"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-lines-circles-q95",
@@ -2225,17 +2231,23 @@
     "chapterName": "Straight Lines & Circles",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q95",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of the squares of the lengths of the chords intercepted on the circle, 2 + 2 = 16 , by the lines, + = , , where is the set of all natural numbers is: (1) 210 (2) 105 (3) 320 (4) 160",
-    "numericalAnswer": "1",
+    "prompt": "The sum of the squares of the lengths of the chords intercepted on the circle, 2 + 2 = 16 , by the lines, + = , , where is the set of all natural numbers is:",
     "solutionSteps": [
       "For chord $x + y = n$ ($n \\in \\mathbb{N}$) of circle $x^2 + y^2 = 16$ ($r = 4$), distance from origin is $d_n = \\frac{n}{\\sqrt{2}} < 4 \\implies n^2 < 32 \\implies n \\in \\{1, 2, 3, 4, 5\\}$.",
       "Square of chord length is $L_n^2 = 4(r^2 - d_n^2) = 4\\left(16 - \\frac{n^2}{2}\\right) = 64 - 2n^2$.",
       "Summing over $n = 1$ to $5$: $\\sum_{n=1}^5 (64 - 2n^2) = 320 - 2(55) = 210$, matching Choice (1)."
     ],
     "hinglishMentorNote": "Sirf wahi natural numbers $n$ lene hain jinke liye line circle ko cut kare ($d_n < r$), yaani $n \\le 5$!",
-    "shortcutTrick": "$\\sum_{n=1}^5 (64 - 2n^2) = 320 - 2\\left(\\frac{5\\cdot 6\\cdot 11}{6}\\right) = 210$."
+    "shortcutTrick": "$\\sum_{n=1}^5 (64 - 2n^2) = 320 - 2\\left(\\frac{5\\cdot 6\\cdot 11}{6}\\right) = 210$.",
+    "options": [
+      "210",
+      "105",
+      "320",
+      "160"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-lines-circles-q96",
@@ -2245,17 +2257,23 @@
     "chapterName": "Straight Lines & Circles",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q96",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The length of the perpendicular from the point ( 2 , - 1 , 4 ) on the straight line = = is 10 - 7 1 (1) greater than 3 but less (2) greater than 4 (3) less than 2 (4) greater than 2 but less than 4 than 3",
-    "numericalAnswer": "1",
+    "prompt": "The length of the perpendicular from the point ( 2 , - 1 , 4 ) on the straight line = = is 10 - 7 1",
     "solutionSteps": [
       "Any point on $\\frac{x + 3}{10} = \\frac{y - 2}{-7} = \\frac{z}{1} = \\lambda$ is $Q(10\\lambda - 3, -7\\lambda + 2, \\lambda)$.",
       "For $PQ \\perp$ line from $P(2, -1, 4)$: $10(10\\lambda - 5) - 7(-7\\lambda + 3) + 1(\\lambda - 4) = 0 \\implies 150\\lambda = 75 \\implies \\lambda = \\frac{1}{2}$.",
       "Thus $Q = \\left(2, -\\frac{3}{2}, \\frac{1}{2}\\right)$ and $PQ = \\sqrt{0 + \\frac{1}{4} + \\frac{49}{4}} = \\frac{5}{\\sqrt{2}} \\approx 3.54$, which is greater than 3 but less than 4, Choice (1)."
     ],
     "hinglishMentorNote": "Foot of perpendicular $Q$ nikalne ke liye $\\overrightarrow{PQ} \\cdot \\vec{d} = 0$ lagao; $\\lambda = 1/2$ aate hi distance $\\frac{5}{\\sqrt{2}} \\approx 3.54$ mil jati hai!",
-    "shortcutTrick": "$PQ = \\frac{|\\overrightarrow{AP} \\times \\vec{d}|}{|\\vec{d}|} = \\frac{5}{\\sqrt{2}} \\in (3, 4)$."
+    "shortcutTrick": "$PQ = \\frac{|\\overrightarrow{AP} \\times \\vec{d}|}{|\\vec{d}|} = \\frac{5}{\\sqrt{2}} \\in (3, 4)$.",
+    "options": [
+      "greater than 3 but less",
+      "greater than 4",
+      "less than 2",
+      "greater than 2 but less than 4 than 3"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-lines-circles-q98",

@@ -123,6 +123,15 @@ body.dark,
   background: rgba(100, 116, 139, 0.45);
 }
 
+/* Hide scrollbars cleanly where .no-scrollbar is used */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 @keyframes pulseSoft {
   0%, 100% {
     opacity: 1;

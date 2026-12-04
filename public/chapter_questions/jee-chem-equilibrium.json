@@ -2303,10 +2303,9 @@
     "chapterName": "Chemical & Ionic Equilibrium",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q92",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If solubility product of Z r 3 P O 4 is denoted by K 4 s p and its molar solubility is denoted by S , then which of the following relation between S and K s p is correct? 1 1 1 1 (1) K s p 6 (2) K s p 7 (3) K s p 9 (4) K s p 7 S = S = S = S = 144 6912 929 216",
-    "numericalAnswer": "2",
+    "prompt": "If solubility product of Z r 3 P O 4 is denoted by K 4 s p and its molar solubility is denoted by S , then which of the following relation between S and K s p is correct? 1 1 1 1",
     "solutionSteps": [
       "Zirconium phosphate has the formula $Zr_3(PO_4)_4$ and ionizes in saturated aqueous solution as: $Zr_3(PO_4)_4(s) \\rightleftharpoons 3Zr^{4+}(aq) + 4PO_4^{3-}(aq)$.",
       "If the molar solubility is $S\\text{ mol L}^{-1}$, the equilibrium concentrations of the constituent ions are: $[Zr^{4+}] = 3S$ and $[PO_4^{3-}] = 4S$.",
@@ -2314,7 +2313,14 @@
       "Solving for $S$ gives $S^7 = \\frac{K_{sp}}{6912} \\implies S = \\left(\\frac{K_{sp}}{6912}\\right)^{1/7}$, corresponding to option (2), which matches the numerical answer 2."
     ],
     "hinglishMentorNote": "Formula: $A_x B_y \\implies K_{sp} = x^x y^y S^{x+y}$. Yahan $x=3, y=4 \\implies 3^3 \\cdot 4^4 \\cdot S^7 = 27 \\times 256 \\times S^7 = 6912 S^7 \\implies S = (K_{sp}/6912)^{1/7}$, jo option (2) hai!",
-    "shortcutTrick": "$K_{sp} = 3^3 \\times 4^4 \\times S^7 = 6912 S^7 \\implies S = (K_{sp}/6912)^{1/7}$ (Option 2)."
+    "shortcutTrick": "$K_{sp} = 3^3 \\times 4^4 \\times S^7 = 6912 S^7 \\implies S = (K_{sp}/6912)^{1/7}$ (Option 2).",
+    "options": [
+      "K s p 6",
+      "K s p 7",
+      "K s p 9",
+      "K s p 7 S = S = S = S = 144 6912 929 216"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "jee-chem-equilibrium-q93",
@@ -2324,17 +2330,23 @@
     "chapterName": "Chemical & Ionic Equilibrium",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q93",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "In order to oxidize a mixture of one mole of each of F e C 2 O 4 , F e 2 C 2 O 4 , F e S O F e in acidic 3 4 and 2 S O 4 3 medium, the number of moles of K M n O 4 is: (1) 1 (2) 2 (3) 3 (4) 1.5",
-    "numericalAnswer": "2",
+    "prompt": "In order to oxidize a mixture of one mole of each of F e C 2 O 4 , F e 2 C 2 O 4 , F e S O F e in acidic 3 4 and 2 S O 4 3 medium, the number of moles of K M n O 4 is:",
     "solutionSteps": [
       "We determine the total equivalents of reducing agents to be oxidized by potassium permanganate in acidic medium, where $MnO_4^- + 8H^+ + 5e^- \\to Mn^{2+} + 4H_2O$ ($n$-factor $= 5$).",
       "Evaluating electrons transferred per mole of each salt: (i) $1\\text{ mol } FeC_2O_4$: $Fe^{2+} \\to Fe^{3+} + 1e^-$ and $C_2O_4^{2-} \\to 2CO_2 + 2e^-$ (total $= 3\\text{ mol } e^-$); (ii) $1\\text{ mol } Fe_2(C_2O_4)_3$: $Fe^{3+}$ is non-oxidizable, but $3C_2O_4^{2-} \\to 6CO_2 + 6e^-$ (total $= 6\\text{ mol } e^-$); (iii) $1\\text{ mol } FeSO_4$: $Fe^{2+} \\to Fe^{3+} + 1e^-$ (total $= 1\\text{ mol } e^-$); (iv) $1\\text{ mol } Fe_2(SO_4)_3$: already in maximum oxidation states (total $= 0\\text{ mol } e^-$).",
       "Total moles of electrons required $= 3 + 6 + 1 + 0 = 10\\text{ moles of } e^-$. Therefore, moles of $KMnO_4$ required $= \\frac{10}{5} = 2\\text{ moles}$, corresponding to option (2), matching the numerical answer 2."
     ],
     "hinglishMentorNote": "Electrons balance karo: $FeC_2O_4$ se 3 mol $e^-$, $Fe_2(C_2O_4)_3$ se 6 mol $e^-$, $FeSO_4$ se 1 mol $e^-$. Total 10 mol $e^-$. $KMnO_4$ ka n-factor 5 hai, toh $10/5 = 2\\text{ moles}$ chahiye!",
-    "shortcutTrick": "$n_{e^-} = 3 + 6 + 1 = 10 \\implies \\text{Moles of } KMnO_4 = \\frac{10}{5} = 2$ (Option 2)."
+    "shortcutTrick": "$n_{e^-} = 3 + 6 + 1 = 10 \\implies \\text{Moles of } KMnO_4 = \\frac{10}{5} = 2$ (Option 2).",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "1.5"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "jee-chem-equilibrium-q94",
@@ -3138,10 +3150,9 @@
     "chapterName": "Chemical & Ionic Equilibrium",
     "ncertRef": "Official JEE Main 2020 (04 Sep Shift 2) · Q125",
     "yearTag": "JEE Main 2020 (04 Sep Shift 2)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If the equilibrium constant for A <=> B + C is K eq and that of B + C <=> P is K eq , the equilibrium constant for A <=> P is : (1) (2) (2) (1) (1) K eq /K eq (2) K eq - K eq (1) (2) (1) (2) (3) K eq + K eq (4) K eq K eq",
-    "numericalAnswer": "4",
+    "prompt": "If the equilibrium constant for A <=> B + C is K eq and that of B + C <=> P is K eq , the equilibrium constant for A <=> P is :",
     "solutionSteps": [
       "Consider the two given equilibrium reactions: Reaction 1: $A \\rightleftharpoons B + C$ with equilibrium constant $K_{eq}^{(1)}$; Reaction 2: $B + C \\rightleftharpoons P$ with equilibrium constant $K_{eq}^{(2)}$.",
       "Adding Reaction 1 and Reaction 2: $(A) + (B + C) \\rightleftharpoons (B + C) + P \\implies A \\rightleftharpoons P$.",
@@ -3149,7 +3160,14 @@
       "In the multiple-choice format, this corresponds to expression (4): $K_{eq}^{(1)} K_{eq}^{(2)}$, so the answer is 4."
     ],
     "hinglishMentorNote": "Chemical equilibrium ka basic rule hamesha yaad rakhna: Jab reactions ko ADD karte hain, toh equilibrium constants MULTIPLY hote hain ($K_{overall} = K_1 \\cdot K_2$)!",
-    "shortcutTrick": "Adding chemical equilibrium steps $\\implies K_{\\text{net}} = K_1 \\times K_2$."
+    "shortcutTrick": "Adding chemical equilibrium steps $\\implies K_{\\text{net}} = K_1 \\times K_2$.",
+    "options": [
+      "(2)",
+      "(1) (1) K eq /K eq (2) K eq - K eq (1) (2) (1) (2)",
+      "K eq + K eq",
+      "K eq K eq"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-chem-equilibrium-q126",

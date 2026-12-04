@@ -1056,17 +1056,23 @@
     "chapterName": "Gravitation",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q41",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Four identical particles of mass M are located at the corners of a square of side ' ' . What should be their speed if each of them revolves under the influence of other's gravitational field in a circular orbit circumscribing the square? (1) 1.35 G M (2) G M G M M 1.21 (3) 1.41 (4) G a a 1.16 a a",
-    "numericalAnswer": "4",
+    "prompt": "Four identical particles of mass M are located at the corners of a square of side ' ' . What should be their speed if each of them revolves under the influence of other's gravitational field in a circular orbit circumscribing the square?",
     "solutionSteps": [
       "Radius of circumscribed circle for square of side a is R = a / sqrt(2).",
       "Net inward force on each mass: F = GM^2/(2a^2) + sqrt(2)*GM^2/a^2 = (GM^2/a^2)*(0.5 + sqrt(2)).",
       "Equating to Mv^2 / R gives v = sqrt((GM/a)*(1/sqrt(2) + 1/2)) ~ 1.16 * sqrt(GM/a), which is option (4)."
     ],
     "hinglishMentorNote": "Square ki side a hai toh radius a/sqrt(2) hogi; resultant centripetal force equate karne par coefficient 1.16 aata hai.",
-    "shortcutTrick": "v = 1.16 * sqrt(GM / a) for square of side a."
+    "shortcutTrick": "v = 1.16 * sqrt(GM / a) for square of side a.",
+    "options": [
+      "1.35 G M",
+      "G M G M M 1.21",
+      "1.41",
+      "G a a 1.16 a a"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-phy-gravitation-q42",

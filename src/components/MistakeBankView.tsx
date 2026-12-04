@@ -14,13 +14,15 @@ import {
   Search,
   Sparkles,
   Tag,
+  Trash2,
   X,
 } from 'lucide-react';
 import { MathText } from './MathText';
 import { useBackHandler } from '../lib/backNavigation';
-import { MistakeEntry, MistakeReason, Question } from '../types';
+import { ExamTrack, MistakeEntry, MistakeReason, Question } from '../types';
 
 interface MistakeBankViewProps {
+  track: ExamTrack;
   mistakes: Record<string, MistakeEntry>;
   questions: Question[];
   onTagMistakeReason: (question: Question, reason: MistakeReason) => void;
@@ -70,6 +72,7 @@ interface ResolvedMistake {
 }
 
 export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
+  track,
   mistakes,
   questions,
   onTagMistakeReason,
@@ -95,12 +98,22 @@ export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
   );
   const [dynamicQs, setDynamicQs] = useState<Record<string, Question>>({});
 
+  useEffect(() => {
+    setSelectedSubject('ALL');
+  }, [track]);
+
   const mistakeEntries = useMemo(
     () =>
-      Object.values(mistakes).sort(
-        (a, b) => (b.lastAttemptedAt || 0) - (a.lastAttemptedAt || 0)
-      ),
-    [mistakes]
+      Object.values(mistakes)
+        .filter((m) => {
+          if (m.question?.track) return m.question.track === track;
+          if (track === 'NEET') {
+            return m.subject !== 'Mathematics' && !m.chapterId?.startsWith('jee-');
+          }
+          return m.subject !== 'Biology' && !m.chapterId?.startsWith('neet-');
+        })
+        .sort((a, b) => (b.lastAttemptedAt || 0) - (a.lastAttemptedAt || 0)),
+    [mistakes, track]
   );
 
   // Auto-resolve any older MistakeEntry that lacks an inline question snapshot
@@ -439,6 +452,17 @@ export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
             Mistake Bank
           </h1>
         </div>
+        {mistakeEntries.length > 0 && (
+          <button
+            type="button"
+            onClick={() => setClearConfirmOpen(true)}
+            className="px-2.5 py-1.5 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] text-xs font-semibold text-[#64748B] hover:text-rose-600 dark:hover:text-rose-400 hover:border-rose-300 dark:hover:border-rose-500/40 inline-flex items-center gap-1.5 shrink-0 transition-colors"
+            title="Clear all saved mistakes"
+          >
+            <Trash2 className="w-3.5 h-3.5" />
+            <span>Clear All</span>
+          </button>
+        )}
       </div>
 
       {/* Empty State */}
@@ -475,6 +499,21 @@ export const MistakeBankView: React.FC<MistakeBankViewProps> = ({
                 </div>
               </div>
             </div>
+
+            {practiceableQuestions.length > 0 && (
+              <button
+                type="button"
+                onClick={() => onPracticeMistakes(practiceableQuestions, 0)}
+                className="w-full py-2.5 px-4 rounded-xl bg-accent hover:bg-accent-hover text-white text-xs font-bold inline-flex items-center justify-center gap-2 shadow-sm active:scale-[0.99] transition-all"
+              >
+                <Play className="w-3.5 h-3.5 fill-current" />
+                <span>
+                  {selectedReason !== 'ALL' || selectedSubject !== 'ALL' || searchQuery.trim() !== ''
+                    ? `Retry Filtered (${practiceableQuestions.length})`
+                    : `Practice All Mistakes (${practiceableQuestions.length})`}
+                </span>
+              </button>
+            )}
           </div>
 
           {/* Reason-wise Filter Chips */}

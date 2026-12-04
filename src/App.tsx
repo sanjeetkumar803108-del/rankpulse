@@ -875,11 +875,12 @@ export function App() {
             />
           ) : activeSection === 'mistakes' ? (
             <MistakeBankView
+              track={state.track}
               mistakes={state.mistakes}
               questions={allQuestions}
               onTagMistakeReason={tagMistakeReason}
               onRemoveMistake={removeMistake}
-              onClearAllMistakes={clearAllMistakes}
+              onClearAllMistakes={() => clearAllMistakes(state.track)}
               onPracticeMistakes={(qs, initialIndex = 0) =>
                 openPracticeSession('Mistake Bank Practice', qs, initialIndex)
               }
@@ -892,46 +893,8 @@ export function App() {
               studentName={state.studentName}
               mistakes={state.mistakes}
               attempts={trackAttempts}
-              onPracticeWeakChapters={async (chaps) => {
-                await runWithLoader('Building Weak-Topic Drill', 'Picking 10 targeted PYQs...', async () => {
-                  const collected: Question[] = [];
-                  const seen = new Set<string>();
-                  for (const ch of chaps.slice(0, 4)) {
-                    if (ch.chapterId) {
-                      try {
-                        const res = await fetch(`/chapter_questions/${ch.chapterId}.json`);
-                        if (res.ok) {
-                          const data: Question[] = await res.json();
-                          for (const q of data.slice(0, 4)) {
-                            if (!seen.has(q.id)) {
-                              seen.add(q.id);
-                              collected.push(q);
-                            }
-                          }
-                        }
-                      } catch {
-                        // fallback below
-                      }
-                    }
-                  }
-                  const fallback = Object.values(state.mistakes)
-                    .map((m) => m.question)
-                    .filter((q): q is Question => Boolean(q));
-                  for (const q of fallback) {
-                    if (collected.length >= 10) break;
-                    if (!seen.has(q.id)) {
-                      seen.add(q.id);
-                      collected.push(q);
-                    }
-                  }
-                  const finalQs = collected.slice(0, 10);
-                  if (finalQs.length > 0) {
-                    openPracticeSession('Weak-Topic Revision Drill', finalQs);
-                  } else {
-                    openPracticeSession(`${state.track} Formula Booster`, trackQuestions.slice(0, 10));
-                  }
-                });
-              }}
+              solvedQuestionIds={state.solvedQuestionIds}
+              onPracticeTopicQuestions={(title, qs) => openPracticeSession(title, qs)}
               onPracticeSheetChapter={(chapterId, chapterName) => {
                 const resolvedId =
                   state.track === 'NEET' && chapterId.startsWith('jee-')
@@ -1130,6 +1093,14 @@ export function App() {
                     planTaskSolvedRef.current = true;
                   }
                   recordAnswer(q, isCorrect, timeSpentSec);
+                  if (
+                    isCorrect &&
+                    activePractice.title.startsWith('Mistake Bank') &&
+                    state.mistakes[q.id]
+                  ) {
+                    removeMistake(q.id);
+                    showToast('Mistake Mastered! Cleared from Mistake Bank');
+                  }
                 }}
                 onTagMistakeReason={tagMistakeReason}
                 onOpenPricing={() => setPricingOpen(true)}

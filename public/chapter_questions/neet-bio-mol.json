@@ -929,10 +929,9 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official NEET 2023 · Q40",
     "yearTag": "NEET 2023",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "The conductivity of centimolar solution of at is and the resistance of the cell containing the solution at is . The value of cell constant is -",
-    "numericalAnswer": "1.26 cm^-1",
     "solutionSteps": [
       "Cell constant (G*) is defined as the product of conductivity (kappa) and resistance (R): G* = kappa x R.",
       "Given conductivity of centimolar KCl solution at 25 °C is kappa = 0.0210 ohm^-1 cm^-1 and resistance R = 60 ohm.",
@@ -947,7 +946,14 @@
       "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q084_B.webp",
       "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q084_C.webp",
       "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q084_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-bio-mol-q41",
@@ -1083,17 +1089,23 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official NEET 2022 Phase 1 · Q46",
     "yearTag": "NEET 2022 Phase 1",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "If a colour blind female marries a man whose mother was also colour blind, what are the chances of her progeny having colour blindness?",
-    "numericalAnswer": "100%",
     "solutionSteps": [
       "Colour blindness is an X-linked recessive trait; an affected female has genotype XcXc.",
       "A man whose mother was colour blind receives Xc from her, making him XcY; crossing XcXc with XcY produces 100% colour blind daughters (XcXc) and sons (XcY).",
       "Final Answer: 100%."
     ],
     "hinglishMentorNote": "Man ki mother colour blind thi toh man bhi XcY hoga, aur XcXc female se unke sabhi bachche (100%) colour blind honge.",
-    "shortcutTrick": "XcXc x XcY = 100% colour blind progeny."
+    "shortcutTrick": "XcXc x XcY = 100% colour blind progeny.",
+    "options": [
+      "25%",
+      "50%",
+      "75%",
+      "100%"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-bio-mol-q47",
@@ -1521,17 +1533,23 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official NEET 2019 (Odisha) · Q64",
     "yearTag": "NEET 2019 (Odisha)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Exploitation of bioresources of a nation by multinational companies without authorization from the\nconcerned country is referred to as",
-    "numericalAnswer": "Biopiracy",
     "solutionSteps": [
       "Biopiracy refers to the use of bio-resources by multinational companies and other organisations without proper authorisation from the countries and people concerned without compensatory payment.",
       "Common NCERT examples include unauthorized patenting attempts on Basmati rice, neem, and turmeric.",
       "Final Answer: Biopiracy."
     ],
     "hinglishMentorNote": "Bina permission aur payment ke kisi desh ke bio-resources use karna Biopiracy kehlata hai.",
-    "shortcutTrick": "Bina permission bio-resources ki chori = Biopiracy."
+    "shortcutTrick": "Bina permission bio-resources ki chori = Biopiracy.",
+    "options": [
+      "Biowar",
+      "Bioweapon",
+      "Biopiracy",
+      "Bioethics"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-bio-mol-q65",
@@ -1843,17 +1861,23 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official NEET 2017 · Q77",
     "yearTag": "NEET 2017",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "For a given reaction, H = 35.5 kJ mol 1 and S = 83.6 J K 1 mol 1. The reaction is spontaneous at (Assume that H and S do not vary with temperature.)",
-    "numericalAnswer": "T > 425 K",
     "solutionSteps": [
       "For spontaneity, delta G = delta H - T delta S must be negative (< 0), which requires T > delta H / delta S.",
       "Converting delta H = 35500 J/mol and dividing by delta S = 83.6 J/(K mol) gives T > 424.6 K (around 425 K).",
       "Final Answer: T > 425 K."
     ],
     "hinglishMentorNote": "delta H aur delta S dono positive hone par reaction sirf high temperature (T > delta H / delta S = 425 K) par spontaneous hoti hai.",
-    "shortcutTrick": "Both delta H & delta S (+ve) -> Spontaneous at High T > (delta H / delta S)."
+    "shortcutTrick": "Both delta H & delta S (+ve) -> Spontaneous at High T > (delta H / delta S).",
+    "options": [
+      "T > 425 K",
+      "all temperatures",
+      "T > 298 K",
+      "T < 425 K"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "neet-bio-mol-q78",
@@ -1939,10 +1963,9 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official NEET 2016 Phase 2 · Q81",
     "yearTag": "NEET 2016 Phase 2",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "The process which makes major difference between C3 and C4 plants is",
-    "numericalAnswer": "Photorespiration",
     "solutionSteps": [
       "Photorespiration occurs in C3 plants when RuBisCO binds O2 instead of CO2, wasting energy and releasing CO2.",
       "C4 plants possess Kranz anatomy and a CO2-concentrating mechanism in bundle sheath cells that prevents photorespiration.",
@@ -1950,7 +1973,14 @@
       "Final Answer: Photorespiration."
     ],
     "hinglishMentorNote": "C3 aur C4 plants ke beech sabse bada difference photorespiration ka hota hai jo C3 mein hota hai par C4 mein nahi.",
-    "shortcutTrick": "C4 plants = Kranz anatomy = No photorespiration = Higher yield."
+    "shortcutTrick": "C4 plants = Kranz anatomy = No photorespiration = Higher yield.",
+    "options": [
+      "glycolysis",
+      "Calvin cycle",
+      "photorespiration",
+      "respiration."
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-bio-mol-q82",
@@ -1960,10 +1990,9 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official NEET 2016 Phase 2 · Q82",
     "yearTag": "NEET 2016 Phase 2",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "DNA-dependent RNA polymerase catalyzes transcription on one strand of the DNA which is called the",
-    "numericalAnswer": "Template strand",
     "solutionSteps": [
       "During transcription, only one strand of DNA is copied into RNA and is called the template strand (3' to 5' polarity).",
       "DNA-dependent RNA polymerase adds ribonucleotides in the 5' to 3' direction complementary to the template strand.",
@@ -1971,7 +2000,14 @@
       "Final Answer: Template strand."
     ],
     "hinglishMentorNote": "RNA polymerase 5' se 3' direction mein RNA banata hai aur jis DNA strand ko padh kar banata hai use Template strand kehte hain.",
-    "shortcutTrick": "3' to 5' DNA strand = Template strand; 5' to 3' DNA strand = Coding strand."
+    "shortcutTrick": "3' to 5' DNA strand = Template strand; 5' to 3' DNA strand = Coding strand.",
+    "options": [
+      "coding strand",
+      "antistrand",
+      "template strand",
+      "alpha strand"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-bio-mol-q83",
@@ -2111,10 +2147,9 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official AIPMT 2015 · Q89",
     "yearTag": "AIPMT 2015",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Which of the following is not the product of dehydration of",
-    "numericalAnswer": "1-(1,1-Dimethylpropyl)cyclohexene",
     "solutionSteps": [
       "Acid-catalyzed dehydration of 2-cyclohexylbutan-2-ol proceeds via a tertiary carbocation intermediate to yield alkenes.",
       "Elimination of a beta-H gives 2-cyclohexylbut-2-ene, 2-cyclohexylbut-1-ene, and (1-methylpropylidene)cyclohexane.",
@@ -2129,7 +2164,14 @@
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q085_B.webp",
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q085_C.webp",
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q085_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 0
   },
   {
     "id": "neet-bio-mol-q90",
@@ -2348,10 +2390,9 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official AIPMT 2012 Mains · Q99",
     "yearTag": "AIPMT 2012 Mains",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Four successive members of the first series of the transition metals are listed below. For which one of them the standard potential value has a positive sign?",
-    "numericalAnswer": "Cu (Copper)",
     "solutionSteps": [
       "In the 3d transition series, Copper (Cu) is the only element with a positive standard reduction potential E0(Cu2+/Cu) = +0.34 V.",
       "Cu has a high enthalpy of atomization and high ionization enthalpy, which are not balanced by its hydration enthalpy.",
@@ -2359,7 +2400,14 @@
       "Final Answer: Cu (Copper)."
     ],
     "hinglishMentorNote": "3d transition series mein akela Copper (Cu) hi aisa metal hai jiski standard electrode potential (E0) value positive (+0.34 V) hoti hai.",
-    "shortcutTrick": "Only Copper (Cu) in the 3d series has positive E0 (+0.34 V)."
+    "shortcutTrick": "Only Copper (Cu) in the 3d series has positive E0 (+0.34 V).",
+    "options": [
+      "Co (Z = 27)",
+      "Ni (Z = 28)",
+      "Cu (Z = 29)",
+      "Fe (Z = 26)"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-bio-mol-q100",
@@ -2552,10 +2600,9 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official AIPMT 2011 Mains · Q107",
     "yearTag": "AIPMT 2011 Mains",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Which of the following complex compounds will exhibit highest paramagnetic behaviour?\n(At. No. Ti = 22, Cr = 24, Co = 27, Zn = 30)",
-    "numericalAnswer": "[Cr(NH3)6]3+",
     "solutionSteps": [
       "Paramagnetic behaviour in coordination complexes increases with the number of unpaired d-electrons (n).",
       "In [Co(NH3)6]3+ (Co3+, d6 with strong-field NH3) and [Zn(NH3)6]2+ (Zn2+, d10), there are 0 unpaired electrons, while [Ti(NH3)6]3+ (Ti3+, d1) has 1 unpaired electron.",
@@ -2569,7 +2616,14 @@
       "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q079_B.webp",
       "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q079_C.webp",
       "/neet_pyqs_imgs/paper-2011-AIPMT_2011_Mains_Question_Paper_with_Answer_Key_pdf/q079_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 0
   },
   {
     "id": "neet-bio-mol-q108",
@@ -2605,10 +2659,9 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official AIPMT 2010 Prelims · Q109",
     "yearTag": "AIPMT 2010 Prelims",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Low Ca++ in the body fluid may be the cause of",
-    "numericalAnswer": "Tetany",
     "solutionSteps": [
       "Tetany is a muscular disorder marked by rapid spasms (wild contractions) in muscles.",
       "It is directly caused by low Ca++ ion levels in the body fluids (hypocalcemia).",
@@ -2616,7 +2669,14 @@
       "Final Answer: Tetany."
     ],
     "hinglishMentorNote": "Body fluid mein Ca++ ions ki kami hone par muscles mein tez aur be-kaabu khichav (wild contractions) aate hain jise Tetany kehte hain.",
-    "shortcutTrick": "Low Ca++ in body fluid = Tetany (wild muscle spasms)."
+    "shortcutTrick": "Low Ca++ in body fluid = Tetany (wild muscle spasms).",
+    "options": [
+      "tetany",
+      "anaemia",
+      "angina pectoris",
+      "gout."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "neet-bio-mol-q110",
@@ -2938,10 +2998,9 @@
     "chapterName": "Molecular Basis of Inheritance",
     "ncertRef": "Official AIPMT 2007 · Q122",
     "yearTag": "AIPMT 2007",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "During transcription, RNA polymerase holoenzyme binds to a gene promoter and assumes a saddle- like structure. What is its DNA-binding sequence?",
-    "numericalAnswer": "TATA box",
     "solutionSteps": [
       "During transcription initiation, RNA polymerase binds to a specific consensus sequence inside the promoter region.",
       "This DNA-binding sequence is the TATA box (called Pribnow box in prokaryotes and Hogness box in eukaryotes).",
@@ -2950,7 +3009,14 @@
     ],
     "hinglishMentorNote": "Gene promoter par RNA polymerase jis khaas AT-rich sequence se judta hai use TATA box (ya Pribnow box) kehte hain.",
     "shortcutTrick": "Promoter DNA-binding sequence = TATA box (AT-rich for easy unwinding).",
-    "promptImage": "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q067_prompt.webp"
+    "promptImage": "/neet_pyqs_imgs/paper-2007-AIPMT_2007_Question_Paper_with_Answer_Key_pdf/q067_prompt.webp",
+    "options": [
+      "AATT",
+      "CACC",
+      "TATA",
+      "TTAA"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-bio-mol-q123",

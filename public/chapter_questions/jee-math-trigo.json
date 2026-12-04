@@ -3943,17 +3943,23 @@
     "chapterName": "Trigonometry & Inverse Trigonometric Functions",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q158",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If = c o s - 1 , = t a n - 1 , where 0 < , < , then - is equal to 5 3 2 9 (1) t a n - 1 (2) c o s - 1 9 - 1 9 9 (3) sin (4) t a n - 1 14 5 10 5 10 5 10 1 - 2",
-    "numericalAnswer": "3",
+    "prompt": "If = c o s - 1 , = t a n - 1 , where 0 < , < , then - is equal to 5 3 2 9",
     "solutionSteps": [
       "Given $\\alpha = \\cos^{-1}\\left(\\frac{3}{5}\\right)$ and $\\beta = \\tan^{-1}\\left(\\frac{1}{3}\\right)$ with $\\alpha, \\beta \\in (0, \\frac{\\pi}{2})$, we have $\\sin\\alpha = \\frac{4}{5}, \\cos\\alpha = \\frac{3}{5}$ and $\\sin\\beta = \\frac{1}{\\sqrt{10}}, \\cos\\beta = \\frac{3}{\\sqrt{10}}$.",
       "Compute $\\sin(\\alpha - \\beta) = \\sin\\alpha\\cos\\beta - \\cos\\alpha\\sin\\beta = \\frac{4}{5}\\cdot\\frac{3}{\\sqrt{10}} - \\frac{3}{5}\\cdot\\frac{1}{\\sqrt{10}} = \\frac{9}{5\\sqrt{10}}$.",
       "Since $0 < \\alpha - \\beta < \\frac{\\pi}{2}$, $\\alpha - \\beta = \\sin^{-1}\\left(\\frac{9}{5\\sqrt{10}}\\right)$, matching Option (3) (`numericalAnswer = 3`)."
     ],
     "hinglishMentorNote": "Options mein $\\sin^{-1}$, $\\cos^{-1}$, aur $\\tan^{-1}$ sab diye hain, isliye pehle $\\tan(\\alpha-\\beta) = \\frac{9}{13}$ check karke triangle $(9, 13, 5\\sqrt{10})$ bana lo — saare forms ek saath dikh jayenge!",
-    "shortcutTrick": "Use $\\tan(\\alpha-\\beta) = \\frac{4/3 - 1/3}{1 + 4/9} = \\frac{9}{13}$, whose hypotenuse is $\\sqrt{9^2+13^2} = \\sqrt{250} = 5\\sqrt{10}$."
+    "shortcutTrick": "Use $\\tan(\\alpha-\\beta) = \\frac{4/3 - 1/3}{1 + 4/9} = \\frac{9}{13}$, whose hypotenuse is $\\sqrt{9^2+13^2} = \\sqrt{250} = 5\\sqrt{10}$.",
+    "options": [
+      "t a n - 1",
+      "c o s - 1 9 - 1 9 9",
+      "sin",
+      "t a n - 1 14 5 10 5 10 5 10 1 - 2"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "jee-math-trigo-q159",
@@ -3963,17 +3969,23 @@
     "chapterName": "Trigonometry & Inverse Trigonometric Functions",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q159",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If 2 = cot - 1 3 cos + sin 2 0 , , then is equal to cos - 3 sin 2 (1) - (2) 2 - (3) - (4) None of these 6 3 6",
-    "numericalAnswer": "4",
+    "prompt": "If 2 = cot - 1 3 cos + sin 2 0 , , then is equal to cos - 3 sin 2",
     "solutionSteps": [
       "Divide numerator and denominator inside $\\cot^{-1}$ by $\\cos x$: $\\frac{\\sqrt{3}\\cos x + \\sin x}{\\cos x - \\sqrt{3}\\sin x} = \\frac{\\sqrt{3} + \\tan x}{1 - \\sqrt{3}\\tan x} = \\tan\\left(\\frac{\\pi}{3} + x\\right)$.",
       "For $x \\in \\left(0, \\frac{\\pi}{2}\\right)$, $\\frac{\\pi}{3} + x \\in \\left(\\frac{\\pi}{3}, \\frac{5\\pi}{6}\\right)$, and $\\cot^{-1}(\\tan\\phi) = \\frac{\\pi}{2} - \\phi$ gives $\\frac{\\pi}{2} - \\left(\\frac{\\pi}{3} + x\\right) = \\frac{\\pi}{6} - x$.",
       "Thus $2y = \\left(\\frac{\\pi}{6} - x\\right)^2 \\implies \\frac{dy}{dx} = x - \\frac{\\pi}{6}$, which does not match (1)-(3), giving Option (4) None of these (`numericalAnswer = 4`)."
     ],
     "hinglishMentorNote": "Pehle $\\sqrt{3} = \\tan(\\pi/3)$ lagakar expression ko $\\tan(\\pi/3 + x)$ mein compact karo, phir differentiate karo — warna quotient rule mein bahut time waste hoga!",
-    "shortcutTrick": "$\\cot^{-1}(\\tan(\\frac{\\pi}{3}+x)) = \\frac{\\pi}{6} - x$, so $y = \\frac{1}{2}(\\frac{\\pi}{6}-x)^2 \\implies y' = x - \\frac{\\pi}{6}$."
+    "shortcutTrick": "$\\cot^{-1}(\\tan(\\frac{\\pi}{3}+x)) = \\frac{\\pi}{6} - x$, so $y = \\frac{1}{2}(\\frac{\\pi}{6}-x)^2 \\implies y' = x - \\frac{\\pi}{6}$.",
+    "options": [
+      "-",
+      "2 -",
+      "-",
+      "None of these 6 3 6"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-math-trigo-q160",
@@ -3983,17 +3995,23 @@
     "chapterName": "Trigonometry & Inverse Trigonometric Functions",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q160",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "s i n 2 , is equal to s i n 2 (1) + 2 sin + sin 2 + (2) 2 + sin + sin 2 + (3) + 2 sin + 2 sin 2 + (4) 2 + sin + 2 sin 2 +",
-    "numericalAnswer": "1",
+    "prompt": "s i n 2 , is equal to s i n 2",
     "solutionSteps": [
       "Rewrite the integrand $\\frac{\\sin(5x/2)}{\\sin(x/2)}$ by telescoping cosines: $\\sin(x/2)\\left[1 + 2\\cos x + 2\\cos 2x\\right] = \\sin\\frac{x}{2} + (\\sin\\frac{3x}{2} - \\sin\\frac{x}{2}) + (\\sin\\frac{5x}{2} - \\sin\\frac{3x}{2}) = \\sin\\frac{5x}{2}$.",
       "Integrate term by term: $\\int (1 + 2\\cos x + 2\\cos 2x)\\,dx = x + 2\\sin x + \\sin 2x + C$.",
       "This matches Option (1) (`numericalAnswer = 1`)."
     ],
     "hinglishMentorNote": "$\\frac{\\sin(5x/2)}{\\sin(x/2)}$ ko direct $1 + 2\\cos x + 2\\cos 2x$ likhna Dirichlet kernel ki standard trick hai — isse integration 2 second mein ho jata hai!",
-    "shortcutTrick": "Identity: $\\frac{\\sin((2n+1)u)}{\\sin u} = 1 + 2\\sum_{k=1}^n \\cos(2ku)$; here $u = \\frac{x}{2}, n = 2$."
+    "shortcutTrick": "Identity: $\\frac{\\sin((2n+1)u)}{\\sin u} = 1 + 2\\sum_{k=1}^n \\cos(2ku)$; here $u = \\frac{x}{2}, n = 2$.",
+    "options": [
+      "+ 2 sin + sin 2 +",
+      "2 + sin + sin 2 +",
+      "+ 2 sin + 2 sin 2 +",
+      "2 + sin + 2 sin 2 +"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-trigo-q161",

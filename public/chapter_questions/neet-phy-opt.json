@@ -7,10 +7,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2026 · Q1",
     "yearTag": "NEET 2026",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "In Young's double slit experiment, using monochromatic light of wavelength , the intensity of light at a point on the screen where the path difference is , is units. The intensity of light at a point where the path difference is will be",
-    "numericalAnswer": "K/4",
     "solutionSteps": [
       "YDSE intensity: I = I_max cos^2(phi/2), where phase difference phi = (2*pi/lambda) * delta_x.",
       "At delta_x = lambda, phi = 2*pi => I = I_max cos^2(pi) = I_max = K.",
@@ -25,7 +24,14 @@
       "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q152_B.png",
       "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q152_C.webp",
       "/neet_pyqs_imgs/paper-2026-NEET_2026_Question_Paper_with_Answer_Key_pdf/q152_D.png"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 0
   },
   {
     "id": "neet-phy-opt-q2",
@@ -225,10 +231,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2024 (Re-Examination) · Q9",
     "yearTag": "NEET 2024 (Re-Examination)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Two slits in Young's double slit experiment are apart and the screen is placed at a distance of from the slits. If the wavelength of light used is then the fringe separation is",
-    "numericalAnswer": "4 x 10^-4 m",
     "solutionSteps": [
       "Fringe separation beta = lambda * D / d.",
       "Given lambda = 600 x 10^-9 m, D = 1 m, and d = 1.5 mm = 1.5 x 10^-3 m.",
@@ -242,7 +247,14 @@
       "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q175_B.webp",
       "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q175_C.webp",
       "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q175_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-phy-opt-q10",
@@ -331,10 +343,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2024 · Q13",
     "yearTag": "NEET 2024",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "A light ray enters through a right angled prism at point with the angle of incidence as shown in figure. It travels through the prism parallel to its base and emerges along the face . The refractive index of the prism is:",
-    "numericalAnswer": "sqrt(5) / 2",
     "solutionSteps": [
       "Given prism apex angle A = 90 deg, angle of incidence i = 30 deg, and grazing emergence along AC (r2 = C, sin r2 = 1/mu).",
       "By Snell's law at first face: sin(30 deg) = mu * sin r1 => sin r1 = 1 / (2*mu).",
@@ -349,7 +360,14 @@
       "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q170_B.webp",
       "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q170_C.webp",
       "/neet_pyqs_imgs/paper-2024-NEET_2024_Question_Paper_with_Answer_Key_pdf/q170_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q14",
@@ -359,17 +377,23 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2024 · Q14",
     "yearTag": "NEET 2024",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "The maximum elongation of a steel wire of length if the elastic limit of steel and its Young's\nmodulus, respectively, are and ,is:",
-    "numericalAnswer": "4 mm",
     "solutionSteps": [
       "Elastic limit sigma_max = 8 x 10^8 N/m^2, Young's modulus Y = 2 x 10^11 N/m^2, and length L = 1 m.",
       "Maximum elongation delta_L_max = (sigma_max * L) / Y = (8 x 10^8 * 1) / (2 x 10^11) = 4 x 10^-3 m = 4 mm.",
       "Final Answer: 4 mm."
     ],
     "hinglishMentorNote": "Maximum elongation ke liye maximum stress (elastic limit) = Y * (delta L / L) lagao.",
-    "shortcutTrick": "delta_L_max = (Elastic limit * L) / Y."
+    "shortcutTrick": "delta_L_max = (Elastic limit * L) / Y.",
+    "options": [
+      "4 mm",
+      "0.4 mm",
+      "40 mm",
+      "8 mm"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "neet-phy-opt-q15",
@@ -432,17 +456,23 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2024 · Q17",
     "yearTag": "NEET 2024",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "A small telescope has an objective of focal length and an eye piece of focal length . The magnifying power of telescope for viewing a distant object is:",
-    "numericalAnswer": "28",
     "solutionSteps": [
       "Magnifying power of a telescope in normal adjustment is M = f_o / f_e.",
       "Substituting the given objective and eyepiece focal lengths yields M = 28.",
       "Final Answer: 28."
     ],
     "hinglishMentorNote": "Telescope ki magnifying power normal adjustment mein seedhe M = f_o / f_e hoti hai.",
-    "shortcutTrick": "Telescope M = f_o / f_e."
+    "shortcutTrick": "Telescope M = f_o / f_e.",
+    "options": [
+      "34",
+      "28",
+      "17",
+      "32"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q18",
@@ -485,10 +515,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2023 · Q20",
     "yearTag": "NEET 2023",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "In the figure shown here, what is the equivalent focal length of the combination of lenses (Assume that all layers are thin) ?",
-    "numericalAnswer": "-100 cm",
     "solutionSteps": [
       "The central biconvex lens (n1 = 1.5, R1 = +20 cm, R2 = -20 cm) has power 1/f1 = (1.5 - 1)(2/20) = +1/20 cm^-1.",
       "The two outer plano-concave layers (n2 = 1.6, R = 20 cm) each have power 1/f2 = (1.6 - 1)(-1/20) = -3/100 cm^-1.",
@@ -503,7 +532,14 @@
       "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q152_B.webp",
       "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q152_C.webp",
       "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q152_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q21",
@@ -513,10 +549,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2023 · Q21",
     "yearTag": "NEET 2023",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Two thin lenses are of same focal lengths , but one is convex and the other one is concave. When they are placed in contact with each other, the equivalent focal length of the combination will be :",
-    "numericalAnswer": "Infinite",
     "solutionSteps": [
       "For a convex lens f1 = +f and concave lens f2 = -f in contact:",
       "1/F_eq = 1/f1 + 1/f2 = 1/f - 1/f = 0.",
@@ -530,7 +565,14 @@
       "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q158_B.webp",
       "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q158_C.webp",
       "/neet_pyqs_imgs/paper-2023-NEET_2023_Question_Paper_with_Answer_Key_pdf/q158_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-phy-opt-q26",
@@ -567,10 +609,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2020 Phase 1 · Q29",
     "yearTag": "NEET 2020 Phase 1",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "A wire of length L, area of cross section A is hanging from a fixed support. The length of the wire changed to L1 when mass M is suspended from its free end. The expression for Young's modulus is :",
-    "numericalAnswer": "MgL / [A(L1 - L)]",
     "solutionSteps": [
       "Stress = M g / A; Strain = (L1 - L) / L.",
       "Young's modulus Y = Stress / Strain = (M g L) / [A (L1 - L)].",
@@ -583,7 +624,14 @@
       "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q137_B.webp",
       "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q137_C.webp",
       "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_1_Question_Paper_with_Answer_Key_pdf/q137_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-phy-opt-q30",
@@ -593,10 +641,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2020 Phase 1 · Q30",
     "yearTag": "NEET 2020 Phase 1",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "In Young's double slit experiment, if the separation between coherent sources is halved and the distance of the screen from the coherent sources is doubled, then the fringe width becomes :",
-    "numericalAnswer": "4 times",
     "solutionSteps": [
       "Fringe width beta = lambda * D / d.",
       "New separation d' = d / 2 and new distance D' = 2 D.",
@@ -604,7 +651,14 @@
       "Final Answer: 4 times."
     ],
     "hinglishMentorNote": "D double aur d half karne par beta = lambda*D/d mein 2 / (1/2) = 4 times badh jaati hai.",
-    "shortcutTrick": "beta' = (2 / 0.5) * beta = 4 * beta."
+    "shortcutTrick": "beta' = (2 / 0.5) * beta = 4 * beta.",
+    "options": [
+      "half",
+      "four times",
+      "one-fourth",
+      "double"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q31",
@@ -640,10 +694,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2020 Phase 1 · Q32",
     "yearTag": "NEET 2020 Phase 1",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "An electron is accelerated from rest through a potential difference of V volt. If the de-Broglie wavelength of the electron is 1.227 10-2 nm, the potential difference is :",
-    "numericalAnswer": "10^4 V",
     "solutionSteps": [
       "For an electron, de-Broglie wavelength lambda (in A) = 12.27 / sqrt(V).",
       "Given lambda = 1.227 x 10^-2 nm = 0.1227 A.",
@@ -651,7 +704,14 @@
       "Final Answer: 10^4 V."
     ],
     "hinglishMentorNote": "Electron ke liye lambda (Angstrom) = 12.27 / sqrt(V) direct shortcut yaad rakho.",
-    "shortcutTrick": "lambda (A) = 12.27 / sqrt(V) => sqrt(V) = 100 => V = 10^4 V."
+    "shortcutTrick": "lambda (A) = 12.27 / sqrt(V) => sqrt(V) = 100 => V = 10^4 V.",
+    "options": [
+      "102V",
+      "103V",
+      "104V",
+      "10 V"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-phy-opt-q34",
@@ -719,10 +779,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2020 Phase 2 · Q36",
     "yearTag": "NEET 2020 Phase 2",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "An object is placed on the principal axis of a concave mirror at a distance of ( is the focal length). The image will be at,",
-    "numericalAnswer": "-3f",
     "solutionSteps": [
       "Using mirror formula: 1/v + 1/u = 1/f with u = -1.5f = -3f/2 and concave focal length -f.",
       "1/v = -1/f + 2/(3f) = -1/(3f) => v = -3f.",
@@ -735,7 +794,14 @@
       "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q141_B.webp",
       "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q141_C.webp",
       "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q141_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q37",
@@ -771,10 +837,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2020 Phase 2 · Q38",
     "yearTag": "NEET 2020 Phase 2",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Identify the function which represents a periodic motion.",
-    "numericalAnswer": "sin(omega t) + cos(omega t)",
     "solutionSteps": [
       "A periodic function repeats its values after a fixed time period T: f(t + T) = f(t).",
       "Exponential functions like e^(-omega t) or log(omega t) are non-periodic; trigonometric combinations like sin(omega t) + cos(omega t) are periodic.",
@@ -788,7 +853,14 @@
       "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q152_B.png",
       "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q152_C.webp",
       "/neet_pyqs_imgs/paper-2020-NEET_2020_Phase_2_Question_Paper_with_Answer_Key_pdf/q152_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-phy-opt-q40",
@@ -798,10 +870,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2019 (Odisha) · Q40",
     "yearTag": "NEET 2019 (Odisha)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "In a Young's double slit experiment, if there is no initial phase difference between the light from the two slits, a point on the screen corresponding to the fifth minimum has path difference",
-    "numericalAnswer": "9 lambda / 2",
     "solutionSteps": [
       "Path difference for nth dark fringe (minimum) in YDSE: delta_x = (2n - 1) * lambda / 2.",
       "For 5th minimum (n = 5): delta_x = (2*5 - 1) * lambda / 2 = 9 * lambda / 2.",
@@ -814,7 +885,14 @@
       "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q144_B.webp",
       "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q144_C.webp",
       "/neet_pyqs_imgs/paper-2019-NEET_2019__Odisha__Question_Paper_with_Answer_Key_pdf/q144_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-phy-opt-q41",
@@ -1085,10 +1163,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2017 · Q57",
     "yearTag": "NEET 2017",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "A beam of light from a source L is incident normally on a plane mirror fixed at a certain distance x from the source. The beam is reflected back as a spot on a scale placed just above the source L. When the mirror is rotated through a small angle , the spot of the light is found to move through a distance y on the scale. The angle is given by",
-    "numericalAnswer": "y / (2x)",
     "solutionSteps": [
       "When a plane mirror is rotated by small angle theta, the reflected ray rotates by 2*theta.",
       "Spot displacement on scale at distance x: y = x * (2*theta) => theta = y / (2x).",
@@ -1102,7 +1179,14 @@
       "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q149_B.webp",
       "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q149_C.png",
       "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q149_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-phy-opt-q58",
@@ -1198,10 +1282,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2016 Phase 1 · Q63",
     "yearTag": "NEET 2016 Phase 1",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "The intensity at the maximum in a Young's double slit experiment is 0. Distance between two slits is d = 5 , where is the wavelength of light used in the expreriment. What will be the intensity in front of one of the slits on the screen placed at a distance D = 10d ?",
-    "numericalAnswer": "I_0 / 2",
     "solutionSteps": [
       "Distance from slit centre to point in front of one slit: y = d / 2.",
       "Path difference delta_x = y * d / D = (d/2) * d / (10d) = d / 20 = 5*lambda / 20 = lambda / 4.",
@@ -1216,7 +1299,14 @@
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q148_B.png",
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q148_C.png",
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q148_D.png"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q64",
@@ -1226,10 +1316,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2016 Phase 1 · Q64",
     "yearTag": "NEET 2016 Phase 1",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "A astronomical telescope has objective and eyepiece of focal lengths 40 cm and 4 cm respectively. To view an object 200 cm away from the objective, the lenses must be separated by a distance",
-    "numericalAnswer": "54.0 cm",
     "solutionSteps": [
       "For objective: u_o = -200 cm, f_o = +40 cm => 1/v_o = 1/40 - 1/200 = 4/200 => v_o = 50 cm.",
       "For final image at infinity (normal adjustment), u_e = f_e = 4 cm.",
@@ -1237,7 +1326,14 @@
       "Final Answer: 54.0 cm."
     ],
     "hinglishMentorNote": "Object 200 cm par hai toh pehle lens formula se v_o = 50 cm nikaalo, phir f_e = 4 cm jodkar length 54 cm pao.",
-    "shortcutTrick": "L = v_o + f_e = 50 + 4 = 54 cm."
+    "shortcutTrick": "L = v_o + f_e = 50 + 4 = 54 cm.",
+    "options": [
+      "50.0 cm",
+      "54.0 cm",
+      "37.3 cm",
+      "46.0 cm"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q65",
@@ -1247,10 +1343,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2016 Phase 1 · Q65",
     "yearTag": "NEET 2016 Phase 1",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "The angle of incidence for a ray of light at a refracting surface of a prism is 45o. The angle of prism is 60o. If the ray suffers minimum deviation through the prism, the angle of minimum deviation and refractive index of the material of the prism respectively, are",
-    "numericalAnswer": "30 deg, sqrt(2)",
     "solutionSteps": [
       "At minimum deviation, i = e = 45 deg and A = 60 deg.",
       "delta_m = 2i - A = 2(45) - 60 = 30 deg.",
@@ -1264,7 +1359,14 @@
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q150_B.webp",
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q150_C.webp",
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_1_Question_Paper_with_Answer_Key_pdf/q150_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-phy-opt-q66",
@@ -1274,10 +1376,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2016 Phase 2 · Q66",
     "yearTag": "NEET 2016 Phase 2",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Two identical glass ( g = 3/2) equiconvex lenses of focal length each are kept in contact. The space between the two lenses is filled with water . The focal length of the combination is",
-    "numericalAnswer": "3f / 4",
     "solutionSteps": [
       "For equiconvex glass lens (mu = 3/2): 1/f = (1.5 - 1)(2/R) = 1/R => R = f.",
       "Water (mu_w = 4/3) between them forms a biconcave lens: 1/f_w = (4/3 - 1)(-2/R) = -2/(3f).",
@@ -1292,7 +1393,14 @@
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q146_B.png",
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q146_C.webp",
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q146_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-phy-opt-q67",
@@ -1302,10 +1410,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2016 Phase 2 · Q67",
     "yearTag": "NEET 2016 Phase 2",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "The interference pattern is obtained with two coherent light sources of intensity ratio n. In the interference pattern, the ratio will be",
-    "numericalAnswer": "2 sqrt(n) / (n + 1)",
     "solutionSteps": [
       "Let I1 / I2 = n => a1 / a2 = sqrt(n).",
       "I_max = (sqrt(n) + 1)^2, I_min = (sqrt(n) - 1)^2.",
@@ -1319,7 +1426,14 @@
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q148_B.webp",
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q148_C.webp",
       "/neet_pyqs_imgs/paper-2016-NEET_2016_Phase_2_Question_Paper_with_Answer_Key_pdf/q148_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q68",
@@ -1383,10 +1497,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q71",
     "yearTag": "AIPMT 2015 Cancelled Paper",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "For a parallel beam of monochromatic light of wavelength ' ' , diffraction is produced by a single slit whose width 'a' is of the order of the wavelength of the light. If 'D' is the distance of the screen from the slit, the width of the central maxima will be",
-    "numericalAnswer": "2 lambda D / a",
     "solutionSteps": [
       "First minimum on either side is at y = lambda * D / a.",
       "Total linear width of the central maximum = 2 * y = 2 * lambda * D / a.",
@@ -1400,7 +1513,14 @@
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q147_B.webp",
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q147_C.webp",
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Cancelled_Paper_Question_Paper_with_Answer_Key_pdf/q147_D.png"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-phy-opt-q72",
@@ -1436,10 +1556,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2015 Cancelled Paper · Q73",
     "yearTag": "AIPMT 2015 Cancelled Paper",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "The refracting angle of a prism is A, and refractive index of the material of the prism is cot (A/2). The angle of minimum deviation is",
-    "numericalAnswer": "180 deg - 2A",
     "solutionSteps": [
       "Prism formula: mu = sin((A + delta_m)/2) / sin(A/2).",
       "Given mu = cot(A/2) = cos(A/2) / sin(A/2) = sin(90 - A/2) / sin(A/2).",
@@ -1447,7 +1566,14 @@
       "Final Answer: 180 deg - 2A."
     ],
     "hinglishMentorNote": "cot(A/2) ko cos(A/2)/sin(A/2) = sin(90 - A/2)/sin(A/2) likh kar prism formula se compare karo.",
-    "shortcutTrick": "mu = cot(A/2) => delta_m = 180 - 2A."
+    "shortcutTrick": "mu = cot(A/2) => delta_m = 180 - 2A.",
+    "options": [
+      "90o A",
+      "180o+ 2A",
+      "180o 3A",
+      "180o 2A"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-phy-opt-q74",
@@ -1536,10 +1662,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2015 · Q78",
     "yearTag": "AIPMT 2015",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "In an astronomical telescope in normal adjustment a straight black line of length L is drawn on inside part of objective lens. The eye-piece forms a real image of this line. The length of this image is . The magnification of the telescope is",
-    "numericalAnswer": "L / l",
     "solutionSteps": [
       "Treat the black line on the objective as an object at distance u = -(f_o + f_e) from the eyepiece.",
       "Eyepiece magnification m = f_e / (f_e + u) = -f_e / f_o => |m| = l / L = f_e / f_o.",
@@ -1554,7 +1679,14 @@
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q145_B.png",
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q145_C.webp",
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q145_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q79",
@@ -1564,10 +1696,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2015 · Q79",
     "yearTag": "AIPMT 2015",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Two slits in Young's experiment have widths in the ratio 1 : 25. The ratio of intensity at the maxima and minima in the interference pattern, is",
-    "numericalAnswer": "9 : 4",
     "solutionSteps": [
       "Slit width is proportional to intensity: I1 / I2 = 1 / 25 => a1 / a2 = 1 / 5.",
       "I_max / I_min = (a1 + a2)^2 / (a1 - a2)^2 = (1 + 5)^2 / (5 - 1)^2 = 36 / 16 = 9 / 4.",
@@ -1580,7 +1711,14 @@
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q146_B.png",
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q146_C.png",
       "/neet_pyqs_imgs/paper-2015-AIPMT_2015_Question_Paper_with_Answer_Key_pdf/q146_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-phy-opt-q82",
@@ -1695,10 +1833,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2013 · Q87",
     "yearTag": "NEET 2013",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "A plano convex lens fits exactly into a plano concave lens. Their plane surfaces are parallel to each other. If lenses are made of different materials of refractive indices 1 and 2 and R is the radius of curvature of the curved surface of the lenses, then the focal length of the combination is",
-    "numericalAnswer": "R / (mu_1 - mu_2)",
     "solutionSteps": [
       "Plano-convex lens: 1/f1 = (mu1 - 1) / R; Plano-concave lens: 1/f2 = -(mu2 - 1) / R.",
       "1/F = 1/f1 + 1/f2 = (mu1 - mu2) / R.",
@@ -1712,7 +1849,14 @@
       "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q149_B.webp",
       "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q149_C.webp",
       "/neet_pyqs_imgs/paper-2013-NEET_2013_Question_Paper_with_Answer_Key_pdf/q149_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 0
   },
   {
     "id": "neet-phy-opt-q88",
@@ -1833,10 +1977,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2012 Prelims · Q94",
     "yearTag": "AIPMT 2012 Prelims",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "A concave mirror of focal length 1 is placed at a distance of d from a convex lens of focal length 2. A beam of light coming from infinity and falling on this convex lens concave mirror combination returns to infinity. The distance d must equal",
-    "numericalAnswer": "2 f_1 + f_2",
     "solutionSteps": [
       "Parallel rays from infinity focus at the focal point of the convex lens (distance f2 from lens).",
       "For rays to retrace and return to infinity after reflection from concave mirror, they must hit the mirror normally (at its centre of curvature 2*f1) or at its focus.",
@@ -1850,7 +1993,14 @@
       "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q162_B.webp",
       "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q162_C.webp",
       "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q162_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-phy-opt-q95",
@@ -1860,10 +2010,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2012 Prelims · Q95",
     "yearTag": "AIPMT 2012 Prelims",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "The magnifying power of a telescope is 9. When it is adjusted for parallel rays the distance between\nthe objective and eyepiece is 20 cm. The focal length of lenses are",
-    "numericalAnswer": "18 cm, 2 cm",
     "solutionSteps": [
       "Magnifying power M = f_o / f_e = 9 => f_o = 9 * f_e.",
       "Tube length in normal adjustment: L = f_o + f_e = 20 cm.",
@@ -1871,7 +2020,14 @@
       "Final Answer: 18 cm, 2 cm."
     ],
     "hinglishMentorNote": "M = f_o/f_e = 9 aur f_o + f_e = 20 cm; dono equations solve karne par f_o = 18 cm aur f_e = 2 cm aata hai.",
-    "shortcutTrick": "f_o + f_e = 20 and f_o = 9*f_e => f_o = 18 cm, f_e = 2 cm."
+    "shortcutTrick": "f_o + f_e = 20 and f_o = 9*f_e => f_o = 18 cm, f_e = 2 cm.",
+    "options": [
+      "10 cm, 10 cm",
+      "15 cm, 5 cm",
+      "18 cm, 2 cm",
+      "11 cm, 9 cm"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-phy-opt-q96",
@@ -1881,10 +2037,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2012 Prelims · Q96",
     "yearTag": "AIPMT 2012 Prelims",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Electron in hydrogen atom first jumps from third excited state to second excited state and then from second excited to the first excited state. The ratio of the wavelengths 1 : 2 emitted in the two cases is",
-    "numericalAnswer": "20 : 7",
     "solutionSteps": [
       "3rd excited state = n=4 to 2nd excited state = n=3: 1/lambda1 = R(1/9 - 1/16) = 7R / 144.",
       "2nd excited state = n=3 to 1st excited state = n=2: 1/lambda2 = R(1/4 - 1/9) = 5R / 36 = 20R / 144.",
@@ -1898,7 +2053,14 @@
       "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q167_B.webp",
       "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q167_C.png",
       "/neet_pyqs_imgs/paper-2012-AIPMT_2012_Prelims_Question_Paper_with_Answer_Key_pdf/q167_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-phy-opt-q98",
@@ -1908,10 +2070,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2012 Prelims · Q98",
     "yearTag": "AIPMT 2012 Prelims",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Physics If the nuclear radius of 27Al is 3.6 fermi, the approximate nuclear radius of 64Cu in fermi is",
-    "numericalAnswer": "4.8 fermi",
     "solutionSteps": [
       "Nuclear radius R = R0 * A^(1/3).",
       "R_Cu / R_Al = (64 / 27)^(1/3) = 4 / 3.",
@@ -1919,7 +2080,14 @@
       "Final Answer: 4.8 fermi."
     ],
     "hinglishMentorNote": "Radius A^(1/3) ke proportional hota hai; 64 aur 27 ke cube roots 4 aur 3 hain, toh 3.6 * 4/3 = 4.8 fm.",
-    "shortcutTrick": "R2 = R1 * (64/27)^(1/3) = 3.6 * (4/3) = 4.8 fm."
+    "shortcutTrick": "R2 = R1 * (64/27)^(1/3) = 3.6 * (4/3) = 4.8 fm.",
+    "options": [
+      "2.4",
+      "1.2",
+      "4.8",
+      "3.6"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-phy-opt-q99",
@@ -2007,10 +2175,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2009 · Q105",
     "yearTag": "AIPMT 2009",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "See the electrical circuit shown in this figure. Which of the following equations is a correct equation for it ?",
-    "numericalAnswer": "eps1 - (i1 + i2)R - i1 r1 = 0",
     "solutionSteps": [
       "Applying Kirchhoff's Voltage Law (KVL) around the upper closed loop containing R, eps1, and r1:",
       "Current through R is (i1 + i2) and current through r1 is i1.",
@@ -2025,7 +2192,14 @@
       "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q154_B.webp",
       "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q154_C.webp",
       "/neet_pyqs_imgs/paper-2009-AIPMT_2009_Question_Paper_with_Answer_Key_pdf/q154_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 3
   },
   {
     "id": "neet-phy-opt-q109",
@@ -2035,10 +2209,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2008 · Q109",
     "yearTag": "AIPMT 2008",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "An electric kettle takes 4 A current at 220 V. How much time will it take to boil 1 kg of water from\ntemperature 20oC ? The temperature of boiling water is 100oC",
-    "numericalAnswer": "6.3 min",
     "solutionSteps": [
       "Electrical power P = V * I = 220 * 4 = 880 W.",
       "Heat required Q = m c delta_T = 1 kg * 4200 J/(kg K) * (100 - 20) = 336,000 J.",
@@ -2047,7 +2220,14 @@
     ],
     "hinglishMentorNote": "Paani garam karne ki heat Q = m*c*deltaT ko kettle ki power P = V*I se divide karo, time t seconds mein mil jayega.",
     "shortcutTrick": "t = (m * c * delta_T) / (V * I) = 336000 / 880 ≈ 6.3 min.",
-    "promptImage": "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q150_prompt.webp"
+    "promptImage": "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q150_prompt.webp",
+    "options": [
+      "12.6 min",
+      "4.2 min",
+      "6.3 min",
+      "8.4 min"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "neet-phy-opt-q110",
@@ -2057,10 +2237,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official AIPMT 2008 · Q110",
     "yearTag": "AIPMT 2008",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Two thin lenses of focal lengths f1 and f2 are in contact and coaxial. The power of the combination is",
-    "numericalAnswer": "(f1 + f2) / (f1 f2)",
     "solutionSteps": [
       "For two thin lenses in contact, equivalent focal length: 1/F = 1/f1 + 1/f2 = (f1 + f2) / (f1 * f2).",
       "Power P = 1/F = (f1 + f2) / (f1 * f2).",
@@ -2073,7 +2252,14 @@
       "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q160_B.webp",
       "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q160_C.webp",
       "/neet_pyqs_imgs/paper-2008-AIPMT_2008_Question_Paper_with_Answer_Key_pdf/q160_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1
   },
   {
     "id": "neet-phy-opt-q111",
@@ -2135,10 +2321,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2024 (Re-Examination) · Q13",
     "yearTag": "NEET 2024 (Re-Examination)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "A beam of unpolarized light of intensity I0 is passed through a polaroid A, then through another polaroid B, oriented at and finally through another polaroid C, oriented at 45 relative to B as shown. The intensity of emergent light is:",
-    "numericalAnswer": "I₀ / 16",
     "solutionSteps": [
       "After polaroid A, unpolarized light intensity becomes I₁ = I₀ / 2.",
       "Through polaroid B at 60°, I₂ = I₁ cos²(60°) = (I₀ / 2)(1/4) = I₀ / 8.",
@@ -2153,7 +2338,14 @@
       "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_B.png",
       "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_C.png",
       "/neet_pyqs_imgs/paper-2024-NEET_2024__Re_Examination__Question_Paper_with_Answer_Key_pdf/q192_D.webp"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 0
   },
   {
     "id": "neet-phy-waves-shm-q35",
@@ -2163,10 +2355,9 @@
     "chapterName": "Ray & Wave Optics",
     "ncertRef": "Official NEET 2017 · Q35",
     "yearTag": "NEET 2017",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Two polaroids P1 and P2 are placed with their axis perpendicular to each other. Unpolarised light 0 is incident on P1. A third polaroid P3 is kept in between P1 and P2 such that its axis makes an angle 45o with that of P1. The intensity of transmitted light through P2 is",
-    "numericalAnswer": "I₀ / 8",
     "solutionSteps": [
       "After P₁, unpolarised light I₀ becomes I₁ = I₀ / 2.",
       "After P₃ (at 45° to P₁): I₃ = I₁ cos²(45°) = (I₀ / 2)(1/2) = I₀ / 4.",
@@ -2180,6 +2371,13 @@
       "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q151_B.png",
       "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q151_C.webp",
       "/neet_pyqs_imgs/paper-2017-NEET_2017_Question_Paper_with_Answer_Key_pdf/q151_D.png"
-    ]
+    ],
+    "options": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "correctIndex": 1
   }
 ]

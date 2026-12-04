@@ -4181,10 +4181,9 @@
     "chapterName": "Current Electricity & Circuit Devices",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q162",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "For the circuit shown, with 1 = 1.0 , 2 = 2.0 , 1 = 2 V and 2 = 3 = 4 V , the potential difference between the points ' a ' and ' b ' is approximately ( i n V ): (1) 3.3 (2) 2.3 (3) 2.7 (4) 3.7",
-    "numericalAnswer": "1",
+    "prompt": "For the circuit shown, with 1 = 1.0 , 2 = 2.0 , 1 = 2 V and 2 = 3 = 4 V , the potential difference between the points ' a ' and ' b ' is approximately ( i n V ):",
     "solutionSteps": [
       "By Millman's theorem for the parallel battery branches: V_ab = (E1/r1 + E2/r2 + E3/r3) / (1/r1 + 1/r2 + 1/r3).",
       "Substituting E1=2 V, E2=E3=4 V with r1=r3=1 Ω, r2=2 Ω gives V_ab = (2/1 + 4/2 + 4/1) / (1 + 0.5 + 1) = 8/2.5 ≈ 3.3 V.",
@@ -4192,7 +4191,14 @@
     ],
     "hinglishMentorNote": "Parallel branches mein nodal/Millman formula lagakar V_ab ≈ 3.3 V milta hai jo choice (1) hai, isliye answer 1 hai.",
     "shortcutTrick": "V_ab = Σ(E_i/r_i) / Σ(1/r_i) ≈ 3.3 V ⇒ Choice (1) ⇒ Answer: 1.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q017_prompt.webp"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q017_prompt.webp",
+    "options": [
+      "3.3",
+      "2.3",
+      "2.7",
+      "3.7"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-phy-curr-q163",
@@ -4202,17 +4208,23 @@
     "chapterName": "Current Electricity & Circuit Devices",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q163",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A 200 resistor has certain colour code. If one replaced the red colour by green in the code, the new resistance will be: (1) 300 (2) 100 (3) 400 (4) 500",
-    "numericalAnswer": "4",
+    "prompt": "A 200 resistor has certain colour code. If one replaced the red colour by green in the code, the new resistance will be:",
     "solutionSteps": [
       "200 Ω has color code Red (2), Black (0), Brown (×10¹).",
       "Replacing Red (2) with Green (5) changes the first digit from 2 to 5: 50 × 10 = 500 Ω.",
       "500 Ω corresponds to choice (4), so numerical answer = 4."
     ],
     "hinglishMentorNote": "BB ROY Great Britain Very Good Wife se Red = 2 aur Green = 5 hota hai, toh 200 Ω badalkar 500 Ω (choice 4) ban jayega.",
-    "shortcutTrick": "Red(2) → Green(5): 200 Ω → 500 Ω ⇒ Choice (4) ⇒ Answer: 4."
+    "shortcutTrick": "Red(2) → Green(5): 200 Ω → 500 Ω ⇒ Choice (4) ⇒ Answer: 4.",
+    "options": [
+      "300",
+      "100",
+      "400",
+      "500"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-phy-curr-q164",
@@ -4243,17 +4255,23 @@
     "chapterName": "Current Electricity & Circuit Devices",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q165",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "An alternating voltage ( ) = 220 sin 100 volt is applied to a purely resistive load of 50 . The time taken for the current to rise from half of the peak value to the peak value is: (1) 7.21 m s (2) 5 . 25 m s (3) 2.24 m s (4) 3.33 m s",
-    "numericalAnswer": "4",
+    "prompt": "An alternating voltage ( ) = 220 sin 100 volt is applied to a purely resistive load of 50 . The time taken for the current to rise from half of the peak value to the peak value is:",
     "solutionSteps": [
       "Current I(t) = I₀ sin(100π t) rises from I₀/2 (phase π/6) to I₀ (phase π/2).",
       "Phase change Δθ = π/2 - π/6 = π/3.",
       "Time t = Δθ / ω = (π/3) / (100π) = 1/300 s = 3.33 ms (Choice 4 ⇒ Answer: 4)."
     ],
     "hinglishMentorNote": "sin θ = 1/2 (30°) se sin θ = 1 (90°) jaane mein 60° (π/3) lagta hai; ω = 100π se divide karne par 3.33 ms (choice 4) milta hai.",
-    "shortcutTrick": "t = (π/2 - π/6) / (100π) = 1/300 s = 3.33 ms ⇒ Choice (4) ⇒ Answer: 4."
+    "shortcutTrick": "t = (π/2 - π/6) / (100π) = 1/300 s = 3.33 ms ⇒ Choice (4) ⇒ Answer: 4.",
+    "options": [
+      "7.21 m s",
+      "5 . 25 m s",
+      "2.24 m s",
+      "3.33 m s"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-phy-curr-q167",

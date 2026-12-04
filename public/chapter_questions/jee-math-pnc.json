@@ -89,10 +89,9 @@
     "chapterName": "Permutations & Combinations",
     "ncertRef": "Official JEE Main 2003 · Q4",
     "yearTag": "JEE Main 2003",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The number of ways in which 6 men and 5 women can dine at a found table if no two women are to sit together is given by (1) 7 x 5 (2) 6 x 5 (3) 30 (4) 5 x 4 f ' (1) f '' (1) '' f ( x ) = x n f (1) (-1) n f '' (1)",
-    "numericalAnswer": "1",
+    "prompt": "The number of ways in which 6 men and 5 women can dine at a found table if no two women are to sit together is given by",
     "solutionSteps": [
       "First seat 6 men around a round table in (6 - 1)! = 5! ways.",
       "This creates 6 circular gaps between the men.",
@@ -101,7 +100,14 @@
     ],
     "hinglishMentorNote": "Gap method: pehle men ko circular table par bithao (n-1)! = 5! ways mein. Unke beech ke 6 gaps mein 5 women ko bithane ke ⁶P₅ = 6! ways hote hain.",
     "shortcutTrick": "Circular seating gap method: (6 - 1)! × ⁶P₅ = 5! × 6!.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-1-2003/q162_prompt.webp"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-1-2003/q162_prompt.webp",
+    "options": [
+      "7 x 5",
+      "6 x 5",
+      "30",
+      "5 x 4 f ' (1) f '' (1) '' f ( x ) = x n f (1) (-1) n f '' (1)"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-pnc-q5",
@@ -1228,17 +1234,23 @@
     "chapterName": "Permutations & Combinations",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q49",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "All possible numbers are formed using the digits 1 , 1 , 2 , 2 , 2 , 2 , 3 , 4 , 4 taken all at a time. The number of such numbers in which the odd digits occupy even places is (1) 175 (2) 162 (3) 180 (4) 160",
-    "numericalAnswer": "180",
+    "prompt": "All possible numbers are formed using the digits 1 , 1 , 2 , 2 , 2 , 2 , 3 , 4 , 4 taken all at a time. The number of such numbers in which the odd digits occupy even places is",
     "solutionSteps": [
       "Total digits = 9 (odd digits: 1, 1, 3; even/other digits: 2, 2, 2, 2, 4, 4).",
       "Even places available = 4 (positions 2, 4, 6, 8). Ways to place 3 odd digits = C(4, 3) x (3! / 2!) = 4 x 3 = 12.",
       "Remaining 6 digits arranged in 6 places = 6! / (4! x 2!) = 15. Total numbers = 12 x 15 = 180. Final Answer: 180."
     ],
     "hinglishMentorNote": "4 even places mein 3 odd digits (1,1,3) rakhne ke 4C3 x 3!/2! = 12 tarike, aur baaki 6 digits ke 6!/(4!2!) = 15 tarike. Total = 180!",
-    "shortcutTrick": "Place value summation."
+    "shortcutTrick": "Place value summation.",
+    "options": [
+      "175",
+      "162",
+      "180",
+      "160"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "jee-math-pnc-q50",

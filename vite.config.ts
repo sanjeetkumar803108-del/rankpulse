@@ -2,6 +2,12 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
+import {
+  buildQuickPicksPayload,
+  buildTopicBoosterPayload,
+  parseQuickPicks,
+  parseTopicBooster,
+} from './api/topic-booster';
 
 function serveJeePdfsPlugin() {
   return {
@@ -379,14 +385,126 @@ function apiAskDoubtPlugin() {
           sendJson(500, { error: err?.message || 'Internal server error' });
         }
       });
+
+      server.middlewares.use('/api/topic-booster', async (req: any, res: any, next: any) => {
+        if (req.method === 'OPTIONS') {
+          res.writeHead(204, {
+            'Access-Control-Allow-Origin': '*',
+            'Access-Control-Allow-Methods': 'POST, OPTIONS',
+            'Access-Control-Allow-Headers': 'Content-Type',
+          });
+          res.end();
+          return;
+        }
+        if (req.method !== 'POST') {
+          next();
+          return;
+        }
+
+        const envVars = loadLocalEnvVars();
+        const apiKey = (process.env.GEMINI_API_KEY || envVars.GEMINI_API_KEY || '').trim();
+        const model = (process.env.GEMINI_MODEL || envVars.GEMINI_MODEL || 'gemini-3.5-flash-lite').trim();
+
+        const sendJson = (status: number, obj: unknown) => {
+          res.writeHead(status, { 'Content-Type': 'application/json' });
+          res.end(JSON.stringify(obj));
+        };
+
+        if (!apiKey) {
+          sendJson(500, { error: 'GEMINI_API_KEY is missing in .env.local' });
+          return;
+        }
+
+        try {
+          const rawBody = await new Promise<string>((resolve, reject) => {
+            let buf = '';
+            req.on('data', (chunk: Buffer) => {
+              buf += chunk.toString('utf-8');
+            });
+            req.on('end', () => resolve(buf));
+            req.on('error', reject);
+          });
+
+          const body = JSON.parse(rawBody || '{}');
+          const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+          if (body.mode === 'suggest_picks') {
+            if (!Array.isArray(body.wrongItems) || body.wrongItems.length === 0) {
+              sendJson(200, { picks: [], model });
+              return;
+            }
+            const upstream = await fetch(endpoint, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(buildQuickPicksPayload(body)),
+              signal: AbortSignal.timeout(15000),
+            });
+            const data: any = await upstream.json();
+            if (!upstream.ok) {
+              sendJson(upstream.status, { error: data?.error?.message || 'Gemini API request failed.' });
+              return;
+            }
+            const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim() || '';
+            sendJson(200, { picks: parseQuickPicks(rawText), model });
+            return;
+          }
+
+          const topic = String(body.topic ?? '').trim();
+          if (topic.length < 2) {
+            sendJson(400, { error: 'Please enter a topic or chapter name.' });
+            return;
+          }
+
+          const validChapterIds = new Set<string>(
+            Array.isArray(body.availableChapters) ? body.availableChapters.map((c: any) => c.id) : []
+          );
+
+          const upstream = await fetch(endpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(buildTopicBoosterPayload(body)),
+            signal: AbortSignal.timeout(22000),
+          });
+
+          const data: any = await upstream.json();
+          if (!upstream.ok) {
+            sendJson(upstream.status, { error: data?.error?.message || 'Gemini API request failed.' });
+            return;
+          }
+
+          const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+          if (!rawText) {
+            sendJson(502, { error: 'Empty AI response' });
+            return;
+          }
+
+          const parsed = parseTopicBooster(rawText, topic, validChapterIds);
+          if (!parsed) {
+            sendJson(502, { error: 'Could not parse AI topic pack. Please retry.' });
+            return;
+          }
+
+          sendJson(200, { ...parsed, model });
+        } catch (err: any) {
+          sendJson(500, { error: err?.message || 'Internal server error' });
+        }
+      });
     },
   };
 }
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
   plugins: [react(), serveJeePdfsPlugin(), apiAskDoubtPlugin()],
+  esbuild:
+    command === 'build'
+      ? {
+          drop: ['console', 'debugger'],
+          legalComments: 'none',
+        }
+      : undefined,
   build: {
     emptyOutDir: true,
+    sourcemap: false,
     chunkSizeWarningLimit: 2500,
   },
   server: {
@@ -403,4 +521,4 @@ export default defineConfig({
       ],
     },
   },
-});
+}));

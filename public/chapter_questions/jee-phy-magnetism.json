@@ -472,17 +472,23 @@
     "chapterName": "Moving Charges & Magnetism",
     "ncertRef": "Official JEE Main 2009 · Q19",
     "yearTag": "JEE Main 2009",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The magnitude of the magnetic field ( B ) due to loop ABCD at the origin ( O ) is u (1) zero (2) 0 ( b - a ) 24 ab u (3) 0 I u 4 pi [ b - a (4) o ab ] 4 pi [ 2( b - a ) + pi 3 ( a + b ) ]",
-    "numericalAnswer": "2",
+    "prompt": "The magnitude of the magnetic field ( B ) due to loop ABCD at the origin ( O ) is u",
     "solutionSteps": [
       "For two concentric circular arcs of radii a and b subtending angle θ = π/6 (30°) with opposite currents:",
       "B = (μ₀ I θ / 4π)(1/a - 1/b) = (μ₀ I / 24)(b - a)/(ab).",
       "This matches expression (2)."
     ],
     "hinglishMentorNote": "Concentric arcs opposite sense mein field banate hain, isliye net field dono arcs ke fields ka difference hoga.",
-    "shortcutTrick": "B_arc = (μ₀ I θ)/(4πr); net B = (μ₀ I θ / 4π)(1/a - 1/b)"
+    "shortcutTrick": "B_arc = (μ₀ I θ)/(4πr); net B = (μ₀ I θ / 4π)(1/a - 1/b)",
+    "options": [
+      "zero",
+      "0 ( b - a ) 24 ab u",
+      "0 I u 4 pi [ b - a",
+      "o ab ] 4 pi [ 2( b - a ) + pi 3 ( a + b ) ]"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "jee-phy-magnetism-q20",
@@ -1548,16 +1554,22 @@
     "chapterName": "Moving Charges & Magnetism",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q60",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A circular coil having N turns and radius r carries a current I . It is held in the X Z plane in a magnetic field B ^ i . The torque on the coil due to the magnetic field is: (1) B pi r 2 I N (2) B r 2 I (3) B pi r 2 I (4) Z e r o pi N N",
-    "numericalAnswer": "1",
+    "prompt": "A circular coil having N turns and radius r carries a current I . It is held in the X Z plane in a magnetic field B ^ i . The torque on the coil due to the magnetic field is:",
     "solutionSteps": [
       "Coil lies in XZ-plane, so its area vector A is along ±ĵ, perpendicular to B = B î (θ = 90°).",
       "Torque τ = N I A B sin 90° = B π r² I N, which corresponds to choice (1)."
     ],
     "hinglishMentorNote": "XZ-plane ke coil ka normal y-axis par hoga aur field x-axis par—angle 90° hone se torque maximum (NIAB) hoga.",
-    "shortcutTrick": "Plane ∥ B ⇒ θ_normal = 90° ⇒ τ = N I (πr²) B"
+    "shortcutTrick": "Plane ∥ B ⇒ θ_normal = 90° ⇒ τ = N I (πr²) B",
+    "options": [
+      "B pi r 2 I N",
+      "B r 2 I",
+      "B pi r 2 I",
+      "Z e r o pi N N"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-phy-magnetism-q61",

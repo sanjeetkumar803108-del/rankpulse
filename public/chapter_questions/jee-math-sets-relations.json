@@ -5264,17 +5264,23 @@
     "chapterName": "Sets, Relations & Functions",
     "ncertRef": "Official JEE Main 2015 (10 Apr Online) · Q207",
     "yearTag": "JEE Main 2015 (10 Apr Online)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "For x > 0, let f ( x ) = 1 1+ t dt . Then f ( x ) + f ( x 1 ) is equal to (1) 1 2 2 (log x ) (2) log x (3) 1 2 4 log x 2 (4) 1 4 (log x )",
-    "numericalAnswer": "1",
+    "prompt": "For x > 0, let f ( x ) = 1 1+ t dt . Then f ( x ) + f ( x 1 ) is equal to",
     "solutionSteps": [
       "Here $f(x) = \\int_1^x \\frac{\\ln t}{1+t}\\,dt$. Replace $x$ by $1/x$ and substitute $t = 1/u$ ($dt = -du/u^2$): $f(1/x) = \\int_1^x \\frac{-\\ln u}{1 + 1/u}\\left(-\\frac{du}{u^2}\\right) = \\int_1^x \\frac{\\ln u}{u(u+1)}\\,du$.",
       "Add the two integrals: $f(x) + f(1/x) = \\int_1^x \\ln t\\left(\\frac{1}{1+t} + \\frac{1}{t(1+t)}\\right)dt = \\int_1^x \\frac{\\ln t}{t}\\,dt$.",
       "Put $\\ln t = z \\implies \\frac{1}{2}(\\ln x)^2$, which is choice (1), matching numerical answer 1."
     ],
     "hinglishMentorNote": "Integral mein $f(x) + f(1/x)$ dikhte hi $t = 1/u$ substitution try karo—denominator $u(1+u)$ banega aur partial fraction jaisa combine hoke $\\frac{\\ln t}{t}$ de dega!",
-    "shortcutTrick": "For $f(x) = \\int_1^x g(t)\\,dt$, test $t \\to 1/u$ in $f(1/x)$ so limits $[1, x]$ align."
+    "shortcutTrick": "For $f(x) = \\int_1^x g(t)\\,dt$, test $t \\to 1/u$ in $f(1/x)$ so limits $[1, x]$ align.",
+    "options": [
+      "1 2 2 (log x )",
+      "log x",
+      "1 2 4 log x 2",
+      "1 4 (log x )"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-sets-relations-q209",
@@ -6519,17 +6525,23 @@
     "chapterName": "Sets, Relations & Functions",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q258",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of the solutions of the equation - 2 + - 4 + 2 = 0 , > 0 is equal to (1) 10 (2) 9 (3) 12 (4) 4",
-    "numericalAnswer": "1",
+    "prompt": "The sum of the solutions of the equation - 2 + - 4 + 2 = 0 , > 0 is equal to",
     "solutionSteps": [
       "Let $t = \\sqrt{x} > 0$ in $|\\sqrt{x} - 2| + \\sqrt{x}(\\sqrt{x} - 4) + 2 = 0$, giving $|t - 2| + t^2 - 4t + 2 = 0$.",
       "For $t \\ge 2$: $(t - 2) + t^2 - 4t + 2 = t^2 - 3t = 0 \\implies t = 3$ ($x = 9$, since $t > 0$).",
       "For $0 < t < 2$: $(2 - t) + t^2 - 4t + 2 = t^2 - 5t + 4 = (t-1)(t-4) = 0 \\implies t = 1$ ($x = 1$, rejecting $t=4$). Sum of solutions $= 9 + 1 = 10$, which is choice (1), matching numerical answer 1."
     ],
     "hinglishMentorNote": "Bhai, $t = \\sqrt{x}$ ke solutions $t = 1, 3$ aane ke baad unka sum $1 + 3 = 4$ mat mark kar dena—question ne $x$ ke solutions ($x = t^2 = 1, 9$) ka sum maanga hai!",
-    "shortcutTrick": "Substitute $t = \\sqrt{x} > 0$, solve for valid $t$ in each modulus branch, then sum $t^2$."
+    "shortcutTrick": "Substitute $t = \\sqrt{x} > 0$, solve for valid $t$ in each modulus branch, then sum $t^2$.",
+    "options": [
+      "10",
+      "9",
+      "12",
+      "4"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-sets-relations-q259",
@@ -6539,17 +6551,23 @@
     "chapterName": "Sets, Relations & Functions",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q259",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The sum of all natural numbers such that 100 < < 200 and . . . 91 , > 1 is (1) 3203 (2) 3221 (3) 3121 (4) 3303",
-    "numericalAnswer": "3",
+    "prompt": "The sum of all natural numbers such that 100 < < 200 and . . . 91 , > 1 is",
     "solutionSteps": [
       "Factor $91 = 7 \\times 13$. For $\\gcd(n, 91) > 1$ with $100 < n < 200$, $n$ must be a multiple of $7$ or $13$.",
       "Sum of multiples of $7$ in $[105, 196]$ ($14$ terms): $\\frac{14}{2}(105 + 196) = 2107$. Sum of multiples of $13$ in $[104, 195]$ ($8$ terms): $\\frac{8}{2}(104 + 195) = 1196$.",
       "Subtract the double-counted multiple of $91$ ($182$): $2107 + 1196 - 182 = 3121$, which is choice (3), matching numerical answer 3."
     ],
     "hinglishMentorNote": "HCF$(n, 91) > 1$ ka matlab $91 = 7 \\times 13$ ke prime factors $7$ ya $13$ se divisibility hai—Inclusion-Exclusion lagate waqt $91 \\times 2 = 182$ minus karna mat bhoolna!",
-    "shortcutTrick": "Sum $= S_7 + S_{13} - S_{91}$ over $101 \\le n \\le 199$ using AP sum $\\frac{k}{2}(\\text{first} + \\text{last})$."
+    "shortcutTrick": "Sum $= S_7 + S_{13} - S_{91}$ over $101 \\le n \\le 199$ using AP sum $\\frac{k}{2}(\\text{first} + \\text{last})$.",
+    "options": [
+      "3203",
+      "3221",
+      "3121",
+      "3303"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "jee-math-sets-relations-q260",
@@ -6559,17 +6577,23 @@
     "chapterName": "Sets, Relations & Functions",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q260",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let 0,0 and 0,1 be two fixed points. Then, the locus of a point such that the perimeter of is 4 is (1) 8 2 + 9 2 - 9 = 18 (2) 9 2 - 8 2 + 8 = 16 (3) 8 2 - 9 2 + 9 = 18 (4) 9 2 + 8 2 - 8 = 16",
-    "numericalAnswer": "4",
+    "prompt": "Let 0,0 and 0,1 be two fixed points. Then, the locus of a point such that the perimeter of is 4 is",
     "solutionSteps": [
       "Given fixed points $O(0, 0)$ and $A(0, 1)$, base $OA = 1$. Perimeter $PO + PA + OA = 4 \\implies PO + PA = 3$ (an ellipse with foci $O, A$).",
       "Here $2a = 3 \\implies a = \\frac{3}{2}$, distance between foci $2c = 1 \\implies c = \\frac{1}{2}$, so $b^2 = a^2 - c^2 = \\frac{9}{4} - \\frac{1}{4} = 2$.",
       "Centered at $(0, 1/2)$ with major axis along $y$-axis: $\\frac{x^2}{2} + \\frac{(y - 1/2)^2}{9/4} = 1 \\implies 9x^2 + 8y^2 - 8y = 16$, which is choice (4), matching numerical answer 4."
     ],
     "hinglishMentorNote": "$PA + PB = \\text{constant} > AB$ dekhte hi samajh jao ki ye ellipse hai jiske foci $(0,0)$ aur $(0,1)$ hain—do baar squaring karne se better center $(0, 1/2)$ aur $a, b$ se seedha equation likho!",
-    "shortcutTrick": "$PO + PA = 2a$ with foci $(0,0), (0,1)$ gives ellipse $\\frac{x^2}{a^2 - 1/4} + \\frac{(y - 1/2)^2}{a^2} = 1$."
+    "shortcutTrick": "$PO + PA = 2a$ with foci $(0,0), (0,1)$ gives ellipse $\\frac{x^2}{a^2 - 1/4} + \\frac{(y - 1/2)^2}{a^2} = 1$.",
+    "options": [
+      "8 2 + 9 2 - 9 = 18",
+      "9 2 - 8 2 + 8 = 16",
+      "8 2 - 9 2 + 9 = 18",
+      "9 2 + 8 2 - 8 = 16"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-math-sets-relations-q261",
@@ -6579,17 +6603,23 @@
     "chapterName": "Sets, Relations & Functions",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q261",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "l i m s i n equals -> 0 2 - 1 + c o s (1) 4 2 (2) 2 2 (3) 2 (4) 4",
-    "numericalAnswer": "1",
+    "prompt": "l i m s i n equals -> 0 2 - 1 + c o s",
     "solutionSteps": [
       "Evaluate $\\lim_{x \\to 0} \\frac{\\sin^2 x}{\\sqrt{2} - \\sqrt{1 + \\cos x}}$ by rationalizing the denominator: multiply top and bottom by $\\sqrt{2} + \\sqrt{1 + \\cos x}$.",
       "The denominator becomes $2 - (1 + \\cos x) = 1 - \\cos x = 2\\sin^2(x/2)$.",
       "Take the limit: $\\lim_{x \\to 0} \\frac{\\sin^2 x}{2\\sin^2(x/2)} \\cdot (\\sqrt{2} + \\sqrt{1 + \\cos x}) = \\frac{1}{2}\\cdot 4 \\cdot (2\\sqrt{2}) = 4\\sqrt{2}$, which is choice (1), matching numerical answer 1."
     ],
     "hinglishMentorNote": "$\\sqrt{2} - \\sqrt{1+\\cos x}$ ko rationalize karte hi denominator $1 - \\cos x \\approx x^2/2$ ban jata hai aur numerator $\\sin^2 x \\approx x^2$ se seedha cancel ho jata hai!",
-    "shortcutTrick": "Use $\\sin x \\sim x$ and $1 - \\cos x \\sim \\frac{x^2}{2}$ after rationalizing $\\sqrt{2} - \\sqrt{1+\\cos x}$."
+    "shortcutTrick": "Use $\\sin x \\sim x$ and $1 - \\cos x \\sim \\frac{x^2}{2}$ after rationalizing $\\sqrt{2} - \\sqrt{1+\\cos x}$.",
+    "options": [
+      "4 2",
+      "2 2",
+      "2",
+      "4"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-sets-relations-q262",
@@ -6619,17 +6649,23 @@
     "chapterName": "Sets, Relations & Functions",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q263",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Let and be two non-null events such that . Then, which of the following statements is always correct? (1) | >= (2) | = - (3) | <= (4) | = 1",
-    "numericalAnswer": "1",
+    "prompt": "Let and be two non-null events such that . Then, which of the following statements is always correct?",
     "solutionSteps": [
       "Given non-null events $A, B$ with $A \\subset B$, their intersection is $A \\cap B = A$.",
       "By conditional probability definition, $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{P(A)}{P(B)}$.",
       "Since $0 < P(B) \\le 1$, dividing $P(A)$ by $P(B)$ gives $\\frac{P(A)}{P(B)} \\ge P(A) \\implies P(A \\mid B) \\ge P(A)$, which is choice (1), matching numerical answer 1."
     ],
     "hinglishMentorNote": "Agar $A \\subset B$ hai toh $B$ ke hone par $A$ ke hone ka chance kabhi ghat nahi sakta—kyunki sample space shrink hokar $B$ ($P(B) \\le 1$) ho gaya hai, isliye $P(A\\mid B) \\ge P(A)$!",
-    "shortcutTrick": "$A \\subset B \\implies P(A \\mid B) = \\frac{P(A)}{P(B)} \\ge P(A)$ since $0 < P(B) \\le 1$."
+    "shortcutTrick": "$A \\subset B \\implies P(A \\mid B) = \\frac{P(A)}{P(B)} \\ge P(A)$ since $0 < P(B) \\le 1$.",
+    "options": [
+      "| >=",
+      "| = -",
+      "| <=",
+      "| = 1"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-sets-relations-q264",
@@ -8876,10 +8912,9 @@
     "chapterName": "Sets, Relations & Functions",
     "ncertRef": "Official JEE Main 2020 (02 Sep Shift 2) · Q348",
     "yearTag": "JEE Main 2020 (02 Sep Shift 2)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
     "prompt": "Let [ t ] denote the greatest integer less than or equal to t . Then the value of 1 |2 x - [3 x ]| dx is",
-    "numericalAnswer": "1",
     "solutionSteps": [
       "Evaluate the definite integral int_1^2 |2x - [3x]| dx by splitting [1, 2] where [3x] jumps: 1, 4/3, 5/3, 2.",
       "On [1, 4/3): [3x] = 3 and 2x < 8/3 < 3 => int_1^{4/3} (3 - 2x) dx = [3x - x^2]_1^{4/3} = 20/9 - 2 = 2/9.",
@@ -8893,7 +8928,14 @@
       "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt1.webp",
       "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt2.webp",
       "/jee_main_pyqs_imgs/jee-main-100-2022/q75-opt3.webp"
-    ]
+    ],
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-math-sets-relations-q349",

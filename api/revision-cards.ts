@@ -1,3 +1,5 @@
+import { applyApiSecurity } from './_security';
+
 interface MistakeSnapshotInput {
   questionId: string;
   subject: string;
@@ -40,8 +42,9 @@ function buildRevisionCardsPayload(body: RevisionCardsRequestBody) {
     .join('\n');
 
   const systemText = [
-    `You are an expert ${track} mentor building personalized Rapid Revision Flashcards for ${studentName} based on their REAL saved mistakes.`,
-    `Generate up to 6 high-impact revision cards targeting the exact weak topics and mistake reasons shown below.`,
+    `You are an expert ${track} mentor building NON-REPETITIVE Concept & Formula Cheat-Sheet Cards for ${studentName} based on their weak chapters and mistake patterns.`,
+    `CRITICAL RULE: NEVER copy or repeat the raw PYQ question text. The student already has a Mistake Bank for old questions. Instead, group mistakes by chapter/concept and create crisp 1-minute revision cheat-sheets.`,
+    `Generate up to 6 high-impact concept cheat-sheet cards targeting the exact weak chapters and mistake reasons shown below.`,
     `Write in crisp, exam-focused Hinglish (easy Hindi in English script + standard English scientific terms).`,
     ``,
     `Format your reply STRICTLY as repeated [CARD] blocks with these exact field prefixes (no JSON, no markdown headings, no **bold**):`,
@@ -49,9 +52,9 @@ function buildRevisionCardsPayload(body: RevisionCardsRequestBody) {
     `SUBJECT: Physics | Chemistry | Mathematics | Biology`,
     `CHAPTER: <exact chapter name>`,
     `REASON: <Silly Mistake | Forgot Formula | Weak Concept | Time Pressure>`,
-    `FRONT: <short question/trap prompt the student should recall>`,
-    `FORMULA: <exact governing formula, equation, reaction, or NCERT rule in clean $...$ LaTeX>`,
-    `TRAP: <why students lose -1 mark here & what to watch out for>`,
+    `FRONT: <short 3-7 word micro-concept title, e.g. Banking of Roads & Friction Limit>`,
+    `FORMULA: <2-3 core formulas, reactions, or NCERT facts separated by " || " in clean $...$ LaTeX>`,
+    `TRAP: <why students lose -1 mark here & what NCERT/NTA trap to watch out for>`,
     `TRICK: <1-line Hinglish memory trick or exam shortcut>`,
     ``,
     `Strict formatting rules:`,
@@ -119,12 +122,7 @@ function parseRevisionCards(rawText: string): AiRevisionCard[] {
 }
 
 export default async function handler(req: any, res: any) {
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
-
-  if (req.method === 'OPTIONS') return res.status(204).end();
-  if (req.method !== 'POST') return res.status(405).json({ error: 'Method not allowed' });
+  if (applyApiSecurity(req, res)) return;
 
   const apiKey = process.env.GEMINI_API_KEY?.trim();
   const model = process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite';

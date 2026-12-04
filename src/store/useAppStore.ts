@@ -19,6 +19,7 @@ import {
   ExamAttempt,
   ExamTrack,
   LiveExamMeta,
+  MistakeEntry,
   MistakeReason,
   MixedSet,
   OwnerContentState,
@@ -30,6 +31,89 @@ import { checkNumericalAnswer } from '../utils/numericalAnswer';
 
 const STORAGE_KEY = 'rankpulse_state_v2';
 const OWNER_STORAGE_KEY = 'rankpulse_owner_v2';
+
+const EPHEMERAL_CACHE_PREFIXES = [
+  'rankpulse_recovery_notes_',
+  'rankpulse_recovery_plan_',
+  'rankpulse_quick_picks_v1',
+  'rankpulse_revision_cards_',
+];
+
+function pruneEphemeralCaches(): void {
+  try {
+    const keysToRemove: string[] = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && EPHEMERAL_CACHE_PREFIXES.some((prefix) => k.startsWith(prefix))) {
+        keysToRemove.push(k);
+      }
+    }
+    for (const k of keysToRemove) {
+      localStorage.removeItem(k);
+    }
+  } catch {
+    // Ignore storage enumeration errors
+  }
+}
+
+function compactQuestion(q: Question): Question {
+  const steps = Array.isArray(q.solutionSteps) ? q.solutionSteps.slice(0, 2).map((s) => s.slice(0, 200)) : [];
+  return {
+    ...q,
+    solutionSteps: steps,
+    hinglishMentorNote: q.hinglishMentorNote ? q.hinglishMentorNote.slice(0, 200) : '',
+    shortcutTrick: q.shortcutTrick ? q.shortcutTrick.slice(0, 200) : '',
+  };
+}
+
+function compactStateForQuota(state: AppState): AppState {
+  const compactedAttempts = state.attempts.map((a, idx) =>
+    idx >= 25 && a.mistakeSummaries ? { ...a, mistakeSummaries: undefined } : a
+  );
+  const compactedMistakes: Record<string, MistakeEntry> = {};
+  for (const [id, entry] of Object.entries(state.mistakes)) {
+    compactedMistakes[id] = entry.question
+      ? { ...entry, question: compactQuestion(entry.question) }
+      : entry;
+  }
+  const compactedBookmarkQuestions: Record<string, Question> = {};
+  for (const [id, q] of Object.entries(state.bookmarkQuestions ?? {})) {
+    compactedBookmarkQuestions[id] = compactQuestion(q);
+  }
+  return {
+    ...state,
+    attempts: compactedAttempts,
+    mistakes: compactedMistakes,
+    bookmarkQuestions: compactedBookmarkQuestions,
+  };
+}
+
+function safePersistAppState(state: AppState): void {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    localStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify(state.ownerContent));
+    return;
+  } catch {
+    // QuotaExceededError or transient storage error — prune ephemeral AI caches first
+  }
+
+  pruneEphemeralCaches();
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    localStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify(state.ownerContent));
+    return;
+  } catch {
+    // Still near quota — compact verbose explanations and old mistake summaries
+  }
+
+  try {
+    const compacted = compactStateForQuota(state);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(compacted));
+    localStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify(state.ownerContent));
+  } catch {
+    // Final fallback: localStorage completely full; cloudSync continues preserving user data
+  }
+}
 
 function getLocalDateKey(date = new Date()): string {
   const y = date.getFullYear();
@@ -155,7 +239,8 @@ function loadInitialState(): AppState {
       isAuthenticated: parsed.isAuthenticated ?? true,
       track: normalizedTrack,
       theme: finalTheme,
-      streakDays: parsed.streakDays && parsed.streakDays !== 7 ? parsed.streakDays : 0,
+      streakDays:
+        typeof parsed.streakDays === 'number' && parsed.streakDays >= 0 ? parsed.streakDays : 0,
       mistakes: parsed.mistakes ?? {},
       attempts: sanitizedAttempts,
       bookmarks: (parsed.bookmarks ?? []).filter((b) => !['nq5', 'nq9'].includes(b)),
@@ -195,7 +280,7 @@ export function useAppStore() {
       const key = getCloudUserKey(fbUser.email);
       if (!key || cloudHydratedForRef.current === key) return;
       cloudHydratedForRef.current = key;
-      loadCloudState(key).then((remote) => {
+      loadCloudState(key, fbUser.email).then((remote) => {
         if (!remote) return;
         setState((prev) => mergeCloudAndLocalState(prev, remote));
       });
@@ -209,7 +294,7 @@ export function useAppStore() {
     if (!key) return;
     if (cloudHydratedForRef.current !== key) {
       cloudHydratedForRef.current = key;
-      loadCloudState(key).then((remote) => {
+      loadCloudState(key, state.userEmail).then((remote) => {
         if (remote) {
           setState((prev) => mergeCloudAndLocalState(prev, remote));
         } else {
@@ -236,12 +321,7 @@ export function useAppStore() {
       skipNextPersistRef.current = false;
       return;
     }
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      localStorage.setItem(OWNER_STORAGE_KEY, JSON.stringify(state.ownerContent));
-    } catch {
-      // Ignore quota errors
-    }
+    safePersistAppState(state);
   }, [state]);
 
   useEffect(() => {
@@ -464,11 +544,30 @@ export function useAppStore() {
     });
   }, []);
 
-  const clearAllMistakes = useCallback(() => {
-    setState((prev) => ({
-      ...prev,
-      mistakes: {},
-    }));
+  const clearAllMistakes = useCallback((track?: ExamTrack) => {
+    setState((prev) => {
+      if (!track) {
+        return {
+          ...prev,
+          mistakes: {},
+        };
+      }
+      const remaining: AppState['mistakes'] = {};
+      Object.entries(prev.mistakes).forEach(([qId, entry]) => {
+        const belongsToTrack = entry.question?.track
+          ? entry.question.track === track
+          : track === 'NEET'
+            ? entry.subject !== 'Mathematics' && !entry.chapterId?.startsWith('jee-')
+            : entry.subject !== 'Biology' && !entry.chapterId?.startsWith('neet-');
+        if (!belongsToTrack) {
+          remaining[qId] = entry;
+        }
+      });
+      return {
+        ...prev,
+        mistakes: remaining,
+      };
+    });
   }, []);
 
   const submitLiveExam = useCallback(

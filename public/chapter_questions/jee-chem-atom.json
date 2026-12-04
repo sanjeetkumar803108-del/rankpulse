@@ -1209,10 +1209,9 @@
     "chapterName": "Structure of Atom",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q50",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The quantum number of four electrons are given below: I . n = 4 , l = 2 , m l = - 2 , m s = - 1 / 2 I I . n = 3 , l = 2 , m l = 1 , m s = + 1 / 2 I I I . n = 4 , l = 1 , m l = 0 , m s = + 1 / 2 I V . n = 3 , l = 1 , m l = 1 , m s = - 1 / 2 The correct order of their increasing energies will be: (1) I < I I I < I I < I V (2) I V < I I < I I I < I (3) I < I I < I I I < I I (4) I V < I I I < I I < I",
-    "numericalAnswer": "2",
+    "prompt": "The quantum number of four electrons are given below: I . n = 4 , l = 2 , m l = - 2 , m s = - 1 / 2 I I . n = 3 , l = 2 , m l = 1 , m s = + 1 / 2 I I I . n = 4 , l = 1 , m l = 0 , m s = + 1 / 2 I V . n = 3 , l = 1 , m l = 1 , m s = - 1 / 2 The correct order of their increasing energies will be:",
     "solutionSteps": [
       "Compute $(n + l)$ for each electron: I ($4+2=6$), II ($3+2=5$), III ($4+1=5$), IV ($3+1=4$).",
       "Between II and III (both $n+l=5$), II has smaller $n$ ($n=3$), so II $<$ III.",
@@ -1220,7 +1219,14 @@
     ],
     "hinglishMentorNote": "$(n+l)$ rule lagao: IV ($4$) $<$ II ($5, n=3$) $<$ III ($5, n=4$) $<$ I ($6$).",
     "shortcutTrick": "Order: IV $<$ II $<$ III $<$ I $\\Rightarrow$ Option (2).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q031_prompt.webp"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q031_prompt.webp",
+    "options": [
+      "I < I I I < I I < I V",
+      "I V < I I < I I I < I",
+      "I < I I < I I I < I I",
+      "I V < I I I < I I < I"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "jee-chem-atom-q51",
@@ -1230,17 +1236,23 @@
     "chapterName": "Structure of Atom",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q51",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The size of the iso-electronic species C l - , Ar and C a 2 + is affected by: (1) nuclear charge (2) azimuthal quantum (3) electron -electron (4) Principal quantum number of valence interaction in the outer number of valence shell orbitals shell",
-    "numericalAnswer": "1",
+    "prompt": "The size of the iso-electronic species C l - , Ar and C a 2 + is affected by:",
     "solutionSteps": [
       "Isoelectronic species ($Cl^-, Ar, Ca^{2+}$) have the same number of electrons ($18$) and the same valence shell ($n=3$).",
       "As nuclear charge ($Z$) increases ($17 \\to 18 \\to 20$), the nucleus pulls electrons more strongly, decreasing ionic/atomic size.",
       "Hence, size is primarily governed by nuclear charge."
     ],
     "hinglishMentorNote": "Isoelectronic species mein electrons same hote hain, isliye size sirf nuclear charge (protons) ke badhne se ghat-ta hai.",
-    "shortcutTrick": "Isoelectronic size $\\propto \\frac{1}{\\text{Nuclear charge }(Z)}$."
+    "shortcutTrick": "Isoelectronic size $\\propto \\frac{1}{\\text{Nuclear charge }(Z)}$.",
+    "options": [
+      "nuclear charge",
+      "azimuthal quantum",
+      "electron -electron",
+      "Principal quantum number of valence interaction in the outer number of valence shell orbitals shell"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-chem-atom-q52",

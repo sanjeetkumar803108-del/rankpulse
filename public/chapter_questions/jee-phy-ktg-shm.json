@@ -2363,17 +2363,23 @@
     "chapterName": "Kinetic Theory of Gases & Oscillations (SHM)",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q95",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The bob of a simple pendulum has mass 2 g and a charge of 5.0 u C . It is at rest in a uniform horizontal electric field of intensity 2000 V / m At equilibrium, the angle that the pendulum makes with the vertical is: t a k e g = 10 m / s 2 (1) t a n - 1 0.2 (2) t a n - 1 2.0 (3) t a n - 1 0.5 (4) t a n - 1 5.0",
-    "numericalAnswer": "3",
+    "prompt": "The bob of a simple pendulum has mass 2 g and a charge of 5.0 u C . It is at rest in a uniform horizontal electric field of intensity 2000 V / m At equilibrium, the angle that the pendulum makes with the vertical is: t a k e g = 10 m / s 2",
     "solutionSteps": [
       "At equilibrium, tan θ = qE / (mg).",
       "tan θ = (5 × 10⁻⁶ × 2000) / (2 × 10⁻³ × 10) = 10⁻² / (2 × 10⁻²) = 0.5.",
       "θ = tan⁻¹(0.5), which is sub-option (3). Answer: 3."
     ],
     "hinglishMentorNote": "Horizontal electric force qE aur downward weight mg ka ratio tan θ deta hai.",
-    "shortcutTrick": "tan θ = qE/(mg) = 0.01 / 0.02 = 0.5 ⇒ option (3)."
+    "shortcutTrick": "tan θ = qE/(mg) = 0.01 / 0.02 = 0.5 ⇒ option (3).",
+    "options": [
+      "t a n - 1 0.2",
+      "t a n - 1 2.0",
+      "t a n - 1 0.5",
+      "t a n - 1 5.0"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "jee-phy-ktg-shm-q96",
@@ -2383,10 +2389,9 @@
     "chapterName": "Kinetic Theory of Gases & Oscillations (SHM)",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q96",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A thin strip 10 c m long is on a U shaped wire of negligible resistance and it is connected to a spring of spring constant 0.5 N m - 1 (see figure). The assembly is kept in a uniform magnetic field of 0.1 T . If the strip is pulled from its equilibrium position and released, the number of oscillations it performs before its amplitude decreases by a factor of e is N . If the mass of the strip is 50 grams, its resistance 10 and air drag negligible, N will be close to: (1) 1000 (2) 5000 (3) 10000 (4) 50000",
-    "numericalAnswer": "2",
+    "prompt": "A thin strip 10 c m long is on a U shaped wire of negligible resistance and it is connected to a spring of spring constant 0.5 N m - 1 (see figure). The assembly is kept in a uniform magnetic field of 0.1 T . If the strip is pulled from its equilibrium position and released, the number of oscillations it performs before its amplitude decreases by a factor of e is N . If the mass of the strip is 50 grams, its resistance 10 and air drag negligible, N will be close to:",
     "solutionSteps": [
       "Induced emf e = Blv causes damping force F = Bil = B²l²v/R, so damping constant b = B²l²/R = (0.1×0.1)²/10 = 10⁻⁵ kg/s.",
       "Amplitude drops by 1/e in τ = 2m/b = 2(0.05)/10⁻⁵ = 10⁴ s; time period T = 2π√(m/k) = 2π√(0.05/0.5) ≈ 2 s.",
@@ -2394,7 +2399,14 @@
     ],
     "hinglishMentorNote": "Magnetic damping force B²l²v/R se τ = 2mR/(B²l²) = 10⁴ s milta hai; T ≈ 2 s se divide karne par 5000 oscillations aati hain.",
     "shortcutTrick": "N = τ/T = (2mR/(B²l²)) / (2π√(m/k)) ≈ 5000 ⇒ option (2).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q020_prompt.webp"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q020_prompt.webp",
+    "options": [
+      "1000",
+      "5000",
+      "10000",
+      "50000"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "jee-phy-ktg-shm-q97",

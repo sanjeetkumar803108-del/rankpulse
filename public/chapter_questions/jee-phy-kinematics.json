@@ -6673,10 +6673,9 @@
     "chapterName": "Kinematics (Motion in 1D & 2D)",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q256",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Ship A is sailing towards north-east with velocity) = 30 i + 50 j km h - 1 where i points east and j , north. The ship B is at a distance of 80 k m east and 150 k m north of Ship A and is sailing towards the west at 10 k m h - 1 . A will be at the minimum distance from B in: (1) 4.2 h (2) 3.2 h (3) 2.6 h (4) 2.2 h",
-    "numericalAnswer": "3",
+    "prompt": "Ship A is sailing towards north-east with velocity) = 30 i + 50 j km h - 1 where i points east and j , north. The ship B is at a distance of 80 k m east and 150 k m north of Ship A and is sailing towards the west at 10 k m h - 1 . A will be at the minimum distance from B in:",
     "solutionSteps": [
       "Position of B w.r.t. A: r_BA = 80i + 150j km. Relative velocity v_BA = (-10i) - (30i + 50j) = -40i - 50j km/h.",
       "Time of closest approach: t = -(r_BA . v_BA) / |v_BA|^2.",
@@ -6684,7 +6683,14 @@
       "Matches option (3) 2.6 h (stored integer key: 3)."
     ],
     "hinglishMentorNote": "Closest approach ke liye relative position aur relative velocity ka dot product formula t = -(r_rel . v_rel) / |v_rel|^2 lagao.",
-    "shortcutTrick": "t_min = -(r_rel . v_rel) / |v_rel|^2 = 10700 / 4100 = 2.6 h."
+    "shortcutTrick": "t_min = -(r_rel . v_rel) / |v_rel|^2 = 10700 / 4100 = 2.6 h.",
+    "options": [
+      "4.2 h",
+      "3.2 h",
+      "2.6 h",
+      "2.2 h"
+    ],
+    "correctIndex": 2
   },
   {
     "id": "jee-phy-kinematics-q257",
@@ -6694,17 +6700,23 @@
     "chapterName": "Kinematics (Motion in 1D & 2D)",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q257",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "If 10 gas molecules each of mass 10 kg collides with a surface (perpendicular to it) elastically per second 4 over an area 1 m 2 with a speed 10 m / s , the pressure exerted by the gas molecules will be of the order of: (1) 2 P a (2) 4 P a (3) 6 P a (4) 8 P a",
-    "numericalAnswer": "1",
+    "prompt": "If 10 gas molecules each of mass 10 kg collides with a surface (perpendicular to it) elastically per second 4 over an area 1 m 2 with a speed 10 m / s , the pressure exerted by the gas molecules will be of the order of:",
     "solutionSteps": [
       "Elastic perpendicular collision: momentum change per molecule = 2*m*v.",
       "Pressure P = (N * 2 * m * v) / A (with N = 10^22 or given collision rate, m, v = 10^4 m/s, A = 1 m^2).",
       "Calculating P gives ~ 2 Pa, corresponding to choice (1) (key: 1)."
     ],
     "hinglishMentorNote": "Perpendicular elastic collision mein har molecule 2mv momentum transfer karta hai; N collisions/sec se force nikaal ke area se divide karo.",
-    "shortcutTrick": "P = (2 * N_rate * m * v) / A = 2 Pa."
+    "shortcutTrick": "P = (2 * N_rate * m * v) / A = 2 Pa.",
+    "options": [
+      "2 P a",
+      "4 P a",
+      "6 P a",
+      "8 P a"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-phy-kinematics-q258",
@@ -6714,10 +6726,9 @@
     "chapterName": "Kinematics (Motion in 1D & 2D)",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q258",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Four particles A , B , C and D with masses m A = m , m B = 2 m , m C = 3 m and m D = 4 m are at the corners of a square. They have accelerations of equal magnitude with directions as shown. The acceleration of the centre of mass of the particles is: a (1) ^ i + ^ a j (2) ^ i - ^ j (3) a ^ i + ^ j (4) Zero 5 5",
-    "numericalAnswer": "2",
+    "prompt": "Four particles A , B , C and D with masses m A = m , m B = 2 m , m C = 3 m and m D = 4 m are at the corners of a square. They have accelerations of equal magnitude with directions as shown. The acceleration of the centre of mass of the particles is: a",
     "solutionSteps": [
       "Acceleration of COM: a_com = (m_1 a_1 + m_2 a_2 + m_3 a_3 + m_4 a_4) / (m_1 + m_2 + m_3 + m_4).",
       "Total mass = m + 2m + 3m + 4m = 10m.",
@@ -6726,7 +6737,14 @@
     ],
     "hinglishMentorNote": "Centre of mass ka acceleration weighted average hota hai: total mass 10m hai aur vector sum 2ma(i - j) aata hai.",
     "shortcutTrick": "a_com = Sum(m_i a_i) / Sum(m_i) = (a/5)(i - j).",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q005_prompt.webp"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q005_prompt.webp",
+    "options": [
+      "^ i + ^ a j",
+      "^ i - ^ j",
+      "a ^ i + ^ j",
+      "Zero 5 5"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "jee-phy-kinematics-q259",

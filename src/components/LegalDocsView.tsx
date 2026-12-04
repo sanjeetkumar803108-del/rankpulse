@@ -41,15 +41,16 @@ const PRIVACY_CLAUSES: ClauseItem[] = [
     title: '2. Information You Provide & Study Data',
     icon: <Database className="w-4 h-4 text-indigo-500" />,
     points: [
-      'Account & Profile Details: Your display name, email address (when signing in or creating an account), target exam stream (NEET UG / JEE Main), target exam year (2027 / 2028), and target score.',
-      'Preparation Activity: Solved PYQs, practice session responses, mistake tags, bookmarked questions & custom tags, mock test attempts, daily study progress/goals, and app settings (Theme, Question Order, Test Timer Format, Vibration, Rank Predictor toggle, Study Reminder preference).',
+      'Account & Profile Details: Your display name, email address (via Firebase Email/Password or Google Sign-In), target exam stream (NEET UG / JEE Main), target exam year (2027 / 2028), and target score. Passwords are handled securely by Firebase Authentication and are never stored in plaintext on your device.',
+      'Preparation Activity: Solved PYQs, practice session responses, mistake tags, bookmarked questions & custom tags, starred formulas, revised chapter markers, AI Topic Studio notes/flashcards, preparation tracker status, mock test attempts, daily study progress/goals, and app settings.',
     ],
   },
   {
-    title: '3. Local On-Device Storage & Zero Data Selling',
+    title: '3. Local + Cloud Storage (Firebase) & Zero Data Selling',
     icon: <Lock className="w-4 h-4 text-emerald-500" />,
     points: [
-      'Local-First Storage: Currently, RankPulse stores your profile, login details, progress, bookmarks, test history, and preferences locally on your device (localStorage) so your study workspace persists across sessions.',
+      'Local-First + Cloud Backup: RankPulse stores your study workspace locally on your device (localStorage) for instant offline access, and when you sign in, securely syncs your profile, test history, bookmarks, mistakes, starred formulas, and revision progress over HTTPS to Google Firebase (Authentication & Cloud Firestore) so your data stays safe across app updates and device changes.',
+      'AI Study Requests: When you use AI Mentor, AI Topic Studio, or Recovery Notes, only your topic or question query is sent to our backend AI service to generate study material; your personal identity is not sold or shared.',
       'No Ad Trackers or Data Brokerage: RankPulse does not display third-party advertisements and does not sell, rent, or trade your personal or academic data to coaching marketers or data brokers.',
     ],
   },
@@ -75,7 +76,7 @@ const PRIVACY_CLAUSES: ClauseItem[] = [
     icon: <Trash2 className="w-4 h-4 text-rose-500" />,
     points: [
       'Right to Correction: Update your name, exam stream, target year, or target score anytime via Profile → Edit.',
-      'Right to Erasure: Tap Profile → Settings → Delete All Data (with confirmation) at any time to permanently erase all locally saved accounts, progress, test history, and preferences.',
+      'Right to Erasure: Tap Profile → Settings → Delete All Data (with confirmation) at any time to permanently erase all locally saved data, clear your synced Cloud Firestore study record, and sign out of Firebase Authentication.',
     ],
   },
   {

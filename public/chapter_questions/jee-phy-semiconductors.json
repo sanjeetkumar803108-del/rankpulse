@@ -3857,10 +3857,9 @@
     "chapterName": "Semiconductor Electronics & Logic Gates",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q166",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "The reverse break down voltage of a Zener diode is 5.6 V in the given circuit. The current I through the Zener is: (1) 10 m A (2) 7 m A (3) 17 m A (4) 15 m A",
-    "numericalAnswer": "1",
+    "prompt": "The reverse break down voltage of a Zener diode is 5.6 V in the given circuit. The current I through the Zener is:",
     "solutionSteps": [
       "Voltage across Zener and parallel load is clamped at V_Z = 5.6 V.",
       "Series resistor current I_s = (9 - 5.6)/200 = 17 mA; load current I_L = 5.6/800 = 7 mA.",
@@ -3868,7 +3867,14 @@
     ],
     "hinglishMentorNote": "Zener ke across 5.6 V constant hai: series resistor se 17 mA aaya, load mein 7 mA gaya, toh Zener mein 10 mA (choice 1) jayega.",
     "shortcutTrick": "I_Z = I_series - I_load = 17 - 7 = 10 mA ⇒ Choice (1) ⇒ Answer: 1.",
-    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q029_prompt.webp"
+    "promptImage": "/jee_main_pyqs_imgs/jee-main-39-2019/q029_prompt.webp",
+    "options": [
+      "10 m A",
+      "7 m A",
+      "17 m A",
+      "15 m A"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-phy-curr-q189",

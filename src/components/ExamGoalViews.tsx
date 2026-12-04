@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { CLOUD_EXTRAS_SYNCED_EVENT, triggerExtrasCloudSync } from '../lib/cloudSync';
 import { MathText } from './MathText';
 import {
   AlertTriangle,
@@ -564,6 +565,19 @@ export const PreparationTrackerView: React.FC<{
   const [filter, setFilter] = useState<TrackerFilter>('ALL');
   const [search, setSearch] = useState('');
 
+  useEffect(() => {
+    const onCloudExtrasSynced = () => {
+      try {
+        const raw = localStorage.getItem(PREP_TRACKER_KEY);
+        if (raw) setTracker(JSON.parse(raw) as TrackerStore);
+      } catch {
+        // Ignore parse error
+      }
+    };
+    window.addEventListener(CLOUD_EXTRAS_SYNCED_EVENT, onCloudExtrasSynced);
+    return () => window.removeEventListener(CLOUD_EXTRAS_SYNCED_EVENT, onCloudExtrasSynced);
+  }, []);
+
   useBackHandler(
     true,
     () => {
@@ -627,6 +641,7 @@ export const PreparationTrackerView: React.FC<{
       }
       return next;
     });
+    triggerExtrasCloudSync();
   };
 
   const computeStats = (chapters: typeof trackChapters) => {

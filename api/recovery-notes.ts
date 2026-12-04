@@ -1,3 +1,5 @@
+import { applyApiSecurity } from './_security';
+
 interface RecoveryNotesRequestBody {
   track?: 'NEET' | 'JEE';
   chapterId?: string;
@@ -130,17 +132,7 @@ function parseTaggedRecoveryNotes(rawText: string, chapterName: string): Recover
 }
 
 export default async function handler(req: any, res: any) {
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
-  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
-
-  if (req.method === 'OPTIONS') {
-    return res.status(204).end();
-  }
-
-  if (req.method !== 'POST') {
-    return res.status(405).json({ error: 'Method not allowed' });
-  }
+  if (applyApiSecurity(req, res)) return;
 
   const apiKey = process.env.GEMINI_API_KEY?.trim();
   const model = process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite';

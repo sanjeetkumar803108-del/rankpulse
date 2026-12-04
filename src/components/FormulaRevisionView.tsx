@@ -17,10 +17,12 @@ import {
   RotateCw,
   Search,
   Sparkles,
+  Star,
   Target,
   X,
 } from 'lucide-react';
-import { FORMULA_SHEETS, FormulaSheet } from '../data/formulaSheets';
+import { FORMULA_SHEETS, FormulaItem, FormulaSheet } from '../data/formulaSheets';
+import { CLOUD_EXTRAS_SYNCED_EVENT, triggerExtrasCloudSync } from '../lib/cloudSync';
 import {
   deleteSavedTopicPack,
   fetchAiWeakQuickPicks,
@@ -44,6 +46,28 @@ interface FormulaRevisionViewProps {
   onPracticeSheetChapter: (chapterId: string, chapterName: string) => void;
   onGoToPyqs: () => void;
   onBack: () => void;
+}
+
+function splitFormulaLines(expr: string): string[] {
+  const parts: string[] = [];
+  let current = '';
+  let inMath = false;
+  for (let i = 0; i < expr.length; i++) {
+    const ch = expr[i];
+    if (ch === '$' && expr[i - 1] !== '\\') {
+      inMath = !inMath;
+      current += ch;
+    } else if (ch === ';' && !inMath) {
+      const trimmed = current.trim();
+      if (trimmed) parts.push(trimmed);
+      current = '';
+    } else {
+      current += ch;
+    }
+  }
+  const last = current.trim();
+  if (last) parts.push(last);
+  return parts.length > 0 ? parts : [expr];
 }
 
 const SUBJECT_STYLES: Record<
@@ -146,11 +170,28 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
   );
 
   // Formula Sheets State
-  const [sheetSubject, setSheetSubject] = useState<Subject | 'ALL'>('ALL');
+  const [sheetSubject, setSheetSubject] = useState<Subject | 'ALL' | 'STARRED'>('ALL');
+  const [sheetClassLevel, setSheetClassLevel] = useState<'ALL' | '11' | '12'>('ALL');
   const [sheetSearch, setSheetSearch] = useState('');
   const [expandedSheets, setExpandedSheets] = useState<Record<string, boolean>>(() => {
     const first = FORMULA_SHEETS.find((s) => s.tracks.includes(track));
     return first ? { [first.id]: true } : {};
+  });
+  const [starredFormulas, setStarredFormulas] = useState<Record<string, boolean>>(() => {
+    try {
+      const raw = localStorage.getItem('rankpulse_starred_formulas_v1');
+      return raw ? JSON.parse(raw) : {};
+    } catch {
+      return {};
+    }
+  });
+  const [revisedSheets, setRevisedSheets] = useState<Record<string, boolean>>(() => {
+    try {
+      const raw = localStorage.getItem('rankpulse_revised_sheets_v1');
+      return raw ? JSON.parse(raw) : {};
+    } catch {
+      return {};
+    }
   });
 
   // Reload saved packs when track switches
@@ -160,6 +201,40 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
     setActivePack(list[0] ?? null);
     setErrorMsg(null);
     setStudioSection('notes');
+    setSheetSubject((prev) =>
+      (prev === 'Mathematics' && track === 'NEET') || (prev === 'Biology' && track === 'JEE')
+        ? 'ALL'
+        : prev
+    );
+  }, [track]);
+
+  // Refresh local extras automatically if cloud hydration finishes after mount
+  useEffect(() => {
+    const onCloudExtrasSynced = () => {
+      try {
+        const sRaw = localStorage.getItem('rankpulse_starred_formulas_v1');
+        if (sRaw) setStarredFormulas(JSON.parse(sRaw));
+      } catch {
+        // Ignore parse error
+      }
+      try {
+        const rRaw = localStorage.getItem('rankpulse_revised_sheets_v1');
+        if (rRaw) setRevisedSheets(JSON.parse(rRaw));
+      } catch {
+        // Ignore parse error
+      }
+      try {
+        const cRaw = localStorage.getItem('rankpulse_topic_studio_card_status_v1');
+        if (cRaw) setCardRatings(JSON.parse(cRaw));
+      } catch {
+        // Ignore parse error
+      }
+      const packs = loadSavedTopicPacks(track);
+      setSavedPacks(packs);
+      setActivePack((prev) => prev ?? packs[0] ?? null);
+    };
+    window.addEventListener(CLOUD_EXTRAS_SYNCED_EVENT, onCloudExtrasSynced);
+    return () => window.removeEventListener(CLOUD_EXTRAS_SYNCED_EVENT, onCloudExtrasSynced);
   }, [track]);
 
   // Match real verified PYQs whenever activePack changes
@@ -257,6 +332,7 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
       setSavedPacks(updated);
       setActivePack(pack);
       setStudioSection('notes');
+      triggerExtrasCloudSync();
     } catch (err: any) {
       setErrorMsg(err?.message || 'Unable to generate AI notes right now. Please try again.');
     } finally {
@@ -271,6 +347,7 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
     if (activePack?.id === packId) {
       setActivePack(next[0] ?? null);
     }
+    triggerExtrasCloudSync();
   };
 
   const rateFlashcard = (packId: string, cardId: string, status: 'got_it' | 'revise') => {
@@ -284,6 +361,7 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
       }
       return next;
     });
+    triggerExtrasCloudSync();
     setFlippedCards((prev) => ({ ...prev, [key]: false }));
   };
 
@@ -307,7 +385,12 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
   const filteredSheets = useMemo(() => {
     const q = sheetSearch.trim().toLowerCase();
     return trackSheets.filter((s) => {
-      if (sheetSubject !== 'ALL' && s.subject !== sheetSubject) return false;
+      if (sheetSubject !== 'ALL' && sheetSubject !== 'STARRED' && s.subject !== sheetSubject) {
+        return false;
+      }
+      if (sheetClassLevel !== 'ALL' && s.classLevel !== sheetClassLevel) {
+        return false;
+      }
       if (q) {
         const hay = [
           s.chapterName,
@@ -320,11 +403,83 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
       }
       return true;
     });
-  }, [trackSheets, sheetSubject, sheetSearch]);
+  }, [trackSheets, sheetSubject, sheetClassLevel, sheetSearch]);
 
   const toggleSheet = (id: string) => {
     setExpandedSheets((prev) => ({ ...prev, [id]: !prev[id] }));
   };
+
+  const toggleStarFormula = (sheetId: string, idx: number, e: React.MouseEvent) => {
+    e.stopPropagation();
+    const key = `${sheetId}::${idx}`;
+    setStarredFormulas((prev) => {
+      const next = { ...prev };
+      if (next[key]) {
+        delete next[key];
+      } else {
+        next[key] = true;
+      }
+      try {
+        localStorage.setItem('rankpulse_starred_formulas_v1', JSON.stringify(next));
+      } catch {
+        // Ignore storage error
+      }
+      return next;
+    });
+    triggerExtrasCloudSync();
+  };
+
+  const toggleRevisedSheet = (sheetId: string, e: React.MouseEvent) => {
+    e.stopPropagation();
+    setRevisedSheets((prev) => {
+      const next = { ...prev };
+      if (next[sheetId]) {
+        delete next[sheetId];
+      } else {
+        next[sheetId] = true;
+      }
+      try {
+        localStorage.setItem('rankpulse_revised_sheets_v1', JSON.stringify(next));
+      } catch {
+        // Ignore storage error
+      }
+      return next;
+    });
+    triggerExtrasCloudSync();
+  };
+
+  const revisedCount = useMemo(
+    () => trackSheets.filter((s) => Boolean(revisedSheets[s.id])).length,
+    [trackSheets, revisedSheets]
+  );
+
+  const totalTrackStarredCount = useMemo(() => {
+    let count = 0;
+    for (const s of trackSheets) {
+      for (let i = 0; i < s.formulas.length; i++) {
+        if (starredFormulas[`${s.id}::${i}`]) count++;
+      }
+    }
+    return count;
+  }, [trackSheets, starredFormulas]);
+
+  const starredEntries = useMemo(() => {
+    const q = sheetSearch.trim().toLowerCase();
+    const entries: { sheet: FormulaSheet; item: FormulaItem; idx: number; key: string }[] = [];
+    for (const s of trackSheets) {
+      if (sheetClassLevel !== 'ALL' && s.classLevel !== sheetClassLevel) continue;
+      s.formulas.forEach((item, idx) => {
+        const key = `${s.id}::${idx}`;
+        if (!starredFormulas[key]) return;
+        if (q) {
+          const hay = `${s.chapterName} ${s.subject} ${item.label} ${item.expr}`.toLowerCase();
+          if (!hay.includes(q)) return;
+        }
+        entries.push({ sheet: s, item, idx, key });
+      });
+    }
+    return entries;
+  }, [trackSheets, starredFormulas, sheetClassLevel, sheetSearch]);
 
   const activeSubjectStyle = getSubjectStyle(activePack?.subject || 'Physics');
 
@@ -1026,7 +1181,29 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
       {/* TAB 2: VERIFIED FORMULA SHEETS */}
       {activeTab === 'sheets' && (
         <div className="space-y-3.5">
-          {/* Colorful Subject Filter */}
+          {/* Syllabus Revision Progress Tracker */}
+          <div className="rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] p-3.5 space-y-2 shadow-sm">
+            <div className="flex items-center justify-between gap-2 text-xs">
+              <span className="font-bold text-[#0F172A] dark:text-white inline-flex items-center gap-1.5">
+                <CheckCircle2 className="w-4 h-4 text-emerald-500" />
+                <span>Syllabus Revised</span>
+              </span>
+              <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400">
+                {revisedCount} / {trackSheets.length} Chapters (
+                {Math.round((revisedCount / Math.max(1, trackSheets.length)) * 100)}%)
+              </span>
+            </div>
+            <div className="h-2 rounded-full bg-slate-100 dark:bg-[#0B0D10] overflow-hidden">
+              <div
+                className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 transition-all duration-300"
+                style={{
+                  width: `${Math.round((revisedCount / Math.max(1, trackSheets.length)) * 100)}%`,
+                }}
+              />
+            </div>
+          </div>
+
+          {/* Subject & Starred Pocket Filter */}
           <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
             <button
               type="button"
@@ -1038,6 +1215,22 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
               }`}
             >
               All ({trackSheets.length})
+            </button>
+            <button
+              type="button"
+              onClick={() => setSheetSubject('STARRED')}
+              className={`px-3 py-1.5 rounded-xl text-xs font-bold border whitespace-nowrap inline-flex items-center gap-1 transition-all ${
+                sheetSubject === 'STARRED'
+                  ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-white border-transparent shadow-md shadow-amber-500/25'
+                  : 'bg-amber-500/10 border-amber-500/25 text-amber-700 dark:text-amber-300'
+              }`}
+            >
+              <Star
+                className={`w-3.5 h-3.5 ${
+                  sheetSubject === 'STARRED' ? 'fill-white text-white' : 'fill-amber-500 text-amber-500'
+                }`}
+              />
+              <span>Starred ({totalTrackStarredCount})</span>
             </button>
             {sheetSubjects.map((sub) => {
               const st = getSubjectStyle(sub);
@@ -1059,160 +1252,374 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
             })}
           </div>
 
-          {/* Search */}
-          <div className="relative">
-            <Search className="w-4 h-4 text-teal-600 dark:text-teal-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              value={sheetSearch}
-              onChange={(e) => setSheetSearch(e.target.value)}
-              placeholder="Search chapters..."
-              className="w-full pl-10 pr-9 py-2.5 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] text-xs focus:outline-none focus:border-teal-500 shadow-xs"
-            />
-            {sheetSearch && (
-              <button
-                type="button"
-                onClick={() => setSheetSearch('')}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-[#64748B]"
-                aria-label="Clear search"
-              >
-                <X className="w-3.5 h-3.5" />
-              </button>
-            )}
+          {/* Class XI / XII Filter + Search */}
+          <div className="flex items-center gap-2">
+            <div className="flex items-center p-1 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] shrink-0 shadow-xs">
+              {(['ALL', '11', '12'] as const).map((lvl) => (
+                <button
+                  key={lvl}
+                  type="button"
+                  onClick={() => setSheetClassLevel(lvl)}
+                  className={`px-2.5 py-1.5 rounded-lg text-[11px] font-bold transition-all ${
+                    sheetClassLevel === lvl
+                      ? 'bg-slate-900 dark:bg-white text-white dark:text-[#0F172A]'
+                      : 'text-[#64748B]'
+                  }`}
+                >
+                  {lvl === 'ALL' ? 'All' : lvl === '11' ? 'XI' : 'XII'}
+                </button>
+              ))}
+            </div>
+
+            <div className="relative flex-1 min-w-0">
+              <Search className="w-4 h-4 text-teal-600 dark:text-teal-400 absolute left-3 top-1/2 -translate-y-1/2" />
+              <input
+                type="text"
+                value={sheetSearch}
+                onChange={(e) => setSheetSearch(e.target.value)}
+                placeholder="Search chapters or formulas..."
+                className="w-full pl-9 pr-8 py-2 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] text-xs focus:outline-none focus:border-teal-500 shadow-xs"
+              />
+              {sheetSearch && (
+                <button
+                  type="button"
+                  onClick={() => setSheetSearch('')}
+                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-[#64748B]"
+                  aria-label="Clear search"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              )}
+            </div>
           </div>
 
-          {/* Formula Sheet Cards */}
-          <div className="space-y-3">
-            {filteredSheets.map((sheet: FormulaSheet) => {
-              const isOpen = Boolean(expandedSheets[sheet.id]);
-              const subStyle = getSubjectStyle(sheet.subject);
-              const isSheetHidden = blurRecall && !revealedSheets[sheet.id];
-              return (
-                <div
-                  key={sheet.id}
-                  className={`rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] border-l-4 ${subStyle.stripe} overflow-hidden shadow-sm`}
+          {/* Starred Pocket Formula Book View */}
+          {sheetSubject === 'STARRED' ? (
+            starredEntries.length === 0 ? (
+              <div className="rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] p-7 text-center space-y-3 shadow-sm">
+                <div className="w-11 h-11 rounded-2xl bg-amber-500/15 text-amber-500 flex items-center justify-center mx-auto">
+                  <Star className="w-5 h-5" />
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-display font-bold text-sm text-[#0F172A] dark:text-white">
+                    Your Pocket Formula Book is Empty
+                  </h3>
+                  <p className="text-xs text-[#64748B]">
+                    Tap ★ on tricky formulas inside any chapter to save them for exam-morning revision.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setSheetSubject('ALL')}
+                  className="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs font-bold shadow-sm"
                 >
+                  Browse Formula Sheets
+                </button>
+              </div>
+            ) : (
+              <div className="space-y-2.5">
+                {starredEntries.map(({ sheet, item, idx, key }) => {
+                  const subStyle = getSubjectStyle(sheet.subject);
+                  const isHidden = blurRecall && !revealedFormulaMap[key];
+                  return (
+                    <div
+                      key={key}
+                      onClick={() => {
+                        if (blurRecall) {
+                          setRevealedFormulaMap((prev) => ({
+                            ...prev,
+                            [key]: !prev[key],
+                          }));
+                        }
+                      }}
+                      className={`p-3.5 rounded-2xl overflow-hidden bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] border-l-4 ${subStyle.stripe} space-y-1.5 shadow-sm ${
+                        blurRecall ? 'cursor-pointer' : ''
+                      }`}
+                    >
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="min-w-0 space-y-1">
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            <span
+                              className={`px-2 py-0.5 rounded-md border text-[10px] font-bold ${subStyle.pill}`}
+                            >
+                              {sheet.subject} · XI{sheet.classLevel === '12' ? 'I' : ''}
+                            </span>
+                            <span className="text-[10px] font-semibold text-[#64748B] truncate">
+                              {sheet.chapterName}
+                            </span>
+                          </div>
+                          <div className={`text-[11px] font-bold ${subStyle.label}`}>
+                            <MathText text={item.label} />
+                          </div>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={(e) => toggleStarFormula(sheet.id, idx, e)}
+                          className="p-1.5 rounded-lg text-amber-500 hover:bg-amber-500/10 shrink-0"
+                          aria-label="Remove from Starred"
+                        >
+                          <Star className="w-4 h-4 fill-amber-500" />
+                        </button>
+                      </div>
+                      <div
+                        className={`max-w-full overflow-x-auto no-scrollbar text-xs sm:text-sm text-[#0F172A] dark:text-slate-100 leading-relaxed transition-all duration-200 ${
+                          isHidden ? 'blur-[6px] select-none opacity-60' : ''
+                        }`}
+                      >
+                        <MathText text={item.expr} />
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            )
+          ) : (
+            /* Formula Sheet Cards */
+            <div className="space-y-3">
+              {filteredSheets.length === 0 ? (
+                <div className="rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] p-6 text-center space-y-2">
+                  <p className="text-xs font-semibold text-[#64748B]">
+                    No matching chapters found.
+                  </p>
                   <button
                     type="button"
-                    onClick={() => toggleSheet(sheet.id)}
-                    className="w-full p-4 flex items-center justify-between gap-3 text-left hover:bg-slate-50/70 dark:hover:bg-[#181D26] transition-colors"
+                    onClick={() => {
+                      setSheetSubject('ALL');
+                      setSheetClassLevel('ALL');
+                      setSheetSearch('');
+                    }}
+                    className="px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-white text-white dark:text-[#0F172A] text-[11px] font-bold"
                   >
-                    <div className="min-w-0 space-y-1.5">
-                      <div className="flex items-center gap-1.5 flex-wrap">
-                        <span
-                          className={`px-2 py-0.5 rounded-md border text-[10px] font-bold ${subStyle.pill}`}
-                        >
-                          {sheet.subject}
-                        </span>
-                        <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-[#1E293B] text-[10px] font-bold text-[#475569] dark:text-slate-300">
-                          Class {sheet.classLevel}
-                        </span>
-                        <span className="px-2 py-0.5 rounded-md bg-gradient-to-r from-amber-500/15 to-orange-500/15 border border-amber-500/25 text-amber-700 dark:text-amber-300 text-[10px] font-bold inline-flex items-center gap-1">
-                          <Flame className="w-3 h-3 text-orange-500" />
-                          {sheet.highYieldTag}
-                        </span>
-                      </div>
-                      <h3 className="font-display font-bold text-sm text-[#0F172A] dark:text-white truncate">
-                        {sheet.chapterName}
-                      </h3>
-                    </div>
-
-                    {isOpen ? (
-                      <ChevronUp className="w-4 h-4 text-[#64748B] shrink-0" />
-                    ) : (
-                      <ChevronDown className="w-4 h-4 text-[#64748B] shrink-0" />
-                    )}
+                    Reset Filters
                   </button>
+                </div>
+              ) : (
+                filteredSheets.map((sheet: FormulaSheet) => {
+                  const isOpen = Boolean(expandedSheets[sheet.id]);
+                  const isRevised = Boolean(revisedSheets[sheet.id]);
+                  const subStyle = getSubjectStyle(sheet.subject);
+                  const isSheetHidden = blurRecall && !revealedSheets[sheet.id];
+                  const targetChapterId =
+                    isNeet && sheet.neetChapterId ? sheet.neetChapterId : sheet.chapterId;
 
-                  {isOpen && (
-                    <div className="px-4 pb-4 pt-1 border-t border-[#E5E7EB]/70 dark:border-[#222834] space-y-3">
-                      {blurRecall && (
-                        <div className="flex justify-end pt-2">
+                  return (
+                    <div
+                      key={sheet.id}
+                      className={`rounded-2xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] border-l-4 ${subStyle.stripe} overflow-hidden shadow-sm`}
+                    >
+                      <div
+                        onClick={() => toggleSheet(sheet.id)}
+                        role="button"
+                        tabIndex={0}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            toggleSheet(sheet.id);
+                          }
+                        }}
+                        className="w-full p-4 flex items-center justify-between gap-2.5 text-left hover:bg-slate-50/70 dark:hover:bg-[#181D26] transition-colors cursor-pointer"
+                      >
+                        <div className="min-w-0 space-y-1.5 flex-1">
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            <span
+                              className={`px-2 py-0.5 rounded-md border text-[10px] font-bold ${subStyle.pill}`}
+                            >
+                              {sheet.subject}
+                            </span>
+                            <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-[#1E293B] text-[10px] font-bold text-[#475569] dark:text-slate-300">
+                              Class {sheet.classLevel}
+                            </span>
+                            <span className="px-2 py-0.5 rounded-md bg-gradient-to-r from-amber-500/15 to-orange-500/15 border border-amber-500/25 text-amber-700 dark:text-amber-300 text-[10px] font-bold inline-flex items-center gap-1">
+                              <Flame className="w-3 h-3 text-orange-500" />
+                              {sheet.highYieldTag}
+                            </span>
+                          </div>
+                          <h3 className="font-display font-bold text-sm text-[#0F172A] dark:text-white truncate">
+                            {sheet.chapterName}
+                          </h3>
+                        </div>
+
+                        <div className="flex items-center gap-1.5 shrink-0">
                           <button
                             type="button"
-                            onClick={() =>
-                              setRevealedSheets((prev) => ({
-                                ...prev,
-                                [sheet.id]: !prev[sheet.id],
-                              }))
-                            }
-                            className={`px-2.5 py-1 rounded-lg text-[11px] font-bold inline-flex items-center gap-1 ${
-                              isSheetHidden
-                                ? 'bg-amber-500/15 text-amber-700 dark:text-amber-300'
-                                : 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                            onClick={(e) => toggleRevisedSheet(sheet.id, e)}
+                            className={`px-2 py-1 rounded-lg text-[10px] font-bold border inline-flex items-center gap-1 transition-all ${
+                              isRevised
+                                ? 'bg-emerald-500/15 border-emerald-500/30 text-emerald-700 dark:text-emerald-300'
+                                : 'bg-slate-100/80 dark:bg-[#1A2029] border-transparent text-[#64748B] hover:text-emerald-600'
                             }`}
+                            aria-label={isRevised ? 'Unmark revised' : 'Mark chapter revised'}
                           >
-                            {isSheetHidden ? (
-                              <Eye className="w-3 h-3" />
-                            ) : (
-                              <EyeOff className="w-3 h-3" />
-                            )}
-                            <span>{isSheetHidden ? 'Reveal Formulas' : 'Hide Formulas'}</span>
+                            <CheckCircle2 className="w-3 h-3" />
+                            <span>{isRevised ? 'Revised' : 'Mark'}</span>
                           </button>
-                        </div>
-                      )}
 
-                      <div className="space-y-2 pt-1">
-                        {sheet.formulas.map((item, idx) => (
-                          <div
-                            key={idx}
-                            onClick={() => {
-                              if (blurRecall) {
-                                setRevealedSheets((prev) => ({
-                                  ...prev,
-                                  [sheet.id]: !prev[sheet.id],
-                                }));
-                              }
-                            }}
-                            className={`p-3 rounded-xl overflow-hidden bg-gradient-to-br from-slate-50/90 to-white dark:from-[#0B0D10] dark:to-[#10141C] border border-[#E5E7EB]/90 dark:border-[#222834] space-y-1 ${
-                              blurRecall ? 'cursor-pointer' : ''
-                            }`}
-                          >
-                            <div className={`text-[11px] font-bold ${subStyle.label}`}>
-                              <MathText text={item.label} />
-                            </div>
-                            <div
-                              className={`max-w-full overflow-x-auto no-scrollbar text-xs sm:text-sm text-[#0F172A] dark:text-slate-100 leading-relaxed transition-all duration-200 ${
-                                isSheetHidden ? 'blur-[6px] select-none opacity-60' : ''
-                              }`}
-                            >
-                              <MathText text={item.expr} />
-                            </div>
-                          </div>
-                        ))}
+                          {isOpen ? (
+                            <ChevronUp className="w-4 h-4 text-[#64748B]" />
+                          ) : (
+                            <ChevronDown className="w-4 h-4 text-[#64748B]" />
+                          )}
+                        </div>
                       </div>
 
-                      {sheet.examTraps.length > 0 && (
-                        <div className="p-3 rounded-xl bg-amber-500/12 border border-amber-500/30 space-y-1.5">
-                          <div className="text-[11px] font-bold text-amber-700 dark:text-amber-300 flex items-center gap-1.5">
-                            <AlertTriangle className="w-3.5 h-3.5" />
-                            <span>Exam Traps</span>
-                          </div>
-                          {sheet.examTraps.map((trap, i) => (
-                            <div
-                              key={i}
-                              className="text-xs text-amber-900 dark:text-amber-200 leading-relaxed"
-                            >
-                              • <MathText text={trap} />
+                      {isOpen && (
+                        <div className="px-4 pb-4 pt-1 border-t border-[#E5E7EB]/70 dark:border-[#222834] space-y-3">
+                          {blurRecall && (
+                            <div className="flex justify-end pt-2">
+                              <button
+                                type="button"
+                                onClick={() =>
+                                  setRevealedSheets((prev) => ({
+                                    ...prev,
+                                    [sheet.id]: !prev[sheet.id],
+                                  }))
+                                }
+                                className={`px-2.5 py-1 rounded-lg text-[11px] font-bold inline-flex items-center gap-1 ${
+                                  isSheetHidden
+                                    ? 'bg-amber-500/15 text-amber-700 dark:text-amber-300'
+                                    : 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                                }`}
+                              >
+                                {isSheetHidden ? (
+                                  <Eye className="w-3 h-3" />
+                                ) : (
+                                  <EyeOff className="w-3 h-3" />
+                                )}
+                                <span>{isSheetHidden ? 'Reveal Formulas' : 'Hide Formulas'}</span>
+                              </button>
                             </div>
-                          ))}
+                          )}
+
+                          <div className="space-y-3 pt-1.5">
+                            {sheet.formulas.map((item, idx) => {
+                              const starKey = `${sheet.id}::${idx}`;
+                              const isStarred = Boolean(starredFormulas[starKey]);
+                              const formulaLines = splitFormulaLines(item.expr);
+                              return (
+                                <div
+                                  key={idx}
+                                  onClick={() => {
+                                    if (blurRecall) {
+                                      setRevealedSheets((prev) => ({
+                                        ...prev,
+                                        [sheet.id]: !prev[sheet.id],
+                                      }));
+                                    }
+                                  }}
+                                  className={`p-4 rounded-2xl overflow-hidden bg-gradient-to-br from-slate-50/95 via-white to-slate-50/60 dark:from-[#0B0E14] dark:via-[#10141D] dark:to-[#0D1118] border border-slate-200/90 dark:border-[#222938] shadow-sm space-y-2.5 ${
+                                    blurRecall ? 'cursor-pointer' : ''
+                                  }`}
+                                >
+                                  <div className="flex items-start justify-between gap-2.5">
+                                    <div className="flex items-center gap-2 min-w-0">
+                                      <span className="inline-flex items-center justify-center px-1.5 py-0.5 rounded-md text-[10px] font-mono font-bold bg-slate-200/70 dark:bg-white/10 text-slate-600 dark:text-slate-300 shrink-0">
+                                        {String(idx + 1).padStart(2, '0')}
+                                      </span>
+                                      <div className={`text-xs font-bold leading-snug ${subStyle.label}`}>
+                                        <MathText text={item.label} />
+                                      </div>
+                                    </div>
+                                    <button
+                                      type="button"
+                                      onClick={(e) => toggleStarFormula(sheet.id, idx, e)}
+                                      className={`p-1 rounded-lg transition-colors shrink-0 ${
+                                        isStarred
+                                          ? 'text-amber-500 bg-amber-500/10'
+                                          : 'text-slate-400 hover:text-amber-500 hover:bg-slate-100 dark:hover:bg-white/5'
+                                      }`}
+                                      aria-label={isStarred ? 'Unstar formula' : 'Star formula'}
+                                    >
+                                      <Star
+                                        className={`w-3.5 h-3.5 ${
+                                          isStarred ? 'fill-amber-500' : ''
+                                        }`}
+                                      />
+                                    </button>
+                                  </div>
+                                  <div
+                                    className={`max-w-full overflow-x-auto no-scrollbar text-[13px] sm:text-sm text-[#0F172A] dark:text-slate-100 leading-7 transition-all duration-200 ${
+                                      isSheetHidden ? 'blur-[6px] select-none opacity-60' : ''
+                                    }`}
+                                  >
+                                    {formulaLines.length > 1 ? (
+                                      <div className="space-y-2 pt-0.5">
+                                        {formulaLines.map((line, li) => (
+                                          <div
+                                            key={li}
+                                            className="flex items-start gap-2.5 px-2.5 py-1.5 rounded-xl bg-white/80 dark:bg-white/[0.03] border border-slate-200/60 dark:border-white/[0.06]"
+                                          >
+                                            <span className="w-1.5 h-1.5 rounded-full bg-slate-400/70 dark:bg-slate-500 mt-2.5 shrink-0" />
+                                            <div className="min-w-0 flex-1 break-words">
+                                              <MathText text={line} />
+                                            </div>
+                                          </div>
+                                        ))}
+                                      </div>
+                                    ) : (
+                                      <div className="px-2.5 py-1.5 rounded-xl bg-white/80 dark:bg-white/[0.03] border border-slate-200/60 dark:border-white/[0.06] break-words">
+                                        <MathText text={formulaLines[0]} />
+                                      </div>
+                                    )}
+                                  </div>
+                                </div>
+                              );
+                            })}
+                          </div>
+
+                          {sheet.examTraps.length > 0 && (
+                            <div className="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/30 space-y-2.5">
+                              <div className="text-xs font-bold text-amber-700 dark:text-amber-300 flex items-center gap-1.5">
+                                <AlertTriangle className="w-3.5 h-3.5" />
+                                <span>High-Yield Exam Traps</span>
+                              </div>
+                              <div className="space-y-2">
+                                {sheet.examTraps.map((trap, i) => (
+                                  <div
+                                    key={i}
+                                    className="flex items-start gap-2 text-xs text-amber-900 dark:text-amber-200 leading-relaxed"
+                                  >
+                                    <span className="text-amber-500 font-bold mt-0.5">•</span>
+                                    <div className="min-w-0 flex-1">
+                                      <MathText text={trap} />
+                                    </div>
+                                  </div>
+                                ))}
+                              </div>
+                            </div>
+                          )}
+
+                          <div className="grid grid-cols-2 gap-2">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                onPracticeSheetChapter(targetChapterId, sheet.chapterName)
+                              }
+                              className={`py-2.5 px-3 rounded-xl text-xs font-bold inline-flex items-center justify-center gap-1.5 hover:brightness-110 active:scale-[0.99] transition-all ${subStyle.cta}`}
+                            >
+                              <Play className="w-3.5 h-3.5 fill-current" />
+                              <span>Practice PYQs</span>
+                            </button>
+
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setActiveTab('studio');
+                                handleGenerateTopic(sheet.chapterName);
+                              }}
+                              className="py-2.5 px-3 rounded-xl text-xs font-bold inline-flex items-center justify-center gap-1.5 bg-indigo-500/12 border border-indigo-500/25 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-500/20 active:scale-[0.99] transition-all"
+                            >
+                              <Sparkles className="w-3.5 h-3.5" />
+                              <span>AI Notes &amp; Cards</span>
+                            </button>
+                          </div>
                         </div>
                       )}
-
-                      <button
-                        type="button"
-                        onClick={() => onPracticeSheetChapter(sheet.chapterId, sheet.chapterName)}
-                        className={`w-full py-2.5 rounded-xl text-xs font-bold inline-flex items-center justify-center gap-1.5 hover:brightness-110 active:scale-[0.99] transition-all ${subStyle.cta}`}
-                      >
-                        <Play className="w-3.5 h-3.5 fill-current" />
-                        <span>Practice PYQs</span>
-                      </button>
                     </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
+                  );
+                })
+              )}
+            </div>
+          )}
         </div>
       )}
     </div>

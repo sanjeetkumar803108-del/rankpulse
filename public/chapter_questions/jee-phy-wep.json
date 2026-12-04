@@ -2542,17 +2542,23 @@
     "chapterName": "Work, Energy & Power",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q98",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "A boy's catapult is made of rubber cord which is 42 c m long, with 6 m m diameter of cross-section and of negligible mass. The boy keeps a stone weighing 0.02 k g on it and stretches the cord by 20 c m by applying a constant force. When released, the stone flies off with a velocity of 20 m s - 1 . Neglect the change in the area of cross-section of the cord while stretched. The Young's modulus of rubber is closest to: 6 4 8 3 (1) 10 N m - 2 (2) 10 N m - 2 (3) 10 N m - 2 (4) 10 N m - 2",
-    "numericalAnswer": "1",
+    "prompt": "A boy's catapult is made of rubber cord which is 42 c m long, with 6 m m diameter of cross-section and of negligible mass. The boy keeps a stone weighing 0.02 k g on it and stretches the cord by 20 c m by applying a constant force. When released, the stone flies off with a velocity of 20 m s - 1 . Neglect the change in the area of cross-section of the cord while stretched. The Young's modulus of rubber is closest to: 6 4 8 3",
     "solutionSteps": [
       "Elastic PE of stretched cord equals KE of stone: (1/2) Y (delta L / L)^2 (A L) = (1/2) m v^2.",
       "Given L = 0.42 m, delta L = 0.20 m, r = 3 mm => A = pi (3×10^-3)^2, m = 0.02 kg, v = 20 m/s.",
       "Solving gives Y ≈ 3 × 10^6 N/m^2, closest order 10^6 N/m^2, i.e., statement (1) (Numerical: 1)."
     ],
     "hinglishMentorNote": "Catapult ki elastic energy (1/2 * stress * strain * volume) ko patthar ki KE (1/2 mv^2) ke barabar rakho.",
-    "shortcutTrick": "Y = (m v^2 L) / (A * delta_L^2)."
+    "shortcutTrick": "Y = (m v^2 L) / (A * delta_L^2).",
+    "options": [
+      "10 N m - 2",
+      "10 N m - 2",
+      "10 N m - 2",
+      "10 N m - 2"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "jee-phy-wep-q99",
@@ -2562,17 +2568,23 @@
     "chapterName": "Work, Energy & Power",
     "ncertRef": "Official JEE Main 2019 (08 Apr Shift 1) · Q99",
     "yearTag": "JEE Main 2019 (08 Apr Shift 1)",
-    "format": "Numerical",
+    "format": "MCQ",
     "difficulty": "Moderate",
-    "prompt": "Two particles move at right angle to each other. Their de Broglie wavelengths are 1 and 2 respectively. The particles suffer perfectly inelastic collision. The de Broglie wavelength of the final particle, is given by: 2 1 1 + 1 (1) = + (2) = 1 2 1 1 (3) = 1 2 2 1 2 (4) = 2 2 + 2 1 2",
-    "numericalAnswer": "4",
+    "prompt": "Two particles move at right angle to each other. Their de Broglie wavelengths are 1 and 2 respectively. The particles suffer perfectly inelastic collision. The de Broglie wavelength of the final particle, is given by: 2 1 1 + 1",
     "solutionSteps": [
       "Initial momenta are perpendicular: p1 = h / lambda1 and p2 = h / lambda2.",
       "After perfectly inelastic collision, final momentum p = sqrt(p1^2 + p2^2).",
       "Since lambda = h / p: 1 / lambda^2 = 1 / lambda1^2 + 1 / lambda2^2 => lambda = (lambda1 lambda2) / sqrt(lambda1^2 + lambda2^2), matching (4) (Numerical: 4)."
     ],
     "hinglishMentorNote": "90 degree par takrane par net momentum sqrt(p1^2 + p2^2) hoga, aur p = h/lambda hota hai.",
-    "shortcutTrick": "1/lambda^2 = 1/lambda1^2 + 1/lambda2^2."
+    "shortcutTrick": "1/lambda^2 = 1/lambda1^2 + 1/lambda2^2.",
+    "options": [
+      "= +",
+      "= 1 2 1 1",
+      "= 1 2 2 1 2",
+      "= 2 2 + 2 1 2"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "jee-phy-wep-q100",

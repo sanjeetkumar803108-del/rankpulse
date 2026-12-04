@@ -20,23 +20,25 @@ import {
   Target,
   X,
 } from 'lucide-react';
-import { CHAPTERS } from '../data/chapters';
 import { FORMULA_SHEETS, FormulaSheet } from '../data/formulaSheets';
 import {
   deleteSavedTopicPack,
+  fetchAiWeakQuickPicks,
   generateTopicBoosterPack,
+  getRandomHardTopics,
   loadSavedTopicPacks,
   matchVerifiedPyqsForTopic,
   saveTopicPack,
   TopicBoosterPack,
 } from '../lib/topicBooster';
-import { ExamTrack, MistakeEntry, Question, Subject } from '../types';
+import { ExamAttempt, ExamTrack, MistakeEntry, Question, Subject } from '../types';
 import { MathText } from './MathText';
 
 interface FormulaRevisionViewProps {
   track: ExamTrack;
   studentName?: string;
   mistakes: Record<string, MistakeEntry>;
+  attempts: ExamAttempt[];
   solvedQuestionIds: string[];
   onPracticeTopicQuestions: (title: string, questions: Question[]) => void;
   onPracticeSheetChapter: (chapterId: string, chapterName: string) => void;
@@ -95,6 +97,7 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
   track,
   studentName,
   mistakes,
+  attempts,
   solvedQuestionIds,
   onPracticeTopicQuestions,
   onPracticeSheetChapter,
@@ -134,6 +137,13 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
   const [matchedChapterNames, setMatchedChapterNames] = useState<string[]>([]);
   const [pyqMatchType, setPyqMatchType] = useState<'exact' | 'chapter'>('exact');
   const [loadingPyqs, setLoadingPyqs] = useState(false);
+
+  // Background AI Weak Quick Picks (or Random Hard Topics if user has zero mistakes/practice)
+  const [aiQuickPicks, setAiQuickPicks] = useState<string[]>([]);
+  const [loadingPicks, setLoadingPicks] = useState(false);
+  const [randomHardTopics, setRandomHardTopics] = useState<string[]>(() =>
+    getRandomHardTopics(track, 5)
+  );
 
   // Formula Sheets State
   const [sheetSubject, setSheetSubject] = useState<Subject | 'ALL'>('ALL');
@@ -187,32 +197,41 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
     };
   }, [activePack, track, solvedQuestionIds]);
 
-  // Real quick-pick chips: user's weak chapters from Mistake Bank + top syllabus chapters
-  const quickPickTopics = useMemo(() => {
-    const picks: { label: string; isWeak: boolean }[] = [];
-    const seen = new Set<string>();
+  const hasWrongHistory = useMemo(() => {
+    if (Object.keys(mistakes).length > 0) return true;
+    return attempts.some(
+      (a) =>
+        (a.wrongCount || 0) > 0 ||
+        (a.mistakeSummaries?.length || 0) > 0 ||
+        (a.weakChapterNames?.length || 0) > 0
+    );
+  }, [mistakes, attempts]);
 
-    Object.values(mistakes)
-      .sort((a, b) => (b.lastAttemptedAt || 0) - (a.lastAttemptedAt || 0))
-      .forEach((m) => {
-        const name = (m.chapterName || '').trim();
-        if (name && !seen.has(name.toLowerCase()) && picks.length < 4) {
-          seen.add(name.toLowerCase());
-          picks.push({ label: name, isWeak: true });
+  // Analyze mistakes in background to populate AI Weak Picks, or shuffle Hard Topics if new user
+  useEffect(() => {
+    let cancelled = false;
+    if (!hasWrongHistory) {
+      setAiQuickPicks([]);
+      setLoadingPicks(false);
+      setRandomHardTopics(getRandomHardTopics(track, 5));
+      return;
+    }
+
+    setLoadingPicks(true);
+    fetchAiWeakQuickPicks({ track, mistakes, attempts })
+      .then((res) => {
+        if (!cancelled) {
+          setAiQuickPicks(res.picks);
         }
+      })
+      .finally(() => {
+        if (!cancelled) setLoadingPicks(false);
       });
 
-    CHAPTERS.filter((c) => c.track === track && c.highYield)
-      .slice(0, 8)
-      .forEach((c) => {
-        if (!seen.has(c.name.toLowerCase()) && picks.length < 7) {
-          seen.add(c.name.toLowerCase());
-          picks.push({ label: c.name, isWeak: false });
-        }
-      });
-
-    return picks;
-  }, [mistakes, track]);
+    return () => {
+      cancelled = true;
+    };
+  }, [track, hasWrongHistory, mistakes, attempts]);
 
   const handleGenerateTopic = async (overrideTopic?: string) => {
     const query = (overrideTopic ?? topicInput).trim();
@@ -380,7 +399,7 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
               htmlFor="weak-topic-input"
               className="block text-xs font-bold text-[#0F172A] dark:text-white tracking-tight"
             >
-              Type any weak topics
+              Master Any Weak Topic
             </label>
             <form
               onSubmit={(e) => {
@@ -396,7 +415,7 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
                   type="text"
                   value={topicInput}
                   onChange={(e) => setTopicInput(e.target.value)}
-                  placeholder="Type any weak topic..."
+                  placeholder="e.g., SN1 vs SN2, Banking of Roads..."
                   className="w-full pl-9 pr-8 py-2.5 rounded-xl bg-white dark:bg-[#0B0D10] border border-indigo-200/80 dark:border-[#2A3244] text-xs font-medium text-[#0F172A] dark:text-white focus:outline-none focus:border-violet-500 shadow-xs"
                 />
                 {topicInput && (
@@ -425,32 +444,53 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
               </button>
             </form>
 
-            {/* Quick-Pick Weak & High-Yield Topics */}
-            {quickPickTopics.length > 0 && (
+            {/* Background AI Weak Picks OR Quick Picks fallback (never disappears) */}
+            {loadingPicks ? (
+              <div className="flex items-center gap-1.5 text-[11px] font-semibold text-indigo-600 dark:text-indigo-300">
+                <RefreshCw className="w-3 h-3 animate-spin" />
+                <span>AI finding your weak topics...</span>
+              </div>
+            ) : hasWrongHistory && aiQuickPicks.length > 0 ? (
               <div className="space-y-1.5">
                 <div className="text-[10px] font-bold uppercase tracking-wider text-[#64748B]">
                   Quick Picks
                 </div>
                 <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
-                  {quickPickTopics.map((qp) => (
+                  {aiQuickPicks.map((topicName) => (
                     <button
-                      key={qp.label}
+                      key={topicName}
                       type="button"
                       disabled={generating}
-                      onClick={() => handleGenerateTopic(qp.label)}
-                      className={`px-2.5 py-1 rounded-lg text-[11px] font-semibold border whitespace-nowrap inline-flex items-center gap-1.5 transition-all active:scale-95 ${
-                        qp.isWeak
-                          ? 'bg-rose-500/10 border-rose-500/25 text-rose-700 dark:text-rose-300 hover:bg-rose-500/20'
-                          : 'bg-white/90 dark:bg-[#0B0D10]/80 border-[#E5E7EB] dark:border-[#262D3B] text-[#334155] dark:text-slate-200 hover:border-indigo-400'
-                      }`}
+                      onClick={() => handleGenerateTopic(topicName)}
+                      className="px-2.5 py-1 rounded-lg text-[11px] font-semibold border whitespace-nowrap inline-flex items-center gap-1.5 transition-all active:scale-95 bg-rose-500/10 border-rose-500/25 text-rose-700 dark:text-rose-300 hover:bg-rose-500/20"
                     >
-                      {qp.isWeak && <span className="w-1.5 h-1.5 rounded-full bg-rose-500" />}
-                      <span>{qp.label}</span>
+                      <span className="w-1.5 h-1.5 rounded-full bg-rose-500" />
+                      <span>{topicName}</span>
                     </button>
                   ))}
                 </div>
               </div>
-            )}
+            ) : randomHardTopics.length > 0 ? (
+              <div className="space-y-1.5">
+                <div className="text-[10px] font-bold uppercase tracking-wider text-[#64748B]">
+                  Quick Picks
+                </div>
+                <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+                  {randomHardTopics.map((topicName) => (
+                    <button
+                      key={topicName}
+                      type="button"
+                      disabled={generating}
+                      onClick={() => handleGenerateTopic(topicName)}
+                      className="px-2.5 py-1 rounded-lg text-[11px] font-semibold border whitespace-nowrap inline-flex items-center gap-1.5 transition-all active:scale-95 bg-white/90 dark:bg-[#0B0D10]/80 border-[#E5E7EB] dark:border-[#262D3B] text-[#334155] dark:text-slate-200 hover:border-indigo-400"
+                    >
+                      <Flame className="w-3 h-3 text-orange-500" />
+                      <span>{topicName}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ) : null}
           </div>
 
           {/* Saved Topic Packs Strip */}
@@ -648,11 +688,11 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
                               <span className="w-5 h-5 rounded-md bg-blue-500/12 text-blue-700 dark:text-blue-300 font-mono text-[10px] font-bold flex items-center justify-center shrink-0 mt-0.5">
                                 {idx + 1}
                               </span>
-                              <div className="flex-1 min-w-0">
+                              <div className="flex-1 min-w-0 max-w-full overflow-x-auto no-scrollbar">
                                 {hasHeading ? (
                                   <>
                                     <span className="font-bold text-[#0F172A] dark:text-white">
-                                      {heading}
+                                      <MathText text={heading} />
                                     </span>{' '}
                                     <span className="text-blue-600 dark:text-blue-400 font-bold">
                                       →
@@ -708,10 +748,10 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
                               }`}
                             >
                               <div className={`text-[11px] font-bold ${activeSubjectStyle.label}`}>
-                                {f.label}
+                                <MathText text={f.label} />
                               </div>
                               <div
-                                className={`max-w-full overflow-x-auto break-words text-xs sm:text-sm font-medium text-[#0F172A] dark:text-slate-100 leading-relaxed transition-all duration-200 ${
+                                className={`max-w-full overflow-x-auto no-scrollbar text-xs sm:text-sm font-medium text-[#0F172A] dark:text-slate-100 leading-relaxed transition-all duration-200 ${
                                   isHidden ? 'blur-[6px] select-none opacity-60' : ''
                                 }`}
                               >
@@ -1129,10 +1169,10 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
                             }`}
                           >
                             <div className={`text-[11px] font-bold ${subStyle.label}`}>
-                              {item.label}
+                              <MathText text={item.label} />
                             </div>
                             <div
-                              className={`max-w-full overflow-x-auto break-words text-xs sm:text-sm text-[#0F172A] dark:text-slate-100 leading-relaxed transition-all duration-200 ${
+                              className={`max-w-full overflow-x-auto no-scrollbar text-xs sm:text-sm text-[#0F172A] dark:text-slate-100 leading-relaxed transition-all duration-200 ${
                                 isSheetHidden ? 'blur-[6px] select-none opacity-60' : ''
                               }`}
                             >

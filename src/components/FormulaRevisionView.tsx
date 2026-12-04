@@ -201,24 +201,18 @@ export const FormulaRevisionView: React.FC<FormulaRevisionViewProps> = ({
   return (
     <div className="space-y-4 pb-8">
       {/* Top Header */}
-      <div className="flex items-center justify-between gap-2 px-1">
-        <div className="flex items-center gap-3 min-w-0">
-          <button
-            type="button"
-            onClick={onBack}
-            className="w-9 h-9 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] flex items-center justify-center shrink-0 hover:bg-slate-50 dark:hover:bg-[#1A2029] active:scale-95 transition-all shadow-sm"
-            aria-label="Back"
-          >
-            <ArrowLeft className="w-4 h-4" />
-          </button>
-          <h1 className="font-display font-bold text-lg sm:text-xl text-[#0F172A] dark:text-white">
-            Formula &amp; Revision
-          </h1>
-        </div>
-
-        <span className="px-3 py-1 rounded-full bg-gradient-to-r from-indigo-500/15 via-violet-500/15 to-fuchsia-500/15 border border-indigo-400/30 text-indigo-700 dark:text-indigo-300 text-[11px] font-bold shrink-0">
-          {isNeet ? 'NEET UG' : 'JEE Main'}
-        </span>
+      <div className="flex items-center gap-3 px-1">
+        <button
+          type="button"
+          onClick={onBack}
+          className="w-9 h-9 rounded-xl bg-white dark:bg-[#14181F] border border-[#E5E7EB] dark:border-[#222834] flex items-center justify-center shrink-0 hover:bg-slate-50 dark:hover:bg-[#1A2029] active:scale-95 transition-all shadow-sm"
+          aria-label="Back"
+        >
+          <ArrowLeft className="w-4 h-4" />
+        </button>
+        <h1 className="font-display font-bold text-lg sm:text-xl text-[#0F172A] dark:text-white">
+          Formula &amp; Revision
+        </h1>
       </div>
 
       {/* 2-Layer Hybrid Mode Switcher */}

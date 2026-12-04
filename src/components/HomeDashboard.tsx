@@ -179,7 +179,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
 
           <FeatureCard
             title="Formula & Revision Sheets"
-            subtitle="Verified 1-page formulas + AI mistake flashcards"
+            subtitle="1-page formulas & AI flashcards"
             iconSrc={FEATURE_ICONS.formulaSheets}
             iconAlt="Formula & Revision Sheets"
             onClick={() => onOpenSection('formulas')}
@@ -202,7 +202,7 @@ export const HomeDashboard: React.FC<HomeDashboardProps> = ({
         <div className="space-y-3">
           <FeatureCard
             title="Custom Test Builder"
-            subtitle={`Mix any ${streamName} chapters · Set Qs & timer`}
+            subtitle="Mix chapters · Set Qs & timer"
             iconSrc={FEATURE_ICONS.customTest}
             iconAlt="Custom Test Builder"
             onClick={() => onOpenSection('custom-test')}

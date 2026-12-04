@@ -22,7 +22,7 @@ if (isCapacitorNative && 'serviceWorker' in navigator) {
   ])
     .then(([unregResults]) => {
       const unregisteredAny = Array.isArray(unregResults) && unregResults.some(Boolean);
-      if ((hadController || unregisteredAny) && !sessionStorage.getItem('rp_sw_cleared')) {
+      if (hadController && unregisteredAny && !sessionStorage.getItem('rp_sw_cleared')) {
         sessionStorage.setItem('rp_sw_cleared', '1');
         window.location.reload();
       }

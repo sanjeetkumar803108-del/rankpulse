@@ -969,6 +969,7 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
                 onClick={() => setZoomedImage(encodeURI(currentQ.promptImage!))}
                 onError={() => setFailedImgs((prev) => ({ ...prev, [currentQ.promptImage!]: true }))}
                 className="w-full h-auto max-h-[340px] object-contain mx-auto select-none cursor-zoom-in"
+                decoding="async"
                 draggable={false}
               />
               <button

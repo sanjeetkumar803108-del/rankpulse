@@ -91,12 +91,16 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
   const [failedImgs, setFailedImgs] = useState<Record<string, boolean>>({});
   const isExitingRef = useRef(false);
 
-  // Practice session countdown timer (pauses cleanly when summary screen is open)
+  // Practice session countdown timer: 2 min per question (min 2 min), pauses when summary opens
   const initialTotalSeconds = useMemo(
-    () => Math.max(3600, questions.length * 120),
+    () => Math.max(120, questions.length * 120),
     [questions.length]
   );
   const [secondsLeft, setSecondsLeft] = useState(initialTotalSeconds);
+
+  useEffect(() => {
+    setSecondsLeft(initialTotalSeconds);
+  }, [initialTotalSeconds]);
 
   useEffect(() => {
     if (finished) return;
@@ -1059,12 +1063,23 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
                 }
 
                 return (
-                  <button
+                  <div
                     key={letter}
-                    type="button"
-                    disabled={isSubmitted}
-                    onClick={() => handleSelectOption(idx)}
-                    className={`w-full text-left p-3.5 sm:p-4 rounded-2xl border flex items-center gap-3.5 transition-all shadow-sm active:scale-[0.99] ${cardCls}`}
+                    role="button"
+                    tabIndex={isSubmitted ? -1 : 0}
+                    aria-disabled={isSubmitted}
+                    onClick={() => {
+                      if (!isSubmitted) handleSelectOption(idx);
+                    }}
+                    onKeyDown={(e) => {
+                      if (!isSubmitted && (e.key === 'Enter' || e.key === ' ')) {
+                        e.preventDefault();
+                        handleSelectOption(idx);
+                      }
+                    }}
+                    className={`w-full text-left p-3.5 sm:p-4 rounded-2xl border flex items-center gap-3.5 transition-all shadow-sm ${
+                      isSubmitted ? 'cursor-default' : 'cursor-pointer active:scale-[0.99]'
+                    } ${cardCls}`}
                   >
                     {/* Rounded Square Letter Box (Screenshot 1 Style) */}
                     <span
@@ -1078,21 +1093,33 @@ export const PracticeSessionView: React.FC<PracticeSessionViewProps> = ({
                     </span>
 
                     {optImg && !failedImgs[optImg] ? (
-                      <div className="flex-1 bg-white rounded-lg px-2.5 py-1.5 border border-slate-200/80 flex items-center">
+                      <div className="flex-1 min-w-0 bg-white rounded-lg px-2.5 py-1.5 border border-slate-200/80 flex items-center justify-between gap-2">
                         <img
                           src={encodeURI(optImg)}
                           alt={`Option ${letter}`}
                           onError={() => setFailedImgs((prev) => ({ ...prev, [optImg]: true }))}
-                          className="max-h-20 w-auto object-contain select-none"
+                          className="max-h-20 min-w-0 w-auto object-contain select-none"
                           draggable={false}
                         />
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setZoomedImage(encodeURI(optImg));
+                          }}
+                          aria-label={`Open Option ${letter} in full screen`}
+                          title="Full Screen Zoom"
+                          className="shrink-0 w-8 h-8 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white flex items-center justify-center shadow-sm active:scale-95 transition-all"
+                        >
+                          <Maximize2 className="w-3.5 h-3.5" />
+                        </button>
                       </div>
                     ) : (
                       <span className="text-[15px] sm:text-[16px] leading-relaxed font-medium">
                         <MathText text={optText} />
                       </span>
                     )}
-                  </button>
+                  </div>
                 );
               })}
             </div>

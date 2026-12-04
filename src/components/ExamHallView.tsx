@@ -981,11 +981,18 @@ export const ExamHallView: React.FC<ExamHallViewProps> = ({
                 const optImg = currentQ.optionImages?.[idx];
                 const selected = responses[currentQ.id] === idx;
                 return (
-                  <button
+                  <div
                     key={letter}
-                    type="button"
+                    role="button"
+                    tabIndex={0}
                     onClick={() => handleSelectOption(currentQ.id, idx)}
-                    className={`w-full text-left p-3.5 sm:p-4 rounded-xl border flex items-center gap-3.5 transition-all ${
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        handleSelectOption(currentQ.id, idx);
+                      }
+                    }}
+                    className={`w-full text-left p-3.5 sm:p-4 rounded-xl border flex items-center gap-3.5 transition-all cursor-pointer ${
                       selected
                         ? 'border-accent-solid bg-accent-soft'
                         : 'border-[#E5E7EB] dark:border-[#222834] bg-[#FAFAFB] dark:bg-[#0B0D10] hover:border-accent-solid'
@@ -1001,21 +1008,33 @@ export const ExamHallView: React.FC<ExamHallViewProps> = ({
                       {letter}
                     </span>
                     {optImg && !failedImgs[optImg] ? (
-                      <div className="flex-1 bg-white rounded-lg px-2.5 py-1.5 border border-slate-200/80 flex items-center">
+                      <div className="flex-1 min-w-0 bg-white rounded-lg px-2.5 py-1.5 border border-slate-200/80 flex items-center justify-between gap-2">
                         <img
                           src={encodeURI(optImg)}
                           alt={`Option ${letter}`}
                           onError={() => setFailedImgs((prev) => ({ ...prev, [optImg]: true }))}
-                          className="max-h-20 w-auto object-contain select-none"
+                          className="max-h-20 min-w-0 w-auto object-contain select-none"
                           draggable={false}
                         />
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setFullscreenImg(encodeURI(optImg));
+                          }}
+                          aria-label={`Open Option ${letter} in full screen`}
+                          title="Full Screen Zoom"
+                          className="shrink-0 w-8 h-8 rounded-lg bg-slate-900/80 hover:bg-slate-900 text-white flex items-center justify-center shadow-sm active:scale-95 transition-all"
+                        >
+                          <Maximize2 className="w-3.5 h-3.5" />
+                        </button>
                       </div>
                     ) : (
                       <span className="text-[15px] leading-relaxed">
                         <MathText text={optText} />
                       </span>
                     )}
-                  </button>
+                  </div>
                 );
               })}
             </div>
